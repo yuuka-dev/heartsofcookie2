@@ -12,6 +12,7 @@
 使い方:
   python -I tools/merge_states.py <MOD> <BASE> <THEIRS> <TSV>
          [--bucket 2c] [--ours-rev <git の版>] [--old <古い版のバニラ> ...] [--keep-old <キー,...>]
+         [--take-vanilla <キー,...>]
          [--stale hold|mod|vanilla] [--conflict hold|mod] [--multi hold|merge|mod] [--canvas theirs|work]
          [--apply] [--overwrite] [--report <出力 TSV>] [--detail <理由などの出力先>]
          [--out-dir <下見用の出力先>] [--only <パスの前方一致>] [--verify-against <git の版>]
@@ -31,6 +32,13 @@
       MOD の変更と見なす
   --keep-old で名前を挙げたキーは，古い版と同じ値でも MOD の値として扱う
   (例: infrastructure．MOD が最大レベルを古い版と同じ 10 のままにしている)．
+
+--take-vanilla で名前を挙げたキーは，MOD が変えていても現行バニラの値にする
+(例: local_supplies．MOD が全部のファイルに 0 を入れている)．
+
+バニラが名前を変えたステート (仕分けの 2e):
+  同じ名前のファイルが現行バニラに無い行は，同じ ID の現行バニラのファイルを探し，その名前で書き出す．
+  古い名前のファイルは消す (残すと，同じ ID のステートが 2 つ読み込まれる)．
 
 次のどれかに当たるファイルは，規則が要るので書き換えない (保留)．
   conflict   : 値を 1 つしか持てない項目を，MOD とバニラが別の値にした (--conflict mod で MOD の値にする)
@@ -89,8 +97,8 @@ CANVAS_MODES = ('theirs', 'work')
 ID_KEY = ((b'state',), b'id')
 # 規則．stale: 下げた・消した項目，conflict: 双方が別の値にした項目，multi: 値を複数持てる項目を双方が変えた，
 # keep_old: 古い版と同じ値でも MOD の値として扱うキーの名前
-Rules = collections.namedtuple('Rules', 'stale conflict multi keep_old')
-Rules.__new__.__defaults__ = ('hold', 'hold', 'hold', ())
+Rules = collections.namedtuple('Rules', 'stale conflict multi keep_old take_vanilla')
+Rules.__new__.__defaults__ = ('hold', 'hold', 'hold', (), ())
 
 
 def canon(v):
@@ -357,8 +365,10 @@ def make_rules(rules):
     r = Rules(**rules)
     if r.stale not in STALE_MODES or r.conflict not in CONFLICT_MODES or r.multi not in MULTI_MODES:
         raise ValueError(f'規則の指定が正しくない: {r}')
-    keep = frozenset(k.encode('utf-8') if isinstance(k, str) else k for k in r.keep_old)
-    return r._replace(keep_old=keep)
+    def keys(names):
+        return frozenset(k.encode('utf-8') if isinstance(k, str) else k for k in names)
+
+    return r._replace(keep_old=keys(r.keep_old), take_vanilla=keys(r.take_vanilla))
 
 
 def resolve(vb, vo, vt, slots=None, olds=(), **rules):
@@ -370,7 +380,7 @@ def resolve(vb, vo, vt, slots=None, olds=(), **rules):
     出どころ        : {(パス, キー): (版の名前か None, 'old' か 'mod')}．MOD の値が基準と違う項目について，
                       'old' はその版のバニラと同じ値 (MOD は直していない)，'mod' は MOD が直した値．
     olds            : (版の名前, その版での同じステートの見え方) の並び．新しい版から順に渡す．
-    rules           : Rules の項目 (stale / conflict / multi / keep_old)．
+    rules           : Rules の項目 (stale / conflict / multi / keep_old / take_vanilla)．
     """
     r = make_rules(rules)
     exp, todo, issues, origin = {}, [], [], {}
@@ -395,6 +405,9 @@ def resolve(vb, vo, vt, slots=None, olds=(), **rules):
             desc += f' / {ver} では {fmt(b)}'
         if o != b0:
             origin[pk] = (ver, 'old' if o == b else 'mod')
+        if key_name(key) in r.take_vanilla:               # MOD が変えていても，現行バニラの値にするキー
+            exp[pk] = t
+            continue
         if o == b:                                        # MOD は直していない: 現行のまま
             exp[pk] = t
             if mod_owner is not None and t != o:          # MOD の元の版より後に，バニラが足したもの
@@ -482,6 +495,22 @@ def load_state_views(root):
             if sid is not None and sid not in views:
                 views[sid] = view
     return views
+
+
+def state_files(root):
+    """バニラのフォルダの history/states を全部読み，{ステートの ID: ファイルのパス} にする．
+
+    同じ ID のファイルが複数あれば，名前の順で最初のものを使う (load_state_views と同じ)．
+    """
+    d = os.path.join(root, 'history', 'states')
+    files = {}
+    for name in sorted(os.listdir(d)):
+        if name.lower().endswith('.txt'):
+            path = os.path.join(d, name)
+            sid = state_id(kv_view(mo.parse_tree(mo.split_bom(mo.read(path))[1])))
+            if sid is not None and sid not in files:
+                files[sid] = path
+    return files
 
 
 def version_key(name):
@@ -1034,6 +1063,7 @@ def main():
     ap.add_argument('--ours-rev', metavar='REV')
     ap.add_argument('--old', action='append', default=[], metavar='ROOT')
     ap.add_argument('--keep-old', default='', metavar='KEYS')
+    ap.add_argument('--take-vanilla', default='', metavar='KEYS')
     ap.add_argument('--stale', choices=STALE_MODES, default='hold')
     ap.add_argument('--conflict', choices=CONFLICT_MODES, default='hold')
     ap.add_argument('--multi', choices=MULTI_MODES, default='hold')
@@ -1065,7 +1095,9 @@ def main():
 
     slots = load_category_slots(a.theirs, a.mod)
     versions = load_old_versions(a.old)
-    rules = dict(stale=a.stale, conflict=a.conflict, multi=a.multi, keep_old=tuple(k for k in a.keep_old.split(',') if k))
+    rules = dict(stale=a.stale, conflict=a.conflict, multi=a.multi, keep_old=tuple(k for k in a.keep_old.split(',') if k),
+                 take_vanilla=tuple(k for k in a.take_vanilla.split(',') if k))
+    theirs_files = None                                   # 名前が変わったステート用: 現行バニラの {ID: パス}
     rev = a.verify_against or a.ours_rev
     stat = collections.Counter()
     kinds = collections.Counter()
@@ -1074,25 +1106,53 @@ def main():
     out_rows, details = [], []
     for r in rows:
         rel = r['rel']
+        out_rel = rel                                     # 書き出す先．バニラが名前を変えていれば，新しい名前
         mp = os.path.join(a.mod, rel.replace('/', os.sep))
         bp = mo.source_path(a.base, r['base_src'], rel)
-        tp = mo.source_path(a.theirs, r['theirs_src'], rel)
+        tp = mo.source_path(a.theirs, r['theirs_src'], rel) if r['theirs_src'] else None
         rec = dict(rel=rel, status='', issues='', ops='', lost_comments='', note='')
         out_rows.append(rec)
-        if not (bp and tp and all(os.path.isfile(p) for p in (mp, bp, tp))):
+
+        def note(text):
+            rec['note'] = (rec['note'] + '; ' if rec['note'] else '') + text
+
+        sid = None
+        if tp is None and bp and os.path.isfile(bp):      # 同じ名前のファイルが現行バニラに無い: ID で探す
+            if theirs_files is None:
+                theirs_files = state_files(a.theirs)
+            sid = state_id(kv_view(mo.parse_tree(mo.split_bom(mo.read(bp))[1])))
+            tp = theirs_files.get(sid)
+            if tp:
+                out_rel = 'history/states/' + os.path.basename(tp)
+                note('改名: ' + os.path.basename(tp))
+        np = os.path.join(a.mod, out_rel.replace('/', os.sep))
+        wp = np if os.path.isfile(np) else mp             # いまの中身がある所 (改名が済んでいれば新しい名前)
+        stale_name = out_rel != rel and os.path.isfile(mp)    # 古い名前のファイルがまだある
+        if not (bp and tp and all(os.path.isfile(p) for p in (wp, bp, tp))):
             rec['status'] = 'missing'
             stat['実体が見つからない'] += 1
             continue
-        work_raw, base_raw, theirs_raw = mo.read(mp), mo.read(bp), mo.read(tp)
+        work_raw, base_raw, theirs_raw = mo.read(wp), mo.read(bp), mo.read(tp)
         ours_raw = mo.git_show(a.mod, rev, rel) if rev else work_raw
         if ours_raw is None:
             rec['status'] = 'missing'
             stat[f'{rev} に無い'] += 1
             continue
-        olds = olds_for(versions, kv_view(mo.parse_tree(mo.split_bom(ours_raw)[1]))) if versions else ()
+        ours_view = kv_view(mo.parse_tree(mo.split_bom(ours_raw)[1]))
+        if sid is not None and state_id(ours_view) != sid:
+            rec['status'] = 'missing'
+            note(f'MOD のファイルの ID が基準 ({sid}) と違う')
+            stat['実体が見つからない'] += 1
+            continue
+        olds = olds_for(versions, ours_view) if versions else ()
         if a.verify_against:
             probs = verify(*(mo.split_bom(x)[1] for x in (base_raw, ours_raw, theirs_raw, work_raw)), slots, olds, **rules)
-            if not probs and ours_raw == work_raw:
+            if stale_name and wp != mp:
+                probs.append('古い名前のファイルが残っている: ' + rel)
+            if out_rel != rel and wp == mp:               # まだ新しい名前になっていない
+                rec['status'] = 'untouched'
+                stat['まだ取り込んでいない'] += 1
+            elif not probs and ours_raw == work_raw:
                 rec['status'] = 'ok-asis'
                 stat['検査を通った (元のままで足りている)'] += 1
             elif not probs:
@@ -1103,7 +1163,7 @@ def main():
                 stat['まだ取り込んでいない'] += 1
             else:
                 rec['status'] = 'ng'
-                rec['note'] = f'{len(probs)} 件'
+                note(f'{len(probs)} 件')
                 stat['検査に引っかかった'] += 1
                 details.append((rel, probs))
             continue
@@ -1114,7 +1174,7 @@ def main():
             rec['status'] = 'held'
             rec['issues'] = ' '.join(f'{k}:{v}' for k, v in sorted(ks.items()))
             if work_raw != ours_raw:
-                rec['note'] = '作業ツリーのファイルは元と違う'
+                note('作業ツリーのファイルは元と違う')
             stat['保留 (規則が要る)'] += 1
             for k, v in ks.items():
                 kinds[k] += 1
@@ -1123,7 +1183,7 @@ def main():
             continue
         if res.problems:
             rec['status'] = 'failed'
-            rec['note'] = f'{len(res.problems)} 件'
+            note(f'{len(res.problems)} 件')
             stat['書き込み後の検査に失敗 (書き換えない)'] += 1
             details.append((rel, res.problems))
             continue
@@ -1132,19 +1192,21 @@ def main():
             rec['lost_comments'] = str(len(lost))
             details.append((rel, ['引き継がれない MOD のコメント: ' + c.decode('utf-8', 'replace') for c in lost]))
         if a.out_dir:
-            op = os.path.join(a.out_dir, rel.replace('/', os.sep))
+            op = os.path.join(a.out_dir, out_rel.replace('/', os.sep))
             os.makedirs(os.path.dirname(op), exist_ok=True)
             with open(op, 'wb') as f:
                 f.write(res.out)
-        if res.out == work_raw:
+        if res.out == work_raw and not stale_name:
             rec['status'] = 'unchanged'
             stat['いまのファイルと同じ (取り込み済み)'] += 1
         elif work_raw != ours_raw and not a.overwrite and a.canvas != 'work':
             rec['status'] = 'diverged'
             stat['作業ツリーのファイルが元とも結果とも違う (上書きしない)'] += 1
         elif a.apply:
-            with open(mp, 'wb') as f:
+            with open(np, 'wb') as f:
                 f.write(res.out)
+            if stale_name:                                # 新しい名前で書けたので，古い名前のファイルを消す
+                os.remove(mp)
             rec['status'] = 'applied'
             stat['書き換えた'] += 1
         else:
@@ -1173,7 +1235,8 @@ def main():
         what = ' (書き換えあり)' if a.apply else ' (試算のみ)'
     src = f'，MOD の元は {rev}' if rev else ''
     print(f'対象 {len(rows)} 本{what}{src}')
-    print(f'規則: stale={a.stale} conflict={a.conflict} multi={a.multi} keep-old={a.keep_old or "(なし)"} 土台={a.canvas}'
+    print(f'規則: stale={a.stale} conflict={a.conflict} multi={a.multi} keep-old={a.keep_old or "(なし)"}'
+          f' take-vanilla={a.take_vanilla or "(なし)"} 土台={a.canvas}'
           f' / 古い版: {", ".join(n for n, _ in versions) or "(なし)"}')
     for k, v in sorted(stat.items()):
         print(f'  {v:5d}  {k}')

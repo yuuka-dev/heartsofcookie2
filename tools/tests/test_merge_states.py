@@ -1,6 +1,9 @@
 # -*- coding: utf-8 -*-
 """merge_states.py の検査．実行: python -I tools/tests/test_merge_states.py"""
+import contextlib
+import io
 import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -807,6 +810,223 @@ class DuplicateKeys(unittest.TestCase):
         self.assertNotEqual(swapped, r.out)
         self.assertEqual(sorted(view(swapped)[CORES]), [b'=AAA', b'=ZZZ'])
         self.assertEqual(ms.verify(BASE, ours, THEIRS, swapped), [])                   # 中核州は並びを問わない
+
+
+class TakeVanilla(unittest.TestCase):
+    """MOD が変えていても現行バニラの値にするキー (--take-vanilla)．"""
+    LS = ((b'state',), b'local_supplies')
+    BASE5 = BASE.replace(b'local_supplies=0.0', b'local_supplies=5.0')
+    THEIRS6 = THEIRS.replace(b'local_supplies = 0.0', b'local_supplies = 6.0')
+    KEYS = ('local_supplies',)
+
+    def test_fixture(self):
+        self.assertEqual((view(self.BASE5)[self.LS], view(self.THEIRS6)[self.LS]), ([b'=5.0'], [b'=6.0']))
+
+    def test_lowered_value_gives_way_to_vanilla(self):
+        ours = BASE                                                                    # MOD は 5.0 を 0.0 にした
+        self.assertTrue(merged(ours, self.BASE5, self.THEIRS6).issues)                 # 既定は保留
+        self.assertEqual(view(merged(ours, self.BASE5, self.THEIRS6, stale='mod', conflict='mod').out)[self.LS], [b'=0.0'])
+        r = merged(ours, self.BASE5, self.THEIRS6, take_vanilla=self.KEYS)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, self.THEIRS6)
+
+    def test_raised_value_gives_way_too(self):
+        ours = self.BASE5.replace(b'local_supplies=5.0', b'local_supplies=9.0')
+        self.assertEqual(view(merged(ours, self.BASE5, self.THEIRS6, conflict='mod').out)[self.LS], [b'=9.0'])
+        r = merged(ours, self.BASE5, self.THEIRS6, take_vanilla=self.KEYS)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, self.THEIRS6)
+
+    def test_other_keys_keep_the_mod_value(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 7000')
+        r = merged(ours, self.BASE5, self.THEIRS6, take_vanilla=self.KEYS)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, self.THEIRS6.replace(b'manpower = 1000', b'manpower = 7000'))
+
+    def test_key_removed_by_the_mod_comes_back(self):
+        ours = BASE.replace(b'\tlocal_supplies=0.0\n', b'')
+        r = merged(ours, self.BASE5, self.THEIRS6, take_vanilla=self.KEYS)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, self.THEIRS6)
+
+    def test_victory_points_are_named_without_the_province(self):
+        ours = BASE.replace(b'victory_points = { 10 5 }', b'victory_points = { 10 9 }')
+        self.assertEqual(view(merged(ours).out)[((b'state', b'history'), b'victory_points[10]')], [b'9'])
+        r = merged(ours, take_vanilla=('victory_points',))
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, THEIRS)
+
+    def test_work_canvas_gets_the_vanilla_value(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 7000')
+        r = merged(ours, self.BASE5, self.THEIRS6, canvas_raw=ours, take_vanilla=self.KEYS)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertIn(b'\tlocal_supplies=6.0\n', r.out)                                # 書式は MOD のまま，値はバニラ
+        self.assertIn(b'\tmanpower = 7000\n', r.out)
+
+    def test_verify_follows_the_same_rule(self):
+        ours = BASE
+        out = merged(ours, self.BASE5, self.THEIRS6, take_vanilla=self.KEYS).out
+        self.assertEqual(ms.verify(self.BASE5, ours, self.THEIRS6, out, take_vanilla=self.KEYS), [])
+        self.assertTrue(ms.verify(self.BASE5, ours, self.THEIRS6, out, stale='mod', conflict='mod'))   # 指定が無ければ MOD の 0.0 があるべき値
+
+    def test_old_version_does_not_matter(self):
+        ours = BASE                                                                    # MOD の 0.0 が，どの版とも違っていても
+        olds = [('1.12.14', view(self.BASE5.replace(b'local_supplies=5.0', b'local_supplies=4.0')))]
+        r = merged(ours, self.BASE5, self.THEIRS6, olds=olds, take_vanilla=self.KEYS, stale='mod', conflict='mod')
+        self.assertEqual(r.out, self.THEIRS6)
+
+
+def _write(path, body):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'wb') as f:
+        f.write(body)
+
+
+class Renamed(unittest.TestCase):
+    """バニラが名前を変えたステート (仕分けの 2e)．同じ ID の現行バニラのファイルを探し，その名前で書き出す．"""
+    HEAD = 'rel\tkind\tbase_src\ttheirs_src\tbucket\n'
+    OLD, NEW = 'history/states/1-Old Name.txt', 'history/states/1-New Name.txt'
+    OURS = BASE.replace(b'manpower = 1000', b'manpower = 7000')
+    WANT = THEIRS.replace(b'manpower = 1000', b'manpower = 7000')
+
+    def tree(self, tmp, ours=None, theirs_name='1-New Name.txt', rows=None):
+        mod, base, theirs = (os.path.join(tmp, x) for x in ('mod', 'base', 'theirs'))
+        _write(os.path.join(mod, self.OLD), self.OURS if ours is None else ours)
+        _write(os.path.join(base, self.OLD), BASE)
+        _write(os.path.join(theirs, 'history', 'states', theirs_name), THEIRS)
+        _write(os.path.join(theirs, 'history', 'states', '2-Other.txt'), THEIRS.replace(b'id = 1', b'id = 2'))
+        tsv = os.path.join(tmp, 'c.tsv')
+        with open(tsv, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(self.HEAD + (rows or f'{self.OLD}\ttext\troot\t\t2e gone\n'))
+        return mod, base, theirs, tsv
+
+    def run_main(self, *args):
+        argv, out = sys.argv, io.StringIO()
+        sys.argv = ['merge_states.py'] + list(args)
+        try:
+            with contextlib.redirect_stdout(out):
+                rc = ms.main()
+        finally:
+            sys.argv = argv
+        return rc, out.getvalue()
+
+    def report(self, path):
+        with open(path, encoding='utf-8', newline='') as f:
+            lines = f.read().split('\n')
+        head = lines[0].split('\t')
+        return [dict(zip(head, ln.split('\t'))) for ln in lines[1:] if ln]
+
+    def test_state_files_by_id(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv = self.tree(tmp)
+            _write(os.path.join(theirs, 'history', 'states', '1-Zzz copy.txt'), THEIRS)          # 同じ ID の 2 本目は使わない
+            _write(os.path.join(theirs, 'history', 'states', 'no id.txt'), b'state = { }\n')
+            files = ms.state_files(theirs)
+            self.assertEqual({k: os.path.basename(v) for k, v in files.items()}, {1: '1-New Name.txt', 2: '2-Other.txt'})
+
+    def test_dry_run_writes_nothing(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv = self.tree(tmp)
+            rep = os.path.join(tmp, 'r.tsv')
+            rc, out = self.run_main(mod, base, theirs, tsv, '--bucket', '2e', '--report', rep)
+            self.assertEqual(rc, 0)
+            self.assertTrue(os.path.isfile(os.path.join(mod, self.OLD)))
+            self.assertFalse(os.path.exists(os.path.join(mod, self.NEW)))
+            rec = self.report(rep)[0]
+            self.assertEqual(rec['status'], 'ready')
+            self.assertIn('1-New Name.txt', rec['note'])
+
+    def test_apply_writes_under_the_new_name_and_removes_the_old_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv = self.tree(tmp)
+            rep = os.path.join(tmp, 'r.tsv')
+            rc, out = self.run_main(mod, base, theirs, tsv, '--bucket', '2e', '--apply', '--report', rep)
+            self.assertEqual(rc, 0)
+            self.assertFalse(os.path.exists(os.path.join(mod, self.OLD)))
+            self.assertEqual(mo.read(os.path.join(mod, self.NEW)), self.WANT)
+            self.assertEqual(self.report(rep)[0]['status'], 'applied')
+            # もう一度実行しても，ファイルは変わらない (git の版を渡さないと MOD の元が分からないので，保留になる)
+            rc, out = self.run_main(mod, base, theirs, tsv, '--bucket', '2e', '--apply', '--report', rep)
+            self.assertEqual(mo.read(os.path.join(mod, self.NEW)), self.WANT)
+            self.assertFalse(os.path.exists(os.path.join(mod, self.OLD)))
+
+    def git(self, cwd, *args):
+        subprocess.run([mo.GIT, '-C', cwd, '-c', 'user.name=t', '-c', 'user.email=t@example.invalid',
+                        '-c', 'core.autocrlf=false', '-c', 'commit.gpgsign=false', *args], check=True, capture_output=True)
+
+    def test_with_a_git_revision_runs_are_repeatable_and_verifiable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv = self.tree(tmp)
+            self.git(mod, 'init', '-q')
+            self.git(mod, 'add', '-A')
+            self.git(mod, 'commit', '-q', '-m', 'v0')
+            rep = os.path.join(tmp, 'r.tsv')
+            args = (mod, base, theirs, tsv, '--bucket', '2e', '--report', rep)
+            self.run_main(*args, '--verify-against', 'HEAD')
+            self.assertEqual(self.report(rep)[0]['status'], 'untouched')               # まだ新しい名前になっていない
+            self.run_main(*args, '--ours-rev', 'HEAD', '--apply')
+            self.assertEqual(self.report(rep)[0]['status'], 'applied')
+            self.run_main(*args, '--ours-rev', 'HEAD', '--apply')
+            self.assertEqual(self.report(rep)[0]['status'], 'unchanged')
+            self.assertEqual(mo.read(os.path.join(mod, self.NEW)), self.WANT)
+            self.assertFalse(os.path.exists(os.path.join(mod, self.OLD)))
+            self.run_main(*args, '--verify-against', 'HEAD')
+            self.assertEqual(self.report(rep)[0]['status'], 'ok')
+            _write(os.path.join(mod, self.OLD), self.OURS)                               # 古い名前のファイルが残っていたら
+            self.run_main(*args, '--verify-against', 'HEAD')
+            self.assertEqual(self.report(rep)[0]['status'], 'ng')                      # 検査で見つかる
+            self.run_main(*args, '--ours-rev', 'HEAD', '--apply')
+            self.assertEqual(self.report(rep)[0]['status'], 'diverged')                # 断りなしには消さない
+            self.assertTrue(os.path.exists(os.path.join(mod, self.OLD)))
+            self.run_main(*args, '--ours-rev', 'HEAD', '--apply', '--overwrite')
+            self.assertFalse(os.path.exists(os.path.join(mod, self.OLD)))
+            self.assertEqual(mo.read(os.path.join(mod, self.NEW)), self.WANT)
+
+    def test_out_dir_uses_the_new_name(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv = self.tree(tmp)
+            outd = os.path.join(tmp, 'out')
+            self.run_main(mod, base, theirs, tsv, '--bucket', '2e', '--out-dir', outd)
+            self.assertEqual(mo.read(os.path.join(outd, self.NEW)), self.WANT)
+            self.assertFalse(os.path.exists(os.path.join(outd, self.OLD)))
+
+    def test_work_canvas_keeps_the_mod_formatting_under_the_new_name(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv = self.tree(tmp)
+            self.run_main(mod, base, theirs, tsv, '--bucket', '2e', '--canvas', 'work', '--apply')
+            got = mo.read(os.path.join(mod, self.NEW))
+            self.assertFalse(os.path.exists(os.path.join(mod, self.OLD)))
+            self.assertEqual(view(got), view(self.WANT))
+            self.assertIn(b'state={\n\tid=1\n', got)                                    # MOD の書式
+
+    def test_state_missing_from_current_vanilla_is_reported(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv = self.tree(tmp, theirs_name='3-Unrelated.txt')
+            os.remove(os.path.join(theirs, 'history', 'states', '3-Unrelated.txt'))
+            rep = os.path.join(tmp, 'r.tsv')
+            self.run_main(mod, base, theirs, tsv, '--bucket', '2e', '--apply', '--report', rep)
+            self.assertEqual(self.report(rep)[0]['status'], 'missing')
+            self.assertEqual(mo.read(os.path.join(mod, self.OLD)), self.OURS)            # 何も消さない
+
+    def test_held_file_is_neither_written_nor_renamed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ours = BASE.replace(b'manpower = 1000', b'manpower = 500')                   # 下げた: 既定では保留
+            mod, base, theirs, tsv = self.tree(tmp, ours=ours)
+            rep = os.path.join(tmp, 'r.tsv')
+            self.run_main(mod, base, theirs, tsv, '--bucket', '2e', '--apply', '--report', rep)
+            self.assertEqual(self.report(rep)[0]['status'], 'held')
+            self.assertEqual(mo.read(os.path.join(mod, self.OLD)), ours)
+            self.assertFalse(os.path.exists(os.path.join(mod, self.NEW)))
+
+    def test_same_name_rows_work_as_before(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv = self.tree(tmp, theirs_name='1-Old Name.txt',
+                                               rows=f'{self.OLD}\ttext\troot\troot\t2c both\n')
+            rep = os.path.join(tmp, 'r.tsv')
+            self.run_main(mod, base, theirs, tsv, '--bucket', '2c', '--apply', '--report', rep)
+            self.assertEqual(self.report(rep)[0]['status'], 'applied')
+            self.assertEqual(self.report(rep)[0]['note'], '')
+            self.assertEqual(mo.read(os.path.join(mod, self.OLD)), self.WANT)
 
 
 class Canvas(unittest.TestCase):
