@@ -1,0 +1,145 @@
+rel	bucket	item	before	after
+history/states/103-Croatia.txt	2a	local_supplies	=0	=4
+history/states/104-Bosnia.txt	2b	local_supplies	=0	=7
+history/states/104-Bosnia.txt	2b	history/add_core_of	=ROM	=BOS,=ROM
+history/states/105-Montenegro.txt	2a	local_supplies	=0	=3
+history/states/106-Macedonia.txt	2c	history/add_core_of	=ROM	=MAC,=ROM
+history/states/107-Kosavo.txt	2c	local_supplies	=0	=4
+history/states/108-Eastern Serbia.txt	2a	local_supplies	=0	=5
+history/states/112-Lisbon.txt	2a	local_supplies	=0	=12
+history/states/117-Napoli.txt	2a	local_supplies	=0	=13
+history/states/127-South-east England.txt	2c	local_supplies	=0	=16
+history/states/131-Northern England.txt	2c	local_supplies	=0	=14
+history/states/134-Connaught.txt	2a	local_supplies	=0	=13
+history/states/137-Crimea.txt	2c	local_supplies	=0	=10
+history/states/154-Southern plain.txt	2c	local_supplies	=0	=12
+history/states/160-Veneto.txt	2a	local_supplies	=0	=5
+history/states/185-Epirus.txt	2a	local_supplies	=0	=9
+history/states/192-Odessa.txt	2a	local_supplies	=0	=6
+history/states/195-Leningrad Area.txt	2a	local_supplies	=0	=11
+history/states/197-Mykolaiv.txt	2a	local_supplies	=0	=5
+history/states/199-Khmelnytskyi.txt	2a	local_supplies	=0	=4
+history/states/201-Zhytomyr.txt	2c	local_supplies	=0	=7
+history/states/205-Hrodna.txt	2a	local_supplies	=0	=10
+history/states/206-Minsk.txt	2b	local_supplies	=0	=5
+history/states/207-Viciebsk.txt	2b	local_supplies	=0	=5
+history/states/211-Burgas.txt	2a	local_supplies	=0	=4
+history/states/212-Plovdiv.txt	2c	local_supplies	=0	=5
+history/states/217-Stalingrad Area.txt	2c	local_supplies	=0	=7
+history/states/219-Moscow Area.txt	2c	local_supplies	=0	=6
+history/states/229-baku.txt	2a	local_supplies	=0	=7
+history/states/261-USA.txt	2c	local_supplies	=0	=11
+history/states/272-French Africa.txt	2a	local_supplies	=0	=1
+history/states/272-French Africa.txt	2a	history/add_core_of	=LIB	=LIB,=SEN
+history/states/274-British Africa.txt	2c	history/add_core_of	=LIB	=GHA,=LIB
+history/states/290-Spanish Africa.txt	2a	history/add_core_of	=MOR,=SPH,=SPR	=MOR,=RIF,=SPH,=SPR
+history/states/295-Congo.txt	2c	local_supplies	=0	=2
+history/states/296-Portugal Africa.txt	2a	history/add_core_of	=LIB	=GNB,=LIB
+history/states/308-Britain SA.txt	2a	history/add_core_of	=CUB	=BAS,=CUB
+history/states/322-Tibet.txt	2a	local_supplies	=0	=2
+history/states/339-Izmir.txt	2a	local_supplies	=0	=8
+history/states/342-Antalya.txt	2a	local_supplies	=0	=7
+history/states/348-Kayseri.txt	2a	local_supplies	=0	=6
+history/states/353-Erzurum.txt	2c	local_supplies	=0	=9
+history/states/359-New Jersey.txt	2a	local_supplies	=0	=15
+history/states/36-Friesland.txt	2a	local_supplies	=0	=14
+history/states/362-Virginia.txt	2c	local_supplies	=0	=11
+history/states/366-Florida.txt	2a	local_supplies	=0	=10
+history/states/372-Arkansas.txt	2a	local_supplies	=0	=9
+history/states/373-Missouri.txt	2c	local_supplies	=0	=7
+history/states/375-Texas.txt	2c	local_supplies	=0	=9
+history/states/377-Arizona.txt	2a	local_supplies	=0	=8
+history/states/382-Colorado.txt	2c	local_supplies	=0	=8
+history/states/387-Idaho.txt	2a	local_supplies	=0	=7
+history/states/389-North Dakota.txt	2c	local_supplies	=0	=9
+history/states/392-Iowa.txt	2a	local_supplies	=0	=6
+history/states/401-Engels.txt	2a	local_supplies	=0	=7
+history/states/403-Kharabali.txt	2a	local_supplies	=0	=3
+history/states/405-Atyrau.txt	2a	local_supplies	=0	=2
+history/states/405-Atyrau.txt	2a	history/add_core_of	=BNK,=SOV	=BNK,=SOV,=UZB
+history/states/410-Sistan.txt	2c	local_supplies	=0	=6
+history/states/410-Sistan.txt	2c	history/add_core_of	=BNK	=BLC,=BNK
+history/states/416-Razavi Khorasan.txt	2b	local_supplies	=0	=5
+history/states/419-Azerbaijan.txt	2c	local_supplies	=0	=4
+history/states/419-Azerbaijan.txt	2c	history/add_core_of	=ISR,=PER	=AZR,=ISR,=KUR,=PER
+history/states/420-Gilan.txt	2a	local_supplies	=0	=3
+history/states/420-Gilan.txt	2a	history/add_core_of	=ISR,=PER	=AZR,=ISR,=PER
+history/states/421-Kurdistan.txt	2c	history/add_core_of	=ISR,=PER	=ISR,=KUR,=PER
+history/states/442-Peshawar.txt	2c	local_supplies	=0	=5
+history/states/451-Derna.txt	2a	local_supplies	=0	=4
+history/states/452-Marsa Matruh.txt	2a	local_supplies	=0	=9
+history/states/453-Sinai.txt	2a	local_supplies	=0	=7
+history/states/458-Tunisia.txt	2a	history/add_core_of	=MOR	=MOR,=TUN
+history/states/459-Western Algeria.txt	2c	history/add_core_of	=MOR	=ALG,=MOR
+history/states/460-Eastern Algeria.txt	2a	history/add_core_of	=MOR	=ALG,=MOR
+history/states/467-Manitoba.txt	2a	local_supplies	=0	=9
+history/states/471-Northwestern Canada.txt	2a	local_supplies	=0	=3
+history/states/473-British Columbia.txt	2c	local_supplies	=0	=4
+history/states/476-Oaxaca.txt	2a	local_supplies	=0	=8
+history/states/481-Sinaloa.txt	2c	local_supplies	=0	=6
+history/states/489-Monagas.txt	2c	local_supplies	=0	=6
+history/states/49-Turkey.txt	2a	local_supplies	=0	=7
+history/states/509-Gran Chaco.txt	2c	local_supplies	=0	=6
+history/states/513-Southern Algeria.txt	2a	history/add_core_of	=MOR	=ALG,=MOR
+history/states/514-North Africa.txt	2c	history/add_core_of	=MOR	=ALG,=MOR
+history/states/515-Central Africa.txt	2c	history/add_core_of	=LBA	=LBA,=NGR
+history/states/528-Nagasaki.txt	2c	local_supplies	=0	=10
+history/states/531-Osaka.txt	2c	local_supplies	=0	=9
+history/states/538-Cameroun.txt	2c	local_supplies	=0	=1
+history/states/539-Gabon.txt	2a	local_supplies	=0	=1
+history/states/542-Bechuana Land.txt	2a	local_supplies	=0	=2
+history/states/545-Rhodessa.txt	2a	local_supplies	=0	=3
+history/states/547-East Africa.txt	2a	local_supplies	=0	=6
+history/states/55-Nassau.txt	2c	local_supplies	=0	=15
+history/states/554-Syria.txt	2c	local_supplies	=0	=2
+history/states/556-Mali.txt	2a	local_supplies	=0	=2
+history/states/556-Mali.txt	2a	history/add_core_of	=LIB	=LIB,=MLI
+history/states/557-Mauritania.txt	2a	history/add_core_of	=LIB	=LIB,=MRT
+history/states/584-Turkmenistan.txt	2a	local_supplies	=0	=4
+history/states/584-Turkmenistan.txt	2a	history/add_core_of	=BNK,=SOV	=BNK,=SOV,=TMS
+history/states/591-Hainan.txt	2b	local_supplies	=0	=1
+history/states/592-Guangzhou.txt	2c	local_supplies	=0	=1
+history/states/593-Guangdong.txt	2c	local_supplies	=0	=1
+history/states/594-Nanning.txt	2c	local_supplies	=0	=1
+history/states/600-Jiangxi.txt	2c	local_supplies	=0	=2
+history/states/604-China 4.txt	2c	local_supplies	=0	=1
+history/states/620-China 17.txt	2c	local_supplies	=0	=2
+history/states/621-China 18.txt	2c	local_supplies	=0	=4
+history/states/630-Johnston Atoll.txt	2a	history/add_core_of	=JKM	=HAW,=JKM
+history/states/631-Midway Island.txt	2a	history/add_core_of	=JKM	=HAW,=JKM
+history/states/632-Wake Island.txt	2a	history/add_core_of	=JKM	=GUM,=JKM
+history/states/642-Phoenix Island.txt	2a	history/add_core_of	=JKM	=HAW,=JKM
+history/states/66-Niederschlesien.txt	2c	local_supplies	=0	=10
+history/states/660-Equatorial Africa.txt	2a	local_supplies	=0	=2
+history/states/660-Equatorial Africa.txt	2a	history/add_core_of	=GAB	=CAR,=GAB
+history/states/665-Gabes.txt	2a	history/add_core_of	=MOR	=MOR,=TUN
+history/states/67-Oberschlesien.txt	2c	local_supplies	=0	=4
+history/states/676-Mosul.txt	2c	history/add_core_of	=IRQ,=ISR	=ASY,=IRQ,=ISR,=KUR
+history/states/677-Aleppo.txt	2c	local_supplies	=0	=2
+history/states/680-Deir-az-Zur.txt	2c	local_supplies	=0	=4
+history/states/680-Deir-az-Zur.txt	2c	history/add_core_of	=IKD	=IKD,=KUR
+history/states/686-Puerto Rico.txt	2a	history/add_core_of	=CUB	=CUB,=PUE
+history/states/689-Jamaica.txt	2a	history/add_core_of	=CUB	=CUB,=JAM
+history/states/690-Bahama Islands.txt	2a	history/add_core_of	=CUB	=BAH,=CUB
+history/states/691-Trinidad.txt	2a	local_supplies	=0	=2
+history/states/692-Windward Islands.txt	2a	local_supplies	=0	=4
+history/states/694-French Caribbean.txt	2a	local_supplies	=0	=3
+history/states/700-Sierra Leone.txt	2a	history/add_core_of	=LIB	=LIB,=SIE
+history/states/701-Gambia.txt	2a	history/add_core_of	=LIB	=GAM,=LIB
+history/states/718-Stanleyville.txt	2c	local_supplies	=0	=2
+history/states/727-Line Islands.txt	2a	history/add_core_of	=JKM	=HAW,=JKM
+history/states/742-Stalinabad.txt	2c	history/add_core_of	=BNK,=SOV	=BNK,=BUK,=SOV,=TAJ
+history/states/764-West Banat.txt	2a	local_supplies	=0	=2
+history/states/764-West Banat.txt	2a	history/add_core_of	=ROM,=SER,=YUG	=ROM,=SER,=TRA,=YUG
+history/states/768-Rwanda.txt	2c	local_supplies	=0	=1
+history/states/77-Dobrogea.txt	2c	local_supplies	=0	=1
+history/states/774-Chad.txt	2a	local_supplies	=0	=3
+history/states/775-B.E.T..txt	2c	local_supplies	=0	=1
+history/states/776-Dahomey.txt	2a	local_supplies	=0	=1
+history/states/778-Upper Volta.txt	2a	local_supplies	=0	=1
+history/states/779-Ivory Coast.txt	2a	local_supplies	=0	=1
+history/states/780-Guinea.txt	2a	local_supplies	=0	=1
+history/states/781-Niger.txt	2c	local_supplies	=0	=1
+history/states/781-Niger.txt	2c	history/add_core_of	=LIB	=LIB,=SOK
+history/states/88-Kielce.txt	2a	local_supplies	=0	=12
+history/states/92-Lublin.txt	2c	local_supplies	=0	=9

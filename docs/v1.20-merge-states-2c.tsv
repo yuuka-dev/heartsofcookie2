@@ -1,217 +1,217 @@
 rel	status	issues	ops	lost_comments	note
-history/states/106-Macedonia.txt	applied		値の置き換え:3 行の削除:1	2	
-history/states/107-Kosavo.txt	applied		値の置き換え:7 行の追加:1		
-history/states/113-Ireland.txt	applied		値の置き換え:9 行の追加:3		
-history/states/114-Sardinia.txt	applied		値の置き換え:5 行の追加:1		
+history/states/106-Macedonia.txt	applied		値の置き換え:3	2	
+history/states/107-Kosavo.txt	applied		値の置き換え:6 行の追加:1		
+history/states/113-Ireland.txt	unchanged		値の置き換え:9 行の追加:3		
+history/states/114-Sardinia.txt	unchanged		値の置き換え:5 行の追加:1		
 history/states/119-Northern Ireland.txt	unchanged		値の置き換え:4 行の追加:5		
-history/states/122-Wales.txt	applied		値の置き換え:5 行の追加:1		
-history/states/123-Cornwall.txt	applied		値の置き換え:3 行の追加:1		
-history/states/125-East Anglia.txt	applied		値の置き換え:4 行の追加:1		
+history/states/122-Wales.txt	unchanged		値の置き換え:5 行の追加:1		
+history/states/123-Cornwall.txt	unchanged		値の置き換え:3 行の追加:1		
+history/states/125-East Anglia.txt	unchanged		値の置き換え:4 行の追加:1		
 history/states/126-Greater London Area.txt	unchanged		ブロックの追加:1 値の置き換え:5		
-history/states/127-South-east England.txt	applied		値の置き換え:6		
+history/states/127-South-east England.txt	applied		値の置き換え:5		
 history/states/128-West Midlands.txt	unchanged		値の置き換え:4		
-history/states/129-East Midlands.txt	applied		値の置き換え:4 行の追加:1		
-history/states/130-Yorkshire.txt	applied		値の置き換え:4		
-history/states/131-Northern England.txt	applied		値の置き換え:5 行の追加:1		
-history/states/133-Strathclyde.txt	applied		値の置き換え:5		
-history/states/135-Munster.txt	applied		値の置き換え:4 行の追加:1		
-history/states/137-Crimea.txt	applied		値の置き換え:4 行の追加:2		
+history/states/129-East Midlands.txt	unchanged		値の置き換え:4 行の追加:1		
+history/states/130-Yorkshire.txt	unchanged		値の置き換え:4		
+history/states/131-Northern England.txt	applied		値の置き換え:4 行の追加:1		
+history/states/133-Strathclyde.txt	unchanged		値の置き換え:5		
+history/states/135-Munster.txt	unchanged		値の置き換え:4 行の追加:1		
+history/states/137-Crimea.txt	applied		値の置き換え:3 行の追加:2		
 history/states/146-Karelia.txt	unchanged		値の置き換え:4 行の追加:1		
-history/states/154-Southern plain.txt	applied		値の置き換え:4		
-history/states/155-Western Hungary.txt	applied		値の置き換え:3		
-history/states/16-Ile de France.txt	applied		ブロックの追加:1 値の置き換え:5		
-history/states/163-Dalmatia.txt	applied		値の置き換え:1		
+history/states/154-Southern plain.txt	applied		値の置き換え:3		
+history/states/155-Western Hungary.txt	unchanged		値の置き換え:3		
+history/states/16-Ile de France.txt	unchanged		ブロックの追加:1 値の置き換え:5		
+history/states/163-Dalmatia.txt	unchanged		値の置き換え:1		
 history/states/164-Dodecanese.txt	unchanged		値の置き換え:1		
-history/states/165-Catalonia.txt	applied		値の置き換え:4		
+history/states/165-Catalonia.txt	unchanged		値の置き換え:4		
 history/states/177-Balearic Islands.txt	unchanged		行の追加:1		
 history/states/180-Porto.txt	unchanged		値の置き換え:5 行の追加:5	2	
-history/states/181-Guarda.txt	applied		値の置き換え:5 勝利点の変更:1 行の追加:2	1	
-history/states/196-Kherson.txt	applied		値の置き換え:2		
-history/states/2-Italy.txt	applied		ブロックの削除:2 ブロックの追加:1 値の置き換え:5 行の削除:2 行の追加:1		
+history/states/181-Guarda.txt	unchanged		値の置き換え:5 勝利点の変更:1 行の追加:2	1	
+history/states/196-Kherson.txt	unchanged		値の置き換え:2		
+history/states/2-Italy.txt	unchanged		ブロックの削除:2 ブロックの追加:1 値の置き換え:5 行の削除:2 行の追加:1		
 history/states/200-Rivne.txt	unchanged		値の置き換え:2		
-history/states/201-Zhytomyr.txt	applied		値の置き換え:3 行の追加:2		
-history/states/212-Plovdiv.txt	applied		値の置き換え:4		
-history/states/217-Stalingrad Area.txt	applied		値の置き換え:5		
-history/states/219-Moscow Area.txt	applied		値の置き換え:7		
-history/states/26-Bourgogne.txt	applied		値の置き換え:3 行の追加:1		
-history/states/261-USA.txt	applied		値の置き換え:8		
-history/states/267-Afghanistan.txt	applied		値の置き換え:9 行の追加:2	2	
+history/states/201-Zhytomyr.txt	applied		値の置き換え:2 行の追加:2		
+history/states/212-Plovdiv.txt	applied		値の置き換え:3		
+history/states/217-Stalingrad Area.txt	applied		値の置き換え:4		
+history/states/219-Moscow Area.txt	applied		値の置き換え:6		
+history/states/26-Bourgogne.txt	unchanged		値の置き換え:3 行の追加:1		
+history/states/261-USA.txt	applied		値の置き換え:7		
+history/states/267-Afghanistan.txt	unchanged		値の置き換え:9 行の追加:2	2	
 history/states/273-Italian Africa.txt	unchanged		値の置き換え:1		
-history/states/274-British Africa.txt	applied		値の置き換え:3		
+history/states/274-British Africa.txt	applied		値の置き換え:2 行の追加:1		
 history/states/275-South Africa.txt	unchanged		値の置き換え:6	1	
 history/states/276-Canada.txt	unchanged		値の置き換え:6		
 history/states/278-Argentina.txt	unchanged		値の置き換え:6		
 history/states/280-Brazil.txt	unchanged		ブロックの追加:1 値の置き換え:3 行の追加:2		
-history/states/282-Japan.txt	applied		値の置き換え:6 行の追加:1		
+history/states/282-Japan.txt	unchanged		値の置き換え:6 行の追加:1		
 history/states/283-China.txt	held	ownership:3			
-history/states/285-Austraila.txt	applied		値の置き換え:5		
-history/states/286-Indochina.txt	applied		値の置き換え:4 行の追加:4		
+history/states/285-Austraila.txt	unchanged		値の置き換え:5		
+history/states/286-Indochina.txt	unchanged		値の置き換え:4 行の追加:4		
 history/states/291-Iraq.txt	held	moved:1			
-history/states/295-Congo.txt	applied		ブロックの追加:1 値の置き換え:6		
+history/states/295-Congo.txt	applied		ブロックの追加:1 値の置き換え:5		
 history/states/333-British Borneo.txt	unchanged		値の置き換え:2 行の追加:2		
-history/states/336-Singapore.txt	applied		値の置き換え:3 行の追加:1		
-history/states/344-Adana.txt	applied		値の置き換え:3 行の追加:1		
-history/states/347-Izmit.txt	applied		値の置き換え:4		
+history/states/336-Singapore.txt	unchanged		値の置き換え:3 行の追加:1		
+history/states/344-Adana.txt	unchanged		値の置き換え:3 行の追加:1		
+history/states/347-Izmit.txt	unchanged		値の置き換え:4		
 history/states/35-Gelderland.txt	unchanged		値の置き換え:4 行の追加:2		
-history/states/353-Erzurum.txt	applied		値の置き換え:4 行の追加:1		
+history/states/353-Erzurum.txt	applied		値の置き換え:3 行の追加:1		
 history/states/360-Pennsylvania.txt	unchanged		値の置き換え:4 行の追加:2	1	
-history/states/362-Virginia.txt	applied		値の置き換え:5 行の追加:3	2	
+history/states/362-Virginia.txt	applied		値の置き換え:4 行の追加:3	2	
 history/states/367-Alabama.txt	unchanged		値の置き換え:3 行の追加:1		
 history/states/368-Tennesse.txt	unchanged		値の置き換え:4 行の追加:1		
 history/states/369-Kentucky.txt	unchanged		値の置き換え:3 行の追加:1		
-history/states/371-Louisiana.txt	applied		値の置き換え:4 行の追加:2		
-history/states/373-Missouri.txt	applied		値の置き換え:5 行の追加:1		
-history/states/374-Oklahoma.txt	applied		値の置き換え:5 行の追加:1		
-history/states/375-Texas.txt	applied		値の置き換え:6 行の追加:2	1	
-history/states/376-New Mexico.txt	applied		値の置き換え:3		
-history/states/378-California.txt	applied		値の置き換え:5		
+history/states/371-Louisiana.txt	unchanged		値の置き換え:4 行の追加:2		
+history/states/373-Missouri.txt	applied		値の置き換え:4 行の追加:1		
+history/states/374-Oklahoma.txt	unchanged		値の置き換え:5 行の追加:1		
+history/states/375-Texas.txt	applied		値の置き換え:5 行の追加:2	1	
+history/states/376-New Mexico.txt	unchanged		値の置き換え:3		
+history/states/378-California.txt	unchanged		値の置き換え:5		
 history/states/379-Nevada.txt	unchanged		値の置き換え:4		
 history/states/380-Utah.txt	unchanged		値の置き換え:2		
-history/states/382-Colorado.txt	applied		値の置き換え:5 行の追加:1		
-history/states/383-Kansas.txt	applied		値の置き換え:5		
+history/states/382-Colorado.txt	applied		値の置き換え:4 行の追加:1		
+history/states/383-Kansas.txt	unchanged		値の置き換え:5		
 history/states/386-Washington.txt	unchanged		値の置き換え:5		
 history/states/388-Montana.txt	unchanged		値の置き換え:4 行の追加:2		
-history/states/389-North Dakota.txt	applied		値の置き換え:7		
+history/states/389-North Dakota.txt	applied		値の置き換え:6		
 history/states/395-Illinois.txt	unchanged		値の置き換え:4		
 history/states/396-Indiana.txt	unchanged		値の置き換え:3 行の追加:1		
-history/states/408-Vladivostok.txt	applied		値の置き換え:2		
-history/states/410-Sistan.txt	applied		値の置き換え:6 行の削除:1 行の追加:3		
-history/states/411-Hormozgan.txt	applied		値の置き換え:1 行の追加:1		
-history/states/412-Fars.txt	applied		値の置き換え:6 行の追加:4		
-history/states/414-Kerman.txt	applied		値の置き換え:5 行の追加:2		
-history/states/415-South Khorasan.txt	applied		値の置き換え:7		
-history/states/419-Azerbaijan.txt	applied		値の置き換え:3 行の削除:1		
-history/states/42-Rhineland.txt	applied		ブロックの削除:1 値の置き換え:3 行の削除:2	1	
-history/states/421-Kurdistan.txt	applied		値の置き換え:2		
-history/states/43-Hungary.txt	applied		値の置き換え:6 行の追加:1	1	
-history/states/430-Bangladesh.txt	applied		値の置き換え:1	1	
-history/states/431-Calcutta.txt	applied		値の置き換え:2 行の追加:1	1	
-history/states/432-Assam.txt	applied		値の置き換え:2		
-history/states/434-Arunachal Pradesh.txt	applied		値の置き換え:2 行の追加:2		
-history/states/435-Bihar.txt	applied		値の置き換え:2 行の追加:2		
-history/states/439-Delhi.txt	applied		ブロックの追加:1 値の置き換え:3 行の追加:1		
-history/states/441-Kashmir.txt	applied		値の置き換え:1		
-history/states/442-Peshawar.txt	applied		値の置き換え:2		
-history/states/446-Cairo.txt	applied		値の置き換え:4 行の追加:2		
-history/states/454-Israel.txt	applied		ブロックの追加:1 値の置き換え:6 行の追加:1		
-history/states/455-Jordan.txt	applied		値の置き換え:6 行の追加:1		
-history/states/456-Luxor.txt	applied		値の置き換え:2		
-history/states/459-Western Algeria.txt	applied		値の置き換え:4 行の追加:2	1	
-history/states/46-Romania.txt	applied		値の置き換え:6 行の追加:1		
+history/states/408-Vladivostok.txt	unchanged		値の置き換え:2		
+history/states/410-Sistan.txt	applied		値の置き換え:5 行の追加:3		
+history/states/411-Hormozgan.txt	unchanged		値の置き換え:1 行の追加:1		
+history/states/412-Fars.txt	unchanged		値の置き換え:6 行の追加:4		
+history/states/414-Kerman.txt	unchanged		値の置き換え:5 行の追加:2		
+history/states/415-South Khorasan.txt	unchanged		値の置き換え:7		
+history/states/419-Azerbaijan.txt	applied		値の置き換え:1 行の追加:1		
+history/states/42-Rhineland.txt	unchanged		ブロックの削除:1 値の置き換え:3 行の削除:2	1	
+history/states/421-Kurdistan.txt	applied		値の置き換え:1 行の追加:1		
+history/states/43-Hungary.txt	unchanged		値の置き換え:6 行の追加:1	1	
+history/states/430-Bangladesh.txt	unchanged		値の置き換え:1	1	
+history/states/431-Calcutta.txt	unchanged		値の置き換え:2 行の追加:1	1	
+history/states/432-Assam.txt	unchanged		値の置き換え:2		
+history/states/434-Arunachal Pradesh.txt	unchanged		値の置き換え:2 行の追加:2		
+history/states/435-Bihar.txt	unchanged		値の置き換え:2 行の追加:2		
+history/states/439-Delhi.txt	unchanged		ブロックの追加:1 値の置き換え:3 行の追加:1		
+history/states/441-Kashmir.txt	unchanged		値の置き換え:1		
+history/states/442-Peshawar.txt	applied		値の置き換え:1		
+history/states/446-Cairo.txt	unchanged		値の置き換え:4 行の追加:2		
+history/states/454-Israel.txt	unchanged		ブロックの追加:1 値の置き換え:6 行の追加:1		
+history/states/455-Jordan.txt	unchanged		値の置き換え:6 行の追加:1		
+history/states/456-Luxor.txt	unchanged		値の置き換え:2		
+history/states/459-Western Algeria.txt	applied		値の置き換え:3 行の追加:3	1	
+history/states/46-Romania.txt	unchanged		値の置き換え:6 行の追加:1		
 history/states/461-Northern Morocco.txt	unchanged		値の置き換え:5 行の追加:4	2	
 history/states/462-Southern Morocco.txt	unchanged		値の置き換え:4 行の追加:2		
 history/states/468-Nunavut.txt	unchanged		値の置き換え:6		
 history/states/469-Saskatchewan.txt	unchanged		値の置き換え:4		
-history/states/470-Alberta.txt	applied		値の置き換え:3		
-history/states/473-British Columbia.txt	applied		値の置き換え:7		
-history/states/474-Yucatan.txt	applied		値の置き換え:4 行の追加:2		
-history/states/479-Tamaulipas.txt	applied		値の置き換え:4		
-history/states/48-Bulgaria.txt	applied		値の置き換え:3	1	
-history/states/480-Coahuila.txt	applied		値の置き換え:4	1	
-history/states/481-Sinaloa.txt	applied		値の置き換え:4 行の追加:3	1	
-history/states/489-Monagas.txt	applied		値の置き換え:6 行の追加:4		
-history/states/495-Amazonas.txt	applied		ブロックの追加:1 値の置き換え:2 行の追加:2		
-history/states/496-Para.txt	applied		値の置き換え:4 行の追加:1		
+history/states/470-Alberta.txt	unchanged		値の置き換え:3		
+history/states/473-British Columbia.txt	applied		値の置き換え:6		
+history/states/474-Yucatan.txt	unchanged		値の置き換え:4 行の追加:2		
+history/states/479-Tamaulipas.txt	unchanged		値の置き換え:4		
+history/states/48-Bulgaria.txt	unchanged		値の置き換え:3	1	
+history/states/480-Coahuila.txt	unchanged		値の置き換え:4	1	
+history/states/481-Sinaloa.txt	applied		値の置き換え:3 行の追加:3	1	
+history/states/489-Monagas.txt	applied		値の置き換え:5 行の追加:4		
+history/states/495-Amazonas.txt	unchanged		ブロックの追加:1 値の置き換え:2 行の追加:2		
+history/states/496-Para.txt	unchanged		値の置き換え:4 行の追加:1		
 history/states/497-Maranhao.txt	held	moved:1			
-history/states/498-Rio Grande.txt	applied		値の置き換え:3 行の追加:2		
-history/states/50-Baden.txt	applied		値の置き換え:8		
+history/states/498-Rio Grande.txt	unchanged		値の置き換え:3 行の追加:2		
+history/states/50-Baden.txt	unchanged		値の置き換え:8		
 history/states/502-Rio Grande Sul.txt	unchanged		値の置き換え:2 行の追加:1		
-history/states/503-Santa Catarina.txt	applied		値の置き換え:1		
+history/states/503-Santa Catarina.txt	unchanged		値の置き換え:1		
 history/states/504-Iguacu.txt	unchanged		値の置き換え:2 行の追加:1		
 history/states/505-Goias.txt	unchanged		値の置き換え:2 行の追加:2		
-history/states/508-Argentine Northwest.txt	applied		値の置き換え:4		
-history/states/509-Gran Chaco.txt	applied		値の置き換え:6 行の追加:1		
-history/states/51-Moselland.txt	applied		ブロックの削除:1 値の置き換え:3 行の削除:2	1	
-history/states/510-Mesopotamia.txt	applied		値の置き換え:3		
-history/states/512-Patagonia.txt	applied		値の置き換え:3 行の追加:1		
-history/states/514-North Africa.txt	unchanged		値の置き換え:2		
-history/states/515-Central Africa.txt	unchanged		値の置き換え:2		
-history/states/517-Victoria.txt	applied		値の置き換え:6 行の追加:2	2	
-history/states/520-Northern Territory.txt	applied		値の置き換え:3 行の追加:2	1	
-history/states/522-Western Australia.txt	applied		値の置き換え:4		
-history/states/523-New Guinea.txt	applied		値の置き換え:2		
+history/states/508-Argentine Northwest.txt	unchanged		値の置き換え:4		
+history/states/509-Gran Chaco.txt	applied		値の置き換え:5 行の追加:1		
+history/states/51-Moselland.txt	unchanged		ブロックの削除:1 値の置き換え:3 行の削除:2	1	
+history/states/510-Mesopotamia.txt	unchanged		値の置き換え:3		
+history/states/512-Patagonia.txt	unchanged		値の置き換え:3 行の追加:1		
+history/states/514-North Africa.txt	applied		値の置き換え:1 行の追加:1		
+history/states/515-Central Africa.txt	applied		値の置き換え:1 行の追加:1		
+history/states/517-Victoria.txt	unchanged		値の置き換え:6 行の追加:2	2	
+history/states/520-Northern Territory.txt	unchanged		値の置き換え:3 行の追加:2	1	
+history/states/522-Western Australia.txt	unchanged		値の置き換え:4		
+history/states/523-New Guinea.txt	unchanged		値の置き換え:2		
 history/states/527-North Korea.txt	unchanged		値の置き換え:1		
-history/states/528-Nagasaki.txt	applied		値の置き換え:7		
+history/states/528-Nagasaki.txt	applied		値の置き換え:6		
 history/states/529-Hiroshima.txt	unchanged		値の置き換え:1		
-history/states/531-Osaka.txt	applied		値の置き換え:7		
+history/states/531-Osaka.txt	applied		値の置き換え:6		
 history/states/532-Nagoya.txt	unchanged		値の置き換え:5		
-history/states/534-Niigata.txt	applied		値の置き換え:4		
-history/states/538-Cameroun.txt	applied		値の置き換え:4	2	
-history/states/540-Angola.txt	applied		ブロックの追加:1 値の置き換え:3 行の追加:3		
-history/states/544-East Africa.txt	applied		ブロックの削除:1 値の置き換え:3 行の削除:1	1	
-history/states/549-Sudan.txt	applied		値の置き換え:3		
-history/states/55-Nassau.txt	applied		値の置き換え:6		
+history/states/534-Niigata.txt	unchanged		値の置き換え:4		
+history/states/538-Cameroun.txt	applied		値の置き換え:3	2	
+history/states/540-Angola.txt	unchanged		ブロックの追加:1 値の置き換え:3 行の追加:3		
+history/states/544-East Africa.txt	unchanged		ブロックの削除:1 値の置き換え:3 行の削除:1	1	
+history/states/549-Sudan.txt	unchanged		値の置き換え:3		
+history/states/55-Nassau.txt	applied		値の置き換え:5		
 history/states/552-Western Egypt.txt	unchanged		値の置き換え:1		
-history/states/553-Lebanon.txt	applied		値の置き換え:5 行の追加:2		
-history/states/554-Syria.txt	applied		値の置き換え:5 行の追加:2		
-history/states/558-Nigeria.txt	applied		値の置き換え:6 行の追加:1	1	
-history/states/58-Schleswig - Holstein.txt	applied		値の置き換え:4		
+history/states/553-Lebanon.txt	unchanged		値の置き換え:5 行の追加:2		
+history/states/554-Syria.txt	applied		値の置き換え:4 行の追加:2		
+history/states/558-Nigeria.txt	unchanged		値の置き換え:6 行の追加:1	1	
+history/states/58-Schleswig - Holstein.txt	unchanged		値の置き換え:4		
 history/states/59-Ost - Hannover.txt	unchanged		値の置き換え:6		
-history/states/592-Guangzhou.txt	applied		値の置き換え:2 勝利点の変更:1 行の追加:1		
-history/states/593-Guangdong.txt	applied		値の置き換え:2 行の追加:1		
-history/states/594-Nanning.txt	applied		値の置き換え:2 勝利点の変更:1 行の追加:1		
+history/states/592-Guangzhou.txt	applied		値の置き換え:1 勝利点の変更:1 行の追加:1		
+history/states/593-Guangdong.txt	applied		値の置き換え:1 行の追加:1		
+history/states/594-Nanning.txt	applied		値の置き換え:1 勝利点の変更:1 行の追加:1		
 history/states/595-Fujian.txt	unchanged		値の置き換え:1		
 history/states/596-Zhejiang.txt	unchanged		値の置き換え:1		
 history/states/598-Jiansu.txt	unchanged		ブロックの追加:1 値の置き換え:1		
-history/states/599-Guanxi.txt	applied		値の置き換え:1 勝利点の変更:1 行の追加:1		
-history/states/60-Sud-Hannover.txt	applied		値の置き換え:6 行の追加:2		
-history/states/600-Jiangxi.txt	applied		値の置き換え:4 行の追加:1		
-history/states/604-China 4.txt	applied		ブロックの追加:1 値の置き換え:6		
+history/states/599-Guanxi.txt	unchanged		値の置き換え:1 勝利点の変更:1 行の追加:1		
+history/states/60-Sud-Hannover.txt	unchanged		値の置き換え:6 行の追加:2		
+history/states/600-Jiangxi.txt	applied		値の置き換え:3 行の追加:1		
+history/states/604-China 4.txt	applied		ブロックの追加:1 値の置き換え:5		
 history/states/610-China 9.txt	unchanged		値の置き換え:2 行の追加:2		
-history/states/611-China 10.txt	applied		値の置き換え:4 行の追加:2		
-history/states/612-China 11.txt	applied		値の置き換え:4 行の追加:2	1	
-history/states/613-China 12.txt	applied		値の置き換え:3 行の追加:1		
+history/states/611-China 10.txt	unchanged		値の置き換え:4 行の追加:2		
+history/states/612-China 11.txt	unchanged		値の置き換え:4 行の追加:2	1	
+history/states/613-China 12.txt	unchanged		値の置き換え:3 行の追加:1		
 history/states/615-Shanxi.txt	unchanged		値の置き換え:5		
 history/states/616-China 14.txt	held	ownership:1			
-history/states/620-China 17.txt	applied		値の置き換え:4 行の追加:1		
-history/states/621-China 18.txt	applied		値の置き換え:5 行の追加:3		
-history/states/622-China 19.txt	applied		値の置き換え:6		
-history/states/634-Solomon Islands.txt	applied		値の置き換え:1		
+history/states/620-China 17.txt	applied		値の置き換え:3 行の追加:1		
+history/states/621-China 18.txt	applied		値の置き換え:4 行の追加:3		
+history/states/622-China 19.txt	unchanged		値の置き換え:6		
+history/states/634-Solomon Islands.txt	unchanged		値の置き換え:1		
 history/states/64-Brandenburg.txt	unchanged		ブロックの追加:1 値の置き換え:4		
 history/states/65-Sachsen.txt	unchanged		値の置き換え:5 行の追加:1		
-history/states/66-Niederschlesien.txt	applied		値の置き換え:6 行の追加:2		
-history/states/67-Oberschlesien.txt	applied		値の置き換え:3 行の追加:2	1	
-history/states/671-Annam.txt	applied		値の置き換え:7 行の追加:1		
-history/states/675-Al Hajara.txt	applied		値の置き換え:2 行の追加:4		
-history/states/676-Mosul.txt	applied		値の置き換え:4 行の削除:1 行の追加:2		
-history/states/677-Aleppo.txt	applied		値の置き換え:5 行の追加:3		
-history/states/679-Hejaz.txt	applied		値の置き換え:2 行の追加:3		
-history/states/680-Deir-az-Zur.txt	applied		値の置き換え:5 行の削除:1 行の追加:2		
+history/states/66-Niederschlesien.txt	applied		値の置き換え:5 行の追加:2		
+history/states/67-Oberschlesien.txt	applied		値の置き換え:2 行の追加:2	1	
+history/states/671-Annam.txt	unchanged		値の置き換え:7 行の追加:1		
+history/states/675-Al Hajara.txt	unchanged		値の置き換え:2 行の追加:4		
+history/states/676-Mosul.txt	applied		値の置き換え:3 行の追加:3		
+history/states/677-Aleppo.txt	applied		値の置き換え:4 行の追加:3		
+history/states/679-Hejaz.txt	unchanged		値の置き換え:2 行の追加:3		
+history/states/680-Deir-az-Zur.txt	applied		値の置き換え:4 行の追加:2		
 history/states/681-Soviet Lakes.txt	unchanged		値の置き換え:5		
-history/states/682-Northern Ontario.txt	applied		値の置き換え:5		
-history/states/695-Curacao.txt	applied		値の置き換え:2		
+history/states/682-Northern Ontario.txt	unchanged		値の置き換え:5		
+history/states/695-Curacao.txt	unchanged		値の置き換え:2		
 history/states/714-Heilungkiang.txt	unchanged		値の置き換え:3 行の追加:2		
 history/states/715-Liaoning.txt	unchanged		値の置き換え:5		
-history/states/718-Stanleyville.txt	applied		値の置き換え:4 行の追加:2	3	
+history/states/718-Stanleyville.txt	applied		値の置き換え:3 行の追加:2	3	
 history/states/719-Natal.txt	unchanged		値の置き換え:4 行の追加:2		
-history/states/741-Cambodia.txt	applied		値の置き換え:1 行の削除:1		
-history/states/742-Stalinabad.txt	applied		値の置き換え:4 行の削除:1 行の追加:2		
-history/states/746-Ordos.txt	applied		値の置き換え:2		
+history/states/741-Cambodia.txt	unchanged		値の置き換え:1 行の削除:1		
+history/states/742-Stalinabad.txt	applied		値の置き換え:3 行の追加:3		
+history/states/746-Ordos.txt	unchanged		値の置き換え:2		
 history/states/753-Gannan.txt	held	ownership:3			
-history/states/754-Golog.txt	applied		値の置き換え:5		
+history/states/754-Golog.txt	unchanged		値の置き換え:5		
 history/states/755-Haixi.txt	unchanged		値の置き換え:5		
 history/states/756-Jiuquan.txt	held	ownership:1			
 history/states/761-Hulunbuir.txt	unchanged		値の置き換え:3 行の追加:2		
 history/states/767-North Darfur.txt	unchanged		値の置き換え:1		
-history/states/768-Rwanda.txt	applied		値の置き換え:4		
+history/states/768-Rwanda.txt	applied		値の置き換え:3		
 history/states/769-Burundi.txt	unchanged		値の置き換え:3		
-history/states/77-Dobrogea.txt	applied		値の置き換え:5 行の追加:1		
-history/states/771-Zambia.txt	applied		値の置き換え:5		
-history/states/772-Middle Congo.txt	applied		値の置き換え:4 行の追加:1		
-history/states/775-B.E.T..txt	applied		値の置き換え:3		
-history/states/781-Niger.txt	applied		値の置き換え:4 行の削除:1		
+history/states/77-Dobrogea.txt	applied		値の置き換え:4 行の追加:1		
+history/states/771-Zambia.txt	unchanged		値の置き換え:5		
+history/states/772-Middle Congo.txt	unchanged		値の置き換え:4 行の追加:1		
+history/states/775-B.E.T..txt	applied		値の置き換え:2		
+history/states/781-Niger.txt	applied		値の置き換え:3		
 history/states/782-Tombouctou.txt	unchanged		値の置き換え:2		
 history/states/786-Mauritanian Desert.txt	unchanged		値の置き換え:2		
-history/states/797-Istanbul.txt	applied		ブロックの削除:3 値の置き換え:6 行の削除:3 行の追加:2	2	
-history/states/799-Hatay.txt	applied		ブロックの削除:1 値の置き換え:3 行の削除:3		
-history/states/8-Luxemburg.txt	applied		値の置き換え:6		
+history/states/797-Istanbul.txt	unchanged		ブロックの削除:3 値の置き換え:6 行の削除:3 行の追加:2	2	
+history/states/799-Hatay.txt	unchanged		ブロックの削除:1 値の置き換え:3 行の削除:3		
+history/states/8-Luxemburg.txt	unchanged		値の置き換え:6		
 history/states/802-Kosovo.txt	unchanged		値の置き換え:3 行の削除:2		
-history/states/85-Danzig.txt	applied		値の置き換え:5		
-history/states/86-Poznan.txt	applied		値の置き換え:7		
+history/states/85-Danzig.txt	unchanged		値の置き換え:5		
+history/states/86-Poznan.txt	unchanged		値の置き換え:7		
 history/states/888-Lusambo.txt	unchanged		値の置き換え:1		
 history/states/889-Elisabethville.txt	unchanged		値の置き換え:1		
 history/states/890-Costermansville.txt	unchanged		値の置き換え:1		
 history/states/900-Benue.txt	unchanged		値の置き換え:1		
 history/states/901-Borno.txt	unchanged		値の置き換え:1		
 history/states/902-Sokoto.txt	unchanged		値の置き換え:1		
-history/states/92-Lublin.txt	applied		値の置き換え:5		
+history/states/92-Lublin.txt	applied		値の置き換え:4		
