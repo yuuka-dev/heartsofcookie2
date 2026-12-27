@@ -1,0 +1,151 @@
+rel	how	mode	bom	eol	added	deleted	note
+common/abilities/SWE_abilities.txt	auto	eol	0	CRLF	10	15	
+common/ai_focuses/FRA.txt	auto	eol	0	CRLF	0	1	
+common/ai_focuses/ITA.txt	auto	eol	0	CRLF	0	1	
+common/ai_focuses/JAP.txt	auto	eol	0	CRLF	0	1	
+common/ai_focuses/SOV.txt	auto	eol	0	CRLF	0	1	
+common/ai_focuses/USA.txt	auto	eol	0	CRLF	0	1	
+common/ai_focuses/generic.txt	auto	eol	0	CRLF	0	1	
+common/autonomous_states/integrated_puppet.txt	auto	eol	0	CRLF	37	1	
+common/autonomous_states/lar_collaboration_government.txt	auto	eol	0	CRLF	1	0	
+common/autonomous_states/puppet.txt	auto	eol	0	CRLF	25	0	
+common/characters/BUL.txt	auto	eol	0	CRLF	2	2	
+common/characters/CUB.txt	auto	eol	0	CRLF	1	1	
+common/characters/EST.txt	auto	eol	0	CRLF	13	0	
+common/characters/IRE.txt	auto	eol	0	CRLF	29	0	
+common/characters/NEP.txt	auto	eol	0	CRLF	22	21	
+common/characters/NZL.txt	auto	eol	0	CRLF	186	0	
+common/characters/OMA.txt	auto	eol	0	CRLF	2	1	
+common/characters/SAF.txt	auto	eol	0	CRLF	26	4	
+common/characters/SAU.txt	auto	eol	0	CRLF	2	1	
+common/characters/YEM.txt	auto	eol	0	CRLF	2	1	
+common/decisions/categories/HOL_decision_categories.txt	auto	eol	0	LF	4	1	
+common/decisions/categories/SS_decision_categories.txt	auto	eol	0	CRLF	4	4	
+common/decisions/categories/TUR_decision_categories.txt	auto	eol	0	CRLF	2	0	
+common/ideas/britain.txt	auto	eol	0	CRLF	195	5	
+common/ideas/british_raj.txt	auto	eol	0	CRLF	96	0	
+common/ideas/bulgaria.txt	auto	eol	0	CRLF	3	2	
+common/ideas/china_shared.txt	auto	eol	0	CRLF	1077	42	
+common/ideas/china_warlord.txt	auto	eol	0	CRLF	782	3	
+common/ideas/france.txt	auto	eol	0	CRLF	217	3	
+common/ideas/greece.txt	auto	eol	0	CRLF	59	4	
+common/ideas/iceland.txt	auto	eol	0	CRLF	43	6	
+common/ideas/latvia.txt	auto	eol	0	CRLF	8	6	
+common/ideas/mexico.txt	auto	eol	0	CRLF	7	0	
+common/ideas/new_zealand.txt	auto	eol	0	CRLF	197	5	
+common/ideas/poland.txt	auto	eol	0	CRLF	3	1	
+common/ideas/south_africa.txt	auto	eol	0	CRLF	6	6	
+common/ideas/spain_nationalist.txt	auto	eol	0	CRLF	21	21	
+common/ideas/yugoslavia.txt	auto	eol	0	CRLF	6	1	
+common/intelligence_agency_upgrades/intelligence_agency_upgrades.txt	auto	eol	0	CRLF	5	1	
+common/military_industrial_organization/organizations/AST_organization.txt	auto	eol	0	CRLF	1258	9	
+common/military_industrial_organization/organizations/ENG_organization.txt	auto	ws	0	CRLF	571	6	
+common/military_industrial_organization/organizations/FRA_organization.txt	auto	eol	0	CRLF	130	13	
+common/military_industrial_organization/organizations/GRE_organization.txt	auto	eol	0	CRLF	1	1	
+common/military_industrial_organization/organizations/NOR_organization.txt	auto	eol	0	CRLF	77	2	
+common/military_industrial_organization/organizations/SWE_organization.txt	auto	eol	0	CRLF	104	4	
+common/military_industrial_organization/policies/_general_policies.txt	auto	eol	0	CRLF	35	10	
+common/national_focus/canada.txt	auto	eol	0	CRLF	439	37	
+common/national_focus/free_france.txt	auto	eol	1	CRLF	21	8	
+common/national_focus/horn_of_africa.txt	auto	eol	0	CRLF	49	19	
+common/national_focus/yugoslavia.txt	auto	eol	0	CRLF	349	58	
+common/peace_conference/cost_modifiers/00_generic_peace.txt	auto	eol	0	LF	2	2	
+common/scripted_effects/BLT_scripted_effects.txt	auto	eol	0	CRLF	66	3	
+common/scripted_effects/ETH_scripted_effects.txt	auto	eol	0	CRLF	105	11	
+common/scripted_effects/FRA_scripted_effects.txt	auto	eol	0	CRLF	160	2	
+common/scripted_effects/SOV_scripted_effects.txt	auto	eol	0	CRLF	198	8	
+common/scripted_triggers/00_scripted_triggers_FR_loc.txt	auto	eol	0	CRLF	5	2	
+common/scripted_triggers/BUL_scripted_triggers.txt	auto	eol	0	CRLF	5	1	
+common/state_category/small_island.txt	auto	ws	0	CRLF	4	0	
+common/state_category/tiny_island.txt	auto	eol	0	CRLF	5	0	
+common/technologies/air_techs.txt	auto	eol	0	CRLF	270	33	
+common/technologies/industry.txt	auto	eol	0	CRLF	114	52	
+common/technologies/infantry.txt	auto	ws	0	CRLF	1099	225	
+common/technology_sharing/00_tech_sharing_groups.txt	auto	eol	0	CRLF	169	9	
+common/unit_leader/00_attack_skills.txt	auto	eol	0	CRLF	42	0	
+common/unit_leader/00_coordination_skills.txt	hand	eol	0	CRLF	40	0	バニラのレベル 9・10 のブロックがレベル 18・100 に入ったため，手で 9・10 に移した
+common/unit_leader/00_defense_skills.txt	auto	eol	0	CRLF	40	0	
+common/unit_leader/00_maneuvering_skills.txt	auto	eol	0	LF	40	0	
+common/units/equipment/anti_air.txt	auto	eol	0	CRLF	2	2	
+common/units/equipment/anti_tank.txt	auto	eol	0	CRLF	1	1	
+common/units/equipment/artillery.txt	auto	eol	0	CRLF	135	18	
+common/units/equipment/guided_missiles.txt	auto	eol	0	CRLF	20	18	
+common/units/equipment/plane_airframes.txt	auto	eol	0	CRLF	145	1	
+common/units/equipment/ship_hull_carrier.txt	auto	eol	0	CRLF	592	21	
+common/units/equipment/ship_hull_cruiser.txt	auto	eol	0	CRLF	121	29	
+common/units/equipment/ship_hull_heavy.txt	auto	eol	0	CRLF	226	30	
+common/units/equipment/ship_hull_light.txt	auto	eol	0	CRLF	59	14	
+common/units/equipment/ship_hull_submarine.txt	auto	eol	0	CRLF	770	31	
+common/units/equipment/tank_chassis.txt	auto	eol	0	LF	305	14	
+common/units/names_divisions/AUS_names_divisions.txt	auto	eol	1	CRLF	118	0	
+common/units/names_divisions/SWE_names_divisions.txt	auto	eol	1	CRLF	2	2	
+events/Japan.txt	auto	eol	1	CRLF	702	23	
+history/countries/COL - Colombia.txt	auto	eol	1	CRLF	9	7	
+history/countries/CUB - Cuba.txt	auto	eol	1	CRLF	9	6	
+history/countries/ECU - Ecuador.txt	auto	eol	1	CRLF	9	6	
+history/countries/ETH - Ethiopia.txt	auto	eol	1	CRLF	6	5	
+history/countries/HON - Honduras.txt	auto	eol	1	CRLF	9	10	
+history/countries/HUN - Hungary.txt	auto	eol	1	CRLF	638	146	
+history/countries/ICE - Iceland.txt	auto	eol	1	CRLF	38	15	
+history/countries/JAN - Jan Mayen.txt	auto	eol	1	CRLF	9	7	
+history/countries/LIB - Liberia.txt	auto	eol	1	CRLF	9	10	
+history/countries/MOR - Morocco.txt	auto	eol	1	CRLF	9	7	
+history/countries/PRU - Peru.txt	auto	eol	1	CRLF	9	6	
+history/countries/SAU - Saudi Arabia.txt	auto	eol	1	CRLF	9	7	
+history/countries/SUD - Sudan.txt	auto	eol	1	CRLF	9	7	
+history/countries/TAN - Tannu Tuva.txt	auto	eol	1	CRLF	6	5	
+history/countries/UGA - Uganda.txt	auto	eol	1	CRLF	9	7	
+history/countries/VEN - Venezula.txt	auto	eol	1	CRLF	11	7	
+history/countries/YEM - Yeman.txt	auto	eol	1	CRLF	7	6	
+history/countries/YUG - Yugoslavia.txt	auto	eol	1	CRLF	48	35	
+history/states/104-Bosnia.txt	auto	eol	0	CRLF	1	0	
+history/states/109-Eastern Croatia.txt	auto	eol	0	CRLF	4	0	
+history/states/14-Brittany.txt	auto	eol	0	CRLF	7	0	
+history/states/158-Piedmont.txt	auto	eol	0	CRLF	4	0	
+history/states/166-Western Aragon.txt	auto	eol	0	CRLF	1	0	
+history/states/174-Leon.txt	auto	eol	0	CRLF	1	0	
+history/states/178-Canary islands.txt	auto	eol	0	CRLF	4	0	
+history/states/198-Vinnytsia.txt	auto	eol	0	CRLF	3	0	
+history/states/202-Western Kiev.txt	auto	eol	0	CRLF	3	0	
+history/states/206-Minsk.txt	auto	eol	0	CRLF	3	0	
+history/states/207-Viciebsk.txt	auto	eol	0	CRLF	3	0	
+history/states/25-Limousin.txt	auto	eol	0	CRLF	3	0	
+history/states/266-Persia.txt	auto	ws	0	CRLF	19	3	
+history/states/317-Nicaragua.txt	auto	eol	0	CRLF	3	0	
+history/states/343-Afyon.txt	auto	eol	0	CRLF	1	0	
+history/states/354-Trabzon.txt	auto	eol	0	CRLF	3	0	
+history/states/358-New York.txt	auto	eol	0	CRLF	6	2	
+history/states/361-Maryland.txt	auto	eol	0	CRLF	2	2	
+history/states/393-Michigan.txt	auto	eol	0	CRLF	4	3	
+history/states/416-Razavi Khorasan.txt	auto	eol	0	CRLF	3	3	
+history/states/417-Golestan.txt	auto	eol	0	CRLF	5	0	
+history/states/424-Andra Pradesh.txt	auto	eol	0	CRLF	4	0	
+history/states/447-Alexandria.txt	auto	eol	0	CRLF	1	0	
+history/states/488-Bolivar.txt	auto	ws	0	CRLF	1	1	
+history/states/499-Bahia.txt	auto	eol	0	CRLF	4	0	
+history/states/5-Germany.txt	auto	eol	0	CRLF	13	10	
+history/states/500-Rio de Janerio.txt	auto	eol	0	CRLF	6	0	
+history/states/501-Saol Paulo.txt	auto	eol	0	CRLF	4	0	
+history/states/591-Hainan.txt	auto	eol	0	CRLF	22	10	
+history/states/629-Hawaii.txt	auto	eol	0	CRLF	8	0	
+history/states/68-Wartheland.txt	auto	ws	0	CRLF	16	12	
+history/states/716-Liaotung.txt	auto	eol	0	CRLF	17	3	
+history/states/731-Central Macedonia.txt	auto	eol	0	CRLF	5	0	
+history/states/791-Valladolid.txt	auto	eol	0	CRLF	1	0	
+history/states/884-Upper Nile.txt	auto	eol	0	CRLF	5	0	
+history/units/AST_1936.txt	auto	eol	1	CRLF	20	1	
+history/units/BRA_1936.txt	auto-accepted	eol	1	CRLF	15	4	MOD がテンプレート名を変えていたため検査に引っかかった．目で見て正しいと確認
+history/units/ENG_1936_Naval.txt	auto	eol	1	CRLF	3	1	
+history/units/ITA_1936_naval_mtg.txt	auto	eol	1	CRLF	1	1	
+history/units/MAN_1936.txt	auto	eol	1	CRLF	55	6	
+history/units/MEN_1936.txt	auto	eol	1	CRLF	62	11	
+history/units/SIA_1936.txt	auto	eol	1	CRLF	5	5	
+history/units/SOV_1936.txt	auto	eol	1	CRLF	1	0	
+history/units/SOV_1936_naval_mtg.txt	auto	eol	1	CRLF	1	1	
+history/units/SOV_1936_nsb.txt	auto	eol	1	CRLF	2	0	
+history/units/SWE_1936.txt	auto	eol	1	CRLF	3	2	
+history/units/USA_1936.txt	auto	ws	1	CRLF	2	2	
+interface/countrytechtreeview.gui	auto	eol	0	CRLF	1085	388	
+interface/equipmentupgradedesignerwindow.gui	auto	eol	0	CRLF	68	1	
+interface/landcombat.gui	auto	eol	0	CRLF	64	12	
+interface/topbar.gui	auto	eol	0	CRLF	360	241	

@@ -1,0 +1,6 @@
+# 構造の検査に引っかかったが，中身を目で確かめて正しいと判断した取り込み結果．
+# tools/merge_overrides.py の --accept-file に渡す．1 行 1 パス．
+#
+# BRA_1936: MOD がテンプレート名を "Divisão de Infanteria" に変えていて，バニラは同じテンプレートに
+# 支援砲兵を足した．結果は「MOD の名前 + バニラの支援砲兵」で正しい (名前が違うので別物に見えただけ)．
+history/units/BRA_1936.txt
