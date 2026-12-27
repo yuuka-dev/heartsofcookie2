@@ -43,10 +43,10 @@ history/states/276-Canada.txt	unchanged		値の置き換え:6
 history/states/278-Argentina.txt	unchanged		値の置き換え:6		
 history/states/280-Brazil.txt	unchanged		ブロックの追加:1 値の置き換え:3 行の追加:2		
 history/states/282-Japan.txt	unchanged		値の置き換え:6 行の追加:1		
-history/states/283-China.txt	held	ownership:3			
+history/states/283-China.txt	applied		ブロックの削除:1 値の置き換え:4 行の削除:3 行の追加:3		入れなかった譲渡: history/1936.1.1/if/XIC/transfer_state =PREV, history/1938.10.25/controller =CHI, history/1938.10.25/owner =CHI
 history/states/285-Austraila.txt	unchanged		値の置き換え:5		
 history/states/286-Indochina.txt	unchanged		値の置き換え:4 行の追加:4		
-history/states/291-Iraq.txt	applied		値の置き換え:6 行の追加:3		移った先 1011-Al Basrah.txt: history/buildings/2089/naval_base =5
+history/states/291-Iraq.txt	unchanged		値の置き換え:6 行の追加:3		移った先 1011-Al Basrah.txt: history/buildings/2089/naval_base =5
 history/states/295-Congo.txt	unchanged		ブロックの追加:1 値の置き換え:5		
 history/states/333-British Borneo.txt	unchanged		値の置き換え:2 行の追加:2		
 history/states/336-Singapore.txt	unchanged		値の置き換え:3 行の追加:1		
@@ -112,7 +112,7 @@ history/states/481-Sinaloa.txt	unchanged		値の置き換え:3 行の追加:3	1
 history/states/489-Monagas.txt	unchanged		値の置き換え:5 行の追加:4		
 history/states/495-Amazonas.txt	unchanged		ブロックの追加:1 値の置き換え:2 行の追加:2		
 history/states/496-Para.txt	unchanged		値の置き換え:4 行の追加:1		
-history/states/497-Maranhao.txt	applied		値の置き換え:2 行の追加:2		移った先 938 - Para.txt: history/buildings/12853/naval_base =10
+history/states/497-Maranhao.txt	unchanged		値の置き換え:2 行の追加:2		移った先 938 - Para.txt: history/buildings/12853/naval_base =10
 history/states/498-Rio Grande.txt	unchanged		値の置き換え:3 行の追加:2		
 history/states/50-Baden.txt	unchanged		値の置き換え:8		
 history/states/502-Rio Grande Sul.txt	unchanged		値の置き換え:2 行の追加:1		
@@ -162,7 +162,7 @@ history/states/611-China 10.txt	unchanged		値の置き換え:4 行の追加:2
 history/states/612-China 11.txt	unchanged		値の置き換え:4 行の追加:2	1	
 history/states/613-China 12.txt	unchanged		値の置き換え:3 行の追加:1		
 history/states/615-Shanxi.txt	unchanged		値の置き換え:5		
-history/states/616-China 14.txt	held	ownership:1			
+history/states/616-China 14.txt	applied		ブロックの削除:1 値の置き換え:2 行の削除:1		入れなかった譲渡: history/1936.1.1/if/NXM/transfer_state =PREV
 history/states/620-China 17.txt	unchanged		値の置き換え:3 行の追加:1		
 history/states/621-China 18.txt	unchanged		値の置き換え:4 行の追加:3		
 history/states/622-China 19.txt	unchanged		値の置き換え:6		
@@ -187,10 +187,10 @@ history/states/719-Natal.txt	unchanged		値の置き換え:4 行の追加:2
 history/states/741-Cambodia.txt	unchanged		値の置き換え:1 行の削除:1		
 history/states/742-Stalinabad.txt	unchanged		値の置き換え:3 行の追加:3		
 history/states/746-Ordos.txt	unchanged		値の置き換え:2		
-history/states/753-Gannan.txt	held	ownership:3			
+history/states/753-Gannan.txt	applied		値の置き換え:3 行の削除:3 行の追加:2		入れなかった譲渡: history/1936.1.1/if/transfer_state_to =SIC, history/1938.10.25/controller =CHI, history/1938.10.25/owner =CHI
 history/states/754-Golog.txt	unchanged		値の置き換え:5		
 history/states/755-Haixi.txt	unchanged		値の置き換え:5		
-history/states/756-Jiuquan.txt	held	ownership:1			
+history/states/756-Jiuquan.txt	applied		ブロックの削除:1 値の置き換え:4 行の削除:1 行の追加:2		入れなかった譲渡: history/1936.1.1/if/GSM/transfer_state =PREV
 history/states/761-Hulunbuir.txt	unchanged		値の置き換え:3 行の追加:2		
 history/states/767-North Darfur.txt	unchanged		値の置き換え:1		
 history/states/768-Rwanda.txt	unchanged		値の置き換え:3		
@@ -215,5 +215,5 @@ history/states/900-Benue.txt	unchanged		値の置き換え:1
 history/states/901-Borno.txt	unchanged		値の置き換え:1		
 history/states/902-Sokoto.txt	unchanged		値の置き換え:1		
 history/states/92-Lublin.txt	unchanged		値の置き換え:4		
-history/states/1011-Al Basrah.txt	applied		値の置き換え:1		持ってきた: 291-Iraq.txt の history/buildings/2089/naval_base =5
-history/states/938 - Para.txt	applied		値の置き換え:1		持ってきた: 497-Maranhao.txt の history/buildings/12853/naval_base =10
+history/states/1011-Al Basrah.txt	unchanged		値の置き換え:1		持ってきた: 291-Iraq.txt の history/buildings/2089/naval_base =5
+history/states/938 - Para.txt	unchanged		値の置き換え:1		持ってきた: 497-Maranhao.txt の history/buildings/12853/naval_base =10

@@ -16,11 +16,6 @@
 ## history/states/275-South Africa.txt (1 件)
   引き継がれない MOD のコメント: # was: 8
 
-## history/states/283-China.txt (3 件)
-  ownership: history/1936.1.1/if/XIC/transfer_state: 基準 (なし) / MOD (なし) / 現行 =PREV (MOD の所有国は PRC)
-  ownership: history/1938.10.25/controller: 基準 (なし) / MOD (なし) / 現行 =CHI (MOD の所有国は PRC)
-  ownership: history/1938.10.25/owner: 基準 (なし) / MOD (なし) / 現行 =CHI (MOD の所有国は PRC)
-
 ## history/states/360-Pennsylvania.txt (1 件)
   引き継がれない MOD のコメント: # was: 8
 
@@ -82,9 +77,6 @@
 ## history/states/612-China 11.txt (1 件)
   引き継がれない MOD のコメント: # Chahar
 
-## history/states/616-China 14.txt (1 件)
-  ownership: history/1936.1.1/if/NXM/transfer_state: 基準 (なし) / MOD (なし) / 現行 =PREV (MOD の所有国は PRC)
-
 ## history/states/67-Oberschlesien.txt (1 件)
   引き継がれない MOD のコメント: # was: 60
 
@@ -92,14 +84,6 @@
   引き継がれない MOD のコメント: # was: 2
   引き継がれない MOD のコメント: # was: 4
   引き継がれない MOD のコメント: # was: 6.000
-
-## history/states/753-Gannan.txt (3 件)
-  ownership: history/1936.1.1/if/transfer_state_to: 基準 (なし) / MOD (なし) / 現行 =SIC (MOD の所有国は PRC)
-  ownership: history/1938.10.25/controller: 基準 (なし) / MOD (なし) / 現行 =CHI (MOD の所有国は PRC)
-  ownership: history/1938.10.25/owner: 基準 (なし) / MOD (なし) / 現行 =CHI (MOD の所有国は PRC)
-
-## history/states/756-Jiuquan.txt (1 件)
-  ownership: history/1936.1.1/if/GSM/transfer_state: 基準 (なし) / MOD (なし) / 現行 =PREV (MOD の所有国は PRC)
 
 ## history/states/797-Istanbul.txt (2 件)
   引き継がれない MOD のコメント: # was: 20
