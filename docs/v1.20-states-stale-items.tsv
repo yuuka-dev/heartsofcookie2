@@ -1,0 +1,510 @@
+rel	bucket	item	kind	base	mod
+history/states/10-Poland.txt	2a	history/victory_points[3544]	下げた	25	20
+history/states/10-Poland.txt	2a	history/victory_points[402]	消した	1	(なし)
+history/states/103-Croatia.txt	2a	local_supplies	下げた	=4	=0
+history/states/103-Croatia.txt	2a	history/victory_points[3924]	下げた	3	1
+history/states/103-Croatia.txt	2a	history/victory_points[6889]	消した	3	(なし)
+history/states/104-Bosnia.txt	2b	local_supplies	下げた	=7	=0
+history/states/104-Bosnia.txt	2b	history/victory_points[6983]	消した	3	(なし)
+history/states/105-Montenegro.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/105-Montenegro.txt	2a	local_supplies	下げた	=3	=0
+history/states/105-Montenegro.txt	2a	history/victory_points[9809]	消した	3	(なし)
+history/states/105-Montenegro.txt	2a	history/victory_points[9821]	消した	1	(なし)
+history/states/105-Montenegro.txt	2a	history/buildings/9821/naval_base	消した	=1	(なし)
+history/states/106-Macedonia.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/106-Macedonia.txt	2c	history/add_claim_by	消した	=BUL	(なし)
+history/states/106-Macedonia.txt	2c	history/victory_points[3882]	下げた	5	1
+history/states/107-Kosavo.txt	2c	local_supplies	下げた	=4	=0
+history/states/108-Eastern Serbia.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/108-Eastern Serbia.txt	2a	local_supplies	下げた	=5	=0
+history/states/108-Eastern Serbia.txt	2a	history/victory_points[9602]	消した	3	(なし)
+history/states/112-Lisbon.txt	2a	local_supplies	下げた	=12	=0
+history/states/113-Ireland.txt	2c	history/victory_points[11293]	下げた	10	5
+history/states/113-Ireland.txt	2c	history/victory_points[285]	消した	1	(なし)
+history/states/113-Ireland.txt	2c	history/victory_points[303]	消した	1	(なし)
+history/states/114-Sardinia.txt	2c	history/add_core_of	消した	=ITA,=SPM	=ITA
+history/states/114-Sardinia.txt	2c	history/victory_points[9772]	消した	2	(なし)
+history/states/115-Sicily.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/115-Sicily.txt	2a	history/add_core_of	消した	=ITA,=TTS	=ITA
+history/states/115-Sicily.txt	2a	history/victory_points[13256]	消した	1	(なし)
+history/states/115-Sicily.txt	2a	history/victory_points[4014]	消した	5	(なし)
+history/states/117-Napoli.txt	2a	local_supplies	下げた	=13	=0
+history/states/117-Napoli.txt	2a	history/add_core_of	消した	=ITA,=TTS	=ITA
+history/states/117-Napoli.txt	2a	history/buildings/dockyard	消した	=1	(なし)
+history/states/117-Napoli.txt	2a	resources/aluminium	下げた	=10	=5
+history/states/121-Scottish Lowlands.txt	2a	history/add_core_of	消した	=ENG,=SCO	=ENG
+history/states/122-Wales.txt	2c	history/add_core_of	消した	=ENG,=WLS	=ENG
+history/states/122-Wales.txt	2c	history/victory_points[311]	消した	1	(なし)
+history/states/122-Wales.txt	2c	history/victory_points[407]	消した	3	(なし)
+history/states/123-Cornwall.txt	2c	history/victory_points[6526]	消した	1	(なし)
+history/states/125-East Anglia.txt	2c	history/victory_points[271]	消した	5	(なし)
+history/states/127-South-east England.txt	2c	local_supplies	下げた	=16	=0
+history/states/127-South-east England.txt	2c	history/buildings/fuel_silo	消した	=1	(なし)
+history/states/129-East Midlands.txt	2c	history/victory_points[11279]	消した	3	(なし)
+history/states/129-East Midlands.txt	2c	history/victory_points[6237]	消した	10	(なし)
+history/states/130-Yorkshire.txt	2c	history/victory_points[9315]	消した	15	(なし)
+history/states/131-Northern England.txt	2c	local_supplies	下げた	=14	=0
+history/states/133-Strathclyde.txt	2c	history/add_core_of	消した	=ENG,=SCO	=ENG
+history/states/133-Strathclyde.txt	2c	history/victory_points[11218]	消した	1	(なし)
+history/states/134-Connaught.txt	2a	local_supplies	下げた	=13	=0
+history/states/134-Connaught.txt	2a	history/victory_points[11371]	消した	1	(なし)
+history/states/134-Connaught.txt	2a	history/victory_points[9303]	消した	3	(なし)
+history/states/135-Munster.txt	2c	history/victory_points[6313]	消した	1	(なし)
+history/states/135-Munster.txt	2c	history/victory_points[7394]	下げた	5	1
+history/states/137-Crimea.txt	2c	local_supplies	下げた	=10	=0
+history/states/137-Crimea.txt	2c	history/add_core_of	消した	=CRI,=SOV	=SOV
+history/states/14-Brittany.txt	2b	history/add_core_of	消した	=BRI,=FRA	=FRA
+history/states/154-Southern plain.txt	2c	local_supplies	下げた	=12	=0
+history/states/155-Western Hungary.txt	2c	resources/aluminium	消した	=60	(なし)
+history/states/156-Calabria.txt	2a	history/add_core_of	消した	=ITA,=TTS	=ITA
+history/states/156-Calabria.txt	2a	history/buildings/fuel_silo	消した	=1	(なし)
+history/states/157-Abruzzo.txt	2a	history/add_core_of	消した	=ITA,=PAP	=ITA
+history/states/158-Piedmont.txt	2b	history/add_core_of	消した	=ITA,=SPM	=ITA
+history/states/159-Lombardy.txt	2a	history/add_core_of	消した	=ITA,=LBV	=ITA
+history/states/159-Lombardy.txt	2a	history/victory_points[773]	消した	3	(なし)
+history/states/16-Ile de France.txt	2c	history/buildings/anti_air_building	下げた	=3	=2
+history/states/16-Ile de France.txt	2c	history/buildings/arms_factory	下げた	=4	=3
+history/states/160-Veneto.txt	2a	local_supplies	下げた	=5	=0
+history/states/160-Veneto.txt	2a	history/add_core_of	消した	=ITA,=LBV	=ITA
+history/states/160-Veneto.txt	2a	history/victory_points[3604]	消した	3	(なし)
+history/states/160-Veneto.txt	2a	history/victory_points[603]	消した	1	(なし)
+history/states/161-Emilia Romagna.txt	2a	manpower	下げた	=3202401	=602401
+history/states/161-Emilia Romagna.txt	2a	history/add_core_of	消した	=ITA,=PAP	=ITA
+history/states/161-Emilia Romagna.txt	2a	history/victory_points[6606]	下げた	5	3
+history/states/161-Emilia Romagna.txt	2a	history/victory_points[6793]	消した	3	(なし)
+history/states/161-Emilia Romagna.txt	2a	history/victory_points[9752]	消した	1	(なし)
+history/states/162-Tuscany.txt	2a	history/add_core_of	消した	=ITA,=TOS	=ITA
+history/states/162-Tuscany.txt	2a	history/victory_points[6946]	消した	1	(なし)
+history/states/163-Dalmatia.txt	2c	history/add_core_of	消した	=CRO,=LBV,=YUG	(なし)
+history/states/163-Dalmatia.txt	2c	history/set_compliance	消した	=70	(なし)
+history/states/163-Dalmatia.txt	2c	history/set_state_name	消した	=STATE_163_ITA	(なし)
+history/states/163-Dalmatia.txt	2c	history/start_resistance	消した	=CRO	(なし)
+history/states/163-Dalmatia.txt	2c	history/victory_points[3943]	消した	5	(なし)
+history/states/163-Dalmatia.txt	2c	history/set_province_name/id	消した	=3943	(なし)
+history/states/163-Dalmatia.txt	2c	history/set_province_name/name	消した	=VICTORY_POINTS_3943_ITA	(なし)
+history/states/164-Dodecanese.txt	2c	history/set_state_name	消した	=STATE_164_ITA	(なし)
+history/states/164-Dodecanese.txt	2c	history/set_province_name/id	消した	=10007	(なし)
+history/states/164-Dodecanese.txt	2c	history/set_province_name/name	消した	=VICTORY_POINTS_10007_ITA	(なし)
+history/states/165-Catalonia.txt	2c	history/add_core_of	消した	=CAT,=SPR	=SPR
+history/states/165-Catalonia.txt	2c	history/victory_points[6927]	消した	1	(なし)
+history/states/165-Catalonia.txt	2c	history/victory_points[6966]	消した	1	(なし)
+history/states/165-Catalonia.txt	2c	history/victory_points[9764]	下げた	30	15
+history/states/167-Valencia.txt	2a	history/victory_points[4098]	消した	3	(なし)
+history/states/167-Valencia.txt	2a	history/victory_points[6906]	下げた	10	5
+history/states/167-Valencia.txt	2a	history/buildings/4098/naval_base	消した	=2	(なし)
+history/states/179-Beja.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/179-Beja.txt	2a	history/add_extra_state_shared_building_slots	消した	=1	(なし)
+history/states/179-Beja.txt	2a	history/victory_points[3790]	消した	1	(なし)
+history/states/179-Beja.txt	2a	history/victory_points[6880]	消した	1	(なし)
+history/states/179-Beja.txt	2a	history/victory_points[6933]	消した	1	(なし)
+history/states/179-Beja.txt	2a	history/victory_points[970]	消した	1	(なし)
+history/states/181-Guarda.txt	2c	resources/tungsten	下げた	=95	=65
+history/states/185-Epirus.txt	2a	local_supplies	下げた	=9	=0
+history/states/192-Odessa.txt	2a	local_supplies	下げた	=6	=0
+history/states/193-Kiev.txt	2a	history/victory_points[3568]	消した	3	(なし)
+history/states/194-Pinsk Marches.txt	2a	history/victory_points[6232]	消した	1	(なし)
+history/states/195-Leningrad Area.txt	2a	local_supplies	下げた	=11	=0
+history/states/196-Kherson.txt	2c	history/add_core_of	消した	=CRI,=SOV,=UKR	=SOV,=UKR
+history/states/196-Kherson.txt	2c	history/victory_points[721]	消した	1	(なし)
+history/states/197-Mykolaiv.txt	2a	local_supplies	下げた	=5	=0
+history/states/197-Mykolaiv.txt	2a	history/victory_points[11683]	消した	3	(なし)
+history/states/198-Vinnytsia.txt	2b	history/victory_points[476]	消した	3	(なし)
+history/states/199-Khmelnytskyi.txt	2a	local_supplies	下げた	=4	=0
+history/states/199-Khmelnytskyi.txt	2a	history/victory_points[3457]	消した	3	(なし)
+history/states/2-Italy.txt	2c	history/add_core_of	消した	=ITA,=PAP	=ITA
+history/states/2-Italy.txt	2c	history/1939.1.1/buildings/arms_factory	消した	=2	(なし)
+history/states/2-Italy.txt	2c	history/1939.1.1/buildings/industrial_complex	消した	=5	(なし)
+history/states/201-Zhytomyr.txt	2c	local_supplies	下げた	=7	=0
+history/states/201-Zhytomyr.txt	2c	history/victory_points[6593]	消した	3	(なし)
+history/states/202-Western Kiev.txt	2b	history/buildings/fuel_silo	消した	=1	(なし)
+history/states/203-Cherkasy.txt	2a	history/victory_points[488]	消した	5	(なし)
+history/states/203-Cherkasy.txt	2a	history/buildings/industrial_complex	消した	=1	(なし)
+history/states/204-Brest.txt	2a	history/victory_points[3350]	消した	3	(なし)
+history/states/205-Hrodna.txt	2a	local_supplies	下げた	=10	=0
+history/states/205-Hrodna.txt	2a	history/victory_points[382]	消した	1	(なし)
+history/states/206-Minsk.txt	2b	local_supplies	下げた	=5	=0
+history/states/206-Minsk.txt	2b	history/victory_points[9289]	消した	5	(なし)
+history/states/207-Viciebsk.txt	2b	local_supplies	下げた	=5	=0
+history/states/208-Pskov.txt	2a	history/victory_points[9098]	消した	1	(なし)
+history/states/210-Bryansk.txt	2a	history/victory_points[11234]	消した	1	(なし)
+history/states/211-Burgas.txt	2a	local_supplies	下げた	=4	=0
+history/states/211-Burgas.txt	2a	history/victory_points[6967]	消した	3	(なし)
+history/states/211-Burgas.txt	2a	history/victory_points[9769]	消した	1	(なし)
+history/states/211-Burgas.txt	2a	history/victory_points[9888]	消した	1	(なし)
+history/states/211-Burgas.txt	2a	history/victory_points[9902]	消した	3	(なし)
+history/states/212-Plovdiv.txt	2c	local_supplies	下げた	=5	=0
+history/states/212-Plovdiv.txt	2c	history/victory_points[6814]	消した	3	(なし)
+history/states/212-Plovdiv.txt	2c	history/victory_points[6923]	下げた	10	5
+history/states/212-Plovdiv.txt	2c	history/victory_points[9862]	消した	1	(なし)
+history/states/212-Plovdiv.txt	2c	resources/chromium	消した	=1	(なし)
+history/states/217-Stalingrad Area.txt	2c	local_supplies	下げた	=7	=0
+history/states/219-Moscow Area.txt	2c	local_supplies	下げた	=6	=0
+history/states/229-baku.txt	2a	local_supplies	下げた	=7	=0
+history/states/229-baku.txt	2a	history/victory_points[11674]	消した	1	(なし)
+history/states/229-baku.txt	2a	history/victory_points[7661]	下げた	10	1
+history/states/229-baku.txt	2a	history/buildings/fuel_silo	消した	=1	(なし)
+history/states/25-Limousin.txt	2b	history/add_core_of	消した	=FRA,=OCC	=FRA
+history/states/26-Bourgogne.txt	2c	history/add_core_of	消した	=FRA,=OCC	=FRA
+history/states/261-USA.txt	2c	local_supplies	下げた	=11	=0
+history/states/267-Afghanistan.txt	2c	history/victory_points[12248]	消した	1	(なし)
+history/states/271-ethiopia.txt	2a	history/add_core_of	消した	=ETH,=ORO	=ETH
+history/states/271-ethiopia.txt	2a	history/victory_points[8036]	消した	1	(なし)
+history/states/271-ethiopia.txt	2a	history/add_dynamic_modifier/modifier	消した	=ETH_state_development_dynamic_modifier	(なし)
+history/states/271-ethiopia.txt	2a	history/set_variable/ETH_state_development_local_building_slots_factor	消した	=-0.1	(なし)
+history/states/271-ethiopia.txt	2a	history/set_variable/ETH_state_development_production_speed	消した	=-0.1	(なし)
+history/states/272-French Africa.txt	2a	local_supplies	下げた	=1	=0
+history/states/274-British Africa.txt	2c	resources/chromium	消した	=4	(なし)
+history/states/274-British Africa.txt	2c	resources/steel	消した	=8	(なし)
+history/states/274-British Africa.txt	2c	resources/tungsten	消した	=8	(なし)
+history/states/277-Mexico.txt	2a	history/victory_points[1965]	下げた	25	10
+history/states/277-Mexico.txt	2a	history/victory_points[2008]	消した	10	(なし)
+history/states/282-Japan.txt	2c	history/victory_points[9998]	消した	40	(なし)
+history/states/283-China.txt	2c	history/victory_points[2022]	消した	3	(なし)
+history/states/285-Austraila.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/289-Siam.txt	2e	buildings_max_level_factor	消した	=1	(なし)
+history/states/290-Spanish Africa.txt	2a	history/victory_points[12087]	消した	1	(なし)
+history/states/290-Spanish Africa.txt	2a	history/victory_points[12100]	消した	2	(なし)
+history/states/290-Spanish Africa.txt	2a	resources/steel	下げた	=40	=23
+history/states/291-Iraq.txt	2c	local_supplies	下げた	=6	=0
+history/states/291-Iraq.txt	2c	history/add_claim_by	消した	=KUR	(なし)
+history/states/291-Iraq.txt	2c	history/victory_points[2089]	下げた	5	1
+history/states/291-Iraq.txt	2c	history/victory_points[2097]	下げた	10	5
+history/states/291-Iraq.txt	2c	history/victory_points[7994]	消した	1	(なし)
+history/states/291-Iraq.txt	2c	history/victory_points[8001]	消した	3	(なし)
+history/states/292-Saudi Arabia.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/295-Congo.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/295-Congo.txt	2c	local_supplies	下げた	=2	=0
+history/states/3-Swiss Plateau.txt	2a	history/victory_points[663]	消した	10	(なし)
+history/states/312-Honduras.txt	2a	resources/chromium	消した	=1	(なし)
+history/states/313-Guatemala.txt	2a	resources/chromium	消した	=4	(なし)
+history/states/318-Haiti.txt	2a	resources/chromium	消した	=2	(なし)
+history/states/322-Tibet.txt	2a	local_supplies	下げた	=2	=0
+history/states/322-Tibet.txt	2a	resources/tungsten	消した	=2	(なし)
+history/states/330-Mongolia.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/330-Mongolia.txt	2a	history/victory_points[4801]	下げた	10	5
+history/states/339-Izmir.txt	2a	local_supplies	下げた	=8	=0
+history/states/339-Izmir.txt	2a	manpower	下げた	=1401889	=1111755
+history/states/339-Izmir.txt	2a	history/victory_points[4112]	下げた	15	5
+history/states/339-Izmir.txt	2a	history/victory_points[928]	消した	5	(なし)
+history/states/340-Bursa.txt	2a	manpower	下げた	=1077853	=1026527
+history/states/340-Bursa.txt	2a	history/victory_points[947]	下げた	10	1
+history/states/340-Bursa.txt	2a	history/victory_points[9799]	消した	5	(なし)
+history/states/340-Bursa.txt	2a	history/1936.11.9/set_demilitarized_zone	消した	=no	(なし)
+history/states/340-Bursa.txt	2a	history/buildings/dockyard	消した	=1	(なし)
+history/states/340-Bursa.txt	2a	history/if/set_demilitarized_zone	消した	=yes	(なし)
+history/states/340-Bursa.txt	2a	history/if/limit/has_dlc	消した	="Battle for the Bosporus"	(なし)
+history/states/341-Edirne.txt	2a	history/1936.1.1.1/if/set_demilitarized_zone	消した	=yes	(なし)
+history/states/341-Edirne.txt	2a	history/1936.1.1.1/if/limit/has_dlc	消した	="Battle for the Bosporus"	(なし)
+history/states/341-Edirne.txt	2a	history/1936.11.9.1/set_demilitarized_zone	消した	=no	(なし)
+history/states/342-Antalya.txt	2a	local_supplies	下げた	=7	=0
+history/states/342-Antalya.txt	2a	history/victory_points[1005]	下げた	5	1
+history/states/344-Adana.txt	2c	history/add_claim_by	消した	=KUR	(なし)
+history/states/344-Adana.txt	2c	history/victory_points[11746]	下げた	5	1
+history/states/344-Adana.txt	2c	history/victory_points[6813]	消した	3	(なし)
+history/states/344-Adana.txt	2c	history/victory_points[7620]	消した	10	(なし)
+history/states/344-Adana.txt	2c	history/victory_points[9893]	下げた	15	3
+history/states/346-Konya.txt	2a	manpower	下げた	=849453	=430305
+history/states/346-Konya.txt	2a	history/victory_points[6807]	消した	3	(なし)
+history/states/346-Konya.txt	2a	history/victory_points[784]	消した	1	(なし)
+history/states/346-Konya.txt	2a	history/victory_points[9861]	消した	5	(なし)
+history/states/347-Izmit.txt	2c	history/victory_points[11811]	消した	1	(なし)
+history/states/347-Izmit.txt	2c	history/victory_points[904]	消した	1	(なし)
+history/states/347-Izmit.txt	2c	history/buildings/industrial_complex	消した	=1	(なし)
+history/states/347-Izmit.txt	2c	resources/steel	消した	=9	(なし)
+history/states/348-Kayseri.txt	2a	local_supplies	下げた	=6	=0
+history/states/349-Silvas.txt	2a	history/victory_points[9777]	消した	3	(なし)
+history/states/352-Hakkari.txt	2a	history/victory_points[10497]	消した	1	(なし)
+history/states/352-Hakkari.txt	2a	history/victory_points[7530]	消した	1	(なし)
+history/states/353-Erzurum.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/353-Erzurum.txt	2c	local_supplies	下げた	=9	=0
+history/states/353-Erzurum.txt	2c	history/victory_points[11853]	消した	3	(なし)
+history/states/353-Erzurum.txt	2c	history/victory_points[876]	消した	1	(なし)
+history/states/353-Erzurum.txt	2c	history/victory_points[9860]	消した	1	(なし)
+history/states/353-Erzurum.txt	2c	history/victory_points[9868]	消した	1	(なし)
+history/states/353-Erzurum.txt	2c	history/if/add_core_of	消した	=KUR,=KUR,=TUR	(なし)
+history/states/353-Erzurum.txt	2c	history/if/limit/has_dlc	消した	="Battle for the Bosporus"	(なし)
+history/states/353-Erzurum.txt	2c	history/if/limit/not/has_dlc	消した	="Battle for the Bosporus"	(なし)
+history/states/354-Trabzon.txt	2b	state_category	下げた	=town	=rural
+history/states/354-Trabzon.txt	2b	history/victory_points[10472]	消した	5	(なし)
+history/states/354-Trabzon.txt	2b	history/victory_points[3979]	消した	3	(なし)
+history/states/354-Trabzon.txt	2b	history/victory_points[9932]	下げた	15	3
+history/states/355-Samsun.txt	2a	history/victory_points[11881]	消した	10	(なし)
+history/states/355-Samsun.txt	2a	history/buildings/11881/naval_base	消した	=3	(なし)
+history/states/356-Sinop.txt	2a	history/victory_points[6938]	消した	10	(なし)
+history/states/356-Sinop.txt	2a	history/victory_points[6995]	消した	3	(なし)
+history/states/358-New York.txt	2b	history/buildings/arms_factory	下げた	=2	=1
+history/states/359-New Jersey.txt	2a	local_supplies	下げた	=15	=0
+history/states/36-Friesland.txt	2a	local_supplies	下げた	=14	=0
+history/states/362-Virginia.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/362-Virginia.txt	2c	local_supplies	下げた	=11	=0
+history/states/366-Florida.txt	2a	local_supplies	下げた	=10	=0
+history/states/372-Arkansas.txt	2a	local_supplies	下げた	=9	=0
+history/states/373-Missouri.txt	2c	local_supplies	下げた	=7	=0
+history/states/375-Texas.txt	2c	local_supplies	下げた	=9	=0
+history/states/377-Arizona.txt	2a	local_supplies	下げた	=8	=0
+history/states/382-Colorado.txt	2c	local_supplies	下げた	=8	=0
+history/states/387-Idaho.txt	2a	local_supplies	下げた	=7	=0
+history/states/389-North Dakota.txt	2c	local_supplies	下げた	=9	=0
+history/states/392-Iowa.txt	2a	local_supplies	下げた	=6	=0
+history/states/397-Syktyvkar.txt	2a	history/add_core_of	消した	=KOM,=SOV	=SOV
+history/states/397-Syktyvkar.txt	2a	history/victory_points[108]	消した	1	(なし)
+history/states/401-Engels.txt	2a	local_supplies	下げた	=7	=0
+history/states/401-Engels.txt	2a	history/victory_points[6502]	消した	1	(なし)
+history/states/402-Akhtubinsk.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/402-Akhtubinsk.txt	2a	history/add_core_of	消した	=KAZ,=SOV	=SOV
+history/states/402-Akhtubinsk.txt	2a	history/victory_points[7341]	消した	1	(なし)
+history/states/403-Kharabali.txt	2a	local_supplies	下げた	=3	=0
+history/states/403-Kharabali.txt	2a	history/victory_points[4824]	消した	1	(なし)
+history/states/404-Saykhin.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/404-Saykhin.txt	2a	history/add_core_of	消した	=KAZ,=SOV	=SOV
+history/states/404-Saykhin.txt	2a	history/victory_points[7597]	消した	1	(なし)
+history/states/405-Atyrau.txt	2a	local_supplies	下げた	=2	=0
+history/states/405-Atyrau.txt	2a	history/victory_points[10488]	消した	1	(なし)
+history/states/406-Krasnyy Yar.txt	2a	history/add_core_of	消した	=KAZ,=SOV	=SOV
+history/states/406-Krasnyy Yar.txt	2a	history/victory_points[3618]	消した	1	(なし)
+history/states/407-Uralsk.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/407-Uralsk.txt	2a	history/add_core_of	消した	=KAZ,=SOV	=SOV
+history/states/407-Uralsk.txt	2a	history/victory_points[11537]	消した	1	(なし)
+history/states/408-Vladivostok.txt	2c	history/add_core_of	消した	=FER,=SOV,=VLA	=SOV
+history/states/409-Khabarovsk.txt	2a	history/add_core_of	消した	=FER,=SOV,=VLA	=SOV
+history/states/410-Sistan.txt	2c	local_supplies	下げた	=6	=0
+history/states/410-Sistan.txt	2c	history/victory_points[10782]	消した	1	(なし)
+history/states/411-Hormozgan.txt	2c	history/victory_points[4928]	消した	1	(なし)
+history/states/411-Hormozgan.txt	2c	history/victory_points[8031]	消した	1	(なし)
+history/states/412-Fars.txt	2c	history/victory_points[12832]	消した	1	(なし)
+history/states/412-Fars.txt	2c	history/victory_points[8117]	下げた	3	1
+history/states/414-Kerman.txt	2c	history/victory_points[7990]	消した	1	(なし)
+history/states/415-South Khorasan.txt	2c	history/victory_points[5064]	消した	1	(なし)
+history/states/416-Razavi Khorasan.txt	2b	local_supplies	下げた	=5	=0
+history/states/417-Golestan.txt	2b	history/victory_points[2065]	消した	1	(なし)
+history/states/417-Golestan.txt	2b	history/victory_points[8040]	消した	3	(なし)
+history/states/418-Semnan.txt	2a	history/victory_points[8093]	消した	1	(なし)
+history/states/419-Azerbaijan.txt	2c	local_supplies	下げた	=4	=0
+history/states/419-Azerbaijan.txt	2c	history/victory_points[1822]	消した	1	(なし)
+history/states/419-Azerbaijan.txt	2c	history/victory_points[7604]	消した	1	(なし)
+history/states/42-Rhineland.txt	2c	history/set_demilitarized_zone	消した	=yes	(なし)
+history/states/42-Rhineland.txt	2c	history/1936.3.7/set_demilitarized_zone	消した	=no	(なし)
+history/states/420-Gilan.txt	2a	local_supplies	下げた	=3	=0
+history/states/420-Gilan.txt	2a	history/victory_points[4901]	消した	3	(なし)
+history/states/420-Gilan.txt	2a	history/victory_points[7969]	消した	5	(なし)
+history/states/421-Kurdistan.txt	2c	history/victory_points[4943]	消した	5	(なし)
+history/states/421-Kurdistan.txt	2c	history/victory_points[5098]	消した	3	(なし)
+history/states/427-Hydrabad.txt	2e	local_supplies	下げた	=7	=0
+history/states/430-Bangladesh.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/430-Bangladesh.txt	2c	history/add_core_of	消した	=BAN,=PAK,=RAJ	=PAK,=RAJ
+history/states/431-Calcutta.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/432-Assam.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/433-Manipur.txt	2e	local_supplies	下げた	=9	=0
+history/states/433-Manipur.txt	2e	history/victory_points[2054]	消した	1	(なし)
+history/states/434-Arunachal Pradesh.txt	2c	local_supplies	下げた	=3	=0
+history/states/435-Bihar.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/440-Punjab.txt	2e	history/victory_points[10887]	消した	5	(なし)
+history/states/441-Kashmir.txt	2c	history/add_claim_by	消した	=PAK	(なし)
+history/states/442-Peshawar.txt	2c	local_supplies	下げた	=5	=0
+history/states/442-Peshawar.txt	2c	history/victory_points[12763]	消した	3	(なし)
+history/states/443-Hyderabad.txt	2e	local_supplies	下げた	=7	=0
+history/states/444-Karachi.txt	2e	history/victory_points[8066]	消した	1	(なし)
+history/states/445-Hindu Kush.txt	2e	history/victory_points[5105]	消した	1	(なし)
+history/states/446-Cairo.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/447-Alexandria.txt	2b	resources/steel	消した	=3	(なし)
+history/states/447-Alexandria.txt	2b	resources/tungsten	消した	=3	(なし)
+history/states/448-Tripoli.txt	2a	history/buildings/air_base	下げた	=6	=1
+history/states/45-Yugoslavia.txt	2a	history/victory_points[619]	消した	3	(なし)
+history/states/451-Derna.txt	2a	local_supplies	下げた	=4	=0
+history/states/452-Marsa Matruh.txt	2a	local_supplies	下げた	=9	=0
+history/states/452-Marsa Matruh.txt	2a	history/victory_points[10061]	消した	2	(なし)
+history/states/453-Sinai.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/453-Sinai.txt	2a	local_supplies	下げた	=7	=0
+history/states/454-Israel.txt	2c	history/victory_points[1065]	消した	1	(なし)
+history/states/455-Jordan.txt	2c	history/victory_points[11976]	消した	1	(なし)
+history/states/456-Luxor.txt	2c	history/victory_points[11974]	消した	1	(なし)
+history/states/456-Luxor.txt	2c	history/victory_points[12071]	消した	3	(なし)
+history/states/458-Tunisia.txt	2a	resources/steel	下げた	=31	=6
+history/states/459-Western Algeria.txt	2c	resources/steel	下げた	=65	=26
+history/states/467-Manitoba.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/467-Manitoba.txt	2a	local_supplies	下げた	=9	=0
+history/states/470-Alberta.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/471-Northwestern Canada.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/471-Northwestern Canada.txt	2a	local_supplies	下げた	=3	=0
+history/states/473-British Columbia.txt	2c	local_supplies	下げた	=4	=0
+history/states/474-Yucatan.txt	2c	history/victory_points[4904]	消した	1	(なし)
+history/states/475-Chiapas.txt	2a	history/victory_points[1900]	消した	3	(なし)
+history/states/476-Oaxaca.txt	2a	local_supplies	下げた	=8	=0
+history/states/476-Oaxaca.txt	2a	history/victory_points[10889]	消した	1	(なし)
+history/states/476-Oaxaca.txt	2a	history/victory_points[2021]	消した	3	(なし)
+history/states/476-Oaxaca.txt	2a	resources/oil	消した	=8	(なし)
+history/states/477-Veracruz.txt	2a	history/victory_points[12810]	下げた	5	1
+history/states/477-Veracruz.txt	2a	history/victory_points[8089]	消した	10	(なし)
+history/states/477-Veracruz.txt	2a	history/buildings/dockyard	消した	=1	(なし)
+history/states/477-Veracruz.txt	2a	resources/oil	消した	=9	(なし)
+history/states/478-Nayarit.txt	2a	manpower	下げた	=2470875	=1170875
+history/states/478-Nayarit.txt	2a	history/victory_points[10172]	消した	5	(なし)
+history/states/478-Nayarit.txt	2a	history/victory_points[12746]	消した	1	(なし)
+history/states/478-Nayarit.txt	2a	history/victory_points[13089]	下げた	10	1
+history/states/479-Tamaulipas.txt	2c	history/victory_points[4956]	下げた	10	1
+history/states/479-Tamaulipas.txt	2c	history/victory_points[5015]	消した	5	(なし)
+history/states/479-Tamaulipas.txt	2c	resources/oil	消した	=9	(なし)
+history/states/48-Bulgaria.txt	2c	history/victory_points[9771]	消した	1	(なし)
+history/states/48-Bulgaria.txt	2c	resources/aluminium	下げた	=2	=1
+history/states/480-Coahuila.txt	2c	history/victory_points[10769]	消した	5	(なし)
+history/states/480-Coahuila.txt	2c	history/victory_points[12835]	下げた	10	1
+history/states/480-Coahuila.txt	2c	history/buildings/arms_factory	消した	=1	(なし)
+history/states/481-Sinaloa.txt	2c	local_supplies	下げた	=6	=0
+history/states/481-Sinaloa.txt	2c	history/victory_points[7921]	消した	10	(なし)
+history/states/482-Chihuahua.txt	2a	history/victory_points[10830]	消した	10	(なし)
+history/states/482-Chihuahua.txt	2a	history/victory_points[8097]	消した	10	(なし)
+history/states/483-Sonora.txt	2a	history/victory_points[10765]	消した	5	(なし)
+history/states/484-Baja California.txt	2a	history/victory_points[12461]	消した	10	(なし)
+history/states/485-Guerrero.txt	2a	history/victory_points[10730]	消した	5	(なし)
+history/states/485-Guerrero.txt	2a	history/victory_points[4887]	消した	3	(なし)
+history/states/485-Guerrero.txt	2a	history/victory_points[8032]	消した	1	(なし)
+history/states/485-Guerrero.txt	2a	resources/steel	消した	=4	(なし)
+history/states/489-Monagas.txt	2c	local_supplies	下げた	=6	=0
+history/states/49-Turkey.txt	2a	local_supplies	下げた	=7	=0
+history/states/49-Turkey.txt	2a	history/victory_points[11747]	下げた	15	10
+history/states/49-Turkey.txt	2a	history/victory_points[3951]	消した	1	(なし)
+history/states/49-Turkey.txt	2a	history/victory_points[804]	消した	5	(なし)
+history/states/496-Para.txt	2c	history/victory_points[10999]	消した	1	(なし)
+history/states/496-Para.txt	2c	history/victory_points[7476]	消した	3	(なし)
+history/states/498-Rio Grande.txt	2c	history/buildings/industrial_complex	下げた	=6	=5
+history/states/501-Saol Paulo.txt	2b	history/victory_points[10513]	下げた	20	14
+history/states/501-Saol Paulo.txt	2b	history/victory_points[5112]	消した	1	(なし)
+history/states/501-Saol Paulo.txt	2b	history/buildings/5112/naval_base	消した	=4	(なし)
+history/states/509-Gran Chaco.txt	2c	local_supplies	下げた	=6	=0
+history/states/51-Moselland.txt	2c	history/set_demilitarized_zone	消した	=yes	(なし)
+history/states/51-Moselland.txt	2c	history/1936.3.7/set_demilitarized_zone	消した	=no	(なし)
+history/states/51-Moselland.txt	2c	resources/steel	下げた	=35	=30
+history/states/520-Northern Territory.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/522-Western Australia.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/522-Western Australia.txt	2c	history/victory_points[1652]	下げた	10	3
+history/states/528-Nagasaki.txt	2c	local_supplies	下げた	=10	=0
+history/states/531-Osaka.txt	2c	local_supplies	下げた	=9	=0
+history/states/531-Osaka.txt	2c	history/victory_points[11960]	消した	20	(なし)
+history/states/534-Niigata.txt	2c	history/buildings/fuel_silo	消した	=1	(なし)
+history/states/538-Cameroun.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/538-Cameroun.txt	2c	local_supplies	下げた	=1	=0
+history/states/538-Cameroun.txt	2c	state_category	下げた	=pastoral	=wasteland
+history/states/539-Gabon.txt	2a	local_supplies	下げた	=1	=0
+history/states/540-Angola.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/541-South West Africa.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/541-South West Africa.txt	2a	state_category	下げた	=pastoral	=wasteland
+history/states/542-Bechuana Land.txt	2a	local_supplies	下げた	=2	=0
+history/states/544-East Africa.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/544-East Africa.txt	2c	history/buildings/8245/naval_base	消した	=1	(なし)
+history/states/545-Rhodessa.txt	2a	local_supplies	下げた	=3	=0
+history/states/546-Tanganyika.txt	2a	resources/rubber	消した	=2	(なし)
+history/states/547-East Africa.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/547-East Africa.txt	2a	local_supplies	下げた	=6	=0
+history/states/549-Sudan.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/55-Nassau.txt	2c	local_supplies	下げた	=15	=0
+history/states/550-Eritrea.txt	2a	resources/steel	消した	=2	(なし)
+history/states/551-Khartoum.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/554-Syria.txt	2c	local_supplies	下げた	=2	=0
+history/states/554-Syria.txt	2c	history/victory_points[4111]	下げた	5	3
+history/states/556-Mali.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/556-Mali.txt	2a	local_supplies	下げた	=2	=0
+history/states/558-Nigeria.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/559-Somaliland.txt	2a	resources/steel	消した	=1	(なし)
+history/states/584-Turkmenistan.txt	2a	local_supplies	下げた	=4	=0
+history/states/584-Turkmenistan.txt	2a	history/victory_points[12333]	消した	2	(なし)
+history/states/591-Hainan.txt	2b	local_supplies	下げた	=1	=0
+history/states/592-Guangzhou.txt	2c	local_supplies	下げた	=1	=0
+history/states/592-Guangzhou.txt	2c	history/victory_points[1047]	下げた	5	1
+history/states/593-Guangdong.txt	2c	local_supplies	下げた	=1	=0
+history/states/594-Nanning.txt	2c	local_supplies	下げた	=1	=0
+history/states/599-Guanxi.txt	2c	history/victory_points[10404]	下げた	3	0
+history/states/60-Sud-Hannover.txt	2c	history/victory_points[3561]	消した	5	(なし)
+history/states/60-Sud-Hannover.txt	2c	history/victory_points[425]	消した	3	(なし)
+history/states/600-Jiangxi.txt	2c	local_supplies	下げた	=3	=0
+history/states/604-China 4.txt	2c	local_supplies	下げた	=1	=0
+history/states/611-China 10.txt	2c	history/victory_points[11752]	下げた	4	3
+history/states/612-China 11.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/616-China 14.txt	2c	history/victory_points[8127]	消した	2	(なし)
+history/states/620-China 17.txt	2c	local_supplies	下げた	=2	=0
+history/states/621-China 18.txt	2c	local_supplies	下げた	=4	=0
+history/states/621-China 18.txt	2c	history/add_core_of	消した	=CHI,=MEN,=PRC,=SHX	=CHI,=PRC,=SHX
+history/states/629-Hawaii.txt	2b	history/add_core_of	消した	=HAW	(なし)
+history/states/629-Hawaii.txt	2b	history/victory_points[12021]	消した	3	(なし)
+history/states/629-Hawaii.txt	2b	history/victory_points[4180]	消した	15	(なし)
+history/states/634-Solomon Islands.txt	2c	history/add_core_of	消した	=SOL	(なし)
+history/states/66-Niederschlesien.txt	2c	local_supplies	下げた	=10	=0
+history/states/66-Niederschlesien.txt	2c	history/add_core_of	消した	=GER,=SIL	=GER
+history/states/660-Equatorial Africa.txt	2a	local_supplies	下げた	=2	=0
+history/states/660-Equatorial Africa.txt	2a	resources/rubber	消した	=3	(なし)
+history/states/67-Oberschlesien.txt	2c	local_supplies	下げた	=4	=0
+history/states/67-Oberschlesien.txt	2c	history/add_core_of	消した	=GER,=SIL	=GER
+history/states/675-Al Hajara.txt	2c	history/victory_points[12413]	消した	1	(なし)
+history/states/676-Mosul.txt	2c	history/victory_points[10106]	下げた	5	1
+history/states/676-Mosul.txt	2c	history/victory_points[3916]	消した	3	(なし)
+history/states/676-Mosul.txt	2c	history/victory_points[6826]	消した	1	(なし)
+history/states/677-Aleppo.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/677-Aleppo.txt	2c	local_supplies	下げた	=2	=0
+history/states/678-Rub al Khali.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/679-Hejaz.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/680-Deir-az-Zur.txt	2c	local_supplies	下げた	=4	=0
+history/states/680-Deir-az-Zur.txt	2c	history/victory_points[1549]	消した	1	(なし)
+history/states/680-Deir-az-Zur.txt	2c	history/victory_points[6883]	消した	1	(なし)
+history/states/689-Jamaica.txt	2a	history/victory_points[12304]	消した	1	(なし)
+history/states/690-Bahama Islands.txt	2a	history/victory_points[10254]	消した	1	(なし)
+history/states/691-Trinidad.txt	2a	local_supplies	下げた	=2	=0
+history/states/691-Trinidad.txt	2a	history/add_core_of	消した	=TRI	(なし)
+history/states/691-Trinidad.txt	2a	history/victory_points[3284]	消した	1	(なし)
+history/states/692-Windward Islands.txt	2a	local_supplies	下げた	=4	=0
+history/states/692-Windward Islands.txt	2a	history/add_core_of	消した	=BAS	(なし)
+history/states/692-Windward Islands.txt	2a	history/victory_points[11350]	消した	1	(なし)
+history/states/693-Southern Bahamas.txt	2a	history/add_core_of	消した	=BAH	(なし)
+history/states/694-French Caribbean.txt	2a	local_supplies	下げた	=3	=0
+history/states/694-French Caribbean.txt	2a	history/add_core_of	消した	=GDL	(なし)
+history/states/694-French Caribbean.txt	2a	history/victory_points[9377]	消した	1	(なし)
+history/states/695-Curacao.txt	2c	state_category	下げた	=rural	=small_island
+history/states/695-Curacao.txt	2c	history/add_core_of	消した	=CRC	(なし)
+history/states/695-Curacao.txt	2c	history/victory_points[153]	消した	1	(なし)
+history/states/695-Curacao.txt	2c	history/buildings/fuel_silo	消した	=1	(なし)
+history/states/695-Curacao.txt	2c	resources/oil	消した	=35	(なし)
+history/states/696-Bermuda.txt	2a	history/victory_points[13010]	消した	1	(なし)
+history/states/700-Sierra Leone.txt	2a	resources/steel	消した	=32	(なし)
+history/states/718-Stanleyville.txt	2c	local_supplies	下げた	=2	=0
+history/states/741-Cambodia.txt	2c	history/victory_points[7376]	消した	1	(なし)
+history/states/741-Cambodia.txt	2c	history/buildings/infrastructure	消した	=1	(なし)
+history/states/742-Stalinabad.txt	2c	history/victory_points[1384]	消した	1	(なし)
+history/states/746-Ordos.txt	2c	history/add_core_of	消した	=CHI,=MEN,=PRC,=SHX	=CHI,=PRC,=SHX
+history/states/753-Gannan.txt	2c	local_supplies	下げた	=1	=0
+history/states/754-Golog.txt	2c	history/victory_points[12732]	下げた	10	3
+history/states/764-West Banat.txt	2a	local_supplies	下げた	=2	=0
+history/states/764-West Banat.txt	2a	history/victory_points[3614]	消した	1	(なし)
+history/states/768-Rwanda.txt	2c	local_supplies	下げた	=1	=0
+history/states/768-Rwanda.txt	2c	resources/tungsten	消した	=3	(なし)
+history/states/77-Dobrogea.txt	2c	local_supplies	下げた	=1	=0
+history/states/774-Chad.txt	2a	local_supplies	下げた	=3	=0
+history/states/775-B.E.T..txt	2c	local_supplies	下げた	=1	=0
+history/states/776-Dahomey.txt	2a	local_supplies	下げた	=1	=0
+history/states/778-Upper Volta.txt	2a	local_supplies	下げた	=1	=0
+history/states/779-Ivory Coast.txt	2a	local_supplies	下げた	=1	=0
+history/states/780-Guinea.txt	2a	local_supplies	下げた	=1	=0
+history/states/781-Niger.txt	2c	local_supplies	下げた	=1	=0
+history/states/797-Istanbul.txt	2c	history/1936.11.9/set_demilitarized_zone	消した	=no	(なし)
+history/states/797-Istanbul.txt	2c	history/if/set_demilitarized_zone	消した	=yes	(なし)
+history/states/797-Istanbul.txt	2c	history/if/limit/has_dlc	消した	="Battle for the Bosporus"	(なし)
+history/states/799-Hatay.txt	2c	history/1938.9.30/controller	消した	=TUR	(なし)
+history/states/799-Hatay.txt	2c	history/1938.9.30/owner	消した	=TUR	(なし)
+history/states/803-Southern Serbia.txt	2a	history/add_claim_by	消した	=BUL	(なし)
+history/states/820-Khovsgol.txt	2a	history/victory_points[7676]	消した	1	(なし)
+history/states/820-Khovsgol.txt	2a	history/victory_points[7717]	消した	2	(なし)
+history/states/85-Danzig.txt	2c	history/add_core_of	消した	=DNZ,=KSH,=POL	=POL
+history/states/85-Danzig.txt	2c	history/set_demilitarized_zone	消した	=yes	(なし)
+history/states/85-Danzig.txt	2c	history/buildings/dockyard	下げた	=3	=1
+history/states/86-Poznan.txt	2c	history/victory_points[6558]	下げた	10	5
+history/states/87-Lodz.txt	2a	history/victory_points[9508]	下げた	10	1
+history/states/88-Kielce.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/88-Kielce.txt	2a	local_supplies	下げた	=12	=0
+history/states/88-Kielce.txt	2a	history/victory_points[442]	消した	3	(なし)
+history/states/88-Kielce.txt	2a	history/victory_points[9427]	下げた	20	10
+history/states/88-Kielce.txt	2a	history/victory_points[9494]	消した	1	(なし)
+history/states/89-Krakow.txt	2a	buildings_max_level_factor	消した	=1	(なし)
+history/states/89-Krakow.txt	2a	history/victory_points[11411]	消した	1	(なし)
+history/states/90-Lwow.txt	2a	history/victory_points[11430]	消した	5	(なし)
+history/states/90-Lwow.txt	2a	history/victory_points[3458]	消した	5	(なし)
+history/states/92-Lublin.txt	2c	buildings_max_level_factor	消した	=1	(なし)
+history/states/92-Lublin.txt	2c	local_supplies	下げた	=9	=0
+history/states/92-Lublin.txt	2c	history/victory_points[11399]	消した	1	(なし)
+history/states/96-Wilejka.txt	2a	history/victory_points[406]	消した	1	(なし)
