@@ -1,45 +1,69 @@
-state={
-	id=283
-	name="STATE_283"
-	resources={
-		tungsten=85
+state = {
+	id = 283
+	name = "STATE_283"
+	resources = {
+		tungsten = 85
 		oil = 77
 		steel = 115
 	}
 
-	history={
+	history = {
 		owner = PRC
 		add_core_of = XSM
 		add_core_of = CHI
 		add_core_of = PRC
+
 		buildings = {
 			infrastructure = 3
-			arms_factory = 4
 			industrial_complex = 1
-
+			arms_factory = 4
 		}
+
+		victory_points = {
+			7911 1 # Tianshui
+		}
+
+		victory_points = {
+			2022 3 #Was in 12732, but is now here
+		}
+
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				add_core_of = XIC
+				add_core_of = GSM
+				remove_core_of = XSM
+			}
+		}
+
 		1938.10.25 = {
-			if = {
+			IF = {
 				limit = {
 					NOT = {
 						has_dlc = "Waking the Tiger"
 					}
-
 				}
 				CHI = {
 					transfer_state = PREV
-
 				}
 			}
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				remove_core_of = XIC
+			}		
 		}
 	}
 
-	provinces={
-		531 556 1630 1647 1933 1985 2022 3745 4313 5025 6638 7397 7911 12797 12882 
+	provinces = {
+		531 556 1647 1933 2022 4313 7397 7911 12797 12882 
 	}
-	manpower=3705400
-	buildings_max_level_factor=1.000
-	state_category=large_town
-	
-	local_supplies=0.0
+	manpower = 2705400
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+
+	local_supplies = 0.0 
 }
