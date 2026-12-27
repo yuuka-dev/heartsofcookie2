@@ -1,0 +1,116 @@
+rel	folder	versions	kind	nearest	eq	dist_base	dist_near	conf_base	conf_near	hunks	stale_hunks	conf_after	stale_by	problems	dup	broken	result	note
+common/abilities/SWE_abilities.txt	common/abilities	0	none	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/ai_focuses/FRA.txt	common/ai_focuses	8	clean	1.10.8	diff	41	36	0	0	4	2	0	1.10.8:2	0	0	0		
+common/ai_focuses/ITA.txt	common/ai_focuses	8	clean	1.13.7	diff	41	41	0	0	5	2	0	1.10.8:2	0	0	0		
+common/ai_focuses/JAP.txt	common/ai_focuses	8	clean	1.10.8	diff	45	38	0	0	5	3	0	1.10.8:3	0	0	0		
+common/ai_focuses/SOV.txt	common/ai_focuses	8	clean	1.10.8	diff	50	45	0	0	7	5	0	1.10.8:2 1.5.4:3	0	0	0		
+common/ai_focuses/USA.txt	common/ai_focuses	8	clean	1.5.4	diff	100	85	0	1	5	3	0	1.10.8:3	0	0	0		
+common/ai_focuses/generic.txt	common/ai_focuses	8	clean	1.10.8	diff	6	1	0	0	3	2	0	1.10.8:2	0	0	0		
+common/autonomous_states/integrated_puppet.txt	common/autonomous_states	8	clean	1.10.8	diff	12	2	0	0	4	3	0	1.12.14:1 1.11.13:1 1.10.8:1	0	0	0		
+common/autonomous_states/lar_collaboration_government.txt	common/autonomous_states	4	clean	1.10.8	diff	5	2	0	0	3	2	0	1.11.13:1 1.10.8:1	0	0	0		
+common/autonomous_states/puppet.txt	common/autonomous_states	8	stale	1.10.8	raw	5	0	0	0	3	3	0	1.10.8:3	0	0	0	theirs	
+common/characters/BUL.txt	common/characters	2	clean	1.11.13	diff	178	158	0	0	57	3	0	1.11.13:3	0	0	0		
+common/characters/CUB.txt	common/characters	2	clean	1.13.7	diff	228	228	0	0	12	0	0		0	0	0		
+common/characters/EST.txt	common/characters	2	clean	1.12.14	diff	108	90	0	3	29	5	0	1.12.14:5	0	0	0		
+common/characters/IRE.txt	common/characters	2	clean	1.13.7	diff	128	128	0	0	7	0	0		0	1	0		
+common/characters/NEP.txt	common/characters	2	clean	1.13.7	diff	8	8	0	0	4	0	0		0	0	0		
+common/characters/NZL.txt	common/characters	2	clean	1.11.13	diff	64	62	0	0	12	1	0	1.11.13:1	0	0	0		
+common/characters/OMA.txt	common/characters	2	clean	1.13.7	diff	52	52	0	0	4	0	0		0	0	0		
+common/characters/SAF.txt	common/characters	2	clean	1.13.7	diff	143	143	0	0	12	0	0		0	0	0		
+common/characters/SAU.txt	common/characters	2	clean	1.13.7	diff	68	68	0	0	2	0	0		0	0	0		
+common/characters/YEM.txt	common/characters	2	clean	1.13.7	diff	133	133	0	0	4	0	0		0	0	0		
+common/decisions/categories/HOL_decision_categories.txt	common/decisions	7	clean	1.13.7	diff	40	40	0	0	8	0	0		0	0	0		
+common/decisions/categories/SS_decision_categories.txt	common/decisions	8	clean	1.13.7	diff	12	12	0	0	3	0	0		0	0	0		
+common/decisions/categories/TUR_decision_categories.txt	common/decisions	3	clean	1.13.7	diff	36	36	0	0	9	0	0		0	0	0		
+common/ideas/britain.txt	common/ideas	8	vanilla	1.12.14	diff	8	4	0	0	4	4	0	1.12.14:2 1.11.13:1 1.10.8:1	0	0	0	theirs	
+common/ideas/british_raj.txt	common/ideas	8	stale	1.11.13	raw	7	0	0	0	4	4	0	1.11.13:4	0	0	0	theirs	
+common/ideas/bulgaria.txt	common/ideas	8	vanilla	1.11.13	diff	145	2	0	0	34	34	0	1.12.14:15 1.11.13:19	0	0	0	theirs	
+common/ideas/china_shared.txt	common/ideas	8	clean	1.13.7	diff	31	31	0	0	7	0	0		0	0	0		
+common/ideas/china_warlord.txt	common/ideas	8	stale	1.12.14	raw	4	0	0	0	3	3	0	1.12.14:3	0	0	0	theirs	
+common/ideas/france.txt	common/ideas	8	clean	1.12.14	diff	34	22	0	0	14	7	0	1.12.14:6 1.11.13:1	0	0	0		
+common/ideas/greece.txt	common/ideas	8	clean	1.12.14	diff	89	25	0	0	53	41	0	1.12.14:41	0	0	0		
+common/ideas/iceland.txt	common/ideas	0	none	1.13.7	diff	12	12	0	0	6	0	0		0	0	0		
+common/ideas/latvia.txt	common/ideas	8	clean	1.12.14	diff	58	54	0	0	8	2	0	1.12.14:2	0	0	0		
+common/ideas/mexico.txt	common/ideas	8	clean	1.12.14	diff	18	16	0	0	10	2	0	1.12.14:2	0	0	0		
+common/ideas/new_zealand.txt	common/ideas	8	vanilla	1.12.14	diff	5	1	0	0	4	4	0	1.12.14:3 1.10.8:1	0	0	0	theirs	
+common/ideas/poland.txt	common/ideas	8	clean	1.12.14	diff	70	42	0	0	33	19	0	1.12.14:19	0	0	0		
+common/ideas/south_africa.txt	common/ideas	8	clean	1.12.14	diff	8	2	0	0	4	3	0	1.12.14:3	0	0	0		
+common/ideas/spain_nationalist.txt	common/ideas	8	stale	1.12.14	raw	22	0	0	0	11	11	0	1.12.14:11	0	0	0	theirs	
+common/ideas/yugoslavia.txt	common/ideas	8	clean	1.11.13	diff	31	10	0	0	8	5	0	1.12.14:3 1.11.13:2	0	0	0		
+common/intelligence_agency_upgrades/intelligence_agency_upgrades.txt	common/intelligence_agency_upgrades	4	clean	1.13.7	diff	490	490	0	0	23	0	0		0	1	0		
+common/military_industrial_organization/organizations/AST_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	6	6	0	0	3	0	0		0	0	0		
+common/military_industrial_organization/organizations/ENG_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	48	48	0	0	16	0	0		0	0	0		
+common/military_industrial_organization/organizations/FRA_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	10	10	0	0	5	0	0		0	0	0		
+common/military_industrial_organization/organizations/GRE_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	6	6	0	0	3	0	0		0	0	0		
+common/military_industrial_organization/organizations/NOR_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	10	10	0	0	5	0	0		0	0	0		
+common/military_industrial_organization/organizations/SWE_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	16	16	0	0	8	0	0		0	0	0		
+common/military_industrial_organization/policies/_general_policies.txt	common/military_industrial_organization	0	none	1.13.7	diff	4	4	0	0	2	0	0		0	0	0		
+common/national_focus/canada.txt	common/national_focus	8	clean	1.13.7	diff	14	14	0	0	4	0	0		0	0	0		
+common/national_focus/free_france.txt	common/national_focus	4	clean	1.10.8	diff	48	41	0	1	11	3	0	1.10.8:3	0	0	0		
+common/national_focus/horn_of_africa.txt	common/national_focus	1	clean	1.13.7	diff	4	4	0	0	2	0	0		0	0	0		
+common/national_focus/yugoslavia.txt	common/national_focus	8	clean	1.11.13	diff	228	160	0	7	44	38	0	1.12.14:9 1.11.13:29	0	1	11		
+common/peace_conference/cost_modifiers/00_generic_peace.txt	common/peace_conference	1	clean	1.13.7	diff	24	24	0	0	8	0	0		0	0	0		
+common/scripted_effects/BLT_scripted_effects.txt	common/scripted_effects	2	clean	1.11.13	diff	57	28	0	0	5	3	0	1.12.14:1 1.11.13:2	0	0	0		
+common/scripted_effects/ETH_scripted_effects.txt	common/scripted_effects	1	clean	1.12.14	diff	115	95	0	0	10	4	0	1.12.14:4	0	0	0		
+common/scripted_effects/FRA_scripted_effects.txt	common/scripted_effects	4	clean	1.11.13	diff	36	32	0	0	3	2	0	1.11.13:2	0	0	0		
+common/scripted_effects/SOV_scripted_effects.txt	common/scripted_effects	2	clean	1.11.13	diff	144	133	0	8	24	17	0	1.12.14:3 1.11.13:14	0	0	0		
+common/scripted_triggers/00_scripted_triggers_FR_loc.txt	common/scripted_triggers	8	clean	1.12.14	diff	91	89	0	0	37	8	0	1.12.14:1 1.11.13:7	0	0	0		
+common/scripted_triggers/BUL_scripted_triggers.txt	common/scripted_triggers	3	clean	1.10.8	diff	69	59	0	1	22	5	0	1.12.14:1 1.11.13:3 1.10.8:1	0	0	0		
+common/state_category/small_island.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/state_category/tiny_island.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/technologies/air_techs.txt	common/technologies	8	clean	1.13.7	diff	111	111	0	0	37	0	0		0	0	0		
+common/technologies/industry.txt	common/technologies	8	clean	1.13.7	diff	133	133	0	0	45	0	0		0	0	0		
+common/technologies/infantry.txt	common/technologies	8	clean	1.13.7	diff	132	132	0	0	44	0	0		0	0	0		
+common/technology_sharing/00_tech_sharing_groups.txt	common/technology_sharing	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/unit_leader/00_attack_skills.txt	common/unit_leader	8	clean	1.6.2	diff	2262	2246	0	20	65	0	0		0	0	0		
+common/unit_leader/00_coordination_skills.txt	common/unit_leader	7	clean	1.13.7	diff	652	652	0	0	20	0	0		4	5	0		
+common/unit_leader/00_defense_skills.txt	common/unit_leader	8	clean	1.6.2	diff	2260	2246	0	20	65	0	0		0	0	0		
+common/unit_leader/00_maneuvering_skills.txt	common/unit_leader	7	clean	1.13.7	diff	752	752	0	0	21	0	0		0	0	0		
+common/units/equipment/anti_air.txt	common/units	8	clean	1.13.7	diff	6	6	0	0	6	0	0		0	0	0		
+common/units/equipment/anti_tank.txt	common/units	8	clean	1.10.8	diff	18	6	0	0	12	6	0	1.10.8:6	0	0	0		
+common/units/equipment/artillery.txt	common/units	8	clean	1.10.8	diff	21	18	0	1	14	1	0	1.10.8:1	0	0	0		
+common/units/equipment/guided_missiles.txt	common/units	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/units/equipment/plane_airframes.txt	common/units	1	clean	1.13.7	diff	48	48	0	0	24	0	0		0	0	0		
+common/units/equipment/ship_hull_carrier.txt	common/units	7	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/units/equipment/ship_hull_cruiser.txt	common/units	7	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/units/equipment/ship_hull_heavy.txt	common/units	7	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/units/equipment/ship_hull_light.txt	common/units	7	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/units/equipment/ship_hull_submarine.txt	common/units	7	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/units/equipment/tank_chassis.txt	common/units	2	clean	1.13.7	diff	12	12	0	0	6	0	0		0	0	0		
+common/units/names_divisions/AUS_names_divisions.txt	common/units	8	stale	1.11.13	raw	2	0	0	0	1	1	0	1.11.13:1	0	0	0	theirs	
+common/units/names_divisions/SWE_names_divisions.txt	common/units	8	stale	1.12.14	raw	27	0	0	0	1	1	0	1.12.14:1	0	0	0	theirs	
+events/Japan.txt	events	8	clean	1.10.8	diff	8	2	0	0	2	1	0	1.10.8:1	0	0	0		
+history/countries/COL - Colombia.txt	history/countries	8	clean	1.11.13	diff	36	19	0	0	12	7	0	1.12.14:1 1.11.13:3 1.10.8:2 1.6.2:1	0	0	22		
+history/countries/CUB - Cuba.txt	history/countries	8	clean	1.12.14	diff	542	541	0	1	15	1	0	1.10.8:1	0	0	0		
+history/countries/ECU - Ecuador.txt	history/countries	8	clean	1.11.13	diff	21	13	0	1	5	4	0	1.12.14:1 1.11.13:1 1.10.8:2	0	0	19		
+history/countries/ETH - Ethiopia.txt	history/countries	8	clean	1.11.13	diff	242	75	0	4	10	0	0		0	0	0		
+history/countries/HON - Honduras.txt	history/countries	8	clean	1.13.7	diff	56	56	0	0	9	1	0	1.10.8:1	0	0	0		
+history/countries/HUN - Hungary.txt	history/countries	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+history/countries/ICE - Iceland.txt	history/countries	8	clean	1.13.7	diff	3	3	0	0	1	0	0		0	0	0		
+history/countries/JAN - Jan Mayen.txt	history/countries	0	none	1.13.7	diff	4	4	0	0	1	0	0		0	0	0		
+history/countries/LIB - Liberia.txt	history/countries	8	clean	1.13.7	diff	71	71	0	0	9	1	0	1.10.8:1	0	0	0		
+history/countries/MOR - Morocco.txt	history/countries	7	clean	1.13.7	diff	180	180	0	0	16	0	0		0	0	0		
+history/countries/PRU - Peru.txt	history/countries	8	clean	1.11.13	diff	33	16	0	0	10	7	0	1.12.14:1 1.11.13:4 1.10.8:2	0	0	24		
+history/countries/SAU - Saudi Arabia.txt	history/countries	8	clean	1.11.13	diff	21	13	0	1	6	2	0	1.10.8:2	0	0	12		
+history/countries/SUD - Sudan.txt	history/countries	7	clean	1.10.8	diff	62	42	0	0	6	0	0		0	0	0		
+history/countries/TAN - Tannu Tuva.txt	history/countries	8	clean	1.13.7	diff	70	70	0	0	6	1	0	1.10.8:1	0	0	0		
+history/countries/UGA - Uganda.txt	history/countries	7	clean	1.10.8	diff	58	38	0	0	6	2	0	1.10.8:1 1.6.2:1	0	0	0		
+history/countries/VEN - Venezula.txt	history/countries	8	clean	1.12.14	diff	88	87	0	1	13	2	0	1.11.13:1 1.10.8:1	0	0	0		
+history/countries/YEM - Yeman.txt	history/countries	8	clean	1.13.7	diff	21	21	0	0	5	2	0	1.10.8:1 1.9.3:1	0	0	16		
+history/countries/YUG - Yugoslavia.txt	history/countries	8	clean	1.12.14	diff	3	2	0	0	2	1	0	1.12.14:1	0	0	0		
+history/units/AST_1936.txt	history/units	8	clean	1.13.7	diff	230	230	0	0	7	0	0		0	0	0		
+history/units/BRA_1936.txt	history/units	8	clean	1.8.2	diff	297	279	0	2	21	1	0	1.8.2:1	0	6	11		
+history/units/ENG_1936_Naval.txt	history/units	7	clean	1.12.14	diff	35	16	0	0	27	19	0	1.12.14:19	0	0	0		
+history/units/ITA_1936_naval_mtg.txt	history/units	7	clean	1.12.14	diff	16	6	0	0	13	10	0	1.12.14:10	0	0	0		
+history/units/MAN_1936.txt	history/units	8	clean	1.13.7	diff	18	18	0	0	2	0	0		0	0	0		
+history/units/MEN_1936.txt	history/units	8	clean	1.13.7	diff	8	8	0	0	1	0	0		0	0	0		
+history/units/SIA_1936.txt	history/units	8	clean	1.13.7	diff	18	18	0	0	2	0	0		0	0	0		
+history/units/SOV_1936.txt	history/units	8	clean	1.12.14	diff	847	842	0	5	108	4	0	1.10.8:1 1.8.2:2 1.5.4:1	0	0	133		
+history/units/SOV_1936_naval_mtg.txt	history/units	7	clean	1.12.14	diff	101	93	0	1	1	0	0		0	0	0		
+history/units/SOV_1936_nsb.txt	history/units	2	clean	1.12.14	diff	859	854	0	5	121	0	0		0	0	0		
+history/units/SWE_1936.txt	history/units	8	clean	1.12.14	diff	65	41	0	0	21	12	0	1.12.14:12	0	0	3		
+history/units/USA_1936.txt	history/units	8	clean	1.12.14	diff	1344	1342	0	0	60	3	0	1.12.14:2 1.5.4:1	0	0	1		
+interface/countrytechtreeview.gui	interface	8	clean	1.13.7	diff	6	6	0	0	1	0	0		0	3	0		
+interface/equipmentupgradedesignerwindow.gui	interface	7	clean	1.13.7	diff	1039	1039	0	0	2	0	0		0	5	0		
+interface/landcombat.gui	interface	8	clean	1.13.7	diff	12	12	0	0	6	0	0		0	0	0		
+interface/topbar.gui	interface	8	clean	1.13.7	diff	16	16	0	0	8	0	0		0	0	0		

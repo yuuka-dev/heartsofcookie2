@@ -1,0 +1,110 @@
+rel	folder	versions	kind	nearest	eq	dist_base	dist_near	conf_base	conf_near	hunks	stale_hunks	conf_after	stale_by	problems	dup	broken	result	note
+common/ai_strategy/ENG_operation_strats.txt	common/ai_strategy	4	clean	1.9.3	diff	40	33	0	1	5	4	0	1.9.3:4	0	0	0		
+common/ai_strategy/GER_operation_strats.txt	common/ai_strategy	4	same	1.13.7	diff	100	100	1	1	8	0	1		0	0	0		
+common/ai_strategy/POR.txt	common/ai_strategy	4	same	1.13.7	diff	166	166	1	1	22	0	1		0	0	0		
+common/characters/ANG.txt	common/characters	2	clean	1.13.7	diff	25	25	0	0	1	0	0		0	0	0		
+common/characters/COL.txt	common/characters	2	clean	1.13.7	diff	74	74	0	0	10	0	0		0	0	0		
+common/characters/ECU.txt	common/characters	2	clean	1.13.7	diff	36	36	0	0	5	0	0		0	0	0		
+common/characters/HON.txt	common/characters	2	clean	1.13.7	diff	120	120	0	0	8	0	0		0	0	0		
+common/characters/ICE.txt	common/characters	0	none	1.13.7	diff	20	20	0	0	8	0	0		0	0	0		
+common/characters/LAT.txt	common/characters	2	clean	1.11.13	diff	125	105	0	3	27	4	0	1.12.14:3 1.11.13:1	0	0	0		
+common/characters/LIB.txt	common/characters	2	clean	1.13.7	diff	26	26	0	0	1	0	0		0	0	0		
+common/characters/NGA.txt	common/characters	2	clean	1.13.7	diff	26	26	0	0	1	0	0		0	0	0		
+common/characters/PRU.txt	common/characters	2	clean	1.13.7	diff	34	34	0	0	5	0	0		0	0	0		
+common/characters/TAN.txt	common/characters	2	clean	1.13.7	diff	50	50	0	0	2	0	0		0	0	0		
+common/characters/VEN.txt	common/characters	2	clean	1.13.7	diff	134	134	0	0	5	0	0		0	0	0		
+common/continuous_focus/generic.txt	common/continuous_focus	8	clean	1.5.4	diff	273	70	0	4	33	9	0	1.12.14:1 1.11.13:6 1.5.4:2	0	0	12		
+common/decisions/MTG_congress.txt	common/decisions	7	clean	1.8.2	diff	36	21	0	0	35	14	0	1.12.14:3 1.10.8:10 1.8.2:1	0	0	0		
+common/decisions/categories/MEX_decision_categories.txt	common/decisions	7	clean	1.8.2	diff	20	16	0	4	4	0	0		0	0	0		
+common/decisions/categories/POL_decision_categories.txt	common/decisions	2	clean	1.13.7	diff	31	31	0	0	6	0	0		0	0	0		
+common/decisions/categories/USA_decision_categories.txt	common/decisions	8	clean	1.13.7	diff	38	38	0	0	8	0	0		0	0	0		
+common/decisions/categories/VEN_decision_categories.txt	common/decisions	7	clean	1.13.7	diff	5	5	0	0	1	0	0		0	0	0		
+common/decisions/stability_war_support.txt	common/decisions	8	clean	1.5.4	diff	340	277	0	1	12	10	0	1.5.4:10	0	0	0		
+common/difficulty_settings/00_difficulty.txt	common/difficulty_settings	8	clean	1.13.7	diff	76	76	0	0	9	0	0		0	0	0		
+common/idea_tags/00_idea.txt	common/idea_tags	8	clean	1.13.7	diff	32	32	0	0	10	0	0		0	0	0		
+common/ideas/baltic_shared.txt	common/ideas	2	clean	1.12.14	diff	49	27	0	0	23	12	0	1.12.14:12	0	0	0		
+common/ideas/estonia.txt	common/ideas	8	stale	1.11.13	raw	10	0	0	0	5	5	0	1.11.13:5	0	0	0	theirs	
+common/ideas/ethiopia.txt	common/ideas	8	stale	1.11.13	raw	1793	0	0	0	1	1	0	1.11.13:1	0	0	0	theirs	
+common/ideas/lithuania.txt	common/ideas	8	clean	1.12.14	diff	15	9	0	0	4	3	0	1.12.14:3	0	0	0		
+common/military_industrial_organization/organizations/BUL_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	40	40	0	0	10	0	0		0	0	0		
+common/military_industrial_organization/organizations/CAN_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	4	4	0	0	2	0	0		0	0	0		
+common/military_industrial_organization/organizations/MEX_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	8	8	0	0	4	0	0		0	0	0		
+common/military_industrial_organization/organizations/POR_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	6	6	0	0	3	0	0		0	0	0		
+common/military_industrial_organization/organizations/SWI_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/military_industrial_organization/organizations/YUG_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	6	6	0	0	3	0	0		0	0	0		
+common/military_industrial_organization/organizations/baltic_organization.txt	common/military_industrial_organization	0	none	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/military_industrial_organization/policies/_air_policies.txt	common/military_industrial_organization	0	none	1.13.7	diff	6	6	0	0	2	0	0		0	0	0		
+common/national_focus/vichy_france.txt	common/national_focus	4	clean	1.10.8	diff	10	4	0	0	5	3	0	1.10.8:3	0	0	0		
+common/peace_conference/ai_peace/ETH.txt	common/peace_conference	1	clean	1.13.7	diff	21	21	0	0	1	0	0		0	0	0		
+common/peace_conference/cost_modifiers/DEN_peace.txt	common/peace_conference	0	none	1.13.7	diff	8	8	0	0	4	0	0		0	0	0		
+common/peace_conference/cost_modifiers/FIN_peace.txt	common/peace_conference	0	none	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/peace_conference/cost_modifiers/ITA_peace.txt	common/peace_conference	1	clean	1.13.7	diff	33	33	0	0	4	0	0		0	0	0		
+common/scripted_effects/POL_scripted_effects.txt	common/scripted_effects	2	clean	1.13.7	diff	8	8	0	0	4	0	0		0	0	0		
+common/scripted_effects/operation_strat_effects.txt	common/scripted_effects	4	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/scripted_effects/zz_debug_effects.txt	common/scripted_effects	4	same	1.11.13	diff	232	27	1	0	6	0	1		0	0	0		
+common/scripted_localisation/00_scripted_localisation_DE_loc.txt	common/scripted_localisation	1	clean	1.12.14	diff	441	4	0	0	7	5	0	1.12.14:5	0	0	0		
+common/scripted_localisation/BBA_italy_scripted_loc.txt	common/scripted_localisation	1	same	1.12.14	diff	592	482	1	2	45	0	1		0	0	0		
+common/scripted_localisation/NSB_baltic_scripted_loc.txt	common/scripted_localisation	2	clean	1.13.7	diff	4	4	0	0	2	0	0		0	0	0		
+common/scripted_triggers/GRE_scripted_triggers.txt	common/scripted_triggers	3	clean	1.13.7	diff	16	16	0	0	2	0	0		0	0	0		
+common/scripted_triggers/ICE_scripted_triggers.txt	common/scripted_triggers	0	none	1.13.7	diff	8	8	0	0	2	0	0		0	0	0		
+common/state_category/city.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/state_category/enclave.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/state_category/large_city.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/state_category/large_town.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/state_category/megalopolis.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/state_category/metropolis.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/state_category/pastoral.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/state_category/rural.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/state_category/town.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/state_category/wasteland.txt	common/state_category	8	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+common/unit_leader/00_logistics_skills.txt	common/unit_leader	8	clean	1.13.7	diff	2394	2394	0	0	66	0	0		0	0	0		
+common/unit_leader/00_planning_skills.txt	common/unit_leader	8	clean	1.13.7	diff	2562	2562	0	0	66	0	0		0	0	0		
+common/units/equipment/infantry.txt	common/units	8	clean	1.13.7	diff	14	14	0	0	5	0	0		0	0	0		
+common/units/names_divisions/ETH_names_divisions.txt	common/units	8	stale	1.11.13	raw	251	0	0	0	6	6	0	1.11.13:6	0	0	0	theirs	
+common/units/names_divisions/NOR_names_divisions.txt	common/units	8	stale	1.12.14	raw	24	0	0	0	1	1	0	1.12.14:1	0	0	0	theirs	
+common/units/names_divisions/SPR_names_divisions.txt	common/units	8	stale	1.10.8	raw	3	0	0	0	1	1	0	1.10.8:1	0	0	0	theirs	
+events/AcePilots.txt	events	8	clean	1.13.7	diff	2	2	0	0	2	0	0		0	0	0		
+events/WTT_Soviet.txt	events	8	stale	1.5.4	token	12	0	0	0	4	4	0	1.5.4:4	0	0	0	theirs	
+events/stability_events.txt	events	8	clean	1.12.14	diff	9	8	0	2	2	0	0		0	0	0		
+history/units/ARG_1936.txt	history/units	8	clean	1.13.7	diff	2	2	0	0	3	0	0		0	0	0		
+history/units/BEL_1936.txt	history/units	8	clean	1.13.7	diff	20	20	0	0	3	0	0		0	0	0		
+history/units/CUB_1936.txt	history/units	8	clean	1.13.7	diff	214	214	0	0	12	0	0		0	0	0		
+history/units/DEN_1936.txt	history/units	8	clean	1.13.7	diff	4	4	0	0	2	0	0		0	0	0		
+history/units/DEN_1939.txt	history/units	8	clean	1.12.14	diff	4	2	0	2	2	0	0		0	0	0		
+history/units/ENG_1936_Naval_Legacy.txt	history/units	7	clean	1.12.14	diff	26	16	0	0	18	10	0	1.12.14:10	0	0	0		
+history/units/ENG_1936_air_bba.txt	history/units	1	clean	1.12.14	diff	44	42	0	0	23	2	0	1.12.14:2	0	0	0		
+history/units/ENG_1936_air_legacy.txt	history/units	1	clean	1.12.14	diff	44	42	0	0	23	2	0	1.12.14:2	0	0	0		
+history/units/ETH_1936.txt	history/units	8	clean	1.11.13	diff	164	156	0	0	7	2	0	1.11.13:2	0	0	0		
+history/units/FIN_1936.txt	history/units	8	clean	1.12.14	diff	124	121	0	0	23	2	0	1.12.14:2	0	0	0		
+history/units/FRA_1936.txt	history/units	8	clean	1.12.14	diff	384	380	0	1	106	5	0	1.12.14:3 1.8.2:2	0	0	0		
+history/units/HOL_1936.txt	history/units	8	clean	1.13.7	diff	18	18	0	0	1	0	0		0	0	0		
+history/units/HON_1936.txt	history/units	8	clean	1.13.7	diff	148	148	0	0	4	0	0		0	0	0		
+history/units/IRE_1936.txt	history/units	8	clean	1.13.7	diff	136	136	0	0	2	0	0		0	0	0		
+history/units/ITA_1936.txt	history/units	8	clean	1.11.13	diff	710	570	0	40	99	19	0	1.12.14:3 1.11.13:16	0	0	167		
+history/units/ITA_1936_air_bba.txt	history/units	1	stale	1.12.14	token	4	2	0	0	2	2	0	1.12.14:2	0	0	0	theirs	
+history/units/ITA_1936_air_legacy.txt	history/units	1	stale	1.12.14	token	2	1	0	0	1	1	0	1.12.14:1	0	0	0	theirs	
+history/units/ITA_1936_naval_legacy.txt	history/units	7	clean	1.12.14	diff	12	6	0	0	9	6	0	1.12.14:6	0	0	0		
+history/units/ITA_1939_air_bba.txt	history/units	1	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+history/units/ITA_1939_air_legacy.txt	history/units	1	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+history/units/LUX_1936.txt	history/units	8	clean	1.13.7	diff	330	330	0	0	3	0	0		0	0	0		
+history/units/MEX_1936.txt	history/units	8	clean	1.13.7	diff	106	106	0	0	40	0	0		0	0	0		
+history/units/POR_1936.txt	history/units	8	clean	1.8.2	diff	444	435	0	6	31	3	0	1.12.14:1 1.8.2:2	0	0	1		
+history/units/PRC_1936.txt	history/units	8	clean	1.13.7	diff	435	435	0	0	23	0	0		0	0	0		
+history/units/SOV_1936_air_bba.txt	history/units	1	clean	1.13.7	diff	6	6	0	0	3	0	0		0	0	0		
+history/units/SOV_1936_naval_legacy.txt	history/units	7	clean	1.12.14	diff	77	71	0	1	1	0	0		0	0	0		
+history/units/SPR_1936.txt	history/units	8	clean	1.13.7	diff	4	4	0	0	3	1	0	1.11.13:1	0	0	0		
+history/units/SWE_1936_air_bba.txt	history/units	1	clean	1.13.7	diff	9	9	0	0	1	0	0		0	0	0		
+history/units/SWI_1936.txt	history/units	8	clean	1.11.13	diff	1594	1561	0	7	42	0	0		0	0	0		
+history/units/TAN_1936.txt	history/units	8	clean	1.13.7	diff	46	46	0	0	4	0	0		0	0	0		
+history/units/TIB_1936.txt	history/units	8	clean	1.13.7	diff	432	432	0	0	5	0	0		0	0	0		
+history/units/TUR_1936.txt	history/units	8	clean	1.9.3	diff	299	245	0	11	41	2	0	1.9.3:2	0	0	82		
+history/units/TUR_1936_naval_legacy.txt	history/units	7	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+history/units/TUR_1936_naval_mtg.txt	history/units	7	clean	1.13.7	diff	2	2	0	0	1	0	0		0	0	0		
+history/units/VEN_1936.txt	history/units	8	clean	1.13.7	diff	176	176	0	0	10	0	0		0	0	0		
+interface/musicplayer.gfx	interface	8	clean	1.13.7	diff	70	70	0	0	1	0	0		0	0	0		
+interface/musicplayer.gui	interface	8	clean	1.13.7	diff	16	16	0	0	8	0	0		0	0	0		
+music/_songs.txt	music	6	clean	1.13.7	diff	3368	3368	0	0	82	0	0		0	0	0		
+music/music.asset	music	8	clean	1.13.7	diff	1176	1176	0	0	50	0	0		0	0	0		
+portraits/027_lar_portraits.txt	portraits	6	clean	1.13.7	diff	1237	1237	0	0	16	0	0		0	0	0		
+sound/dd_vo.asset	sound	2	clean	1.13.7	diff	906	906	0	0	16	0	0		0	0	0		
+sound/mtg_vo.asset	sound	2	clean	1.13.7	diff	707	707	0	0	11	0	0		0	0	0		
