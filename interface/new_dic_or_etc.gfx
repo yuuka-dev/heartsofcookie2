@@ -1,0 +1,1097 @@
+spriteTypes = {	
+
+
+	SpriteType = {
+		name = "GFX_unit_level"
+		texturefile = "gfx/interface/unit_level.dds"
+		noOfFrames = 21
+	}
+
+	spriteType = {
+		name = "GFX_select_date_1937"
+		texturefile = "gfx/interface/select_date_1937.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_tisland"
+		texturefile = "gfx/interface/decisions/decision_cat_tisland.dds"
+	}
+
+	### new tfv nat spirit icons
+
+##################ディシジョン用画像の定義##############################
+
+
+	spriteType = {
+		name = "GFX_decision_cat_tisland"
+		texturefile = "gfx/interface/decisions/decision_cat_tisland.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_cat_itamariari"
+		texturefile = "gfx/interface/decisions/decision_cat_itamariari.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_cat_gatya"
+		texturefile = "gfx/interface/decisions/decision_cat_gatya.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_syamu"
+		texturefile = "gfx/interface/decisions/decision_cat_syamu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_sz"
+		texturefile = "gfx/interface/decisions/decision_cat_sz.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_sz2"
+		texturefile = "gfx/interface/decisions/decision_cat_sz2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_hykt"
+		texturefile = "gfx/interface/decisions/decision_cat_hykt.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_vvan"
+		texturefile = "gfx/interface/decisions/decision_cat_vvan.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_go_swk"
+		texturefile = "gfx/interface/decisions/decision_cat_go_swk.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_HoCcountry"
+		texturefile = "gfx/interface/decisions/decision_cat_HoCcountry.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_knn_purge"
+		texturefile = "gfx/interface/decisions/decision_cat_knn_purge.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_tan_noenemy"
+		texturefile = "gfx/interface/decisions/decision_cat_tan_noenemy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_tan_sovmon"
+		texturefile = "gfx/interface/decisions/decision_cat_tan_sovmon.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_tan_gerita"
+		texturefile = "gfx/interface/decisions/decision_cat_tan_gerita.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_tan_chiprc"
+		texturefile = "gfx/interface/decisions/decision_cat_tan_chiprc.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_tan_rajjap"
+		texturefile = "gfx/interface/decisions/decision_cat_tan_rajjap.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_tan_nknb"
+		texturefile = "gfx/interface/decisions/decision_cat_tan_nknb.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_tan_turisr"
+		texturefile = "gfx/interface/decisions/decision_cat_tan_turisr.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_tan_eng"
+		texturefile = "gfx/interface/decisions/decision_cat_tan_eng.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_tan_usabra"
+		texturefile = "gfx/interface/decisions/decision_cat_tan_usabra.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_bra_amerika"
+		texturefile = "gfx/interface/decisions/decision_cat_bra_amerika.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_ymn"
+		texturefile = "gfx/interface/decisions/decision_cat_ymn.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_nynshop"
+		texturefile = "gfx/interface/decisions/decision_cat_nynshop.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_ndk"
+		texturefile = "gfx/interface/decisions/decision_cat_ndk.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_ETH_africa"
+		texturefile = "gfx/interface/decisions/decision_ETH_africa.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_10th"
+		texturefile = "gfx/interface/decisions/decision_cat_10th.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_bilibili"
+		texturefile = "gfx/interface/decisions/decision_cat_bilibili.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_jikomujun"
+		texturefile = "gfx/interface/decisions/decision_cat_jikomujun.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_jap_karate"
+		texturefile = "gfx/interface/decisions/decision_cat_jap_karate.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_ger_azs"
+		texturefile = "gfx/interface/decisions/decision_cat_ger_azs.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_ger_mz"
+		texturefile = "gfx/interface/decisions/decision_cat_ger_mz.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_ita_alc"
+		texturefile = "gfx/interface/decisions/decision_cat_ita_alc.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_ita_alc2"
+		texturefile = "gfx/interface/decisions/decision_cat_ita_alc2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_cat_tis_project"
+		texturefile = "gfx/interface/decisions/decision_cat_tis_project.dds"
+	}
+	
+	
+	
+	
+	############################################################
+	
+	spriteType = {
+		name = "GFX_generic_foreign_policy"
+		texturefile = "gfx/interface/decisions/decision_category_generic_foreign_policy.dds"
+	}
+	
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_gatya"
+		texturefile = "gfx/interface/decisions/gatya.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_gatya2"
+		texturefile = "gfx/interface/decisions/gatya2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_gatya3"
+		texturefile = "gfx/interface/decisions/gatya3.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya3"
+		texturefile = "gfx/interface/decisions/gatya3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_xmas"
+		texturefile = "gfx/interface/decisions/xmas.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_valentine"
+		texturefile = "gfx/interface/decisions/valentine.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_setsubun"
+		texturefile = "gfx/interface/decisions/setsubun.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_whiteday"
+		texturefile = "gfx/interface/decisions/whiteday.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_osyougatu"
+		texturefile = "gfx/interface/decisions/osyougatu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_halloween"
+		texturefile = "gfx/interface/decisions/halloween.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_zero"
+		texturefile = "gfx/interface/decisions/zero.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_estar"
+		texturefile = "gfx/interface/decisions/estar.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_buki"
+		texturefile = "gfx/interface/decisions/decision_buki.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_bougu"
+		texturefile = "gfx/interface/decisions/decision_bougu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_cookie_10th_icon1"
+		texturefile = "gfx/interface/decisions/cookie_10th_icon1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_cookie_10th_icon2"
+		texturefile = "gfx/interface/decisions/cookie_10th_icon2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_cookie_10th_icon3"
+		texturefile = "gfx/interface/decisions/cookie_10th_icon3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_bilibili_icon1"
+		texturefile = "gfx/interface/decisions/bilibili_icon1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_bilibili_icon2"
+		texturefile = "gfx/interface/decisions/bilibili_icon2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_bilibili_icon3"
+		texturefile = "gfx/interface/decisions/bilibili_icon3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_bilibili_icon4"
+		texturefile = "gfx/interface/decisions/bilibili_icon4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_jkm_icon1"
+		texturefile = "gfx/interface/decisions/jkm_icon1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_category_cake"
+		texturefile = "gfx/interface/decisions/decision_category_cake.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_category_cooking"
+		texturefile = "gfx/interface/decisions/decision_category_cooking.dds"
+	}
+	
+	
+	
+	
+##################スパイ関係#####################################
+
+
+	spriteType = {
+		name = "GFX_agency_network_gain"
+		texturefile = "gfx/interface/operatives/icons/agency_network_gain.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_agency_marina"
+		texturefile = "gfx/interface/operatives/icons/agency_marina.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_agency_weapon"
+		texturefile = "gfx/interface/operatives/icons/agency_weapon.dds"
+	}
+###################		ロゴ
+
+
+
+
+	spriteType = {
+		name = "GFX_intelligence_agency_logo_bnk"
+		texturefile = "gfx/interface/operatives/agencies/agency_logo_bnk.dds"
+		noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_intelligence_agency_logo_bra"
+		texturefile = "gfx/interface/operatives/agencies/agency_logo_bra.dds"
+		noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_intelligence_agency_logo_raj"
+		texturefile = "gfx/interface/operatives/agencies/agency_logo_raj.dds"
+		noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_intelligence_agency_logo_jkm"
+		texturefile = "gfx/interface/operatives/agencies/agency_logo_jkm.dds"
+		noOfFrames = 2
+	}
+	
+	
+	
+	
+	
+####################################		Super event
+
+	
+	spriteType = {
+		name = "GFX_sp_event_test"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_test.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_alc_marinas"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_alc_marinas.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_Boss_Hekate"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_Boss_Hekate.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_Boss_Junko"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_Boss_Junko.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_BNK"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_BNK.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_BRA"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_BRA.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_ENG"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_ENG.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_GER"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_GER.dds"
+	}
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_GER2"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_GER2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_ITA"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_ITA.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_FRA"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_FRA.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_SOV"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_SOV.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_JAP"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_JAP.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_USA"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_USA.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_CHI"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_CHI.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_FinalAttack_PRC"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_FinalAttack_PRC.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_France_add_JNK"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_France_add_JNK.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_GER_SOV_Faction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_GER_SOV_Faction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_ISR_NewFaction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_ISR_NewFaction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_ITA_NewFaction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_ITA_NewFaction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_ITA_NewFaction2"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_ITA_NewFaction2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_JAP_YMN_Faction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_JAP_YMN_Faction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_SOV_fascism"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_SOV_fascism.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_SOV_purge"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_SOV_purge.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_TAN_rtamode"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_TAN_rtamode.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_GER_AZS_NewFaction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_GER_AZS_NewFaction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_GER_MZ_NewFaction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_GER_MZ_NewFaction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_GER_NewFaction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_GER_NewFaction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_TUR_NewFaction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_TUR_NewFaction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_ITA_NewFaction2"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_ITA_NewFaction2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_BNK_NewFaction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_BNK_NewFaction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_SZ_NewFaction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_SZ_NewFaction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_POR_NewFaction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_POR_NewFaction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_PRC_NewFaction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_PRC_NewFaction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_ENG_NewFaction"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_ENG_NewFaction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_GER_VS_SOV"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_GER_VS_SOV.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_HoC_Super_Event_TUR_VS_ISR"
+		textureFile = "/gfx/sp_events/HoC_Super_Event_TUR_VS_ISR.dds"
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_sp_event_window"
+		textureFile = "/gfx/Super_Event_Window.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_event_close_button"
+		textureFile = "/gfx/Super_Event_Close_Button.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_event_underlay"
+		textureFile = "/gfx/Super_Event_Underlay.dds"
+	}
+	
+	
+	
+	
+
+	
+##################アビリティ用の画像定義#####################################
+
+
+
+	spriteType = {
+		name = "GFX_ability_udk_attack"
+		texturefile = "gfx/interface/abilitylist/ability_udk_attack.dds"
+	}
+	spriteType = {
+		name = "GFX_ability_extra_suplies2"
+		texturefile = "gfx/interface/abilitylist/ability_extra_suplies2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ability_extra_suplies2_animated"
+		texturefile = "gfx/interface/abilitylist/ability_extra_suplies2.dds"
+#		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		effectFile = "gfx/FX/buttonstate.lua"		
+		animation = {
+			animationmaskfile = "gfx/interface/abilitylist/ability_extra_suplies2.dds"
+			animationtexturefile = "gfx/interface/focus_completed_texture.dds" 	# <- the animated file
+			animationrotation = 0.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 26.0				# in seconds
+			animationdelay = 0.0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+#			animationframes = {1 2 3 }
+		}
+	
+		legacy_lazy_load = no
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_ability_heal_ab"
+		texturefile = "gfx/interface/abilitylist/ability_heal_ab.dds"
+	}
+	SpriteType = {
+		name = "GFX_ability_heal_ab_animated"
+		texturefile = "gfx/interface/abilitylist/ability_heal_ab.dds"
+#		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		effectFile = "gfx/FX/buttonstate.lua"		
+		animation = {
+			animationmaskfile = "gfx/interface/abilitylist/ability_heal_ab.dds"
+			animationtexturefile = "gfx/interface/focus_completed_texture.dds" 	# <- the animated file
+			animationrotation = 0.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 26.0				# in seconds
+			animationdelay = 0.0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+#			animationframes = {1 2 3 }
+		}
+	
+		legacy_lazy_load = no
+	}
+	
+	
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_ability_heal_ab2"
+		texturefile = "gfx/interface/abilitylist/ability_heal_ab2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ability_heal_ab2_animated"
+		texturefile = "gfx/interface/abilitylist/ability_heal_ab2.dds"
+#		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		effectFile = "gfx/FX/buttonstate.lua"		
+		animation = {
+			animationmaskfile = "gfx/interface/abilitylist/ability_heal_ab2.dds"
+			animationtexturefile = "gfx/interface/focus_completed_texture.dds" 	# <- the animated file
+			animationrotation = 0.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 26.0				# in seconds
+			animationdelay = 0.0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+#			animationframes = {1 2 3 }
+		}
+	
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ability_attack_ab"
+		texturefile = "gfx/interface/abilitylist/ability_attack_ab.dds"
+	}
+	SpriteType = {
+		name = "GFX_ability_attack_ab_animated"
+		texturefile = "gfx/interface/abilitylist/ability_attack_ab.dds"
+#		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		effectFile = "gfx/FX/buttonstate.lua"		
+		animation = {
+			animationmaskfile = "gfx/interface/abilitylist/ability_attack_ab.dds"
+			animationtexturefile = "gfx/interface/focus_completed_texture.dds" 	# <- the animated file
+			animationrotation = 0.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 26.0				# in seconds
+			animationdelay = 0.0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+#			animationframes = {1 2 3 }
+		}
+	
+		legacy_lazy_load = no
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_ability_attack_ab2"
+		texturefile = "gfx/interface/abilitylist/ability_attack_ab2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ability_attack_ab2_animated"
+		texturefile = "gfx/interface/abilitylist/ability_attack_ab2.dds"
+#		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		effectFile = "gfx/FX/buttonstate.lua"		
+		animation = {
+			animationmaskfile = "gfx/interface/abilitylist/ability_attack_ab2.dds"
+			animationtexturefile = "gfx/interface/focus_completed_texture.dds" 	# <- the animated file
+			animationrotation = 0.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 26.0				# in seconds
+			animationdelay = 0.0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+#			animationframes = {1 2 3 }
+		}
+	
+		legacy_lazy_load = no
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_ability_defense_ab"
+		texturefile = "gfx/interface/abilitylist/ability_defense_ab.dds"
+	}
+	SpriteType = {
+		name = "GFX_ability_defense_ab_animated"
+		texturefile = "gfx/interface/abilitylist/ability_defense_ab.dds"
+#		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		effectFile = "gfx/FX/buttonstate.lua"		
+		animation = {
+			animationmaskfile = "gfx/interface/abilitylist/ability_defense_ab.dds"
+			animationtexturefile = "gfx/interface/focus_completed_texture.dds" 	# <- the animated file
+			animationrotation = 0.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 26.0				# in seconds
+			animationdelay = 0.0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+#			animationframes = {1 2 3 }
+		}
+	
+		legacy_lazy_load = no
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_ability_defense_ab2"
+		texturefile = "gfx/interface/abilitylist/ability_defense_ab2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ability_defense_ab2_animated"
+		texturefile = "gfx/interface/abilitylist/ability_defense_ab2.dds"
+#		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		effectFile = "gfx/FX/buttonstate.lua"		
+		animation = {
+			animationmaskfile = "gfx/interface/abilitylist/ability_defense_ab2.dds"
+			animationtexturefile = "gfx/interface/focus_completed_texture.dds" 	# <- the animated file
+			animationrotation = 0.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 26.0				# in seconds
+			animationdelay = 0.0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+#			animationframes = {1 2 3 }
+		}
+	
+		legacy_lazy_load = no
+	}
+	
+	
+	
+	
+	
+	
+
+
+
+
+
+
+##########################################################################
+
+
+
+	spriteType = {
+		name = "GFX_portrait_ger_udk"
+		texturefile = "gfx/leaders/GER/Portrait_Germany_Adolf_Hitler.dds"		
+	}
+	
+	spriteType = {
+		name = "GFX_test"
+		texturefile = "gfx/leaders/test.dds"		
+	}
+	
+	
+	spriteType = {
+		name = "GFX_land_battle2_bg"
+		textureFile = "gfx/interface/land_battle2_bg.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_leader_udk"
+		textureFile = "gfx/leaders/leader_udk.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_udk_boko"
+		textureFile = "gfx/interface/udk_boko.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "koushin"
+		textureFile = "gfx/interface/icon_koushin.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "wiki"
+		textureFile = "gfx/interface/icon_wiki.dds"
+		legacy_lazy_load = no
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_udk_dance"
+		texturefile = "gfx//interface//HoCAnime//udk_dance.dds"
+		noOfFrames = 8
+		animation_rate_fps = 20
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = yes
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_sz_attack"
+		texturefile = "gfx//interface//HoCAnime//sz_attack.dds"
+		noOfFrames = 10
+		animation_rate_fps = 45
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = yes
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_battle_offence"
+		texturefile = "gfx//interface//HoCAnime//battle_offence.dds"
+		noOfFrames = 6
+		animation_rate_fps = 25
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = yes
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_battle_diffence"
+		texturefile = "gfx//interface//HoCAnime//battle_diffence.dds"
+		noOfFrames = 20
+		animation_rate_fps = 25
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = yes
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_battle_anime"
+		texturefile = "gfx//interface//HoCAnime//battle_anime.dds"
+		noOfFrames = 20
+		animation_rate_fps = 30
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = yes
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_junko"
+		texturefile = "gfx//interface//HoCAnime//junko.dds"
+		noOfFrames = 30
+		animation_rate_fps = 10
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_knn"
+		texturefile = "gfx//interface//HoCAnime//knn.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_udk"
+		texturefile = "gfx//interface//HoCAnime//udk.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_alc"
+		texturefile = "gfx//interface//HoCAnime//alc.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_tis"
+		texturefile = "gfx//interface//HoCAnime//tis.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_yaju2"
+		texturefile = "gfx//interface//HoCAnime//yaju.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_aniki"
+		texturefile = "gfx//interface//HoCAnime//aniki.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_hsi"
+		texturefile = "gfx//interface//HoCAnime//hsi.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_sww"
+		texturefile = "gfx//interface//HoCAnime//sww.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_alison"
+		texturefile = "gfx//interface//HoCAnime//alison.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_jokeraneki"
+		texturefile = "gfx//interface//HoCAnime//jokeraneki.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_bnkrg"
+		texturefile = "gfx//interface//HoCAnime//bnkrg.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_inym"
+		texturefile = "gfx//interface//HoCAnime//inym.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_land_battle2_bg"
+		texturefile = "gfx//interface//HoCAnime//land_battle_bg2.dds"
+		noOfFrames = 10
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_load_screen"
+		texturefile = "gfx//interface//HoCAnime//sz_load2.dds"
+		noOfFrames = 30
+		animation_rate_fps = 3
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = yes
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	
+	
+}

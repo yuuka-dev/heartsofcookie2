@@ -1,0 +1,289 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		SIA_fan = {#syamuの人気による影響
+			picture = prc_low_popular_support3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				mobilization_speed = 0.5
+				defensive_war_stability_factor = 0.25
+				offensive_war_stability_factor = 0.25
+				political_power_gain = 0.5
+			}
+			
+		}
+		
+		
+		SIA_kensetsu = {
+			picture = idea_generic_build_infrastructure
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.05
+				industry_free_repair_factor = 1
+				industry_repair_factor = 0.10
+				production_factory_start_efficiency_factor = 0.25
+				production_factory_efficiency_gain_factor = 0.20
+				
+			}
+			
+		}
+		
+		SIA_super_zero_grid = {
+			picture = SOV_scientist_defect
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.20
+				industrial_capacity_factory = 0.35
+				production_factory_max_efficiency_factor = 0.50
+				global_building_slots_factor = 0.25
+			}
+			
+		}
+		
+		SIA_syamu = {
+			picture = FRA_scw_intervention_republicans_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.25
+				training_time_factor = -0.1
+				army_org_Factor = 0.15
+			}
+			
+		}
+		
+		SIA_offence = {
+			picture = FRA_army_of_aggression_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				opinion_gain_monthly_factor = 0.35
+				opinion_gain_monthly_same_ideology_factor = 0.5
+				generate_wargoal_tension = -0.4
+				lend_lease_tension = -0.40
+			}
+			
+		}
+		
+		
+		
+		SIA_seina1 = {
+			picture = generic_intel_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor = 0.25
+				mobilization_speed = 1.4
+				defensive_war_stability_factor = 0.8
+				offensive_war_stability_factor = 0.4
+			}
+			
+		}
+		
+		SIA_seina2 = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				training_time_army_factor = -0.1
+				army_org = 25
+				army_morale_factor = 0.1
+			}
+			
+		}
+		
+		SIA_seina3 = {
+			picture = cristal
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.50
+				political_power_gain = 2
+				conscription = 0.02
+			}
+			
+		}
+		
+		SIA_seina4 = {
+			picture = prc_the_long_march
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.25
+				army_defence_factor = 0.50
+			}
+			
+		}
+		
+		SIA_seina5 = {
+			picture = prc_the_long_march
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.50
+				army_defence_factor = 0.75
+				army_org_Factor = 0.20
+				army_speed_factor = -0.05
+			}
+			
+		}
+		
+		SIA_seina6 = {
+			picture = chi_war_of_resistance3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				#partisan_effect = 0.50
+				army_core_defence_factor = 0.50
+				production_speed_buildings_factor = 0.25
+				consumer_goods_factor = -0.05
+			}
+			
+		}
+		
+		SIA_seina7 = {
+			picture = civilian_economy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+			
+		}
+		
+		SIA_mukou = {
+			picture = mukou
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+			}
+			
+		}
+		
+		
+		
+	}
+	
+	hidden_ideas = {
+	
+		SIA_mukou2 = {
+			picture = mukou
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_defence_factor = 30
+				army_attack_factor = 30
+				army_speed_factor = 30
+				land_reinforce_rate = 0.25
+				political_power_gain = 50
+				stability_factor = 1
+				war_support_factor = 1	
+			}
+			
+		}
+	
+	}
+}
+		

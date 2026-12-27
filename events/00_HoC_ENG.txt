@@ -1,0 +1,781 @@
+﻿add_namespace = new_ENG
+
+
+
+
+
+#No purges massive civil war
+country_event = {
+	id = new_ENG.1
+	title = new_ENG.1.t
+	desc = new_ENG.1.d
+	
+is_triggered_only = yes
+	
+	
+	picture = GFX_report_event_soviet_tanks
+
+	fire_only_once = yes
+
+	option = {
+		name = new_ENG.1.a
+		ENG = {	
+				if = {
+					limit = {
+					difficulty > 3
+					is_ai = yes 
+					}
+					
+					}
+					else = {
+					#hidden_effect = {
+				#kill_country_leader = yes }
+				create_country_leader = {
+					name = "HZN"
+				desc = ""
+				picture = "hzn.dds"
+				expire = "1965.1.1"
+				ideology = conservatism
+				traits = {
+					hzn
+					}
+				}
+				create_country_leader = {
+					name = "HZN"
+				desc = ""
+				picture = "hzn.dds"
+				expire = "1965.1.1"
+				ideology = fascism_ideology
+				traits = {
+					hzn
+					}
+				}
+				create_country_leader = {
+					name = "HZN"
+				desc = ""
+				picture = "hzn.dds"
+				expire = "1965.1.1"
+				ideology = stalinism
+				traits = {
+					hzn
+					}
+				}
+				
+			}
+			remove_ideas = ENG_the_war_to_end_all_wars
+			remove_ideas = tis
+			remove_ideas = ika
+			country_event = { id = h_weapon.1 }
+						}
+					}
+				}
+
+
+
+country_event = {
+	id = new_ENG.2
+	title = new_ENG.2.t
+	desc = new_ENG.2.d
+	
+	trigger = {
+		tag = ENG
+			}
+
+	is_triggered_only = yes
+	
+	picture = GFX_report_event_soviet_tanks
+
+	fire_only_once = yes
+
+	option = {
+		name = new_ENG.2.a
+		ENG = {
+					if = {
+					limit = {
+					difficulty > 3 
+					is_ai = yes
+					}
+					#hidden_effect = {
+					#kill_country_leader = yes }
+					create_country_leader = {
+					name = "TIS姉貴"
+					desc = ""
+					picture = "tis_veryhard.dds"
+					expire = "1965.1.1"
+					ideology = conservatism
+					traits = {
+							tis_veryhard
+							}
+										}
+					}
+					
+				
+					
+					
+					
+					
+					
+					
+					else = {
+					#hidden_effect = {
+				#kill_country_leader = yes }
+				create_country_leader = {
+	name = "TIS姉貴"
+	desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+	picture = "TIS.dds"
+	expire = "1965.1.1"
+	ideology = conservatism
+	traits = {
+		tispcl#traits here need to also be added to events britain.9 and britain.10. Don't ask why.
+			}
+		}
+
+		
+			remove_ideas = ENG_the_war_to_end_all_wars
+			add_ideas = tis_gaisen
+			country_event = { id = h_weapon.1 }
+					}
+					
+		}
+	}
+		
+}
+
+
+
+#########フランス支援################
+country_event = {
+	id = new_ENG.3
+	title = new_ENG.3.t
+	desc = new_ENG.3.d
+	picture = GFX_news_event_marina_01
+
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+	tag = ENG
+	is_puppet = no
+	FRA = {is_in_faction_with = ENG}
+
+	}
+
+	mean_time_to_happen = {
+		days = 25
+	}
+	
+	option = { # OptionA
+		name = new_ENG.3.a
+		ai_chance = { factor = 95
+					modifier = {
+				factor = 100					
+				FRA = { is_ai = no }
+							}
+					}
+			ENG = { add_political_power = -100 }
+			FRA = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 6000 producer = FRA }}
+			FRA = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 2000 producer = FRA }}
+			ENG = { army_experience = 50 }
+			FRA = { army_experience = 25 }
+			hidden_effect = {
+		set_global_flag = eng_flag1 
+		FRA = { country_event = { id = new_ENG.4 } }
+			}
+		}	
+			
+			
+	option = { # OptionA
+		name = new_ENG.3.b
+		ai_chance = { factor = 5 }
+		
+		}		
+			
+			
+			
+	}
+
+
+#############フランス側確認１##################
+country_event = {
+	id = new_ENG.4
+	title = new_ENG.4.t
+	desc = new_ENG.4.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.4.a
+		custom_effect_tooltip = new_ENG.4_tt
+		}
+
+	}
+
+
+
+#########フランス支援２################
+country_event = {
+	id = new_ENG.5
+	title = new_ENG.5.t
+	desc = new_ENG.5.d
+	picture = GFX_news_event_marina_01
+
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+	tag = ENG
+	is_puppet = no
+	FRA = {is_in_faction_with = ENG}
+	has_global_flag = eng_flag1
+	}
+
+	mean_time_to_happen = {
+		days = 40
+	}
+	
+	option = { # OptionA
+		name = new_ENG.3.a
+		ai_chance = { factor = 85
+					modifier = {
+				factor = 100					
+				FRA = { is_ai = no }
+							}
+					}
+			ENG = { add_political_power = -100 }
+			ENG = { add_manpower = -100000 }
+			hidden_effect = {
+			ENG = { remove_ideas = hard_work_sp }
+			FRA = { remove_ideas = hard_work_sp2 }
+			}
+			ENG = { add_timed_idea = {idea = hard_work_sp days = 90} }
+			FRA = { add_timed_idea = {idea = hard_work_sp2 days = 120} }
+			hidden_effect = {
+		set_global_flag = eng_flag2 
+		FRA = { country_event = { id = new_ENG.6 } }
+			}
+			
+		}	
+			
+	option = { # OptionA
+		name = new_ENG.3.b
+		ai_chance = { factor = 5 }
+		
+		}		
+			
+			
+			
+	}
+
+
+
+
+#############フランス側確認2####################################
+country_event = {
+	id = new_ENG.6
+	title = new_ENG.6.t
+	desc = new_ENG.6.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.4.a
+		custom_effect_tooltip = new_ENG.6_tt
+		}
+
+	}
+
+
+
+
+
+
+#########フランス支援３################
+country_event = {
+	id = new_ENG.7
+	title = new_ENG.7.t
+	desc = new_ENG.7.d
+	picture = GFX_news_event_marina_01
+
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+	tag = ENG
+	is_puppet = no
+	FRA = {is_in_faction_with = ENG}
+	has_global_flag = eng_flag2
+	}
+
+	mean_time_to_happen = {
+		days = 35
+	}
+	
+	option = { # OptionA
+		name = new_ENG.3.a
+		ai_chance = { factor = 75
+					modifier = {
+				factor = 100					
+				FRA = { is_ai = no }
+							}
+					}
+			ENG = { add_political_power = -300 }
+			ENG = { add_timed_idea = {idea = kenkyuu days = 90} }
+			FRA = { add_timed_idea = {idea = sisyu_sp days = 365} }
+			custom_effect_tooltip = new_ENG.7_tt
+			hidden_effect = {
+		FRA = { load_oob = HoC_fra_dif }
+		FRA = { country_event = { id = new_ENG.8 } }
+			}
+		}	
+			
+			
+	option = { # OptionA
+		name = new_ENG.3.b
+		ai_chance = { factor = 5 }
+		
+		}		
+			
+			
+			
+	}
+
+
+#############フランス側確認2####################################
+country_event = {
+	id = new_ENG.8
+	title = new_ENG.8.t
+	desc = new_ENG.8.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.4.a
+		custom_effect_tooltip = new_ENG.8_tt
+		}
+
+	}
+
+
+
+
+
+
+
+
+#########ドイツがヴォイスドラマキカクへ参加したい################
+country_event = {
+	id = new_ENG.9
+	title = new_ENG.9.t
+	desc = new_ENG.9.d
+	picture = GFX_news_event_marina_01
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.3.a
+		ai_chance = { factor = 100}
+			ENG = {add_to_faction = GER }
+			news_event = { hours = 1 id = news2.34 }
+		}	
+			
+			
+	option = { # OptionA
+		name = new_ENG.3.b
+		ai_chance = { factor = 0 }
+		
+		}		
+			
+			
+			
+	}
+
+
+#########敵法律編集################
+country_event = {
+	id = new_ENG.10
+	title = new_ENG.10.t
+	desc = new_ENG.10.d
+	picture = GFX_report_event_military_planning
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.10.a
+		add_ideas = civilian_economy
+		add_ideas = free_trade
+		}	
+	}
+
+
+#########欧州絶叫################
+country_event = {
+	id = new_ENG.11
+	title = new_ENG.11.t
+	desc = new_ENG.11.d
+	picture = GFX_report_event_military_planning
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.11.a
+		hidden_effect = {
+		ENG = { set_state_controller = 56
+				set_state_controller = 58
+				set_state_controller = 59
+				load_oob = eng_night
+				}
+			}
+		}	
+	}
+
+#########地中海の悪夢################
+country_event = {
+	id = new_ENG.12
+	title = new_ENG.12.t
+	desc = new_ENG.12.d
+	picture = GFX_report_event_military_planning
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.12.a
+		add_timed_idea = {idea = ENG_newtis7 days = 90}
+		}	
+	}
+
+	
+	
+#########YMN姉貴を誑かす################
+country_event = {
+	id = new_ENG.13
+	title = new_ENG.13.t
+	desc = new_ENG.13.d
+	picture = GFX_report_event_military_planning
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.13.a
+		add_timed_idea = {idea = gyokusai_sp days = 60}
+		create_wargoal = {type = annex_everything target = SOV}
+		set_country_flag = ymn_die
+		}	
+	}	
+	
+	
+	
+#########KNN姉貴を誑かす################
+country_event = {
+	id = new_ENG.14
+	title = new_ENG.14.t
+	desc = new_ENG.14.d
+	picture = GFX_report_event_military_planning
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.14.a
+		add_timed_idea = {idea = gyokusai_sp days = 60}
+		create_wargoal = {type = annex_everything target = RAJ}
+		create_wargoal = {type = annex_everything target = GER}
+		create_wargoal = {type = annex_everything target = JAP}
+		}	
+	}	
+	
+	
+	
+#########HZNの嫌がらせ################
+country_event = {
+	id = new_ENG.15
+	title = new_ENG.15.t
+	desc = new_ENG.15.d
+	picture = GFX_report_event_military_planning
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.15.a
+		add_timed_idea = {idea = great_depression days = 60}
+		}	
+	}
+
+
+
+#########傀儡支援################
+country_event = {
+	id = new_ENG.16
+	title = new_ENG.16.t
+	desc = new_ENG.16.d
+	picture = GFX_report_event_generic_funeral
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = "OK"
+		every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+		}	
+	}
+
+
+
+#########傀儡支援################
+country_event = {
+	id = new_ENG.17
+	title = new_ENG.16.t
+	desc = new_ENG.16.d
+	picture = GFX_report_event_generic_funeral
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = "OK"
+		add_timed_idea = {idea = hard_work_sp3 days = 90}
+		}	
+	}
+	
+	
+#########傀儡支援################
+country_event = {
+	id = new_ENG.18
+	title = new_ENG.16.t
+	desc = new_ENG.16.d
+	picture = GFX_report_event_generic_funeral
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = "OK"
+		set_equipment_fraction = 1.25
+		add_manpower = 750000
+		}	
+	}	
+
+
+#########スタイルチェンジ################
+country_event = {
+	id = new_ENG.19
+	title = new_ENG.19.t
+	desc = new_ENG.19.d
+	picture = GFX_report_event_generic_funeral
+
+	is_triggered_only = yes
+	
+	option = { # パチュリー
+		name = new_ENG.19.a
+		ai_chance = { 
+		factor = 5
+		
+		modifier = {
+			factor = 25
+			has_war = no
+			}
+		}
+		
+		create_country_leader = {
+			name = "ENG_tis_pcl"
+			desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+			picture = "TIS.dds"
+			#picture = "GFX_tis"
+			expire = "1938.1.1"
+			ideology = conservatism
+			traits = {
+				trait_kikaku sea_buster cookie_leader
+			}
+		}
+		create_country_leader = {
+			name = "ENG_tis_pcl_2"
+			desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+			picture = "TIS.dds"
+			#picture = "GFX_tis"
+			expire = "1938.1.1"
+			ideology = fascism_ideology
+			traits = {
+				trait_kikaku sea_buster cookie_leader
+			}
+		}
+		create_country_leader = {
+			name = "ENG_tis_pcl_3"
+			desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+			picture = "TIS.dds"
+			#picture = "GFX_tis"
+			expire = "1938.1.1"
+			ideology = leninism
+			traits = {
+				trait_kikaku sea_buster cookie_leader
+			}
+		}
+	}
+	
+	
+	
+	option = { # えーりん
+		name = new_ENG.19.b
+		ai_chance = { 
+		factor = 5
+		
+		modifier = {
+			factor = 20
+			has_war = yes
+			}
+		modifier = {
+			factor = 25
+			has_war = yes
+			FRA = { has_capitulated = no }
+			}
+		}
+		
+		create_country_leader = {
+			name = "ENG_tis_eln"
+			desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+			picture = "erntis2.dds"
+			#picture = "GFX_tis"
+			expire = "1938.1.1"
+			ideology = conservatism
+			traits = {
+				tiseln sea_buster cookie_leader
+			}
+		}
+		create_country_leader = {
+			name = "ENG_tis_eln_2"
+			desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+			picture = "erntis2.dds"
+			#picture = "GFX_tis"
+			expire = "1938.1.1"
+			ideology = fascism_ideology
+			traits = {
+				tiseln sea_buster cookie_leader
+			}
+		}
+		create_country_leader = {
+			name = "ENG_tis_eln_3"
+			desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+			picture = "erntis2.dds"
+			#picture = "GFX_tis"
+			expire = "1938.1.1"
+			ideology = leninism
+			traits = {
+				tiseln sea_buster cookie_leader
+			}
+		}
+	}
+	
+	
+	
+	option = { # ALCTIS？
+		name = new_ENG.19.c
+		ai_chance = { 
+		factor = 5
+		
+		modifier = {
+			factor = 10
+			has_war = yes
+			}
+		modifier = {
+			factor = 50
+			has_war = yes
+			FRA = { has_capitulated = yes }
+			}
+		modifier = {
+			factor = 99
+			has_war = yes
+			has_war_with = GER
+			date > 1938.4.1
+			}
+		}
+		
+		create_country_leader = {
+			name = "ENG_tis_alc"
+			desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+			picture = "alctis2.dds"
+			#picture = "GFX_tis"
+			expire = "1938.1.1"
+			ideology = conservatism
+			traits = {
+				tisalc cookie_leader
+			}
+		}
+		create_country_leader = {
+			name = "ENG_tis_alc_2"
+			desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+			picture = "alctis2.dds"
+			#picture = "GFX_tis"
+			expire = "1938.1.1"
+			ideology = fascism_ideology
+			traits = {
+				tisalc cookie_leader
+			}
+		}
+		create_country_leader = {
+			name = "ENG_tis_alc_3"
+			desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+			picture = "alctis2.dds"
+			#picture = "GFX_tis"
+			expire = "1938.1.1"
+			ideology = leninism
+			traits = {
+				tisalc cookie_leader
+			}
+		}
+	}
+
+
+
+
+
+
+
+
+
+		
+	}
+
+#########HZNがイタリアに攻めてきた！！################
+country_event = {
+	id = new_ENG.20
+	title = new_ENG.20.t
+	desc = new_ENG.20.d
+	picture = GFX_event_hzn1
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.20.a
+		
+		}	
+	}
+
+
+
+
+
+
+
+##################################		リバプール　探索
+country_event = {
+	id = new_ENG.21
+	title = new_ENG.21.t
+	desc = new_ENG.21.d
+	picture = GFX_event_eng_project2
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_ENG.21.a
+		clr_country_flag = eng_project_tanken_flag
+		}	
+	}			

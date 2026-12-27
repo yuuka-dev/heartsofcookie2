@@ -1,0 +1,160 @@
+characters = {
+	IKD_HONBU = {
+		name = IKD_HONBU
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IKD/honbu.dds"
+			}
+			army = {
+				large = "gfx/leaders/IKD/honbu.dds"
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = { honbu }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { honbu }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { honbu }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+
+	}
+	IKD_IKEDA = {
+		name = IKD_IKEDA
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IKD/ikeda.dds"
+			}
+			army = {
+				large = "gfx/leaders/IKD/ikeda.dds"
+				small="gfx/interface/ideas/portrait_ikeda.dds"
+			}
+		}
+		
+		field_marshal={
+			traits = { offensive_doctrine brilliant_strategist career_officer infantry_officer trait_reckless }
+			skill = 90
+			attack_skill = 74
+			defense_skill = 71
+			planning_skill = 100
+			logistics_skill = 99
+		}
+	}
+	IKD_HISAMOTO = {
+		name = IKD_HISAMOTO
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IKD/hisamoto.dds"
+			}
+			army = {
+				large = "gfx/leaders/IKD/hisamoto.dds"
+				small="gfx/interface/ideas/portrait_hisamoto.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { winter_specialist armor_officer media_personality war_hero }
+			skill = 80
+			attack_skill = 81
+			defense_skill =79
+			planning_skill = 88
+			logistics_skill = 87
+		}
+	}
+	IKD_RIE = {
+		name = IKD_RIE
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IKD/rie.dds"
+			}
+			army = {
+				large = "gfx/leaders/IKD/rie.dds"
+				small="gfx/interface/ideas/portrait_rie.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { armor_officer politically_connected brilliant_strategist trait_reckless }
+			skill = 80
+			attack_skill = 88
+			defense_skill =90
+			planning_skill = 75
+			logistics_skill = 70
+		}
+	}
+	IKD_HUSAKO = {
+		name = IKD_HUSAKO
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IKD/husako.dds"
+			}
+			army = {
+				large = "gfx/leaders/IKD/husako.dds"
+				small="gfx/interface/ideas/portrait_husako.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { infantry_officer }
+			skill = 92
+			attack_skill = 91
+			defense_skill =90
+			planning_skill = 90
+			logistics_skill = 85
+		}
+	}
+	IKD_ISHIKAWA = {
+		name = IKD_ISHIKAWA
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IKD/ishikawa.dds"
+			}
+			army = {
+				large = "gfx/leaders/IKD/ishikawa.dds"
+				small="gfx/interface/ideas/portrait_ishikawa.dds"
+			}
+		}
+		
+		navy_leader={
+			traits = { hunter_killer }
+			skill = 80
+			attack_skill = 95
+			defense_skill = 71
+			maneuvering_skill = 55
+			coordination_skill = 66
+		}
+	}
+	IKD_KURATI = {
+		name = IKD_KURATI
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IKD/kurati.dds"
+			}
+			army = {
+				large = "gfx/leaders/IKD/kurati.dds"
+				small="gfx/interface/ideas/portrait_kurati.dds"
+			}
+		}
+		
+		navy_leader={
+			traits = { hunter_killer }
+			skill = 75
+			attack_skill = 75
+			defense_skill = 70
+			maneuvering_skill = 75
+			coordination_skill = 70
+		}
+	}
+	
+}
+	

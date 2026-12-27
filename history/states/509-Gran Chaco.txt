@@ -1,0 +1,28 @@
+
+state={
+	id=509
+	name="STATE_509" # Chaco Australis
+	manpower = 7004241
+	
+	state_category = megalopolis2
+	
+	resources={
+		tungsten=35 # was: 46
+		steel=68 # was: 8
+	}
+
+	history={
+		owner = ARG
+		buildings = {
+			infrastructure = 8
+			arms_factory = 12
+			industrial_complex = 10
+		}
+		add_core_of = ARG
+	}
+
+	provinces={
+		2106 2208 5143 5213 8169 8255 10944 10965 10986 12922 12943 
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,430 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		isr_riarism = {#syamuの人気による影響
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_defence_factor = 0.25
+				army_morale_factor = 0.15
+				attrition = -0.1
+				planning_speed = -0.10
+			}
+			
+		}
+		
+		isr_basaka = {#syamuの人気による影響
+			picture = generic_volunteer_expedition_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.25
+				army_morale_factor = 0.15
+				attrition = -0.1
+				max_planning = -0.10
+			}
+			
+		}
+		
+		
+		isr_believer = {#syamuの人気による影響
+			picture = all_adults_serve
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.10
+				army_infantry_defence_factor = 0.1
+				enemy_army_bonus_air_superiority_factor = -0.05
+				experience_gain_army = 0.05
+			}
+			
+		}
+		
+		isr_redstyle = {#syamuの人気による影響
+			picture = generic_communist_army
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.1
+				air_cas_present_factor = 0.25
+				army_armor_attack_factor = 0.15
+				army_armor_defence_factor = 0.10
+			}
+			
+		}
+		
+		isr_go_saikou = {#syamuの人気による影響
+			picture = chi_army_corruption3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.5
+				drift_defence_factor = 0.50
+				subversive_activites_upkeep = -0.50
+				non_core_manpower = 0.16
+			}
+			
+		}
+		
+		isr_freedom = {#syamuの人気による影響
+			picture = chi_war_of_resistance
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				#partisan_effect = 0.75
+				army_speed_factor = 0.05
+			}
+			
+		}
+		
+		isr_gunkoku = {#syamuの人気による影響
+			picture = chi_wargaming_division
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription = 0.05
+			}
+			
+		}
+		
+		isr_power = {#syamuの人気による影響
+			picture = springfield_armory
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+					army_attack_factor = 0.55
+					attrition = 0.15
+			}
+			
+		}
+		
+		
+		isr_god1 = {#syamuの人気による影響
+			picture = tfv_can_conscription_crisis
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+					political_power_factor = 0.25
+					enemy_justify_war_goal_time = 0.35
+					air_ace_generation_chance_factor = 0.20
+			}
+			
+		}
+		
+		isr_god2 = {#syamuの人気による影響
+			picture = generic_acquire_tanks
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+					army_armor_attack_factor = 0.50
+					army_armor_defence_factor = 0.25
+					army_armor_speed_factor = 0.10
+					motorized_attack_factor = 0.20
+					motorized_defence_factor = 0.15
+			}
+			
+		}
+		
+		
+		isr_god3 = {#syamuの人気による影響
+			picture = jap_supremacy_of_technology
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+					training_time_army_factor = -0.20
+					army_org = 25
+					political_power_gain = 0.5
+					mobilization_speed = 1
+					justify_war_goal_time = -0.25
+					conscription = 0.05
+			}
+			
+		}
+		
+		
+		isr_god4 = {#syamuの人気による影響
+			picture = prc_the_long_march2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+					land_reinforce_rate = 0.1
+					supply_consumption_factor = -0.20
+					army_core_attack_factor = 0.35
+					army_core_defence_factor = 0.25
+					army_attack_factor = 0.25
+					army_defence_factor = 0.20
+						
+			}
+			
+		}
+		
+		
+		isr_god5 = {#syamuの人気による影響
+			picture = prc_the_long_march
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+					army_org_Factor = -0.25
+					army_attack_factor = -0.25
+					army_defence_factor = -0.25		
+			}
+			
+		}
+		
+		
+		isr_god6 = {#syamuの人気による影響
+			picture = hun_hungarian_monarchy_democratic
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+					army_org = 30
+					army_core_defence_factor = 0.75
+					conscription = 0.25
+					army_attack_factor = 0.5
+					army_defence_factor = 0.5
+			}
+			
+		}
+		
+		
+		isr_kyoudan = {#syamuの人気による影響
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+					production_factory_efficiency_gain_factor = 0.05
+					production_factory_start_efficiency_factor = 0.05
+					industrial_capacity_factory = 0.1
+					production_speed_buildings_factor = 0.1
+			}
+			
+		}
+		
+		isr_kyoudan2 = {#syamuの人気による影響
+			picture = civilian_economy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+					production_factory_max_efficiency_factor = 0.20
+					line_change_production_efficiency_factor = 0.2
+					production_speed_buildings_factor = 0.20
+					industrial_capacity_factory = 0.20
+			}
+			
+		}
+		
+		isr_kaihatu13 = {#syamuの人気による影響
+			picture = chi_hyper_inflation2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+					consumer_goods_factor = -0.05
+			}
+			
+		}
+		
+		
+		isr_kaihatu14 = {#syamuの人気による影響
+			picture = chi_hyper_inflation3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+			}
+		}
+		
+		
+		isr_debahu1 = {#syamuの人気による影響
+			picture = generic_industrial_concern_1
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.15
+				stability_weekly = -0.025
+				war_support_weekly = -0.025
+				industrial_capacity_factory = -0.15
+				production_speed_buildings_factor = -0.1
+			}
+			
+		}
+		
+		
+		isr_debahu2 = {#syamuの人気による影響
+			picture = generic_communist_army
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = -0.10
+				production_factory_max_efficiency_factor = -0.05
+				production_factory_start_efficiency_factor = -0.05
+				consumer_goods_factor = 0.05
+			}
+			
+		}
+		
+		
+		
+		
+		
+		
+	}
+	
+	hidden_ideas = {
+	
+		
+	}
+}
+		

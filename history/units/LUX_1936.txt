@@ -1,0 +1,333 @@
+﻿division_template = {
+				name = "幸福安心黙示録" 
+
+				regiments = {
+					lux_inf = { x = 0 y = 0 }
+					lux_inf = { x = 0 y = 1 }
+					lux_inf = { x = 0 y = 2 }
+					lux_inf = { x = 0 y = 3 }
+					lux_inf = { x = 0 y = 4 }
+					
+					lux_inf = { x = 1 y = 0 }
+					lux_inf = { x = 1 y = 1 }
+					lux_inf = { x = 1 y = 2 }
+					lux_inf = { x = 1 y = 3 }
+					lux_inf = { x = 1 y = 4 }
+					
+					motorized_ger = { x = 2 y = 0 }
+					motorized_ger = { x = 2 y = 1 }
+					motorized_ger = { x = 2 y = 2 }
+					motorized_ger = { x = 2 y = 3 }
+					motorized_ger = { x = 2 y = 4 }
+					
+					motorized_ger = { x = 3 y = 0 }
+					motorized_ger = { x = 3 y = 1 }
+					motorized_ger = { x = 3 y = 2 }
+					motorized_ger = { x = 3 y = 3 }
+					motorized_ger = { x = 3 y = 4 }
+					
+					motorized_ger = { x = 4 y = 0 }
+					motorized_ger = { x = 4 y = 1 }
+					motorized_ger = { x = 4 y = 2 }
+					motorized_ger = { x = 4 y = 3 }
+					motorized_ger = { x = 4 y = 4 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+			
+
+
+units = {
+	division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+division = {
+		name = "幸福安心黙示録"
+		location = 6583
+		division_template = "幸福安心黙示録"
+		start_experience_factor = 5
+		start_equipment_factor = 1
+	}
+
+}

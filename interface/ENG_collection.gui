@@ -1,0 +1,53 @@
+###these are all visual icons, text, buttons, background, etc are located in the purchase menu options############# 
+guiTypes = {
+
+
+	
+	
+containerWindowType = {
+		name = "ENG_collection_back_container"
+		#position = {x=100 y=80}
+		size = { width=1360 height=750 }
+		orientation = center
+		#show_position = { x= 535 y = 78 }
+		#show_animation_type = decelerated
+		#hide_animation_type = accelerated
+		animation_time = 300
+		click_to_front = yes
+		moveable = yes 
+
+		#hide_sound = menu_close_window
+		show_sound = menu_open_window
+		
+		iconType ={
+			name ="ENG_collection__bg"
+			spriteType = "GFX_tiled_paper_w_frame_bg"
+		}
+		
+		buttonType = {
+			name = "ENG_collection_exit_button" 
+			position = {x=50 y=20}	
+			spriteType = "GFX_closebutton"
+			shortcut = "ESCAPE"
+		}
+		
+
+		
+
+		
+		
+	
+		
+	}
+
+	
+
+
+
+	
+
+
+
+	
+
+}

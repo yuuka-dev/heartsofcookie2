@@ -1,0 +1,1082 @@
+﻿add_namespace = heika
+
+
+
+##############レッドコート############
+country_event = {
+	id = heika.1
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry = 1
+					}
+				remove_ideas = hohei_1
+				set_country_flag = hohei_1_tt
+				
+				
+				
+				
+			division_template = {
+				name = "レッド・アクシード・マスケッター"
+
+				regiments = {
+					hohei_inf = { x = 0 y = 0 }
+					hohei_inf = { x = 0 y = 1 }
+					hohei_inf = { x = 0 y = 2 }
+					hohei_inf = { x = 0 y = 3 }
+					hohei_inf = { x = 0 y = 4 }
+					hohei_inf = { x = 1 y = 0 }
+					hohei_inf = { x = 1 y = 1 }
+					hohei_inf = { x = 1 y = 2 }
+					hohei_inf = { x = 1 y = 3 }
+					hohei_inf = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+##############雑賀衆############
+country_event = {
+	id = heika.2
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry2 = 1
+					}
+				remove_ideas = hohei_2
+				set_country_flag = hohei_2_tt
+				
+				
+			division_template = {
+				name = "雑賀衆"
+
+				regiments = {
+					hohei_inf2 = { x = 0 y = 0 }
+					hohei_inf2 = { x = 0 y = 1 }
+					hohei_inf2 = { x = 0 y = 2 }
+					hohei_inf2 = { x = 0 y = 3 }
+					hohei_inf2 = { x = 0 y = 4 }
+					hohei_inf2 = { x = 1 y = 0 }
+					hohei_inf2 = { x = 1 y = 1 }
+					hohei_inf2 = { x = 1 y = 2 }
+					hohei_inf2 = { x = 1 y = 3 }
+					hohei_inf2 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+##############アイアンナイト############
+country_event = {
+	id = heika.3
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry3 = 1
+					}
+				remove_ideas = hohei_3
+				set_country_flag = hohei_3_tt
+				
+				
+			division_template = {
+				name = "アイアンナイト"
+
+				regiments = {
+					hohei_inf3 = { x = 0 y = 0 }
+					hohei_inf3 = { x = 0 y = 1 }
+					hohei_inf3 = { x = 0 y = 2 }
+					hohei_inf3 = { x = 0 y = 3 }
+					hohei_inf3 = { x = 0 y = 4 }
+					hohei_inf3 = { x = 1 y = 0 }
+					hohei_inf3 = { x = 1 y = 1 }
+					hohei_inf3 = { x = 1 y = 2 }
+					hohei_inf3 = { x = 1 y = 3 }
+					hohei_inf3 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+##############重装歩兵############
+country_event = {
+	id = heika.4
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry4 = 1
+					}
+				remove_ideas = hohei_4
+				set_country_flag = hohei_4_tt
+				
+				
+			division_template = {
+				name = "重装歩兵"
+
+				regiments = {
+					hohei_inf4 = { x = 0 y = 0 }
+					hohei_inf4 = { x = 0 y = 1 }
+					hohei_inf4 = { x = 0 y = 2 }
+					hohei_inf4 = { x = 0 y = 3 }
+					hohei_inf4 = { x = 0 y = 4 }
+					hohei_inf4 = { x = 1 y = 0 }
+					hohei_inf4 = { x = 1 y = 1 }
+					hohei_inf4 = { x = 1 y = 2 }
+					hohei_inf4 = { x = 1 y = 3 }
+					hohei_inf4 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+##############アクシード魔法兵############
+country_event = {
+	id = heika.5
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry5 = 1
+					}
+				remove_ideas = hohei_5
+				set_country_flag = hohei_5_tt
+				
+				
+			division_template = {
+				name = "アクシード魔法兵"
+
+				regiments = {
+					hohei_inf5 = { x = 0 y = 0 }
+					hohei_inf5 = { x = 0 y = 1 }
+					hohei_inf5 = { x = 0 y = 2 }
+					hohei_inf5 = { x = 0 y = 3 }
+					hohei_inf5 = { x = 0 y = 4 }
+					hohei_inf5 = { x = 1 y = 0 }
+					hohei_inf5 = { x = 1 y = 1 }
+					hohei_inf5 = { x = 1 y = 2 }
+					hohei_inf5 = { x = 1 y = 3 }
+					hohei_inf5 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+##############アクシードバトルメカ############
+country_event = {
+	id = heika.6
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry6 = 1
+					}
+				remove_ideas = hohei_6
+				set_country_flag = hohei_6_tt
+				
+				
+				
+			division_template = {
+				name = "アクシードバトルメカ"
+
+				regiments = {
+					hohei_inf6 = { x = 0 y = 0 }
+					hohei_inf6 = { x = 0 y = 1 }
+					hohei_inf6 = { x = 0 y = 2 }
+					hohei_inf6 = { x = 0 y = 3 }
+					hohei_inf6 = { x = 0 y = 4 }
+					hohei_inf6 = { x = 1 y = 0 }
+					hohei_inf6 = { x = 1 y = 1 }
+					hohei_inf6 = { x = 1 y = 2 }
+					hohei_inf6 = { x = 1 y = 3 }
+					hohei_inf6 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+
+##############禁忌の双子############
+country_event = {
+	id = heika.7
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry7 = 1
+					}
+				remove_ideas = hohei_7
+				set_country_flag = hohei_7_tt
+				
+			
+			division_template = {
+				name = "禁忌の双子"
+
+				regiments = {
+					hohei_inf7 = { x = 0 y = 0 }
+					hohei_inf7 = { x = 0 y = 1 }
+					hohei_inf7 = { x = 0 y = 2 }
+					hohei_inf7 = { x = 0 y = 3 }
+					hohei_inf7 = { x = 0 y = 4 }
+					hohei_inf7 = { x = 1 y = 0 }
+					hohei_inf7 = { x = 1 y = 1 }
+					hohei_inf7 = { x = 1 y = 2 }
+					hohei_inf7 = { x = 1 y = 3 }
+					hohei_inf7 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+##############喘息少女############
+country_event = {
+	id = heika.8
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry8 = 1
+					}
+				remove_ideas = hohei_8
+				set_country_flag = hohei_8_tt
+				
+				
+			division_template = {
+				name = "喘息少女"
+
+				regiments = {
+					hohei_inf8 = { x = 0 y = 0 }
+					hohei_inf8 = { x = 0 y = 1 }
+					hohei_inf8 = { x = 0 y = 2 }
+					hohei_inf8 = { x = 0 y = 3 }
+					hohei_inf8 = { x = 0 y = 4 }
+					hohei_inf8 = { x = 1 y = 0 }
+					hohei_inf8 = { x = 1 y = 1 }
+					hohei_inf8 = { x = 1 y = 2 }
+					hohei_inf8 = { x = 1 y = 3 }
+					hohei_inf8 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+##############リザードマン############
+country_event = {
+	id = heika.9
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry9 = 1
+					}
+				remove_ideas = hohei_9
+				set_country_flag = hohei_9_tt
+				
+				
+				
+			division_template = {
+				name = "リザードマン"
+
+				regiments = {
+					hohei_inf9 = { x = 0 y = 0 }
+					hohei_inf9 = { x = 0 y = 1 }
+					hohei_inf9 = { x = 0 y = 2 }
+					hohei_inf9 = { x = 0 y = 3 }
+					hohei_inf9 = { x = 0 y = 4 }
+					hohei_inf9 = { x = 1 y = 0 }
+					hohei_inf9 = { x = 1 y = 1 }
+					hohei_inf9 = { x = 1 y = 2 }
+					hohei_inf9 = { x = 1 y = 3 }
+					hohei_inf9 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+##############エイリアン############
+country_event = {
+	id = heika.10
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry10 = 1
+					}
+				remove_ideas = hohei_10
+				set_country_flag = hohei_10_tt
+				
+				
+			division_template = {
+				name = "エイリアン"
+
+				regiments = {
+					hohei_inf10 = { x = 0 y = 0 }
+					hohei_inf10 = { x = 0 y = 1 }
+					hohei_inf10 = { x = 0 y = 2 }
+					hohei_inf10 = { x = 0 y = 3 }
+					hohei_inf10 = { x = 0 y = 4 }
+					hohei_inf10 = { x = 1 y = 0 }
+					hohei_inf10 = { x = 1 y = 1 }
+					hohei_inf10 = { x = 1 y = 2 }
+					hohei_inf10 = { x = 1 y = 3 }
+					hohei_inf10 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+##############バイキング############
+country_event = {
+	id = heika.11
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry11 = 1
+					}
+				remove_ideas = hohei_11
+				set_country_flag = hohei_11_tt
+				
+				
+				
+			division_template = {
+				name = "バイキング"
+
+				regiments = {
+					hohei_inf11 = { x = 0 y = 0 }
+					hohei_inf11 = { x = 0 y = 1 }
+					hohei_inf11 = { x = 0 y = 2 }
+					hohei_inf11 = { x = 0 y = 3 }
+					hohei_inf11 = { x = 0 y = 4 }
+					hohei_inf11 = { x = 1 y = 0 }
+					hohei_inf11 = { x = 1 y = 1 }
+					hohei_inf11 = { x = 1 y = 2 }
+					hohei_inf11 = { x = 1 y = 3 }
+					hohei_inf11 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+##############土方工兵############
+country_event = {
+	id = heika.12
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					hohei_infantry12 = 1
+					}
+				remove_ideas = hohei_12
+				set_country_flag = hohei_12_tt
+			
+			
+			
+			division_template = {
+				name = "土方工兵"
+
+				regiments = {
+					hohei_inf12 = { x = 0 y = 0 }
+					hohei_inf12 = { x = 0 y = 1 }
+					hohei_inf12 = { x = 0 y = 2 }
+					hohei_inf12 = { x = 0 y = 3 }
+					hohei_inf12 = { x = 0 y = 4 }
+					hohei_inf12 = { x = 1 y = 0 }
+					hohei_inf12 = { x = 1 y = 1 }
+					hohei_inf12 = { x = 1 y = 2 }
+					hohei_inf12 = { x = 1 y = 3 }
+					hohei_inf12 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+
+##############マシンファイター############
+country_event = {
+	id = heika.13
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry = 1
+					}
+				remove_ideas = sensya_1
+				set_country_flag = sensya_1_tt
+			
+			
+			
+			division_template = {
+				name = "マシンファイター"
+
+				regiments = {
+					sensya_inf = { x = 0 y = 0 }
+					sensya_inf = { x = 0 y = 1 }
+					sensya_inf = { x = 0 y = 2 }
+					sensya_inf = { x = 0 y = 3 }
+					sensya_inf = { x = 0 y = 4 }
+					sensya_inf = { x = 1 y = 0 }
+					sensya_inf = { x = 1 y = 1 }
+					sensya_inf = { x = 1 y = 2 }
+					sensya_inf = { x = 1 y = 3 }
+					sensya_inf = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+
+##############タンクハンター############
+country_event = {
+	id = heika.14
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry2 = 1
+					}
+				remove_ideas = sensya_2
+				set_country_flag = sensya_2_tt
+			
+			
+			
+			division_template = {
+				name = "タンクハンター"
+
+				regiments = {
+					sensya_inf2 = { x = 0 y = 0 }
+					sensya_inf2 = { x = 0 y = 1 }
+					sensya_inf2 = { x = 0 y = 2 }
+					sensya_inf2 = { x = 0 y = 3 }
+					sensya_inf2 = { x = 0 y = 4 }
+					sensya_inf2 = { x = 1 y = 0 }
+					sensya_inf2 = { x = 1 y = 1 }
+					sensya_inf2 = { x = 1 y = 2 }
+					sensya_inf2 = { x = 1 y = 3 }
+					sensya_inf2 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+
+##############ひとくちUFO############
+country_event = {
+	id = heika.15
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry3 = 1
+					}
+				remove_ideas = sensya_3
+				set_country_flag = sensya_3_tt
+			
+			
+			
+			division_template = {
+				name = "ひとくちUFO"
+
+				regiments = {
+					sensya_inf3 = { x = 0 y = 0 }
+					sensya_inf3 = { x = 0 y = 1 }
+					sensya_inf3 = { x = 0 y = 2 }
+					sensya_inf3 = { x = 0 y = 3 }
+					sensya_inf3 = { x = 0 y = 4 }
+					sensya_inf3 = { x = 1 y = 0 }
+					sensya_inf3 = { x = 1 y = 1 }
+					sensya_inf3 = { x = 1 y = 2 }
+					sensya_inf3 = { x = 1 y = 3 }
+					sensya_inf3 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+##############マジノガンダム############
+country_event = {
+	id = heika.16
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry4 = 1
+					}
+				remove_ideas = sensya_4
+				set_country_flag = sensya_4_tt
+			
+			
+			
+			division_template = {
+				name = "マジノガンダム"
+
+				regiments = {
+					sensya_inf4 = { x = 0 y = 0 }
+					sensya_inf4 = { x = 0 y = 1 }
+					sensya_inf4 = { x = 0 y = 2 }
+					sensya_inf4 = { x = 0 y = 3 }
+					sensya_inf4 = { x = 0 y = 4 }
+					sensya_inf4 = { x = 1 y = 0 }
+					sensya_inf4 = { x = 1 y = 1 }
+					sensya_inf4 = { x = 1 y = 2 }
+					sensya_inf4 = { x = 1 y = 3 }
+					sensya_inf4 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+
+##############天道機甲神話(淫夢)############
+country_event = {
+	id = heika.17
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry5 = 1
+					}
+				remove_ideas = sensya_5
+				set_country_flag = sensya_5_tt
+			
+			
+			
+			division_template = {
+				name = "天道機甲神話(淫夢)"
+
+				regiments = {
+					sensya_inf5 = { x = 0 y = 0 }
+					sensya_inf5 = { x = 0 y = 1 }
+					sensya_inf5 = { x = 0 y = 2 }
+					sensya_inf5 = { x = 0 y = 3 }
+					sensya_inf5 = { x = 0 y = 4 }
+					sensya_inf5 = { x = 1 y = 0 }
+					sensya_inf5 = { x = 1 y = 1 }
+					sensya_inf5 = { x = 1 y = 2 }
+					sensya_inf5 = { x = 1 y = 3 }
+					sensya_inf5 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+##############ダイダロス(淫夢)############
+country_event = {
+	id = heika.18
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry6 = 1
+					}
+				remove_ideas = sensya_6
+				set_country_flag = sensya_6_tt
+			
+			
+			
+			division_template = {
+				name = "ダイダロス(淫夢)"
+
+				regiments = {
+					sensya_inf6 = { x = 0 y = 0 }
+					sensya_inf6 = { x = 0 y = 1 }
+					sensya_inf6 = { x = 0 y = 2 }
+					sensya_inf6 = { x = 0 y = 3 }
+					sensya_inf6 = { x = 0 y = 4 }
+					sensya_inf6 = { x = 1 y = 0 }
+					sensya_inf6 = { x = 1 y = 1 }
+					sensya_inf6 = { x = 1 y = 2 }
+					sensya_inf6 = { x = 1 y = 3 }
+					sensya_inf6 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+##############カリョバトラー(淫夢)############
+country_event = {
+	id = heika.19
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry7 = 1
+					}
+				remove_ideas = sensya_7
+				set_country_flag = sensya_7_tt
+			
+			
+			
+			division_template = {
+				name = "カリョバトラー(淫夢)"
+
+				regiments = {
+					sensya_inf7 = { x = 0 y = 0 }
+					sensya_inf7 = { x = 0 y = 1 }
+					sensya_inf7 = { x = 0 y = 2 }
+					sensya_inf7 = { x = 0 y = 3 }
+					sensya_inf7 = { x = 0 y = 4 }
+					sensya_inf7 = { x = 1 y = 0 }
+					sensya_inf7 = { x = 1 y = 1 }
+					sensya_inf7 = { x = 1 y = 2 }
+					sensya_inf7 = { x = 1 y = 3 }
+					sensya_inf7 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+
+##############P114514-MONSTER############
+country_event = {
+	id = heika.20
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry8 = 1
+					}
+				remove_ideas = sensya_8
+				set_country_flag = sensya_8_tt
+			
+			
+			
+			division_template = {
+				name = "P114514-MONSTER"
+
+				regiments = {
+					sensya_inf8 = { x = 0 y = 0 }
+					sensya_inf8 = { x = 0 y = 1 }
+					sensya_inf8 = { x = 0 y = 2 }
+					sensya_inf8 = { x = 0 y = 3 }
+					sensya_inf8 = { x = 0 y = 4 }
+					sensya_inf8 = { x = 1 y = 0 }
+					sensya_inf8 = { x = 1 y = 1 }
+					sensya_inf8 = { x = 1 y = 2 }
+					sensya_inf8 = { x = 1 y = 3 }
+					sensya_inf8 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+
+##############U-シャーク(淫夢)############
+country_event = {
+	id = heika.21
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry9 = 1
+					}
+				remove_ideas = sensya_9
+				set_country_flag = sensya_9_tt
+			
+			
+			
+			division_template = {
+				name = "U-シャーク(淫夢)"
+
+				regiments = {
+					sensya_inf9 = { x = 0 y = 0 }
+					sensya_inf9 = { x = 0 y = 1 }
+					sensya_inf9 = { x = 0 y = 2 }
+					sensya_inf9 = { x = 0 y = 3 }
+					sensya_inf9 = { x = 0 y = 4 }
+					sensya_inf9 = { x = 1 y = 0 }
+					sensya_inf9 = { x = 1 y = 1 }
+					sensya_inf9 = { x = 1 y = 2 }
+					sensya_inf9 = { x = 1 y = 3 }
+					sensya_inf9 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+##############軍艦サウルス(淫夢)############
+country_event = {
+	id = heika.22
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry10 = 1
+					}
+				remove_ideas = sensya_10
+				set_country_flag = sensya_10_tt
+			
+			
+			
+			division_template = {
+				name = "軍艦サウルス(淫夢)"
+
+				regiments = {
+					sensya_inf10 = { x = 0 y = 0 }
+					sensya_inf10 = { x = 0 y = 1 }
+					sensya_inf10 = { x = 0 y = 2 }
+					sensya_inf10 = { x = 0 y = 3 }
+					sensya_inf10 = { x = 0 y = 4 }
+					sensya_inf10 = { x = 1 y = 0 }
+					sensya_inf10 = { x = 1 y = 1 }
+					sensya_inf10 = { x = 1 y = 2 }
+					sensya_inf10 = { x = 1 y = 3 }
+					sensya_inf10 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+
+
+##############化物ゆうひぃ############
+country_event = {
+	id = heika.23
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry11 = 1
+					}
+				remove_ideas = sensya_11
+				set_country_flag = sensya_11_tt
+			
+			
+			
+			division_template = {
+				name = "化物ゆうひぃ"
+
+				regiments = {
+					sensya_inf11 = { x = 0 y = 0 }
+					sensya_inf11 = { x = 0 y = 1 }
+					sensya_inf11 = { x = 0 y = 2 }
+					sensya_inf11 = { x = 0 y = 3 }
+					sensya_inf11 = { x = 0 y = 4 }
+					sensya_inf11 = { x = 1 y = 0 }
+					sensya_inf11 = { x = 1 y = 1 }
+					sensya_inf11 = { x = 1 y = 2 }
+					sensya_inf11 = { x = 1 y = 3 }
+					sensya_inf11 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}
+
+
+
+
+##############唯一神最終決戦兵器############
+country_event = {
+	id = heika.24
+	title = heika.1.t
+	desc = heika.1.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = heika.1.a
+		ai_chance = { factor = 99 }
+			set_technology = {
+					sensya_infantry12 = 1
+					}
+				remove_ideas = sensya_12
+				set_country_flag = sensya_12_tt
+			
+			
+			
+			division_template = {
+				name = "唯一神最終決戦兵器"
+
+				regiments = {
+					sensya_inf12 = { x = 0 y = 0 }
+					sensya_inf12 = { x = 0 y = 1 }
+					sensya_inf12 = { x = 0 y = 2 }
+					sensya_inf12 = { x = 0 y = 3 }
+					sensya_inf12 = { x = 0 y = 4 }
+					sensya_inf12 = { x = 1 y = 0 }
+					sensya_inf12 = { x = 1 y = 1 }
+					sensya_inf12 = { x = 1 y = 2 }
+					sensya_inf12 = { x = 1 y = 3 }
+					sensya_inf12 = { x = 1 y = 4 }
+					}
+			}
+		
+		}
+		
+}

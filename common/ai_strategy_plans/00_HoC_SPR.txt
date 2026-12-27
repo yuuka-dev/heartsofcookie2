@@ -1,0 +1,116 @@
+SPR_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = SPR
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = SPR_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = SPR_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		spr1
+		spr1_1
+		spr1_2
+		spr1_3
+	}
+}
+
+
+#SPR_HRN_AI = {#民主
+#	name = "平野内戦勝利"
+#	desc = "けしからん　私が喝を　入れてやる(新たなスペイン)"
+#
+#	enable = {
+#		original_tag = SPR
+#		OR = {
+#			has_country_flag = SPR_HRN_AI	#ランダム時のフラグ　on_actionで動作を決めている
+#			has_game_rule = {
+#				rule = SPR_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+#				option = HRN		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+#			}
+#		}
+#	}
+#	abort = {
+#		
+#	}
+#
+#	ai_national_focuses = {
+#
+#	}
+#}
+
+
+
+#SPR_KBTIT_AI = {#民主
+#	name = "KBTIT内戦勝利"
+#	desc = "おじさんだとぉ！？お兄さんだろぉ！？もしもさ…俺とスペインの子供が出来たらどうする？ん？共産主義の誕生か？"
+#
+#	enable = {
+#		original_tag = SPR
+#		OR = {
+#			has_country_flag = SPR_KBTIT_AI	#ランダム時のフラグ　on_actionで動作を決めている
+#			has_game_rule = {
+#				rule = SPR_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+#				option = KBTIT		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+#			}
+#		}
+#	}
+#	abort = {
+#		
+#	}
+#
+#	ai_national_focuses = {
+#
+#	}
+#}
+
+
+SPR_HRN_KBTIT_AI = {#民主
+	name = "調教師達の協調"
+	desc = "合体した我々は強いぞ！"
+
+	enable = {
+		original_tag = SPR
+		OR = {
+			has_country_flag = SPR_HRN_KBTIT_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = SPR_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = HRN_KBTIT	#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		spr2
+		spr2_1
+		spr2_2
+		spr2_3
+		spr2_4
+		spr2_5
+		spr2_7
+		spr2_9
+		spr2_11
+		spr2_19
+		spr2_6
+		spr2_14
+		spr2_16
+		spr2_18
+		spr2_20
+		spr2_21
+		spr2_22
+		spr2_23
+		
+	}
+}

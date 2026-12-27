@@ -1,0 +1,74 @@
+hoc_syamu = {
+	sia_live = {
+	
+	
+
+		icon = GFX_youtuber
+		
+		available = {#使用するための条件
+				tag = SIA
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = SIA
+				has_completed_focus = sia1
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 40
+		days_re_enable = 0
+		
+		modifier = {
+			political_power_factor = 0.10
+		}
+		
+		complete_effect = {
+			country_event = { id = h_sia_d.1 days = 0 }
+		}
+		
+		ai_will_do = {
+			factor = 9999
+		}
+	}
+	
+	sia_live2 = {
+	
+
+		icon = GFX_youtuber
+		
+		available = {#使用するための条件
+				tag = SIA
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = SIA
+				has_completed_focus = sia1_1
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		
+		cost = 40
+		days_remove = 25
+		days_re_enable = 0
+		
+		modifier = {
+			political_power_factor = 0.10
+		}
+		
+		complete_effect = {
+			country_event = { id = h_sia_d.12 days = 0 }
+		}
+		
+		ai_will_do = {
+			factor = 9999
+		}
+	}
+	
+}

@@ -1,0 +1,38 @@
+
+state={
+	id=3
+	name="STATE_3"
+	manpower = 96211689
+	resources={
+		aluminium=28
+	}
+
+	state_category = megalopolis3
+
+
+		
+		resources={
+		rubber= 15				# ゴム
+		steel= 22				# 鋼鉄
+		tungsten= 22			# タングステン
+		oil= 16					# 石油
+		aluminium= 18				# アルミ
+	}
+	history={
+		owner = SWI
+		victory_points = { 9620 15 }
+		buildings = {
+			infrastructure = 10
+			arms_factory = 15
+			industrial_complex = 15
+			air_base = 4
+		}
+		add_core_of = SWI
+	}
+
+	provinces={
+		663 9620 11590 11604 11623
+	}
+	
+	local_supplies=0.0
+}

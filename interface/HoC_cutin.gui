@@ -1,0 +1,1062 @@
+guiTypes = {
+	
+	
+	
+
+	
+	
+	
+	containerWindowType = {#純狐カットイン-掌の純光
+		name ="HoC_cutin_window"
+		position = { x= CENTER y =3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= CENTER y =-500}
+		animation_time = 1850
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "JUNKO_cutin"
+			quadTextureSprite ="GFX_JNK_cutin"
+			#position = { x = 200 y =0 }
+			scale = 1.25
+			clicksound = click_checkbox
+			}
+		
+		}
+	
+	
+	containerWindowType = {#純狐カットイン名前-掌の純光
+		name ="HoC_cutin_window3"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1850
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#立ち絵
+			name = "JUNKO_cutin_name"
+			quadTextureSprite ="GFX_JNK_cutin_name"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+	
+		
+		
+		
+		
+	containerWindowType = {#純狐カットイン-地上穢の純化
+		name ="HoC_cutin_window4"
+		position = { x= CENTER y =3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= CENTER y =-500}
+		animation_time = 1850
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "JUNKO_cutin2"
+			quadTextureSprite ="GFX_JNK_cutin2"
+			#position = { x = 200 y =0 }
+			scale = 1.25
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+	containerWindowType = {#純狐カットイン名前-地上穢の純化
+		name ="HoC_cutin_window5"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1850
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#立ち絵
+			name = "JUNKO_cutin_name2"
+			quadTextureSprite ="GFX_JNK_cutin_name2"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+	containerWindowType = {#純狐カットイン-震え凍える星
+		name ="HoC_cutin_window6"
+		position = { x= CENTER y =3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= CENTER y =-500}
+		animation_time = 1850
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "JUNKO_cutin3"
+			quadTextureSprite ="GFX_JNK_cutin3"
+			#position = { x = 200 y =0 }
+			scale = 1.25
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#純狐カットイン名前-震え凍える星
+		name ="HoC_cutin_window7"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1850
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#立ち絵
+			name = "JUNKO_cutin_name3"
+			quadTextureSprite ="GFX_JNK_cutin_name3"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+		
+	containerWindowType = {#純狐カットイン-現代の神霊界
+		name ="HoC_cutin_window8"
+		position = { x= CENTER y =3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= CENTER y =-500}
+		animation_time = 1850
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "JUNKO_cutin4"
+			quadTextureSprite ="GFX_JNK_cutin4"
+			#position = { x = 200 y =0 }
+			scale = 1.25
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#純狐カットイン名前-現代の神霊界
+		name ="HoC_cutin_window9"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1850
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#立ち絵
+			name = "JUNKO_cutin_name4"
+			quadTextureSprite ="GFX_JNK_cutin_name4"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+	containerWindowType = {#ヘカーティアカットイン-月「アポロ反射鏡」
+		name ="HoC_cutin_heka1"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 500 y =50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "HEKA_cutin1"
+			quadTextureSprite ="GFX_heka_cutin"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#ヘカーティアカットイン名前-月「アポロ反射鏡」
+		name ="HoC_heka_cutin_name1"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "heka_cutin_name"
+			quadTextureSprite ="GFX_heka_cutin_name"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+		
+		
+	containerWindowType = {#ヘカーティアカットイン-異界「地獄のノンイデアル弾幕」
+		name ="HoC_cutin_heka2"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 500 y =50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "HEKA_cutin2"
+			quadTextureSprite ="GFX_heka_cutin2"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#ヘカーティアカットイン名前-異界「地獄のノンイデアル弾幕」
+		name ="HoC_heka_cutin_name2"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "heka_cutin_name2"
+			quadTextureSprite ="GFX_heka_cutin_name2"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+	containerWindowType = {#ヘカーティアカットイン-月「ルナティックインパクト」
+		name ="HoC_cutin_heka3"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 500 y =50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "HEKA_cutin3"
+			quadTextureSprite ="GFX_heka_cutin3"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#ヘカーティアカットイン名前-月「ルナティックインパクト」
+		name ="HoC_heka_cutin_name3"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "heka_cutin_name3"
+			quadTextureSprite ="GFX_heka_cutin_name3"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+		
+		
+		
+	containerWindowType = {#クラウンピースカットイン-獄符「ヘルエクリプス」
+		name ="HoC_cutin_crown1"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 500 y =50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "CROWN_cutin1"
+			quadTextureSprite ="GFX_crown_cutin"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#クラウンピースカットイン名前-獄符「ヘルエクリプス」
+		name ="HoC_crown_cutin_name1"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "crown_cutin_name"
+			quadTextureSprite ="GFX_crown_cutin_name"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+		
+		
+		
+	containerWindowType = {#クラウンピースカットイン-獄炎「補給の獄意」
+		name ="HoC_cutin_crown2"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 500 y =50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "CROWN_cutin2"
+			quadTextureSprite ="GFX_crown_cutin2"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#クラウンピースカットイン名前-獄炎「補給の獄意」
+		name ="HoC_crown_cutin_name2"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "crown_cutin_name2"
+			quadTextureSprite ="GFX_crown_cutin_name2"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+		
+		
+	containerWindowType = {#クラウンピースカットイン-「アポロ捏造説」
+		name ="HoC_cutin_crown3"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 500 y =50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "CROWN_cutin3"
+			quadTextureSprite ="GFX_crown_cutin3"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#クラウンピースカットイン名前-「アポロ捏造説」
+		name ="HoC_crown_cutin_name3"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "crown_cutin_name3"
+			quadTextureSprite ="GFX_crown_cutin_name3"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+	containerWindowType = {#隠岐奈カットイン-秘儀「リバースインヴォーカー」
+		name ="HoC_cutin_okina1"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 250 y = -50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "OKINA_cutin1"
+			quadTextureSprite ="GFX_OKN_cutin"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#隠岐奈カットイン名前-秘儀「リバースインヴォーカー」
+		name ="HoC_okina_cutin_name1"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "okina_cutin_name"
+			quadTextureSprite ="GFX_OKN_cutin_name"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+		
+		
+	containerWindowType = {#隠岐奈カットイン-秘儀「無縁の芸能者」
+		name ="HoC_cutin_okina2"
+		position = { x= CENTER y =3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= CENTER y =00}
+		animation_time = 1850
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "OKINA_cutin2"
+			quadTextureSprite ="GFX_OKN_cutin8"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#隠岐奈カットイン名前-秘儀「無縁の芸能者」
+		name ="HoC_okina_cutin_name2"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "okina_cutin_name2"
+			quadTextureSprite ="GFX_OKN_cutin_name2"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+	containerWindowType = {#隠岐奈カットイン-秘儀「裏切りの後方射撃」
+		name ="HoC_cutin_okina3"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 250 y = -50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "OKINA_cutin3"
+			quadTextureSprite ="GFX_OKN_cutin5"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#隠岐奈カットイン名前-秘儀「裏切りの後方射撃」
+		name ="HoC_okina_cutin_name3"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "okina_cutin_name3"
+			quadTextureSprite ="GFX_OKN_cutin_name3"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+		
+		
+		
+	containerWindowType = {#隠岐奈カットイン-「裏・ブリージーチェリーブロッサム」
+		name ="HoC_cutin_okina4"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 250 y = -50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "OKINA_cutin4"
+			quadTextureSprite ="GFX_OKN_cutin"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#隠岐奈カットイン名前-「裏・ブリージーチェリーブロッサム」
+		name ="HoC_okina_cutin_name4"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "okina_cutin_name4"
+			quadTextureSprite ="GFX_OKN_cutin_name4"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+		
+	containerWindowType = {#隠岐奈カットイン-「裏・パーフェクトサマーアイス」
+		name ="HoC_cutin_okina5"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 250 y = -50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "OKINA_cutin5"
+			quadTextureSprite ="GFX_OKN_cutin2"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#隠岐奈カットイン名前-「裏・パーフェクトサマーアイス」
+		name ="HoC_okina_cutin_name5"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "okina_cutin_name5"
+			quadTextureSprite ="GFX_OKN_cutin_name5"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+	containerWindowType = {#隠岐奈カットイン-「裏・クレイジーフォールウィンド」
+		name ="HoC_cutin_okina6"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 250 y = -50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "OKINA_cutin6"
+			quadTextureSprite ="GFX_OKN_cutin3"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#隠岐奈カットイン名前-「裏・クレイジーフォールウィンド」
+		name ="HoC_okina_cutin_name6"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "okina_cutin_name6"
+			quadTextureSprite ="GFX_OKN_cutin_name6"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+	containerWindowType = {#隠岐奈カットイン-「裏・エクストリームウィンター」
+		name ="HoC_cutin_okina7"
+		position = { x= 5000 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 250 y = -50}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "OKINA_cutin7"
+			quadTextureSprite ="GFX_OKN_cutin4"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#隠岐奈カットイン名前-「裏・エクストリームウィンター」
+		name ="HoC_okina_cutin_name7"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "okina_cutin_name7"
+			quadTextureSprite ="GFX_OKN_cutin_name7"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+	containerWindowType = {#さとまいカットイン-弾舞「二つ目の台風」
+		name ="HoC_cutin_satomai1"
+		position = { x= 250 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 250 y = 100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "SATOMAI_cutin1"
+			quadTextureSprite ="GFX_SATOMAI_cutin"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#さとまいカットイン名前-弾舞「二つ目の台風」
+		name ="HoC_satomai_cutin_name1"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "satomai_cutin_name"
+			quadTextureSprite ="GFX_SATOMAI_cutin_name"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+		
+		
+		
+		
+	containerWindowType = {#さとまいカットイン-狂舞「クレイジーバックダンス」
+		name ="HoC_cutin_satomai2"
+		position = { x= 250 y =-3000}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x= 250 y = 100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		buttonType  = {#立ち絵
+			name = "SATOMAI_cutin2"
+			quadTextureSprite ="GFX_SATOMAI_cutin2"
+			#position = { x = 200 y =0 }
+			scale = 1
+			clicksound = click_checkbox
+			}
+		
+		}
+		
+		
+	containerWindowType = {#さとまいカットイン名前-狂舞「クレイジーバックダンス」
+		name ="HoC_satomai_cutin_name2"
+		position = { x=1100 y =1500}	
+		size = { width=100% height =100%}
+		fade_time = 500
+		fade_type = linear
+		show_position = { x=1100 y =100}
+		animation_time = 1500
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "satomai_cutin_name2"
+			quadTextureSprite ="GFX_SATOMAI_cutin_name2"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			}
+		
+		}
+		
+	containerWindowType = {#一転攻勢文字列
+		name ="HoC_ITTEN_KOUSEI"
+		position = { x=200 y =-1800}	
+		size = { width=100% height =100%}
+		#fullscreen = yes
+		fade_time = 1000
+		fade_type = linear
+		show_position = { x=200 y =500}
+		animation_time = 900
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		clipping = no
+
+		iconType  = {#カットインネーム画像
+			name = "ITTENKOUSEI_cutin_name"
+			quadTextureSprite ="GFX_ITTENKOUSEI_cutin"
+			#position = { x = 200 y =0 }
+			#clicksound = click_checkbox
+			scale = 0.80
+			}
+		
+		}
+		
+	containerWindowType = {#一転攻勢カットイン　イタリア
+		name ="HoC_cutin_ITTEN_ITA"
+		position = { x= 400 y =1500}	
+		size = { width=100% height =100%}
+		#fullscreen = yes
+		fade_time = 1000
+		fade_type = linear
+		show_position = { x= 400 y = -200}
+		animation_time = 900
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		#animation_type = decelerated
+		clipping = no
+
+		iconType  = {#立ち絵
+			name = "ITTEN_ITA_cutin1"
+			quadTextureSprite ="GFX_ITTEN_ITA_cutin"
+			#position = { x = 200 y =0 }
+			scale = 0.80
+			}
+		
+	}
+		
+		
+		
+	
+
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+}
+

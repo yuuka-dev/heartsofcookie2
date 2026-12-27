@@ -1,0 +1,340 @@
+characters = {
+	JKM_FMRIM = {
+		name = JKM_FMRIM
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JKM/fmrim.dds"
+			}
+			army = {
+				large = "gfx/leaders/JKM/fmrim.dds"
+				small="gfx/interface/ideas/portrait_fmrim.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			traits = { fmrim }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = fmrim
+			
+			available = {
+			}
+			
+			removal_cost = 10000
+			
+			traits = { reluctant_interventionist headstrong army_chief_planning_3 }
+
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		field_marshal={
+			traits = { trickster }
+			skill = 74
+			attack_skill = 71
+			defense_skill = 76
+			planning_skill = 80
+			logistics_skill = 80
+		}
+	}
+	JKM_GR = {
+		name = JKM_GR
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JKM/gr.dds"
+			}
+			army = {
+				large = "gfx/leaders/JKM/gr.dds"
+				small="gfx/interface/ideas/portrait_gr.dds"
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			traits = { gr_trait }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = gr
+			
+			available = {
+			}
+			
+			removal_cost = 10000
+			
+			traits = { army_chief_old_guard princess_of_terror army_chief_offensive_3 }
+
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		field_marshal={
+			traits = { trickster }
+			skill = 81
+			attack_skill = 85
+			defense_skill = 70
+			planning_skill = 71
+			logistics_skill = 64
+		}
+	}
+	JKM_SIRIRI = {
+		name = JKM_SIRIRI
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JKM/siriri.dds"
+			}
+			army = {
+				large = "gfx/leaders/JKM/siriri.dds"
+				small="gfx/interface/ideas/portrait_momoko.dds"
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = { momoko }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = siriri
+			
+			available = {
+			}
+			
+			removal_cost = 10000
+			
+			traits = { head_of_intelligence war_industrialist financial_expert }
+
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		field_marshal={
+			traits = { trickster }
+			skill = 80
+			attack_skill = 70
+			defense_skill = 66
+			planning_skill = 79
+			logistics_skill = 74
+		}
+	}
+	JKM_YUKARI = {
+		name = JKM_YUKARI
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JKM/yukari.dds"
+			}
+			army = {
+				large = "gfx/leaders/JKM/yukari.dds"
+				small="gfx/interface/ideas/portrait_yukari.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { cookie_yukari }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = JKM_YUKARI
+			
+			available = {
+			}
+			
+			removal_cost = 10000
+			
+			traits = { army_infantry_3 army_regrouping_2 }
+
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+
+		
+		corps_commander={
+			traits = { }
+			skill = 88
+			attack_skill = 91
+			defense_skill = 89
+			planning_skill = 90
+			logistics_skill = 87
+		}
+	}
+	JKM_SYUNGA = {
+		name = JKM_SYUNGA
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JKM/syunga.dds"
+			}
+			army = {
+				large = "gfx/leaders/JKM/syunga.dds"
+				small="gfx/interface/ideas/portrait_syunga.dds"
+			}
+		}
+		
+		advisor={
+			slot = army_chief
+			idea_token = syunga
+			
+			available = {
+			}
+			
+			traits = { army_chief_morale_3 army_chief_defensive_2 }
+
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			traits = { }
+			skill = 65
+			attack_skill = 64
+			defense_skill = 63
+			planning_skill = 54
+			logistics_skill = 59
+		}
+		navy_leader={
+			traits = { superior_tactician spotter }
+			skill = 61
+			attack_skill = 65
+			defense_skill = 67
+			maneuvering_skill = 63
+			coordination_skill = 61
+		}
+	}
+	JKM_SIRIRISAIKYOU = {
+		name = JKM_SIRIRISAIKYOU
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JKM/siririsaikyou.dds"
+			}
+			army = {
+				large = "gfx/leaders/JKM/siririsaikyou.dds"
+				small="gfx/interface/ideas/portrait_siririsaikyou.dds"
+			}
+		}
+		
+		advisor={
+			slot = air_chief
+			idea_token = siririsaikyou
+			
+			available = {
+			}
+			
+			traits = { air_chief_ground_support_3 air_naval_strike_3 }
+
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			traits = { }
+			skill = 69
+			attack_skill = 70
+			defense_skill = 69
+			planning_skill = 69
+			logistics_skill = 70
+		}
+		navy_leader={
+			traits = { superior_tactician }
+			skill = 65
+			attack_skill = 70
+			defense_skill = 70
+			maneuvering_skill = 58
+			coordination_skill = 59
+		}
+	}
+	JKM_RIRANYOUKYUU = {
+		name = JKM_RIRANYOUKYUU
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JKM/riranyoukyuu.dds"
+			}
+			army = {
+				large = "gfx/leaders/JKM/riranyoukyuu.dds"
+				small="gfx/interface/ideas/portrait_riranyoukyuu.dds"
+			}
+		}
+		
+		advisor={
+			slot = navy_chief
+			idea_token = riranyoukyuu
+			
+			available = {
+			}
+			
+			traits = { navy_chief_decisive_battle_3 navy_chief_commerce_raiding_3 }
+
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			traits = { }
+			skill = 70
+			attack_skill = 69
+			defense_skill = 70
+			planning_skill = 70
+			logistics_skill = 69
+		}
+		navy_leader={
+			traits = { superior_tactician spotter }
+			skill = 69
+			attack_skill = 67
+			defense_skill = 68
+			maneuvering_skill = 66
+			coordination_skill = 65
+		}
+	}
+	JKM_REMMUH = {
+		name = JKM_REMMUH
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JKM/remmuh.dds"
+			}
+			army = {
+				large = "gfx/leaders/JKM/remmuh.dds"
+				small="gfx/interface/ideas/portrait_remmuh.dds"
+			}
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = remmuh
+			
+			available = {
+			}
+			
+			traits = { head_of_intelligence captain_of_industry silent_workhorse }
+
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		navy_leader={
+			traits = { superior_tactician spotter }
+			skill = 79
+			attack_skill = 71
+			defense_skill = 81
+			maneuvering_skill = 90
+			coordination_skill = 55
+		}
+	}
+}
+	

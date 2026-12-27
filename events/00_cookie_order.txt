@@ -1,0 +1,1348 @@
+﻿add_namespace = cookie_order
+
+
+
+
+
+##############玉砕精神############
+country_event = {
+	id = cookie_order.16
+	title = cookie_order.16.t
+	desc = cookie_order.16.d
+	picture = GFX_report_event_generic_army
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.16.a
+			hidden_effect = {
+			remove_ideas = gyokusai_sp
+			}
+			add_timed_idea = {idea = gyokusai_sp days = 60} 
+		remove_ideas = gyokusai
+		}
+	}
+	
+	
+	
+
+
+##############死守############
+country_event = {
+	id = cookie_order.17
+	title = cookie_order.17.t
+	desc = cookie_order.17.d
+	picture = GFX_report_event_generic_army
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.17.a
+			hidden_effect = {
+			remove_ideas = sisyu_sp
+			}
+			add_timed_idea = {idea = sisyu_sp days = 60} 
+		remove_ideas = sisyu
+		}
+	}
+	
+	
+
+##############強制徴兵############
+country_event = {
+	id = cookie_order.26
+	title = cookie_order.26.t
+	desc = cookie_order.26.d
+	picture = GFX_report_event_gathering_protest
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.26.a
+			add_timed_idea = {idea = downpower2 days = 90} 
+		remove_ideas = kyouseityou
+		add_manpower = 500000
+		}
+	}
+	
+	
+
+	
+
+
+
+
+
+
+
+
+##############武器庫破壊2############
+country_event = {
+	id = cookie_order.60
+	title = cookie_order.1.t
+	desc = cookie_order.1.d
+	picture = GFX_report_event_dead_soldiers
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		if = { 
+			limit = {
+					has_war = yes } 
+					hidden_effect = {
+						every_enemy_country = { remove_ideas =spy1_s_sp }
+						every_enemy_country = { remove_ideas =spy1_sp }
+						}
+					every_enemy_country = { add_timed_idea = {idea = spy1_s_sp days = 90} 
+					add_equipment_to_stockpile = {type = infantry_equipment_1 amount = -5000 }
+					add_equipment_to_stockpile = {type = support_equipment_1 amount = -1000 }}
+		remove_ideas = spy1_s
+		}
+		if = { 
+			limit = {
+					has_war = no } 
+					hidden_effect = {
+						every_neighbor_country = { remove_ideas =spy1_s_sp }
+						every_neighbor_country = { remove_ideas =spy1_sp }
+						}
+					every_neighbor_country = { add_timed_idea = {idea = spy1_s_sp days = 90} 
+					add_equipment_to_stockpile = {type = infantry_equipment_1 amount = -5000 }
+					add_equipment_to_stockpile = {type = support_equipment_1 amount = -1000 }}
+		remove_ideas = spy1_s
+		}
+		hidden_effect = {
+		POL = { country_event = { id = newevent.60} } }
+		}
+	}
+	
+	
+
+
+
+
+##############武器庫破壊############
+country_event = {
+	id = cookie_order.1
+	title = cookie_order.1.t
+	desc = cookie_order.1.d
+	picture = GFX_report_event_dead_soldiers
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		if = { 
+			limit = {
+					has_war = yes } 
+					hidden_effect = {
+						every_enemy_country = { remove_ideas =spy1_sp }
+						every_enemy_country = { remove_ideas =spy1_s_sp }
+						}
+					every_enemy_country = { add_timed_idea = {idea = spy1_sp days = 90} 
+					add_equipment_to_stockpile = {type = infantry_equipment_1 amount = -5000 }
+					add_equipment_to_stockpile = {type = support_equipment_1 amount = -1000 }}
+		remove_ideas = spy1
+		}
+		if = { 
+			limit = {
+					has_war = no } 
+					hidden_effect = {
+						every_neighbor_country = { remove_ideas =spy1_sp }
+						every_neighbor_country = { remove_ideas =spy1_s_sp }
+						}
+					every_neighbor_country = { add_timed_idea = {idea = spy1_sp days = 90} 
+					add_equipment_to_stockpile = {type = infantry_equipment_1 amount = -5000 }
+					add_equipment_to_stockpile = {type = support_equipment_1 amount = -1000 }}
+		remove_ideas = spy1
+		}
+		hidden_effect = {
+		POL = { country_event = { id = newevent.60} } }
+		}
+	}
+	
+	
+##############経済崩壊2############
+country_event = {
+	id = cookie_order.61
+	title = cookie_order.1.t
+	desc = cookie_order.1.d
+	picture = GFX_report_event_generic_riot
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		if = { 
+			limit = {
+					has_war = yes } 
+					hidden_effect = {
+						every_enemy_country = { remove_ideas =spy2_S_sp }
+						every_enemy_country = { remove_ideas =spy2_sp }
+						}
+					every_enemy_country = { add_timed_idea = {idea = spy2_s_sp days = 90} }
+		remove_ideas = spy2_s
+		}
+		if = { 
+			limit = {
+					has_war = no } 
+					hidden_effect = {
+						every_neighbor_country = { remove_ideas =spy2_s_sp }
+						every_neighbor_country = { remove_ideas =spy2_sp }
+						}
+					every_neighbor_country = { add_timed_idea = {idea = spy2_s_sp days = 90} }
+		remove_ideas = spy2_s
+		}
+		hidden_effect = {
+		POL = { country_event = { id = newevent.60} } }
+		}
+	}
+	
+	
+
+##############経済崩壊############
+country_event = {
+	id = cookie_order.2
+	title = cookie_order.1.t
+	desc = cookie_order.1.d
+	picture = GFX_report_event_generic_riot
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		if = { 
+			limit = {
+					has_war = yes } 
+					hidden_effect = {
+						every_enemy_country = { remove_ideas =spy2_S_sp }
+						every_enemy_country = { remove_ideas =spy2_sp }
+						}
+					every_enemy_country = { add_timed_idea = {idea = spy2_sp days = 90} }
+		remove_ideas = spy2
+		}
+		if = { 
+			limit = {
+					has_war = no } 
+					hidden_effect = {
+						every_enemy_country = { remove_ideas =spy2_S_sp }
+						every_enemy_country = { remove_ideas =spy2_sp }
+						}
+					every_neighbor_country = { add_timed_idea = {idea = spy2_sp days = 90} }
+		remove_ideas = spy2
+		}
+		hidden_effect = {
+		POL = { country_event = { id = newevent.60} } }
+		}
+	}
+	
+	
+	
+##############工場破壊2############
+country_event = {
+	id = cookie_order.62
+	title = cookie_order.1.t
+	desc = cookie_order.1.d
+	picture = GFX_report_event_dead_soldiers
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		if = { 
+			limit = {
+					has_war = yes } 
+					hidden_effect = {
+						every_enemy_country = { remove_ideas =spy3_s_sp }
+						every_enemy_country = { remove_ideas =spy3_sp }
+						}
+					every_enemy_country = { add_timed_idea = {idea = spy3_s_sp days = 120} }
+		remove_ideas = spy3_s
+		}
+		if = { 
+			limit = {
+					has_war = no } 
+					hidden_effect = {
+						every_neighbor_country = { remove_ideas =spy3_s_sp }
+						every_neighbor_country = { remove_ideas =spy3_sp }
+						}
+					every_neighbor_country = { add_timed_idea = {idea = spy3_s_sp days = 120} }
+		remove_ideas = spy3_s
+		}
+		hidden_effect = {
+		POL = { country_event = { id = newevent.60} } }
+		}
+	}
+	
+	
+		
+
+##############工場破壊############
+country_event = {
+	id = cookie_order.3
+	title = cookie_order.1.t
+	desc = cookie_order.1.d
+	picture = GFX_report_event_dead_soldiers
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		if = { 
+			limit = {
+					has_war = yes } 
+					hidden_effect = {
+						every_enemy_country = { remove_ideas =spy3_s_sp }
+						every_enemy_country = { remove_ideas =spy3_sp } 
+						}
+					every_enemy_country = { add_timed_idea = {idea = spy3_sp days = 120} }
+		remove_ideas = spy3
+		}
+		if = { 
+			limit = {
+					has_war = no } 
+					hidden_effect = {
+						every_neighbor_country = { remove_ideas =spy3_s_sp }
+						every_neighbor_country = { remove_ideas =spy3_sp }
+						}
+					every_neighbor_country = { add_timed_idea = {idea = spy3_sp days = 120} }
+		remove_ideas = spy3
+		}
+		hidden_effect = {
+		POL = { country_event = { id = newevent.60} } }
+		}
+	}
+	
+	
+	
+	
+
+##############支援############
+country_event = {
+	id = cookie_order.4
+	title = cookie_order.1.t
+	desc = cookie_order.1.d
+	picture = GFX_report_event_radar_01
+	
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		random_list = {
+			30 = { country_event = { id = cookie_order.5 hours = 6 } }
+			20 = { country_event = { id = cookie_order.6 hours = 6 } }
+			20 = { country_event = { id = cookie_order.7 hours = 6 } }
+			15 = { country_event = { id = cookie_order.8 hours = 6 } }
+			15 = { country_event = { id = cookie_order.9 hours = 6 } }
+			15 = { country_event = { id = cookie_order.10 hours = 6 } }
+			
+		}
+	}
+		
+}
+	country_event = {
+	id = cookie_order.5
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = steel amount = 40 }}
+			remove_ideas = spy4
+		}
+		
+	}
+		
+	
+	country_event = {
+	id = cookie_order.6
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = rubber amount = 40 }}
+			remove_ideas = spy4
+		}
+		
+	}
+		
+	country_event = {
+	id = cookie_order.7
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = tungsten amount = 40 }}
+			remove_ideas = spy4
+		}
+		
+	}
+		
+		
+	country_event = {
+	id = cookie_order.8
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = oil amount = 40 }}
+			remove_ideas = spy4
+		}
+		
+	}
+		
+		
+	country_event = {
+	id = cookie_order.9
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = aluminium amount = 40 }}
+			remove_ideas = spy4
+		}
+		
+	}
+			
+	country_event = {
+	id = cookie_order.10
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = chromium amount = 40 }}
+			remove_ideas = spy4
+		}
+		
+	}
+	
+	
+	
+##############強制労働１############
+country_event = {
+	id = cookie_order.11
+	title = cookie_order.11.t
+	desc = cookie_order.11.d
+	picture = GFX_report_event_physics_lab_01
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 10000}
+		add_timed_idea = {idea = hard_work_sp days = 90}
+		add_manpower = 80000
+		
+		army_experience = 750
+		navy_experience = 750
+		air_experience = 750
+		
+		
+		remove_ideas = hard_work
+		hidden_effect = {
+		remove_ideas = hard_work_sp2
+		remove_ideas = hard_work_sp3
+		set_country_flag = hard_work_flag
+		}
+		}
+	}
+	
+	
+	
+##############強制労働2############
+country_event = {
+	id = cookie_order.12
+	title = cookie_order.11.t
+	desc = cookie_order.12.d
+	picture = GFX_report_event_physics_lab_01
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 30000}
+		add_timed_idea = {idea = hard_work_sp2 days = 90}
+		add_manpower = 180000
+		
+		army_experience = 1500
+		navy_experience = 1500
+		air_experience = 1500
+		
+		
+		remove_ideas = hard_work2
+		hidden_effect = {
+		remove_ideas = hard_work_sp
+		remove_ideas = hard_work_sp3
+		set_country_flag = hard_work_flag2
+		}
+		}
+	}
+	
+	
+		
+	
+	
+##############強制労働3############
+country_event = {
+	id = cookie_order.13
+	title = cookie_order.11.t
+	desc = cookie_order.13.d
+	picture = GFX_report_event_physics_lab_01
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+		add_timed_idea = {idea = hard_work_sp3 days = 90}
+		add_manpower = 400000
+		
+		army_experience = 3000
+		navy_experience = 3000
+		air_experience = 3000
+		
+		
+		remove_ideas = hard_work3
+		hidden_effect = {
+		remove_ideas = hard_work_sp2
+		remove_ideas = hard_work_sp
+		set_country_flag = hard_work_flag3
+		}
+		}
+	}
+	
+	
+##############定期強制労働############
+country_event = {
+	id = cookie_order.50
+	title = cookie_order.11.t
+	desc = cookie_order.13.d
+	picture = GFX_report_event_physics_lab_01
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		hidden_effect = { remove_ideas = hard_work_sp3 }
+		add_timed_idea = {idea = hard_work_sp3 days = 90}
+		
+		
+		remove_ideas = hard_work4
+		hidden_effect = {
+		remove_ideas = hard_work_sp2
+		remove_ideas = hard_work_sp
+		}
+		}
+	}		
+	
+	
+##############休憩の日############
+###country_event = {
+#	id = cookie_order.14
+#	title = cookie_order.14.t
+#	desc = cookie_order.14.d
+#	picture = GFX_report_event_hitler_handshake
+	
+#	is_triggered_only = yes
+	
+	
+	
+	
+#	option = { # OptionA
+#		name = cookie_order.14.a
+		
+		
+#		every_state = {set_demilitarized_zone = yes}
+#		set_global_flag = gado_flag
+#		hidden_effect = {
+#				country_event = { id = cookie_order.15  days = 60 }
+#					}
+#		}
+#	}
+	
+#	country_event = {
+#	id = cookie_order.15
+#	title = cookie_order.14.t
+#	desc = cookie_order.14.d
+#	picture = GFX_event_test
+	
+#	is_triggered_only = yes
+#	hidden = yes
+	
+	
+	
+	
+#	option = { # OptionA
+#		name = cookie_order.1.a
+		
+		
+#		every_state = {set_demilitarized_zone = no}
+#		remove_ideas = gado
+#		add_political_power = -500
+#		}
+#	}
+	
+	
+	
+##############ロビー活動############
+country_event = {
+	id = cookie_order.18
+	title = cookie_order.1.t
+	desc = cookie_order.1.d
+	picture = GFX_report_event_generic_rally
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		if = { limit = {has_government =fascism}
+			every_neighbor_country = { add_popularity = { ideology = fascism popularity = 0.3 } }
+		}
+		if = { limit = {has_government =communism}
+			every_neighbor_country = { add_popularity = { ideology = communism popularity = 0.3 } }
+		}
+		if = { limit = {has_government =democratic}
+			every_neighbor_country = { add_popularity = { ideology = democratic popularity = 0.3 } }
+		}
+		remove_ideas = c_lobbying
+	}
+}	
+	
+
+	
+##############暗殺############
+#country_event = {
+#	id = cookie_order.20
+#	title = cookie_order.20.t
+#	desc = cookie_order.20.d
+#	picture = GFX_report_event_election_vote
+	
+#	is_triggered_only = yes
+	
+#	option = { # OptionA
+#		name = cookie_order.20.a
+#		random_enemy_country = {
+#			kill_country_leader = yes
+#						}
+#		random_enemy_country = {
+#			kill_country_leader = yes
+#						}
+#		random_enemy_country = {
+#			kill_country_leader = yes
+#						}
+#		remove_ideas = kill_master
+#				}
+#		}
+
+	
+##############建築物の配置転換############
+country_event = {
+	id = cookie_order.24
+	title = cookie_order.24.t
+	desc = cookie_order.24.d
+	picture = GFX_report_event_generic_research_lab
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		every_owned_state = {add_extra_state_shared_building_slots = 15}
+		remove_ideas = slotplus
+		}
+
+	}
+
+	
+##############研究機関の拡張############
+country_event = {
+	id = cookie_order.25
+	title = cookie_order.24.t
+	desc = cookie_order.24.d
+	picture = GFX_report_event_generic_research_lab
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		add_research_slot = 1
+		remove_ideas = slotplus2
+		}
+
+	}
+	
+	
+	
+##############傀儡国に対する圧力############
+country_event = {
+	id = cookie_order.151
+	title = cookie_order.151.t
+	desc = cookie_order.151.d
+	picture = GFX_report_event_burma_road
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.151.a
+			every_country = { limit = { OR = { is_puppet_of = ROOT is_subject_of = ROOT } }
+				add_autonomy_score = {
+					value = -500
+					}
+				}
+			remove_ideas = puppet_action1
+		}
+
+}
+
+
+
+##############自立への努力############
+country_event = {
+	id = cookie_order.152
+	title = cookie_order.152.t
+	desc = cookie_order.152.d
+	picture = GFX_report_event_burma_road
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.152.a
+				add_autonomy_score = {
+					value = 500
+					}
+			remove_ideas = puppet_action2
+		}
+
+}
+
+			
+	
+
+
+
+
+	
+##############フェニックスヒューマンウエーブ############
+country_event = {
+	id = cookie_order.27
+	title = cookie_order.11.t
+	desc = cookie_order.11.d
+	picture = GFX_report_event_physics_lab_01
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		add_timed_idea = {idea = sov_mission2_sp days = 200} 
+		}
+	}
+	
+		
+		
+		
+	
+##############ほのぼの神社的政治宣伝############
+country_event = {
+	id = cookie_order.28
+	title = cookie_order.11.t
+	desc = cookie_order.11.d
+	picture = GFX_report_event_physics_lab_01
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		every_enemy_country = {
+		add_timed_idea = {idea = spy3_sp days = 90}
+		add_timed_idea = {idea = spy2_sp days = 90}
+		add_timed_idea = {idea = spy1_sp days = 90}
+		}
+		
+		SOV = { add_timed_idea = {idea = sov_mission2_sp days = 90 } 
+				}
+		}
+		
+	}
+	
+	
+	
+	
+	
+	
+	
+##############神速############
+country_event = {
+	id = cookie_order.29
+	title = cookie_order.11.t
+	desc = cookie_order.11.d
+	picture = GFX_report_event_physics_lab_01
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		add_timed_idea = {idea = ger_mission3_sp days = 120}
+	}
+}
+	
+	
+	
+	
+	
+	
+
+##############イギリスの命令############
+country_event = {
+	id = cookie_order.30
+	title = support.15.t
+	desc = support.15.d
+	picture = GFX_ger_sup
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = support.15.a
+		
+		random_list = {
+		34 = {country_event = { id = support.18  days = 10 }}#attackdown
+		33 = {country_event = { id = support.19  days = 10 }}#koujyou
+		33 = {country_event = { id = support.20  days = 10 }}#keizai
+		}
+	}
+	
+	
+}	
+	
+	
+	
+country_event = {
+	id = cookie_order.31
+	title = support.1.t
+	desc = support.1.d
+	picture = GFX_concentrated_industry5
+	
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = support.2.a
+		every_country = { limit = { is_in_faction_with = ENG }
+		#add_political_power=100
+		#add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 10000 }
+		#add_equipment_to_stockpile = {type = support_equipment_1 amount = 3000 }
+		#add_equipment_to_stockpile = {type = fighter_equipment_1 amount = 200}
+		#add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 2000}
+		#add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 6000}
+		add_timed_idea = {idea = final_order days = 150}
+		#ENG = { remove_ideas = final_order }
+		}
+	}
+	
+	
+}		
+	
+	
+	
+	
+	
+	
+	
+country_event = {#鉄壁
+	id = cookie_order.32
+	title = support.1.t
+	desc = support.1.d
+	picture = GFX_concentrated_industry5
+	
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = support.2.a
+		add_timed_idea = {idea = fra_mission2_sp days = 90}
+		}
+	}			
+	
+	
+	
+country_event = {
+	id = cookie_order.33
+	title = support.1.t
+	desc = support.1.d
+	picture = GFX_concentrated_industry5
+	
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = support.2.a
+		add_timed_idea = {idea = fra_mission3_sp days = 120}
+		}
+	}		
+	
+	
+country_event = {
+	id = cookie_order.34
+	title = support.1.t
+	desc = support.1.d
+	picture = GFX_concentrated_industry5
+	
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = support.2.a
+		add_timed_idea = {idea = ita_mission2_sp days = 60}
+		}
+	}		
+	
+
+country_event = {
+	id = cookie_order.35
+	title = support.1.t
+	desc = support.1.d
+	picture = GFX_concentrated_industry5
+	
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = support.2.a
+		add_timed_idea = {idea = ita_mission3_sp days = 90}
+		}
+	}	
+
+country_event = {
+	id = cookie_order.36
+	title = support.1.t
+	desc = support.1.d
+	picture = GFX_concentrated_industry5
+	
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = support.2.a
+		add_timed_idea = {idea = jap_mission2_sp days = 120}
+		}
+	}		
+	
+country_event = {
+	id = cookie_order.37
+	title = support.1.t
+	desc = support.1.d
+	picture = GFX_concentrated_industry5
+	
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = support.2.a
+		add_timed_idea = {idea = jap_mission3_sp days = 50}
+		}
+	}
+
+
+
+country_event = {
+	id = cookie_order.52
+	title = support.1.t
+	desc = support.1.d
+	picture = GFX_concentrated_industry5
+	
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = support.2.a
+		every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+		}
+	}
+
+
+country_event = {
+	id = cookie_order.51
+	title = support.1.t
+	desc = support.1.d
+	picture = GFX_concentrated_industry5
+	
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = support.2.a
+		add_timed_idea = {idea = usa_mission2_sp days = 90}
+		}
+	}	
+
+##############支援上級############
+country_event = {
+	id = cookie_order.40
+	title = cookie_order.41.t
+	desc = cookie_order.41.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = cookie_order.40.a
+		hidden_effect = {
+		country_event = { id = cookie_order.41 } }
+	}
+	option = { # OptionA
+		name = cookie_order.40.b
+		hidden_effect = {
+		country_event = { id = cookie_order.42 } }
+	}
+	option = { # OptionA
+		name = cookie_order.40.c
+		hidden_effect = {
+		country_event = { id = cookie_order.43 } }
+	}
+	option = { # OptionA
+		name = cookie_order.40.e
+		hidden_effect = {
+		country_event = { id = cookie_order.47 } }
+	}
+		
+}
+#######################################
+
+##############支援上級2############
+country_event = {
+	id = cookie_order.47
+	title = cookie_order.41.t
+	desc = cookie_order.41.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = cookie_order.47.a
+		hidden_effect = {
+		country_event = { id = cookie_order.44 } }
+	}
+	option = { # OptionA
+		name = cookie_order.47.b
+		hidden_effect = {
+		country_event = { id = cookie_order.45 } }
+	}
+	option = { # OptionA
+		name = cookie_order.47.c
+		hidden_effect = {
+		country_event = { id = cookie_order.46 } }
+	}
+	option = { # OptionA
+		name = cookie_order.47.e
+		hidden_effect = {
+		country_event = { id = cookie_order.40} }
+	}
+		
+}
+#######################################
+
+
+	country_event = {
+	id = cookie_order.41
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = steel amount = 40 }}
+			remove_ideas = spy5
+		}
+		
+	}
+		
+	
+	country_event = {
+	id = cookie_order.42
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = rubber amount = 40 }}
+			remove_ideas = spy5
+		}
+		
+	}
+		
+	country_event = {
+	id = cookie_order.43
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = tungsten amount = 40 }}
+			remove_ideas = spy5
+		}
+		
+	}
+		
+		
+	country_event = {
+	id = cookie_order.44
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = oil amount = 40 }}
+			remove_ideas = spy5
+		}
+		
+	}
+		
+		
+	country_event = {
+	id = cookie_order.45
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = aluminium amount = 40 }}
+			remove_ideas = spy5
+		}
+		
+	}
+			
+	country_event = {
+	id = cookie_order.46
+	title = cookie_order.2.t
+	desc = cookie_order.2.d
+	picture = GFX_report_event_radar_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+			random_owned_state = { add_resource = { type = chromium amount = 40 }}
+			remove_ideas = spy5
+		}
+		
+	}	
+	
+	
+	
+	
+##############訓練の実行！############
+country_event = {
+	id = cookie_order.53
+	title = cookie_order.53.t
+	desc = cookie_order.53.d
+	picture = GFX_report_event_canada_ronnie
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # OptionA
+		name = cookie_order.53.a
+			army_experience = 100
+			navy_experience = 100
+			air_experience = 100
+			remove_ideas = training_army_idea
+		}
+		
+		
+		
+		
+	}
+	
+	
+	
+	
+##############訓練の実行！2############
+country_event = {
+	id = cookie_order.54
+	title = cookie_order.53.t
+	desc = cookie_order.53.d
+	picture = GFX_report_event_canada_ronnie
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # OptionA
+		name = cookie_order.53.a
+			army_experience = 200
+			navy_experience = 200
+			air_experience = 200
+			remove_ideas = training_army_idea2
+		}
+		
+		
+		
+		
+	}
+	
+		
+##############ゲネシス・ガチムチ############
+country_event = {
+	id = cookie_order.65
+	title = cookie_order.65.t
+	desc = cookie_order.65.d
+	picture = GFX_report_event_physics_lab_01
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		every_enemy_country = {
+		add_timed_idea = {idea = usa_mission3_sp days = 5}
+			}
+		hidden_effect = {
+			POL = { remove_ideas = usa_mission3_sp }
+			if = { limit = { has_global_flag = jyunko_flag2 }
+				CHI = { remove_ideas = usa_mission3_sp }
+			}
+			if = { limit = { has_global_flag = hent_flag }
+				GRE = { remove_ideas = usa_mission3_sp }
+			}
+			if = { limit = { has_global_flag = peace_flag }
+				USA = { remove_ideas = usa_mission3_sp }
+			}
+	
+		}
+	}
+		
+}
+	
+	
+		
+	
+	
+##############盟主の命令を消去############
+country_event = {
+	id = cookie_order.100
+	title = cookie_order.11.t
+	desc = cookie_order.11.d
+	picture = GFX_report_event_physics_lab_01
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	
+	
+	option = { # OptionA
+		name = cookie_order.1.a
+		remove_ideas = sov_mission1
+		remove_ideas = sov_mission2
+		remove_ideas = sov_mission3
+		remove_ideas = ger_mission1
+		remove_ideas = ger_mission2
+		remove_ideas = ger_mission3
+		remove_ideas = eng_mission1
+		remove_ideas = eng_mission2
+		remove_ideas = eng_mission3
+		remove_ideas = fra_mission1
+		remove_ideas = fra_mission2
+		remove_ideas = fra_mission3
+		remove_ideas = ita_mission1
+		remove_ideas = ita_mission2
+		remove_ideas = ita_mission3
+		remove_ideas = jap_mission1
+		remove_ideas = jap_mission2
+		remove_ideas = jap_mission3
+		remove_ideas = usa_mission1
+		remove_ideas = usa_mission2
+		remove_ideas = usa_mission3
+	}
+}
+	

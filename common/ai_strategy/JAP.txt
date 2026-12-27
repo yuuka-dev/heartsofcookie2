@@ -1,0 +1,1051 @@
+# befriend
+# conquer
+# antagonize
+# build_ship
+# build_army
+# unit_ratio
+# build_building
+# research_tech
+# garrison
+# protect
+# influence
+less_trucks_4_u_JAP = {
+	enable = {
+		tag = JAP
+	}
+	abort = { 
+		date > 1979.1.1
+	}
+
+	ai_strategy = {
+		type = build_army
+		id = infantry
+		value = 150 #88 to 70
+	}
+	
+	ai_strategy = {
+		type = build_army
+		id = armor
+		value = 100 #88 to 70
+	}
+
+	ai_strategy = { 
+		type = role_ratio
+		id = infantry
+		value = 150
+	}
+	
+	ai_strategy = { 
+		type = role_ratio
+		id = garrison
+		value = -50
+	}
+	
+	# Old garrison system against resistance
+	# ai_strategy = { 
+	# 	type = role_ratio
+	# 	id = suppression
+	# 	value = 8
+	# }
+
+	ai_strategy = {
+		type = template_prio
+		id = motorized
+		value = -80
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = cavalry
+		value = -80
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = mountaineers
+		value = -80
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = infantry
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = template_prio
+		id = armor
+		value = 150
+	}
+	
+		ai_strategy = {
+		type = equipment_production_factor
+		id = fighter
+		value = 20
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = infantry
+		value = 50 #10 to 5
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = artillery
+		value = 5 #From 40 to 20
+	}
+		ai_strategy = {
+		type = equipment_production_min_factories
+		id = artillery
+		value = 5
+	}
+}
+
+chinese_war = {
+	enable = {
+		tag = JAP
+		has_completed_focus = JAP_intervene_in_china
+		country_exists = CHI
+	}
+	abort = {
+		NOT = {
+			country_exists = CHI
+		}
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "CHI"			
+		value = 200
+	}		
+}
+
+strike_usa = {
+	enable = {
+		tag = JAP
+		has_completed_focus = JAP_secure_the_philippines
+		country_exists = USA
+	}
+	abort = {
+		NOT = {
+			country_exists = USA
+		}
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "USA"			
+		value = 200
+	}		
+}
+
+germany_ally = {
+	enable = {
+		tag = JAP
+		has_completed_focus = JAP_technological_exchange
+		country_exists = GER
+	}
+	abort = {
+		NOT = { country_exists = GER }
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "GER"			
+		value = 200
+	}
+	ai_strategy = {
+		type = alliance
+		id = "GER"			
+		value = 200
+	}	
+}
+
+
+
+
+# hey dynamic targets would be swole as f*
+all_china_must_prosper_in_my_prosperity_sphere_SIK = {
+
+	enable = {
+		tag = JAP
+		
+		OR = {
+			NOT = { country_exists = CHI }
+			CHI = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}
+		}
+		country_exists = SIK
+		NOT = { 
+			YUN = {
+				OR = {
+					is_in_faction_with = JAP
+					is_puppet_of = JAP
+				}			
+			} 
+		}
+	}
+
+	abort = {
+		NOT = { country_exists = SIK }
+		SIK = {
+			OR = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}			
+		} 
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SIK"
+		value = 5000
+	}
+}
+all_china_must_prosper_in_my_prosperity_sphere_XSM = {
+
+	enable = {
+		tag = JAP
+		
+		OR = {
+			NOT = { country_exists = CHI }
+			CHI = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}
+		}
+		country_exists = XSM
+		NOT = { 
+			YUN = {
+				OR = {
+					is_in_faction_with = JAP
+					is_puppet_of = JAP
+				}			
+			} 
+		}
+	}
+
+	abort = {
+		NOT = { country_exists = XSM }
+		XSM = {
+			OR = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}			
+		} 
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "XSM"
+		value = 5000
+	}
+}
+all_china_must_prosper_in_my_prosperity_sphere_GXC = {
+
+	enable = {
+		tag = JAP
+		
+		OR = {
+			NOT = { country_exists = CHI }
+			CHI = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}
+		}
+		country_exists = GXC
+		NOT = { 
+			YUN = {
+				OR = {
+					is_in_faction_with = JAP
+					is_puppet_of = JAP
+				}			
+			} 
+		}
+	}
+
+	abort = {
+		NOT = { country_exists = GXC }
+		GXC = {
+			OR = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}			
+		} 
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "GXC"
+		value = 5000
+	}
+}
+all_china_must_prosper_in_my_prosperity_sphere_SHX = {
+
+	enable = {
+		tag = JAP
+		
+		OR = {
+			NOT = { country_exists = CHI }
+			CHI = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}
+		}
+		country_exists = SHX
+		NOT = { 
+			YUN = {
+				OR = {
+					is_in_faction_with = JAP
+					is_puppet_of = JAP
+				}			
+			} 
+		}
+	}
+
+	abort = {
+		NOT = { country_exists = SHX }
+		SHX = {
+			OR = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}			
+		} 
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SHX"
+		value = 5000
+	}
+}
+all_china_must_prosper_in_my_prosperity_sphere_YUN = {
+
+	enable = {
+		tag = JAP
+		
+		OR = {
+			NOT = { country_exists = CHI }
+			CHI = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}
+		}
+		country_exists = YUN
+		NOT = { 
+			YUN = {
+				OR = {
+					is_in_faction_with = JAP
+					is_puppet_of = JAP
+				}			
+			} 
+		}
+	}
+
+	abort = {
+		NOT = { country_exists = YUN }
+		YUN = {
+			OR = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}			
+		} 
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "YUN"
+		value = 5000
+	}
+
+}
+all_china_must_prosper_in_my_prosperity_sphere_PRC = {
+
+	enable = {
+		tag = JAP
+		
+		OR = {
+			NOT = { country_exists = CHI }
+			CHI = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}
+		}
+		country_exists = PRC
+		NOT = { 
+			YUN = {
+				OR = {
+					is_in_faction_with = JAP
+					is_puppet_of = JAP
+				}			
+			} 
+		}
+		NOT = { has_global_flag = okina_flag }
+	}
+
+	abort = {
+		NOT = { country_exists = PRC }
+		PRC = {
+			OR = {
+				is_in_faction_with = JAP
+				is_puppet_of = JAP
+			}			
+		} 
+		 has_global_flag = okina_flag
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "PRC"
+		value = 5000
+	}
+}
+
+jap_china_is_weak = {
+
+	enable = {
+		tag = JAP
+		date < 1939.10.1
+		NOT = {	is_in_faction_with = CHI }
+		NOT = {	is_puppet_of = CHI }
+		surrender_progress < 0.05
+	}
+
+	abort = {
+		date > 1939.10.1
+		OR = {
+			is_in_faction_with = CHI
+			is_puppet_of = CHI
+		}
+		surrender_progress > 0.05
+	}
+	
+	ai_strategy = {
+		type = consider_weak
+		id = "CHI"
+		value = 50
+	}
+}
+
+jap_building_boats_is_great = {
+	
+	enable = {
+		tag = JAP
+		num_of_civilian_factories_available_for_projects > 15
+	}
+
+	abort = {
+		always = no
+	}
+
+	ai_strategy = {
+		type = dockyard_to_military_factory_ratio
+		value = 40  #aim for a 2-1 ratio on naval factories
+	}
+}
+
+
+JAP_dont_mess_with_volunteers = { # Reverse strategy
+	reversed = yes
+
+	enable = {
+		NOT = { tag = JAP }
+		date < 1941.6.1	
+		JAP = {
+			OR = {
+				has_government = fascism
+				has_government = neutrality
+			}
+		}
+		
+		capital_scope = {
+			is_on_continent = europe # lets not mess with europe
+		}
+	}
+
+	abort = {
+		date > 1941.6.1 #lets go global later yo
+		JAP = {
+			OR = {
+				NOT = {	has_government = fascism }
+				NOT = {	has_government = neutrality }
+			}
+		}
+	}
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = "JAP"
+		value = -500
+	}
+}
+
+
+
+JAP_naval_role_ratios_historical_late = {
+	enable = {
+		has_dlc = "Man the Guns"
+		original_tag = JAP
+		num_of_naval_factories > 200
+	}
+	abort = {
+		always = no
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bb
+		value = 150
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_shbb
+		value = 65
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_carrier_light
+		value = 100
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_carrier
+		value = 150
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_submarine
+		value = 20
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_screen
+		value = 25
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_escort 
+		value = 30
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_light
+		value = 30
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_heavy
+		value = 5
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_sweeper
+		value = 5
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_layer
+		value = 5
+	}
+	# general building directives
+	ai_strategy = {
+		type = unit_ratio
+		id = capital_ship
+		value = 3
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = carrier
+		value = 4
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = submarine
+		value = 5
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = screen_ship
+		value = 60
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = convoy
+		value = 20
+	}
+}
+
+#ホンシャ戦は他の国と敵対しないように設定しませう
+jap_niconico = {
+	enable = {
+		tag = JAP
+		date > 1940.1.1
+		has_war = YES
+		has_war_with = POL
+	}
+	abort = {
+	OR = {
+	POL = { is_puppet = yes }
+	NOT = { country_exists = POL }
+	NOT = { has_war_with = POL }
+	}
+
+	}
+	
+	#ホンシャをぶちのめす
+	ai_strategy = {
+		type = invade
+		id = "POL"			
+		value = 20000
+	}
+
+	ai_strategy = {
+		type = conquer
+		id = "POL"			
+		value = 20000
+	}
+	
+	
+	ai_strategy = {
+		type = invade
+		id = "TIB"			
+		value = 20000
+	}
+
+	ai_strategy = {
+		type = conquer
+		id = "TIB"			
+		value = 20000
+	}
+	
+	
+	#守らせる場所を設定するよ！
+	
+	ai_strategy = {
+		type = protect
+		id = "RAJ"
+		value = 20000
+		}
+	
+	ai_strategy = {
+		type = protect
+		id = "SOV"			
+		value = 2000
+	}
+	
+	ai_strategy = {
+		type = protect
+		id = "CHI"			
+		value = 2000
+	}
+	
+	
+	#戦争させないために仲良くさせるよ！
+	ai_strategy = {
+		type = befriend
+		id = "GER"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ITA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "SOV"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "TUR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ISR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "FRA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "RAJ"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "USA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ENG"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "MAL"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "INS"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "POR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "SWI"
+		value = 20000
+	}
+	
+	
+}
+
+
+
+
+JAP_chi_prc_war = {
+	enable = {
+		original_tag = JAP
+		has_completed_focus = JAP_intervene_in_china_yaju
+	}
+	abort = {
+		OR = {
+			CHI = { exists = no }
+			CHI = { is_puppet = yes }
+			}
+		OR = {
+			PRC = { exists = no }
+			PRC = { is_puppet = yes }
+			}
+	}
+	
+	ai_strategy = {
+		type = declare_war
+		id = "CHI"
+		value = 5000000
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "CHI"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "CHI"			
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "CHI"
+		value = 5000
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "CHI"
+		value = 50000000
+	}
+	
+	
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "PRC"
+		value = 500000000
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "PRC"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "PRC"			
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "PRC"
+		value = 5000
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "PRC"
+		value = 50000000
+	}
+	
+}
+
+
+
+jap_sia_friend = {
+	enable = {
+		tag = JAP
+		SIA = { has_completed_focus = sia1_6_1 }
+	}
+	abort = {
+		has_war_with = SIA
+	}
+
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "SIA"
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "SIA"
+		value = 500
+	}	
+	
+}
+
+
+jap_sia_friend = {
+	enable = {
+		tag = JAP
+		SIA = { has_completed_focus = sia2_3_2 }
+	}
+	abort = {
+		has_war_with = SIA
+	}
+
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "SIA"
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "SIA"
+		value = 500
+	}	
+	
+}	
+
+
+
+jap_eng_friend = {
+	enable = {
+		tag = JAP
+		has_country_flag = JAP_ENG_nakayoshi
+	}
+	abort = {
+		has_war_with = ENG
+	}
+
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "ENG"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "ENG"
+		value = 100
+	}	
+	
+}
+
+
+jap_asia_war_sup = {
+	enable = {
+		NOT = { tag = JAP }
+		OR = {
+			tag = GER
+			tag = ITA
+			tag = BRA
+			tag = TUR
+			tag = USA
+			}
+		OR = {
+			JAP = { has_war_with = CHI }
+			JAP = { has_war_with = PRC }
+			}
+	}
+	abort = {
+		date > 1938.12.31
+	}
+	
+	ai_strategy = {
+		type = support
+		id = "JAP"			
+		value = 2000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"			
+		value = 2000
+	}
+	
+	ai_strategy = {
+		type = contain
+		id = "JAP"			
+		value = 2000
+	}
+
+	
+}
+
+
+
+jap_chi_def = {
+	enable = {
+		tag = JAP
+		CHI = { exists = yes }
+	}
+	abort = {
+		NOT = { is_in_faction_with = MEN }
+	}
+
+	
+	
+	ai_strategy = {
+		type = protect
+		id = "MEN"
+		value = 10000
+	}	
+	
+	ai_strategy = {
+		type = protect
+		id = "MAN"
+		value = 10000
+	}	
+	
+}		
+
+
+
+jap_jkm_kill = {
+	enable = {
+		tag = JAP
+		JKM = { exists = yes }
+		#NOT = { JKM = has_war_with = USA }
+		OR = {
+			has_war_with = CHI
+			date > 1938.1.1
+		}
+	}
+	abort = {
+		JKM = { exists = no }
+	}
+
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "JKM"
+		value = 500000000
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "JKM"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "JKM"			
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "JKM"
+		value = 5000
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "JKM"
+		value = 50000000
+	}
+	
+}
+
+
+
+jap_tnk_friend = {
+
+	enable = {
+		tag = JAP
+	}
+	
+	abort = {
+		always = no
+	}
+	
+	
+	ai_strategy = {
+		type = befriend
+		id = "LBA"			
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = alliance
+		id = "LBA"			
+		value = 500
+	}
+	
+
+	
+}						

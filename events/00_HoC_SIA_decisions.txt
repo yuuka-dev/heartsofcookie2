@@ -1,0 +1,432 @@
+﻿add_namespace = h_sia_d
+
+
+
+
+##############横取り作戦############
+country_event = {
+	id = h_sia_d.1
+	title = h_sia_d.1.t
+	desc = h_sia_d.1.d
+	picture = GFX_event_syamu_start
+	
+	
+	is_triggered_only	= yes
+	
+	option = { # 変数:配信回数によってイベントを派生させるだで……
+		name = h_sia_d.1.a
+		hidden_effect = {
+		SIA = {
+			if = { limit = { check_variable = { ROOT.youtuber_kaisu < 6 } }
+				random_list = {
+						0 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						5 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						25 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						45 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						30 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+				}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 99999 } }
+				random_list = {
+						80 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						20 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						0 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						0 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						0 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 200 } }
+				random_list = {
+						70 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						30 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						0 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						0 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						0 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 150 } }
+				random_list = {
+						50 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						50 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						0 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						0 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						0 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 120 } }
+				random_list = {
+						40 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						50 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						10 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						0 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						0 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 90 } }
+				random_list = {
+						35 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						40 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						20 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						5 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						0 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 70 } }
+				random_list = {
+						25 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						30 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						25 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						15 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						5 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 51 } }
+				random_list = {
+						15 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						25 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						30 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						25 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						5 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 21 } }
+				random_list = {
+						10 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						20 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						45 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						20 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						5 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 16 } }
+				random_list = {
+						5 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						20 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						45 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						20 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						10 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 11 } }
+				random_list = {
+						0 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						10 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						45 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						35 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						10 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 6 } }
+				random_list = {
+						0 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						5 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						35 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						45 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						20 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else = { 
+				random_list = {
+						0 = { country_event = { id = h_sia_d.2 days = 1 } }#大成功 100pt
+						10 = { country_event = { id = h_sia_d.3 days = 1 } }#成功 50pt
+						75 = { country_event = { id = h_sia_d.4 days = 1 } }#普通 25pt
+						15 = { country_event = { id = h_sia_d.5 days = 1 } }#失敗 10pt
+						0 = { country_event = { id = h_sia_d.6 days = 1 } }#大失敗 5 pt
+						}
+			}
+			
+			
+			
+			}
+		}
+			}
+}
+
+
+
+
+#大成功
+country_event = {
+	id = h_sia_d.2
+	title = h_sia_d.2.t
+	desc = h_sia_d.2.d
+	picture = GFX_event_syamu_ok3
+	
+	is_triggered_only	= yes
+	
+
+	option = {
+	name = "h_sia_d.2.a"
+	ai_chance = { factor = 100 }
+	custom_effect_tooltip = h_sia_d.2_tt
+	add_to_variable = { var = youtuber_point value = 75 }
+	add_to_variable = { var = youtuber_kaisu value = 1 }
+	}
+
+}
+
+
+#成功
+country_event = {
+	id = h_sia_d.3
+	title = h_sia_d.3.t
+	desc = h_sia_d.3.d
+	picture = GFX_event_syamu_ok1
+	
+	is_triggered_only	= yes
+
+
+	option = {
+	name = "h_sia_d.3.a"
+	ai_chance = { factor = 100 }
+	custom_effect_tooltip = h_sia_d.3_tt
+	add_to_variable = { var = youtuber_point value = 35 }
+	add_to_variable = { var = youtuber_kaisu value = 1 }
+	}
+
+}
+
+
+#普通
+country_event = {
+	id = h_sia_d.4
+	title = h_sia_d.4.t
+	desc = h_sia_d.4.d
+	picture = GFX_event_syamu_ok2
+	
+	is_triggered_only	= yes
+	
+
+	option = {
+	name = "h_sia_d.4.a"
+	ai_chance = { factor = 100 }
+	custom_effect_tooltip = h_sia_d.4_tt
+	add_to_variable = { var = youtuber_point value = 15 }
+	add_to_variable = { var = youtuber_kaisu value = 1 }
+	}
+
+}
+
+
+#失敗
+country_event = {
+	id = h_sia_d.5
+	title = h_sia_d.5.t
+	desc = h_sia_d.5.d
+	picture = GFX_event_syamu_bad1
+	
+	is_triggered_only	= yes
+	
+
+	option = {
+	name = "h_sia_d.5.a"
+	ai_chance = { factor = 100 }
+	custom_effect_tooltip = h_sia_d.5_tt
+	add_to_variable = { var = youtuber_point value = 5 }
+	add_to_variable = { var = youtuber_kaisu value = 1 }
+	}
+
+}
+
+
+
+#大失敗
+country_event = {
+	id = h_sia_d.6
+	title = h_sia_d.6.t
+	desc = h_sia_d.6.d
+	picture = GFX_event_syamu_ok4
+	
+	is_triggered_only	= yes
+	
+
+	option = {
+	name = "h_sia_d.6.a"
+	ai_chance = { factor = 100 }
+	custom_effect_tooltip = h_sia_d.6_tt
+	add_to_variable = { var = youtuber_point value = 1 }
+	add_to_variable = { var = youtuber_kaisu value = 1 }
+	}
+
+}
+
+
+
+
+country_event = {
+	id = h_sia_d.12
+	title = h_sia_d.1.t
+	desc = h_sia_d.1.d
+	picture = GFX_event_syamu_start
+	
+	
+	is_triggered_only	= yes
+	
+	option = { # 変数:配信回数によってイベントを派生させるだで……
+		name = h_sia_d.1.a
+		hidden_effect = {
+		SIA = {
+			if = { limit = { check_variable = { ROOT.youtuber_kaisu < 2 } }
+				random_list = {
+						10 = { country_event = { id = h_sia_d.7 days = 1 } }#大成功 60pt
+						10 = { country_event = { id = h_sia_d.8 days = 1 } }#成功 30pt
+						35 = { country_event = { id = h_sia_d.9 days = 1 } }#普通 25pt
+						35 = { country_event = { id = h_sia_d.10 days = 1 } }#失敗 15pt
+						10 = { country_event = { id = h_sia_d.11 days = 1 } }#大失敗 5 pt
+						}
+				}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 99999 } }
+				random_list = {
+						30 = { country_event = { id = h_sia_d.7 days = 1 } }#大成功 60pt
+						40 = { country_event = { id = h_sia_d.8 days = 1 } }#成功 30pt
+						25 = { country_event = { id = h_sia_d.9 days = 1 } }#普通 25pt
+						5 = { country_event = { id = h_sia_d.10 days = 1 } }#失敗 15pt
+						0 = { country_event = { id = h_sia_d.11 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 50 } }
+				random_list = {
+						30 = { country_event = { id = h_sia_d.7 days = 1 } }#大成功 60pt
+						30 = { country_event = { id = h_sia_d.8 days = 1 } }#成功 30pt
+						30 = { country_event = { id = h_sia_d.9 days = 1 } }#普通 25pt
+						5 = { country_event = { id = h_sia_d.10 days = 1 } }#失敗 15pt
+						0 = { country_event = { id = h_sia_d.11 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 40 } }
+				random_list = {
+						20 = { country_event = { id = h_sia_d.7 days = 1 } }#大成功 60pt
+						20 = { country_event = { id = h_sia_d.8 days = 1 } }#成功 30pt
+						40 = { country_event = { id = h_sia_d.9 days = 1 } }#普通 25pt
+						15 = { country_event = { id = h_sia_d.10 days = 1 } }#失敗 15pt
+						5 = { country_event = { id = h_sia_d.11 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else_if = { limit = { check_variable = { ROOT.youtuber_kaisu > 20 } }
+				random_list = {
+						15 = { country_event = { id = h_sia_d.7 days = 1 } }#大成功 60pt
+						15 = { country_event = { id = h_sia_d.8 days = 1 } }#成功 30pt
+						40 = { country_event = { id = h_sia_d.9 days = 1 } }#普通 25pt
+						20 = { country_event = { id = h_sia_d.10 days = 1 } }#失敗 15pt
+						10 = { country_event = { id = h_sia_d.11 days = 1 } }#大失敗 5 pt
+						}
+			}
+			else = { 
+				random_list = {
+						10 = { country_event = { id = h_sia_d.7 days = 1 } }#大成功 60pt
+						15 = { country_event = { id = h_sia_d.8 days = 1 } }#成功 30pt
+						35 = { country_event = { id = h_sia_d.9 days = 1 } }#普通 25pt
+						30 = { country_event = { id = h_sia_d.10 days = 1 } }#失敗 15pt
+						10 = { country_event = { id = h_sia_d.11 days = 1 } }#大失敗 5 pt
+						}
+			}
+			
+			
+			
+			}
+		}
+			}
+}
+
+
+#大成功
+country_event = {
+	id = h_sia_d.7
+	title = h_sia_d.2.t
+	desc = h_sia_d.2.d
+	picture = GFX_event_syamu_ok9
+	
+	is_triggered_only	= yes
+	
+
+	option = {
+	name = "h_sia_d.2.a"
+	ai_chance = { factor = 100 }
+	custom_effect_tooltip = h_sia_d.7_tt
+	add_to_variable = { var = youtuber_point value = 50 }
+	add_to_variable = { var = youtuber_kaisu value = 1 }
+	}
+
+}
+
+
+#成功
+country_event = {
+	id = h_sia_d.8
+	title = h_sia_d.3.t
+	desc = h_sia_d.3.d
+	picture = GFX_event_syamu_ok8
+	
+	is_triggered_only	= yes
+
+
+	option = {
+	name = "h_sia_d.3.a"
+	ai_chance = { factor = 100 }
+	custom_effect_tooltip = h_sia_d.8_tt
+	add_to_variable = { var = youtuber_point value = 25 }
+	add_to_variable = { var = youtuber_kaisu value = 1 }
+	}
+
+}
+
+
+#普通
+country_event = {
+	id = h_sia_d.9
+	title = h_sia_d.4.t
+	desc = h_sia_d.4.d
+	picture = GFX_event_syamu_ok7
+	
+	is_triggered_only	= yes
+	
+
+	option = {
+	name = "h_sia_d.4.a"
+	ai_chance = { factor = 100 }
+	custom_effect_tooltip = h_sia_d.9_tt
+	add_to_variable = { var = youtuber_point value = 15 }
+	add_to_variable = { var = youtuber_kaisu value = 1 }
+	}
+
+}
+
+#失敗
+country_event = {
+	id = h_sia_d.10
+	title = h_sia_d.5.t
+	desc = h_sia_d.5.d
+	picture = GFX_event_syamu_ok10
+	
+	is_triggered_only	= yes
+	
+
+	option = {
+	name = "h_sia_d.5.a"
+	ai_chance = { factor = 100 }
+	custom_effect_tooltip = h_sia_d.10_tt
+	add_to_variable = { var = youtuber_point value = 10 }
+	add_to_variable = { var = youtuber_kaisu value = 1 }
+	}
+
+}
+
+#大失敗
+country_event = {
+	id = h_sia_d.11
+	title = h_sia_d.6.t
+	desc = h_sia_d.6.d
+	picture = GFX_event_syamu_ok4
+	
+	is_triggered_only	= yes
+	
+
+	option = {
+	name = "h_sia_d.6.a"
+	ai_chance = { factor = 100 }
+	custom_effect_tooltip = h_sia_d.11_tt
+	add_to_variable = { var = youtuber_point value = 5 }
+	add_to_variable = { var = youtuber_kaisu value = 1 }
+	}
+
+}

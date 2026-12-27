@@ -1,0 +1,211 @@
+
+hoc_syamu = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_syamu
+	priority = 85
+}
+
+hoc_sz = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_sz
+	priority = 5
+}
+
+hoc_sz_joker = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_sz
+	priority = 5
+}
+
+
+hoc_mission = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_picture_chi_infiltration
+	priority = 90
+}
+
+hoc_swi = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_hykt
+	priority = 85
+}
+
+hoc_knn = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_knn_purge
+	priority = 85
+}
+
+hoc_bra_amerika = {
+
+	icon = usa_congres
+
+	picture = GFX_decision_cat_bra_amerika
+	priority = 85
+	
+	visible = {
+		NOT = { has_global_flag = peace_flag }
+		}
+	
+}
+
+
+hoc_nyn_shop = {
+
+	icon = usa_congres
+
+	picture = GFX_decision_cat_nynshop
+	priority = 0
+	
+}
+
+
+hoc_nyn_bougu = {
+
+	icon = generic_political_actions
+	priority = 0
+	
+}
+
+hoc_ymn = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_ymn
+	priority = 85
+}
+
+
+
+hoc_dicision = {#色々な国でも対応できる汎用ディシジョン？
+	icon = generic_political_actions
+	priority = 30
+	
+}
+
+hoc_AIdicision = {#色々な国でも対応できる汎用ディシジョン？
+	icon = generic_political_actions
+	priority = 30
+	
+}
+
+
+hoc_dicision2 = {#時限イベントなどで使う汎用です。国を選ばない
+	icon = generic_political_actions
+	
+}
+
+tarot_dicision = {#色々な国でも対応できる汎用ディシジョン？
+	icon = generic_political_actions
+	
+}
+
+hoc_war_dicision = {#色々な国でも対応できる汎用ディシジョン？
+	icon = generic_crisis
+	
+}
+
+hoc_dicision_usa = {#アメリカ用
+	icon = generic_political_actions
+	
+}
+
+
+hoc_country_go = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_HoCcountry
+	priority = 85
+}
+
+
+hoc_10th = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_10th
+	priority = 100
+}
+
+hoc_jap_karate = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_jap_karate
+	priority = 100
+}
+
+
+hoc_bilibili = {
+
+	icon = usa_congres
+
+	picture = GFX_decision_cat_bilibili
+	priority = 95
+	
+}
+
+hoc_jikomujun = {
+
+	icon = usa_congres
+
+	picture = GFX_decision_cat_jikomujun
+	priority = 95
+	
+}
+
+hoc_ger_azs = {
+
+	icon = usa_congres
+
+	picture = GFX_decision_cat_ger_azs
+	priority = 100
+}
+
+hoc_ger_mz = {
+
+	icon = usa_congres
+
+	picture = GFX_decision_cat_ger_mz
+	priority = 100
+}
+
+hoc_ita_alc = {
+
+	icon = usa_congres
+
+	picture = GFX_decision_cat_ita_alc2
+	priority = 100
+}
+
+hoc_nyn_shop_2 = {
+
+	icon = usa_congres
+
+	picture = GFX_decision_cat_nynshop
+	priority = 99
+	
+}
+
+hoc_tis_project = {
+
+	icon = usa_congres
+
+	picture = GFX_decision_cat_tis_project
+	priority = 100
+	
+}
+

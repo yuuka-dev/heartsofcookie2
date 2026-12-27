@@ -1,0 +1,280 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		tur_kami = {
+			picture = tur_kami
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.20
+				army_defence_factor = 0.15
+				special_forces_attack_factor = 0.20
+				special_forces_defence_factor = 0.15
+				planning_speed = 0.30
+				max_planning = 0.25
+				opinion_gain_monthly_same_ideology_factor = 0.5
+				opinion_gain_monthly_factor = 0.15
+				enemy_justify_war_goal_time = 0.25
+				##enemy_partisan_effect = -0.37
+				min_export = 0.25
+				consumer_goods_factor = 0.10
+				production_speed_arms_factory_factor = -0.40
+				
+			}
+			
+		}
+		
+		
+		tur_kuzu = {
+			picture = tur_kuzu
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				local_resources_factor = 0.30
+				global_building_slots_factor = 0.30
+				industrial_capacity_factory = 0.20
+				industrial_capacity_dockyard = 0.25
+				production_speed_buildings_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				line_change_production_efficiency_factor = 0.2
+				production_factory_efficiency_gain_factor = 0.10
+				production_factory_start_efficiency_factor = 0.10
+				training_time_army_factor = 0.25
+				army_org = -10
+				army_morale_factor = -0.40
+				attrition = 0.35
+				conscription = -0.02
+				
+			}
+			
+		}
+		
+		
+		tur_nyousogun = {
+			picture = ast_volunteer_defence_corps
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.15
+				attrition = -0.1
+				industrial_capacity_factory = 0.05	
+			}
+			
+		}
+		
+		
+		karaage_kigyou = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_start_efficiency_factor = 0.10
+				production_factory_efficiency_gain_factor = 0.08
+				industrial_capacity_factory = 0.1
+			}
+			
+		}
+		
+		
+		tur_sinjya1 = {
+			picture = FRA_scw_intervention_republicans_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.10
+				army_infantry_defence_factor = 0.15
+				special_forces_attack_factor = 0.15
+				special_forces_defence_factor = 0.2
+			}
+			
+		}
+		
+		tur_sinjya2 = {
+			picture = state_shintoism
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_weekly = 0.01
+				war_support_weekly = 0.01
+				mobilization_speed = 1
+				political_power_factor = 0.25
+				land_reinforce_rate = 0.10
+				#terrain_penalty_reduction  = 0.5
+			}
+			
+		}
+		
+		tur_sinjya3 = {
+			picture = tfv_can_conscription_crisis
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				non_core_manpower = 0.08
+				conscription = 0.01
+				army_org = 20
+				army_core_attack_factor = 0.25
+				army_core_defence_factor = 0.25
+			}
+			
+		}
+		
+		
+		tur_sinjya4 = {
+			picture = tfv_can_conscription_crisis
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.5
+				##enemy_partisan_effect = -0.30
+				decryption_factor = 0.2
+			}
+			
+		}
+		
+		
+		tur_dengeki = {
+			picture = generic_acquire_tanks
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.25
+				army_armor_defence_factor = 0.20
+				army_armor_speed_factor = 0.07
+				army_speed_factor = 0.05
+			}
+			
+		}
+		
+		
+		tur_baransu = {
+			picture = generic_infantry_equipment_manufacturer_2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.10
+				army_infantry_defence_factor = 0.05
+				special_forces_attack_factor = 0.15
+				special_forces_defence_factor = 0.1
+				army_armor_attack_factor = 0.1
+				army_armor_defence_factor = 0.05
+			}
+			
+		}
+		
+		
+		tur_karyoku = {
+			picture = generic_license_production
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.40
+				army_speed_factor = -0.08
+				air_cas_present_factor = 0.25
+			}
+			
+		}
+		
+		
+		tur_bougyo = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_defence_factor = 0.35
+				attrition = -0.15
+				army_morale_factor = 0.15
+			}
+			
+		}
+		
+		
+		
+	}
+	
+}
+		

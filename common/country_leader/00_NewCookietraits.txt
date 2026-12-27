@@ -1,0 +1,5703 @@
+leader_traits = {
+
+
+	trait_spy = {
+		sprite = 13
+		operative_slot = 1
+		intel_network_gain_factor = 0.15
+		resistance_target = -0.1
+		compliance_gain = 0.15
+		political_power_factor = -0.05
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	trait_spy_2 = {
+		sprite = 13
+		resistance_target = -0.1
+		compliance_gain = 0.15
+		political_power_factor = 0.05
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	communist_revolutionary = {
+		random = no
+		# Boosts Communism
+		sprite = 13
+		communism_drift = 0.85
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	democratic_reformer = {
+		random = no
+		# Boosts Democracy
+		sprite = 13
+		democratic_drift = 0.85
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	fascist_demagogue = {
+		random = no
+		# Boosts Fascism
+		sprite = 13
+		fascism_drift = 0.85
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	propaganda_expert = {
+		sprite = 13
+		political_power_factor = 0.15
+		war_support_factor = 0.35
+		conscription = 0.025
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	antei_sensou = {
+		sprite = 13
+		stability_factor = 0.25
+		war_support_factor = 0.25
+		stability_weekly = 0.01
+		war_support_weekly = 0.01
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	mariari_justis = {
+		sprite = 13
+		political_power_gain = 0.70
+		mobilization_speed = 2
+		conscription = 0.025
+		training_time_factor = -0.1
+		army_attack_factor = 0.15
+		special_forces_attack_factor = 0.30
+		resistance_decay = 0.40
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	onesyota_iinkai = {
+		sprite = 13
+		drift_defence_factor = 0.50
+		political_power_gain = 0.5
+		conscription = 0.01
+		army_org = 5
+		army_attack_factor = 0.15
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	isr_alison_fact = {
+		sprite = 13
+		army_org = 10
+		war_support_weekly = 0.025
+		stability_weekly = 0.025
+		mobilization_speed = 0.75
+		political_power_gain = 0.5
+		political_power_factor = 0.15
+		local_resources_factor = -0.15
+		consumer_goods_factor = 0.05
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ger_udk_baka = {
+		sprite = 13
+		production_factory_max_efficiency_factor = 0.1
+		line_change_production_efficiency_factor = 0.15
+		production_factory_efficiency_gain_factor = 0.05
+		production_factory_start_efficiency_factor = 0.05
+		industrial_capacity_factory = 0.1
+		industrial_capacity_dockyard = 0.1
+		consumer_goods_factor = 0.03
+		global_building_slots_factor = 0.15
+		resistance_damage_to_garrison_on_our_occupied_states = -0.15
+		resistance_decay = -0.10
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ger_udk_baka2 = {
+		sprite = 13
+		production_factory_max_efficiency_factor = 0.20
+		line_change_production_efficiency_factor = 0.25
+		production_factory_efficiency_gain_factor = 0.20
+		production_factory_start_efficiency_factor = 0.20
+		industrial_capacity_factory = 0.25
+		industrial_capacity_dockyard = 0.25
+		consumer_goods_factor = -0.05
+		global_building_slots_factor = 0.35
+		stability_factor = -0.15
+		war_support_factor = -0.15
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ger_mz_trait = {
+		sprite = 13
+		production_speed_arms_factory_factor = 0.25
+		min_export = -0.02
+		local_resources_factor = 0.10
+		industrial_capacity_factory = 0.35
+		consumer_goods_factor = -0.02
+		production_factory_start_efficiency_factor = 0.15
+		production_factory_efficiency_gain_factor = 0.15
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ger_azs_trait = {
+		sprite = 13
+		production_speed_arms_factory_factor = 0.25
+		min_export = -0.02
+		local_resources_factor = 0.10
+		consumer_goods_factor = -0.02
+		production_speed_buildings_factor = 0.15
+		army_armor_attack_factor = 0.20
+		army_armor_defence_factor = 0.15
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ger_rudel_trait = {
+		sprite = 13
+		air_close_air_support_attack_factor = 0.50
+		air_close_air_support_defence_factor = 0.50
+		air_close_air_support_agility_factor = 0.50
+		air_strategic_bomber_attack_factor = 0.25
+		air_strategic_bomber_defence_factor = 0.25
+		air_strategic_bomber_agility_factor = 0.25
+		air_strategic_bomber_bombing_factor = 0.50
+		air_air_superiority_attack_factor = 0.50
+		air_air_superiority_defence_factor = 0.50
+		air_air_superiority_agility_factor = 0.50
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+		targeted_modifier = {tag = SOV attack_bonus_against = 0.75}
+		targeted_modifier = {tag = SOV defense_bonus_against = 0.75}
+	}
+	
+	
+	ita_nyn_trait = {
+		sprite = 13
+		special_forces_attack_factor = 0.15
+		special_forces_defence_factor = 0.10
+		political_power_factor = 0.05
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ita_icg_trait = {
+		sprite = 13
+		navy_capital_ship_attack_factor = 0.25
+		navy_capital_ship_defence_factor = 0.20
+		navy_screen_attack_factor = 0.15
+		navy_screen_defence_factor = 0.10
+		production_speed_dockyard_factor = 0.2
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	ita_skrnbu_trait = {
+		sprite = 13
+		army_infantry_attack_factor = 0.60
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	rom_sz_trait = {
+		sprite = 13
+		army_core_attack_factor = 0.1
+		army_attack_factor = 0.25
+		army_defence_factor = -0.10
+		planning_speed = 0.10
+		training_time_army_factor = -0.1
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	rom_mrmkrrrn_trait = {
+		sprite = 13
+		political_power_factor = 0.10
+		political_advisor_cost_factor = -0.10
+		army_morale_factor = 0.05
+		army_attack_factor = 0.05
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	rom_mrmkrmrn_trait = {
+		sprite = 13
+		political_power_gain = 0.5
+		opinion_gain_monthly_factor = 0.15
+		economy_cost_factor = -0.10
+		high_command_cost_factor = -0.10
+		industrial_capacity_factory = 0.1
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	fra_hsi_trait = {
+		sprite = 13
+		army_artillery_attack_factor = 0.15
+		army_artillery_defence_factor = 0.10
+		army_armor_attack_factor = -0.1
+		army_armor_defence_factor = -0.05
+		stability_weekly = 0.025
+		political_power_factor = 0.15
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	fra_rrm_trait = {
+		sprite = 13
+		opinion_gain_monthly_factor = -0.01
+		attrition = -0.1
+		army_infantry_attack_factor = 0.35
+		army_infantry_defence_factor = 0.10
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	fra_ri_trait = {
+		sprite = 13
+		army_artillery_attack_factor = 0.10
+		army_artillery_defence_factor = 0.10
+		land_reinforce_rate = 0.05
+		army_morale_factor = 0.1
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	eng_atud_trait = {
+		sprite = 13
+		air_ace_generation_chance_factor = 0.10
+		air_cas_present_factor = 0.1
+		sortie_efficiency = 0.1
+		naval_coordination = 0.01
+		political_power_gain = 0.5
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	eng_alctis_trait = {
+		sprite = 13
+		invasion_preparation = -0.3
+		army_defence_factor = 0.1
+		political_power_factor = 0.10
+		naval_speed_factor = 0.1
+		navy_max_range_factor = 0.15
+		experience_gain_navy_factor = 0.1
+		political_power_gain = 0.5
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	eng_erntis_trait = {
+		sprite = 13
+		naval_strike_attack_factor = 0.10
+		air_interception_attack_factor = 0.10
+		air_interception_defence_factor = -0.06
+		air_air_superiority_attack_factor = 0.10
+		air_air_superiority_defence_factor = -0.06
+		air_close_air_support_attack_factor = 0.10
+		air_close_air_support_defence_factor = -0.06
+		political_power_gain = 0.5
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	eng_ykrtis_trait = {
+		sprite = 13
+		planning_speed = 0.15
+		conscription = 0.01
+		army_core_attack_factor = 0.1
+		political_power_gain = 0.5
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	tur_knk_trait = {
+		sprite = 13
+		political_power_factor = 0.25
+		political_advisor_cost_factor = 0.25
+		trade_laws_cost_factor = -0.25
+		mobilization_laws_cost_factor = -0.25
+		economy_cost_factor = -0.25
+		army_org_Factor = 0.10
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	tur_sne_trait = {
+		sprite = 13
+		conscription_factor = 0.1
+		army_org = 50
+		attrition = -0.1
+		army_morale_factor = 0.1
+		non_core_manpower = 0.06
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	tur_tnk_trait = {
+		sprite = 13
+		equipment_bonus = {
+			small_plane_airframe = {
+				air_agility = 0.1 maximum_speed = 0.1
+			}
+			cv_small_plane_airframe = {
+				air_agility = 0.1 maximum_speed = 0.1
+			}
+			small_plane_cas_airframe = {
+				air_ground_attack = 0.1 reliability = 0.1
+			}
+			cv_small_plane_cas_airframe = {
+				air_ground_attack = 0.1 reliability = 0.1
+			}
+		}
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	tur_misya_trait = {
+		sprite = 13
+		army_attack_factor = 0.50
+		cavalry_defence_factor = -0.20
+		experience_gain_army_factor = 0.15
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	tur_rim_trait = {
+		sprite = 13
+		special_forces_attack_factor = 0.15
+		special_forces_defence_factor = 0.15
+		army_infantry_defence_factor = 0.1
+		cavalry_attack_factor = 0.05
+		cavalry_defence_factor = 0.05
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	isr_ytr_trait = {
+		sprite = 13
+		army_infantry_attack_factor = 0.15
+		army_infantry_defence_factor = 0.1
+		dig_in_speed_factor = 0.25
+		army_speed_factor = 0.05
+		army_morale_factor = 0.1
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	isr_nsdr_trait = {
+		sprite = 13
+		army_infantry_attack_factor = 0.10
+		army_infantry_defence_factor = 0.15
+		army_org_Factor = 0.10
+		land_reinforce_rate = 0.05
+		heat_attrition_factor = -0.10
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	isr_alison_trait = {
+		sprite = 13
+		experience_gain_army_factor = 0.15
+		army_attack_factor = 0.1
+		army_defence_factor = 0.1
+		army_speed_factor = 0.05
+		dig_in_speed_factor = 0.25
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	sov_ru_trait = {
+		sprite = 13
+		political_power_factor = 0.25
+		air_chief_cost_factor = -0.25
+		army_chief_cost_factor = -0.25
+		navy_chief_cost_factor = -0.25
+		send_volunteer_size = 24
+		army_morale_factor = 0.20
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	raj_ymn_trait = {
+		sprite = 13
+		army_core_attack_factor = 0.1
+		army_core_defence_factor = 0.1
+		army_org = 50
+		army_attack_factor = 0.15
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	raj_kmc_trait = {
+		sprite = 13
+		political_power_factor = 0.15
+		army_attack_factor = 0.15
+		army_defence_factor = 0.10
+		max_planning = 0.15
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	raj_gyuunyuu_trait = {
+		sprite = 13
+		political_power_factor = 0.15
+		navy_carrier_air_attack_factor = 0.1
+		navy_carrier_air_targetting_factor = 0.12
+		navy_carrier_air_agility_factor = 0.15
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	raj_komugiko_trait = {
+		sprite = 13
+		political_power_factor = 0.15
+		army_infantry_attack_factor = 0.10
+		army_infantry_defence_factor = 0.1
+		cavalry_attack_factor = 0.05
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	bnk_psr_trait = {
+		sprite = 13
+		conscription_factor = 0.1
+		army_org = 50
+		attrition = -0.1
+		army_morale_factor = 0.1
+		non_core_manpower = 0.06
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	por_ndk_trait = {
+		sprite = 13
+		army_artillery_attack_factor = 0.30
+		army_artillery_defence_factor = -0.05
+		army_infantry_attack_factor = 0.30
+		stability_factor = -0.10
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	prc_vvan_trait = {
+		sprite = 13
+		political_power_factor = 0.10
+		army_attack_factor = 0.1
+		army_defence_factor = 0.15
+		army_infantry_attack_factor = 0.10
+		army_infantry_defence_factor = 0.10
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	usa_kzy_trait = {
+		sprite = 13
+		political_power_factor = 0.25
+		army_armor_attack_factor = 0.30
+		army_armor_defence_factor = 0.25
+		army_infantry_attack_factor = 0.25
+		enemy_army_bonus_air_superiority_factor = -0.10
+		industrial_capacity_factory = 0.1
+		industrial_capacity_dockyard = 0.10
+		production_speed_arms_factory_factor = 0.20
+		
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	usa_van_trait = {
+		sprite = 13
+		political_power_factor = 0.25
+		army_armor_attack_factor = 0.25
+		army_armor_defence_factor = 0.30
+		army_infantry_defence_factor = 0.25
+		enemy_army_bonus_air_superiority_factor = -0.10
+		industrial_capacity_factory = 0.1
+		industrial_capacity_dockyard = 0.10
+		conscription = 0.05
+		
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	usa_sdu_trait = {
+		sprite = 13
+		political_power_factor = 0.25
+		army_armor_attack_factor = 0.25
+		army_armor_defence_factor = 0.25
+		army_armor_speed_factor = 0.05
+		industrial_capacity_factory = 0.20
+		industrial_capacity_dockyard = 0.20
+		air_cas_present_factor = 0.20
+		
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	bra_joker_trait = {
+		sprite = 13
+		political_power_factor = 0.15
+		war_support_factor = 0.30
+		command_power_gain_mult = 0.25
+		army_attack_factor = 0.1
+		army_defence_factor = 0.1
+		enemy_army_bonus_air_superiority_factor = -0.20
+		buki_idea_tag_cost_factor = -0.50
+		axe_idea_tag_cost_factor = -0.50
+		
+		
+		
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	bra_joker3_trait = {
+		sprite = 13
+		planning_speed = 0.20
+		max_planning = 0.25
+		army_core_attack_factor = 0.50
+		army_speed_factor = 0.50
+		conscription = 0.025
+		army_org_Factor = 0.10
+		acclimatization_cold_climate_gain_factor = 0.50
+		acclimatization_hot_climate_gain_factor = 0.50
+		
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	bra_joker9_trait = {
+		sprite = 13
+		army_core_attack_factor = 0.25
+		planning_speed = 0.75
+		max_planning = 0.75
+		political_power_factor = 0.50
+		army_infantry_attack_factor = 0.15
+		army_infantry_defence_factor = 0.1
+		
+		
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	bra_joker10_trait = {
+		sprite = 13
+		army_core_attack_factor = 0.25
+		planning_speed = 0.10
+		max_planning = 0.25
+		army_infantry_attack_factor = 0.25
+		special_forces_attack_factor = 0.25
+		army_artillery_attack_factor = 0.25
+		army_armor_attack_factor = 0.25
+		motorized_attack_factor = 0.25
+		cavalry_attack_factor = 0.25
+		
+		
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	bra_joker11_trait = {
+		sprite = 13
+		army_core_attack_factor = 0.25
+		planning_speed = 0.10
+		max_planning = 0.25
+		conscription = 0.20
+		army_org_Factor = 0.50
+		land_reinforce_rate = 0.3
+		
+		
+		
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	bra_joker12_trait = {
+		sprite = 13
+		air_ace_generation_chance_factor = 0.50
+		army_bonus_air_superiority_factor = 0.25
+		air_night_penalty = -1
+		air_close_air_support_attack_factor = 0.20
+		air_close_air_support_defence_factor = 0.20
+		air_close_air_support_agility_factor = 0.20
+		air_cas_present_factor = 0.50
+		political_power_factor = 0.25
+		
+		
+		
+		
+		
+			
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	trait_kikaku = {
+		sprite = 13
+		mobilization_speed = 0.75
+		political_power_factor = 0.15
+		production_factory_max_efficiency_factor = 0.1
+		line_change_production_efficiency_factor = 0.1
+		production_speed_buildings_factor = 0.1
+		industrial_capacity_factory = 0.10
+		production_factory_start_efficiency_factor = 0.10
+		consumer_goods_factor = -0.03
+		air_ace_generation_chance_factor = 0.10
+		
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	air_buster = {
+		sprite = 13
+		army_bonus_air_superiority_factor = 0.25
+		enemy_army_bonus_air_superiority_factor = -0.25
+		air_air_superiority_attack_factor = 0.15
+		air_air_superiority_defence_factor = 0.15
+		air_close_air_support_attack_factor = 0.25
+		air_close_air_support_defence_factor = 0.20
+		air_cas_present_factor = 0.35
+		
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	sea_buster = {
+		sprite = 13
+		navy_capital_ship_attack_factor = 0.25
+		navy_capital_ship_defence_factor = 0.25
+		navy_submarine_attack_factor = 0.50
+		navy_submarine_defence_factor = 0.35
+		navy_screen_attack_factor = 0.25
+		navy_screen_defence_factor = 0.25
+		navy_carrier_air_attack_factor = 0.15
+		navy_carrier_air_targetting_factor 0.10
+		amphibious_invasion = 0.30
+		invasion_preparation = -0.25
+		
+		
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	god_speed = {
+		sprite = 13
+		air_ace_generation_chance_factor = 0.10
+		army_attack_factor = 0.20
+		army_defence_factor = 0.05
+		army_speed_factor = 0.05
+		land_reinforce_rate = 0.05
+		attrition = -0.1
+		planning_speed = 0.20
+		
+		
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	dengekisen = {
+		sprite = 13
+		conscription = 0.015
+		research_speed_factor = 0.05
+		political_power_gain = 0.5
+		production_speed_arms_factory_factor = 0.35
+		production_speed_buildings_factor = 0.1
+		industrial_capacity_factory = 0.15
+		army_armor_speed_factor = 0.10
+		army_armor_attack_factor = 0.25
+		army_armor_defence_factor = 0.05
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	totsugeki = {
+		sprite = 13
+		conscription = 0.015
+		research_speed_factor = 0.05
+		political_power_gain = 0.5
+		production_speed_arms_factory_factor = 0.35
+		production_speed_buildings_factor = 0.1
+		industrial_capacity_factory = 0.15
+		army_infantry_attack_factor = 0.05
+		army_infantry_defence_factor = 0.50
+		army_artillery_attack_factor = 0.50
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	itsuwari = {
+		sprite = 13
+		recon_factor = 0.05
+		#partisan_effect = 0.25
+		justify_war_goal_time = -0.20
+		encryption_factor = 0.2
+		political_power_gain = 0.5
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	yaju_idea = {
+		sprite = 13
+		research_speed_factor = 0.10
+		production_speed_dockyard_factor = 0.2
+		local_resources_factor = 0.10
+		production_speed_buildings_factor = 0.1
+		political_power_factor = 0.20
+		training_time_army_factor = -0.1
+		resistance_damage_to_garrison_on_our_occupied_states = 0.25
+		resistance_damage_to_garrison = -0.20
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	mur_idea = {
+		sprite = 13
+		political_power_factor = 0.25
+		mobilization_laws_cost_factor = -0.25
+		planning_speed = 0.33
+		max_planning = 0.25
+		decryption_factor = 0.2
+		amphibious_invasion = 0.30
+		invasion_preparation = -0.3
+		#cookiemanpower_cost_factor = -0.33
+		buki_idea_tag_cost_factor = -0.33
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	kmr_idea = {
+		sprite = 13
+		political_power_factor = 0.25
+		research_speed_factor = 0.25
+		production_speed_arms_factory_factor = 0.35
+		production_speed_industrial_complex_factor = 0.35
+		production_speed_coastal_bunker_factor = 0.35
+		industrial_capacity_factory = 0.25
+		industrial_capacity_dockyard = 0.25
+		bougu_idea_tag_cost_factor = -0.25
+		cookie_idea3_cost_factor = -0.20
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	okaasan = {
+		sprite = 13
+		research_speed_factor = 0.10
+		political_power_factor = 0.25
+		conscription = 0.05
+		stability_factor = 0.33
+		army_org_Factor = 0.25
+		army_attack_factor = 0.15
+		army_defence_factor = 0.15
+		industrial_capacity_factory = 0.30
+		industrial_capacity_dockyard = -0.50
+		resistance_damage_to_garrison_on_our_occupied_states = 0.25
+		resistance_decay = 0.20
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	tryangle = {
+		sprite = 13
+		political_power_factor = 0.10
+		army_attack_factor = 0.1
+		army_defence_factor = 0.1
+		attrition = -0.1
+		army_org_factor = 0.05
+		planning_speed = 0.10
+		max_planning = 0.25
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	bushin = {
+		sprite = 13
+		conscription = 0.05
+		army_attack_factor = 0.50
+		army_defence_factor = 0.75
+		army_core_attack_factor = 0.75
+		army_core_defence_factor = 0.75
+		experience_loss_factor = -0.33
+		no_supply_grace = 48
+		attrition = -0.35
+		training_time_army_factor = -0.20
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	pnk_trait = {
+		sprite = 13
+		surrender_limit = -0.25
+		army_org = 33
+		army_attack_factor = 0.85
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	swk_port_idea = {
+		sprite = 13
+		conscription = 0.015
+		political_power_factor = 0.25
+		high_command_cost_factor = -0.25
+		consumer_goods_factor = -0.05
+		min_export = -0.05
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	usa_saikyou_idea = {
+		sprite = 13
+		conscription = 0.01
+		army_attack_factor = 0.30
+		army_defence_factor = 0.30
+		army_speed_factor = 0.01
+		industrial_capacity_factory = 0.25
+		industrial_capacity_dockyard = 0.25
+		global_building_slots_factor = 0.15
+		experience_gain_army = 25
+		experience_gain_air = 25
+		experience_gain_navy = 25
+		
+
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	usa_saikyou_idea3 = {
+		sprite = 13
+		conscription = 0.01
+		army_attack_factor = 0.30
+		army_defence_factor = 0.30
+		army_speed_factor = 0.01
+		industrial_capacity_factory = 0.25
+		industrial_capacity_dockyard = 0.25
+		global_building_slots_factor = 0.15
+		experience_gain_army = 25
+		experience_gain_air = 25
+		experience_gain_navy = 25
+		
+
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	usa_saikyou_idea4 = {
+		sprite = 13
+		conscription = 0.01
+		army_attack_factor = 0.30
+		army_defence_factor = 0.30
+		army_speed_factor = 0.01
+		industrial_capacity_factory = 0.25
+		industrial_capacity_dockyard = 0.25
+		global_building_slots_factor = 0.15
+		experience_gain_army = 25
+		experience_gain_air = 25
+		experience_gain_navy = 25
+		
+
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	usa_saikyou_idea5 = {
+		sprite = 13
+		conscription = 0.01
+		army_attack_factor = 0.30
+		army_defence_factor = 0.30
+		army_speed_factor = 0.01
+		industrial_capacity_factory = 0.25
+		industrial_capacity_dockyard = 0.25
+		global_building_slots_factor = 0.15
+		experience_gain_army = 25
+		experience_gain_air = 25
+		experience_gain_navy = 25
+		
+
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	usa_saikyou_idea2 = {
+		sprite = 13
+		conscription = 0.01
+		army_attack_factor = 1.5
+		army_defence_factor = 1.5
+		army_core_attack_factor = 1.5
+		army_core_defence_factor = 1.5
+		army_speed_factor = 0.15
+		industrial_capacity_factory = 1
+		industrial_capacity_dockyard = 1
+		global_building_slots_factor = 1
+		training_time_factor = -0.25
+		political_power_factor = 1
+		planning_speed = 1
+		army_org = 100
+		experience_gain_army_factor = 1
+		experience_gain_air_factor = 1
+		experience_gain_navy_factor = 1
+		
+
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+########################################################################################################################################	
+	udk1 = { #美大落ち
+		random = no
+		political_power_factor = 0.25
+		army_attack_factor = 0.2
+		army_defence_factor = 0.1
+		#experience_gain_armor_combat_factor = 0.3
+		army_breakthrough_against_major_factor = 0.5
+		army_armor_attack_factor = 0.20
+		army_armor_defence_factor = 0.15
+		army_armor_speed_factor = 0.15
+		planning_speed = 0.75
+		max_planning = 0.5
+		ai_focus_aggressive_factor = 0.15
+		mobilization_speed = 2.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	udk2 = { #黒のナポレオン
+		random = no
+		army_attack_factor = 0.3	
+		army_defence_factor = 0.15
+		army_armor_attack_factor = 0.35
+		army_armor_defence_factor = 0.50
+		political_power_factor = 0.25
+		army_armor_speed_factor = 0.05
+		encryption_factor = 0.01
+		planning_speed = 1
+		max_planning = 1
+
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	mrn = { #真の姿
+		random = no
+		experience_gain_army = 0.80
+		experience_gain_air = 0.80
+		experience_gain_navy = 0.80
+		local_resources_factor = 0.50
+		equipment_conversion_speed = 1
+		repair_speed_factor = 0.4
+
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	hzn = { #真の創始者
+		random = no
+		army_attack_factor = 1.5		
+		army_defence_factor = 1
+		industrial_capacity_factory = 0.45
+		production_speed_buildings_factor = 0.3
+		consumer_goods_factor = 0.05
+		global_building_slots_factor = 0.50
+		research_speed_factor = 0.05
+		air_ace_generation_chance_factor = 0.40
+		enemy_army_bonus_air_superiority_factor = -0.25
+		army_bonus_air_superiority_factor = 0.70
+		air_night_penalty = -0.25
+		amphibious_invasion = 0.75
+		invasion_preparation = -0.50
+
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	hzn_2 = { #作者は健常者シリーズ
+		random = no
+		army_attack_factor = 2		
+		army_defence_factor = 2
+		industrial_capacity_factory = 1
+		production_speed_buildings_factor = 1
+		global_building_slots_factor = 1
+		research_speed_factor = 0.50
+		air_ace_generation_chance_factor = 1
+		enemy_army_bonus_air_superiority_factor = -0.75
+		army_bonus_air_superiority_factor = 0.70
+		air_night_penalty = -0.25
+		air_air_superiority_attack_factor = 0.75
+		air_air_superiority_defence_factor = 0.75
+		air_close_air_support_attack_factor = 0.75
+		air_close_air_support_defence_factor = 0.75
+		air_strategic_bomber_bombing_factor = 2
+		air_cas_present_factor = 2
+		amphibious_invasion = 1.50
+		invasion_preparation = -0.70
+
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	azs = { #キューピーAZS
+		random = no
+		army_attack_factor = 0.15
+		army_defence_factor = 0.2
+		special_forces_attack_factor = 0.2
+		special_forces_defence_factor = 0.15
+		out_of_supply_factor = -0.5
+		dig_in_speed_factor = 1
+		experience_loss_factor = -0.40
+		production_speed_arms_factory_factor = 0.2
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	mz = { #ポケモンマスター
+		random = no
+		political_power_gain = 1
+		army_attack_factor = 0.20
+		army_defence_factor = 0.25
+		army_infantry_attack_factor = 0.20
+		army_infantry_defence_factor = 0.20
+		faction_trade_opinion_factor = 0.30
+		training_time_army_factor = -0.25
+		fuel_gain_factor = 0.45
+		fuel_gain_factor_from_states = 0.50
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	gebe = { #黒幕
+		random = no
+		army_attack_factor = 0.35
+		army_defence_factor = 0.25
+		planning_speed = 0.35
+		max_planning = 0.25
+		political_power_factor = 0.25
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	hsiboom = { #空前のHSI姉貴ブーム
+		random = no
+		army_artillery_attack_factor = 0.40
+		army_artillery_defence_factor = 0.40
+		winter_attrition_factor = -0.50
+		heat_attrition_factor = -0.50
+		political_power_factor =0.50
+		consumer_goods_factor = -0.07
+		industrial_capacity_factory = 0.20
+		industrial_capacity_dockyard = 0.2
+		global_building_slots_factor = 0.10
+		production_speed_bunker_factor = 0.3
+		army_defence_against_major_factor = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	hsiboss = { #BB界の万能魔王
+		random = no
+		winter_attrition_factor = -1
+		heat_attrition_factor = -1
+		political_power_factor =0.70
+		army_attack_factor = 0.40
+		army_defence_factor = 0.25
+		land_night_attack = 0.85
+		annex_cost_factor = -0.75
+		opinion_gain_monthly_same_ideology_factor = -1
+		democratic_drift = 0.25
+		industrial_capacity_factory = 0.20
+		industrial_capacity_dockyard = 0.2
+		global_building_slots_factor = 0.10
+		production_speed_bunker_factor = 0.3
+		army_defence_against_major_factor = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	hsiboss2 = { #BB界の最高神
+		random = no
+		winter_attrition_factor = -1
+		heat_attrition_factor = -1
+		political_power_factor =0.70
+		army_attack_factor = 0.40
+		army_defence_factor = 2
+		land_night_attack = 0.85
+		democratic_drift = 0.25
+		mobilization_speed = 10
+		army_defence_against_major_factor = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	alc1 = { #怒りの日の奏者
+		random = no
+		army_attack_factor = 0.25
+		army_defence_factor = 0.2
+		special_forces_attack_factor = 0.35
+		special_forces_defence_factor = 0.25
+		army_morale_Factor = 0.3
+		army_attack_against_major_factor = 0.5
+		army_org = 15
+		production_speed_arms_factory_factor = 0.50
+		production_speed_industrial_complex_factor = -0.25
+	}
+	
+	alc2 = { #魔理沙が好き
+		random = no
+		#out_of_supply_factor = -0.5
+		#terrain_penalty_reduction = 0.5
+		#heat_attrition_factor = -0.25
+		#winter_attrition_factor = -0.25
+		
+		army_org_Factor = 0.25
+		fascism_drift = 0.10
+		
+		
+		targeted_modifier = {tag = SOV attack_bonus_against = 0.40}
+		targeted_modifier = {tag = SOV defense_bonus_against = 0.20}
+		targeted_modifier = {tag = ENG attack_bonus_against = 0.40}
+		targeted_modifier = {tag = ENG defense_bonus_against = 0.20}
+		targeted_modifier = {tag = GER attack_bonus_against = -0.60}
+		targeted_modifier = {tag = GER defense_bonus_against = -0.40}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		
+		ai_strategy = {
+			type = befriend
+			id = "GER"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "BNK"			
+			value = 150
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "JAP"			
+			value = 100
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "BRA"			
+			value = 100
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "TUR"			
+			value = 100
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "PER"			
+			value = 100
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "RAJ"			
+			value = 150
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "YUN"			
+			value = 150
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "GXC"			
+			value = 150
+		}
+		
+		
+	}
+	
+	
+	alicecode = { #ツキノヨルウヅキノチニクルフアリス
+		random = no
+		army_attack_factor = 0.6
+		army_defence_factor = 0.3
+		army_morale_Factor = 0.4
+		special_forces_attack_factor = 0.50
+		special_forces_defence_factor = 0.50
+		army_org = 35
+		land_reinforce_rate = 0.1
+		planning_speed = 1
+		max_planning = 1
+		special_forces_min = 999
+		fascism_drift = 100
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	icg = {#ふわふわうさぎちゃん
+		random = no
+		army_infantry_attack_factor = 0.10
+		army_infantry_defence_factor = 0.15
+		special_forces_attack_factor = 0.25
+		special_forces_defence_factor = 0.20
+		navy_screen_attack_factor = 0.15
+		navy_screen_defence_factor = 0.25
+		navy_capital_ship_attack_factor = 0.40
+		navy_capital_ship_defence_factor = 0.25
+		navy_max_range_factor = 0.15
+		naval_speed_factor = 0.1
+		spotting_chance = 0.15
+		naval_retreat_speed = 0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	skrnbu = {#ラガーマン
+		random = no
+		attrition = -0.1
+		army_attack_factor = 0.25
+		army_speed_factor = 0.20
+		army_infantry_attack_factor = 0.20
+		special_forces_attack_factor = 0.25
+		special_forces_defence_factor = 0.20
+		army_armor_attack_factor = -0.3
+		army_armor_defence_factor = -0.3
+		experience_gain_army_factor = 0.2
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	nyncon = {#ふわふわうさぎちゃん
+		random = no
+		special_forces_attack_factor = 0.50
+		special_forces_defence_factor = 0.50
+		navy_screen_attack_factor = 0.15
+		navy_screen_defence_factor = 0.25
+		navy_max_range_factor = 0.15
+		naval_speed_factor = 0.1
+		spotting_chance = 0.15
+		naval_retreat_speed = 0.25
+		cookie_idea3_cost_factor = -0.25
+		cookie_idea2_cost_factor = -0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	mur = {#池沼と智将
+		random = no
+		army_attack_factor = 0.25
+		army_defence_factor = -0.1
+		dig_in_speed_factor = 0.65
+		army_org = 15
+		army_org_factor = -0.10
+		planning_speed = -0.20
+		max_planning = 1.5
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	mur2 = {#嬉しいダルルォ！？
+		random = no
+		army_org = 20
+		army_attack_factor = 0.25
+		army_defence_factor = -0.1
+		political_power_gain = 0.5
+		conscription = 0.025
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	
+	kmr = {#リーダーシップ
+		random = no
+		special_forces_attack_factor = 0.2
+		army_infantry_attack_factor = 0.2
+		army_defence_factor = 0.15
+		army_armor_attack_factor = 0.15
+		army_armor_defence_factor = 0.10
+		industry_free_repair_factor = 0.50
+		industry_repair_factor = 1.50
+		#production_speed_buildings_factor = 0.25
+		production_speed_radar_station_factor = 0.15
+		industrial_capacity_factory = 0.1
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kmr2 = {#創造です
+		random = no
+		war_support_factor = 0.25
+		stability_factor = 0.25
+		defensive_war_stability_factor = 0.60
+		offensive_war_stability_factor = 0.60
+		political_power_gain = 0.5
+		production_speed_buildings_factor = 0.25
+		industrial_capacity_factory = 0.20
+		industrial_capacity_dockyard = 0.2
+		global_building_slots_factor = 0.15
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	skr = {#鼻セレブ・妹
+		random = no
+		army_infantry_attack_factor = 0.20
+		army_infantry_defence_factor = 0.20
+		cavalry_attack_factor = 0.20
+		cavalry_defence_factor = 0.20
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	aa = {#鼻セレブ・姉
+		random = no
+		army_armor_attack_factor = 0.20
+		army_armor_defence_factor = 0.20
+		army_artillery_attack_factor = 0.20
+		army_artillery_defence_factor = 0.20
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	junpei = {#蠅の王
+		random = no
+		conscription = 0.055
+		army_core_attack_factor = 0.2
+		army_infantry_attack_factor = 0.35
+		army_org = 15
+		max_planning = 0.8
+		land_night_attack = 2.00
+		annex_cost_factor = -0.50
+		#army_leader_start_level = 50
+		army_leader_cost_factor = -0.25
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	junpei2 = {#蠅の王2
+		random = no
+		conscription = 0.10
+		army_core_attack_factor = 0.40
+		army_infantry_attack_factor = 0.60
+		army_org = 30
+		max_planning = 1
+		land_night_attack = 2.50
+		annex_cost_factor = -0.75
+		#army_leader_start_level = 80
+		army_leader_cost_factor = -0.25
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	gajyuin = {#我修院チャレンジ
+		random = no
+		army_artillery_attack_factor = 0.15
+		army_artillery_defence_factor = 0.05
+		army_attack_factor = -0.10
+		army_infantry_attack_factor = -0.10
+		army_org = 30
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	alicetis = {#トゥー・フェイス
+		random = no
+		targeted_modifier = {tag = GER attack_bonus_against = 0.25}
+		targeted_modifier = {tag = GER defense_bonus_against = 0.25}
+		targeted_modifier = {tag = ITA attack_bonus_against = 0.25}
+		targeted_modifier = {tag = ITA defense_bonus_against = 0.25}
+		targeted_modifier = {tag = BNK attack_bonus_against = 0.25}
+		targeted_modifier = {tag = BNK defense_bonus_against = 0.25}
+		targeted_modifier = {tag = SOV attack_bonus_against = 0.25}
+		targeted_modifier = {tag = SOV defense_bonus_against = 0.25}
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	mrmkrrrn = {#末符「ダークインフェルノ！」
+		random = no
+		conscription_factor = 0.1
+		planning_speed = -0.5
+		max_planning = 0.5
+		army_org = -5
+		recon_factor = 0.3
+		decryption_factor = 0.2
+		encryption_factor = 0.2
+		invasion_preparation = -0.3
+		research_speed_factor = -0.05
+		industrial_capacity_factory = -0.15
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	paseri = {#ぱせりー！
+		random = no
+		opinion_gain_monthly_same_ideology_factor = 0.50
+		production_lack_of_resource_penalty_factor = 0.15
+		production_speed_buildings_factor = 0.3
+		trade_opinion_factor = 0.5
+		industrial_capacity_dockyard = 0.2
+		industrial_capacity_factory = 0.2
+		production_speed_synthetic_refinery_factor = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ninjin = {#にんじんしりしり
+		random = no
+		army_morale_factor = 0.35
+		attrition = -0.30
+		army_infantry_attack_factor = 0.40
+		line_change_production_efficiency_factor = 0.50
+		out_of_supply_factor = -0.35
+		political_power_factor =0.20
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	song = {#おうた
+		random = no
+		army_speed_factor = 0.10
+		army_morale_factor = 0.30
+		army_org_factor = 0.30
+		planning_speed = 0.50
+		max_planning = 0.50
+		org_loss_when_moving = -0.50
+		political_power_factor =0.35
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	majikiti = {#マジキチスマイル
+		random = no
+		army_attack_factor = 0.15
+		army_core_attack_factor = -0.10
+		army_speed_factor = 0.10
+		global_building_slots_factor = 0.10
+		research_speed_factor = 0.05
+		production_factory_efficiency_gain_factor = 0.05
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kusoasobi = {#糞遊び
+		random = no
+		army_morale_factor = 0.6
+		army_org_factor = 0.45
+		army_defence_factor = 0.53
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	watakusi = {#わたくし（13歳）
+		random = no
+		army_attack_factor = 0.6
+		army_org_factor = 0.45
+		army_morale_factor = 0.53
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	untiteian = {#うんちっていうのは、まだ完全に消化されてないから栄養があるんだ
+		random = no
+		out_of_supply_factor = -0.1
+		production_speed_synthetic_refinery_factor = 0.5
+		trade_opinion_factor = -0.35
+		opinion_gain_monthly_same_ideology_factor = -1
+		opinion_gain_monthly_factor = -0.5
+		local_resources = 1
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	iwanaosyou = {#惨い殺生はやめなされ！
+		random = no
+		army_morale_factor = 0.3
+		army_defence_factor = 0.3
+		navy_submarine_attack_factor = 0.2
+		navy_submarine_defence_factor = 0.2
+		navy_capital_ship_attack_factor = 0.05
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	nenagasi = {#根流し
+		random = no
+		naval_speed_factor = 0.2
+		naval_strike_attack_factor = 0.2
+		naval_strike_targetting_factor = 0.2
+		navy_anti_air_attack_factor = 0.25
+		air_cas_present_factor = 0.25
+		air_paradrop_attack_factor = 0.2
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	knn = {#不死鳥
+		random = no
+		army_infantry_attack_factor = 0.15
+		army_infantry_defence_factor = 0.20
+		army_artillery_attack_factor = 0.35
+		army_artillery_defence_factor = 0.2
+		army_armor_attack_factor = 0.20
+		army_armor_defence_factor = 0.20
+		army_armor_speed_factor = 0.05
+		army_morale_Factor = 0.20
+		army_defence_against_major_factor = 0.5
+		army_org_factor = 1
+		army_org = 50
+		attrition = -0.1
+		conscription = 0.02
+		
+		ai_strategy = {
+			type = antagonize
+			id = "SIK"			
+			value = 1000
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	knn2 = {#不死鳥
+		random = no
+		army_infantry_attack_factor = 0.45
+		army_infantry_defence_factor = 0.60
+		army_artillery_attack_factor = 0.80
+		army_artillery_defence_factor = 0.60
+		army_armor_attack_factor = 0.80
+		army_armor_defence_factor = 0.75
+		army_armor_speed_factor = 0.10
+		army_morale_Factor = 0.50
+		army_defence_against_major_factor = 0.5
+		army_org_factor = 1
+		army_org = 150
+		attrition = -0.25
+		conscription = 0.15
+		
+		ai_strategy = {
+			type = antagonize
+			id = "SIK"			
+			value = 1000
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	knn_purge = {#不死鳥
+		random = no
+		mobilization_speed = 2
+		political_power_gain = 0.5
+		justify_war_goal_time = -0.25
+		enemy_justify_war_goal_time = -0.50
+		army_attack_factor = 0.35
+		army_defence_factor = 0.40
+		stability_weekly = -0.001
+		war_support_weekly = -0.001
+		
+		ai_strategy = {
+			type = antagonize
+			id = "SIK"			
+			value = 1000
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	knn_huurinnkazan = {#風林火山
+		random = no
+		dig_in_speed_factor = 1
+		max_dig_in = 50
+		max_dig_in_factor = 1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	bnkrg = {#テロサーの姫
+		random = no
+		army_armor_attack_factor = 0.30
+		army_attack_against_major_factor = 0.5
+		army_armor_defence_factor = 0.25
+		army_attack_factor = 0.20
+		army_org_factor = -0.05
+		training_time_army_factor = -0.10
+		planning_speed = 0.55
+		conscription = 0.15
+		experience_gain_army = 0.5
+		resistance_activity = -0.30
+		resistance_damage_to_garrison_on_our_occupied_states = 0.40
+		resistance_decay_on_our_occupied_states = -0.40
+		
+		ai_strategy = {
+			type = ignore
+			id = "RAJ"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = ignore
+			id = "JAP"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = ignore
+			id = "TUR"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "YUN"			
+			value = 10000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "GXC"			
+			value = 10000
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	bnkrg3 = {#テロサーの王
+		random = no
+		army_armor_attack_factor = 0.50
+		army_attack_against_major_factor = 0.5
+		army_armor_defence_factor = 0.40
+		army_attack_factor = 0.35
+		army_org_factor = 0.15
+		training_time_army_factor = -0.10
+		planning_speed = 0.88
+		conscription = 0.25
+		experience_gain_army = 0.7
+		ai_strategy = {
+			type = ignore
+			id = "RAJ"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = ignore
+			id = "JAP"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = ignore
+			id = "TUR"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "YUN"			
+			value = 10000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "GXC"			
+			value = 10000
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	bnkrg2 = {#偽りの不死鳥
+		random = no
+		army_infantry_attack_factor = 0.1
+		army_infantry_defence_factor = 0.25
+		army_artillery_attack_factor = 0.25
+		army_artillery_defence_factor = 0.1
+		army_morale_Factor = 0.1
+		army_org_factor = 0.05
+		attrition = -0.2
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	idol = {#私がアイドルデビュー！？
+		random = no
+		political_power_gain = 1
+		motorized_attack_factor = 0.25
+		motorized_defence_factor = 0.20
+		cavalry_attack_factor = 0.15
+		cavalry_defence_factor = 0.15
+		army_armor_attack_factor = 0.20
+		army_armor_defence_factor = 0.20
+		army_armor_speed_factor = 0.05
+		army_speed_factor = 0.10
+		army_org_factor = 0.3777
+		army_org = 37
+		training_time_army_factor = -0.35
+		air_ace_generation_chance_factor = 0.25
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kyoumoiitenki = {#今日もいい天気
+		random = no
+		political_power_factor = 0.20
+		army_infantry_attack_factor = 0.2
+		army_infantry_defence_factor = 0.25
+		army_core_defence_factor = 0.85
+		army_armor_attack_factor = 0.20
+		army_armor_defence_factor = 0.20
+		army_armor_speed_factor = 0.05
+		land_night_attack = 1
+		air_accidents_factor = -0.80
+		army_org_factor = 0.50
+		army_org = 70
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	gatibinta = {#ガチビンタ
+		random = no
+		political_power_factor = 0.15
+		army_attack_factor = 0.25
+		army_defence_factor = 0.20
+		army_infantry_attack_factor = 0.40
+		local_resources_factor = 0.10
+		attrition = 0.05
+		dig_in_speed_factor = 0.25
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	tyoukyousi = {#調教師
+		random = no
+		political_power_factor = 0.15
+		army_attack_factor = 0.45
+		army_defence_factor = 0.1
+		army_core_attack_factor = 0.45
+		army_core_defence_factor = 0.1
+		cavalry_attack_factor = 0.45
+		training_time_army_factor = -0.15
+		army_org_Factor = 0.25
+		local_resources_factor = 0.10
+		industry_air_damage_factor = -0.1
+		army_speed_factor = -0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ikiteru = {#生きてる証拠だよ
+		random = no
+		attrition = -0.1
+		army_infantry_attack_factor = 0.20
+		army_infantry_defence_factor = 0.15
+		army_morale_factor = 0.35
+		army_org = 15
+		army_org_factor = 0.20
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	
+	serusio = {#セルシオくらい痛いです
+		random = no
+		army_org = -5
+		training_time_army_factor = -0.1
+		army_morale_factor = 0.15
+		motorized_defence_factor = 0.25
+		army_speed_factor = -0.05
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	akabuta = {#「ごめんなさい許してください」の一言もないお前は本当に美しい
+		random = no
+		army_artillery_defence_factor = 0.5
+		army_morale_factor = 0.25
+		max_planning = 0.5
+		army_infantry_defence_factor = 0.25
+		army_speed_factor = -0.05
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	
+	tanioka = {#見返り美人
+		random = no
+		motorized_attack_factor = 0.40
+		motorized_defence_factor = 0.50
+		air_ace_generation_chance_factor = 0.10
+		production_speed_radar_station_factor = 0.15
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kazuya = {#全てはチャンス
+		random = no
+		air_ace_generation_chance_factor = 0.40
+		planning_speed = 0.90
+		max_planning = 1.00
+		army_org_factor = 0.70
+		production_factory_efficiency_gain_factor = 0.20
+		production_factory_max_efficiency_factor = 0.50
+		production_speed_nuclear_reactor_factor = 1.00
+		research_speed_factor = 0.20
+		local_resources_factor = 0.20
+		production_factory_start_efficiency_factor = 0.50
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	vansama = {#DEEP♂DARK♂FANTASY
+		random = no
+		army_artillery_attack_factor = 0.25
+		army_artillery_defence_factor = 0.2
+		land_night_attack = 3.00
+		heat_attrition_factor = -0.80
+		production_factory_efficiency_gain_factor = 0.20
+		production_factory_max_efficiency_factor = 0.50
+		production_speed_nuclear_reactor_factor = 1.00
+		research_speed_factor = 0.20
+		local_resources_factor = 0.20
+		production_factory_start_efficiency_factor = 0.50
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ymn = {#野獣妹
+		random = no
+		army_attack_factor = 0.15
+		army_defence_factor = 0.05
+		army_org_factor = 0.05
+		army_infantry_attack_factor = 0.30
+		army_infantry_defence_factor = 0.05
+		experience_gain_army_factor = 0.5
+		ai_strategy = {
+			type = befriend
+			id = "JAP"			
+			value = 200
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "TUR"			
+			value = 2000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "BNK"			
+			value = 1000
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ymnkai = {#超人・YMN
+		random = no
+		army_infantry_attack_factor = 1
+		army_infantry_defence_factor = 0.5
+		army_armor_attack_factor = -1
+		army_armor_defence_factor = -1
+		cavalry_attack_factor = -1
+		cavalry_defence_factor = -1
+		motorized_attack_factor = -1
+		motorized_defence_factor = -1
+	}
+	
+	ymnkai2 = {#魔人・YMN
+		random = no
+		army_attack_factor = 0.30
+		army_defence_factor = 0.15
+		army_org_factor = 0.30
+		army_infantry_attack_factor = 0.60
+		army_infantry_defence_factor = 0.05
+		experience_gain_army_factor = 0.7
+		planning_speed = 1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ymnkai3 = {#英雄YMN
+		random = no
+		army_attack_factor = 0.35
+		army_defence_factor = 0.35
+		army_org_factor = 0.10
+		army_armor_attack_factor = 0.30
+		army_armor_defence_factor = 0.30
+		political_power_factor = 0.25
+		surrender_limit = -0.3
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ymnkai4 = {#剣聖YMN
+		random = no
+		army_artillery_attack_factor = 0.15
+		army_artillery_defence_factor = 0.10
+		army_infantry_attack_factor = 0.33
+		army_infantry_defence_factor = 0.25
+		army_attack_factor = 0.33
+		army_speed_factor = 0.05
+		army_core_attack_factor = 0.20
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kmt = {#死相
+		random = no
+		army_core_attack_factor = 2
+		max_planning = 1
+		army_attack_factor = 0.5
+		attrition = 0.2
+		army_core_defence_factor = -0.45
+	}
+	
+	gyuunyuu = {#牛乳
+		random = no
+		army_core_attack_factor = 0.1
+		army_defence_factor = 0.20
+		attrition = -0.1
+		supply_consumption_factor = -0.20
+		navy_capital_ship_attack_factor = 0.10
+		navy_capital_ship_defence_factor = 0.05
+		navy_screen_attack_factor = 0.05
+		navy_screen_defence_factor = 0.05
+	}
+	
+	komugiko = {#小麦粉
+		random = no
+		army_core_defence_factor = 0.1
+		army_attack_factor = 0.20
+		attrition = -0.1
+		supply_consumption_factor = -0.20
+		air_close_air_support_attack_factor = 0.08
+		air_close_air_support_defence_factor = 0.08
+		air_strategic_bomber_attack_factor = 0.05
+		air_strategic_bomber_defence_factor = 0.05
+	}
+	
+	crn = {#ねだぁん
+		random = no
+		army_speed_factor = 0.08
+		training_time_army_factor =0.1
+		air_accidents_factor = -0.2
+		max_planning = 0.25
+		line_change_production_efficiency_factor = -0.5
+	}
+	
+	hnd = {#もう似てない
+		random = no
+		land_night_attack = 0.20
+		air_ace_generation_chance_factor = 0.25
+		planning_speed = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	sww1 = {#カエルのからあげ
+		random = no
+		army_attack_factor = 0.10
+		army_core_attack_factor = 0.10
+		army_infantry_attack_factor = 0.10
+		army_armor_attack_factor = 0.10
+		army_artillery_attack_factor = 0.10
+		cavalry_attack_factor = 0.10
+		motorized_attack_factor = 0.10
+		
+		
+		ai_strategy = {
+			type = ignore
+			id = "YUN"			
+			value = 10000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "GXC"			
+			value = 10000
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	tnk = {#キレテナーイ
+		random = no
+		army_defence_factor = 0.10
+		army_core_defence_factor = 0.10
+		army_infantry_defence_factor = 0.10
+		army_armor_defence_factor = 0.10
+		army_artillery_defence_factor = 0.10
+		cavalry_defence_factor = 0.10
+		motorized_defence_factor = 0.10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	hykt = {#フラワーガーデンの主
+		random = no
+		army_attack_factor = 0.85
+		army_defence_factor = 0.85
+		army_speed_factor = 0.15
+		army_infantry_defence_factor = 1
+		consumer_goods_factor = -0.05
+		dig_in_speed_factor = 2	
+		land_reinforce_rate = 0.20
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	tispcl = {#企画者
+		random = no
+		political_power_factor = 0.20
+		army_attack_factor = 0.50
+		army_defence_factor = 0.50
+		special_forces_attack_factor = 0.50
+		special_forces_defence_factor = 0.50
+		research_speed_factor = 0.05
+		max_planning = 0.25
+		planning_speed = 0.10
+		industrial_capacity_factory = 0.30
+		industrial_capacity_dockyard = 0.30
+		conscription = 0.025
+		air_air_superiority_attack_factor = 0.15
+		air_air_superiority_defence_factor = 0.15
+		air_air_superiority_agility_factor = 0.15
+		air_close_air_support_attack_factor = 0.10
+		air_close_air_support_defence_factor = 0.10
+		air_close_air_support_agility_factor = 0.10
+		navy_max_range_factor = 0.15
+		navy_capital_ship_attack_factor = 0.15
+		navy_capital_ship_defence_factor = 0.15
+		navy_screen_attack_factor = 0.25
+		navy_screen_defence_factor = 0.15
+		navy_submarine_attack_factor = 0.2
+		navy_submarine_defence_factor = 0.2
+		production_speed_buildings_factor = 0.25
+		surrender_limit = -0.25
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	tiseln = {#企画者
+		random = no
+		political_power_factor = 0.20
+		army_attack_factor = 0.50
+		army_defence_factor = 0.50
+		special_forces_attack_factor = 0.50
+		special_forces_defence_factor = 0.50
+		research_speed_factor = 0.05
+		max_planning = 0.25
+		planning_speed = 0.10
+		industrial_capacity_factory = 0.30
+		industrial_capacity_dockyard = 0.30
+		conscription = 0.025
+		air_air_superiority_attack_factor = 0.15
+		air_air_superiority_defence_factor = 0.15
+		air_air_superiority_agility_factor = 0.15
+		air_close_air_support_attack_factor = 0.10
+		air_close_air_support_defence_factor = 0.10
+		air_close_air_support_agility_factor = 0.10
+		navy_max_range_factor = 0.15
+		navy_capital_ship_attack_factor = 0.15
+		navy_capital_ship_defence_factor = 0.15
+		navy_screen_attack_factor = 0.25
+		navy_screen_defence_factor = 0.15
+		navy_submarine_attack_factor = 0.2
+		navy_submarine_defence_factor = 0.2
+		production_speed_buildings_factor = 0.25
+		surrender_limit = -0.25
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	tisalc = {#企画者
+		random = no
+		political_power_factor = 0.20
+		army_attack_factor = 0.50
+		army_defence_factor = 0.50
+		special_forces_attack_factor = 0.50
+		special_forces_defence_factor = 0.50
+		research_speed_factor = 0.05
+		max_planning = 0.25
+		planning_speed = 0.10
+		industrial_capacity_factory = 0.30
+		industrial_capacity_dockyard = 0.30
+		conscription = 0.025
+		air_air_superiority_attack_factor = 0.15
+		air_air_superiority_defence_factor = 0.15
+		air_air_superiority_agility_factor = 0.15
+		air_close_air_support_attack_factor = 0.10
+		air_close_air_support_defence_factor = 0.10
+		air_close_air_support_agility_factor = 0.10
+		navy_max_range_factor = 0.15
+		navy_capital_ship_attack_factor = 0.15
+		navy_capital_ship_defence_factor = 0.15
+		navy_screen_attack_factor = 0.25
+		navy_screen_defence_factor = 0.15
+		navy_submarine_attack_factor = 0.2
+		navy_submarine_defence_factor = 0.2
+		production_speed_buildings_factor = 0.25
+		surrender_limit = -0.25
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	tispcl_2 = {#God's planner
+		random = no
+		political_power_factor = 0.40
+		army_attack_factor = 0.85
+		army_defence_factor = 0.85
+		special_forces_attack_factor = 1.50
+		special_forces_defence_factor = 1.50
+		research_speed_factor = 0.30
+		max_planning = 0.75
+		planning_speed = 0.50
+		industrial_capacity_factory = 0.75
+		industrial_capacity_dockyard = 0.75
+		conscription = 0.10
+		air_air_superiority_attack_factor = 0.30
+		air_air_superiority_defence_factor = 0.30
+		air_air_superiority_agility_factor = 0.30
+		air_close_air_support_attack_factor = 0.25
+		air_close_air_support_defence_factor = 0.25
+		air_close_air_support_agility_factor = 0.25
+		navy_max_range_factor = 0.35
+		navy_capital_ship_attack_factor = 0.30
+		navy_capital_ship_defence_factor = 0.30
+		navy_screen_attack_factor = 0.40
+		navy_screen_defence_factor = 0.30
+		navy_submarine_attack_factor = 0.25
+		navy_submarine_defence_factor = 0.25
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	cookie_leader = {#クッキー☆棟梁
+		random = no	
+		army_defence_against_minor_factor = 0.25
+		army_breakthrough_against_minor_factor = 0.25
+		army_attack_against_minor_factor = 0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	trtk = {#帰ってきた永続革命論
+		random = no
+		army_infantry_attack_factor = 0.20
+		army_infantry_defence_factor = 0.15
+		army_morale_Factor = 0.20
+		army_org_factor = 0.10
+		attrition = -0.05
+		conscription = 0.02
+		communism_drift = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	trtk2 = {#南斗ピッケル拳
+		random = no
+		army_attack_factor = 0.75
+		army_defence_factor = 0.25
+		army_infantry_attack_factor = 0.10
+		army_infantry_defence_factor = 0.05
+		political_power_factor = 0.25
+		army_morale_Factor = 0.20
+		army_org_factor = 0.10
+		attrition = -0.05
+		conscription = 0.02
+		communism_drift = 0.5
+			
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	rim = {#影が薄いRIM役
+		random = no
+		army_attack_factor = 0.01
+		army_defence_factor = 0.15
+		army_org_factor = 0.15
+		attrition = 0.10
+		conscription_factor = 0.10
+		army_speed_factor = 0.03
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	rma = {#そーなのかー
+		random = no
+		army_morale_factor = 0.2
+		land_night_attack = 2
+		dig_in_speed_factor = 0.5
+	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	dictator2 = {#独裁者
+		random = no
+		conscription = 0.1
+		war_support_factor = 0.35
+		political_power_factor = 0.75
+		army_attack_factor = 0.20
+		army_defence_factor = 0.15
+		army_armor_speed_factor = 0.05
+		army_armor_attack_factor = 0.35
+		army_armor_defence_factor = 0.30
+	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	comin = {#コミンテルン
+		random = no
+		conscription = 0.15
+		war_support_factor = 0.25
+		stability_weekly = 0.02
+		political_power_factor = 0.25
+		training_time_army_factor = -0.15
+		army_attack_factor = 0.25
+		army_defence_factor = 0.25
+	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	swkgod = {#ミシャグジさま
+		random = no
+		army_attack_factor = 0.20
+		army_defence_factor = 0.15
+		attrition = 0.10
+		max_planning = 0.50
+		planning_speed = 0.30
+		conscription = 0.03
+		ai_strategy = {
+			type = ignore
+			id = "ISR"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = ignore
+			id = "JAP"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = ignore
+			id = "RAJ"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = ignore
+			id = "ITA"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "YUN"			
+			value = 10000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "GXC"			
+			value = 10000
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	swkgod2 = {#ミシャグジさま
+		random = no
+		army_attack_factor = 0.45
+		army_defence_factor = 0.30
+		attrition = -0.10
+		max_planning = 0.80
+		planning_speed = 0.50
+		conscription = 0.07
+		ai_strategy = {
+			type = antagonize
+			id = "ISR"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "JAP"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "RAJ"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "ITA"			
+			value = 1000
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ton = {#世界のトオノ
+		random = no
+		attrition = -0.15
+		army_morale_factor = 0.50
+		army_org_factor = 0.50
+		air_ace_generation_chance_factor = 0.5
+		consumer_goods_factor = -0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	zenima = {#えと、最後に宣伝なんですけども、あのー、ましろが普段あのー漢字で金銭の『銭』に『麻』で『銭麻』という漢字のお名前で、えー、歌ってみたなどなど、上げておりますのでもしよければｗ、そちらも是非聞いていただければなんて思います
+		random = no
+		opinion_gain_monthly_factor = 0.35
+		opinion_gain_monthly_same_ideology_factor = 1.5
+	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	zenima2 = {#ガッツリ自立姉貴
+		random = no
+		production_factory_max_efficiency_factor = 0.25
+		line_change_production_efficiency_factor = 0.25
+		production_speed_buildings_factor = 0.25
+		industrial_capacity_factory = 0.25
+		production_factory_start_efficiency_factor = 0.25
+		consumer_goods_factor = -0.05
+		
+	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	
+	
+	firehsi = {#火を噴くHSIさん
+		random = no
+		air_weather_penalty = -0.2
+		air_defence_factor = 0.25
+		winter_attrition_factor = 0.1
+		heat_attrition_factor = -0.6
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kis = {#鍋
+		random = no
+		land_reinforce_rate = 0.05
+		local_building_slots = 5
+		local_factory_sabotage = 0.05
+		line_change_production_efficiency_factor = 0.5
+		army_attack_factor = 0.15
+		army_defence_factor = 0.10
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ndk = {#知らなーい
+		random = no
+		army_attack_factor = 0.10
+		army_defence_factor = 0.25
+		nuclear_production_factor = 1.2
+		production_speed_nuclear_reactor_factor = 0.8
+		heat_attrition_factor = -1
+		industry_air_damage_factor = -0.1
+		land_reinforce_rate = 0.08
+		nuclear_production = 1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	annyui = {#あんにゅいもーど
+		random = no
+		political_power_factor = 0.25
+		justify_war_goal_time = -0.20
+		opinion_gain_monthly_same_ideology_factor = -0.5
+		conscription = 0.025
+		army_attack_factor = 0.20
+		army_defence_factor = 0.15
+		special_forces_attack_factor = 0.25
+		special_forces_defence_factor = 0.20
+		army_infantry_attack_factor = 0.25
+		army_infantry_defence_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	mrr = {#隠語だけだよ？
+		random = no
+		political_power_gain = 1
+		justify_war_goal_time = -0.20
+		opinion_gain_monthly_same_ideology_factor = -0.5
+		army_attack_factor = 0.15
+		army_defence_factor = 0.20
+		cavalry_attack_factor = 0.25
+		cavalry_defence_factor = 0.20
+		army_armor_attack_factor = 0.25
+		army_armor_defence_factor = 0.20
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	astk_trait = {#石歌
+		random = no
+		army_infantry_attack_factor = 0.25
+		army_infantry_defence_factor = 0.20
+		cavalry_attack_factor = 0.3
+		cavalry_defence_factor = 0.3
+		motorized_attack_factor = -0.33
+		motorized_defence_factor = -0.33
+		army_armor_attack_factor = -0.33
+		army_armor_defence_factor = -0.33
+		army_morale_factor = -0.33
+		max_dig_in_factor = 1
+		dig_in_speed_factor = 999.99
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	astk2 = {#磔刑の聖女
+		random = no
+		army_infantry_attack_factor = 0.25
+		army_artillery_attack_factor = 0.35
+		army_artillery_defence_factor = 0.30
+		production_speed_synthetic_refinery_factor = 0.2
+		political_power_factor = 0.25
+		conscription = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	ndkboss = {#核熱「人工太陽の黒点」
+		random = no
+		army_attack_factor = 0.75
+		nuclear_production_factor = 4
+		production_speed_nuclear_reactor_factor = 3
+		heat_attrition_factor = -2
+		industry_air_damage_factor = -0.3
+		land_reinforce_rate = 0.02
+		nuclear_production = 1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	yaju = {#淫夢界の王道
+		random = no
+		army_attack_factor = 0.25
+		army_defence_factor = 0.25
+		army_org_factor = 0.50
+		army_infantry_attack_factor = 0.50
+		army_infantry_defence_factor = 0.50
+		army_org = 25
+		war_support_weekly = 0.01
+		political_power_factor = 0.25
+		defensive_war_stability_factor = 0.4
+		offensive_war_stability_factor = 0.4
+		army_breakthrough_against_minor_factor = 0.5
+		army_attack_against_minor_factor = 0.5
+		
+		ai_strategy = {
+			type = ignore
+			id = "YUN"			
+			value = 10000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "GXC"			
+			value = 10000
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ka-ri-2 = {#真のクレーマー
+		random = no
+		offensive_war_stability_factor = 0.99
+		war_support_factor = 0.25
+		justify_war_goal_time = -0.50
+		opinion_gain_monthly_same_ideology_factor = 0.5
+		ai_badass_factor = 0.15
+		#partisan_effect = 0.50
+		minimum_training_level = -0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ka-ri- = {#山田うどん
+		random = no
+		air_accidents_factor = 0.05
+		air_cas_present_factor = 0.25
+		army_infantry_attack_factor = 0.20
+		army_infantry_defence_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	nakanokun = {#出張料理人
+		random = no
+		experience_loss_factor = -0.3
+		out_of_supply_factor = -0.5
+		production_lack_of_resource_penalty_factor = -0.35
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	eigyouman = {#うるさいんじゃい！
+		random = no
+		army_attack_factor = 0.25
+		planning_speed = 0.5
+		max_planning = 0.5
+		air_accidents_factor = 0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	inigi = {#漢
+		random = no
+		opinion_gain_monthly_same_ideology_factor = 1
+		army_infantry_attack_factor = 0.35
+		army_core_attack_factor = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	tkdkmhk = {#ンブッシュ
+		random = no
+		attrition = 0.01
+		army_armor_attack_factor = 0.2
+		local_resources_factor = 0.35
+		minimum_training_level = -0.2
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	tknuc = {#キャンセルだ
+		random = no
+		army_defence_factor = 0.20
+		army_speed_factor = -0.02
+		cavalry_defence_factor = 0.20
+		max_planning = 0.25
+		planning_speed = -0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kim = {#声だけ迫真
+		random = no
+		army_org_factor = 0.20
+		army_attack_factor = -0.05
+		#building_convertion = 0.3
+		conversion_cost_civ_to_mil_factor = -0.2
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	pink = {#即死の眼光
+		random = no
+		army_attack_factor = 1
+		army_speed_factor = 0.10
+		army_org_factor = 2
+		army_core_defence_factor = 3
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	yaju2 = {#人間の鏡
+		random = no
+		ai_call_ally_desire_factor = 50
+		ai_join_ally_desire_factor = 100
+		opinion_gain_monthly_factor = 0.30
+		ai_focus_peaceful_factor = 0.40
+		ai_strategy = {
+			type = befriend
+			id = "RAJ"			
+			value = 200
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "TUR"			
+			value = 200
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	vvan = {#奥多摩ヌクヌク祭
+		random = no
+		minimum_training_level = -0.15
+		training_time_army_factor = -0.20
+		army_morale_factor = 0.20
+		army_attack_factor = 0.15
+		army_defence_factor = 0.20
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	vvan_oku = {#奥多摩ヌクヌク祭
+		random = no
+		minimum_training_level = -0.30
+		training_time_army_factor = -0.30
+		army_morale_factor = 0.45
+		army_attack_factor = 0.30
+		army_defence_factor = 0.30
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	vvan2 = {#プロレタリア・ディクタツル・序
+		random = no
+		army_defence_factor = 0.15
+		army_morale_Factor = 0.10
+		land_reinforce_rate = 0.03
+		consumer_goods_factor = -0.10
+		conscription = 0.10
+		experience_loss_factor = -0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	vvan3 = {#プロレタリア・ディクタツーラ
+		random = no
+		political_power_factor = 0.25
+		minimum_training_level = -0.15
+		training_time_army_factor = -0.20
+		army_morale_factor = 0.30
+		army_attack_factor = 0.35
+		army_defence_factor = 0.35
+		land_reinforce_rate = 0.03
+		consumer_goods_factor = -0.10
+		conscription = 0.75
+		experience_loss_factor = -0.50
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	hide = {#不死身の耐久力
+		random = no
+		army_defence_factor = 1.00
+		army_org_factor = 0.40
+		army_core_defence_factor = 0.30
+		attrition = 0.30
+		army_speed_factor = -0.20
+		army_attack_factor = -0.40
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ondisk = {#音もいい！
+		random = no
+		army_attack_factor = 0.15
+		army_defence_factor = 0.20
+		max_planning = 0.5
+		planning_speed = 0.5
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	gt = {#いいケツしてますよねぇー
+		random = no
+		army_defence_factor = 0.2
+		fascism_drift = 0.01
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	yusk = {#乳首感じるんでしたよね？
+		random = no
+		army_core_defence_factor = -0.2
+		attrition = 0.08
+		air_ace_generation_chance_factor = 0.15
+		dig_in_speed_factor = -0.2
+		drift_defence_factor = 1
+		global_building_slots_factor = 1
+		industry_repair_factor = 1
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	akys = {#武神
+		random = no
+		army_defence_factor = 0.50
+		army_org_factor = 2
+		army_core_defence_factor = 1.50
+		army_speed_factor = 0.20
+		army_attack_factor = 1
+		army_infantry_attack_factor = 1.50
+		army_infantry_defence_factor = 0.75
+		army_armor_attack_factor = -0.99
+		army_armor_defence_factor = -0.99
+		command_power_gain_mult = 0.50
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	nikuoja = {#臀部
+		random = no
+		army_defence_factor = 0.20
+		army_org_factor = 0.60
+		army_core_defence_factor = 0.65
+		army_attack_factor = 0.80
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	wincode = { #4003勝の男
+		random = no
+		army_core_attack_factor = 0.20
+		training_time_army_factor = -0.3
+		army_core_defence_factor = 0.80
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	krkntn = {#民安ともえ
+		random = no
+		army_org_factor = 0.20
+		winter_attrition_factor = -0.5
+		training_time_army_factor = 0.15
+		research_speed_factor = -0.09
+		political_power_factor = -0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	inyume = {#なめてんじゃねーぞ
+		random = no
+		army_attack_factor = 0.334
+		attrition = 0.05
+		army_artillery_attack_factor = 0.25
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	pojiko = {#聴くラー油
+		random = no
+		army_speed_factor = -0.08
+		army_core_defence_factor = 0.8
+		attrition = 0.5
+		air_accidents_factor = 0.25
+		army_org = 20
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kakm = {#君の瞳に映る私は美しい
+		random = no
+		training_time_army_factor = -0.3
+		planning_speed = 0.30
+		army_leader_cost_factor = 0.25
+		consumer_goods_factor = -0.02
+		autonomy_gain_ll_to_overlord_factor = 0.5
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	msta = {#無理無理！産めない！
+		random = no
+		army_speed_factor = 0.1
+		army_infantry_attack_factor = 0.15
+		army_infantry_defence_factor = 0.25
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	katyo = {#課長、壊れる
+		random = no
+		army_defence_factor = -0.2
+		autonomy_gain_warscore_factor = 0.35
+		dig_in_speed_factor = 0.25
+		drift_defence_factor = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	FCOH = {
+		random = no
+		army_core_defence_factor = -0.5
+		special_forces_attack_factor = 0.35
+		special_forces_defence_factor = 0.25
+		drift_defence_factor = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	gabaana = {#完全合体合金
+		random = no
+		army_defence_factor = 0.5
+		local_resources_factor = 0.35
+		local_building_slots_factor = 0.25
+		drift_defence_factor = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kofji = {#シケボイス
+		random = no
+		special_forces_attack_factor = 0.1
+		special_forces_defence_factor = 0.1
+		heat_attrition_factor = 1
+		army_infantry_attack_factor = 0.25
+		army_defence_factor = 0.1
+		industry_repair_factor = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	jgn = {#ガンマン
+		random = no
+		army_armor_attack_factor = 0.3
+		army_artillery_attack_factor = 0.6
+		army_speed_factor = -0.05
+		attrition = 0.1
+		land_reinforce_rate = -0.03
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	cl = {#じぇんとるめっ！
+		random = no
+		army_attack_factor = 0.1
+		army_defence_factor = 0.05
+		local_building_slots_factor = 0.5
+		drift_defence_factor = 1
+		land_night_attack = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	mot = {#多々良小傘
+		random = no
+		army_attack_factor = 0.1
+		army_defence_factor = 0.1
+		land_night_attack = 1
+		army_speed_factor = 0.1
+		line_change_production_efficiency_factor = -0.3
+		production_factory_efficiency_gain_factor = 0.05
+		production_factory_start_efficiency_factor = 0.2
+		heat_attrition_factor = 0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	mimi = {#ぬえちゃんショッピング
+		random = no
+		army_attack_factor = 0.1
+		army_defence_factor = 0.1
+		production_speed_buildings_factor = 0.1
+		research_speed_factor = 0.05
+		experience_gain_army_factor = 0.25
+		license_infantry_purchase_cost = -0.25
+		license_armor_purchase_cost = -0.25
+		license_air_purchase_cost = -0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	syamu = {#ｿｿｿｿ…
+		random = no
+		air_ace_generation_chance_factor = -1
+		experience_gain_army_factor = -1
+		army_infantry_attack_factor = -1
+		army_infantry_defence_factor = -1
+		army_armor_attack_factor = -1
+		motorized_attack_factor = -1
+		motorized_defence_factor = -1
+		special_forces_attack_factor = -1
+		special_forces_defence_factor = -1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	syamu_game = {#うぃいいいいいいいいいいいっす！ どうも、シャムでーす！
+		random = no
+		motorized_defence_factor = 0.5
+		max_dig_in = 4.545
+		planning_speed = 4.5
+		max_planning = -0.45
+		opinion_gain_monthly_factor = 0.5
+		opinion_gain_monthly_same_ideology_factor = -0.5
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	seina = {#おい、引きこもり！
+		random = no
+		non_core_manpower = 0.20
+		army_attack_factor = 0.25
+		army_defence_factor = 0.20
+		army_core_attack_factor = 0.25
+		army_core_defence_factor = 0.20
+		decryption_factor = 0.2
+		encryption_factor = 0.2
+		production_factory_max_efficiency_factor = 0.2
+		line_change_production_efficiency_factor = 0.2
+		production_factory_efficiency_gain_factor = 0.15
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	trn = {#そんなことしなくていいから
+		random = no
+		experience_loss_factor = -0.5
+		army_morale_factor = 0.4
+		army_org_factor = 0.25
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	alison = {#ぼくらはみんなともだち
+		random = no
+		attrition = -0.20
+		land_night_attack = 1.00
+		conscription = 0.025
+		army_infantry_attack_factor = 0.25
+		army_infantry_defence_factor = 0.10
+		army_core_attack_factor = 0.15
+		army_core_defence_factor = 0.15
+		ai_strategy = {
+			type = antagonize
+			id = "TUR"			
+			value = 500
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "SOV"			
+			value = 50
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	alison_2 = {#ぼくらはみんなともだち
+		random = no
+		attrition = -0.35
+		land_night_attack = 1.50
+		conscription = 0.05
+		army_infantry_attack_factor = 0.50
+		army_infantry_defence_factor = 0.25
+		army_core_attack_factor = 0.40
+		army_core_defence_factor = 0.40
+		ai_strategy = {
+			type = antagonize
+			id = "TUR"			
+			value = 500
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "SOV"			
+			value = 50
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	yuhmgr = {#ダブルブッキング
+		random = no
+		army_morale_factor = 0.30
+		army_infantry_attack_factor = 0.15
+		army_infantry_defence_factor = 0.15
+		army_core_attack_factor = -0.15
+		army_core_defence_factor = -0.15
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	mgr = {#後ろに90度近く曲がる
+		random = no
+		army_morale_factor = 0.15
+		army_infantry_attack_factor = 0.30
+		army_core_defence_factor = -0.15
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	yuh = {#ばけものゆうひぃ
+		random = no
+		army_morale_factor = 0.15
+		army_infantry_defence_factor = 0.30
+		army_core_attack_factor = -0.15
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	aniki = {#最強♂とんがりコーン
+		random = no
+		political_power_gain = 2.5
+		army_armor_attack_factor = 0.3
+		army_armor_defence_factor = 0.2
+		army_attack_factor = 0.2
+		army_defence_factor = 0.2
+		production_factory_efficiency_gain_factor = 0.20
+		production_factory_max_efficiency_factor = 0.50
+		production_speed_nuclear_reactor_factor = 1.00
+		research_speed_factor = 0.20
+		local_resources_factor = 0.20
+		production_factory_start_efficiency_factor = 0.15
+		conscription = 0.015
+		army_attack_against_major_factor = 0.5
+		army_attack_against_minor_factor = 0.5
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kamata = {#蟹になりたいね！？
+		random = no
+		army_armor_attack_factor = 0.5
+		army_armor_defence_factor = 0.5
+		army_morale_factor = 0.5
+		production_factory_efficiency_gain_factor = 0.20
+		production_factory_max_efficiency_factor = 0.50
+		production_speed_nuclear_reactor_factor = 1.00
+		research_speed_factor = 0.20
+		local_resources_factor = 0.20
+		production_factory_start_efficiency_factor = 0.15
+		navy_capital_ship_attack_factor = 0.20
+		navy_capital_ship_defence_factor = 0.15
+		navy_submarine_attack_factor = 0.2
+		navy_submarine_defence_factor = 0.2
+		navy_screen_attack_factor = 0.15
+		navy_screen_defence_factor = 0.10
+		conscription = 0.025
+		army_attack_against_major_factor = 0.5
+		army_attack_against_minor_factor = 0.5
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	obama = {#肉体演説
+		random = no
+		army_infantry_attack_factor = 0.5
+		army_infantry_defence_factor = 0.5
+		production_factory_efficiency_gain_factor = 0.20
+		production_factory_max_efficiency_factor = 0.50
+		production_speed_nuclear_reactor_factor = 1.00
+		research_speed_factor = 0.20
+		local_resources_factor = 0.20
+		production_factory_start_efficiency_factor = 0.15
+		conscription = 0.025
+		army_attack_against_major_factor = 0.5
+		army_attack_against_minor_factor = 0.5
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	inoue = {#井上シャブレラ、またの名を…
+		random = no
+		attrition = -0.05
+		army_core_attack_factor = 0.25
+		army_core_defence_factor = 0.25
+		army_infantry_attack_factor = 0.25
+		army_infantry_defence_factor = 0.25
+		army_armor_attack_factor = 0.25
+		army_armor_defence_factor = 0.25
+		army_artillery_attack_factor = 0.25
+		army_artillery_defence_factor = 0.25
+		cavalry_attack_factor = 0.25
+		cavalry_defence_factor = 0.25
+		motorized_attack_factor = 0.25
+		motorized_defence_factor = 0.25
+		army_morale_factor = 0.25
+		army_org_factor = 0.25
+		planning_speed = 0.25
+		max_planning = 0.25
+		conscription = 0.025
+		army_attack_against_major_factor = 0.5
+		army_attack_against_minor_factor = 0.5
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	pclu = {#風評被害
+		random = no
+		army_attack_factor = 0.15
+		army_defence_factor = 0.2
+		army_speed_factor = 0.02
+		attrition = 0.05
+		planning_speed = 1
+		max_planning = 1
+		air_ace_generation_chance_factor = 1
+		political_power_factor = 0.25
+		political_power_gain = 2.5
+		air_close_air_support_attack_factor = 0.08
+		air_strategic_bomber_attack_factor = 0.10
+		air_cas_present_factor = 0.25
+		naval_strike_attack_factor = 0.20
+		army_attack_against_major_factor = 0.5
+		army_attack_against_minor_factor = 0.5
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	sudou = {#諦めずに生きろ
+		random = no
+		political_power_gain = 2.5
+		army_attack_factor = 0.45
+		army_defence_factor = 0.45
+		army_org_factor = 1
+		army_org = 15
+		army_morale_factor = 1
+		training_time_army_factor = -0.15
+		production_speed_nuclear_reactor_factor = 1.00
+		research_speed_factor = 0.20
+		local_resources_factor = 0.20
+		production_factory_start_efficiency_factor = 0.15
+		conscription = 0.025
+		army_attack_against_major_factor = 0.5
+		army_attack_against_minor_factor = 0.5
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ohomu = {#諦めずに生きろ
+		random = no
+		political_power_gain = 1.5
+		army_infantry_attack_factor = 0.70
+		army_infantry_defence_factor = 0.75
+		land_reinforce_rate = -0.01
+		army_org = 5
+		land_equipment_upgrade_xp_cost = -0.25
+		production_speed_nuclear_reactor_factor = 1.00
+		research_speed_factor = 0.20
+		local_resources_factor = 0.20
+		production_factory_start_efficiency_factor = 0.15
+		army_attack_against_major_factor = 0.5
+		army_attack_against_minor_factor = 0.5
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	usa_peace = {#ルナティック・ターイム
+		random = no
+		min_export = -0.10
+		political_power_factor = 0.25
+		army_attack_factor = 0.33
+		army_defence_factor = 0.33
+		army_speed_factor = 0.25
+		invasion_preparation = -0.10
+		amphibious_invasion =0.35
+		naval_speed_factor = 0.10
+		navy_max_range_factor = 0.25
+		army_org = 25
+		max_planning = 0.15
+		conscription = 0.025
+		defensive_war_stability_factor = 0.4
+		offensive_war_stability_factor = 0.4
+		army_attack_against_major_factor = 0.5
+		army_attack_against_minor_factor = 0.5
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	gois = {#審判の時
+		random = no
+		attrition = -0.50
+		political_power_factor = 2
+		land_night_attack = 5
+		conscription = 0.90
+		army_defence_factor = 3
+		army_attack_factor = 4
+		army_speed_factor = 2
+		land_reinforce_rate = 0.3
+		terrain_penalty_reduction = 1
+		supply_consumption_factor = -0.80
+		air_cas_present_factor = 3
+		consumer_goods_factor = -1
+		local_resources_factor = 5
+		army_org = 250
+		army_org_Factor = 0.50
+		max_planning = 0.85
+		army_morale_factor = 1
+		army_core_defence_factor = 9.99
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	batman = {#完超
+		random = no
+		army_attack_factor = 0.2
+		army_infantry_attack_factor = 0.2
+		army_armor_attack_factor = 0.2
+		army_artillery_attack_factor = 0.2
+		cavalry_attack_factor = 0.2
+		motorized_attack_factor = 0.2
+		army_core_attack_factor = 0.5
+		planning_speed = 0.2
+		max_planning = 0.2
+		decryption_factor = 0.2
+		encryption_factor = 0.2
+		dig_in_speed_factor = 0.2
+		
+		
+		amphibious_invasion = 0.5
+		ai_strategy = {
+			type = antagonize
+			id = "ISR"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "USA"			
+			value = 1000
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		
+	}	
+	
+
+	
+	kyn = {#36…普通だな！
+		random = no
+		army_org_factor = 0.36
+		army_morale_factor = -0.36
+		army_attack_factor = 0.36
+		army_defence_factor = -0.36
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	htn = {#風神
+		random = no
+		army_speed_factor = 0.25
+		amphibious_invasion = 0.85
+		army_armor_speed_factor = 0.2
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	db = {#しゃぶらなきゃ撃つぞゴルァ
+		random = no
+		motorized_attack_factor = 0.6
+		planning_speed = 0.45
+		max_planning = 0.45
+		training_time_army_factor = -0.45
+		experience_loss_factor = 0.45
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	tdn = {#原点
+		random = no
+		army_attack_factor = 0.15
+		army_defence_factor = 0.25
+		industry_repair_factor = 4
+		industry_free_repair_factor = 5
+		air_ace_generation_chance_factor = 0.5
+		encryption_factor = -0.5
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	midocha = {#謎のベトナム人
+		random = no
+		special_forces_attack_factor = 0.25
+		special_forces_defence_factor = 0.15
+		army_org_Factor = 0.20
+		planning_speed = 0.20
+		industrial_capacity_factory = 0.35
+		stability_weekly = 0.005
+		war_support_weekly = 0.005
+		targeted_modifier = {tag = USA attack_bonus_against = 1}
+		targeted_modifier = {tag = USA defense_bonus_against = 1}
+		ai_strategy = {
+			type = antagonize
+			id = "MEX"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "CUB"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = befriend
+			id = "BRA"			
+			value = 1000
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	sz = {#サイコパス
+		random = no
+		mobilization_speed = 0.5
+		land_reinforce_rate = 0.10
+		army_attack_factor = 0.65
+		army_defence_factor = 0.05
+		army_speed_factor = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	sz2 = {#サイコパス
+		random = no
+		political_power_factor = 0.15
+		mobilization_speed = 0.7
+		land_reinforce_rate = 0.15
+		army_attack_factor = 0.75
+		army_defence_factor = 0.25
+		army_speed_factor = 0.10
+		conscription = 0.05
+		training_time_army_factor = -0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	rrn = {#恐怖の悪戯狐
+		random = no
+		political_power_factor = 0.25
+		army_attack_factor = 0.15
+		army_defence_factor = 0.1
+		army_speed_factor = 0.05
+		global_building_slots_factor = 0.25
+		min_export = -0.15
+		local_resources_factor = 0.25
+		industrial_capacity_factory = 0.30
+		industrial_capacity_dockyard = 0.20
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	
+	haga = {#スクリューパイルドライバー
+		random = no
+		political_power_factor = 0.25
+		army_attack_factor = 0.55
+		army_infantry_attack_factor = 0.50
+		training_time_factor = -0.20
+		industry_air_damage_factor = -0.25
+		war_support_factor = 1
+		experience_gain_army = 0.10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	diyusi = {#浄化
+		random = no
+		political_power_factor = 0.15
+		army_attack_factor = 0.15
+		army_speed_factor = 0.05
+		army_org_Factor = 0.25
+		planning_speed = 0.25
+		max_planning = 0.25
+		conscription = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	siyudi = {#赤い傘
+		random = no
+		political_power_factor = -0.05
+		army_attack_factor = 0.35
+		army_defence_factor = 0.30
+		army_speed_factor = 0.10
+		army_org_Factor = 0.50
+		planning_speed = 0.25
+		max_planning = 0.25
+		conscription = 0.075
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	esk = {#霧雨魔理沙、かくごー＾＾
+		random = no
+		army_infantry_attack_factor = 0.75
+		army_infantry_defence_factor = 0.50
+		army_armor_attack_factor = -0.35
+		army_armor_defence_factor = -0.30
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	biim = {#RTAランナー
+		random = no
+		army_attack_factor = 0.35
+		army_defence_factor = -0.10
+		army_speed_factor = 0.10
+		air_ace_generation_chance_factor = 0.25
+		air_accidents_factor = 0.30
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	teiou = {#帝王
+		random = no
+		political_power_factor = 0.25
+		army_attack_factor = 0.35
+		army_defence_factor = 0.20
+		conscription = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	red_queen = {#赤ンナ
+		random = no
+		political_power_factor = 0.10
+		army_attack_factor = 0.20
+		army_defence_factor = 0.15
+		conscription = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ryuga = {#か、かわいい…！こっちもかわいい…！！
+		random = no
+		army_attack_factor = 0.25
+		army_defence_factor = 0.25
+		training_time_army_factor = -0.35
+		amphibious_invasion = 0.10
+		navy_submarine_detection_factor = 0.25
+		navy_max_range_factor = 0.35
+		
+		army_org = 15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	joker = {#…誰？
+		random = no
+		army_infantry_attack_factor = 0.25
+		army_infantry_defence_factor = 0.2
+		air_accidents_factor = -0.25
+		air_night_penalty = -0.5
+		production_speed_radar_station_factor = 0.50
+		production_speed_anti_air_building_factor = 0.5
+		#naval_torpedo_screen_penetration_factor = 1
+		MONTHLY_POPULATION = 1
+		army_defence_against_minor_factor = 0.5
+		
+		army_org = 15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	joker_god = {#Who are you?
+		random = no
+		army_attack_factor = 0.40
+		army_defence_factor = 0.40
+		conscription = 0.10
+		political_power_factor = 0.40
+		special_forces_min = 2500
+		research_speed_factor = 0.10
+		encryption_factor = 0.25
+		army_defence_against_minor_factor = 0.5
+		army_defence_against_major_factor = 0.5
+		
+		army_org = 15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	joker_king = {#南米の王者
+		random = no
+		conscription = 0.10
+		political_power_factor = 0.25
+		stability_factor = 0.50
+		war_support_factor = 0.50
+		defensive_war_stability_factor = 0.4
+		offensive_war_stability_factor = 0.4
+
+		
+		army_org = 15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	hasebe = {#へし切長谷部
+		random = no
+		army_attack_factor = 0.75
+		army_defence_factor = 0.5
+		army_speed_factor = 0.10
+		max_planning = 0.25
+		army_org = 25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	httn = {#ニコ生はたたん・傀儡
+		random = no
+		stability_factor = -0.15
+		war_support_factor = -0.15
+		surrender_limit = -0.2
+		army_attack_factor = -0.20
+		army_defence_factor = -0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	httn2 = {#ニコ生はたたん・目覚め
+		random = no
+		political_power_factor = 0.25
+		stability_factor = 0.15
+		war_support_factor = 0.15
+		army_attack_factor = 0.20
+		army_defence_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kusoinu = {#働かずに食うタダ飯はうまいですかぁ？
+		random = no
+		stability_factor = -0.05
+		war_support_factor = 0.35
+		army_attack_factor = 0.60
+		army_defence_factor = 0.15
+		supply_consumption_factor = 0.20
+		out_of_supply_factor = 0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	usatei = {#腕、出して！
+		random = no
+		stability_factor = 0.35
+		war_support_factor = -0.25
+		army_attack_factor = 0.20
+		army_defence_factor = 0.15
+		supply_consumption_factor = -0.20
+		out_of_supply_factor = -0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	rnnsk = {#変態糞店主
+		random = no
+		special_forces_attack_factor = 0.75
+		special_forces_defence_factor = 0.75
+		cavalry_attack_factor = 1
+		cavalry_defence_factor = 0.75
+		justify_war_goal_time = -0.75
+		Planning_speed = 0.75
+		army_org_Factor = 1
+		max_dig_in = 20
+		dig_in_speed_factor = 0.80
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	hsk = {#超鼻セレブ
+		random = no
+		stability_factor = 0.25
+		war_support_factor = 0.25
+		political_power_gain = 1
+		conscription = 0.025
+		training_time_factor = -0.1
+		industrial_capacity_factory = 0.25
+		consumer_goods_factor = -0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ssrhm = {#一緒に気持ちよく、なろう！
+		random = no
+		army_defence_factor = 0.30
+		#enemy_partisan_effect = -0.75
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	yzy = {#Hey!
+		random = no
+		political_power_factor = 0.25
+		amphibious_invasion = 0.10
+		industrial_capacity_factory = 0.15
+		industrial_capacity_dockyard = 0.15
+		army_defence_factor = 0.20
+		army_attack_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ru2 = {#高気圧ガール
+		random = no
+		political_power_factor = 0.25
+		supply_consumption_factor = -0.20
+		heat_attrition_factor = -0.5
+		winter_attrition_factor = -0.5
+		amphibious_invasion = 0.25
+		invasion_preparation = -0.3
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	knsi = {#ボール・ブレイカー
+		random = no
+		research_speed_factor = 0.08
+		mechanized_attack_factor = 0.15
+		mechanized_defence_factor = 0.15
+		air_interception_attack_factor = 0.08
+		air_interception_defence_factor = 0.08
+		naval_strike_targetting_factor = 0.08
+		naval_strike_agility_factor = 0.08
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	kntu = {#レナウン娘
+		random = no
+		army_armor_attack_factor = 0.20
+		army_armor_defence_factor = 0.15
+		conscription = 0.02
+		army_core_attack_factor = 0.15
+		army_core_defence_factor = 0.1
+		training_time_army_factor = -0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	shining = {#シャイニング
+		random = no
+		decryption_factor = 0.2
+		encryption_factor = 0.2
+		army_attack_factor = 0.35
+		army_defence_factor = -0.20
+		conscription = 0.02
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	amra = {#当たり前よ！
+		random = no
+		mobilization_speed = 0.30
+		#stable_weekly = 0.01
+		war_support_weekly = 0.01
+		opinion_gain_monthly_same_ideology_factor = 0.5
+		ai_focus_defense_factor = 0.15
+		ai_get_ally_desire_factor = 100
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	abe = {#やらないか
+		random = no
+		army_core_attack_factor = 1
+		Planning_speed = 1
+		army_morale_factor = 0.1
+		army_attack_factor = 0.35
+		army_defence_factor = 0.25
+		army_speed_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	honbu = {#創造学
+		random = no
+		war_support_factor = 100
+		political_power_factor = 1
+		army_attack_factor = 0.5
+		army_defence_factor = 0.5
+		generate_wargoal_tension = -0.4
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	kensuke = {#先輩！好きッス！
+		random = no
+		stability_factor = 0.25
+		conscription = 0.01
+		army_core_attack_factor = 0.25
+		army_core_defence_factor = 0.15
+		attrition = 0.15
+		army_speed_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	gtsenpai = {#なら立て！！
+		random = no
+		army_org_factor = 0.15
+		recon_factor = 0.05
+		army_attack_factor = 0.30
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	nktidksg = {#ネクタイがデカすぎる
+		random = no
+		attrition = -0.1
+		army_defence_factor = 0.50
+		army_core_defence_factor = 0.20
+		enemy_army_bonus_air_superiority_factor = -0.10
+		heat_attrition_factor = 0.35
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	tknsn = {#なにしてんだ！篤太郎さん！！
+		random = no
+		political_power_factor = -0.25
+		training_time_army_factor = -0.20
+		planning_speed = 0.25
+		max_planning = 0.50
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	astru = {#倒幕宣言
+		random = no
+		attrition = -0.1
+		political_power_factor = 0.50
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ooesnr = {#いや、僕もう大江千里っすね
+		random = no
+		army_attack_factor = -0.15
+		army_defence_factor = -0.20
+		research_speed_factor = 0.10
+		production_speed_buildings_factor = 0.25
+		industrial_capacity_factory = 0.50
+		industrial_capacity_dockyard = 0.50
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	szk = {#わぁ、これがSMルームですかー。色んな道具がありますねー。こんなに揃ってるとは思わなかったぁ
+		random = no
+		army_armor_attack_factor = 0.20
+		army_armor_defence_factor = 0.15
+		army_artillery_attack_factor = 0.15
+		army_artillery_defence_factor = 0.10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	mukai = {#お尻の部分を鍛える運動です
+		random = no
+		army_defence_factor = 0.20
+		training_time_army_factor = -0.15
+		motorized_attack_factor = 0.20
+		motorized_defence_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	kbs_trait = {#金・暴力・SEX
+		random = no
+		political_power_gain = 1
+		army_attack_factor = 0.45
+		conscription = 0.02
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kasu_trait = {#スルースキルがあるかどうかなんですよ。(名言だからよく耳に入れとけコラ)
+		random = no
+		resistance_target = 0.50
+		intel_network_gain = -0.1
+		war_support_factor = 0.40
+		stability_factor = -0.65
+		political_power_gain = -0.5
+		army_attack_factor = 0.40
+		army_defence_factor = -0.40
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	syunga = {#春画を描いたら仲間に入れてやるゾ～
+		random = no
+		lend_lease_tension = -0.80
+		send_volunteers_tension = -0.99
+		guarantee_tension = -0.85
+		send_volunteer_size = 15
+		send_volunteer_divisions_required = -0.50
+		#lend_lease_tension = -0.85
+		conscription = 0.035
+		army_org_Factor = -0.05
+		land_reinforce_rate = 0.03
+		attrition = -0.1
+		consumer_goods_factor = 0.02
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	fmrim = {#自己矛盾
+		random = no
+		opinion_gain_monthly_same_ideology_factor = 0.5
+		opinion_gain_monthly_factor = -0.40
+		conscription = 0.05
+		conscription_factor = -0.25
+		army_core_attack_factor = 0.50
+		army_core_defence_factor = -0.50
+		army_attack_factor = -0.50
+		army_defence_factor = 0.50
+		political_power_gain = 1.5
+		political_power_factor = -0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	fmrim_2 = {#自己矛盾
+		random = no
+		neutrality_drift = 99.99
+		opinion_gain_monthly_same_ideology_factor = 0.5
+		conscription = 0.05
+		army_core_attack_factor = 0.50
+		army_core_defence_factor = 0.50
+		army_attack_factor = 0.50
+		army_defence_factor = 0.50
+		political_power_gain = 1.5
+		
+		stability_weekly = 0.15
+		war_support_weekly = 0.10
+
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	gr_trait = {#死臭
+		random = no
+		opinion_gain_monthly_same_ideology_factor = 0.5
+		opinion_gain_monthly_factor = -0.40
+		justify_war_goal_time = -0.50
+		army_attack_factor = 0.30
+		army_armor_attack_factor = 0.35
+		army_armor_defence_factor = 0.25
+		political_power_factor = 0.25
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	gr_trait_2 = {#死臭
+		random = no
+		fascism_drift = 99.99
+		opinion_gain_monthly_same_ideology_factor = 0.5
+		justify_war_goal_time = -0.50
+		army_attack_factor = 0.85
+		army_armor_attack_factor = 0.75
+		army_armor_defence_factor = 0.65
+		political_power_factor = 0.75
+		
+		stability_weekly = 0.10
+		war_support_weekly = 0.15
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	momoko = {#養殖承認欲求
+		random = no
+		#communism_drift = 0.30
+		opinion_gain_monthly_same_ideology_factor = 0.5
+		opinion_gain_monthly_factor = -0.40
+		justify_war_goal_time = -0.50
+		army_attack_factor = 0.30
+		army_infantry_attack_factor = 0.35
+		army_infantry_defence_factor = 0.25
+		political_power_factor = 0.25
+		
+
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	momoko_2 = {#養殖承認欲求
+		random = no
+		communism_drift = 99.99
+		opinion_gain_monthly_same_ideology_factor = 0.5
+		justify_war_goal_time = -0.50
+		army_attack_factor = 0.85
+		army_infantry_attack_factor = 0.95
+		army_infantry_defence_factor = 0.75
+		political_power_factor = 0.50
+		
+		stability_weekly = 0.10
+		war_support_weekly = 0.10
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	zun_inmu = {#東方偽物禄
+		random = no
+		army_org = 5
+		army_attack_factor = 0.15
+		army_defence_factor = 0.10
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ikusabata = {#あ～うめぇなあ
+		random = no
+		army_org = 15
+		army_morale_factor = 0.315
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	tnt = {#金髪の子かわいそう
+		random = no
+		surrender_limit = -0.5
+		opinion_gain_monthly_factor = 0.50
+		enemy_justify_war_goal_time = 1
+		army_attack_factor = 0.05
+		army_defence_factor = 0.03
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	mcy = {#おもち
+		random = no
+		army_attack_factor = 0.50
+		army_speed_factor = -0.10
+		supply_consumption_factor = -0.20
+		army_morale_factor = 0.20
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	zrkl = {#jesus christ…
+		random = no
+		political_power_factor = -0.25
+		conscription = 0.05
+		army_attack_factor = 0.75
+		army_defence_factor = 0.75
+		army_speed_factor = 0.05
+		industrial_capacity_factory = -0.25
+		local_resources_factor = -0.50
+		attrition = -0.40
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	tanaka = {#りゅうのまい
+		random = no
+		attrition = 0.15
+		army_attack_factor = 0.25
+		army_defence_factor = 0.1
+		navy_capital_ship_attack_factor = 0.15
+		navy_capital_ship_defence_factor = 0.15
+		navy_screen_attack_factor = 0.05
+		navy_screen_defence_factor = 0.05
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	inran = {#Hなクマさんは全身が性感帯
+		random = no
+		army_defence_factor = -0.25
+		heat_attrition_factor = 0.25
+		max_dig_in = 5
+		dig_in_speed_factor = 0.50
+		army_artillery_attack_factor = 0.60
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kn = {#何が違うのか私には理解に苦しむね（ペチペチ）
+		random = no
+		production_factory_max_efficiency_factor = 0.1
+		production_speed_buildings_factor = 0.1
+		political_power_factor = 0.15
+		industrial_capacity_factory = 0.1
+			
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	hutomara = {#アイアンマン
+		random = no
+		army_defence_factor = 0.50
+		production_speed_bunker_factor = 2
+			
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	umaaji = {#うま味
+		random = no
+		army_org_Factor = 0.10
+		army_morale_factor = 0.25
+		supply_consumption_factor = -0.20
+			
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	okuo = {#調教次第ではできるかもしれませんよ？
+		random = no
+		training_time_army_factor = 0.25
+		army_attack_factor = 0.15
+		army_defence_factor = 0.1
+		conscription = 0.02
+			
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+
+	
+	
+#######################veryhard#############################
+	
+	udk_veryhard = { #美大落ち
+		random = no
+		political_power_factor = 5
+		army_attack_factor = 0.50
+		army_defence_factor = 0.75
+		army_armor_attack_factor = 0.65
+		army_armor_defence_factor = 0.50
+		army_armor_speed_factor = 0.10
+		conscription_factor = 0.5
+		planning_speed = 3
+		max_planning = 5
+		MONTHLY_POPULATION = 5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	knn_veryhard = {#不死鳥
+		random = no
+		army_infantry_attack_factor = 0.75
+		army_infantry_defence_factor = 0.65
+		army_artillery_attack_factor = 0.55
+		army_artillery_defence_factor = 0.80
+		army_armor_attack_factor = 0.65
+		army_armor_defence_factor = 0.50
+		army_armor_speed_factor = 0.10
+		army_morale_Factor = 0.45
+		army_org_factor = 0.35
+		attrition = -0.5
+		conscription = 0.20
+		
+		ai_strategy = {
+			type = antagonize
+			id = "SIK"			
+			value = 1000
+		}
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	tis_veryhard = {#企画者
+		random = no
+		army_attack_factor = 0.35
+		army_defence_factor = 0.55
+		navy_screen_attack_factor = 0.45
+		navy_capital_ship_attack_factor = 0.65
+		political_power_gain = 1.5
+		air_superiority_efficiency = 0.35
+		production_factory_max_efficiency_factor = 1
+		amphibious_invasion = 0.8
+		ai_focus_naval_factor = 0.8
+		land_reinforce_rate = 0.10
+		naval_strike_attack_factor = 3
+		air_cas_present_factor = 0.75
+		air_ace_generation_chance_factor = 0.80
+		research_speed_factor = 0.25
+		industrial_capacity_factory = -0.05
+		industrial_capacity_dockyard = 2
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	yaju_veryhard = {#淫夢界の王道
+		random = no
+		army_attack_factor = 0.8
+		army_defence_factor = 1
+		army_org_factor = 0.25
+		army_infantry_attack_factor = 0.810
+		army_infantry_defence_factor = 1.919
+		ai_will_do = {
+			factor = 1
+		}
+		
+		
+		ai_strategy = {
+			type = befriend
+			id = "RAJ"			
+			value = 1000
+		}
+	}
+	
+	
+	
+	aniki_veryhard = {#最強♂とんがりコーン
+		random = no
+		army_armor_attack_factor = 1
+		army_armor_defence_factor = 1
+		army_attack_factor = 1
+		army_defence_factor = 1
+		production_factory_efficiency_gain_factor = 0.5
+		production_factory_max_efficiency_factor = 2
+		production_speed_nuclear_reactor_factor = 3.00
+		research_speed_factor = 0.35
+		local_resources_factor = 2
+		production_factory_start_efficiency_factor = 1.5
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	alc_veryhard = { #ツキノヨルウヅキノチニクルフアリス
+		random = no
+		army_defence_factor = 1
+		army_morale_Factor = 0.35
+		army_attack_factor = 1.15
+		army_org = 25
+		land_reinforce_rate = 0.2
+		planning_speed = 1
+		max_planning = 2
+		fascism_drift = 10000
+		
+		ai_strategy = {
+			type = befriend
+			id = "GER"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "BNK"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "JAP"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "BRA"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "TUR"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "PER"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "RAJ"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = ignore
+			id = "YUN"			
+			value = 1000
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	hsi_veryhard = { #BB界の万能魔王
+		random = no
+		winter_attrition_factor = -0.55
+		heat_attrition_factor = -0.55
+		political_power_factor =5
+		army_attack_factor = 0.85
+		army_defence_factor = 0.25
+		land_night_attack = 1
+		annex_cost_factor = -0.50
+		opinion_gain_monthly_same_ideology_factor = -5
+		democratic_drift = 10000
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	bra_veryhard = { #影世界の女王
+		random = no
+		army_attack_factor = 0.75
+		army_defence_factor = 0.90
+		attrition = -0.25
+		political_power_factor = 0.75
+		army_artillery_attack_factor = 0.70
+		army_infantry_attack_factor = 0.70
+		amphibious_invasion = 0.50
+		invasion_preparation = -0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	bnk_veryhard = { #アフガンの熱き血
+		random = no
+		army_attack_factor = 1.50
+		army_defence_factor = 0.25
+		attrition = -0.35
+		conscription = 0.15
+		army_core_attack_factor = 0.85
+		training_time_army_factor = -0.20
+		max_dig_in = 5
+		industrial_capacity_factory = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	swk_veryhard = {#ミシャグジさま
+		random = no
+		army_org = 55
+		army_attack_factor = 0.75
+		army_defence_factor = 1
+		attrition = -0.12
+		max_planning = 1
+		planning_speed = 2
+		conscription = 0.15
+		ai_strategy = {
+			type = antagonize
+			id = "ISR"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "JAP"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "RAJ"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "ITA"			
+			value = 1000
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	alison_veryhard = {#ぼくらはみんなともだち
+		random = no
+		attrition = -0.35
+		political_power_factor = 0.50
+		land_night_attack = 5
+		conscription = 0.90
+		army_defence_factor = 1.50
+		army_attack_factor = 2
+		army_speed_factor = 1
+		land_reinforce_rate = 0.3
+		terrain_penalty_reduction = 1
+		supply_consumption_factor = -0.80
+		air_cas_present_factor = 3
+		consumer_goods_factor = -1
+		local_resources_factor = 5
+		army_org = 250
+		army_org_Factor = 0.50
+		max_planning = 0.85
+		army_morale_factor = 1
+		army_core_defence_factor = 9.99
+		
+		ai_strategy = {
+			type = antagonize
+			id = "TUR"			
+			value = 500
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "SOV"			
+			value = 50
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	niconico_veryhard = {#純粋な殺意
+		random = no
+		stability_factor = 1
+		war_support_factor = 1
+		army_attack_factor = 2
+		army_defence_factor = 2
+		army_core_attack_factor = 2
+		army_core_defence_factor = 2
+		#partisan_effect = 1
+		invasion_preparation = -1
+		local_resources_factor = 5
+		research_speed_factor = 0.55
+		out_of_supply_factor = -0.40
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	GER_kill = {
+		random = no
+		targeted_modifier = {tag = GER attack_bonus_against = 0.5}
+		targeted_modifier = {tag = GER defense_bonus_against = 0.5}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	SOV_kill = {
+		random = no
+		targeted_modifier = {tag = SOV attack_bonus_against = 0.5}
+		targeted_modifier = {tag = SOV defense_bonus_against = 0.5}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	SWI_kill = {
+		random = no
+		targeted_modifier = {tag = SWI attack_bonus_against = 1.5}
+		targeted_modifier = {tag = SWI defense_bonus_against = 1.5}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	POL_nuke_weak = {
+		random = no
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+###############################################################
+
+	boss_inyume = {#なめてんじゃねーぞ
+		random = no
+		army_attack_factor = 2.5
+		army_defence_factor = 2.5
+		army_core_attack_factor = 1.5
+		army_core_defence_factor = 1.5
+		army_speed_factor = 0.20
+		max_planning = 3
+		planning_speed = 10
+		army_org = 150
+		industrial_capacity_factory = 3
+		global_building_slots_factor = 1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	boss_candy = {#私は特別な存在なのだ
+		random = no
+		army_attack_factor = 10.5
+		army_defence_factor = 8.5
+		army_core_attack_factor = 15
+		army_core_defence_factor = 14
+		army_speed_factor = 2
+		max_planning = 30
+		planning_speed = 10
+		army_org = 500
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	boss_dnrd = {#嬉しくなると、つい殺っちゃうんだ♪
+		random = no
+		army_attack_factor = 16
+		army_defence_factor = 3.5
+		army_core_attack_factor = 38
+		army_core_defence_factor = 6
+		army_speed_factor = 1
+		max_planning = 12
+		planning_speed = 25
+		army_org = 500
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+
+	boss_jyunko = {#嫦娥よ。見てるか!?
+		random = no
+		min_export = -1
+		army_attack_factor = 3
+		army_defence_factor = 4.5
+		stability_weekly = 0.01
+		war_support_weekly = 0.01
+		attrition = -0.15
+		land_reinforce_rate = 0.3
+		army_org = 25
+		conscription = 0.9
+		defensive_war_stability_factor = 0.4
+		offensive_war_stability_factor = 0.4
+		#training_time_factor = -100
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	boss_jyunko2 = {#嫦娥よ。見てるか!?
+		random = no
+		min_export = -1
+		army_attack_factor = -0.45
+		army_defence_factor = -0.9
+		stability_weekly = 0.01
+		war_support_weekly = 0.01
+		attrition = -0.15
+		land_reinforce_rate = 0.3
+		army_org = 25
+		conscription = 0.9
+		defensive_war_stability_factor = 0.4
+		offensive_war_stability_factor = 0.4
+		#training_time_factor = -100
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	boss_hent = {#Welcome Hell
+		random = no
+		min_export = -1
+		political_power_factor = 5
+		air_range_factor = 5
+		army_attack_factor = 3
+		army_defence_factor = 1
+		army_core_defence_factor = 5
+		army_morale_factor = 3
+		army_org = 25
+		max_planning = 5
+		conscription = 1
+		defensive_war_stability_factor = 0.4
+		offensive_war_stability_factor = 0.4
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	boss_peace = {#ルナティック・ターイム
+		random = no
+		min_export = -1
+		political_power_factor = 4
+		army_attack_factor = 1
+		army_defence_factor = 1
+		army_speed_factor = 0.50
+		invasion_preparation = -0.95
+		amphibious_invasion = 2
+		naval_speed_factor = 1
+		navy_max_range_factor = 5
+		army_org = 25
+		max_planning = 5
+		conscription = 1
+		defensive_war_stability_factor = 0.4
+		offensive_war_stability_factor = 0.4
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	boss_okina = {#究極の絶対秘神
+		random = no
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "GER"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "BNK"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "JAP"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "BRA"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "TUR"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "PER"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "RAJ"			
+			value = 100
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "SOV"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "USA"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "BRA"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "CHI"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "PRC"			
+			value = 1000
+		}
+		
+	}
+	
+	
+	
+	boss_iwn = {#ジャガーノート
+		random = no
+		min_export = -1
+		political_power_factor = 10
+		army_attack_factor = 1.5
+		army_defence_factor = 1.5
+		army_speed_factor = 0.33
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	cookie_yukari = {#	境界を操る程度の能力
+		random = no
+		min_export = -1
+		political_power_factor = 10
+		army_attack_factor = 3
+		army_defence_factor = 2
+		army_speed_factor = 0.33
+		navy_capital_ship_attack_factor = 7
+		navy_capital_ship_defence_factor = 7
+		navy_submarine_attack_factor = 7
+		navy_submarine_defence_factor = 7
+		navy_screen_attack_factor = 7
+		navy_screen_defence_factor = 7
+		navy_max_range_factor = 7
+		invasion_preparation = -0.80
+		amphibious_invasion = 2.50
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+############官僚
+
+
+kanryou_azs = {
+	sprite = 1
+	army_armor_attack_factor = 0.15
+	army_armor_defence_factor = 0.10
+	motorized_attack_factor = 0.15
+	motorized_defence_factor = 0.10
+		
+	ai_will_do = {
+		factor = 2
+	}
+}	
+	
+kanryou_mz = {
+	sprite = 1
+	army_attack_factor = 0.40
+	army_defence_factor = -0.15
+	industrial_capacity_factory = 0.1
+	
+		
+	ai_will_do = {
+		factor = 2
+	}
+}		
+	
+	
+	
+}

@@ -1,0 +1,389 @@
+﻿
+division_template = {
+	name = "ハッパーハッパー隊"		# Infantry Division
+	# Note: Divisions were nowhere near full strength until mobilized
+	regiments = {
+		isr_inf2 = { x = 0 y = 0 }
+		isr_inf2 = { x = 0 y = 1 }
+		isr_inf2 = { x = 0 y = 2 }
+		isr_inf2 = { x = 1 y = 0 }
+		isr_inf2 = { x = 1 y = 1 }
+		isr_inf2 = { x = 1 y = 2 }
+		isr_inf2 = { x = 2 y = 0 }
+		isr_inf2 = { x = 2 y = 1 }
+		isr_inf2 = { x = 2 y = 2 }
+		isr_inf = { x = 3 y = 0 }
+		isr_inf = { x = 3 y = 1 }
+		isr_inf = { x = 3 y = 2 }
+	}
+	support = {
+        recon = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Cavalry Brigade"
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+        cavalry = { x = 0 y = 3 }
+	}
+	support = {
+        recon = { x = 0 y = 0 }
+	}
+}
+division_template = {
+				name = "marine" 
+
+				regiments = {
+					marine = { x = 0 y = 0 }
+					marine = { x = 0 y = 1 }
+					marine = { x = 0 y = 2 }
+					marine = { x = 0 y = 3 }
+					marine = { x = 0 y = 4 }
+					
+					marine = { x = 1 y = 0 }
+					marine = { x = 1 y = 1 }
+					marine = { x = 1 y = 2 }
+					marine = { x = 1 y = 3 }
+					marine = { x = 1 y = 4 }
+				}
+			}
+units = {
+	##### Royal Iraqi Army #####
+	division = {
+		name = "1. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "2. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+
+	}
+	division = {
+		name = "3. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+
+	}
+	division = {
+		name = "4. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+division = {
+		name = "5. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "6. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "7. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "8. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+division = {
+		name = "9. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "10. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	
+	division = {
+		name = "11. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "12. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+
+	}
+	division = {
+		name = "13. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+
+	}
+	division = {
+		name = "14. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+division = {
+		name = "15. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "16. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "17. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "18. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "19. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "20. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "21. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "22. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "23. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "24. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "25. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "26. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "27. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "28. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "29. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "30. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "31. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "32. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "33. ハッパーハッパー隊"
+		location = 4088
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "34. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	division = {
+		name = "35. ハッパーハッパー隊"
+		location = 4206
+		division_template = "ハッパーハッパー隊"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "ISR" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+
+	}
+	
+	
+	
+
+	
+}
+
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "ISR"
+		}
+		requested_factories = 1
+		progress = 0.22
+		efficiency = 100
+	}
+}

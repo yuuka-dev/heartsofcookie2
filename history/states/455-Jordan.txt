@@ -1,0 +1,27 @@
+
+state={
+	id=455
+	name="STATE_455"
+	manpower = 13932000
+	
+	state_category = megalopolis3
+
+	history={
+		owner = ISR
+		buildings = {
+			arms_factory = 15
+			industrial_complex = 13
+			infrastructure = 10
+		}
+		victory_points = {
+			7151 1 
+		}
+
+		add_core_of = ISR
+	}
+
+	provinces={
+		1544 4017 4115 4440 4562 4574 4591 4603 7001 7151 7170 10089 11976 
+	}
+	local_supplies=0.0
+}

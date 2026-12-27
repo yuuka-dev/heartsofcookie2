@@ -1,0 +1,69 @@
+hoc_biim = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_tan_sovmon
+}
+
+hoc_biim_sovmon = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_tan_sovmon
+}
+
+hoc_biim_gerita = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_tan_gerita
+}
+
+hoc_biim_chiprc = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_tan_chiprc
+}
+
+hoc_biim_rajjap = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_tan_rajjap
+}
+
+hoc_biim_nknb = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_tan_nknb
+}
+
+hoc_biim_turisr = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_tan_turisr
+}
+
+hoc_biim_eng = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_tan_eng
+}
+
+hoc_biim_usabra = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_tan_usabra
+}
+
+hoc_biim_end = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_tan_noenemy
+}

@@ -1,0 +1,42 @@
+# List of names and logos for intelligence agencies
+# available trigger will determine if the logo is in the list of available logos or not
+# names is a list of names. Can be a localization entry, or the name directly. A random name will be picked from them.
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_bnk
+	names = { "N.K.N.B" }
+	
+	default = { tag = BNK }
+	available = { original_tag = BNK }
+}
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_bra
+	names = { "Unknown" }
+	
+	default = { tag = BRA }
+	available = { original_tag = BRA }
+}
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_raj
+	names = { "heater" }
+	
+	default = { tag = RAJ }
+	available = { original_tag = RAJ }
+}
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_jkm
+	names = { "Self-contradiction" }
+	
+	default = { tag = JKM }
+	available = { original_tag = JKM }
+}

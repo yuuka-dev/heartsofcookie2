@@ -1,0 +1,1148 @@
+﻿##################
+# SUPER EVENTS 
+##################
+
+add_namespace = HoC_super
+
+country_event = {	#ww2
+	id = HoC_super.1
+	title = HoC_super.1.t
+	desc = HoC_super.1.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	trigger = {
+			NOT = {
+				has_global_flag = Super_WW2
+			}
+		}
+
+	option = {
+		name = super.1.a
+		
+        set_global_flag = GER_WW2
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_Poseidon_stage"
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_WW2
+	}
+}
+
+
+
+
+country_event = {	#ALC_in_marinas
+	id = HoC_super.2
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = ALC_in_marinas
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_ct_kiki"
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_ALC_in_marinas
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_Boss_Hekate
+	id = HoC_super.3
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_Boss_Hekate
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_hent"
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_Boss_Hekate
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_Boss_Junko
+	id = HoC_super.4
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_Boss_Junko
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_jyunko_boss"
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_Boss_Junko
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_FinalAttack_BNK
+	id = HoC_super.5
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_FinalAttack_BNK
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = {
+			limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+				if = { limit = { NOT = { has_war_with = BNK tag = BNK } }
+					sound_effect = "complete_focus"
+					}
+				else_if = { limit = { OR = { has_war_with = BNK tag = BNK } }
+					sound_effect = "spell_card"
+					play_song = "イスラム抵抗運動ハマス"
+					}
+		}
+		else = {
+		if = { limit = { NOT = { has_war_with = BNK tag = BNK } }
+				sound_effect = "Sound_nknb_sp"
+				}
+			else_if = { limit = { OR = { has_war_with = BNK tag = BNK } }
+				sound_effect = "spell_card"
+				play_song = イスラム抵抗運動ハマス
+				}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_FinalAttack_BNK
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_FinalAttack_BRA
+	id = HoC_super.6
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_FinalAttack_BRA
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = {
+			limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+				if = { limit = { NOT = { has_war_with = BRA tag = BRA } }
+					sound_effect = "complete_focus"
+					}
+				else_if = { limit = { OR = { has_war_with = BRA tag = BRA } }
+					sound_effect = "spell_card"
+					play_song = "Life Will Change"
+					}
+		}
+		else = {
+		if = { limit = { NOT = { has_war_with = BRA tag = BRA } }
+				sound_effect = "Sound_Life_Will_Change"
+				}
+			else_if = { limit = { OR = { has_war_with = BRA tag = BRA } }
+				sound_effect = "spell_card"
+				play_song = "Life Will Change"
+				}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_FinalAttack_BRA
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_FinalAttack_GER
+	id = HoC_super.7
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_FinalAttack_GER
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = {
+			limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+				if = { limit = { NOT = { has_war_with = GER tag = GER } }
+					sound_effect = "complete_focus"
+					}
+				else_if = { limit = { OR = { has_war_with = GER tag = GER } }
+					sound_effect = "spell_card"
+					play_song = "Hard_Mode_Disbelief_Themes"
+					}
+		}
+		else = {
+		if = { limit = { NOT = { has_war_with = GER tag = GER } }
+				sound_effect = "Sound_Hard_Mode_Disbelief_Themes"
+				}
+			else_if = { limit = { OR = { has_war_with = GER tag = GER } }
+				sound_effect = "spell_card"
+				play_song = Hard_Mode_Disbelief_Themes
+				}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_FinalAttack_GER
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_FinalAttack_ITA
+	id = HoC_super.8
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_FinalAttack_ITA
+		set_global_flag = Super_Event_Visible 
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = {
+			limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+				if = { limit = { NOT = { has_war_with = ITA tag = ITA } }
+					sound_effect = "complete_focus"
+					}
+				else_if = { limit = { OR = { has_war_with = ITA tag = ITA } }
+					sound_effect = "spell_card"
+					play_song = "Receive_and_Bite_You"
+					}
+		}
+		else = {
+			if = { limit = { NOT = { has_war_with = ITA tag = ITA } }
+				sound_effect = "Sound_Receive_and_Bite_You"
+				}
+			else_if = { limit = { OR = { has_war_with = ITA tag = ITA } }
+				sound_effect = "spell_card"
+				play_song = Receive_and_Bite_You
+				}
+		}
+		
+		set_global_flag = Super_HoC_Super_Event_FinalAttack_ITA
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_FinalAttack_FRA
+	id = HoC_super.9
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_FinalAttack_FRA
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = {
+			limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+				if = { limit = { NOT = { has_war_with = FRA tag = FRA } }
+					sound_effect = "complete_focus"
+					}
+				else_if = { limit = { OR = { has_war_with = FRA tag = FRA } }
+					sound_effect = "spell_card"
+					play_song = "Entrance piano extended"
+					}
+		}
+		else = {
+		if = { limit = { NOT = { has_war_with = FRA tag = FRA } }
+				sound_effect = "Sound_Entrance_piano_extended"
+				}
+			else_if = { limit = { OR = { has_war_with = FRA tag = FRA } }
+				sound_effect = "spell_card"
+				play_song = "Entrance piano extended"
+				}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_FinalAttack_FRA
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_FinalAttack_ENG
+	id = HoC_super.10
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_FinalAttack_ENG
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = {
+			limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+				if = { limit = { NOT = { has_war_with = ENG tag = ENG } }
+					sound_effect = "complete_focus"
+					}
+				else_if = { limit = { OR = { has_war_with = ENG tag = ENG } }
+					sound_effect = "spell_card"
+					play_song = "壮麗纏いし銀盤の貴人"
+					}
+		}
+		else = {
+		if = { limit = { NOT = { has_war_with = ENG tag = ENG } }
+				sound_effect = "Sound_ginban"
+				}
+			else_if = { limit = { OR = { has_war_with = ENG tag = ENG } }
+				sound_effect = "spell_card"
+				play_song = "壮麗纏いし銀盤の貴人"
+				}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_FinalAttack_ENG
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_FinalAttack_SOV
+	id = HoC_super.11
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_FinalAttack_SOV
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = {
+			limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+				if = { limit = { NOT = { has_war_with = SOV tag = SOV } }
+					sound_effect = "complete_focus"
+					}
+				else_if = { limit = { OR = { has_war_with = SOV tag = SOV } }
+					sound_effect = "spell_card"
+					play_song = "soviet_march_remix"
+					}
+		}
+		else = {
+		if = { limit = { NOT = { has_war_with = SOV tag = SOV } }
+				sound_effect = "Sound_soviet_march_remix"
+				}
+			else_if = { limit = { OR = { has_war_with = SOV tag = SOV } }
+				sound_effect = "spell_card"
+				play_song = soviet_march_remix
+				}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_FinalAttack_SOV
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_FinalAttack_JAP
+	id = HoC_super.12
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_FinalAttack_JAP
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = {
+			limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+				if = { limit = { NOT = { has_war_with = JAP tag = JAP } }
+					sound_effect = "complete_focus"
+					}
+				else_if = { limit = { OR = { has_war_with = JAP tag = JAP } }
+					sound_effect = "spell_card"
+					play_song = "決着京浜同盟"
+					}
+		}
+		else = {
+		if = { limit = { NOT = { has_war_with = JAP tag = JAP } }
+				sound_effect = "Sound_kettyaku_keihin"
+				}
+			else_if = { limit = { OR = { has_war_with = JAP tag = JAP } }
+				sound_effect = "spell_card"
+				play_song = 決着京浜同盟
+				}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_FinalAttack_JAP
+	}
+}
+
+
+
+country_event = {	#HoC_Super_Event_FinalAttack_USA
+	id = HoC_super.13
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_FinalAttack_USA
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = {
+			limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+				if = { limit = { NOT = { has_war_with = USA tag = USA } }
+					sound_effect = "complete_focus"
+					}
+				else_if = { limit = { OR = { has_war_with = USA tag = USA } }
+					sound_effect = "spell_card"
+					play_song = "Otherworld"
+					}
+		}
+		else = {
+		if = { limit = { NOT = { has_war_with = USA tag = USA } }
+				sound_effect = "Sound_Otherworld"
+				}
+			else_if = { limit = { OR = { has_war_with = USA tag = USA } }
+				sound_effect = "spell_card"
+				play_song = "Otherworld"
+				}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_FinalAttack_USA
+	}
+}
+
+
+
+country_event = {	#HoC_Super_Event_France_add_JNK
+	id = HoC_super.14
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_France_add_JNK
+		set_global_flag = Super_Event_Visible
+		
+		#sound_effect = "superev_ww2"
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_France_add_JNK
+	}
+}
+
+
+
+country_event = {	#HoC_Super_Event_GER_SOV_Faction
+	id = HoC_super.15
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_GER_SOV_Faction
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_Pump_inm_Up"
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_GER_SOV_Faction
+	}
+}
+
+
+
+country_event = {	#HoC_Super_Event_ISR_NewFaction
+	id = HoC_super.16
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_ISR_NewFaction
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_jyakyou"
+		}
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_ISR_NewFaction
+	}
+}
+
+
+
+
+country_event = {	#HoC_Super_Event_ITA_NewFaction　ICG＆NYN
+	id = HoC_super.17
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_ITA_NewFaction
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_Yatsumeanaru"
+		}
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_ITA_NewFaction
+	}
+}
+
+
+
+
+country_event = {	#HoC_Super_Event_JAP_YMN_Faction
+	id = HoC_super.18
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_JAP_YMN_Faction
+		set_global_flag = Super_Event_Visible
+		#sound_effect = "superev_ww2"
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_JAP_YMN_Faction
+	}
+}
+
+
+
+
+country_event = {	#HoC_Super_Event_SOV_fascism
+	id = HoC_super.19
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_SOV_fascism
+		set_global_flag = Super_Event_Visible
+		#sound_effect = "superev_ww2"
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_SOV_fascism
+	}
+}
+
+
+
+
+country_event = {	#HoC_Super_Event_SOV_purge
+	id = HoC_super.20
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_SOV_purge
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_Russian_Apple"
+		}
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_SOV_purge
+	}
+}
+
+
+
+
+country_event = {	#HoC_Super_Event_TAN_rtamode
+	id = HoC_super.21
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_TAN_rtamode
+		set_global_flag = Super_Event_Visible
+		#sound_effect = "superev_ww2"
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_TAN_rtamode
+	}
+}
+
+
+
+country_event = {	#HoC_Super_Event_ITA_NewFaction2
+	id = HoC_super.22
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_ITA_NewFaction2
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+		sound_effect = "Sound_ct_kiki"
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_ITA_NewFaction2
+	}
+}
+
+
+
+country_event = {	#HoC_Super_Event_SZ_NewFaction
+	id = HoC_super.23
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_SZ_NewFaction
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_megalo_strike_back"
+		}
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_SZ_NewFaction
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_POR_NewFaction
+	id = HoC_super.24
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_POR_NewFaction
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_Nuclear_Fusion"
+		}
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_POR_NewFaction
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_PRC_NewFaction
+	id = HoC_super.25
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_PRC_NewFaction
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_Dance_Elegant_Flower_of_Eternity"
+		}
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_PRC_NewFaction
+	}
+}
+
+
+country_event = {	#HoC_Super_Event_GER_VS_SOV
+	id = HoC_super.26
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_GER_VS_SOV
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+		if = { limit = { tag = SOV }
+				sound_effect = "spell_card"
+				play_song = "Devil Trigger"
+		}
+		else_if = { limit = { tag = GER }
+				sound_effect = "spell_card"
+				play_song = "Devil Trigger"
+		}
+		else = {
+			sound_effect = "Sound_Devil_Triggerl"
+			}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_GER_VS_SOV
+	}
+}
+
+
+
+country_event = {	#HoC_Super_Event_TUR_VS_ISR
+	id = HoC_super.27
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_TUR_VS_ISR
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+		if = { limit = {tag = TUR }
+				sound_effect = "spell_card"
+				play_song = "隠しボス神社"
+				}
+		else_if = { limit = {tag = ISR }
+				sound_effect = "spell_card"
+				play_song = "隠しボス神社"
+				}
+			else = {
+				sound_effect = "Sound_kakushiboss"
+				}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_GER_VS_SOV
+	}
+}
+
+
+
+country_event = {	#HoC_Super_Event_ENG_NewFaction
+	id = HoC_super.28
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_ENG_NewFaction
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = { limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else = {
+			sound_effect = "Sound_shiokara"
+		}
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_ENG_NewFaction
+	}
+}
+
+
+
+
+country_event = {	#HoC_Super_Event_FinalAttack_CHI
+	id = HoC_super.29
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_FinalAttack_CHI
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = {
+			limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+				if = { limit = { NOT = { has_war_with = CHI tag = CHI } }
+					sound_effect = "complete_focus"
+					}
+				else_if = { limit = { OR = { has_war_with = CHI tag = CHI } }
+					sound_effect = "spell_card"
+					play_song = "OCTOPATH TRAVELERボスバトル"
+					}
+		}
+		else = {
+		if = { limit = { NOT = { has_war_with = CHI tag = CHI } }
+				sound_effect = "Sound_OCTOPATH_TRAVELER"
+				}
+			else_if = { limit = { OR = { has_war_with = CHI tag = CHI } }
+				sound_effect = "spell_card"
+				play_song = "OCTOPATH TRAVELERボスバトル"
+				}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_FinalAttack_CHI
+	}
+}
+
+
+
+
+country_event = {	#HoC_Super_Event_FinalAttack_PRC
+	id = HoC_super.30
+	title = HoC_super.2.t
+	desc = HoC_super.2.d
+	picture = GFX_report_event_diplomatic_message
+
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.2.a
+		
+        set_global_flag = HoC_Super_Event_FinalAttack_PRC
+		set_global_flag = Super_Event_Visible
+		if = { limit = { has_global_flag = SUPEREVENT_SE_NO_FLAG }
+			sound_effect = "complete_focus"
+		}
+		else_if = {
+			limit = { has_global_flag = SUPEREVENT_SE_FAONLY_FLAG }
+				if = { limit = { NOT = { has_war_with = PRC tag = PRC } }
+					sound_effect = "complete_focus"
+					}
+				else_if = { limit = { OR = { has_war_with = PRC tag = PRC } }
+					sound_effect = "spell_card"
+					play_song = "OCTOPATH TRAVELERボスバトル"
+					}
+		}
+		else = {
+		if = { limit = { NOT = { has_war_with = PRC tag = PRC } }
+				sound_effect = "Sound_OCTOPATH_TRAVELER"
+				}
+			else_if = { limit = { OR = { has_war_with = PRC tag = PRC } }
+				sound_effect = "spell_card"
+				play_song = "OCTOPATH TRAVELERボスバトル"
+				}
+		}
+		
+		#WW2 Flag
+		set_global_flag = Super_HoC_Super_Event_FinalAttack_PRC
+	}
+}

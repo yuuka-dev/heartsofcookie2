@@ -1,0 +1,147 @@
+﻿capital = 271
+
+
+oob = "ETH_1936"
+set_research_slots = 3
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	gwtank = 1
+	basic_light_tank = 1
+	basic_light_spaa = 1
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	early_fighter = 1
+	early_bomber = 1
+	naval_bomber1 = 1
+	CAS1 = 1
+	cv_early_fighter = 1
+	cv_naval_bomber1 = 1
+	trench_warfare = 1
+	fleet_in_being = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	
+	HoC_unit_tec = 1
+	HoC_unit_tec2 = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+		basic_light_spaa = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+	}
+}
+add_ideas = {
+	bed
+	yamada
+	kansai
+	eth_italy_pact
+	extensive_conscription
+}
+set_convoys = 5
+
+1939.1.1 = {
+	#generic focuses
+	complete_national_focus = army_effort
+	complete_national_focus = equipment_effort
+	complete_national_focus = motorization_effort
+	complete_national_focus = aviation_effort
+	complete_national_focus = naval_effort
+	complete_national_focus = flexible_navy
+	complete_national_focus = industrial_effort
+	complete_national_focus = construction_effort
+	complete_national_focus = production_effort
+	
+	set_technology = {
+
+		#doctrines
+		grand_battle_plan = 1
+		trench_warfare = 1
+
+		#electronics
+		electronic_mechanical_engineering = 1
+		radio = 1
+		radio_detection = 1
+		mechanical_computing = 1
+
+		#industry
+		basic_machine_tools = 1
+		improved_machine_tools = 1
+		advanced_machine_tools = 1
+		fuel_silos = 1
+		construction1 = 1
+		construction2 = 1
+		dispersed_industry = 1
+		dispersed_industry2 = 1
+	}
+}
+
+create_faction = Claimer
+add_to_faction = ETH
+add_to_faction = SUD
+add_to_faction = COG
+add_to_faction = UGA
+add_to_faction = ANG
+add_to_faction = MLW
+add_to_faction = SAF
+
+
+recruit_character = ETH_seyoum_mengesha
+recruit_character = ETH_gabriel_zawde_gilaneh
+recruit_character = ETH_woldemeskal_tariku
+recruit_character = ETH_ras_kebbede
+recruit_character = ETH_wondossen_kassa
+recruit_character = ETH_ras_kassa
+recruit_character = ETH_dedja_zinatch_nadeon
+recruit_character = ETH_haile_abba_mersa
+recruit_character = ETH_ras_seyum
+recruit_character = ETH_mesfin_sileshi
+recruit_character = ETH_lij_abiye_abebe
+recruit_character = ETH_john_robinson
+recruit_character = ETH_lij_johannes
+recruit_character = ETH_fitauri_zawde_gobena
+recruit_character = ETH_desta_damtew
+recruit_character = ETH_ras_imru_haile_selassie
+recruit_character = ETH_bedjironde_tekle_hawariate
+recruit_character = ETH_makonnen_endelkatchew
+
+recruit_character = ETH_KARI
+recruit_character = ETH_NAKANO
+recruit_character = ETH_EIGYOU
+recruit_character = ETH_OKAMURA
+recruit_character = ETH_INARI
+recruit_character = ETH_KANTOU
+
+
+set_politics = {	
+	ruling_party = fascism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	fascism = 100
+}
+

@@ -1,0 +1,213 @@
+﻿l_japanese:
+ TACTIC_ATTACKER:0 " （攻撃側）"
+ TACTIC_DEFENDER:0 " （防御側）"
+ TACTIC_DESC:0 "各々の司令官が戦闘時に採る戦術は、戦闘の展開に影響を与える。より高いスキルを持つ司令官や、より高度な偵察は、相手側の戦術を無効化する戦術を選択する可能性が高くなる。"
+ tactic_basic_attack:0 "攻撃"
+ tactic_basic_defend:0 "防御"
+ tactic_counterattack:0 "反撃"
+ tactic_assault:0 "強襲"
+ tactic_cc_attack:0 "近接攻撃"
+ tactic_cc_defend:0 "近接防御"
+ tactic_cc_storm:0 "近接突撃"
+ tactic_cc_local_strong_point:0 "近接防衛"
+ tactic_cc_withdraw:0 "近接撤退"
+ tactic_encirclement:0 "包囲"
+ tactic_delay:0 "遅滞"
+ tactic_shock:0 "衝撃"
+ tactic_tactical_withdrawal:0 "戦術的撤退"
+ tactic_tw_attack:0 "戦術的撤退攻撃"
+ tactic_tw_defend:0 "撤退"
+ tactic_tw_chase:0 "追撃"
+ tactic_tw_evade:0 "回避"
+ tactic_tw_intercept:0 "要撃"
+ tactic_breakthrough:0 "突破"
+ tactic_ambush:0 "待ち伏せ"
+ tactic_blitz:0 "電撃戦"
+ tactic_elastic_defense:0 "弾性防御"
+ tactic_backhand_blow:0 "後手からの一撃"
+ tactic_seize_bridge:0 "橋を包囲"
+ tactic_attacker_sb_hold:0 "橋を確保"
+ tactic_attacker_sb_skillful_defence:0 "橋を防御"
+ tactic_defender_sb_assault:0 "橋への強襲"
+ tactic_defender_sb_reckless_assault:0 "無謀な強襲"
+ tactic_defender_sb_retake_bridge:0 "橋を奪還"
+ tactic_hold_bridge:0 "橋を維持"
+ tactic_attacker_hb_attack:0 "攻撃"
+ tactic_attacker_hb_rush:0 "橋への突撃"
+ tactic_attacker_hb_storm:0 "橋への急襲"
+ tactic_defender_hb_hold:0 "橋を維持"
+ tactic_defender_hb_skillful_defence:0 "橋を防衛"
+ tactic_guerrilla_tactics:0 "ゲリラ戦術"
+ tactic_human_wave_tactics:0 "大量突撃"
+ tactic_banzai_charge:0 "バンザイ突撃"
+ tactic_infantry_charge:0 "浸透強襲"
+ tactic_planned_attack:0 "よく練られた攻撃"
+ tactic_relentless_assault:0 "執拗強襲"
+ tactic_unexpected_thrust:0 "想定外進撃"
+ tactic_overwhelming_fire:0 "圧倒的火力"
+ tactic_barrage:0 "抑制弾幕"
+ tactic_masterful_blitz:0 "鮮やかな電撃戦"
+ #ger
+ tactic_master_spark:0 "マスタースパーク"
+ tactic_default_master_spark:0 "マスタースパーク"
+ tactic_master_spark2:0 "強化マスタースパーク"
+ tactic_master_spark3:0 "マリナスパーク"
+ tactic_stardust:0 "スターダストレヴァリエ"
+ tactic_default_stardust:0 "スターダストレヴァリエ"
+ tactic_marina_koutai:0 "マリナ後退攻撃"
+ tactic_alc_help:0 "ALC降臨"
+ tactic_default_alc_help:0 "ALC降臨"
+ #sov
+ tactic_musouhuin:0 "夢想封印"
+ tactic_default_musouhuin:0 "夢想封印"
+ tactic_humajin:0 "封魔陣"
+ tactic_default_humajin:0 "封魔陣"
+ tactic_motherlove:0 "プライベート・スクウェア"
+ tactic_default_motherlove:0 "プライベート・スクウェア"
+ #jap
+ tactic_banzai_charge2:0 "カミカゼ特攻"
+ tactic_default_banzai_charge2:0 "カミカゼ特攻"
+ tactic_abarenna:0 "やわらかスマホ"
+ #fra
+ tactic_hsi_finish:0 "総攻撃フィニッシュ"
+ tactic_default_hsi_finish:0 "総攻撃フィニッシュ"
+ tactic_hsifire_def:0 "火を噴くHSI姉貴(防御)"
+ tactic_default_hsifire_def:0 "火を噴くHSI姉貴(防御)"
+ tactic_hsifire_atk:0 "火を噴くHSI姉貴(攻撃)"
+ tactic_default_hsifire_atk:0 "火を噴くHSI姉貴(攻撃)"
+ tactic_pile_bunker:0 "ぶっパイル！"
+ tactic_haiku:0 "HAIKU"
+ #ita
+ tactic_alc_chage:0 "ラガーチャージ"
+ tactic_default_alc_chage:0 "ラガーチャージ"
+ tactic_alc_finish:0 "瞬獄殺"
+ tactic_default_alc_finish:0 "瞬獄殺"
+ tactic_alc_killyou:0 "死んでくれる？"
+ tactic_default_alc_killyou:0 "死んでくれる？"
+ tactic_alc_hauau:0 "はうあう"
+ tactic_alc_iatu:0 "威圧"
+ tactic_alc_ikemen:0 "絶望の衝動"
+ tactic_alc_rei:0 "ALC鶴翼迅斬"
+ tactic_alc_mumyou:0 "無明逆流れ"
+ tactic_alc_tetsuzankou:0 "鉄山靠"
+ #eng
+ tactic_tis_airsup:0 "圧倒的地上支援攻撃"
+ tactic_default_tis_airsup:0 "圧倒的地上支援攻撃"
+ tactic_tis_hensyuu:0 "編集"
+ tactic_default_tis_hensyuu:0 "編集"
+ tactic_tis_kikaku:0 "企画"
+ tactic_default_tis_kikaku:0 "企画"
+ tactic_tis_firelow:0 "ファイアロー"
+ tactic_abadons_hands:0 "アバドンハンズ"
+ #swi
+ tactic_master_spark_swi:0 "お返し、マスタースパーク"
+ #sia
+ tactic_imouto_bomber:0 "天から降り注ぐ妹が世界を滅ぼす"
+ tactic_zonbi:0 "死者の行進"
+ #POL
+ tactic_inyume_nameten:0 "なめてんじゃねーぞ"
+ tactic_inyume_final:0 "天衣無縫の一撃"
+ #POR
+ tactic_ndk_nuke:0 "新時代の太陽"
+ #ISR
+ tactic_shinjirumono:0 "信じる者達……"
+ #TUR
+ tactic_tur_god:0 "ミシャグジさま"
+ tactic_tur_god2:0 "手長足長様"
+ #BRA
+ tactic_bra_dare:0 "…誰？"
+ tactic_joker_death:0 "ジョーカーデス"
+ tactic_joker_death_def:0 "ジョーカーデス"
+ tactic_joker_miss1:0 "正体不明の攻撃"
+ tactic_joker_miss1_def:0 "正体不明の攻撃"
+ tactic_joker_miss2:0 "正体不明の攻撃"
+ tactic_joker_miss2_def:0 "正体不明の攻撃"
+ tactic_joker_miss3:0 "正体不明の攻撃"
+ tactic_joker_miss3_def:0 "正体不明の攻撃"
+ tactic_joker_miss4:0 "正体不明の攻撃"
+ tactic_joker_miss4_def:0 "正体不明の攻撃"
+ tactic_joker_miss5:0 "正体不明の攻撃"
+ tactic_joker_miss5_def:0 "正体不明の攻撃"
+ tactic_joker_miss6:0 "正体不明の攻撃"
+ tactic_joker_miss6_def:0 "正体不明の攻撃"
+ tactic_joker_miss7:0 "正体不明の攻撃"
+ tactic_joker_miss7_def:0 "正体不明の攻撃"
+ tactic_joker_miss8:0 "正体不明の攻撃"
+ tactic_joker_miss8_def:0 "正体不明の攻撃"
+ tactic_joker_bell1:0 "ダイビング・ラッシュ"
+ tactic_joker_bell1_def:0 "ダイビング・ラッシュ"
+ tactic_joker_bell2:0 "ダイビング・ラッシュ"
+ tactic_joker_bell2_def:0 "ダイビング・ラッシュ"
+ tactic_joker_bell3:0 "ダイビング・ラッシュ"
+ tactic_joker_bell3_def:0 "ダイビング・ラッシュ"
+ tactic_joker_bell4:0 "ダイビング・ラッシュ"
+ tactic_joker_bell4_def:0 "ダイビング・ラッシュ"
+ tactic_joker_atari1:0 "ジョカフレア"
+ tactic_joker_atari1_def:0 "ジョカフレア"
+ tactic_joker_atari2:0 "ジョーカーボム"
+ tactic_joker_atari2_def:0 "ジョーカーボム"
+ tactic_joker_atari3:0 "ジョーカースパーク"
+ tactic_joker_atari3_def:0 "ジョーカースパーク"
+ tactic_joker_atari4:0 "ダイアモンドジョーカー"
+ tactic_joker_atari4_def:0 "ダイアモンドジョーカー"
+ tactic_joker_atari5:0 "正体不明の一撃"
+ tactic_joker_atari5_def:0 "正体不明の一撃"
+ #ROM
+ tactic_darkspark1:0 "妖器「ダークスパーク」"
+ tactic_darkspark2:0 "妖器「ダークスパーク」"
+ #LUX
+ tactic_lux_Comintern:0 "コミンテルン"
+ tactic_lux_jinshin:0 "人心掌握"
+ #BOSS
+ tactic_jyunko_1:0 "溢れ出る瑕穢"
+ tactic_jyunko_2:0 "殺意の百合"
+ tactic_jyunko_3:0 "殺意の百合"
+ #RAJ
+ tactic_koinobiyaku:0 "恋の媚薬混ぜ混ぜよ～"
+ #新ドクトリン戦術
+ tactic_meteo:0 "メテオ"
+ tactic_magic_counter:0 "魔法カウンター"
+ tactic_arutema:0 "アルテマ"
+ tactic_hakushin_punch:0 "聖拳「月」"
+ tactic_wrestling_nage:0 "ファイアーマンズキャリー"
+ tactic_phalanx:0 "ファランクス戦術"
+ tactic_legion:0 "レギオン戦術"
+ tactic_kurumagakari:0 "車懸りの陣"
+ tactic_uma_kougeki2:0 "パルティアンショット"
+ tactic_senretsuhohei:0 "戦列歩兵戦術"
+ tactic_letro_doron:0 "無人攻撃機展開"
+ tactic_lavos:0 "Destruction rains from the heavens"
+ tactic_missing:0 "ミッシング"
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,83 @@
+
+CUB_usakill = {
+	enable = {
+		date > 1938.2.10
+		OR = {
+		original_tag = CUB
+		original_tag = MEX
+		}
+		MEX = { has_government =communism }
+		GER = {has_war_with = ENG}
+	}
+	abort = {
+		USA = { has_war_with = POL }
+	}
+	
+	ai_strategy = {
+		type = declare_war
+		id = "USA"
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "USA"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "USA"			
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "USA"
+		value = 5000
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "USA"
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = protect
+		id = "MEX"
+		value = 5000
+	}
+	
+	
+}
+
+
+
+
+CUB_usakill2 = {
+	enable = {
+		OR = {
+		original_tag = CUB
+		original_tag = MEX
+		}
+		MEX = { has_government =communism }
+		BRA = {has_war_with = USA}
+		has_war_with = USA
+	}
+	abort = {
+		USA = { has_war_with = POL }
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "BRA"
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "BRA"			
+		value = 5000
+	}	
+}		

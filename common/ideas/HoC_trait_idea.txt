@@ -1,0 +1,433 @@
+ideas = {
+
+	political_advisor = {#政治顧問
+	
+	
+	
+	
+	portrait_spy = {#汎用
+			
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			
+			available = {
+				has_dlc = "La Resistance"
+			}
+			
+			traits = { trait_spy }
+			
+			ai_will_do = {
+				factor = 0
+			}
+		}
+		
+	portrait_spy_2 = {#汎用
+			
+			allowed = {
+				NOT = { has_dlc = "La Resistance" }
+			}
+			
+			available = {
+				NOT = { has_dlc = "La Resistance" }
+			}
+			
+			traits = { trait_spy_2 }
+			
+			ai_will_do = {
+				factor = 0
+			}
+		}
+		
+	
+	
+	
+
+		
+		portrait_shinki = {#神綺
+			
+			
+			allowed = {
+				original_tag = "ITA"
+			}
+			
+			available = {
+				NOT = { has_completed_focus = ITA_nynicg9 }
+				has_country_flag = shinki
+			}
+
+			
+			traits = { financial_expert finance_graduate army_chief_old_guard}
+
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		
+		
+
+
+		portrait_ssrhm = {#SSRHM
+			
+			allowed = {
+				OR = {
+					original_tag = S2W
+					original_tag = PRU
+					}
+			}
+			
+
+			
+			traits = { prince_of_terror backroom_backstabber}
+			
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		
+		
+		
+		
+	
+		
+		
+
+		
+
+
+		
+		portrait_trnk = {#トルネコ
+			
+			
+			allowed = {
+				original_tag = TAN
+			}
+
+			available = {
+					has_completed_focus = tan_kaihatsu
+			}
+			
+			
+			cost = 150
+			
+			
+			traits = { army_chief_old_guard financial_expert silent_workhorse}
+			
+			ai_will_do = {
+				factor = 20
+			}
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+
+
+
+
+		
+		portrait_ondisk = {#ONDISK
+			
+			
+			allowed = {
+				OR = {
+					#original_tag = S2E
+					#original_tag = TIB
+					}
+			}
+
+			available = {
+			}
+			
+			
+			cost = 150
+			
+			
+			traits = { backroom_backstabber smooth_talking_charmer compassionate_gentleman }
+			
+			ai_will_do = {
+				factor = 20
+			}
+		}
+		
+
+		
+
+		
+		
+		
+		
+		antei_sensou = {#
+			
+			allowed = {
+				always = no
+			}
+			
+			picture = 0gusyaA
+			
+			traits = { antei_sensou }
+			
+			available = {
+				NOT = { has_idea = isr_debahu1 }
+			}
+			
+			ai_will_do = {
+				factor = 8
+			}
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+	
+	}
+	
+#########################################################
+
+
+	army_chief = {#陸軍長官
+	
+	
+	
+
+		
+	
+
+		
+		
+	
+		
+		portrait_hrtor = {#ホリ・トオル
+			
+			
+			allowed = {
+				OR = {
+					#original_tag = S2E
+					original_tag = CHI
+					}
+			}
+
+			#cost = 50
+			
+			available = {
+			}
+			
+			
+			traits = { army_infantry_3 army_entrenchment_3 }
+			
+			ai_will_do = {
+				factor = 20
+			}
+		}
+		
+		
+
+
+		
+		portrait_mnr = {#MNR
+			
+			
+			allowed = {
+				OR = {
+					#original_tag = S2E
+					#original_tag = TIB
+					}
+			}
+
+			available = {
+			}
+			
+			
+			cost = 150
+			
+			
+			traits = { army_chief_offensive_3 prince_of_terror army_infantry_3 }
+			
+			ai_will_do = {
+				factor = 20
+			}
+		}
+		
+
+		
+		
+		
+		
+
+	}	
+#############################################################################################
+		
+	air_chief = {#空軍長官
+	
+	
+		
+		portrait_yusk = {#ゆうさく
+			
+			
+			allowed = {
+				OR = {
+					original_tag = S2W
+					#original_tag = TIB
+					}
+			}
+
+			available = {
+			}
+			
+			
+			cost = 150
+			
+			
+			traits = { air_chief_ground_support_3 air_air_superiority_2 air_tactical_bombing_3 }
+			
+			ai_will_do = {
+				factor = 20
+			}
+		}
+		
+		
+
+		
+		portrait_rudel = {#一般市民A
+			
+			allowed = {
+				original_tag = GER
+			}
+
+			available = {
+				has_government = fascism
+			}
+			
+			
+			cost = 750
+			
+			
+			traits = { air_chief_ground_support_3 air_buster ger_rudel_trait }
+			
+			ai_will_do = {
+				factor = 20
+			}
+		}
+		
+		
+	}	
+	
+#######################################################################
+
+
+###################################################################
+
+	high_command = {#軍最高司令部
+
+	
+
+
+	
+		
+	portrait_szk = {#SZK兄貴
+		ledger = army
+			
+			allowed = {
+				original_tag = TAN
+			}
+			available = {
+					has_completed_focus = tan_szk
+			}
+			
+			traits = { army_infantry_3 army_regrouping_3 }
+			
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		
+		
+		
+		
+		
+		
+
+		
+	portrait_ixa = {#軍畑先輩
+		ledger = army	
+			
+			allowed = {
+				OR = {
+					#original_tag = S2E
+					original_tag = JAP
+					}
+			}
+
+			available = {
+			}
+			
+			
+			cost = 150
+			
+			
+			traits = { army_chief_drill_2 army_chief_organizational_2 }
+			
+			ai_will_do = {
+				factor = 20
+			}
+		}
+		
+		
+		
+
+
+		
+	portrait_gt = {#GT
+		ledger = army	
+			
+			allowed = {
+				OR = {
+					#original_tag = S2E
+					#original_tag = TIB
+					}
+			}
+
+			available = {
+			}
+			
+			
+			cost = 150
+			
+			
+			traits = { army_chief_drill_2 army_chief_defensive_3 }
+			
+			ai_will_do = {
+				factor = 20
+			}
+		}
+		
+		
+	
+
+		
+
+
+
+
+
+		
+	
+	}
+
+	
+	
+
+
+
+
+}

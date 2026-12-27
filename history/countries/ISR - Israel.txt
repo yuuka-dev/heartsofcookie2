@@ -1,0 +1,195 @@
+﻿capital = 454
+
+
+oob = "ISR_1936"
+
+
+add_ideas = {
+		arg_isr_yaku
+		alison4
+		alison2
+		alison3
+		isr_debahu1
+		isr_debahu2
+		#portrait_alison
+		syuukyou_alison
+}
+set_research_slots = 4
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_recon = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	transport = 1
+	trench_warfare = 1
+	base_strike = 1
+	synth_oil_experiments = 1
+	early_submarine = 1
+	basic_submarine = 1
+	early_destroyer = 1
+	magic_power = 1
+	basic_train = 1
+	
+	
+	isr_infantry = 1
+	isr_infantry2 = 1
+	isr_infantry3 = 1
+	
+	HoC_unit_tec = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+		set_technology = {
+			aa_lmg = 1
+			aa_cannon_1 = 1
+			engines_1 = 1
+			engines_2 = 1
+			early_bombs = 1
+			aircraft_construction = 1
+			iw_small_airframe = 1
+			basic_small_airframe = 1
+			iw_medium_airframe = 1
+			basic_medium_airframe = 1
+			iw_large_airframe = 1
+		}
+	else = {
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+			early_bomber = 1
+			tactical_bomber1 = 1
+			strategic_bomber1 = 1
+			CAS1 = 1
+			naval_bomber1 = 1
+			suicide_craft = 1
+		}
+	}
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1  # PLACEHOLDER
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+	}
+}
+
+set_convoys = 5
+
+1939.1.1 = {
+
+	add_political_power = 1198
+	
+	#generic focuses
+	complete_national_focus = army_effort
+	complete_national_focus = equipment_effort
+	complete_national_focus = motorization_effort
+	complete_national_focus = aviation_effort
+	complete_national_focus = naval_effort
+	complete_national_focus = large_navy
+	complete_national_focus = industrial_effort
+	complete_national_focus = construction_effort
+	complete_national_focus = production_effort
+	
+	set_technology = {
+		tech_support = 1
+		tech_recon = 1
+		support_weapons = 1
+		gw_artillery = 1
+
+		#doctrines
+		air_superiority = 1
+		grand_battle_plan = 1
+		trench_warfare = 1
+		fleet_in_being = 1
+		battlefleet_concentration = 1
+		convoy_sailing = 1
+
+		#electronics
+		electronic_mechanical_engineering = 1
+		radio = 1
+		radio_detection = 1
+		mechanical_computing = 1
+		computing_machine = 1
+
+		#industry
+		basic_machine_tools = 1
+		improved_machine_tools = 1
+		advanced_machine_tools = 1
+		fuel_refining = 1
+		construction1 = 1
+		construction2 = 1
+		dispersed_industry = 1
+		dispersed_industry2 = 1
+	}
+}
+
+set_politics = {	
+	ruling_party = communism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	communism = 100
+}
+
+recruit_character = ISR_ALISON
+recruit_character = ISR_YTR
+recruit_character = ISR_RU
+recruit_character = ISR_NSDR
+
+recruit_character = ISR_theorist_1
+recruit_character = ISR_theorist_2
+recruit_character = ISR_theorist_3
+recruit_character = ISR_theorist_4
+recruit_character = ISR_political_advisor_1
+recruit_character = ISR_political_advisor_2
+recruit_character = ISR_political_advisor_3
+recruit_character = ISR_political_advisor_4
+recruit_character = ISR_air_chief
+recruit_character = ISR_navy_chief
+recruit_character = ISR_army_chief
+recruit_character = ISR_high_command_1
+recruit_character = ISR_high_command_2
+recruit_character = ISR_high_command_3
+recruit_character = ISR_high_command_4
+recruit_character = ISR_high_command_5
+
+create_country_leader = {
+	name = "David Ben-Gurion"
+	desc = ""
+	picture = "gfx/leaders/Europe/Portrait_Europe_Generic_2.dds"
+	ideology = liberalism
+	traits = {
+		#
+	}
+}
+
+create_country_leader = {
+	name = "Rudolf Szabó"
+	desc = ""
+	picture = "gfx/leaders/Europe/Portrait_Europe_Generic_1.dds"
+	ideology = despotism
+	traits = {
+		#
+	}
+}
+

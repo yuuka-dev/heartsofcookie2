@@ -1,0 +1,530 @@
+ideas = {
+	country = {
+		
+#########イギリス魔法図書館##########		
+		daitosyokan1 = {
+		
+			picture = jap_supremacy_of_will
+			
+				targeted_modifier = {tag = GER attack_bonus_against = 0.1}
+				targeted_modifier = {tag = GER defense_bonus_against = 0.1}
+				targeted_modifier = {tag = ITA attack_bonus_against = 0.1}
+				targeted_modifier = {tag = ITA defense_bonus_against = 0.1}
+				targeted_modifier = {tag = SOV attack_bonus_against = 0.1}
+				targeted_modifier = {tag = SOV defense_bonus_against = 0.1}
+				targeted_modifier = {tag = TUR attack_bonus_against = 0.1}
+				targeted_modifier = {tag = TUR defense_bonus_against = 0.1}
+				targeted_modifier = {tag = POL attack_bonus_against = 0.1}
+				targeted_modifier = {tag = POL defense_bonus_against = 0.1}
+				targeted_modifier = {tag = ISR attack_bonus_against = 0.1}
+				targeted_modifier = {tag = ISR defense_bonus_against = 0.1}
+				targeted_modifier = {tag = JAP attack_bonus_against = 0.1}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.1}
+				targeted_modifier = {tag = RAJ attack_bonus_against = 0.1}
+				targeted_modifier = {tag = RAJ defense_bonus_against = 0.1}
+				targeted_modifier = {tag = USA attack_bonus_against = 0.1}
+				targeted_modifier = {tag = USA defense_bonus_against = 0.1}
+				targeted_modifier = {tag = FRA attack_bonus_against = 0.1}
+				targeted_modifier = {tag = FRA defense_bonus_against = 0.1}
+				targeted_modifier = {tag = POR attack_bonus_against = 0.1}
+				targeted_modifier = {tag = POR defense_bonus_against = 0.1}
+				targeted_modifier = {tag = ROM attack_bonus_against = 0.1}
+				targeted_modifier = {tag = ROM defense_bonus_against = 0.1}
+		}	
+		
+		
+		
+		daitosyokan2 = {
+		
+			picture = jap_supremacy_of_will
+			
+				targeted_modifier = {tag = GER attack_bonus_against = 0.15}
+				targeted_modifier = {tag = GER defense_bonus_against = 0.15}
+				targeted_modifier = {tag = ITA attack_bonus_against = 0.15}
+				targeted_modifier = {tag = ITA defense_bonus_against = 0.15}
+				targeted_modifier = {tag = SOV attack_bonus_against = 0.15}
+				targeted_modifier = {tag = SOV defense_bonus_against = 0.15}
+				targeted_modifier = {tag = TUR attack_bonus_against = 0.15}
+				targeted_modifier = {tag = TUR defense_bonus_against = 0.15}
+				targeted_modifier = {tag = POL attack_bonus_against = 0.15}
+				targeted_modifier = {tag = POL defense_bonus_against = 0.15}
+				targeted_modifier = {tag = ISR attack_bonus_against = 0.15}
+				targeted_modifier = {tag = ISR defense_bonus_against = 0.15}
+				targeted_modifier = {tag = JAP attack_bonus_against = 0.15}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.15}
+				targeted_modifier = {tag = RAJ attack_bonus_against = 0.15}
+				targeted_modifier = {tag = RAJ defense_bonus_against = 0.15}
+				targeted_modifier = {tag = USA attack_bonus_against = 0.15}
+				targeted_modifier = {tag = USA defense_bonus_against = 0.15}
+				targeted_modifier = {tag = FRA attack_bonus_against = 0.15}
+				targeted_modifier = {tag = FRA defense_bonus_against = 0.15}
+				targeted_modifier = {tag = POR attack_bonus_against = 0.15}
+				targeted_modifier = {tag = POR defense_bonus_against = 0.15}
+				targeted_modifier = {tag = ROM attack_bonus_against = 0.15}
+				targeted_modifier = {tag = ROM defense_bonus_against = 0.15}
+		}
+		
+		
+		daitosyokan3 = {
+		
+			picture = jap_supremacy_of_will
+			
+				targeted_modifier = {tag = GER attack_bonus_against = 0.20}
+				targeted_modifier = {tag = GER defense_bonus_against = 0.20}
+				targeted_modifier = {tag = ITA attack_bonus_against = 0.20}
+				targeted_modifier = {tag = ITA defense_bonus_against = 0.20}
+				targeted_modifier = {tag = SOV attack_bonus_against = 0.20}
+				targeted_modifier = {tag = SOV defense_bonus_against = 0.20}
+				targeted_modifier = {tag = TUR attack_bonus_against = 0.20}
+				targeted_modifier = {tag = TUR defense_bonus_against = 0.20}
+				targeted_modifier = {tag = POL attack_bonus_against = 0.20}
+				targeted_modifier = {tag = POL defense_bonus_against = 0.20}
+				targeted_modifier = {tag = ISR attack_bonus_against = 0.20}
+				targeted_modifier = {tag = ISR defense_bonus_against = 0.20}
+				targeted_modifier = {tag = JAP attack_bonus_against = 0.20}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.20}
+				targeted_modifier = {tag = RAJ attack_bonus_against = 0.20}
+				targeted_modifier = {tag = RAJ defense_bonus_against = 0.20}
+				targeted_modifier = {tag = USA attack_bonus_against = 0.20}
+				targeted_modifier = {tag = USA defense_bonus_against = 0.20}
+				targeted_modifier = {tag = FRA attack_bonus_against = 0.20}
+				targeted_modifier = {tag = FRA defense_bonus_against = 0.20}
+				targeted_modifier = {tag = POR attack_bonus_against = 0.20}
+				targeted_modifier = {tag = POR defense_bonus_against = 0.20}
+				targeted_modifier = {tag = ROM attack_bonus_against = 0.20}
+				targeted_modifier = {tag = ROM defense_bonus_against = 0.20}
+		}
+		
+		
+		daitosyokan4 = {
+		
+			picture = jap_supremacy_of_will
+			
+				targeted_modifier = {tag = GER attack_bonus_against = 0.25}
+				targeted_modifier = {tag = GER defense_bonus_against = 0.25}
+				targeted_modifier = {tag = ITA attack_bonus_against = 0.25}
+				targeted_modifier = {tag = ITA defense_bonus_against = 0.25}
+				targeted_modifier = {tag = SOV attack_bonus_against = 0.25}
+				targeted_modifier = {tag = SOV defense_bonus_against = 0.25}
+				targeted_modifier = {tag = TUR attack_bonus_against = 0.25}
+				targeted_modifier = {tag = TUR defense_bonus_against = 0.25}
+				targeted_modifier = {tag = POL attack_bonus_against = 0.25}
+				targeted_modifier = {tag = POL defense_bonus_against = 0.25}
+				targeted_modifier = {tag = ISR attack_bonus_against = 0.25}
+				targeted_modifier = {tag = ISR defense_bonus_against = 0.25}
+				targeted_modifier = {tag = JAP attack_bonus_against = 0.25}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.25}
+				targeted_modifier = {tag = RAJ attack_bonus_against = 0.25}
+				targeted_modifier = {tag = RAJ defense_bonus_against = 0.25}
+				targeted_modifier = {tag = USA attack_bonus_against = 0.25}
+				targeted_modifier = {tag = USA defense_bonus_against = 0.25}
+				targeted_modifier = {tag = FRA attack_bonus_against = 0.25}
+				targeted_modifier = {tag = FRA defense_bonus_against = 0.25}
+				targeted_modifier = {tag = POR attack_bonus_against = 0.25}
+				targeted_modifier = {tag = POR defense_bonus_against = 0.25}
+				targeted_modifier = {tag = ROM attack_bonus_against = 0.25}
+				targeted_modifier = {tag = ROM defense_bonus_against = 0.25}
+		}
+		
+		
+		daitosyokan5 = {
+		
+			picture = jap_supremacy_of_will
+			
+				targeted_modifier = {tag = GER attack_bonus_against = 0.30}
+				targeted_modifier = {tag = GER defense_bonus_against = 0.30}
+				targeted_modifier = {tag = ITA attack_bonus_against = 0.30}
+				targeted_modifier = {tag = ITA defense_bonus_against = 0.30}
+				targeted_modifier = {tag = SOV attack_bonus_against = 0.30}
+				targeted_modifier = {tag = SOV defense_bonus_against = 0.30}
+				targeted_modifier = {tag = TUR attack_bonus_against = 0.30}
+				targeted_modifier = {tag = TUR defense_bonus_against = 0.30}
+				targeted_modifier = {tag = POL attack_bonus_against = 0.30}
+				targeted_modifier = {tag = POL defense_bonus_against = 0.30}
+				targeted_modifier = {tag = ISR attack_bonus_against = 0.30}
+				targeted_modifier = {tag = ISR defense_bonus_against = 0.30}
+				targeted_modifier = {tag = JAP attack_bonus_against = 0.30}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.30}
+				targeted_modifier = {tag = RAJ attack_bonus_against = 0.30}
+				targeted_modifier = {tag = RAJ defense_bonus_against = 0.30}
+				targeted_modifier = {tag = USA attack_bonus_against = 0.30}
+				targeted_modifier = {tag = USA defense_bonus_against = 0.30}
+				targeted_modifier = {tag = FRA attack_bonus_against = 0.30}
+				targeted_modifier = {tag = FRA defense_bonus_against = 0.30}
+				targeted_modifier = {tag = POR attack_bonus_against = 0.30}
+				targeted_modifier = {tag = POR defense_bonus_against = 0.30}
+				targeted_modifier = {tag = ROM attack_bonus_against = 0.30}
+				targeted_modifier = {tag = ROM defense_bonus_against = 0.30}
+		}
+		
+		
+		
+		daitosyokan6 = {
+		
+			picture = jap_supremacy_of_will
+			
+				targeted_modifier = {tag = GER attack_bonus_against = 0.35}
+				targeted_modifier = {tag = GER defense_bonus_against = 0.35}
+				targeted_modifier = {tag = ITA attack_bonus_against = 0.35}
+				targeted_modifier = {tag = ITA defense_bonus_against = 0.35}
+				targeted_modifier = {tag = SOV attack_bonus_against = 0.35}
+				targeted_modifier = {tag = SOV defense_bonus_against = 0.35}
+				targeted_modifier = {tag = TUR attack_bonus_against = 0.35}
+				targeted_modifier = {tag = TUR defense_bonus_against = 0.35}
+				targeted_modifier = {tag = POL attack_bonus_against = 0.35}
+				targeted_modifier = {tag = POL defense_bonus_against = 0.35}
+				targeted_modifier = {tag = ISR attack_bonus_against = 0.35}
+				targeted_modifier = {tag = ISR defense_bonus_against = 0.35}
+				targeted_modifier = {tag = JAP attack_bonus_against = 0.35}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.35}
+				targeted_modifier = {tag = RAJ attack_bonus_against = 0.35}
+				targeted_modifier = {tag = RAJ defense_bonus_against = 0.35}
+				targeted_modifier = {tag = USA attack_bonus_against = 0.35}
+				targeted_modifier = {tag = USA defense_bonus_against = 0.35}
+				targeted_modifier = {tag = FRA attack_bonus_against = 0.35}
+				targeted_modifier = {tag = FRA defense_bonus_against = 0.35}
+				targeted_modifier = {tag = POR attack_bonus_against = 0.35}
+				targeted_modifier = {tag = POR defense_bonus_against = 0.35}
+				targeted_modifier = {tag = ROM attack_bonus_against = 0.35}
+				targeted_modifier = {tag = ROM defense_bonus_against = 0.35}
+		}
+		
+		
+		daitosyokan7 = {
+		
+			picture = jap_supremacy_of_will
+			
+				targeted_modifier = {tag = GER attack_bonus_against = 0.40}
+				targeted_modifier = {tag = GER defense_bonus_against = 0.40}
+				targeted_modifier = {tag = ITA attack_bonus_against = 0.40}
+				targeted_modifier = {tag = ITA defense_bonus_against = 0.40}
+				targeted_modifier = {tag = SOV attack_bonus_against = 0.40}
+				targeted_modifier = {tag = SOV defense_bonus_against = 0.40}
+				targeted_modifier = {tag = TUR attack_bonus_against = 0.40}
+				targeted_modifier = {tag = TUR defense_bonus_against = 0.40}
+				targeted_modifier = {tag = POL attack_bonus_against = 0.40}
+				targeted_modifier = {tag = POL defense_bonus_against = 0.40}
+				targeted_modifier = {tag = ISR attack_bonus_against = 0.40}
+				targeted_modifier = {tag = ISR defense_bonus_against = 0.40}
+				targeted_modifier = {tag = JAP attack_bonus_against = 0.40}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.40}
+				targeted_modifier = {tag = RAJ attack_bonus_against = 0.40}
+				targeted_modifier = {tag = RAJ defense_bonus_against = 0.40}
+				targeted_modifier = {tag = USA attack_bonus_against = 0.40}
+				targeted_modifier = {tag = USA defense_bonus_against = 0.40}
+				targeted_modifier = {tag = FRA attack_bonus_against = 0.40}
+				targeted_modifier = {tag = FRA defense_bonus_against = 0.40}
+				targeted_modifier = {tag = POR attack_bonus_against = 0.40}
+				targeted_modifier = {tag = POR defense_bonus_against = 0.40}
+				targeted_modifier = {tag = ROM attack_bonus_against = 0.40}
+				targeted_modifier = {tag = ROM defense_bonus_against = 0.40}
+		}
+		
+		
+		daitosyokan8 = {
+		
+			picture = jap_supremacy_of_will
+			
+				targeted_modifier = {tag = GER attack_bonus_against = 0.45}
+				targeted_modifier = {tag = GER defense_bonus_against = 0.45}
+				targeted_modifier = {tag = ITA attack_bonus_against = 0.45}
+				targeted_modifier = {tag = ITA defense_bonus_against = 0.45}
+				targeted_modifier = {tag = SOV attack_bonus_against = 0.45}
+				targeted_modifier = {tag = SOV defense_bonus_against = 0.45}
+				targeted_modifier = {tag = TUR attack_bonus_against = 0.45}
+				targeted_modifier = {tag = TUR defense_bonus_against = 0.45}
+				targeted_modifier = {tag = POL attack_bonus_against = 0.45}
+				targeted_modifier = {tag = POL defense_bonus_against = 0.45}
+				targeted_modifier = {tag = ISR attack_bonus_against = 0.45}
+				targeted_modifier = {tag = ISR defense_bonus_against = 0.45}
+				targeted_modifier = {tag = JAP attack_bonus_against = 0.45}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.45}
+				targeted_modifier = {tag = RAJ attack_bonus_against = 0.45}
+				targeted_modifier = {tag = RAJ defense_bonus_against = 0.45}
+				targeted_modifier = {tag = USA attack_bonus_against = 0.45}
+				targeted_modifier = {tag = USA defense_bonus_against = 0.45}
+				targeted_modifier = {tag = FRA attack_bonus_against = 0.45}
+				targeted_modifier = {tag = FRA defense_bonus_against = 0.45}
+				targeted_modifier = {tag = POR attack_bonus_against = 0.45}
+				targeted_modifier = {tag = POR defense_bonus_against = 0.45}
+				targeted_modifier = {tag = ROM attack_bonus_against = 0.45}
+				targeted_modifier = {tag = ROM defense_bonus_against = 0.45}
+		}
+		
+		
+		daitosyokan9 = {
+		
+			picture = jap_supremacy_of_will
+			
+				targeted_modifier = {tag = GER attack_bonus_against = 0.50}
+				targeted_modifier = {tag = GER defense_bonus_against = 0.50}
+				targeted_modifier = {tag = ITA attack_bonus_against = 0.50}
+				targeted_modifier = {tag = ITA defense_bonus_against = 0.50}
+				targeted_modifier = {tag = SOV attack_bonus_against = 0.50}
+				targeted_modifier = {tag = SOV defense_bonus_against = 0.50}
+				targeted_modifier = {tag = TUR attack_bonus_against = 0.50}
+				targeted_modifier = {tag = TUR defense_bonus_against = 0.50}
+				targeted_modifier = {tag = POL attack_bonus_against = 0.50}
+				targeted_modifier = {tag = POL defense_bonus_against = 0.50}
+				targeted_modifier = {tag = ISR attack_bonus_against = 0.50}
+				targeted_modifier = {tag = ISR defense_bonus_against = 0.50}
+				targeted_modifier = {tag = JAP attack_bonus_against = 0.50}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.50}
+				targeted_modifier = {tag = RAJ attack_bonus_against = 0.50}
+				targeted_modifier = {tag = RAJ defense_bonus_against = 0.50}
+				targeted_modifier = {tag = USA attack_bonus_against = 0.50}
+				targeted_modifier = {tag = USA defense_bonus_against = 0.50}
+				targeted_modifier = {tag = FRA attack_bonus_against = 0.50}
+				targeted_modifier = {tag = FRA defense_bonus_against = 0.50}
+				targeted_modifier = {tag = POR attack_bonus_against = 0.50}
+				targeted_modifier = {tag = POR defense_bonus_against = 0.50}
+				targeted_modifier = {tag = ROM attack_bonus_against = 0.50}
+				targeted_modifier = {tag = ROM defense_bonus_against = 0.50}
+		}
+		
+		
+		daitosyokan10 = {
+		
+			picture = jap_supremacy_of_will
+			
+				targeted_modifier = {tag = GER attack_bonus_against = 0.65}
+				targeted_modifier = {tag = GER defense_bonus_against = 0.65}
+				targeted_modifier = {tag = ITA attack_bonus_against = 0.65}
+				targeted_modifier = {tag = ITA defense_bonus_against = 0.65}
+				targeted_modifier = {tag = SOV attack_bonus_against = 0.65}
+				targeted_modifier = {tag = SOV defense_bonus_against = 0.65}
+				targeted_modifier = {tag = TUR attack_bonus_against = 0.65}
+				targeted_modifier = {tag = TUR defense_bonus_against = 0.65}
+				targeted_modifier = {tag = POL attack_bonus_against = 0.65}
+				targeted_modifier = {tag = POL defense_bonus_against = 0.65}
+				targeted_modifier = {tag = ISR attack_bonus_against = 0.65}
+				targeted_modifier = {tag = ISR defense_bonus_against = 0.65}
+				targeted_modifier = {tag = JAP attack_bonus_against = 0.65}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.65}
+				targeted_modifier = {tag = RAJ attack_bonus_against = 0.65}
+				targeted_modifier = {tag = RAJ defense_bonus_against = 0.65}
+				targeted_modifier = {tag = USA attack_bonus_against = 0.65}
+				targeted_modifier = {tag = USA defense_bonus_against = 0.65}
+				targeted_modifier = {tag = FRA attack_bonus_against = 0.65}
+				targeted_modifier = {tag = FRA defense_bonus_against = 0.65}
+				targeted_modifier = {tag = POR attack_bonus_against = 0.65}
+				targeted_modifier = {tag = POR defense_bonus_against = 0.65}
+				targeted_modifier = {tag = ROM attack_bonus_against = 0.65}
+				targeted_modifier = {tag = ROM defense_bonus_against = 0.65}
+		}
+		
+#########イギリス魔法図書館ここまで##########		
+		
+		rudel_bomb = {#名前
+		
+			picture = generic_air_research
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			}
+			
+			removal_cost = -1#外せない、元々最初から付いているのは関係ないと思います、多分
+			
+			modifier = {#国民精神の効果をここに
+				training_time_army_factor = 0.2
+				army_attack_factor = -0.35
+				army_defence_factor = -0.50
+				army_speed_factor = -0.15
+				attrition = 0.20
+				enemy_army_bonus_air_superiority_factor = 0.20
+				army_bonus_air_superiority_factor = -0.20
+				air_ace_generation_chance_factor = -0.50
+				air_accidents_factor = 0.75
+				air_range_factor = -0.50
+			}
+			
+
+		}
+		
+		
+#######################################################################		
+		fra_ri1 = {#名前
+		
+			picture = ri_outa1
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			}
+			
+			removal_cost = -1#外せない、元々最初から付いているのは関係ないと思います、多分
+			
+			modifier = {#国民精神の効果をここに
+					political_power_factor = 0.10
+					army_org_Factor = 0.20
+					army_defence_factor = 0.25
+					army_attack_factor = 0.20
+					training_time_army_factor = -0.1
+			}
+			
+
+		}
+		
+		
+		fra_ri2 = {#名前
+		
+			picture = ri_outa2
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			}
+			
+			removal_cost = -1#外せない、元々最初から付いているのは関係ないと思います、多分
+			
+			modifier = {#国民精神の効果をここに
+					political_power_factor = 0.10
+					industrial_capacity_factory = 0.25
+					consumer_goods_factor = -0.05
+					local_resources_factor = 0.20
+					stability_weekly = 0.01
+					war_support_weekly = 0.01		
+			}
+			
+
+		}
+		
+		
+		fra_ri3 = {#名前
+		
+			picture = ri_outa3
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			}
+			
+			removal_cost = -1#外せない、元々最初から付いているのは関係ないと思います、多分
+			
+			modifier = {#国民精神の効果をここに
+					research_speed_factor = 0.05
+					mobilization_speed = 1
+					political_power_factor = 0.15
+					army_attack_factor = 0.1
+					army_defence_factor = 0.1
+					
+			}
+			
+
+		}
+		
+		
+		bilibili1 = {#名前
+		
+			picture = bilibili1
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			}
+			
+			removal_cost = -1#外せない、元々最初から付いているのは関係ないと思います、多分
+			
+			modifier = {#国民精神の効果をここに
+					research_speed_factor = 0.05
+					stability_factor = 0.30
+					war_support_factor = 0.35
+					non_core_manpower = 0.08
+					conscription = 0.025
+					max_planning = 0.25
+					planning_speed = 0.15
+					army_attack_factor = 0.25
+					army_defence_factor = 0.15
+			}
+			
+
+		}
+		
+		
+		
+		
+		bilibili2 = {#名前
+		
+			picture = bilibili2
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			}
+			
+			removal_cost = -1#外せない、元々最初から付いているのは関係ないと思います、多分
+			
+			modifier = {#国民精神の効果をここに
+					research_speed_factor = 0.05
+					resistance_target = -0.1
+					required_garrison_factor = -0.10
+					resistance_damage_to_garrison = -0.10
+			}
+			
+
+		}
+		
+		
+		bilibili3 = {#名前
+		
+			picture = bilibili3
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			}
+			
+			removal_cost = -1#外せない、元々最初から付いているのは関係ないと思います、多分
+			
+			modifier = {#国民精神の効果をここに
+				army_core_attack_factor = 0.20
+				army_core_defence_factor = 0.50
+				attrition = 0.10
+				political_power_gain = 0.5
+			}
+			
+
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+}

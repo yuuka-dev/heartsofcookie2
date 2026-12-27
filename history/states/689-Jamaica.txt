@@ -1,0 +1,32 @@
+state={
+	id=689
+	name="STATE_689"
+	manpower = 1075000
+	
+	state_category = megalopolis2
+
+	
+	resources={
+		rubber= 18				# ゴム
+		steel= 77			# 鋼鉄
+		tungsten= 35			# タングステン
+		oil= 25		# 石油
+		aluminium= 55				# アルミ
+	}
+	
+	history={
+		owner = CUB
+		buildings = {
+		industrial_complex = 10
+			arms_factory = 10
+			infrastructure = 4
+			12304 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = CUB
+	}
+	
+	provinces={ 12304 12477 }
+	local_supplies=0.0
+}

@@ -1,0 +1,15 @@
+﻿l_japanese:
+ HEAL_AB:0 "応急処置"
+ HEAL_AB_DESC:0 "その場でできる限りの処置を行い次の戦闘に参加させます！"
+ HEAL_AB2:0 "癒やしのジュア"
+ HEAL_AB2_DESC:0 "「べ、別にアンタの活躍なんて期待してないんだからねっ\n\n師団回復力に絶大なボーナス"
+ ATTACK_AB:0 "百鬼夜行"
+ ATTACK_AB_DESC:0 "全身全霊の攻撃を仕掛けます"
+ ATTACK_AB2:0 "真・百鬼夜行"
+ ATTACK_AB2_DESC:0 "全身全霊極限全開の攻撃を仕掛けます、相手は死ぬ"
+ DEFENSE_AB:0 "金剛拳"
+ DEFENSE_AB_DESC:0 "その実態は五体の金剛化を旨とするッ"
+ DEFENSE_AB2:0 "消力"
+ DEFENSE_AB2_DESC:0 "究極・極限とも言えるほどのリラックス状態となることで、肉体を軸に周囲の力の流れをコントロールする"
+ #
+ EFFECT_ADD_TEMPORARY_BUFF:0 "$NUM|H$日間軍隊に以下の効果を追加"

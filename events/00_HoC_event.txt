@@ -1,0 +1,3825 @@
+﻿add_namespace = newevent
+
+
+
+##############早口おばさん始動時############
+country_event = {
+	id = newevent.1
+	title = newevent.1.t
+	desc = newevent.1.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = SWI
+		has_war = yes
+		SWI = {has_defensive_war = no}
+		#NOT = { has_global_flag = ger_swi_deadend }
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = { # OptionA
+		name = newevent.1.a
+		SWI = { remove_ideas = SWI_boss }
+		add_threat = 100
+		}
+	}
+	
+	
+	
+
+	
+	
+
+############エデン##################
+
+#country_event = {
+#	id = newevent.7
+#	title = newevent.7.t
+#	desc = newevent.7.d
+#	picture = GFX_news_event_marina_01
+	
+
+	
+#	fire_only_once = yes
+	
+#	trigger = {
+#		tag = ISR
+#		date = 1936.1.10
+#		ISR = { is_ai = yes }
+		
+#	}
+
+#	mean_time_to_happen = {
+#		days = 2
+#	}
+	
+#	option = { # OptionA
+#		name = newevent.6.a
+#		set_cosmetic_tag = EDN
+#		create_country_leader = { name = "GO" desc = "" picture = "go.dds" expire = "1965.1.1" ideology = leninism traits = { 審判の時 } }
+#		declare_war_on = {target = GER type = annex_everything}
+#		declare_war_on = {target = ITA type = annex_everything}
+#		declare_war_on = {target = ENG type = annex_everything}
+#		declare_war_on = {target = FRA type = annex_everything}
+#		declare_war_on = {target = SOV type = annex_everything}
+#		declare_war_on = {target = JAP type = annex_everything}
+#		declare_war_on = {target = USA type = annex_everything}
+#		create_field_marshal = {name = "GO" picture = "go.dds" traits = {offensive_doctrine} skill = 21}
+#		create_faction = "ヴァルハラ"
+#			}
+#	}
+		
+############エデン２##################
+
+#country_event = {
+#	id = newevent.8
+#	title = newevent.8.t
+#	desc = newevent.8.d
+#	picture = GFX_news_event_marina_01
+	
+
+	
+#	fire_only_once = yes
+	
+#	trigger = {
+#		tag = ISR
+#		date = 1936.2.10
+#		ISR = { is_ai = yes }
+#		ISR	= {has_war_with = GER}
+#		ISR	= {has_war_with = SOV}
+#		ISR	= {has_war_with = JAP}
+#		ISR	= {has_war_with = USA}
+		
+#	}
+
+#	mean_time_to_happen = {
+#		days = 2
+#	}
+	
+#	option = { # OptionA
+#		name = newevent.8.a
+#		ISR = {transfer_state = 357}
+#		ISR = {transfer_state = 358}
+#		ISR = {transfer_state = 359}
+#		ISR = {transfer_state = 57}
+#		ISR = {transfer_state = 56}
+#		ISR = {transfer_state = 59}
+#		ISR = {transfer_state = 195}
+#		ISR = {transfer_state = 208}
+#		ISR = {transfer_state = 244}
+#		ISR = {transfer_state = 115}
+#		ISR = {transfer_state = 156}
+#		ISR = {transfer_state = 117}
+#		ISR = {transfer_state = 127}
+#		ISR = {transfer_state = 123}
+#		ISR = {transfer_state = 338}
+#		ISR = {transfer_state = 529}
+#		ISR = {transfer_state = 531}
+#		ISR = {transfer_state = 532}
+#		ISR = {transfer_state = 14}
+#		ISR = {transfer_state = 15}
+#		ISR = {transfer_state = 30}
+#			}
+#	}
+
+
+############アリス凶悪化##################
+
+country_event = {
+	id = newevent.11
+	title = newevent.11.t
+	desc = newevent.11.d
+	picture = GFX_news_event_marina_01
+	
+
+	
+	major = yes
+	hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		ITA = { has_government = fascism }
+		ITA = { has_war_together_with = GER }
+		ITA = { has_war = yes }
+		GER = { surrender_progress> 0.4 }
+		difficulty < 4
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = newevent.6.a
+		ITA = {
+		create_country_leader = { 
+				name = "怒りの日の奏者ALC" 
+				desc = "POLITICS_BENITO_MUSSOLINI_DESC" 
+				picture = "alc_death.dds" 
+				expire = "1965.1.1" 
+				ideology = nazism 
+				traits = { alicecode alc1 alc2} 
+				}
+		if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 51200
+			}
+			else = {
+				remove_unit_leader = 1200
+				}
+		
+		add_ideas = alc_boss
+		#add_ideas = alc_manpower
+		}
+		hidden_effect = {
+		ITA = { country_event = { id = h_weapon.1 } }
+			}
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+############なでこによる核汚染##################
+
+country_event = {
+	id = newevent.13
+	title = newevent.13.t
+	desc = newevent.13.d
+	picture = GFX_report_event_polish_army
+	
+	
+	hidden = yes
+	
+	trigger = {
+	tag = POR
+	POR = { has_idea = ndk_nuku }
+	}
+
+	mean_time_to_happen = {
+		days = 150
+	}
+
+	
+	option = { # OptionA
+		name = newevent.13.a
+		ai_chance = { factor = 85 }
+		country_event = { id = newevent.14 days = 10}
+	}
+	
+	option = { # OptionA
+		name = newevent.13.a
+		ai_chance = { factor = 15 }
+	}
+
+	
+	
+		
+}
+
+
+
+	
+############なでこ不在##################
+
+country_event = {
+	id = newevent.41
+	title = newevent.13.t
+	desc = newevent.13.d
+	picture = GFX_report_event_polish_army
+	
+	
+	hidden = yes
+	
+	trigger = {
+	tag = POR
+	POR = { has_idea = ndk_nuku }
+	NOT = { POR = {has_government =fascism} }
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+
+	
+	option = { # OptionA
+		name = newevent.13.a
+		remove_ideas = ndk_nuku
+	}
+	
+		
+}
+
+
+
+
+
+
+	
+############なでこ復活##################
+
+country_event = {
+	id = newevent.40
+	title = newevent.13.t
+	desc = newevent.13.d
+	picture = GFX_report_event_polish_army
+	
+	
+	hidden = yes
+	
+	trigger = {
+	tag = POR
+	NOT = { has_idea = ndk_nuku }
+	POR = {has_government =fascism}
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+
+	
+	option = { # OptionA
+		name = newevent.13.a
+		add_ideas = ndk_nuku
+	}
+	
+		
+}
+
+
+
+
+
+
+	
+############なでこは回復##################
+
+country_event = {
+	id = newevent.16
+	title = newevent.13.t
+	desc = newevent.13.d
+	picture = GFX_report_event_polish_army
+	
+	
+	hidden = yes
+	
+	trigger = {
+	tag = POR
+	POR = { has_idea = ndk_nuku2 }
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+
+	
+	option = { # OptionA
+		name = newevent.13.a
+		remove_ideas = ndk_nuku2
+	}
+	
+		
+}
+
+
+	
+############なでこによる核汚染2##################
+
+country_event = {
+	id = newevent.14
+	title = newevent.14.t
+	desc = newevent.14.d
+	picture = GFX_report_event_polish_army
+	
+	
+	hidden = yes
+	is_triggered_only	= yes
+
+	
+	option = { # OptionA
+		name = newevent.13.a
+		ai_chance = { factor = 80 }
+		random_country = {
+			add_timed_idea = {
+			idea = ndk_nuku2
+			days = 100 }
+			}
+			random_country = {
+			add_timed_idea = {
+			idea = ndk_nuku2
+			days = 100 }
+			}random_country = {
+			add_timed_idea = {
+			idea = ndk_nuku2
+			days = 100 }
+			}random_country = {
+			add_timed_idea = {
+			idea = ndk_nuku2
+			days = 100 }
+			}random_country = {
+			add_timed_idea = {
+			idea = ndk_nuku2
+			days = 100 }
+			}random_country = {
+			add_timed_idea = {
+			idea = ndk_nuku2
+			days = 100 }
+			}random_country = {
+			add_timed_idea = {
+			idea = ndk_nuku2
+			days = 100 }
+			}random_country = {
+			add_timed_idea = {
+			idea = ndk_nuku2
+			days = 100 }
+			}random_country = {
+			add_timed_idea = {
+			idea = ndk_nuku2
+			days = 100 }
+			}random_country = {
+			add_timed_idea = {
+			idea = ndk_nuku2
+			days = 100 }
+			}
+		news_event = { hours = 1 id = news2.16 }
+	}
+	
+	option = { # OptionA
+		name = newevent.13.a
+		ai_chance = { factor = 20 }
+	}
+	
+
+		
+}
+
+
+
+
+
+
+# Mao is gaining ground, loses his Cornered Fox trait
+country_event = {
+	id = newevent.19
+	title = newevent.19.t
+	desc = newevent.19.d
+	picture = GFX_report_event_chinese_officers
+	
+	is_triggered_only	= yes
+	
+	option = {
+		name = newevent.19.a
+		remove_country_leader_trait = vvan2
+		add_country_leader_trait = vvan3
+		add_ideas = closed_economy2
+	}
+}
+
+
+
+#########HSIパージ###############
+
+
+country_event = {
+	id = newevent.21
+	title = newevent.21.t
+	desc = newevent.21.d
+	picture = GFX_hsi_event
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = FRA
+		#NOT = { has_completed_focus = FRA_newfocus1 }
+		focus_progress = {
+			focus = FRA_newfocus1
+			progress > 0.25
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = newevent.21.a
+		remove_unit_leader = 614
+		remove_unit_leader = 615
+		remove_unit_leader = 616
+		remove_unit_leader = 617
+	}
+}
+
+
+
+
+#########HSIパージ２###############
+
+
+country_event = {
+	id = newevent.22
+	title = newevent.22.t
+	desc = newevent.22.d
+	picture = GFX_hsi_event
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = FRA
+		#NOT = { has_completed_focus = FRA_newfocus1 }
+		focus_progress = {
+			focus = FRA_newfocus1
+			progress > 0.5
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = newevent.21.a
+		remove_unit_leader = 618
+		remove_unit_leader = 619
+		remove_unit_leader = 620
+		remove_unit_leader = 621
+		remove_unit_leader = 622
+		remove_unit_leader = 623
+	}
+}
+
+
+
+
+#########HSIパージ3###############
+
+
+country_event = {
+	id = newevent.23
+	title = newevent.23.t
+	desc = newevent.23.d
+	picture = GFX_hsi_event2
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = FRA
+		#NOT = { has_completed_focus = FRA_newfocus1 }
+		focus_progress = {
+			focus = FRA_newfocus1
+			progress > 0.8
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {#RI
+	ai_chance = { factor = 50 }
+		name = newevent.23.a
+		remove_unit_leader = 612
+		
+		hidden_effect = {
+		set_country_flag = ri_purge
+		remove_ideas = portrait_ri
+		}
+	}
+	
+	
+	
+	option = {#RRM
+	ai_chance = { factor = 50 }
+		name = newevent.23.b
+		remove_unit_leader = 610
+		
+		hidden_effect = {
+		set_country_flag = rrm_purge
+		remove_ideas = portrait_rrm
+		}
+	}
+}
+
+
+#########HSI###############
+
+
+country_event = {
+	id = newevent.24
+	title = newevent.24.t
+	desc = newevent.24.d
+	picture = GFX_hsi_event2
+
+	is_triggered_only = yes
+
+	option = {
+	ai_chance = { factor = 50 }
+		name = newevent.24.a
+		set_cosmetic_tag = HSI
+		remove_country_leader_trait = hsiboom
+		add_country_leader_trait = hsiboss
+		hidden_effect = {
+			remove_unit_leader = 630
+			create_country_leader = { name = "HSI姉貴" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "bosshsi.dds" expire = "1965.1.1" ideology = socialism traits = { hsiboss } }
+			create_country_leader = { name = "HSI姉貴" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "bosshsi.dds" expire = "1965.1.1" ideology = stalinism traits = { hsiboss } }
+			create_country_leader = { name = "HSI姉貴" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "bosshsi.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { hsiboss } }
+			
+			
+			news_event = { hours = 1 id = news2.19 }
+			set_country_flag = HSI_mtl
+			hold_election = FRA
+				set_province_name = {id = 11506 name = "ヒスイタウン"}
+				16 = {set_state_name = "イル・ド・ヒスイ"}
+			}
+			create_faction = "hsi_island"
+			remove_ideas = hsihtr
+			remove_ideas = mtlhsi
+			add_ideas = mtlhsi2
+			
+			
+			create_field_marshal = {
+			name = "HSI姉貴"
+			picture = "bosshsi.dds"
+			traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+			skill = 80
+			attack_skill = 80
+			defense_skill = 80
+			planning_skill = 80
+			logistics_skill = 80
+					}
+			
+			
+			
+			
+			
+			create_field_marshal = {
+			name = "メタルHSI"
+			picture = "mtlhsia.dds"
+			traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+			skill = 75
+			attack_skill = 70
+			defense_skill = 70
+			planning_skill = 70
+			logistics_skill = 70
+					}
+			
+			
+			
+			
+			
+			
+			
+			
+			create_corps_commander = {
+			name = "メタルHSI"
+			picture = "mtlhsib.dds"
+			traits = { inflexible_strategist career_officer }
+			skill = 60
+			attack_skill = 60
+			defense_skill = 60
+			planning_skill = 60
+			logistics_skill = 60
+							}
+			
+			create_corps_commander = {
+			name = "メタルHSI"
+			picture = "mtlhsic.dds"
+			traits = { inflexible_strategist career_officer }
+			skill = 60
+			attack_skill = 60
+			defense_skill = 60
+			planning_skill = 60
+			logistics_skill = 60
+							}
+			
+			create_corps_commander = {
+			name = "メタルHSI"
+			picture = "mtlhsid.dds"
+			traits = { inflexible_strategist career_officer }
+			skill = 60
+			attack_skill = 60
+			defense_skill = 60
+			planning_skill = 60
+			logistics_skill = 60
+							}
+
+			
+			
+			
+			create_corps_commander = {
+			name = "メタルHSI"
+			picture = "mtlhsie.dds"
+			traits = { inflexible_strategist career_officer }
+			skill = 60
+			attack_skill = 60
+			defense_skill = 60
+			planning_skill = 60
+			logistics_skill = 60
+							}
+			
+			
+			create_corps_commander = {
+			name = "メタルHSI"
+			picture = "mtlhsif.dds"
+			traits = { inflexible_strategist career_officer }
+			skill = 60
+			attack_skill = 60
+			defense_skill = 60
+			planning_skill = 60
+			logistics_skill = 60
+							}
+			
+			
+			
+			create_corps_commander = {
+			name = "メタルHSI"
+			picture = "mtlhsig.dds"
+			traits = { inflexible_strategist career_officer }
+			skill = 60
+			attack_skill = 60
+			defense_skill = 60
+			planning_skill = 60
+			logistics_skill = 60
+							}
+			
+			
+			
+			create_navy_leader = {name = "メタルHSI" picture = "mtlhsia.dds" traits = {  } skill = 70 attack_skill = 70 defense_skill = 70 maneuvering_skill = 70 coordination_skill = 70}
+			create_navy_leader = {name = "メタルHSI" picture = "mtlhsib.dds" traits = {} skill = 60 attack_skill = 60 defense_skill = 60 maneuvering_skill = 60 coordination_skill = 60}
+			create_navy_leader = {name = "メタルHSI" picture = "mtlhsic.dds" traits = {} skill = 60 attack_skill = 60 defense_skill = 60 maneuvering_skill = 60 coordination_skill = 60}
+			create_navy_leader = {name = "メタルHSI" picture = "mtlhsid.dds" traits = {} skill = 60 attack_skill = 60 defense_skill = 60 maneuvering_skill = 60 coordination_skill = 60}
+			create_navy_leader = {name = "メタルHSI" picture = "mtlhsie.dds" traits = {} skill = 60 attack_skill = 60 defense_skill = 60 maneuvering_skill = 60 coordination_skill = 60}
+			create_navy_leader = {name = "メタルHSI" picture = "mtlhsif.dds" traits = {} skill = 60 attack_skill = 60 defense_skill = 60 maneuvering_skill = 60 coordination_skill = 60}
+			create_navy_leader = {name = "メタルHSI" picture = "mtlhsig.dds" traits = {} skill = 60 attack_skill = 60 defense_skill = 60 maneuvering_skill = 60 coordination_skill = 60}
+			hidden_effect = {
+			FRA = { country_event = { id = h_weapon.1 } }
+			}
+		}
+
+		
+	}	
+
+			
+############フランスによる宣戦布告##################
+
+country_event = {
+	id = newevent.34
+	title = newevent.34.t
+	desc = newevent.34.d
+	picture = GFX_report_event_polish_army
+	
+	
+	hidden = yes
+	is_triggered_only = yes
+
+	
+
+	
+	option = { # OptionA
+		name = newevent.15.a
+		if = {
+		limit = {
+		SPR = { has_government = fascism }
+			} 
+		}
+		 declare_war_on = {target = D01 type = annex_everything} 
+	}
+	
+	option = { # OptionA
+		name = newevent.15.b
+		if = {
+		limit = {
+		SPR = { NOT = { has_government = fascism } }
+			}
+		}
+		 declare_war_on = {target = SPR type = annex_everything} 
+	}
+
+	
+	
+		
+}
+	
+
+
+
+
+
+	
+#########ポーランド始動AI################
+country_event = {
+	id = newevent.43
+	title = newevent.43.t
+	desc = newevent.43.d
+	picture = GFX_news_event_marina_01
+	
+	hidden = yes
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		tag = POL
+		POL = { is_ai = yes }
+		date > 1940.1.10
+		POL = { is_puppet = no }
+		country_exists = POL
+		NOT = { has_global_flag = pol_sansen } 
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = newevent.42.a
+		goto_province = 10
+		if = { limit = { country_exists = GER }
+		POL = { declare_war_on = {type = annex_everything target = GER} }
+		}
+		
+		if = { limit = { country_exists = ENG }
+		POL = { declare_war_on = {type = annex_everything target = ENG} }
+		}
+		
+		if = { limit = { country_exists = SOV }
+		POL = { declare_war_on = {type = annex_everything target = SOV} }
+		}
+		
+		if = { limit = { country_exists = JAP }
+		POL = { declare_war_on = {type = annex_everything target = JAP} }
+		}
+		
+		if = { limit = { country_exists = FRA }
+		POL = { declare_war_on = {type = annex_everything target = FRA} }
+		}
+		
+		if = { limit = { country_exists = ITA }
+		POL = { declare_war_on = {type = annex_everything target = ITA} }
+		}
+		
+		if = { limit = { country_exists = TUR }
+		POL = { declare_war_on = {type = annex_everything target = TUR} }
+		}
+		
+		if = { limit = { country_exists = ISR }
+		POL = { declare_war_on = {type = annex_everything target = ISR} }
+		}
+		
+		if = { limit = { country_exists = RAJ }
+		POL = { declare_war_on = {type = annex_everything target = RAJ} }
+		}
+		
+		if = { limit = { country_exists = ROOT }
+		POL = { declare_war_on = {type = annex_everything target = ROOT} }
+		}
+		
+		if = { limit = { country_exists = CHI }
+		POL = { declare_war_on = {type = annex_everything target = CHI} }
+		}
+		
+		if = { limit = { country_exists = PRC }
+		POL = { declare_war_on = {type = annex_everything target = PRC} }
+		}
+		
+		if = { limit = { country_exists = CUB is_faction_leader = yes }
+		POL = { declare_war_on = {type = annex_everything target = CUB} }
+		}
+		
+		if = { limit = { country_exists = IRE }
+		POL = { declare_war_on = {type = annex_everything target = IRE} }
+		}
+		
+		if = { limit = { country_exists = BRA is_faction_leader = yes }
+		POL = { declare_war_on = {type = annex_everything target = BRA} }
+		}
+		
+		if = { limit = { country_exists = BNK }
+		POL = { declare_war_on = {type = annex_everything target = BNK} }
+		}
+		
+		POL = { add_to_war = { 
+		targeted_alliance = TIB
+		enemy = JAP
+		hostility_reason = asked_to_join
+							}
+		}
+		
+		POL = { add_to_war = { 
+		targeted_alliance = TIB
+		enemy = RAJ
+		hostility_reason = asked_to_join
+							}
+		}
+		
+		
+		
+		
+		set_global_flag = pol_flag1
+		set_global_flag = pol_sansen
+		if = { limit = {
+			has_game_rule = {
+				rule = NICONICO_DEL
+				option = YES
+					}
+				}
+		every_country = { if = { limit = { NOT = { is_in_faction_with = POL } }
+		country_event = { id = newevent.48 days = 4 } } }
+		}
+		else_if = { limit = {
+			has_game_rule = {
+				rule = NICONICO_DEL
+				option = SHINHONSYA
+					}
+				}
+		every_country = { if = { limit = { NOT = { is_in_faction_with = POL } }
+		country_event = { id = newevent.48 days = 4 } } }
+		}
+		else = { }
+		}
+	}
+
+
+
+#########ポーランド始動プレイヤー用################
+country_event = {
+	id = newevent.73
+	title = newevent.73.t
+	desc = newevent.73.d
+	picture = GFX_news_event_marina_01
+		
+	fire_only_once = yes
+	
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		tag = POL
+		POL = { is_ai = no }
+		date > 1940.1.10
+		POL = { is_puppet = no }
+		country_exists = POL
+		NOT = { has_global_flag = pol_sansen }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = newevent.42.a
+		hidden_effect = {
+		if = { limit = { country_exists = GER }
+		POL = { declare_war_on = {type = annex_everything target = GER} }
+		}
+		
+		if = { limit = { country_exists = ENG }
+		POL = { declare_war_on = {type = annex_everything target = ENG} }
+		}
+		
+		if = { limit = { country_exists = SOV }
+		POL = { declare_war_on = {type = annex_everything target = SOV} }
+		}
+		
+		if = { limit = { country_exists = JAP }
+		POL = { declare_war_on = {type = annex_everything target = JAP} }
+		}
+		
+		if = { limit = { country_exists = FRA }
+		POL = { declare_war_on = {type = annex_everything target = FRA} }
+		}
+		
+		if = { limit = { country_exists = ITA }
+		POL = { declare_war_on = {type = annex_everything target = ITA} }
+		}
+		
+		if = { limit = { country_exists = TUR }
+		POL = { declare_war_on = {type = annex_everything target = TUR} }
+		}
+		
+		if = { limit = { country_exists = ISR }
+		POL = { declare_war_on = {type = annex_everything target = ISR} }
+		}
+		
+		if = { limit = { country_exists = RAJ }
+		POL = { declare_war_on = {type = annex_everything target = RAJ} }
+		}
+		
+		if = { limit = { country_exists = ROOT }
+		POL = { declare_war_on = {type = annex_everything target = ROOT} }
+		}
+		
+		if = { limit = { country_exists = CHI }
+		POL = { declare_war_on = {type = annex_everything target = CHI} }
+		}
+		
+		if = { limit = { country_exists = PRC }
+		POL = { declare_war_on = {type = annex_everything target = PRC} }
+		}
+		
+		if = { limit = { country_exists = CUB is_faction_leader = yes }
+		POL = { declare_war_on = {type = annex_everything target = CUB} }
+		}
+		
+		if = { limit = { country_exists = IRE }
+		POL = { declare_war_on = {type = annex_everything target = IRE} }
+		}
+		
+		if = { limit = { country_exists = BRA is_faction_leader = yes }
+		POL = { declare_war_on = {type = annex_everything target = BRA} }
+		}
+		
+		if = { limit = { country_exists = BNK }
+		POL = { declare_war_on = {type = annex_everything target = BNK} }
+		}
+		
+		if = { limit = { country_exists = JKM }
+		POL = { declare_war_on = {type = annex_everything target = JKM} }
+		}
+		
+		POL = { add_to_war = { 
+		targeted_alliance = TIB
+		enemy = JAP
+		hostility_reason = asked_to_join
+							}
+		}
+		
+		POL = { add_to_war = { 
+		targeted_alliance = TIB
+		enemy = RAJ
+		hostility_reason = asked_to_join
+							}
+		}
+		
+		
+		
+		
+		set_global_flag = pol_flag1
+		set_global_flag = pol_sansen
+		if = { limit = {
+			has_game_rule = {
+				rule = NICONICO_DEL
+				option = YES
+					}
+				}
+		every_country = { if = { limit = { NOT = { is_in_faction_with = POL } }
+		country_event = { id = newevent.48 days = 4 } } }
+		}
+		else_if = { limit = {
+			has_game_rule = {
+				rule = NICONICO_DEL
+				option = SHINHONSYA
+					}
+				}
+		every_country = { if = { limit = { NOT = { is_in_faction_with = POL } }
+		country_event = { id = newevent.48 days = 4 } } }
+		}
+		else = { }
+		
+		
+		
+		}
+	}
+}
+
+#########ポーランド始動AI一時の平和################
+country_event = {
+	id = newevent.48
+	title = newevent.48.t
+	desc = newevent.48.d
+	picture = GFX_news_event_marina_01
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = newevent.48.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = newevent.48.a_tt
+		hidden_effect = { 
+			#every_country = {
+			#if = { limit = { NOT = { tag = POL } has_war = yes is_major = yes }
+			#white_peace = GER
+			#white_peace = ENG
+			#white_peace = SOV
+			#white_peace = ITA
+			#white_peace = JAP
+			#white_peace = FRA
+			#white_peace = TUR
+			#white_peace = ISR
+			#white_peace = RAJ
+			#white_peace = SOV
+			#white_peace = CHI
+			#white_peace = SWI
+			#white_peace = USA
+			#white_peace = MEX
+			#white_peace = POR
+			#white_peace = SWI
+			#white_peace = IRE
+			#white_peace = BRA
+			#white_peace = BEL
+			#white_peace = HOL
+			#white_peace = LUX
+			#white_peace = SIA
+			#white_peace = SPR
+			#	}
+			#}
+			
+			GER = {
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			white_peace = FRA
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = CHI
+			white_peace = SWI
+			white_peace = USA
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			white_peace = BEL
+			white_peace = HOL
+			white_peace = LUX
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = JKM
+				}
+			
+			
+			ENG = {
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			white_peace = FRA
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = CHI
+			white_peace = SWI
+			white_peace = USA
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			white_peace = BEL
+			white_peace = HOL
+			white_peace = LUX
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = JKM
+				}
+			
+			SOV = {
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			white_peace = FRA
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = CHI
+			white_peace = SWI
+			white_peace = USA
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			white_peace = BEL
+			white_peace = HOL
+			white_peace = LUX
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = JKM
+				}
+			
+			
+			JAP = {
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			white_peace = FRA
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = CHI
+			white_peace = SWI
+			white_peace = USA
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			white_peace = BEL
+			white_peace = HOL
+			white_peace = LUX
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = JKM
+				}
+			
+			
+			ITA = {
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			white_peace = FRA
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = CHI
+			white_peace = SWI
+			white_peace = USA
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			white_peace = BEL
+			white_peace = HOL
+			white_peace = LUX
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = JKM
+				}
+			
+			
+			FRA = {
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			white_peace = FRA
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = CHI
+			white_peace = SWI
+			white_peace = USA
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			white_peace = BEL
+			white_peace = HOL
+			white_peace = LUX
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = JKM
+				}
+			
+			
+			
+			USA = {
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			white_peace = FRA
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = CHI
+			white_peace = SWI
+			white_peace = USA
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			white_peace = BEL
+			white_peace = HOL
+			white_peace = LUX
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = JKM
+				}
+			
+			
+			
+			BNK = {
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			white_peace = FRA
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = CHI
+			white_peace = SWI
+			white_peace = USA
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			white_peace = BEL
+			white_peace = HOL
+			white_peace = LUX
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = JKM
+				}
+			
+			
+			BRA = {
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			white_peace = FRA
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = CHI
+			white_peace = SWI
+			white_peace = USA
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			white_peace = BEL
+			white_peace = HOL
+			white_peace = LUX
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = JKM
+				}
+			
+			
+			
+			CUB = {
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			white_peace = FRA
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = CHI
+			white_peace = SWI
+			white_peace = USA
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			white_peace = BEL
+			white_peace = HOL
+			white_peace = LUX
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = JKM
+				}
+				
+			JKM = {
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			white_peace = FRA
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = CHI
+			white_peace = SWI
+			white_peace = USA
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			white_peace = BEL
+			white_peace = HOL
+			white_peace = LUX
+			white_peace = SIA
+			white_peace = SPR
+				}
+			
+			
+			
+			every_country = { remove_ideas = POL_enemydown }
+			news_event = { hours = 1 id = news2.22 }
+			POL = { remove_ideas = POL_enemychage }
+					}
+					
+					hidden_effect = {
+					if = {limit = { 
+					OR = { 
+					GER = { exists = yes } 
+					ENG = { exists = yes } 
+					}
+					OR = {
+					JAP = { exists = yes } 
+					SOV = { exists = yes } 
+					}
+					OR = {
+						AND = {
+							GER = { is_puppet = no }
+							GER = { is_subject = no }
+							}
+						AND = {
+							ENG = { is_puppet = no } 
+							ENG = { is_subject = no } 
+							}
+					}
+					OR = {
+						AND = {
+							JAP = { is_puppet = no }
+							JAP = { is_subject = no }
+							}
+						AND = {
+							SOV = { is_puppet = no } 
+							SOV = { is_subject = no } 
+							}
+					}					
+					ROOT = { NOT = { is_in_faction_with = POL } } }
+				ROOT = { country_event = { id = newevent.64 days = 1 } }
+							}
+				}
+				
+			}
+	
+	
+	
+	option = { # OptionA
+		name = newevent.48.b
+		ai_chance = { factor = 100 }
+
+			}
+			
+	}
+	
+	
+	
+	
+	
+	
+#########ゲーム開始初期ポーランド効果################
+country_event = {
+	id = newevent.49
+	title = newevent.49.t
+	desc = newevent.49.d
+	picture = GFX_news_event_marina_01
+	
+	hidden = yes
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	#trigger = {
+	#	date > 1936.1.1
+	#}
+
+	#mean_time_to_happen = {
+	#	days = 1
+	#}
+	
+	option = { # OptionA
+		name = newevent.42.a
+		every_country = { if = { limit = { NOT = { tag = POL } NOT = { tag = ARG } }
+				add_ideas = POL_enemydown }
+				}
+		news_event = { id = news2.21 }
+		
+					if = {
+					limit = {
+					difficulty > 3
+					}
+					POL = { 
+					
+					every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = fuel_silo
+						level = 5
+						instant_build = yes
+						}
+					}
+					
+					every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+					type = industrial_complex
+					level = 10
+					instant_build = yes
+										}
+												}
+										
+					every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+										}
+												}
+					add_country_leader_trait = niconico_veryhard
+					capital_scope = { add_resource = {
+										type=oil
+										amount= 100
+														}
+										add_resource = {
+										type=aluminium
+										amount= 100
+														}
+										add_resource = {
+										type=rubber
+											amount= 250
+													}
+										add_resource = {
+										type=tungsten
+											amount= 250
+													}
+									}
+				
+					
+					}
+		
+			}
+	}
+}
+	
+	
+	
+#########ポーランド不穏################
+country_event = {
+	id = newevent.51
+	title = newevent.51.t
+	desc = newevent.51.d
+	picture = GFX_news_event_marina_01
+	
+	hidden = yes
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		NOT = { tag = POL } 
+		date > 1940.1.1
+		POL = { is_puppet = no }
+		country_exists = POL
+		NOT = { has_global_flag = pol_sansen }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = newevent.42.a
+		POL = { remove_ideas = POL_boss }
+		POL = { add_ideas = POL_boss2 }
+		news_event = { hours = 1 id = news2.20 }
+			}
+	}
+	
+		
+	
+	
+	
+		
+#######無限海軍######################
+country_event = {
+	id = newevent.50
+	title = newevent.50.t
+	desc = newevent.50.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	is_triggered_only = yes
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.1.a
+					if = {
+					limit = {
+					POL = {controls_state = 85}
+					}
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					POL = { load_oob = mugenkaigun }
+					
+					}
+				}
+	}
+		
+		
+		
+		
+		
+#######特性没収・デバフ解除######################
+country_event = {
+	id = newevent.52
+	title = newevent.52.t
+	desc = newevent.52.d
+	picture = GFX_report_event_german_parade_paris
+	
+	
+
+	hidden = yes
+	major = yes
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		date > 1941.1.11
+		OR = { 
+			POL = { is_puppet = yes }
+			NOT = { country_exists = POL }
+				}
+				
+
+	}
+
+	option = { # OptionA
+		name = finalattack.1.a
+		POL = { remove_ideas = POL_boss2
+				remove_ideas = POL_mugen
+				remove_ideas = POL_enemychage 
+				remove_ideas = POL_shine
+				remove_ideas = POL_kanzenhakai
+				remove_ideas = POL_nuke
+				remove_ideas = POL_danmaku
+				remove_ideas = kenkyuu
+				remove_ideas = POL_palpal
+				remove_ideas = POL_niconico
+				remove_ideas = POL_deador
+				remove_ideas = POL_fatel
+				remove_ideas = sov_mission2_sp
+				remove_ideas = ger_mission3_sp
+				add_ideas = downpower2
+				
+			
+				}
+				
+				
+				
+				
+				
+		every_country = { remove_ideas = POL_enemydown
+						remove_ideas = POL_shine
+						remove_ideas = POL_douro
+						remove_ideas = great_depression
+						add_political_power = 500
+						add_stability = 0.50
+						add_war_support = 0.50
+						remove_ideas = spy1_sp
+						remove_ideas = spy2_sp
+						remove_ideas = spy3_sp
+						}
+				}
+		}
+		
+
+
+		
+#######ニコニコホンシャバフ(ノーマル)######################
+country_event = {
+	id = newevent.53
+	title = newevent.53.t
+	desc = newevent.53.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = newevent.53.a
+					if = {
+					limit = {
+					POL = {controls_state = 10}
+					POL = { is_ai = yes }
+					POL = { num_divisions < 200 }
+					}
+					POL = { load_oob = HoC_pol_dif }
+					POL = { load_oob = HoC_pol_dif }
+					POL = { load_oob = HoC_pol_shin }
+					}
+					
+					if = { limit = { ROOT = { GER = { is_ai = no } } } POL = { add_country_leader_trait = GER_kill } }
+					if = { limit = { ROOT = { SOV = { is_ai = no } } }POL = { add_country_leader_trait = SOV_kill } }
+					#if = { limit = { ROOT = { SWI = { is_ai = no } } }POL = { add_country_leader_trait = SWI_kill } }
+					
+					POL = { every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+					type = infrastructure
+					level = 10
+					instant_build = yes
+						}
+					}		
+				}			
+					
+					
+					POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = GER
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}		
+					
+				
+					POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = SOV
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 3
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 3
+						}
+					}
+				}
+			}
+			
+			
+			
+			
+			
+					POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = PRC
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 3
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 3
+						}
+					}
+				}
+			}
+
+
+
+			
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CHI
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 3
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 3
+						}
+					}
+				}
+			}
+					
+					
+					
+					
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = SIK
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 3
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 3
+						}
+					}
+				}
+			}
+
+
+
+			
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = RAJ
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 3
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 3
+						}
+					}
+				}
+			}		
+					
+					
+					
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CZE
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 3
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 3
+						}
+					}
+				}
+			}		
+					
+					
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = ROM
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 3
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 3
+						}
+					}
+				}
+			}		
+					
+					
+				}
+	}
+
+
+
+		
+#######ニコニコホンシャバフ(ハード)######################
+country_event = {
+	id = newevent.55
+	title = newevent.55.t
+	desc = newevent.55.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = newevent.55.a
+					if = {
+					limit = {
+					POL = {controls_state = 10}
+					POL = { is_ai = yes }
+					POL = { num_divisions < 400 }
+					}
+					POL = { load_oob = HoC_pol_dif }
+					POL = { load_oob = HoC_pol_dif }
+					POL = { load_oob = HoC_pol_dif }
+					POL = { load_oob = HoC_pol_dif }
+					POL = { load_oob = HoC_pol_shin }
+					}
+					
+					if = { limit = { ROOT = { GER = { is_ai = no } } } POL = { add_country_leader_trait = GER_kill } }
+					if = { limit = { ROOT = { SOV = { is_ai = no } } }POL = { add_country_leader_trait = SOV_kill } }
+					#if = { limit = { ROOT = { SWI = { is_ai = no } } }POL = { add_country_leader_trait = SWI_kill } }
+					
+					
+					POL = { every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+					type = infrastructure
+					level = 10
+					instant_build = yes
+						}
+					}		
+				}
+					
+					
+					
+					
+					
+				POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = GER
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 6
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 6
+						}
+					}
+				}
+			}		
+					
+				
+					POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = SOV
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}
+			
+			
+			
+			
+			
+					POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = PRC
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}
+
+
+
+			
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CHI
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}
+					
+					
+					
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = SIK
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}
+
+
+
+			
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = RAJ
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}		
+					
+					
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CZE
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}		
+					
+					
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = ROM
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}		
+					
+					
+					
+				}
+	}
+
+
+
+
+
+#######ニコニコホンシャバフ(ベリーハード)######################
+country_event = {
+	id = newevent.54
+	title = newevent.54.t
+	desc = newevent.54.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = newevent.53.a
+					if = {
+					limit = {
+					POL = {controls_state = 10}
+					POL = { is_ai = yes }
+					POL = { num_divisions < 700 }
+					}
+					POL = { load_oob = HoC_pol_dif }
+					POL = { load_oob = HoC_pol_dif }
+					POL = { load_oob = HoC_pol_dif }
+					POL = { load_oob = HoC_pol_dif }
+					POL = { load_oob = HoC_pol_dif }
+					POL = { load_oob = HoC_pol_shin }
+					POL = { load_oob = HoC_pol_shin }
+					}
+					
+					if = { limit = { ROOT = { GER = { is_ai = no } } } POL = { add_country_leader_trait = GER_kill } }
+					if = { limit = { ROOT = { SOV = { is_ai = no } } }POL = { add_country_leader_trait = SOV_kill } }
+					#if = { limit = { ROOT = { SWI = { is_ai = no } } }POL = { add_country_leader_trait = SWI_kill } }
+					
+					POL = { every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+					type = infrastructure
+					level = 10
+					instant_build = yes
+						}
+					}		
+				}
+					
+					
+					
+					
+					
+					
+					POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = GER
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 7
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 7
+						}
+					}
+				}
+			}		
+					
+				
+					POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = SOV
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 5
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 5
+						}
+					}
+				}
+			}
+			
+			
+			
+			
+			
+					POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = PRC
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 5
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 5
+						}
+					}
+				}
+			}
+
+
+
+			
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CHI
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 5
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 5
+						}
+					}
+				}
+			}
+			
+			
+			
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = SIK
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 5
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 5
+						}
+					}
+				}
+			}
+
+
+
+			
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = RAJ
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 5
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 5
+						}
+					}
+				}
+			}
+
+
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CZE
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 5
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 5
+						}
+					}
+				}
+			}		
+					
+					
+			POL = { every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = ROM
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 5
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 5
+						}
+					}
+				}
+			}	
+					
+					
+				}
+	}	
+
+
+#######ニコニコホンシャ長期戦デバフベリーハード######################
+country_event = {
+	id = newevent.58
+	title = newevent.56.t
+	desc = newevent.56.d
+	picture = GFX_inyume3
+	
+
+	major = yes
+	fire_only_once = yes
+	
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		POL = { has_war = YES }
+		date > 1941.3.31
+		POL = { is_puppet = no }
+		country_exists = POL
+		difficulty < 5
+		difficulty > 3
+	}
+
+	mean_time_to_happen = {
+		days = 120
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = newevent.56.a
+					POL = { remove_ideas = POL_boss2 }
+					POL = { add_ideas = POL_boss3 }
+					news_event = { hours = 1 id = news2.26 }
+				}
+	}
+
+
+	
+
+	
+	
+	
+	
+	
+
+		
+#######ニコニコホンシャ長期戦デバフハード######################
+country_event = {
+	id = newevent.56
+	title = newevent.56.t
+	desc = newevent.56.d
+	picture = inyume3
+	
+
+	major = yes
+	fire_only_once = yes
+	
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		POL = { has_war = YES }
+		date > 1941.2.13
+		POL = { is_puppet = no }
+		country_exists = POL
+		difficulty < 4
+		difficulty > 2
+	}
+
+	mean_time_to_happen = {
+		days = 75
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = newevent.56.a
+					POL = { remove_ideas = POL_boss2 }
+					POL = { add_ideas = POL_boss3 }
+					news_event = { hours = 1 id = news2.26 }
+				}
+	}
+
+
+	
+	
+		
+#######ニコニコホンシャ長期戦デバフノーマル以下######################
+country_event = {
+	id = newevent.59
+	title = newevent.56.t
+	desc = newevent.56.d
+	picture = GFX_inyume3
+	
+
+	major = yes
+	fire_only_once = yes
+	
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		POL = { has_war = YES }
+		date > 1940.8.1
+		POL = { is_puppet = no }
+		country_exists = POL
+		difficulty < 3
+	}
+
+	mean_time_to_happen = {
+		days = 15
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = newevent.56.a
+					POL = { remove_ideas = POL_boss2 }
+					POL = { add_ideas = POL_boss3 }
+					news_event = { hours = 1 id = news2.26 }
+				}
+	}
+
+
+	
+
+
+
+#########中華政治力ダウン。中華統一戦線を遅くするため################
+#country_event = {
+#	id = newevent.57
+#	title = newevent.57.t
+#	desc = newevent.57.d
+#	picture = GFX_news_event_marina_01
+#	
+#	hidden = yes
+#	major = yes
+#	
+#	fire_only_once = yes
+#	
+#	trigger = {
+#		date > 1936.1.1
+#		SIK = { is_ai = YES }
+#		YUN = { is_ai = YES }
+#		GXC = { is_ai = YES }
+#		PRC = { is_ai = YES }
+#		CHI = { is_ai = YES }
+#	}
+#
+#	mean_time_to_happen = {
+#		days = 1
+#	}
+#	
+#	option = { # OptionA
+#		name = newevent.42.a
+#			SIK = {
+#				add_political_power = -400
+#			}
+#			YUN = {
+#				add_political_power = -400
+#			}
+#			GXC = {
+#				add_political_power = -400
+#			}
+#			CHI = {
+#				add_political_power = -400
+#			}
+#			PRC = {
+#				add_political_power = -400
+#			}
+#	}
+#}
+
+
+
+
+
+
+
+
+#######デバフ向こう######################
+country_event = {
+	id = newevent.60
+	title = newevent.60.t
+	desc = newevent.60.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	major = yes
+	is_triggered_only = yes
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.1.a
+				POL = {remove_ideas = spy1_sp }
+				POL = {remove_ideas = spy2_sp }
+				POL = {remove_ideas = spy3_sp }
+					}
+					
+					
+					
+					
+					
+}
+
+
+#######ポーランド心が折れる######################
+#country_event = {
+#	id = newevent.61
+#	title = newevent.61.t
+#	desc = newevent.61.d
+#	picture = GFX_report_event_german_parade_paris
+	
+
+#	hidden = yes
+#	major = yes
+	
+#	fire_only_once = yes
+	
+#	trigger = {
+#		OR = {
+#			NOT = { 757 = { is_owned_and_controlled_by = POL } }
+#			NOT = { 10 = { is_owned_and_controlled_by = POL } }
+#		}
+#	}
+
+#	mean_time_to_happen = {
+#		days = 1
+#	}
+#	option = { # OptionA
+#		name = finalattack.1.a
+#				POL = {add_ideas = POL_shine }
+#					}
+					
+					
+					
+					
+					
+#}
+
+
+
+#######ポーランド侵食######################
+country_event = {
+	id = newevent.62
+	title = newevent.62.t
+	desc = newevent.62.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	is_triggered_only = yes
+	
+
+	option = { # OptionA
+		name = finalattack.1.a
+			if = { limit = { NOT = { POL = { has_country_flag = POL_zouen } } } 
+				POL = { 
+					if = { limit = { has_war_with = FRA }
+						set_state_controller = 30
+						set_state_controller = 23
+						set_state_controller = 33
+						}
+						#ENG
+					if = { limit = { has_war_with = ENG }
+						set_state_controller = 136
+						set_state_controller = 120
+						set_state_controller = 133
+						set_state_controller = 121
+						}
+						#TUR
+					if = { limit = { has_war_with = TUR }
+						set_state_controller = 339
+						set_state_controller = 342
+						}
+						#ISR
+					if = { limit = { has_war_with = ISR }
+						set_state_controller = 679
+						}
+						#JAP
+					if = { limit = { has_war_with = JAP }
+						set_state_controller = 533
+						}
+						#USA
+					if = { limit = { has_war_with = USA }
+						set_state_controller = 364
+						set_state_controller = 365
+						set_state_controller = 366
+						set_state_controller = 367
+						}
+						load_oob = HoC_pol_sinsyoku}
+						POL = { remove_ideas = killzonesyugi }
+						POL = { add_ideas = mutagutisyugi }
+						news_event = { hours = 1 id = news2.28 }
+						POL = { set_country_flag = POL_zouen }
+						}
+				}
+
+					
+					
+					
+					
+					
+}
+
+
+
+
+
+#######ポーランド侵食(ポーランドピンチ時)######################
+country_event = {
+	id = newevent.65
+	title = newevent.65.t
+	desc = newevent.65.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		POL = { has_war = yes }
+		POL = { is_ai = yes }
+		POL = { surrender_progress> 0.3 }
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+
+	option = { # OptionA
+		name = finalattack.1.a
+			if = { limit = { NOT = { POL = { has_country_flag = POL_zouen } } } 
+				POL = { if = { limit = { has_war_with = FRA }
+						set_state_controller = 30
+						set_state_controller = 23
+						set_state_controller = 33
+						}
+						#ENG
+					if = { limit = { has_war_with = ENG }
+						set_state_controller = 136
+						set_state_controller = 120
+						set_state_controller = 133
+						set_state_controller = 121
+						}
+						#TUR
+					if = { limit = { has_war_with = TUR }
+						set_state_controller = 339
+						set_state_controller = 342
+						}
+						#ISR
+					if = { limit = { has_war_with = ISR }
+						set_state_controller = 679
+						}
+						#JAP
+					if = { limit = { has_war_with = JAP }
+						set_state_controller = 533
+						}
+						#USA
+					if = { limit = { has_war_with = USA }
+						set_state_controller = 364
+						set_state_controller = 365
+						set_state_controller = 366
+						set_state_controller = 367
+						}
+						load_oob = HoC_pol_sinsyoku}
+						POL = { complete_national_focus = saisyuu }
+						news_event = { hours = 1 id = news2.28 }
+						POL = { set_country_flag = POL_zouen }
+						}
+		
+				}
+				
+					
+					
+					
+					
+					
+}
+
+
+
+
+
+
+
+#######イタリア勝手に加入######################
+country_event = {
+	id = newevent.63
+	title = newevent.63.t
+	desc = newevent.63.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = newevent.63.a
+				GER = { add_to_faction = ITA }
+		ITA = { country_event = HoC_super.2 }
+	}
+
+					
+					
+					
+					
+					
+}	
+
+
+#######アルゼンチンにディシジョン追加######################
+country_event = {
+	id = newevent.66
+	title = newevent.65.t
+	desc = newevent.65.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = { # OptionA
+		name = finalattack.1.a
+				activate_targeted_decision = {
+					target = ARG
+					decision = arg_chusha
+				}		
+			}
+
+					
+					
+					
+					
+					
+}	
+
+
+#######ホンシャ戦2つの陣営にわける######################
+country_event = {
+	id = newevent.64
+	title = newevent.64.t
+	desc = newevent.64.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	#hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = newevent.64.a
+		custom_effect_tooltip = newevent.64.a_tt
+		hidden_effect = {
+				GER = { dismantle_faction = yes	}
+				ENG = { dismantle_faction = yes }
+				SOV = { dismantle_faction = yes }
+				JAP = { dismantle_faction = yes }
+				ITA = { dismantle_faction = yes }
+				CHI = { dismantle_faction = yes }
+				
+				BNK = { dismantle_faction = yes }
+				SIA = { dismantle_faction = yes }
+				POR = { dismantle_faction = yes }
+				SPR = { dismantle_faction = yes }
+				
+				
+				if = { #ドイツとイギリスが生きてる＆イギリスが傀儡時
+						limit = { GER = { is_puppet = no } GER = { exists = yes }}
+						GER = { create_faction = "mariari_maripache_rengou"	}
+						if = { limit = { AND = { ENG = { exists = yes ENG = { is_puppet = no } } } }#イギリスが生きているか判定、死んでるなら除外する
+						GER = { add_to_faction = ENG }
+						}
+						if = {limit = { AND = { NOT = { has_war_with = GER } country_exists = ITA ITA = { is_puppet = no } } }
+						GER = { add_to_faction = ITA } }
+						if = {limit = { AND = { NOT = { has_war_with = GER } country_exists = POR POR = { is_puppet = no } } }
+						GER = { add_to_faction = POR } }
+						if = {limit = { AND = { NOT = { has_war_with = GER } country_exists = FRA FRA = { is_puppet = no } } }
+						GER = { add_to_faction = FRA } }
+						if = {limit = { AND = { NOT = { has_war_with = GER } country_exists = BEL BEL = { is_puppet = no } } }
+						GER = { add_to_faction = BEL } }
+						if = {limit = { AND = { NOT = { has_war_with = GER } country_exists = HOL HOL = { is_puppet = no } } }
+						GER = { add_to_faction = HOL } }
+						
+						if = {limit = { AND = { NOT = { has_war_with = GER } country_exists = SPR SPR = { is_puppet = no } } }#SPRだと共和スペインになるっぽいよ！ふぁっく！
+						GER = { add_to_faction = SPR } }
+						if = {limit = { AND = { NOT = { has_war_with = GER } country_exists = D01 D01 = { is_puppet = no } } }#SPRだと共和スペインになるっぽいよ！ふぁっく！
+						GER = { add_to_faction = D01 } }
+						
+						if = {limit = { AND = { NOT = { has_war_with = GER } country_exists = LUX LUX = { is_puppet = no } } }
+						GER = { add_to_faction = LUX } }
+						#if = {limit = { AND = { NOT = { has_war_with = GER } country_exists = IRE IRE = { is_puppet = no } } }
+						#GER = { add_to_faction = IRE } }
+						#SZ姉貴参入
+						if = {limit = { AND = { NOT = { has_war_with = GER } country_exists = ROM ROM = { is_puppet = no } NOT = { is_in_faction_with = POL }} }
+						GER = { add_to_faction = ROM } }
+					}
+					
+					
+				if = { #イギリスが生きていてドイツが傀儡＆死亡
+						limit = { OR = { GER = { is_puppet = yes } GER = { is_subject = yes } GER = { exists = no } } }
+						ENG = { create_faction = "mariari_maripache_rengou"	}
+						if = { limit = { GER = { exists = yes } }#ドイツが生きているか判定、死んでるなら除外する
+						ENG = { add_to_faction = GER }
+						}
+						if = {limit = { AND = { NOT = { has_war_with = ENG } country_exists = ITA ITA = { is_puppet = no } } }
+						ENG = { add_to_faction = ITA } }
+						if = {limit = { AND = { NOT = { has_war_with = ENG } country_exists = POR POR = { is_puppet = no } } }
+						ENG = { add_to_faction = POR } }
+						if = {limit = { AND = { NOT = { has_war_with = ENG } country_exists = FRA FRA = { is_puppet = no } } }
+						ENG = { add_to_faction = FRA } }
+						if = {limit = { AND = { NOT = { has_war_with = ENG } country_exists = BEL BEL = { is_puppet = no } } }
+						ENG = { add_to_faction = BEL } }
+						if = {limit = { AND = { NOT = { has_war_with = ENG } country_exists = HOL HOL = { is_puppet = no } } }
+						ENG = { add_to_faction = HOL } }
+						
+						if = {limit = { AND = { NOT = { has_war_with = ENG } country_exists = SPR SPR = { is_puppet = no } } }#SPRだと共和スペインになるっぽいよ！ふぁっく！
+						ENG = { add_to_faction = SPR } }
+						if = {limit = { AND = { NOT = { has_war_with = ENG } country_exists = D01 D01 = { is_puppet = no } } }#SPRだと共和スペインになるっぽいよ！ふぁっく！
+						ENG = { add_to_faction = D01 } }
+						
+						if = {limit = { AND = { NOT = { has_war_with = ENG } country_exists = LUX LUX = { is_puppet = no } } }
+						ENG = { add_to_faction = LUX } }
+						#if = {limit = { AND = { NOT = { has_war_with = ENG } country_exists = IRE IRE = { is_puppet = no } } }
+						#ENG = { add_to_faction = IRE } }
+						#SZ姉貴参入
+						if = {limit = { AND = { NOT = { has_war_with = ENG } country_exists = ROM ROM = { is_puppet = no } NOT = { is_in_faction_with = POL }} }
+						ENG = { add_to_faction = ROM } }
+					}	
+					
+				
+				
+				
+				
+				
+				
+				if = { #日本とソ連が生きてる＆ソ連が傀儡時＆ソ連死亡時
+						limit = { JAP = { is_puppet = no } JAP = { exists = yes }}
+						JAP = { create_faction = "daitouahakureikyoueiken"}
+						if = { limit = { AND = { SOV = { exists = yes } SOV = { is_puppet = no } } }#ソ連が生きているか傀儡判定、死んでるなら除外する
+						JAP = { add_to_faction = SOV }
+						}
+						
+						if = {limit = { AND = { NOT = { has_war_with = JAP } country_exists = RAJ RAJ = { is_puppet = no } } }
+						JAP = { add_to_faction = RAJ } }
+						if = {limit = { AND = { NOT = { has_war_with = JAP } country_exists = VIN VIN = { is_puppet = no } } }
+						JAP = { add_to_faction = VIN } }
+						if = {limit = { AND = { NOT = { has_war_with = JAP } country_exists = SIA SIA = { is_puppet = no } } }
+						JAP = { add_to_faction = SIA } }
+						if = {limit = { AND = { NOT = { has_war_with = JAP } country_exists = TAN TAN = { is_puppet = no } } }
+						JAP = { add_to_faction = TAN } }
+						if = {limit = { AND = { NOT = { has_war_with = JAP } country_exists = MON MON = { is_puppet = no } } }
+						JAP = { add_to_faction = MON } }
+						if = {limit = { AND = { NOT = { has_war_with = JAP } country_exists = CHI CHI = { is_puppet = no } } }
+						JAP = { add_to_faction = CHI } }
+						if = {limit = { AND = { NOT = { has_war_with = JAP } country_exists = PRC PRC = { is_puppet = no } } }
+						JAP = { add_to_faction = PRC }}
+						if = {limit = { AND = { NOT = { has_war_with = JAP } country_exists = KOR KOR = { is_puppet = no } } }
+						JAP = { add_to_faction = KOR }}
+						if = {limit = { AND = { NOT = { has_war_with = JAP } country_exists = BNK BNK = { is_puppet = no } } }
+						JAP = { add_to_faction = BNK }}
+					}
+					
+				if = { #ソ連が生きていて日本が傀儡＆死亡
+						limit = { OR = { JAP = { is_puppet = yes } JAP = { is_subject = yes } JAP = { exists = no }} }
+						SOV = { create_faction = "daitouahakureikyoueiken"	}
+						if = { limit = { JAP = { exists = yes } }#日本が生きているか判定、死んでるなら除外する
+						SOV = { add_to_faction = JAP }
+						}
+						if = {limit = { AND = { NOT = { has_war_with = SOV } country_exists = RAJ RAJ = { is_puppet = no } } }
+						SOV = { add_to_faction = RAJ } }
+						if = {limit = { AND = { NOT = { has_war_with = SOV } country_exists = VIN VIN = { is_puppet = no } } }
+						SOV = { add_to_faction = VIN } }
+						if = {limit = { AND = { NOT = { has_war_with = SOV } country_exists = SIA SIA = { is_puppet = no } } }
+						SOV = { add_to_faction = SIA } }
+						if = {limit = { AND = { NOT = { has_war_with = SOV } country_exists = TAN TAN = { is_puppet = no } } }
+						SOV = { add_to_faction = TAN } }
+						if = {limit = { AND = { NOT = { has_war_with = SOV } country_exists = MON MON = { is_puppet = no } } }
+						SOV = { add_to_faction = MON } }
+						if = {limit = { AND = { NOT = { has_war_with = SOV } country_exists = CHI CHI = { is_puppet = no } } }
+						SOV = { add_to_faction = CHI } }
+						if = {limit = { AND = { NOT = { has_war_with = SOV } country_exists = PRC PRC = { is_puppet = no } } }
+						SOV = { add_to_faction = PRC }}
+						if = {limit = { AND = { NOT = { has_war_with = SOV } country_exists = KOR KOR = { is_puppet = no } } }
+						SOV = { add_to_faction = KOR }}
+						if = {limit = { AND = { NOT = { has_war_with = SOV } country_exists = BNK BNK = { is_puppet = no } } }
+						SOV = { add_to_faction = BNK }}
+					}
+		
+				}
+				news_event = { hours = 1 id = news2.30 }
+			}
+	option = { # OptionA
+		name = newevent.64.b
+				}				
+					
+					
+					
+					
+}				
+					
+
+
+
+
+#######ホンシャ撤去######################
+country_event = {
+	id = newevent.67
+	title = newevent.67.t
+	desc = newevent.67.d
+	picture = GFX_inyume
+	
+
+
+	is_triggered_only = yes
+
+	
+	
+	
+	option = { # OptionA
+		name = newevent.67.a
+			ai_chance = { base = 100 }
+			
+			hidden_effect = {
+				#ニコニコホンシャのニュースを流す
+			every_country ={ 
+			limit = { is_ai = no NOT = { has_global_flag = niconico_del }}
+			country_event = newevent.49 }
+			POL = { country_event = newevent.50 }
+		
+		
+		
+				#ノーマルニコニコホンシャ師団追加
+				every_country ={ 
+				limit = { difficulty > 1 difficulty < 3}
+				country_event = newevent.53 }
+				#ハードニコニコホンシャ師団追加
+				every_country ={ 
+				limit = { difficulty > 2 difficulty < 4}
+				country_event = newevent.55 }
+				#ベリーハードニコニコホンシャ師団追加
+				every_country ={ 
+				limit = { difficulty > 3 difficulty < 5}
+				country_event = newevent.54 }
+				}						
+			}	
+	
+	
+	
+	option = { # OptionA
+		name = newevent.67.b
+			ai_chance = { base = 0 }
+			custom_effect_tooltip = newevent.67.b_tt
+				hidden_effect = {
+				set_global_flag = niconico_del
+				POL = { dismantle_faction = yes }
+				
+				#add_threat = 10
+				POL = {
+					end_puppet = NOR
+					end_puppet = SWE
+					end_puppet = DEN
+					end_puppet = TIB
+					end_puppet = CZE
+					
+					every_owned_state = { add_extra_state_shared_building_slots = -5 }
+					
+					every_owned_state = {
+					remove_building = {
+						type = arms_factory
+						level = 10
+					}
+					remove_building = {
+						type = industrial_complex
+						level = 10
+					}
+							}
+					}
+					
+				
+				GER = {
+					transfer_state = 85
+					transfer_state = 86
+					transfer_state = 87
+					transfer_state = 88
+					transfer_state = 90
+					transfer_state = 762
+					transfer_state = 98
+					transfer_state = 10
+					transfer_state = 92
+					transfer_state = 97
+					transfer_state = 807
+					}
+					
+				SOV = {
+					transfer_state = 89
+					transfer_state = 91
+					transfer_state = 93
+					transfer_state = 94
+					transfer_state = 95
+					transfer_state = 96
+					transfer_state = 784
+					}
+					
+					add_resource = {
+						type=oil
+						amount= -185
+						state= 88
+						}
+					add_resource = {
+						type=steel
+						amount= -199
+						state= 88
+						}
+				
+				}
+			}
+
+					
+					
+					
+}	
+
+##############独ソ戦強制始動############
+country_event = {
+	id = newevent.68
+	title = newevent.1.t
+	desc = newevent.1.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	
+	trigger = {
+		GER = { is_ai = yes }
+		has_global_flag = niconico_del
+		GER = { NOT = { has_war_with = SOV } }
+		FRA = { has_capitulated = yes }
+		date > 1939.5.1
+		GER = { has_government = fascism }
+		SOV = { has_government = communism }
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = { # OptionA
+		name = newevent.1.a
+			if = { limit = { GER = { is_ai = yes } }
+				GER = { declare_war_on = {type = annex_everything target = SOV} } 
+				}
+			}
+		
+		}				
+					
+
+
+
+
+##############ベニソデバフ############
+country_event = {
+	id = newevent.69
+	title = newevent.1.t
+	desc = newevent.1.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	
+	trigger = {
+		#SOV = { has_war_with = BNK }
+		#SOV = { is_ai = yes }
+		#BNK = { is_ai = yes }
+		#has_global_flag = niconico_del
+		#is_historical_focus_on = yes
+	}
+	
+	mean_time_to_happen = {
+		days = 99999
+	}
+	
+	option = { # OptionA
+		name = newevent.1.a
+		#BNK = { add_timed_idea = { idea = zako days = 999 } }
+		}
+	}
+
+
+##############ハイパーモード############
+country_event = {
+	id = newevent.72
+	title = newevent.72.t
+	desc = newevent.72.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	hidden = yes
+	option = { # OptionA
+		name = newevent.72.a
+		hidden_effect = {
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = arms_factory
+						level = 10
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = industrial_complex
+						level = 10
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = dockyard
+						level = 10
+						instant_build = yes
+						}
+					}
+					
+					
+				every_country = {
+						add_ideas = hyper_mode
+					}
+					
+					add_research_slot = 3
+					add_political_power = 2000
+					add_manpower = 5000000	
+					every_country = { add_timed_idea = {idea = kenkyuu days = 200} }
+			}
+		
+		}	
+		
+}
+
+
+
+##############敵AIに装備品防具############
+country_event = {
+	id = newevent.74
+	title = newevent.72.t
+	desc = newevent.72.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	
+	
+	option = { # OptionA
+		random_list = {
+			15 = {
+				add_country_leader_trait = AI_bougu1
+				}
+			15 = {
+				add_country_leader_trait = AI_bougu2
+				}
+			15 = {
+				add_country_leader_trait = AI_bougu3
+				}
+			15 = {
+				add_country_leader_trait = AI_bougu4
+				}
+			15 = {
+				add_country_leader_trait = AI_bougu5
+				}
+			15 = {
+				add_country_leader_trait = AI_bougu6
+				}
+			5 = {
+				add_country_leader_trait = AI_bougu7
+				}
+			5 = {
+				add_country_leader_trait = AI_bougu8
+				}
+			}
+		}
+
+}
+
+
+##############敵AIに装備品防具############
+country_event = {
+	id = newevent.76
+	title = newevent.72.t
+	desc = newevent.72.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	
+	
+	option = { # OptionA
+		random_list = {
+			5 = {
+				add_country_leader_trait = AI_bougu1
+				}
+			5 = {
+				add_country_leader_trait = AI_bougu2
+				}
+			15 = {
+				add_country_leader_trait = AI_bougu3
+				}
+			15 = {
+				add_country_leader_trait = AI_bougu4
+				}
+			15 = {
+				add_country_leader_trait = AI_bougu5
+				}
+			15 = {
+				add_country_leader_trait = AI_bougu6
+				}
+			15 = {
+				add_country_leader_trait = AI_bougu7
+				}
+			15 = {
+				add_country_leader_trait = AI_bougu8
+				}
+			}
+		}
+
+}	
+
+
+
+
+##############敵の装備全部剥奪############
+country_event = {
+	id = newevent.77
+	title = newevent.77.t
+	desc = newevent.77.d
+	picture = GFX_event_test
+	
+	hidden = no
+	is_triggered_only = yes
+	
+	
+	
+	option = { # OptionA
+		name = newevent.77.a
+		hidden_effect = {
+		every_country = { if = { limit = { is_ai = yes } 
+			remove_country_leader_trait = AI_buki1
+			remove_country_leader_trait = AI_buki2
+			remove_country_leader_trait = AI_buki3
+			remove_country_leader_trait = AI_buki4
+			remove_country_leader_trait = AI_buki5
+			remove_country_leader_trait = AI_buki6
+			remove_country_leader_trait = AI_buki7
+			remove_country_leader_trait = AI_buki8
+			remove_country_leader_trait = AI_buki9
+			remove_country_leader_trait = AI_buki10
+			remove_country_leader_trait = AI_buki11
+			remove_country_leader_trait = AI_buki12
+			remove_country_leader_trait = AI_buki13
+			remove_country_leader_trait = AI_buki14
+			remove_country_leader_trait = AI_buki15
+			remove_country_leader_trait = AI_bougu1
+			remove_country_leader_trait = AI_bougu2
+			remove_country_leader_trait = AI_bougu3
+			remove_country_leader_trait = AI_bougu4
+			remove_country_leader_trait = AI_bougu5
+			remove_country_leader_trait = AI_bougu6
+			remove_country_leader_trait = AI_bougu7
+			remove_country_leader_trait = AI_bougu8
+					}
+				}
+			set_global_flag = weapon_no
+			#remove_ideas = weapon_no_ai
+			}
+		}
+		
+		
+		option = { # OptionA
+		name = newevent.77.b
+		hidden_effect = {
+			clr_global_flag = weapon_no
+			#remove_ideas = weapon_no_ai
+			}
+		}
+		
+		
+		
+
+}	
+
+
+##############空イベント############
+country_event = {
+	id = newevent.78
+	title = newevent.1.t
+	desc = newevent.1.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	hidden = yes
+	
+	
+	option = { # OptionA
+		
+	}
+	
+}
+
+
+#######ホンシャ撤去######################
+country_event = {
+	id = newevent.1000
+	title = newevent.67.t
+	desc = newevent.67.d
+	picture = GFX_inyume
+	
+
+
+	is_triggered_only = yes
+	hidden = yes
+
+	option = { # OptionA
+		name = newevent.67.b
+			custom_effect_tooltip = newevent.67.b_tt
+				hidden_effect = {
+				set_global_flag = niconico_del
+				POL = { dismantle_faction = yes }
+				
+				#add_threat = 10
+				POL = {
+					end_puppet = NOR
+					end_puppet = SWE
+					end_puppet = DEN
+					end_puppet = TIB
+					end_puppet = CZE
+					
+					every_owned_state = { add_extra_state_shared_building_slots = -5 }
+					
+					every_owned_state = {
+					remove_building = {
+						type = arms_factory
+						level = 10
+					}
+					remove_building = {
+						type = industrial_complex
+						level = 10
+					}
+							}
+					}
+					
+				
+				GER = {
+					transfer_state = 85
+					transfer_state = 86
+					transfer_state = 87
+					transfer_state = 88
+					transfer_state = 90
+					transfer_state = 762
+					transfer_state = 98
+					transfer_state = 10
+					transfer_state = 92
+					#transfer_state = 97
+					transfer_state = 807
+					}
+					
+				SOV = {
+					transfer_state = 89
+					transfer_state = 91
+					transfer_state = 93
+					transfer_state = 94
+					transfer_state = 95
+					transfer_state = 96
+					transfer_state = 784
+					transfer_state = 97
+					}
+				POL = {
+					remove_state_core = 85
+					remove_state_core = 86
+					remove_state_core = 87
+					remove_state_core = 88
+					remove_state_core = 90
+					remove_state_core = 762
+					remove_state_core = 98
+					remove_state_core = 10
+					remove_state_core = 92
+					#remove_state_core = 97
+					remove_state_core = 89
+					remove_state_core = 91
+					remove_state_core = 93
+					remove_state_core = 94
+					remove_state_core = 95
+					remove_state_core = 96
+					remove_state_core = 784
+					remove_state_core = 97
+					}
+					
+					
+					add_resource = {
+						type=oil
+						amount= -185
+						state= 88
+						}
+					add_resource = {
+						type=steel
+						amount= -199
+						state= 88
+						}
+				
+				}
+			}
+
+					
+					
+					
+}
+
+
+
+
+#######ホンシャ存在######################
+country_event = {
+	id = newevent.1001
+	title = newevent.67.t
+	desc = newevent.67.d
+	picture = GFX_inyume
+	
+
+
+	is_triggered_only = yes
+	hidden = yes
+
+	
+	
+	
+	option = { # OptionA
+		name = newevent.67.a		
+			hidden_effect = {
+				#ニコニコホンシャのニュースを流す
+			every_country ={ 
+			limit = { is_ai = no NOT = { has_global_flag = niconico_del }}
+			country_event = newevent.49 }
+			#POL = { country_event = newevent.50 }
+		
+		
+		
+				#ノーマルニコニコホンシャ師団追加
+				every_country ={ 
+				limit = { difficulty > 1 difficulty < 3}
+				country_event = newevent.53 }
+				#ハードニコニコホンシャ師団追加
+				every_country ={ 
+				limit = { difficulty > 2 difficulty < 4}
+				country_event = newevent.55 }
+				#ベリーハードニコニコホンシャ師団追加
+				every_country ={ 
+				limit = { difficulty > 3 difficulty < 5}
+				country_event = newevent.54 }
+				}						
+			}	
+}
+
+
+
+#######真ホンシャ存在######################
+country_event = {
+	id = newevent.1002
+	title = newevent.67.t
+	desc = newevent.67.d
+	picture = GFX_inyume
+	
+
+
+	is_triggered_only = yes
+	hidden = yes
+
+	
+	
+	
+	option = { # OptionA
+		name = newevent.67.a		
+			hidden_effect = {
+			
+						
+						
+			POL = {
+				every_owned_state = {add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+						type = infrastructure
+						level = 10
+						instant_build = yes
+						}
+					}
+				}
+						
+					
+
+
+
+		set_technology = {
+			main_battle_tank = 1
+			mechanised_infantry = 1
+			mechanised_infantry2 = 1
+			mechanised_infantry3 = 1
+			super_heavy_tank = 1 #Maus
+			super_heavy_td = 1
+			super_heavy_art = 1
+			super_heavy_spaa = 1
+			early_fighter = 1
+			cv_early_fighter = 1
+			fighter1 = 1
+			cv_fighter1 = 1
+			fighter2 = 1
+			cv_fighter2 = 1
+			fighter3 = 1
+			cv_fighter3 = 1
+			jet_fighter1 = 1
+			jet_fighter2 = 1
+			CAS1 = 1
+			cv_CAS1 = 1
+			CAS2 = 1
+			cv_CAS2 = 1
+			CAS3 = 1
+			cv_CAS3 = 1
+			naval_bomber1 = 1
+			cv_naval_bomber1 = 1
+			naval_bomber2 = 1
+			cv_naval_bomber2 = 1
+			naval_bomber3 = 1
+			cv_naval_bomber3 = 1
+			early_bomber = 1
+			heavy_fighter1 = 1
+			heavy_fighter2 = 1
+			heavy_fighter3 = 1
+			tactical_bomber1 = 1
+			tactical_bomber2 = 1
+			tactical_bomber3 = 1
+			jet_tactical_bomber1 = 1
+			jet_tactical_bomber2 = 1
+			strategic_bomber1 = 1
+			strategic_bomber2 = 1
+			strategic_bomber3 = 1
+			jet_strategic_bomber1 = 1
+			suicide_craft = 1
+				}
+			
+					POL = { load_oob = HoC_pol_shin }
+					POL = { load_oob = HoC_pol_shin }
+					POL = { load_oob = HoC_pol_shin }
+					POL = { load_oob = HoC_pol_shin }
+					POL = { load_oob = HoC_pol_shin }
+					
+					POL = {
+						random_list = {
+							50 = {
+							add_ideas = pol_sun
+							}
+							50 = {
+							add_ideas = pol_moon
+							}
+						}
+						add_ideas = pol_gingamari
+						
+						
+						random_list = {
+							50 = {
+								create_country_leader = {
+									name = "POL_INYM_B"
+									desc = "POLITICS_WLADYSLAW_SIKORSKI_DESC"
+									picture = "GFX_inym"
+									expire = "1965.1.1"
+									ideology = oligarchism
+									traits = {
+										boss_inyume AI_buki_pol POL_nuke_weak
+										}
+									}
+								}
+							50 = {
+								create_country_leader = {
+									name = "POL_INYM_C"
+									desc = "POLITICS_WLADYSLAW_SIKORSKI_DESC"
+									picture = "GFX_inym"
+									expire = "1965.1.1"
+									ideology = oligarchism
+									traits = {
+										boss_inyume  AI_bougu_por POL_nuke_weak
+										}
+									}
+								}
+							}
+						
+						
+						
+						POL = {
+						every_owned_state = {add_extra_state_shared_building_slots = 1
+							add_building_construction = {
+								type = nuclear_reactor
+								level = 1
+								instant_build = yes
+								}
+							}
+						every_owned_state = {add_extra_state_shared_building_slots = 15
+							add_building_construction = {
+								type = arms_factory
+								level = 15
+								instant_build = yes
+								}
+							}
+						every_owned_state = {add_extra_state_shared_building_slots = 15
+							add_building_construction = {
+								type = industrial_complex
+								level = 15
+								instant_build = yes
+								}
+							}
+						every_owned_state = {add_extra_state_shared_building_slots = 15
+							add_building_construction = {
+								type = dockyard
+								level = 30
+								instant_build = yes
+								}
+							}
+						every_owned_state = {add_extra_state_shared_building_slots = 15
+							set_building_level = {
+								type = bunker
+								level = 10
+								province = {
+									all_provinces = yes
+									limit_to_border = yes
+									}
+								}	
+							}
+						}
+						
+						}
+				#ニコニコホンシャのニュースを流す
+			every_country ={ 
+			limit = { is_ai = no NOT = { has_global_flag = niconico_del }}
+			country_event = newevent.49 }
+				#POL = { country_event = newevent.50 }	
+			}
+		}
+}
+
+
+
+
+##############GERvsSOV############
+country_event = {
+	id = newevent.90
+	title = newevent.1.t
+	desc = newevent.1.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	
+	trigger = {
+		GER = { has_war_with = SOV }
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = { # OptionA
+		name = newevent.1.a
+		#news_event = { hours = 1 id = news2.57 }
+		random_country = { limit = { is_ai = no }
+				country_event = { id = HoC_super.26}
+			}
+		}
+	}	
+	
+	
+	
+	
+##############TURvsISR############
+country_event = {
+	id = newevent.91
+	title = newevent.1.t
+	desc = newevent.1.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	
+	trigger = {
+		TUR = { has_war_with = ISR }
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = { # OptionA
+		name = newevent.1.a
+			random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.27}
+				}
+		}
+		
+		
+	}
+
+
+
+
+##############ガバ物理ニュース############
+country_event = {
+	id = newevent.92
+	title = newevent.1.t
+	desc = newevent.1.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	
+	trigger = {
+		tag = ITA
+		date > 1936.5.1
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = newevent.1.a
+		news_event = { hours = 1 id = news2.99 }
+		}
+	}	
+
+
+
+
+##############BNKvsSOV############
+country_event = {
+	id = newevent.93
+	title = newevent.1.t
+	desc = newevent.1.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	
+	trigger = {
+		BNK = { has_war_with = SOV }
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = { # OptionA
+		name = newevent.1.a
+		news_event = { hours = 1 id = news2.100 }
+		}
+	}	
+	
+	
+	

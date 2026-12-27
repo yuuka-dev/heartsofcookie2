@@ -1,0 +1,1390 @@
+
+hoc_bra_amerika = {
+
+	bra_joker_d_1 = {
+
+	
+		icon = GFX_generic_foreign_policy
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			NOT = { has_country_flag = bra_jikkou }
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+				
+		}
+		
+		
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		cost = 125
+		
+		
+		modifier = {
+			political_power_factor = 0.25
+			consumer_goods_factor = -0.03
+			industrial_capacity_factory = 0.25
+			industry_repair_factor = 1
+			local_resources_factor = 0.4
+			production_speed_buildings_factor = 0.3
+			research_speed_factor = 0.1
+		}
+
+		days_remove = 30
+		days_re_enable = 0
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = 50 }
+			 set_country_flag = bra_jikkou
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			  
+			hidden_effect = {
+				random_list = {
+					35 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					65 = {
+					}
+				}
+			}
+			
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 10
+
+		}
+	}
+	
+	
+	
+	
+	
+	bra_joker_d_2 = {
+
+	
+		icon = GFX_generic_foreign_policy
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			NOT = { has_country_flag = bra_jikkou }
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+				
+		}
+		
+		
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		cost = 75
+		
+		
+		modifier = {
+			political_power_factor = 0.05
+			consumer_goods_factor = 0.01
+			industrial_capacity_factory = 0.10
+			industry_repair_factor = 0.25
+			local_resources_factor = 0.05
+			production_speed_buildings_factor = 0.10
+			research_speed_factor = 0.01
+		}
+
+		days_remove = 30
+		days_re_enable = 0
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = 100 }
+			 set_country_flag = bra_jikkou
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			  
+			 hidden_effect = {
+				random_list = {
+					50 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					50 = {
+					}
+				}
+			}
+			
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 5
+
+		}
+	}
+	
+	
+	
+	
+	bra_joker_d_3 = {
+
+	
+		icon = GFX_generic_foreign_policy
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			NOT = { has_country_flag = bra_jikkou }
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+				
+		}
+		
+		
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		cost = 25
+		
+		
+		modifier = {
+			political_power_factor = -0.05
+			consumer_goods_factor = 0.05
+			industrial_capacity_factory = -0.20
+			industry_repair_factor = -0.25
+			local_resources_factor = -0.20
+			production_speed_buildings_factor = -0.25
+			research_speed_factor = -0.05
+		}
+
+		days_remove = 30
+		days_re_enable = 0
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = 200 }
+			 set_country_flag = bra_jikkou
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			  
+			 hidden_effect = {
+				random_list = {
+					70 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					30 = {
+					}
+				}
+			}
+			
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 0
+			
+		}
+	}
+	
+	
+	
+	bra_joker_d_LaR_1 = {
+
+	
+		icon = GFX_decision_revolt
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			NOT = { has_country_flag = bra_jikkou }
+			network_national_coverage = {
+				target = USA
+				value > 25
+			}
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+			has_dlc = "La Resistance"
+				
+		}
+		
+		
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		cost = 175
+		
+		
+		modifier = {
+			political_power_factor = 0.25
+			consumer_goods_factor = -0.05
+			industrial_capacity_factory = 0.20
+			industry_repair_factor = 0.25
+			local_resources_factor = 0.5
+			production_speed_buildings_factor = 0.2
+			research_speed_factor = 0.05
+		}
+
+		days_remove = 30
+		days_re_enable = 30
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = 65 }
+			 set_country_flag = bra_jikkou
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			  
+			hidden_effect = {
+				random_list = {
+					60 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					40 = {
+					}
+				}
+			}
+			
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 20
+
+		}
+	}
+	
+	
+	
+	bra_joker_d_LaR_2 = {
+
+	
+		icon = GFX_decision_revolt
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			NOT = { has_country_flag = bra_jikkou }
+			network_national_coverage = {
+				target = USA
+				value > 50
+			}
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+			has_dlc = "La Resistance"
+				
+		}
+		
+		
+		
+		fire_only_once = yes
+		fixed_random_seed = no
+		cost = 500
+		
+		
+		modifier = {
+			political_power_factor = 0.75
+			consumer_goods_factor = -0.10
+			industrial_capacity_factory = 0.60
+			industry_repair_factor = 1
+			local_resources_factor = 1.5
+			production_speed_buildings_factor = 0.8
+			research_speed_factor = 0.15
+		}
+
+		days_remove = 90
+		#days_re_enable = 120
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = 200 }
+			 set_country_flag = bra_jikkou
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			  
+			 hidden_effect = {
+				random_list = {
+					70 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					30 = {
+					}
+				}
+			}
+			
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 50
+
+		}
+	}
+	
+	
+	
+	bra_joker_d_LaR_3 = {
+
+	
+		icon = GFX_decision_revolt
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			NOT = { has_country_flag = bra_jikkou }
+			network_national_coverage = {
+				target = USA
+				value > 75
+			}
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+			has_dlc = "La Resistance"
+				
+		}
+		
+		
+		
+		fire_only_once = yes
+		fixed_random_seed = no
+		cost = 800
+		
+		
+		modifier = {
+			political_power_factor = 1
+			consumer_goods_factor = -0.25
+			industrial_capacity_factory = 1
+			industry_repair_factor = 1
+			local_resources_factor = 2
+			production_speed_buildings_factor = 2
+			research_speed_factor = 0.35
+		}
+
+		days_remove = 90
+		#days_re_enable = 120
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = 500 }
+			 set_country_flag = bra_jikkou
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			  
+			 hidden_effect = {
+				random_list = {
+					100 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					0 = {
+					}
+				}
+			}
+			add_ideas = bra_vs_usa_ideas
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 100
+
+		}
+	}
+	
+	
+	bra_joker_d_4 = {
+
+	
+		icon = eng_trade_unions_support
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			NOT = { has_country_flag = bra_jikkou }
+			ARG = { is_in_faction_with = BRA }
+			ARG = { is_ai = yes }
+			is_faction_leader = yes
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+			ARG = { is_in_faction_with = BRA }
+				
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 250
+		
+		
+		modifier = {
+			political_power_factor = 0.5
+			consumer_goods_factor = -0.06
+		}
+
+		days_remove = 30
+		days_re_enable = 30
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = 75 }
+			 set_country_flag = bra_jikkou
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			  
+			 hidden_effect = {
+				random_list = {
+					45 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					55 = {
+					}
+				}
+			}
+			
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 15
+			
+		}
+	}
+	
+	
+	
+	
+	bra_joker_d_5 = {
+
+	
+		icon = eng_trade_unions_support
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			NOT = { has_country_flag = bra_jikkou }
+			PRU = { is_in_faction_with = BRA }
+			PRU = { is_ai = yes }
+			is_faction_leader = yes
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+			PRU = { is_in_faction_with = BRA }
+				
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 250
+		
+		
+		modifier = {
+			political_power_factor = 0.20
+			consumer_goods_factor = -0.03
+			production_speed_buildings_factor = 0.25
+			research_speed_factor = 0.05
+		}
+
+		days_remove = 30
+		days_re_enable = 30
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = 50 }
+			 set_country_flag = bra_jikkou
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			  
+			 hidden_effect = {
+				random_list = {
+					50 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					60 = {
+					}
+				}
+			}
+			
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 15
+			
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	bra_joker_d_6 = {
+
+	
+		icon = eng_trade_unions_support
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			NOT = { has_country_flag = bra_jikkou }
+			VEN = { is_in_faction_with = BRA }
+			VEN = { is_ai = yes }
+			is_faction_leader = yes
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+			VEN = { is_in_faction_with = BRA }
+				
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 250
+		
+		
+		modifier = {
+			industry_repair_factor = 0.35
+			local_resources_factor = 0.25
+			production_speed_buildings_factor = 0.20
+			research_speed_factor = 0.04
+		}
+
+		days_remove = 30
+		days_re_enable = 30
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = 100 }
+			 set_country_flag = bra_jikkou
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			 
+			hidden_effect = {
+				random_list = {
+					65 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					35 = {
+					}
+				}
+			}
+			
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 15
+			
+		}
+	}
+	
+	
+	
+	
+	bra_joker_d_7 = {
+
+	
+		icon = eng_trade_unions_support
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			NOT = { has_country_flag = bra_jikkou }
+			BOL = { is_in_faction_with = BRA }
+			BOL = { is_ai = yes }
+			is_faction_leader = yes
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+			BOL = { is_in_faction_with = BRA }
+				
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 250
+		
+		
+		modifier = {
+			political_power_factor = 0.5
+				consumer_goods_factor = -0.06
+				industrial_capacity_factory = 0.40
+				industry_repair_factor = 1
+				local_resources_factor = 0.8
+				production_speed_buildings_factor = 0.5
+				research_speed_factor = 0.12
+		}
+
+		days_remove = 30
+		days_re_enable = 30
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = 100 }
+			 set_country_flag = bra_jikkou
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			 
+			hidden_effect = {
+				random_list = {
+					35 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					65 = {
+					}
+				}
+			}
+			
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 25
+			
+		}
+	}
+	
+	
+	
+	
+	
+	bra_joker_d_8 = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			#NOT = { has_country_flag = bra_jikkou }
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+			check_variable = { bra_point > 49 }
+				
+		}
+		
+		
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		cost = 50
+		
+		
+		modifier = {
+
+		}
+
+		days_remove = 10
+		days_re_enable = 0
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = -50 }
+			#set_country_flag = bra_jikkou
+			 add_manpower = 250000
+			 custom_effect_tooltip = bra_joker_d_8_tt
+		}
+		
+		 remove_effect = {
+             #clr_country_flag = bra_jikkou
+			  
+			hidden_effect = {
+				random_list = {
+					30 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					70 = {
+					}
+				}
+			}
+			
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 0
+			
+			
+			modifier = {
+			factor = 10
+			has_manpower < 1000
+			}
+
+		}
+		
+	}
+	
+	
+	
+	
+	bra_joker_d_9 = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			NOT = { has_war_with = USA }
+			#NOT = { has_country_flag = bra_jikkou }
+		}
+
+		visible = {#ディシジョンが見える条件
+			NOT = { has_war_with = USA }
+			has_global_flag = nanbei_arasoi
+			BRA = { 
+					NOT = { has_completed_focus = bra_joker_36 }
+					NOT = { has_completed_focus = bra_joker_37 }
+					NOT = { has_completed_focus = bra_joker_74 }
+					NOT = { has_completed_focus = bra_joker_75 }
+				}
+			check_variable = { bra_point > 99 }
+				
+		}
+		
+		
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		cost = 0
+		
+		
+		modifier = {
+
+		}
+
+		days_remove = 10
+		days_re_enable = 0
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = -100 }
+			#set_country_flag = bra_jikkou
+			 add_political_power = 150
+			 custom_effect_tooltip = bra_joker_d_9_tt
+		}
+		
+		 remove_effect = {
+             #clr_country_flag = bra_jikkou
+			  
+			hidden_effect = {
+				random_list = {
+					20 = {
+						random_list = {
+							5 = { country_event = { id = new_bra.40 days = 0 } }
+							15 = { country_event = { id = new_bra.41 days = 0 } }
+							15 = { country_event = { id = new_bra.42 days = 0 } }
+							10 = { country_event = { id = new_bra.43 days = 0 } }
+							10 = { country_event = { id = new_bra.44 days = 0 } }
+							10 = { country_event = { id = new_bra.45 days = 0 } }
+							10 = { country_event = { id = new_bra.46 days = 0 } }
+							10 = { country_event = { id = new_bra.47 days = 0 } }
+							10 = { country_event = { id = new_bra.48 days = 0 } }
+							10 = { country_event = { id = new_bra.49 days = 0 } }
+							15 = { country_event = { id = new_bra.50 days = 0 } }
+						}
+					}
+					80 = {
+					}
+				}
+			}
+			
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+	}
+	
+	
+	
+	
+	
+	bra_joker_d_10 = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			has_war_with = USA
+			NOT = { has_country_flag = bra_jikkou }
+			check_variable = { bra_point > 199 }
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_war_with = USA
+			has_global_flag = nanbei_arasoi
+			check_variable = { bra_point > 199 }
+		}
+		
+		
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		cost = 0
+		
+		
+		modifier = {
+			political_power_factor = 0.75
+			consumer_goods_factor = -0.10
+			industrial_capacity_factory = 0.60
+			industry_repair_factor = 1
+			local_resources_factor = 1.5
+			production_speed_buildings_factor = 0.8
+			research_speed_factor = 0.15
+		}
+
+		days_remove = 75
+		days_re_enable = 0
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = -200 }
+			 set_country_flag = bra_jikkou
+			 custom_effect_tooltip = bra_joker_d_10_tt
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 25
+		}
+		
+	}
+	
+	
+	
+	bra_joker_d_11 = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+			
+		}
+		
+		available = {#使用するための条件			
+			has_war_with = USA
+			NOT = { has_country_flag = bra_jikkou }
+			check_variable = { bra_point > 199 }
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_war_with = USA
+			has_global_flag = nanbei_arasoi
+			check_variable = { bra_point > 199 }
+		}
+		
+		
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		cost = 0
+		
+		
+		modifier = {
+			army_attack_factor = 0.75
+			army_defence_factor = 0.75
+			army_speed_factor = 0.10
+			attrition = -0.25
+			army_morale_factor = 0.50
+			land_reinforce_rate = 0.15
+		}
+
+		days_remove = 75
+		days_re_enable = 0
+		
+		
+		complete_effect = {
+			 add_to_variable = { var = bra_point value = -200 }
+			 set_country_flag = bra_jikkou
+			 custom_effect_tooltip = bra_joker_d_11_tt
+		}
+		
+		 remove_effect = {
+             clr_country_flag = bra_jikkou
+			
+         }
+		
+		
+		ai_will_do = {
+			factor = 33
+		}
+		
+	}
+	
+	
+	
+
+
+	
+}
+
+
+
+
+
+hoc_sz_joker = {
+
+	
+	
+	joker_skill1 = {
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = BRA
+				has_completed_focus = bra_myourenji_14
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = BRA
+				has_completed_focus = bra_myourenji_14
+		}
+		
+		fire_only_once = no
+		
+		cost = 100
+		days_remove = 14
+		days_re_enable = 40
+		
+		remove_effect = {
+          }
+		
+		modifier = {
+			army_speed_factor = 0.05
+			army_attack_factor = 0.50
+			army_defence_factor = 0.50
+		}
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	joker_skill2 = {
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = BRA
+				has_completed_focus = bra_myourenji_16
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = BRA
+				has_completed_focus = bra_myourenji_16
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 20
+		days_re_enable = 50
+		
+		remove_effect = {
+          }
+		
+		modifier = {
+			navy_carrier_air_attack_factor = 0.10
+			navy_carrier_air_targetting_factor 0.10
+			navy_carrier_air_agility_factor = 0.10
+			navy_capital_ship_attack_factor = 0.10
+			navy_capital_ship_defence_factor = 0.10
+			navy_submarine_attack_factor = 0.1
+			navy_submarine_defence_factor = 0.1
+			navy_screen_attack_factor = 0.10
+			navy_screen_defence_factor = 0.10
+		}
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	
+	joker_skill3 = {
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = BRA
+				has_completed_focus = bra_myourenji_17
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = BRA
+				has_completed_focus = bra_myourenji_17
+		}
+		
+		fire_only_once = no
+		
+		cost = 100
+		days_remove = 20
+		days_re_enable = 50
+		
+		remove_effect = {
+          }
+		
+		modifier = {
+			army_speed_factor = -0.10
+			army_attack_factor = 5
+			army_defence_factor = -0.50
+		}
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+}

@@ -1,0 +1,223 @@
+﻿division_template = {
+				name = "編集者達" 
+
+				regiments = {
+					hensyuusya = { x = 0 y = 0 }
+					hensyuusya = { x = 0 y = 1 }
+					hensyuusya = { x = 0 y = 2 }
+					hensyuusya = { x = 0 y = 3 }
+					hensyuusya = { x = 0 y = 4 }
+					
+					hensyuusya = { x = 1 y = 0 }
+					hensyuusya = { x = 1 y = 1 }
+					hensyuusya = { x = 1 y = 2 }
+					hensyuusya = { x = 1 y = 3 }
+					hensyuusya = { x = 1 y = 4 }
+					
+					hensyuusya = { x = 2 y = 0 }
+					hensyuusya = { x = 2 y = 1 }
+					hensyuusya = { x = 2 y = 2 }
+					hensyuusya = { x = 2 y = 3 }
+					hensyuusya = { x = 2 y = 4 }
+					
+					hensyuusya = { x = 3 y = 0 }
+					hensyuusya = { x = 3 y = 1 }
+					hensyuusya = { x = 3 y = 2 }
+					hensyuusya = { x = 3 y = 3 }
+					hensyuusya = { x = 3 y = 4 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+
+units = {
+	division = {
+		name = "編集者達"
+		location = 9281
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 11264
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 11233
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 11388
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 247
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 3234
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 3395
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 11493
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6513
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 11402
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 11468
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 9375
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 9238
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 9264
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 9320
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6389
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6389
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6325
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6325
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 3326
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 3326
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 9347
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6377
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6377
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6377
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6389
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6389
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6389
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6389
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6325
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}
+division = {
+		name = "編集者達"
+		location = 6325
+		division_template = "編集者達"
+		start_experience_factor = 5
+	}	
+}

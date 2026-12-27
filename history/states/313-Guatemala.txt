@@ -1,0 +1,39 @@
+
+state={
+	id=313
+	name="STATE_313"
+	manpower = 6571000
+	resources={
+		oil=40 # was: 6
+	}
+	
+	state_category = megalopolis3
+
+	history={
+		owner = HON
+		buildings = {
+			infrastructure = 9
+			arms_factory = 15
+			industrial_complex = 15 
+			air_base = 1
+			10886 = {
+				naval_base = 1
+			}
+			13085 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = HON
+		victory_points = {
+			10886 3 
+		}
+
+	}
+
+	provinces={
+		4991 10842 10886 13085 
+	}
+	
+	local_supplies=0.0
+	
+}

@@ -1,0 +1,176 @@
+﻿division_template = {
+				name = "プロジェクター" 
+				is_locked = yes
+
+				regiments = {
+					eng_inf = { x = 0 y = 0 }
+					eng_inf = { x = 0 y = 1 }
+					eng_inf = { x = 0 y = 2 }
+					eng_inf = { x = 0 y = 3 }
+					eng_inf = { x = 0 y = 4 }
+					
+					eng_inf = { x = 1 y = 0 }
+					eng_inf = { x = 1 y = 1 }
+					eng_inf = { x = 1 y = 2 }
+					eng_inf = { x = 1 y = 3 }
+					eng_inf = { x = 1 y = 4 }
+					
+					eng_inf = { x = 2 y = 0 }
+					eng_inf = { x = 2 y = 1 }
+					eng_inf = { x = 2 y = 2 }
+					eng_inf = { x = 2 y = 3 }
+					eng_inf = { x = 2 y = 4 }
+					
+					eng_inf = { x = 3 y = 0 }
+					eng_inf = { x = 3 y = 1 }
+					eng_inf = { x = 3 y = 2 }
+					eng_inf = { x = 3 y = 3 }
+					eng_inf = { x = 3 y = 4 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+
+units = {
+	division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}
+division = {
+		name = "プロジェクター"
+		location = 9297
+		division_template = "プロジェクター"
+		start_experience_factor = 5
+	}	
+}

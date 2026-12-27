@@ -1,0 +1,459 @@
+ideas = {
+	country = {
+		######ここから追加
+		sz_assei = {
+			picture = generic_intel_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+					political_power_factor = 0.15
+					send_volunteer_size = 25
+					send_volunteers_tension = -0.75
+					production_speed_arms_factory_factor = 0.25
+					production_speed_industrial_complex_factor = -0.25
+					local_resources_factor = 0.10
+					consumer_goods_factor = -0.05
+				}
+			
+		}
+		
+		
+		sz_trriger_happy = {
+			picture = generic_purge
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+					army_attack_factor = 0.55
+					army_defence_factor = 0.15
+					attrition = 0.15
+				}
+			
+		}
+		
+		
+		sz_wolf = {
+			picture = generic_purge
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+					army_speed_factor = 0.10
+					acclimatization_cold_climate_gain_factor = 0.40
+					acclimatization_hot_climate_gain_factor = 0.40
+					#terrain_penalty_reduction  = 0.5
+				}
+			
+		}
+		
+		
+		kowaiyukuri2 = {
+			picture = kowaiyukuri
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+					army_attack_factor = 0.75
+				}
+			
+		}
+		
+		
+		sz_seapa = {
+			picture = generic_the_london_naval_treaty
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+					invasion_preparation = -0.35
+					amphibious_invasion = 0.35
+				}
+			
+		}
+		
+		
+		sz_saiko = {
+			picture = tot_economic_mobilisation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			
+			targeted_modifier = {tag = POL attack_bonus_against = 1.5}
+			targeted_modifier = {tag = POL defense_bonus_against = 1.5}
+			
+			
+				modifier = {
+					army_attack_factor = 0.55
+					army_defence_factor = 0.55
+				}
+			
+		}
+		
+		
+		sz_tetsueidan = {
+			picture = FRA_scw_intervention_republicans_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					army_attack_factor = 0.25
+					army_defence_factor = 0.20
+					army_morale_factor = 0.15
+					army_org_Factor = 0.20
+					planning_speed = 0.25
+					max_planning = 0.25
+					training_time_army_factor = -0.1
+				}
+			
+		}
+		
+		
+		
+		sz_zangou = {
+			picture = ast_naval_auxiliary_patrol
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					dig_in_speed_factor = 0.50
+					max_dig_in = 5
+				}
+			
+		}
+		
+		
+		sz_kikou = {
+			picture = generic_acquire_tanks
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					army_armor_attack_factor = 0.45
+					army_armor_defence_factor = 0.50
+					army_armor_speed_factor = 0.05
+					motorized_attack_factor = 0.45
+					motorized_defence_factor = 0.35
+				}
+			
+		}
+		
+		
+		sz_hohei = {
+			picture = generic_acquire_tanks
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					army_infantry_attack_factor = 0.45
+					army_infantry_defence_factor = 0.50
+					cavalry_attack_factor = 0.40
+					cavalry_defence_factor = 0.35
+				}
+			
+		}
+		
+		
+		sz_erite = {
+			picture = general_staff
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					political_power_factor = 0.25
+					conscription = 0.025
+					max_planning = 0.25
+				}
+			
+		}
+		
+		rrn_rira_zura = {
+			picture = cze_divided_nation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					political_power_factor = -0.25
+					production_speed_buildings_factor = -0.15
+					industrial_capacity_factory = -0.1
+					consumer_goods_factor = 0.05
+				}
+			
+		}
+		
+		
+		rrn_power = {
+			picture = hun_hungarian_monarchy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					stability_weekly = 0.025
+					war_support_weekly = 0.025
+					special_forces_min = 7000
+					defensive_war_stability_factor = 0.2
+					offensive_war_stability_factor = 0.2
+					mobilization_speed = 1
+				}
+			
+		}
+		
+		
+		rom_rrn_7 = {
+			picture = civilian_economy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					consumer_goods_factor = -0.05
+				}
+			
+		}
+		
+		
+		rrn_fan1 = {
+			picture = extensive_conscription
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					industrial_capacity_factory = 0.15
+					production_speed_buildings_factor = 0.20
+					consumer_goods_factor = -0.05
+				}
+			
+		}
+		
+		
+		rrn_g = {
+			picture = fairey_aviation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					army_defence_factor = 0.75
+					army_attack_factor = 0.15
+				}
+			
+		}
+		
+		
+		rrn_rira = {
+			picture = jap_interservice_rivalry_army_dominant
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					land_reinforce_rate = 0.10
+					army_attack_factor = 0.15
+					army_defence_factor = 0.15
+					army_org = 10
+					supply_consumption_factor = -0.20
+					air_close_air_support_attack_factor = 0.02
+					air_air_superiority_attack_factor = 0.02
+					air_interception_attack_factor = 0.02
+					naval_strike_attack_factor = 0.02
+					air_strategic_bomber_attack_factor = 0.01
+					air_cas_present_factor = 0.1
+				}
+			
+		}
+		
+		
+		rrn_zura = {
+			picture = jap_interservice_rivalry_navy_strengthened
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					political_power_factor = 0.15
+					production_factory_max_efficiency_factor = 0.1
+					line_change_production_efficiency_factor = 0.2
+					production_speed_buildings_factor = 0.1
+					industrial_capacity_factory = 0.1
+					industrial_capacity_dockyard = 0.2
+					production_factory_efficiency_gain_factor = 0.05
+					production_factory_start_efficiency_factor = 0.05
+				}
+			
+		}
+		
+		
+		rrn_dark = {
+			picture = the_war_to_end_all_wars
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					army_armor_attack_factor = 0.25
+					army_armor_defence_factor = 0.20
+					army_artillery_attack_factor = 0.40
+					army_artillery_defence_factor = 0.35
+					special_forces_attack_factor = 0.55
+					special_forces_defence_factor = 0.40
+				}
+			
+		}
+		
+		
+		rrn_f = {
+			picture = idea_fairey_aviation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					army_attack_factor = 0.75
+					army_defence_factor = 0.15
+				}
+			
+		}
+		
+		
+		yarukinashi = {
+			picture = great_depression
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+				modifier = {
+					stability_factor = -0.40
+					war_support_factor = -0.40
+					max_command_power = -1750
+					army_org_Factor = -0.35
+					army_morale_factor = -0.25
+					army_attack_factor = -0.55
+				}
+			
+		}
+
+		
+	}
+	
+}
+		

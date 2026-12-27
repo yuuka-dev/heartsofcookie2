@@ -1,0 +1,474 @@
+ideas = {
+		sensya_idea = {
+		law = yes
+		
+		sensya_1 = {
+			picture = sensya_1
+			
+		
+			cost = 150
+			
+			available = {
+				NOT = { has_country_flag = sensya_1_tt }
+				OR = {
+					has_tech = basic_light_tank
+					has_tech = basic_light_tank_chassis
+				}
+				
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.13 }
+					}
+				custom_effect_tooltip = sensya_1_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		sensya_2 = {
+			picture = sensya_2
+			
+		
+			cost = 150
+			
+			available = {
+				NOT = { has_country_flag = sensya_2_tt }
+				OR = {
+					has_tech = basic_light_tank
+					has_tech = basic_light_tank_chassis
+				}
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.14 }
+					}
+				custom_effect_tooltip = sensya_2_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		sensya_3 = {
+			picture = sensya_3
+			
+		
+			cost = 150
+			
+			available = {
+				NOT = { has_country_flag = sensya_3_tt }
+				OR = {
+					has_tech = basic_light_tank
+					has_tech = basic_light_tank_chassis
+				}
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.15 }
+					}
+				custom_effect_tooltip = sensya_3_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		sensya_4 = {
+			picture = sensya_4
+			
+		
+			cost = 200
+			
+			available = {
+				NOT = { has_country_flag = sensya_4_tt }
+				OR = {
+					has_tech = basic_heavy_tank
+					has_tech = improved_heavy_tank
+					has_tech = advanced_heavy_tank
+					has_tech = basic_heavy_tank_chassis
+					has_tech = advanced_heavy_tank_chassis
+					has_tech = improved_heavy_tank_chassis
+					}
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.16 }
+					}
+				custom_effect_tooltip = sensya_4_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		sensya_5 = {
+			picture = sensya_5
+			
+		
+			cost = 300
+			
+			available = {
+				NOT = { has_country_flag = sensya_5_tt }
+				OR = {
+					has_tech = basic_medium_tank
+					has_tech = improved_medium_tank 
+					has_tech = advanced_medium_tank
+					has_tech = basic_medium_tank_chassis
+					has_tech = improved_medium_tank_chassis
+					has_tech = advanced_medium_tank_chassis
+					}
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.17 }
+					}
+				custom_effect_tooltip = sensya_5_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		sensya_6 = {
+			picture = sensya_6
+			
+		
+			cost = 500
+			
+			available = {
+				NOT = { has_country_flag = sensya_6_tt }
+				OR = {
+					has_tech = basic_heavy_tank
+					has_tech = improved_heavy_tank
+					has_tech = advanced_heavy_tank
+					has_tech = basic_heavy_tank_chassis
+					has_tech = advanced_heavy_tank_chassis
+					has_tech = improved_heavy_tank_chassis
+					}
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.18 }
+					}
+				custom_effect_tooltip = sensya_6_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		sensya_7 = {
+			picture = sensya_7
+			
+		
+			cost = 500
+			
+			available = {
+				NOT = { has_country_flag = sensya_7_tt }
+				OR = {
+					has_tech = basic_medium_tank
+					has_tech = improved_medium_tank 
+					has_tech = advanced_medium_tank
+					has_tech = basic_medium_tank_chassis
+					has_tech = improved_medium_tank_chassis
+					has_tech = advanced_medium_tank_chassis
+					}
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.19 }
+					}
+				custom_effect_tooltip = sensya_7_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		sensya_8 = {
+			picture = sensya_8
+			
+		
+			cost = 600
+			
+			available = {
+				NOT = { has_country_flag = sensya_8_tt }
+				OR = {
+					has_tech = basic_heavy_tank
+					has_tech = improved_heavy_tank
+					has_tech = advanced_heavy_tank
+					has_tech = basic_heavy_tank_chassis
+					has_tech = advanced_heavy_tank_chassis
+					has_tech = improved_heavy_tank_chassis
+					}
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.20 }
+					}
+				custom_effect_tooltip = sensya_8_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		sensya_9 = {
+			picture = sensya_9
+			
+		
+			cost = 450
+			
+			available = {
+				NOT = { has_country_flag = sensya_9_tt }
+				OR = {
+					has_tech = amphibious_tank
+					has_tech = amphibious_tank_chassis
+				}
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.21 }
+					}
+				custom_effect_tooltip = sensya_9_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		sensya_10 = {
+			picture = sensya_10
+			
+		
+			cost = 1000
+			
+			available = {
+				NOT = { has_country_flag = sensya_10_tt }
+				OR = {
+					has_tech = super_heavy_tank
+					has_tech = super_heavy_tank_chassis
+				}
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.22 }
+					}
+				custom_effect_tooltip = sensya_10_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		sensya_11 = {
+			picture = sensya_11
+			
+		
+			cost = 1250
+			
+			available = {
+				NOT = { has_country_flag = sensya_11_tt }
+				OR = {
+					has_tech = main_battle_tank
+					has_tech = main_battle_tank_chassis
+				}
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.23 }
+					}
+				custom_effect_tooltip = sensya_11_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		sensya_12 = {
+			picture = sensya_12
+			
+		
+			cost = 1500
+			
+			available = {
+				NOT = { has_country_flag = sensya_12_tt }
+				OR = {
+					has_tech = main_battle_tank
+					has_tech = main_battle_tank_chassis
+				}
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.24 }
+					}
+				custom_effect_tooltip = sensya_12_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		
+		
+		
+	}
+}

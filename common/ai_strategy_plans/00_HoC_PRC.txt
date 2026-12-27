@@ -1,0 +1,91 @@
+PRC_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = PRC
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = PRC_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = PRC_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		chi_prc_main_vvan_jnpi1
+		chi_prc_main_vvan_jnpi2
+		chi_prc_main10
+		chi_prc_main7
+		chi_prc_main4
+		chi_prc_main1
+		chi_prc_main2	#battle
+		chi_prc_main8	#battle
+		chi_prc_main11
+		#
+		chi_prc_vvan1
+		chi_prc_vvan2
+		chi_prc_vvan4
+		chi_prc_vvan5
+		chi_prc_vvan7
+		chi_prc_vvan13
+		chi_prc_vvan14
+		chi_prc_vvan6
+		#
+		chi_prc_kougyou1
+		chi_prc_kougyou2
+		chi_prc_kougyou4
+		chi_prc_kougyou5
+		chi_prc_kougyou6
+		chi_prc_kougyou8
+		chi_prc_kougyou9
+		#
+		#chi_prc_main_vvan_jnpi2
+		chi_prc_main_vvan_jnpi5
+		chi_prc_main_vvan_jnpi6
+		chi_prc_main_vvan_jnpi7
+		chi_prc_main_vvan2
+		chi_prc_main_vvan17
+		chi_prc_main_vvan18
+		chi_prc_main_vvan19
+		chi_prc_main_vvan20
+		chi_prc_main_vvan21
+		chi_prc_main_vvan22
+		chi_prc_main_vvan23
+		chi_prc_main_vvan24
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "JAP"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SOV"			
+		value = 300
+	}
+
+		ai_strategy = {
+		type = antagonize
+		id = "GER"			
+		value = 1500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ENG"			
+		value = 1500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ISR"			
+		value = 1500
+	}
+}

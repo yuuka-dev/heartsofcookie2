@@ -1,0 +1,627 @@
+﻿add_namespace = hpol
+
+
+
+
+
+
+#世界道路化計画
+
+country_event = {
+	id = hpol.1
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+			add_timed_idea = { idea = POL_douro days = 120}
+				}
+		
+}
+
+
+
+
+
+#大恐慌
+country_event = {
+	id = hpol.2
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+			add_timed_idea = { idea = great_depression days = 120}
+				}
+		
+}
+
+
+
+
+#政治力破壊
+country_event = {
+	id = hpol.3
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+			add_political_power = -500
+			add_stability = -0.50
+			add_war_support = -0.50
+				}
+		
+}
+
+
+#工場破壊
+country_event = {
+	id = hpol.4
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+			every_owned_state = { add_extra_state_shared_building_slots = -10 }
+				}
+		
+}
+
+
+#装備品破壊
+country_event = {
+	id = hpol.5
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+			set_equipment_fraction = 0.70
+				}
+		
+}
+
+
+#最終攻撃
+country_event = {
+	id = hpol.6
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+				add_timed_idea = { idea = spy1_sp days = 90 }
+				add_timed_idea = { idea = spy2_sp days = 90 }
+				add_timed_idea = { idea = spy3_sp days = 90 }
+				}
+		
+}
+
+
+
+#核攻撃音声
+country_event = {
+	id = hpol.7
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+			hidden_effect = {
+			sound_effect = "pol_warai"
+			}
+		
+		}
+}
+
+#各国に対する核攻撃
+country_event = {
+	id = hpol.8
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+		if = { limit = { GER = { controls_state = 64 } has_war_with = GER }
+			launch_nuke = {
+					province = 6521
+					state = 64
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { SOV = { controls_state = 219 } has_war_with = SOV }
+			launch_nuke = {
+					province = 6380
+					state = 219
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { USA = { controls_state = 361 } has_war_with = USA }
+			launch_nuke = {
+					province = 3957
+					state = 361
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { ENG = { controls_state = 126 } has_war_with = ENG }
+			launch_nuke = {
+					province = 6103
+					state = 126
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { FRA = { controls_state = 16 } has_war_with = FRA }
+			launch_nuke = {
+					province = 11506
+					state = 16
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { JAP = { controls_state = 282 } has_war_with = JAP }
+			launch_nuke = {
+					province = 1182
+					state = 282
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { ITA = { controls_state = 2 } has_war_with = ITA }
+			launch_nuke = {
+					province = 9904
+					state = 2
+					controller = POL
+					use_nuke = no
+				}
+			}
+		
+		}
+
+}
+country_event = {
+	id = hpol.9
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+		if = { limit = { GER = { controls_state = 58 } has_war_with = GER }
+			launch_nuke = {
+					province = 9347
+					state = 58
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { SOV = { controls_state = 217 } has_war_with = SOV }
+			launch_nuke = {
+					province = 3529
+					state = 217
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { USA = { controls_state = 358 } has_war_with = USA }
+			launch_nuke = {
+					province = 3878
+					state = 358
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { ENG = { controls_state = 128 } has_war_with = ENG }
+			launch_nuke = {
+					province = 9297
+					state = 128
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { FRA = { controls_state = 19 } has_war_with = FRA }
+			launch_nuke = {
+					province = 9737
+					state = 19
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { JAP = { controls_state = 532 } has_war_with = JAP }
+			launch_nuke = {
+					province = 10125
+					state = 532
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { ITA = { controls_state = 117 } has_war_with = ITA }
+			launch_nuke = {
+					province = 819
+					state = 117
+					controller = POL
+					use_nuke = no
+				}
+			}
+		
+		}
+
+}
+country_event = {
+	id = hpol.10
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+		if = { limit = { GER = { controls_state = 217 } has_war_with = GER }
+			launch_nuke = {
+					province = 6488
+					state = 55
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { SOV = { controls_state = 195 } has_war_with = SOV }
+			launch_nuke = {
+					province = 3151
+					state = 195
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { USA = { controls_state = 378 } has_war_with = USA }
+			launch_nuke = {
+					province = 9671
+					state = 378
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { ENG = { controls_state = 132 } has_war_with = ENG }
+			launch_nuke = {
+					province = 6384
+					state = 132
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { FRA = { controls_state = 14 } has_war_with = FRA }
+			launch_nuke = {
+					province = 3552
+					state = 14
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { JAP = { controls_state = 531 } has_war_with = JAP }
+			launch_nuke = {
+					province = 7072
+					state = 531
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { ITA = { controls_state = 115 } has_war_with = ITA }
+			launch_nuke = {
+					province = 10074
+					state = 115
+					controller = POL
+					use_nuke = no
+				}
+			}
+		
+		}
+
+}
+country_event = {
+	id = hpol.11
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+		if = { limit = { GER = { controls_state = 52 } has_war_with = GER }
+			launch_nuke = {
+					province = 692
+					state = 52
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { SOV = { controls_state = 202 } has_war_with = SOV }
+			launch_nuke = {
+					province = 525
+					state = 202
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { USA = { controls_state = 393 } has_war_with = USA }
+			launch_nuke = {
+					province = 6710
+					state = 393
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { ENG = { controls_state = 127 } has_war_with = ENG }
+			launch_nuke = {
+					province = 3501
+					state = 127
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { FRA = { controls_state = 28 } has_war_with = FRA }
+			launch_nuke = {
+					province = 9503
+					state = 28
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { JAP = { controls_state = 529 } has_war_with = JAP }
+			launch_nuke = {
+					province = 1092
+					state = 529
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { ITA = { controls_state = 158 } has_war_with = ITA }
+			launch_nuke = {
+					province = 6780
+					state = 158
+					controller = POL
+					use_nuke = no
+				}
+			}
+		
+		}
+
+}
+country_event = {
+	id = hpol.12
+	title = hpol.1.t#固定
+	desc = hpol.1.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+		if = { limit = { GER = { controls_state = 50 } has_war_with = GER }
+			launch_nuke = {
+					province = 9517
+					state = 50
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { SOV = { controls_state = 206 } has_war_with = SOV }
+			launch_nuke = {
+					province = 11370
+					state = 206
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { USA = { controls_state = 395 } has_war_with = USA }
+			launch_nuke = {
+					province = 9450
+					state = 395
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { ENG = { controls_state = 126 } has_war_with = ENG }
+			launch_nuke = {
+					province = 6103
+					state = 126
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { FRA = { controls_state = 16 } has_war_with = FRA }
+			launch_nuke = {
+					province = 11506
+					state = 16
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { JAP = { controls_state = 528 } has_war_with = JAP }
+			launch_nuke = {
+					province = 9950
+					state = 528
+					controller = POL
+					use_nuke = no
+				}
+			}
+		if = { limit = { ITA = { controls_state = 2 } has_war_with = ITA }
+			launch_nuke = {
+					province = 9904
+					state = 2
+					controller = POL
+					use_nuke = no
+				}
+			}
+		
+		}
+
+}
+
+
+
+
+country_event = {
+	id = hpol.13
+	title = hpol.13.t
+	desc = hpol.13.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	is_triggered_only = yes
+	
+
+	option = { # OptionA
+		name = finalattack.1.a
+			if = { limit = { NOT = { POL = { has_country_flag = POL_zouen } } } 
+				POL = { set_state_controller = 30
+						set_state_controller = 23
+						set_state_controller = 33
+						#ENG
+						set_state_controller = 136
+						set_state_controller = 120
+						set_state_controller = 133
+						set_state_controller = 121
+						#TUR
+						set_state_controller = 339
+						set_state_controller = 342
+						#ISR
+						set_state_controller = 679
+						#JAP
+						set_state_controller = 533
+						#USA
+						set_state_controller = 364
+						set_state_controller = 365
+						set_state_controller = 366
+						set_state_controller = 367
+						load_oob = HoC_pol_sinsyoku}
+						#POL = { complete_national_focus = saisyuu }
+						#news_event = { hours = 1 id = news2.28 }
+						#POL = { set_country_flag = POL_zouen }
+						}
+		
+				}
+				
+					
+					
+					
+					
+					
+}
+
+
+
+
+#いてつくはどう
+country_event = {
+	id = hpol.14
+	title = hpol.14.t#固定
+	desc = hpol.14.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	#hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = hpol.14.a#固定
+			hidden_effect = {
+			every_owned_state = {
+					set_building_level = {
+						type = bunker
+						level = 1
+						province = {
+							all_provinces = yes
+							limit_to_border = no
+							level > 1
+						}
+					}
+				}
+			}
+		}
+}
+
+#いてつくはどう二回目
+country_event = {
+	id = hpol.15
+	title = hpol.14.t#固定
+	desc = hpol.14.d#固定
+	picture = GFX_report_event_dead_soldiers
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = h_pol.1.a#固定
+			hidden_effect = {
+			every_owned_state = {
+					set_building_level = {
+						type = bunker
+						level = 1
+						province = {
+							all_provinces = yes
+							limit_to_border = no
+							level > 1
+						}
+				}
+			}
+		
+		}
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

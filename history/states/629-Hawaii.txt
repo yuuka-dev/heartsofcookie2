@@ -1,0 +1,45 @@
+
+state={
+	id=629
+	name="STATE_629"
+	manpower = 9852115
+	state_category = numa_states
+	
+	resources={
+		oil=55 # was: 70
+		rubber=65
+		steel=155
+		chromium=88 # was: 22
+		aluminium=30 # was: 58
+		tungsten = 40 # was: 20
+	}
+	
+	history={
+		owner = JKM
+		buildings = {
+			infrastructure = 10
+			air_base = 5
+			arms_factory = 15
+			industrial_complex = 15
+			dockyard = 10
+			7195 = {
+				naval_base = 10
+			}
+			12021 = {
+				naval_base = 10
+			}
+			4180 = {
+				naval_base = 10
+			}
+		}
+		victory_points = {
+			7195 15
+		 }
+	}
+
+	provinces={
+		4180 7112 7195 10048 12021 
+	}
+
+	local_supplies=0.0 
+}

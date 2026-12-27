@@ -1,0 +1,824 @@
+﻿add_namespace = mizugi
+
+
+
+country_event = {
+	id = mizugi.1
+	title = mizugi.1.t
+	desc = mizugi.1.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	
+	option = {
+		#ネコナベ
+		BNK = {
+		create_country_leader = {
+			name = "MIZUGI_BNKRG"
+			desc = "POLITICS_JOSEPH_STALIN_DESC"
+			picture = gfx/leaders/mizugi/BNK/bnkrg.dds
+			#picture = "bnkrg.dds"
+			#picture = "GFX_bnkrg"
+			expire = "1953.3.1"
+			ideology = fascism_ideology
+			traits = {
+				bnkrg
+				}
+			}
+			
+		remove_unit_leader = 50001
+		create_field_marshal = {
+			name = "MIZUGI_BNKRG2"
+			portrait_path = GFX_portrait_MIZUGI_bnkrg
+			traits = { offensive_doctrine brilliant_strategist career_officer infantry_officer trait_reckless }
+			id = 60001
+			skill = 86
+			attack_skill = 87
+			defense_skill = 88
+			planning_skill = 61
+			logistics_skill = 95
+			}
+		}
+		#ネコナベここまで
+		
+		
+		
+		#アルゼンチン
+		ARG = {
+		create_country_leader = {
+			name = "MIZUGI_KUSOINU"
+			desc = "POLITICS_NIMO_DE_ANQUIN_DESC"
+			picture = "gfx/leaders/mizugi/ARG/kusoinu.dds"
+			expire = "1965.1.1"
+			ideology = fascism_ideology
+			traits = {
+				kusoinu
+				}
+			}
+			
+		remove_unit_leader = 50002
+		create_corps_commander = {
+			name = "MIZUGI_KUSOINU2"
+			portrait_path = GFX_portrait_MIZUGI_kusoinu
+			#id = 50002
+			traits = { career_officer }
+			skill = 61
+			attack_skill = 70
+			defense_skill = 55
+			planning_skill = 45
+			logistics_skill = 58
+			}
+		}
+		#アルゼンチンここまで
+		
+		
+		#ブラジル
+		BRA	= {
+		create_country_leader = {
+			name = "MIZUGI_JOKER"
+			desc = "POLITICS_JOSIP_BROZ_TITO_DESC"
+			picture = "gfx/leaders/mizugi/BRA/joker.dds"
+			#picture = "GFX_joker"
+			expire = "1965.1.1"
+			ideology = fascism_ideology
+			traits = {
+				joker
+			}
+		}
+			
+		remove_unit_leader = 50003
+		create_field_marshal = {
+			name = "MIZUGI_JOKER2"
+			portrait_path = GFX_portrait_MIZUGI_joker
+			traits = { thorough_planner defensive_doctrine }
+			skill = 81
+			attack_skill = 75
+			defense_skill = 79
+			planning_skill = 88
+			logistics_skill = 70
+			}
+		}
+		#ブラジルここまで
+		
+		
+		#イギリス
+		ENG	= {
+		create_country_leader = {
+			name = "MIZUGI_TIS"
+			desc = "POLITICS_WINSTON_CHURCHILL_DESC"
+			picture = "gfx/leaders/mizugi/ENG/TIS.dds"
+			#picture = "GFX_tis"
+			expire = "1938.1.1"
+			ideology = conservatism
+			traits = {
+				tispcl cookie_leader
+			}
+		}
+			
+		remove_unit_leader = 1100
+		remove_unit_leader = 50004
+		create_field_marshal = {
+			name = "MIZUGI_TIS2"
+			portrait_path = GFX_portrait_MIZUGI_tis
+			traits = { defensive_doctrine trait_cautious career_officer }
+			id = 51100
+			skill = 86
+			attack_skill = 68
+			defense_skill = 77
+			planning_skill = 90
+			logistics_skill = 91
+		}
+		create_navy_leader = {
+			name = "MIZUGI_TURIKITI"
+			portrait_path = GFX_portrait_MIZUGI_trkt
+			traits = { superior_tactician ironside fly_swatter}
+			#id = 50004
+			skill = 85
+			attack_skill = 84
+			defense_skill = 70
+			maneuvering_skill = 77
+			coordination_skill = 71
+			}
+		}
+		#イギリスここまで
+		
+		
+		#フランス
+		FRA	= {
+		create_country_leader = {
+			name = "MIZUGI_HSI"
+			desc = "POLITICS_ÉDOUARD_DALADIER_DESC"
+			picture = "gfx/leaders/mizugi/FRA/hsi.dds"
+			#picture = "GFX_hsi"
+			expire = "1965.1.1"
+			ideology = socialism
+			traits = {
+				hsiboom
+			}
+		}
+		create_country_leader = {
+			name = "MIZUGI_RRM"
+			desc = "POLITICS_MAURICE_THOREZ_DESC"
+			picture = "gfx/leaders/mizugi/FRA/rrm.dds"
+			expire = "1965.1.1"
+			ideology = 	stalinism
+			traits = {
+				ninjin
+			}
+		}
+		create_country_leader = {
+			name = "MIZUGI_RI"
+			desc = "POLITICS_PHILIPPE_PÉTAIN_DESC"
+			picture = "gfx/leaders/mizugi/FRA/ri.dds"
+			expire = "1965.1.1"
+			ideology = fascism_ideology
+			traits = {
+				song
+			}
+		}
+			
+		remove_unit_leader = 631
+		remove_unit_leader = 612
+		remove_unit_leader = 610
+		remove_unit_leader = 50005
+		create_field_marshal = {
+			name = "MIZUGI_HSI2"
+			portrait_path = GFX_portrait_MIZUGI_hsi
+			traits = { defensive_doctrine inflexible_strategist career_officer }
+			#id = 630
+			skill = 80
+			attack_skill = 74
+			defense_skill = 65
+			planning_skill = 80
+			logistics_skill = 71
+		}
+		create_corps_commander = {
+			name = "MIZUGI_NISE"
+			portrait_path = GFX_portrait_MIZUGI_nise
+			traits = { armor_officer career_officer trait_cautious  }
+			#id = 50005
+			skill = 74
+			attack_skill = 70
+			defense_skill = 61
+			planning_skill = 75
+			logistics_skill = 71
+		}
+		create_field_marshal = {
+			name = "MIZUGI_RI2"
+			portrait_path = GFX_portrait_MIZUGI_ri
+			traits = { defensive_doctrine inflexible_strategist }
+			#id = 612
+			skill = 80
+			attack_skill = 69
+			defense_skill = 80
+			planning_skill = 77
+			logistics_skill = 65
+		}
+		create_navy_leader = {
+			name = "MIZUGI_RRM2"
+			portrait_path = GFX_portrait_MIZUGI_rrm
+			traits = { superior_tactician green_water_expert ironside }
+			#id = 610
+			skill = 90
+			attack_skill = 85
+			defense_skill = 81
+			maneuvering_skill = 88
+			coordination_skill = 90
+			}
+		}
+		#フランスここまで
+		
+		
+		#ドイツ
+		GER	= {
+		create_country_leader = {
+			name = "MIZUGI_UDK"
+			desc = "HoC_GER_UDK_DESC"
+			picture = "gfx/leaders/mizugi/GER/udk.dds"
+			#picture = "GFX_udk"
+			expire = "1965.1.1"
+			ideology = nazism
+			traits = {
+				udk1
+			}
+		}
+		create_country_leader = {
+			name = "MIZUGI_AZS"
+			desc = "POLITICS_ADOLF_HITLER_DESC"
+			picture = "gfx/leaders/mizugi/GER/azs.dds"
+			expire = "1965.1.1"
+			ideology = stalinism
+			traits = {
+				azs
+			}
+		}
+		create_country_leader = {
+			name = "MIZUGI_MZ"
+			desc = "POLITICS_WILHELM_PIECK_DESC"
+			picture = "gfx/leaders/mizugi/GER/mz.dds"
+			expire = "1965.1.1"
+			ideology = conservatism
+			traits = {
+				mz
+			}
+		}
+			
+		remove_unit_leader = 1000
+		remove_unit_leader = 1001
+		remove_unit_leader = 1002
+		remove_unit_leader = 1006
+		remove_unit_leader = 1007
+		create_field_marshal = {
+			name = "MIZUGI_UDK2"
+			portrait_path = GFX_portrait_MIZUGI_udk
+			traits = { defensive_doctrine offensive_doctrine }
+			#id = 1000
+			id = 51000
+			skill = 86
+			attack_skill = 94
+			defense_skill = 88
+			planning_skill = 78
+			logistics_skill = 69
+			}
+		create_field_marshal = {
+			name = "MIZUGI_AZS2"
+			portrait_path = GFX_portrait_MIZUGI_azs
+			traits = { offensive_doctrine armor_officer }
+			#id = 1001
+			id = 51001
+			skill = 80
+			attack_skill = 89
+			defense_skill = 75
+			planning_skill = 90
+			logistics_skill = 86
+		}
+		create_corps_commander = {
+			name = "MIZUGI_MZ2"
+			portrait_path = GFX_portrait_MIZUGI_mz
+			traits = { trait_cautious armor_officer trickster trait_reckless war_hero}
+			#id = 1002
+			id = 51002
+			skill = 88
+			attack_skill = 75
+			defense_skill = 80
+			planning_skill = 91
+			logistics_skill = 92
+		}
+		create_navy_leader = {
+			name = "MIZUGI_MGR"
+			portrait_path = GFX_portrait_MIZUGI_mgr
+			traits = { inshore_fighter cruiser_captain hunter_killer }
+			skill = 78
+			#id = 1006
+			id = 51006
+			attack_skill = 80
+			defense_skill = 77
+			maneuvering_skill = 86
+			coordination_skill = 88
+		}
+		create_navy_leader = {
+			name = "MIZUGI_YUH"
+			portrait_path = GFX_portrait_MIZUGI_yuh
+			traits = { silent_hunter green_water_expert torpedo_expert}
+			skill = 78
+			#id = 1007
+			id = 51007
+			attack_skill = 75
+			defense_skill = 70
+			maneuvering_skill = 84
+			coordination_skill = 81
+			}	
+		}
+		#ドイツここまで
+		
+		
+		#アイルランド
+		IRE = {
+		create_country_leader = {
+			name = "MIZUGI_RYUGA"
+			desc = "POLITICS_ÉAMON_DE_VALERA_DESC"
+			picture = "gfx/leaders/mizugi/IRE/ryuga.dds"
+			expire = "1965.1.1"
+			ideology = fascism_ideology
+			traits = {
+				ryuga
+			}
+		}
+			
+		remove_unit_leader = 50006
+		create_field_marshal = {
+			name = "MIZUGI_RYUGA2"
+			portrait_path = GFX_portrait_MIZUGI_ryuga
+			traits = { defensive_doctrine trait_cautious career_officer }
+			#id = 50006
+			skill = 74
+			attack_skill = 71
+			defense_skill = 65
+			planning_skill = 66
+			logistics_skill = 69
+			}
+		}
+		#アイルランドここまで
+		
+		
+		
+		#イタリア
+		ITA = {
+		create_country_leader = {
+			name = "MIZUGI_ALC"
+			desc = "POLITICS_BENITO_MUSSOLINI_DESC"
+			picture = "gfx/leaders/mizugi/ITA/alc.dds"
+			#picture = "GFX_alc"
+			expire = "1965.1.1"
+			ideology = fascism_ideology
+			traits = {
+				alc2 alc1
+			}
+		}
+		create_country_leader = {
+			name = "MIZUGI_ICG"
+			desc = "POLITICS_BENITO_MUSSOLINI_DESC"
+			picture = "gfx/leaders/mizugi/ITA/icg2.dds"
+			expire = "1965.1.1"
+			ideology = marxism
+			traits = {
+				icg
+			}
+		}	
+		create_country_leader = {
+			name = "MIZUGI_SKRNBU"
+			desc = "POLITICS_BENITO_MUSSOLINI_DESC"
+			picture = "gfx/leaders/mizugi/ITA/skrnbu.dds"
+			expire = "1965.1.1"
+			ideology = socialism
+			traits = {
+				skrnbu
+			}
+		}
+		remove_unit_leader = 1200
+		remove_unit_leader = 12010
+		remove_unit_leader = 12020
+		remove_unit_leader = 12030
+		remove_unit_leader = 12040
+		create_field_marshal = {
+			name = "MIZUGI_ALC2"
+			portrait_path = GFX_portrait_MIZUGI_alc
+			traits = { defensive_doctrine inspirational_leader fortress_buster logistics_wizard trickster desert_fox trait_mountaineer commando war_hero }
+			#id = 1200
+			id = 51200
+			skill = 90
+			attack_skill = 92
+			defense_skill = 93
+			planning_skill = 81
+			logistics_skill = 80
+		}
+		create_corps_commander = {
+			name = "MIZUGI_SKRNBU2"
+			portrait_path = GFX_portrait_MIZUGI_skrnbu
+			traits = {  trait_cautious career_officer }
+			#id = 1201
+			skill = 81
+			attack_skill = 90
+			defense_skill = 88
+			planning_skill = 41
+			logistics_skill = 40
+		}
+		create_corps_commander = {
+			name = "MIZUGI_JGN"
+			portrait_path = GFX_portrait_MIZUGI_jgn
+			#id = 1202
+			traits = {  armor_officer war_hero }
+			skill = 80
+			attack_skill = 75
+			defense_skill = 78
+			planning_skill = 77
+			logistics_skill = 79
+		}
+		create_navy_leader = {
+			name = "MIZUGI_ICG2"
+			portrait_path = GFX_portrait_MIZUGI_icg
+			traits = { blue_water_expert fleet_protector big_guns_expert hunter_killer }
+			#id = 1203
+			skill = 80
+			attack_skill = 84
+			defense_skill = 79
+			maneuvering_skill = 78
+			coordination_skill = 77
+		}
+		create_navy_leader = {
+			name = "MIZUGI_NYN"
+			portrait_path = GFX_portrait_MIZUGI_nyn
+			traits = { seawolf safety_first torpedo_expert blockade_runner }
+			#id = 1204
+			skill = 78
+			attack_skill = 75
+			defense_skill = 73
+			maneuvering_skill = 73
+			coordination_skill = 77
+			}
+		}
+		#イタリアここまで
+		
+		
+		
+
+		
+		
+		
+		#ルクセンブルク
+		LUX = {
+		create_country_leader = {
+			name = "MIZUGI_RMA"
+			desc = "POLITICS_PIERRE_DUPONG_DESC"
+			picture = "gfx/leaders/mizugi/LUX/rma.dds"
+			expire = "1965.1.1"
+			ideology = conservatism
+			traits = {
+				rma
+			}
+		}
+			
+		remove_unit_leader = 50007
+		create_field_marshal = {
+			name = "MIZUGI_RMA2"
+			portrait_path = GFX_portrait_MIZUGI_rma
+			traits = { defensive_doctrine offensive_doctrine }
+			#id = 50007
+			skill = 75
+			attack_skill = 70
+			defense_skill = 78
+			planning_skill = 82
+			logistics_skill = 75
+			}
+		#ルクセンブルクここまで
+		
+		
+		#マレーシア
+		MAL = {
+		create_country_leader = {
+			name = "MIZUGI_DIYUSI"
+			desc = ""
+			picture = "gfx/leaders/mizugi/MAL/diyusi.dds"
+			expire = "1953.3.1"
+			ideology = conservatism
+			traits = {
+				diyusi
+			}
+		}
+			
+		remove_unit_leader = 50008
+		create_field_marshal = {
+			name = "MIZUGI_DIYUSI2"
+			portrait_path = GFX_portrait_MIZUGI_diyusi
+			#id = 50008
+			traits = { 
+				offensive_doctrine
+				politically_connected
+			}
+			skill = 75
+			attack_skill = 81
+			defense_skill = 71
+			planning_skill = 75
+			logistics_skill = 77
+			}
+		}
+		#マレーシアここまで
+		
+		
+		#ポルトガル
+		POR = {
+		create_country_leader = {
+			name = "MIZUGI_NDK"
+			desc = "POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC"
+			picture = "gfx/leaders/mizugi/POR/ndk.dds"
+			expire = "1965.1.1"
+			ideology = fascism_ideology
+			traits = {
+				ndk
+			}
+		}
+
+			
+		remove_unit_leader = 514
+		remove_unit_leader = 50009
+		create_field_marshal = {
+			name = "MIZUGI_NDK2"
+			portrait_path = GFX_portrait_MIZUGI_ndk
+			traits = {  }
+			id = 50514
+			skill = 70
+			attack_skill = 90
+			defense_skill =65
+			planning_skill = 55
+			logistics_skill = 60
+			#id = 514
+			}
+
+		}
+		#ポルトガルここまで
+		
+		
+		
+		#中共
+		PRC = {
+		create_country_leader = {
+			name = "MIZUGI_VVAN"
+			desc = "POLITICS_MAO_ZEDONG_DESC"
+			picture = "gfx/leaders/mizugi/PRC/vvan.dds"
+			expire = "1965.1.1"
+			ideology = marxism
+			traits = {
+				vvan2 vvan
+			}
+		}
+			
+		remove_unit_leader = 50010
+		create_field_marshal = {
+			name = "MIZUGI_VVAN2"
+			portrait_path = GFX_portrait_MIZUGI_vvan
+			traits = { defensive_doctrine trait_cautious politically_connected }
+			#id = 50010
+			skill = 85
+			attack_skill = 85
+			defense_skill = 96
+			planning_skill = 65
+			logistics_skill = 77
+			}
+		}
+		#中共ここまで
+		
+		
+		#インド
+		RAJ = {
+		create_country_leader = {
+			name = "MIZUGI_YMN"
+			desc = "POLITICS_LORD_LINLITHGOW_DESC"
+			picture = "gfx/leaders/mizugi/RAJ/ymn.dds"
+			expire = "1965.1.1"
+			ideology = falangism
+			traits = {
+				ymn
+			}
+		}
+		create_country_leader = {
+			name = "MIZUGI_KMT"
+			desc = "POLITICS_P_KRISHNA_PILLAI_DESC"
+			picture = "gfx/leaders/mizugi/RAJ/kmt.dds"
+			expire = "1965.1.1"
+			ideology = marxism
+			traits = {
+				kmt
+			}
+		}
+			
+		remove_unit_leader = 600
+		remove_unit_leader = 1651
+		remove_unit_leader = 50011
+		remove_unit_leader = 1652
+		create_field_marshal = {
+			name = "MIZUGI_YMN2"
+			portrait_path = GFX_portrait_MIZUGI_ymn
+			traits = { defensive_doctrine trait_cautious politically_connected }
+			#id = 600
+			id = 50600
+			skill = 71
+			attack_skill = 75
+			defense_skill = 74
+			planning_skill = 69
+			logistics_skill = 77
+			}
+		create_corps_commander = {
+			name = "MIZUGI_KMOMUGIKO"
+			portrait_path = GFX_portrait_MIZUGI_komugiko
+			traits = { panzer_leader }
+			#id = 1651
+			id = 51651
+			skill = 78
+			attack_skill = 81
+			defense_skill = 80
+			planning_skill = 77
+			logistics_skill = 80
+			}
+		create_corps_commander = {
+			name = "MIZUGI_KMT2"
+			portrait_path = GFX_portrait_MIZUGI_kmt
+			traits = { hill_fighter }
+			#id = 50011
+			skill = 80
+			attack_skill = 90
+			defense_skill = 65
+			planning_skill = 75
+			logistics_skill = 79
+			}
+		create_corps_commander = {
+			name = "MIZUGI_GYUUNYUU"
+			portrait_path = GFX_portrait_MIZUGI_gyuunyuu
+			traits = { defensive_doctrine }
+			#id = 1652
+			id = 51652
+			skill = 77
+			attack_skill = 80
+			defense_skill = 75
+			planning_skill = 77
+			logistics_skill = 79
+			}
+		create_navy_leader = {
+			name = "MIZUGI_GYUUNYUU2"
+			portrait_path = GFX_portrait_MIZUGI_gyuunyuu
+			traits = { }
+			#id = 50012
+			skill = 78
+			attack_skill =80
+			defense_skill = 75
+			maneuvering_skill = 77
+			coordination_skill = 79
+			}
+		}
+		#インドここまで
+		
+		
+		#ソ連
+		SOV = {
+		create_country_leader = {
+			name = "MIZUGI_KNN"
+			desc = "POLITICS_JOSEPH_STALIN_DESC"
+			picture = "gfx/leaders/mizugi/SOV/knn.dds"
+			#picture = "GFX_knn"
+			expire = "1953.3.1"
+			ideology = stalinism
+			traits = {
+				knn knn_huurinnkazan
+			}
+		}
+		create_country_leader = {
+			name = "MIZUGI_RU"
+			desc = "POLITICS_JOSEPH_STALIN_DESC"
+			picture = "gfx/leaders/mizugi/SOV/ru.dds"
+			expire = "1953.3.1"
+			ideology = socialism
+			traits = {
+				kyoumoiitenki knn_huurinnkazan
+			}
+		}
+			
+		remove_unit_leader = 1600
+		remove_unit_leader = 1601
+		remove_unit_leader = 1602
+		create_field_marshal = {
+			name = "MIZUGI_KNN2"
+			portrait_path = GFX_portrait_MIZUGI_knn
+			traits = { offensive_doctrine brilliant_strategist career_officer infantry_officer trait_reckless }
+			#id = 1600
+			skill = 89
+			attack_skill = 79
+			defense_skill = 92
+			planning_skill = 75
+			logistics_skill = 95
+			}
+		create_corps_commander = {
+			name = "MIZUGI_RU2"
+			portrait_path = GFX_portrait_MIZUGI_ru
+			traits = { winter_specialist armor_officer media_personality war_hero }
+			#id = 1601
+			skill = 85
+			attack_skill = 85
+			defense_skill = 84
+			planning_skill = 74
+			logistics_skill = 88
+			}
+		create_corps_commander = {
+			name = "MIZUGI_SNNN"
+			portrait_path = GFX_portrait_MIZUGI_snnn
+			traits = { armor_officer trait_cautious brilliant_strategist }
+			#id = 1602
+			skill = 85
+			attack_skill = 89
+			defense_skill = 77
+			planning_skill = 80
+			logistics_skill = 90
+			}
+		}
+		#ソ連ここまで
+		
+		
+		#トルコ
+		TUR = {
+		create_country_leader = {
+			name = "MIZUGI_SWW"
+			desc = "POLITICS_CELAL_BAYAR_DESC"
+			picture = "gfx/leaders/mizugi/TUR/sww.dds"
+			expire = "1965.1.1"
+			ideology = nazism
+			traits = {
+				swkgod
+			}
+		}
+			
+		remove_unit_leader = 1800
+		create_field_marshal = {
+			name = "MIZUGI_SWW2"
+			portrait_path = GFX_portrait_MIZUGI_sww
+			traits = { offensive_doctrine }
+			#id = 1800
+			skill = 89
+			attack_skill = 87
+			defense_skill = 80
+			planning_skill = 61
+			logistics_skill = 88
+			}
+		}
+		#トルコここまで
+		
+		
+		
+		#USA
+		USA = {
+		create_country_leader = {
+			name = "MIZUGI_ANIKI"
+			desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+			picture = "gfx/leaders/mizugi/USA/aniki.dds"
+			#picture = "GFX_aniki"
+			expire = "1999.1.1"
+			ideology = liberalism
+			traits = {
+				aniki
+			}
+		}
+			
+		remove_unit_leader = 1400
+		create_field_marshal = {
+			name = "MIZUGI_ANIKI2"
+			portrait_path = GFX_portrait_MIZUGI_aniki
+			traits = { logistics_wizard organizer offensive_doctrine trait_cautious armor_officer politically_connected }
+			#id = 1400
+			skill = 90
+			attack_skill = 91
+			defense_skill = 95
+			planning_skill = 91
+			logistics_skill = 90
+			}
+		}
+		#USAここまで
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}	
+}

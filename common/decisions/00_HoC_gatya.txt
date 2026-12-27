@@ -1,0 +1,5640 @@
+hoc_gatya = {
+
+
+
+	hoc_gatya_slot_god = {
+
+	
+		icon = GFX_gatya3
+		
+		
+		available = {#使用するための条件
+			always = no
+		
+		}
+		visible = {#ディシジョンが見える条件
+			has_game_rule = {
+				rule = GATYA_RULE
+				option = CPU
+			}
+			is_ai = yes
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 360
+		#days_re_enable = 10
+
+		#cost = 200
+		#cost = gatya_cost
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+			country_event = { id = h_gatya_god.1 days = 0 }
+			}
+			
+			
+			custom_effect_tooltip = gatya_setumei_tt
+	
+			if = { limit = { NOT = { has_country_flag = tajiri } }
+			custom_effect_tooltip = tajiri_tt
+			}
+			if = { limit = { NOT = { has_country_flag = nobunaga } }
+			custom_effect_tooltip = nobunaga_tt
+			}
+			if = { limit = { NOT = { has_country_flag = tanya } }
+			custom_effect_tooltip = tanya_tt
+			}
+			if = { limit = { NOT = { has_country_flag = heihe } }
+			custom_effect_tooltip = heihe_tt
+			}
+			if = { limit = { NOT = { has_country_flag = ruder } }
+			custom_effect_tooltip = ruder_tt
+			}
+			if = { limit = { NOT = { has_country_flag = hunasaka } }
+			custom_effect_tooltip = hunasaka_tt
+			}
+			if = { limit = { NOT = { has_country_flag = nasu } }
+			custom_effect_tooltip = nasu_tt
+			}
+			if = { limit = { NOT = { has_country_flag = mannerheim } }
+			custom_effect_tooltip = mannerheim_tt
+			}
+			if = { limit = { NOT = { has_country_flag = akira } }
+			custom_effect_tooltip = akira_tt
+			}
+			if = { limit = { NOT = { has_country_flag = bigboss } }
+			custom_effect_tooltip = bigboss_tt
+			}
+			if = { limit = { NOT = { has_country_flag = napo } }
+			custom_effect_tooltip = napo_tt
+			}
+			if = { limit = { NOT = { has_country_flag = jkc } }
+			custom_effect_tooltip = jkc_tt
+			}
+			if = { limit = { NOT = { has_country_flag = momotarou } }
+			custom_effect_tooltip = momotarou_tt
+			}
+			if = { limit = { NOT = { has_country_flag = yuujirou } }
+			custom_effect_tooltip = yuujirou_tt
+			}
+			if = { limit = { NOT = { has_country_flag = robin } }
+			custom_effect_tooltip = robin_tt
+			}
+			
+			if = { limit = { NOT = { has_country_flag = tougou } }
+			custom_effect_tooltip = tougou_tt
+			}
+			if = { limit = { NOT = { has_country_flag = hiretu } }
+			custom_effect_tooltip = hiretu_tt
+			}
+			if = { limit = { NOT = { has_country_flag = Horatio } }
+			custom_effect_tooltip = Horatio_tt
+			}
+			if = { limit = { NOT = { has_country_flag = hirahu } }
+			custom_effect_tooltip = hirahu_tt
+			}
+			if = { limit = { NOT = { has_country_flag = yoshitsune } }
+			custom_effect_tooltip = yoshitsune_tt
+			}
+			if = { limit = { NOT = { has_country_flag = syunshin } }
+			custom_effect_tooltip = syunshin_tt
+			}
+			if = { limit = { NOT = { has_country_flag = Francis } }
+			custom_effect_tooltip = Francis_tt
+			}
+			if = { limit = { NOT = { has_country_flag = per } }
+			custom_effect_tooltip = per_tt
+			}
+			if = { limit = { NOT = { has_country_flag = Vasco } }
+			custom_effect_tooltip = Vasco_tt
+			}
+			if = { limit = { NOT = { has_country_flag = leif } }
+			custom_effect_tooltip = leif_tt
+			}
+			if = { limit = { NOT = { has_country_flag = kisame } }
+			custom_effect_tooltip = kisame_tt
+			}
+			if = { limit = { NOT = { has_country_flag = akagi } }
+			custom_effect_tooltip = akagi_tt
+			}
+			if = { limit = { NOT = { has_country_flag = kaga } }
+			custom_effect_tooltip = kaga_tt
+			}
+			if = { limit = { NOT = { has_country_flag = kongou } }
+			custom_effect_tooltip = kongou_tt
+			}
+			if = { limit = { NOT = { has_country_flag = seiki } }
+			custom_effect_tooltip = seiki_tt
+			}
+			
+			
+			
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 10
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+
+
+
+
+	hoc_gatya_slot = {#石を使う限定ガチャ
+
+	
+		icon = GFX_gatya3
+		
+		
+		visible = {#使用するための条件
+			always = no
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 0
+		#days_re_enable = 10
+
+		#cost = 200
+		#cost = gatya_cost
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.110011 days = 0 }
+			}
+		
+		}
+		
+		ai_will_do = {
+			factor = 0
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		
+		}
+	}
+	
+	hoc_gatya_slot_navy = {#ノーマルガチャ
+
+	
+		icon = GFX_gatya3
+		
+		
+		visible = {#使用するための条件
+			always = no
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 0
+		#days_re_enable = 10
+
+		#cost = 200
+		#cost = gatya_cost_navy
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.110012 days = 0 }
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			
+		}
+	}
+	
+	
+	
+	
+	
+	
+	hoc_gatya_slot2 = {#ガチャ無料枠
+
+		icon = GFX_gatya
+		
+		
+		available = {#使用するための条件
+		always = no
+		}
+		
+		visible = {#ディシジョンが見える条件
+			always=no
+			
+			NOT = { tag = JKM }
+			is_ironman = no
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			is_ai = no
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 120
+		days_re_enable = 0
+
+		cost = 0
+		
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.102 days = 0 }
+			}
+			
+			
+			custom_effect_tooltip = gatya_setumei_tt
+			
+			
+			if = { limit = { NOT = { has_country_flag = akasz } }
+			custom_effect_tooltip = akasz_tt
+			}
+			if = { limit = { NOT = { has_country_flag = tiger } }
+			custom_effect_tooltip = tiger_tt
+			}
+			if = { limit = { NOT = { has_country_flag = okina } }
+			custom_effect_tooltip = okina_tt
+			}
+			if = { limit = { NOT = { has_country_flag = orga } }
+			custom_effect_tooltip = orga_tt
+			}
+			if = { limit = { NOT = { has_country_flag = ted } }
+			custom_effect_tooltip = ted_tt
+			}
+			if = { limit = { NOT = { has_country_flag = bene } }
+			custom_effect_tooltip = bene_tt
+			}
+			if = { limit = { NOT = { has_country_flag = sunsun } }
+			custom_effect_tooltip = sunsun_tt
+			}
+			if = { limit = { NOT = { has_country_flag = erika } }
+			custom_effect_tooltip = erika_tt
+			}
+			if = { limit = { NOT = { has_country_flag = tiyomi } }
+			custom_effect_tooltip = tiyomi_tt
+			}
+			if = { limit = { NOT = { has_country_flag = musso } }
+			custom_effect_tooltip = musso_tt
+			}
+			if = { limit = { NOT = { has_country_flag = barara } }
+			custom_effect_tooltip = barara_tt
+			}
+			if = { limit = { NOT = { has_country_flag = mutaguti } }
+			custom_effect_tooltip = mutaguti_tt
+			}
+			if = { limit = { NOT = { has_country_flag = masa } }
+			custom_effect_tooltip = masa_tt
+			}
+			if = { limit = { NOT = { has_country_flag = suiso } }
+			custom_effect_tooltip = suiso_tt
+			}
+			if = { limit = { NOT = { has_country_flag = ags } }
+			custom_effect_tooltip = ags_tt
+			}
+			if = { limit = { NOT = { has_country_flag = debu } }
+			custom_effect_tooltip = debu_tt
+			}
+			if = { limit = { NOT = { has_country_flag = hatman } }
+			custom_effect_tooltip = hatman_tt
+			}
+			if = { limit = { NOT = { has_country_flag = puniki } }
+			custom_effect_tooltip = puniki_tt
+			}
+			#ここから大当たり
+			if = { limit = { NOT = { has_country_flag = tajiri } }
+			custom_effect_tooltip = tajiri_tt
+			}
+			if = { limit = { NOT = { has_country_flag = nobunaga } }
+			custom_effect_tooltip = nobunaga_tt
+			}
+			if = { limit = { NOT = { has_country_flag = tanya } }
+			custom_effect_tooltip = tanya_tt
+			}
+			if = { limit = { NOT = { has_country_flag = heihe } }
+			custom_effect_tooltip = heihe_tt
+			}
+			if = { limit = { NOT = { has_country_flag = ruder } }
+			custom_effect_tooltip = ruder_tt
+			}
+			if = { limit = { NOT = { has_country_flag = hunasaka } }
+			custom_effect_tooltip = hunasaka_tt
+			}
+			if = { limit = { NOT = { has_country_flag = nasu } }
+			custom_effect_tooltip = nasu_tt
+			}
+			if = { limit = { NOT = { has_country_flag = mannerheim } }
+			custom_effect_tooltip = mannerheim_tt
+			}
+			if = { limit = { NOT = { has_country_flag = akira } }
+			custom_effect_tooltip = akira_tt
+			}
+			if = { limit = { NOT = { has_country_flag = bigboss } }
+			custom_effect_tooltip = bigboss_tt
+			}
+			if = { limit = { NOT = { has_country_flag = napo } }
+			custom_effect_tooltip = napo_tt
+			}
+			if = { limit = { NOT = { has_country_flag = jkc } }
+			custom_effect_tooltip = jkc_tt
+			}
+			if = { limit = { NOT = { has_country_flag = momotarou } }
+			custom_effect_tooltip = momotarou_tt
+			}
+			if = { limit = { NOT = { has_country_flag = yuujirou } }
+			custom_effect_tooltip = yuujirou_tt
+			}
+			if = { limit = { NOT = { has_country_flag = robin } }
+			custom_effect_tooltip = robin_tt
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		}
+		
+		
+	}
+	
+	
+	
+	
+
+	
+	hoc_gatya_slot_navy2 = {#ガチャ無料枠
+
+		icon = GFX_gatya2
+		
+		
+		available = {#使用するための条件
+		always = no
+		}
+		
+		visible = {#ディシジョンが見える条件
+			always=no
+			
+			NOT = { tag = JKM }
+			is_ironman = no
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			is_ai = no
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 120
+		days_re_enable = 0
+
+		cost = 0
+		
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya_n.1002 days = 0 }
+				}
+			
+			
+			custom_effect_tooltip = gatya_setumei_tt
+			
+			if = { limit = { NOT = { has_country_flag = jibaku } }
+			custom_effect_tooltip = jibaku_tt
+			}
+			if = { limit = { NOT = { has_country_flag = jows } }
+			custom_effect_tooltip = jows_tt
+			}
+			if = { limit = { NOT = { has_country_flag = muramoto } }
+			custom_effect_tooltip = muramoto_tt
+			}
+			if = { limit = { NOT = { has_country_flag = muratake } }
+			custom_effect_tooltip = muratake_tt
+			}
+			if = { limit = { NOT = { has_country_flag = toyoda } }
+			custom_effect_tooltip = toyoda_tt
+			}
+			if = { limit = { NOT = { has_country_flag = kuki } }
+			custom_effect_tooltip = kuki_tt
+			}
+			if = { limit = { NOT = { has_country_flag = murasa } }
+			custom_effect_tooltip = murasa_tt
+			}
+			if = { limit = { NOT = { has_country_flag = Horthy } }
+			custom_effect_tooltip = Horthy_tt
+			}
+			if = { limit = { NOT = { has_country_flag = magellan } }
+			custom_effect_tooltip = magellan_tt
+			}
+			if = { limit = { NOT = { has_country_flag = columbus } }
+			custom_effect_tooltip = columbus_tt
+			}
+			if = { limit = { NOT = { has_country_flag = john } }
+			custom_effect_tooltip = john_tt
+			}
+			if = { limit = { NOT = { has_country_flag = teiwa } }
+			custom_effect_tooltip = teiwa_tt
+			}
+			if = { limit = { NOT = { has_country_flag = luiji } }
+			custom_effect_tooltip = luiji_tt
+			}
+			if = { limit = { NOT = { has_country_flag = tousyun } }
+			custom_effect_tooltip = tousyun_tt
+			}
+			if = { limit = { NOT = { has_country_flag = huto } }
+			custom_effect_tooltip = huto_tt
+			}
+			if = { limit = { NOT = { has_country_flag = komachi } }
+			custom_effect_tooltip = komachi_tt
+			}
+			if = { limit = { NOT = { has_country_flag = mei } }
+			custom_effect_tooltip = mei_tt
+			}
+			if = { limit = { NOT = { has_country_flag = yuudati } }
+			custom_effect_tooltip = yuudati_tt
+			}
+			if = { limit = { NOT = { has_country_flag = hoppo } }
+			custom_effect_tooltip = hoppo_tt
+			}
+			if = { limit = { NOT = { has_country_flag = wakka } }
+			custom_effect_tooltip = wakka_tt
+			}
+			
+			#ここから大当たり
+			if = { limit = { NOT = { has_country_flag = tougou } }
+			custom_effect_tooltip = tougou_tt
+			}
+			if = { limit = { NOT = { has_country_flag = hiretu } }
+			custom_effect_tooltip = hiretu_tt
+			}
+			if = { limit = { NOT = { has_country_flag = Horatio } }
+			custom_effect_tooltip = Horatio_tt
+			}
+			if = { limit = { NOT = { has_country_flag = hirahu } }
+			custom_effect_tooltip = hirahu_tt
+			}
+			if = { limit = { NOT = { has_country_flag = yoshitsune } }
+			custom_effect_tooltip = yoshitsune_tt
+			}
+			if = { limit = { NOT = { has_country_flag = syunshin } }
+			custom_effect_tooltip = syunshin_tt
+			}
+			if = { limit = { NOT = { has_country_flag = Francis } }
+			custom_effect_tooltip = Francis_tt
+			}
+			if = { limit = { NOT = { has_country_flag = per } }
+			custom_effect_tooltip = per_tt
+			}
+			if = { limit = { NOT = { has_country_flag = Vasco } }
+			custom_effect_tooltip = Vasco_tt
+			}
+			if = { limit = { NOT = { has_country_flag = leif } }
+			custom_effect_tooltip = leif_tt
+			}
+			if = { limit = { NOT = { has_country_flag = kisame } }
+			custom_effect_tooltip = kisame_tt
+			}
+			if = { limit = { NOT = { has_country_flag = akagi } }
+			custom_effect_tooltip = akagi_tt
+			}
+			if = { limit = { NOT = { has_country_flag = kaga } }
+			custom_effect_tooltip = kaga_tt
+			}
+			if = { limit = { NOT = { has_country_flag = kongou } }
+			custom_effect_tooltip = kongou_tt
+			}
+			if = { limit = { NOT = { has_country_flag = seiki } }
+			custom_effect_tooltip = seiki_tt
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		}
+		
+		
+	}
+	
+	
+	
+	
+	
+	
+
+
+
+##########		AI専用のガチャ
+
+	hoc_gatya_slot_GER = {
+
+	
+		icon = GFX_gatya
+		#text = hoc_gatya_slot
+		
+		
+		available = {#使用するための条件
+			always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = GER
+			is_ai = yes
+			is_ironman = no
+			has_game_rule = {
+				rule = GATYA_RULE
+				option = YES
+			}
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.1 days = 0 }
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 8
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		
+		}
+	}	
+	
+	
+
+
+
+
+	hoc_gatya_slot_ITA = {
+
+	
+		icon = GFX_gatya
+		#text = hoc_gatya_slot
+		
+		
+		available = {#使用するための条件
+			always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			is_ai = yes
+			is_ironman = no
+			has_game_rule = {
+				rule = GATYA_RULE
+				option = YES
+			}
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.1 days = 0 }
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 8
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		
+		}
+	}
+	
+	hoc_gatya_slot_ENG = {
+
+	
+		icon = GFX_gatya
+		#text = hoc_gatya_slot
+		
+		
+		available = {#使用するための条件
+			always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			is_ai = yes
+			is_ironman = no
+			has_game_rule = {
+				rule = GATYA_RULE
+				option = YES
+			}
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.1 days = 0 }
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 8
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		
+		}
+	}
+	
+	
+	hoc_gatya_slot_FRA = {
+
+	
+		icon = GFX_gatya
+		#text = hoc_gatya_slot
+		
+		
+		available = {#使用するための条件
+			always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = FRA
+			is_ai = yes
+			is_ironman = no
+			has_game_rule = {
+				rule = GATYA_RULE
+				option = YES
+			}
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.1 days = 0 }
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 8
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		
+		}
+	}
+	
+	
+	hoc_gatya_slot_SOV = {
+
+	
+		icon = GFX_gatya
+		#text = hoc_gatya_slot
+		
+		
+		available = {#使用するための条件
+			always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = SOV
+			is_ai = yes
+			is_ironman = no
+			has_game_rule = {
+				rule = GATYA_RULE
+				option = YES
+			}
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.1 days = 0 }
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 8
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		
+		}
+	}
+	
+	
+	hoc_gatya_slot_BNK = {
+
+	
+		icon = GFX_gatya
+		#text = hoc_gatya_slot
+		
+		
+		available = {#使用するための条件
+			always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = BNK
+			is_ai = yes
+			is_ironman = no
+			has_game_rule = {
+				rule = GATYA_RULE
+				option = YES
+			}
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.1 days = 0 }
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 8
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		
+		}
+	}
+	
+	
+	
+	
+	hoc_gatya_slot_BRA = {
+
+	
+		icon = GFX_gatya
+		#text = hoc_gatya_slot
+		
+		
+		available = {#使用するための条件
+			always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = BRA
+			is_ai = yes
+			is_ironman = no
+			has_game_rule = {
+				rule = GATYA_RULE
+				option = YES
+			}
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.1 days = 0 }
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 8
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		
+		}
+	}
+	
+	
+	hoc_gatya_slot_JAP = {
+
+	
+		icon = GFX_gatya
+		#text = hoc_gatya_slot
+		
+		
+		available = {#使用するための条件
+			always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = JAP
+			is_ai = yes
+			is_ironman = no
+			has_game_rule = {
+				rule = GATYA_RULE
+				option = YES
+			}
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.1 days = 0 }
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 8
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		
+		}
+	}
+	
+	
+	
+	hoc_gatya_slot_USA = {
+
+	
+		icon = GFX_gatya
+		#text = hoc_gatya_slot
+		
+		
+		available = {#使用するための条件
+			always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = USA
+			is_ai = yes
+			is_ironman = no
+			has_game_rule = {
+				rule = GATYA_RULE
+				option = YES
+			}
+		}
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya.1 days = 0 }
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 8
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+		
+		}
+	}
+	
+	
+	
+	
+	hoc_gatya_slot_navy_GER = {
+
+	
+		icon = GFX_gatya2
+		
+		
+		available = {#使用するための条件
+		always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = GER
+			is_ironman = no
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+			}
+			is_ai = yes
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost_navy
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya_n.1 days = 0 }
+				}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			
+			modifier = {
+			factor = 5
+				date > 1937.12.31
+			}
+			
+		}
+	}
+	
+	
+	hoc_gatya_slot_navy_ITA = {
+
+	
+		icon = GFX_gatya2
+		
+		
+		available = {#使用するための条件
+		always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			is_ironman = no
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+			}
+			is_ai = yes
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost_navy
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya_n.1 days = 0 }
+				}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			
+			modifier = {
+			factor = 5
+				date > 1937.12.31
+			}
+			
+		}
+	}
+	
+	
+	hoc_gatya_slot_navy_ENG = {
+
+	
+		icon = GFX_gatya2
+		
+		
+		available = {#使用するための条件
+		always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			is_ironman = no
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+			}
+			is_ai = yes
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost_navy
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya_n.1 days = 0 }
+				}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			
+			modifier = {
+			factor = 5
+				date > 1937.8.31
+			}
+			
+		}
+	}
+	
+	
+	hoc_gatya_slot_navy_FRA = {
+
+	
+		icon = GFX_gatya2
+		
+		
+		available = {#使用するための条件
+		always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = FRA
+			is_ironman = no
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+			}
+			is_ai = yes
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost_navy
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya_n.1 days = 0 }
+				}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			
+			modifier = {
+			factor = 5
+				date > 1937.7.31
+			}
+			
+		}
+	}
+	
+	
+	hoc_gatya_slot_navy_JAP = {
+
+	
+		icon = GFX_gatya2
+		
+		
+		available = {#使用するための条件
+		always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = JAP
+			is_ironman = no
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+			}
+			is_ai = yes
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost_navy
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya_n.1 days = 0 }
+				}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			
+			modifier = {
+			factor = 5
+				date > 1937.1.31
+			}
+			
+		}
+	}
+	
+	
+	hoc_gatya_slot_navy_USA = {
+
+	
+		icon = GFX_gatya2
+		
+		
+		available = {#使用するための条件
+		always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = USA
+			is_ironman = no
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+			}
+			is_ai = yes
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost_navy
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya_n.1 days = 0 }
+				}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			
+			modifier = {
+			factor = 5
+				date > 1937.1.31
+			}
+			
+		}
+	}
+	
+	
+	hoc_gatya_slot_navy_BNK = {
+
+	
+		icon = GFX_gatya2
+		
+		
+		available = {#使用するための条件
+		always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = BNK
+			is_ironman = no
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+			}
+			is_ai = yes
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost_navy
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya_n.1 days = 0 }
+				}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			
+			modifier = {
+			factor = 5
+				date > 1937.12.31
+			}
+			
+		}
+	}
+	
+	
+	
+	hoc_gatya_slot_navy_BRA = {
+
+	
+		icon = GFX_gatya2
+		
+		
+		available = {#使用するための条件
+		always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = BRA
+			is_ironman = no
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+			}
+			is_ai = yes
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost_navy
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya_n.1 days = 0 }
+				}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			
+			modifier = {
+			factor = 5
+				date > 1937.12.31
+			}
+			
+		}
+	}
+	
+	
+	
+	hoc_gatya_slot_navy_SOV = {
+
+	
+		icon = GFX_gatya2
+		
+		
+		available = {#使用するための条件
+		always = yes
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = SOV
+			is_ironman = no
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+			}
+			is_ai = yes
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		days_remove = 180
+		#days_re_enable = 10
+
+		#cost = 200
+		cost = gatya_cost_navy
+		
+		
+		
+		complete_effect = {
+		hidden_effect = {
+				country_event = { id = h_gatya_n.1 days = 0 }
+				}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+			factor = 0
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			
+			modifier = {
+			factor = 5
+				date > 1937.12.31
+			}
+			
+		}
+	}
+
+
+	
+	
+##########		AI専用ガチャ　ここまで	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}
+hoc_gatya2 = {
+
+
+		akasz1 = {#傷跡の記憶。
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = akasz
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = akasz
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_core_attack_factor = 0.35
+			army_core_defence_factor = 0.20
+			#enemy_partisan_effect = -0.25
+			industrial_capacity_factory = 0.20
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+
+
+	tiger1 = {#ｻｲｷﾝﾃﾞｷﾔｽ…
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = tiger
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = tiger
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			production_factory_max_efficiency_factor = 0.25
+			line_change_production_efficiency_factor = 0.25
+			production_speed_buildings_factor = 0.15
+			production_factory_efficiency_gain_factor = 0.15
+			production_factory_start_efficiency_factor = 0.10
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	okina1 = {#あらゆるものの背中に扉を作る程度の能力
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = okina
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = okina
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			acclimatization_cold_climate_gain_factor = 0.25
+			acclimatization_hot_climate_gain_factor = 0.25
+			invasion_preparation = -0.50
+			amphibious_invasion = 0.30
+			non_core_manpower = 0.10
+			planning_speed = 0.25
+			max_planning = 0.25
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	orga1 = {#止まるんじゃねえぞ…
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = orga
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = orga
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_org = -5
+			land_reinforce_rate = 0.05
+			army_attack_factor = 0.25
+			army_defence_factor = -0.20
+			army_speed_factor = 0.05
+			stability_weekly = 0.05
+			war_support_weekly = 0.05
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	ted1 = {#まんたーんドリンクっ！
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = ted
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = ted
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_core_defence_factor = 0.50
+			army_morale_factor = 2
+			army_org = 50
+			attrition = -1
+			acclimatization_cold_climate_gain_factor = -0.25
+			supply_consumption_factor = 0.35
+			stability_weekly = -0.01
+			war_support_weekly = -0.01
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 2
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	bene1 = {#もちろんです、プロですから
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = bene
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = bene
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			experience_gain_army = 0.05
+			special_forces_attack_factor = 0.25
+			special_forces_defence_factor = 0.25
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	sunsun1 = {#愛国心
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = sunsun
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = sunsun
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_defence_factor = 0.25
+			production_speed_bunker_factor = 0.3
+			production_speed_arms_factory_factor = 0.25
+			production_speed_industrial_complex_factor = 0.50
+			research_speed_factor = 0.01
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	erika1 = {#ハンバァァァァアアアアグ！！！！！！
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = erika
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = erika
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_armor_speed_factor = 0.025
+			army_armor_attack_factor = 0.35
+			army_armor_defence_factor = 0.50
+			motorized_attack_factor = 0.20
+			motorized_defence_factor = 0.20
+			war_support_weekly = -0.02
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	tiyomi1 = {#無茶するな！怪我したらどうする！
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = tiyomi
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = tiyomi
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			drift_defence_factor = 0.25
+			army_defence_factor = 0.25
+			attrition = -0.1
+			army_morale_factor = 0.20
+			army_armor_attack_factor = 0.10
+			army_armor_defence_factor = 0.05
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	musso1 = {#イタリアに住み、イタリア語を話す者は皆イタリア人だ。
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = musso
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = musso
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.25
+			training_time_army_factor = -0.1
+			planning_speed = 0.25
+			max_planning = 0.25
+			#partisan_effect = 0.30
+			#enemy_partisan_effect = -0.20
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	barara1 = {#行こうか同士諸君。撃鉄を起こせ！
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = barara
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = barara
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 0.55
+			army_defence_factor = 0.15
+			army_core_attack_factor = 0.30
+			air_ace_generation_chance_factor = 0.25
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+
+	mutaguti1 = {#ジンギスカンハウス
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = mutaguti
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = mutaguti
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			supply_consumption_factor = -0.20
+			attrition = -0.15
+			local_resources_factor = 0.15
+			consumer_goods_factor = -0.05
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	masa1 = {#なんだここは！？滑るぞ！
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = masa
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = masa
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			##terrain_penalty_reduction  = -0.20
+			army_defence_factor = 0.50
+			army_morale_factor = 0.50
+			army_org_Factor = 0.25
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	suiso1 = {#あぁ～！水素の音～！！
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = suiso
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = suiso
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			nuclear_production_factor = 0.75
+			research_speed_factor = 0.05
+			production_speed_nuclear_reactor_factor = 0.25
+			production_speed_rocket_site_factor = 0.50
+			min_export = -0.10
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	ags1 = {#わしじゃよ、新一
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = ags
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = ags
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			industrial_capacity_factory = 0.30
+			industrial_capacity_dockyard = 0.25
+			production_factory_max_efficiency_factor = 0.20
+			line_change_production_efficiency_factor = 0.35
+			production_speed_buildings_factor = 0.25
+			production_factory_efficiency_gain_factor = 0.20
+			production_factory_start_efficiency_factor = 0.20
+			industry_free_repair_factor = 1
+			industry_repair_factor = 1
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+########	ここから大当たり		#########
+
+
+
+
+
+		tajiri1 = {#こんな格言を知ってる？
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = tajiri
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = tajiri
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			stability_weekly = 0.05
+			war_support_weekly = 0.05
+			local_resources_factor = 0.50
+			min_export = -0.15
+			command_power_gain = 20
+			mobilization_speed = 3
+			defensive_war_stability_factor = 0.4
+			offensive_war_stability_factor = 0.4
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+
+	nobunaga1 = {#創造
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = nobunaga
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = nobunaga
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_gain = 5
+			justify_war_goal_time = -0.25
+			training_time_factor = -0.1
+			planning_speed = 0.50
+			max_planning = 0.50
+			industrial_capacity_factory = 0.5
+			industrial_capacity_dockyard = 0.5
+			consumer_goods_factor = -0.05
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 15
+		}
+	}
+
+
+	nobunaga2 = {#信長の野望
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = nobunaga
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = nobunaga
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 0.75
+			army_defence_factor = 0.50
+			army_speed_factor = 0.15
+			attrition = -0.35
+			dig_in_speed = 5
+			land_reinforce_rate = 0.05	
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	tanya1 = {#エレニウム九五式
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = tanya
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = tanya
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 1
+			supply_consumption_factor = -0.20
+			air_paradrop_attack_factor = 0.75
+			air_paradrop_defence_factor = 0.70
+			##terrain_penalty_reduction  = 0.5
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	heihe1 = {#白い死神
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = heihe
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = heihe
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_infantry_attack_factor = 1
+			acclimatization_cold_climate_gain_factor = 1
+			winter_attrition_factor = -0.5
+			encryption_factor = 0.5
+			decryption_factor = 0.5
+			recon_factor = 0.15
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	ruder1 = {#空の魔王
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = ruder
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = ruder
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 0.55
+			army_defence_factor = 0.50
+			army_speed_factor = -0.01
+			air_ace_generation_chance_factor = 0.75
+			enemy_army_bonus_air_superiority_factor = -0.95
+			army_bonus_air_superiority_factor = 0.75
+			air_accidents_factor = -1
+			air_night_penalty = -0.75
+			air_weather_penalty = -0.75
+			air_cas_present_factor = 2
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	ruder2 = {#休んでいる暇はないぞガーデルマン、出撃だ!!
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = ruder
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = ruder
+				has_war = yes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+		every_enemy_country = { add_timed_idea = {idea = rudel_bomb days = 45} }
+		hidden_effect = {
+		every_enemy_country = { country_event = { id = h_gatya_effect.1 days = 0 } }
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	hunasaka1 = {#不死身
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = hunasaka
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = hunasaka
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_defence_factor = 5
+			attrition = -0.75
+			army_morale_factor = 1.5
+			army_org_Factor = 1.5
+			army_org = 50
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	nasu1 = {#神弓
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = nasu
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = nasu
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_infantry_attack_factor = 1.50
+			army_artillery_attack_factor = 1.50
+			air_paradrop_attack_factor = 0.20
+			air_cas_present_factor = 0.5
+			enemy_army_bonus_air_superiority_factor = -0.50
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	mannerheim1 = {#マンネルハイム線
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = mannerheim
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = mannerheim
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_core_defence_factor = 3
+			army_defence_factor = 0.75
+			dig_in_speed_factor = 0.50
+			stability_factor = 0.30
+			political_power_factor = 0.25
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	akira1 = {#でかした！
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = akira
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = akira
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			decryption_factor = 0.5
+			land_reinforce_rate = 0.3
+			recon_factor = 0.20
+			army_attack_factor = 0.50
+			army_defence_factor = 0.50
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	bigboss1 = {#CQC
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = bigboss
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = bigboss
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_infantry_attack_factor = 0.75
+			army_infantry_defence_factor = 1
+			experience_gain_army = 0.70
+			acclimatization_cold_climate_gain_factor = 0.30
+			acclimatization_hot_climate_gain_factor = 0.30
+			army_core_attack_factor = 0.70
+			max_planning = 0.50
+			planning_speed = 0.50
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	napo1 = {#余の辞書に不可能という文字はない。
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = napo
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = napo
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_org_Factor = 0.75
+			army_attack_factor = 0.70
+			army_defence_factor = 0.70
+			political_power_gain = 2
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	jkc1 = {#剣を持たない士官は戦場に相応しい正装をしていない
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = jkc
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = jkc
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_infantry_attack_factor = 1.5
+			army_infantry_defence_factor = 1
+			supply_consumption_factor = -0.75		
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+#################	navy	############
+
+	jibaku1 = {#散華
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = jibaku
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = jibaku
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			spotting_chance = 0.25
+			naval_torpedo_screen_penetration_factor = 1
+			naval_hit_chance = 0.15
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	jows1 = {#デーデン
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = jows
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = jows
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			navy_submarine_detection_factor = 0.30
+			navy_submarine_attack_factor = 0.2
+			navy_submarine_defence_factor = 0.2
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+
+
+
+
+
+
+
+	muramoto1 = {#村上水軍の誇り
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = muramoto
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = muramoto
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			spotting_chance = 0.25
+			navy_max_range_factor = 0.15
+			navy_capital_ship_attack_factor = 0.05
+			navy_capital_ship_defence_factor = 0.05
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	muratake1 = {#村上水軍の誇り
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = muratake
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = muratake
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			spotting_chance = 0.25
+			navy_max_range_factor = 0.15
+			navy_capital_ship_attack_factor = 0.05
+			navy_capital_ship_defence_factor = 0.05
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	toyoda1 = {#連合艦隊司令長官
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = toyoda
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = toyoda
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			navy_submarine_detection_factor = 0.1
+			navy_capital_ship_attack_factor = 0.10
+			navy_capital_ship_defence_factor = 0.10
+			navy_carrier_air_targetting_factor 0.03
+			navy_carrier_air_attack_factor = 0.03
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	kuki1 = {#九鬼水軍
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = kuki
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = kuki
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			army_attack_factor = 0.15
+			army_defence_factor = 0.1
+			navy_screen_attack_factor = 0.05
+			navy_screen_defence_factor = 0.05
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	murasa1 = {#水難事故を引き起こす程度の能力
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = murasa
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = murasa
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			naval_retreat_chance = 0.2
+			navy_anti_air_attack_factor = 0.15
+			naval_hit_chance = 0.05
+			navy_screen_attack_factor = 0.15
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	Horthy1 = {#摂政
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = Horthy
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = Horthy
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.20
+			production_factory_max_efficiency_factor = 0.1
+			line_change_production_efficiency_factor = 0.2
+			production_speed_buildings_factor = 0.1
+			consumer_goods_factor = -0.02
+			local_resources_factor = 0.10
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	
+	magellan1 = {#世界一周
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = magellan
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = magellan
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			navy_max_range_factor = 0.40
+			naval_coordination = 0.01
+			naval_speed_factor = 0.15
+			convoy_escort_efficiency = 0.25
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	columbus1 = {#コロンブスの卵
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = columbus
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = columbus
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.25
+			production_factory_efficiency_gain_factor = 0.15
+			min_export = -0.15
+			consumer_goods_factor = -0.05
+			industrial_capacity_factory = 0.25
+			industrial_capacity_dockyard = 0.2
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	john1 = {#ロイヤル・ヴィクトリア勲章
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = john
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = john
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.15
+			industrial_capacity_dockyard = 0.35
+			research_speed_factor = 0.05
+			navy_capital_ship_attack_factor = 0.05
+			navy_capital_ship_defence_factor = 0.05
+			navy_carrier_air_attack_factor = 0.03
+			navy_carrier_air_targetting_factor 0.03
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	teiwa1 = {#三宝太監
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = teiwa
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = teiwa
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			naval_speed_factor = 0.1
+			navy_max_range_factor = 0.15
+			convoy_raiding_efficiency_factor = 0.2
+			naval_hit_chance = 0.10
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	luiji1 = {#イタリアの名誉
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = luiji
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = luiji
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			spotting_chance = 0.15
+			navy_carrier_air_agility_factor = 0.08
+			navy_capital_ship_attack_factor = 0.10
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	tousyun1 = {#君主は陶濬
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = tousyun
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = tousyun
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.30
+			naval_retreat_speed = 0.25
+			naval_retreat_chance = 0.40
+			navy_submarine_detection_factor = 0.1
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	huto1 = {#天符「天の磐舟よ天に昇れ」
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = huto
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = huto
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.15
+			heat_attrition_factor = -0.5
+			naval_speed_factor = 0.15
+			navy_capital_ship_attack_factor = 0.10
+			navy_capital_ship_defence_factor = 0.05
+			navy_screen_attack_factor = 0.05
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	komachi1 = {#三途の水先案内人
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = komachi
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = komachi
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = -0.10
+			navy_carrier_air_attack_factor = 0.15
+			navy_capital_ship_attack_factor = 0.15
+			navy_submarine_attack_factor = 0.2
+			navy_screen_attack_factor = 0.15
+			naval_hit_chance = 0.15
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	mei1 = {#そしてさらば。
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = mei
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = mei
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.10
+			navy_carrier_air_attack_factor = 0.30
+			navy_capital_ship_attack_factor = 0.30
+			navy_submarine_attack_factor = 0.40
+			navy_screen_attack_factor = 0.30
+			navy_carrier_air_targetting_factor -0.15
+			navy_capital_ship_defence_factor = -0.15
+			navy_submarine_defence_factor = -0.15
+			navy_screen_defence_factor = -0.15	
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	yuudati1 = {#ソロモンの悪夢
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = yuudati
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = yuudati
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			navy_carrier_air_attack_factor = 0.10
+			navy_capital_ship_attack_factor = 0.10
+			navy_submarine_attack_factor = 0.10
+			navy_screen_attack_factor = 0.10
+			navy_carrier_air_targetting_factor 0.10
+			navy_capital_ship_defence_factor = 0.10
+			navy_submarine_defence_factor = 0.10
+			navy_screen_defence_factor = 0.10
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	hoppo1 = {#ナンドデモ・・・ミナゾコニ・・・シズンデ
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = hoppo
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = hoppo
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			naval_torpedo_screen_penetration_factor = 2
+			navy_carrier_air_attack_factor = 0.20
+			navy_carrier_air_targetting_factor 0.15
+			navy_carrier_air_agility_factor = 0.20
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	
+	tougou1 = {#アドミラル・トーゴー
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = tougou
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = tougou
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.30
+			navy_carrier_air_attack_factor = 0.15
+			navy_carrier_air_targetting_factor 0.15
+			navy_carrier_air_agility_factor = 0.20
+			navy_capital_ship_attack_factor = 0.20
+			navy_capital_ship_defence_factor = 0.20
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	hiretu1 = {#天泣
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = hiretu
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = hiretu
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.20
+			navy_carrier_air_attack_factor = 0.50
+			navy_capital_ship_attack_factor = 0.75
+			navy_submarine_attack_factor = 1
+			navy_screen_attack_factor = 0.50
+			line_change_production_efficiency_factor = 0.2
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	Horatio1 = {#初代ネルソン男爵
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = Horatio
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = Horatio
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.30
+			research_speed_factor = 0.10
+			industry_air_damage_factor = -0.35
+			production_speed_dockyard_factor = 0.2
+			production_speed_naval_base_factor = 0.2
+			production_speed_radar_station_factor = 0.50
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	hirahu1 = {#征新羅将軍
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = hirahu
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = hirahu
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.20
+			army_attack_factor = 0.35
+			army_defence_factor = 0.15
+			spotting_chance = 0.15
+			navy_anti_air_attack_factor = 0.25
+			sortie_efficiency = 0.15
+			naval_speed_factor = 0.1
+			navy_max_range_factor = 0.50
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	yoshitsune1 = {#八艘飛び
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = yoshitsune
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = yoshitsune
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.20
+			army_attack_factor = 0.85
+			army_defence_factor = 0.65
+			naval_hit_chance = 0.85
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	syunshin1 = {#忠武公
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = syunshin
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = syunshin
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.20
+			navy_carrier_air_targetting_factor 0.35
+			navy_capital_ship_defence_factor = 0.35
+			navy_submarine_defence_factor = 1
+			navy_screen_defence_factor = 0.35
+			experience_gain_navy_factor = 0.85
+			spotting_chance = 0.30
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	Francis1 = {#フランキスクス・ドラコ
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = Francis
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = Francis
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.20
+			navy_carrier_air_attack_factor = 0.25
+			navy_carrier_air_targetting_factor 0.25
+			navy_carrier_air_agility_factor = 0.25
+			navy_capital_ship_attack_factor = 0.25
+			navy_capital_ship_defence_factor = 0.25
+			navy_submarine_attack_factor = 0.25
+			navy_submarine_defence_factor = 0.25
+			navy_screen_attack_factor = 0.25
+			navy_screen_defence_factor = 0.25
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	per1 = {#黒船来航
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = per
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = per
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.40
+			industrial_capacity_factory = 0.35
+			industrial_capacity_dockyard = 0.75
+			production_factory_max_efficiency_factor = 0.25
+			line_change_production_efficiency_factor = 0.25
+			consumer_goods_factor = -0.08
+			production_factory_efficiency_gain_factor = 0.20
+			local_resources_factor = 0.50
+			production_oil_factor = 0.50
+			production_factory_start_efficiency_factor = 0.25
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	
+	Vasco1 = {#「ドン」
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = Vasco
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = Vasco
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.75
+			industrial_capacity_factory = 0.50
+			industrial_capacity_dockyard = 1
+			navy_max_range_factor = 1
+			research_speed_factor = 0.10
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	
+	leif1 = {#幸運なるレイフ
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = leif
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = leif
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.20
+			industry_air_damage_factor = -0.75
+			convoy_escort_efficiency = 1
+			sortie_efficiency = 0.75
+			naval_hit_chance = 0.80
+			naval_coordination = 0.1
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	
+	kisame1 = {#水遁・大鮫弾の術
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = kisame
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = kisame
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.20
+			navy_submarine_attack_factor = 2
+			navy_submarine_defence_factor = 1
+			navy_capital_ship_attack_factor = 0.20
+			navy_screen_attack_factor = 0.20
+			navy_carrier_air_attack_factor = 0.10
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	
+	akagi1 = {#ソウジ
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = akagi
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = akagi
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.20
+			navy_carrier_air_attack_factor = 0.45
+			navy_carrier_air_targetting_factor = -0.25
+			navy_carrier_air_agility_factor = 0.15
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	kaga1 = {#殺生石
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = kaga
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = kaga
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.20
+			navy_carrier_air_attack_factor = -0.10
+			navy_carrier_air_targetting_factor = 0.55
+			navy_carrier_air_agility_factor = 0.15
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	kongou1 = {#バァァァニング、ラァァヴ！！！
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = kongou
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = kongou
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			political_power_factor = 0.20
+			navy_capital_ship_attack_factor = 0.65
+			navy_capital_ship_defence_factor = 0.20
+			navy_screen_attack_factor = 0.15
+			navy_screen_defence_factor = 0.15
+			navy_submarine_attack_factor = -0.1
+			navy_submarine_defence_factor = -0.1
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	
+	
+	seiki1 = {#ナンドデモ……ナンドデモ……シズンデイケ……! 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = seiki
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = seiki
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			navy_carrier_air_attack_factor = 0.20
+			navy_carrier_air_targetting_factor 0.20
+			navy_carrier_air_agility_factor = 0.20
+			army_attack_factor = 0.65
+			army_defence_factor = 0.65
+			army_core_attack_factor = 0.50
+			army_core_defence_factor = 0.35
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	momotarou1 = {#御伽仕立瘤取剣 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = momotarou
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = momotarou
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 0.85
+			army_defence_factor = 0.85
+			encryption_factor = 0.80
+			army_core_attack_factor = 0.85
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	momotarou2 = {#魔弓石女矢 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = momotarou
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = momotarou
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			enemy_army_bonus_air_superiority_factor = -0.55
+			army_bonus_air_superiority_factor = 0.50
+			air_interception_attack_factor = 0.20
+			air_interception_defence_factor = 0.20
+			air_cas_present_factor = 0.25
+			army_infantry_attack_factor = 0.50
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	momotarou3 = {#安泰じゃ 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = momotarou
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = momotarou
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			justify_war_goal_time = -0.25
+			political_power_factor = 0.50
+			political_power_gain = 2
+			generate_wargoal_tension = -0.8
+			training_time_factor = -0.20
+			army_morale_factor = 0.50
+			local_resources_factor = 0.50
+			industrial_capacity_factory = 0.50
+			
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 15
+		}
+	}
+	
+	
+	yuujirou1 = {#悪魔に授かった筋肉でただ思いっきりブン殴る 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = yuujirou
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = yuujirou
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 2
+			army_defence_factor = 2
+			army_core_attack_factor = 2
+			political_power_gain = -2
+			stability_weekly = -0.05
+			stability_factor = -0.10
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	debu1 = {#狂気覚醒 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = debu
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = debu
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			mobilization_speed = 0.50
+			army_attack_factor = 0.75
+			army_defence_factor = -0.25
+			land_reinforce_rate = 0.02
+			max_dig_in = 3
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	hatman1 = {#じじいのファックのほうが気合入ってるぞ！ 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = hatman
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = hatman
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_org_Factor = 0.25
+			training_time_army_factor = -0.1
+			max_planning = 0.35
+			planning_speed = 0.75
+			invasion_preparation = -0.33
+			attrition = -0.1
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	puniki1 = {#ホームラン 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = puniki
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = puniki
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 1
+			army_defence_factor = -0.50
+			attrition = -0.25
+			planning_speed = 0.50
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	
+	
+	robin1 = {#39/50 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = robin
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = robin
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 0．25
+			army_defence_factor = 2.5
+			army_speed_factor = 0.25
+			army_core_defence_factor = 1
+			max_planning = 2
+			production_factory_efficiency_gain_factor = 0.50
+			production_factory_start_efficiency_factor = 0.50
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	wakka1 = {#オーバードライブ 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = wakka
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = wakka
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			spotting_chance = 0.25
+			navy_capital_ship_defence_factor = 0.25
+			navy_submarine_detection_factor = 0.25
+			navy_max_range_factor = 0.30
+			navy_capital_ship_attack_factor = 0.15
+			#navy_capital_ship_defence_factor = 0.05
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	muzan1 = {#パワハラ会議
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = muzan
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = muzan
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			land_reinforce_rate = -0.05
+			army_defence_factor = -0.1
+			army_attack_factor = -0.1
+			army_core_attack_factor = 0.33
+			army_core_defence_factor = 0.33
+			political_power_factor = 0.55
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	
+	
+	rengoku1 = {#400億の男
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = rengoku
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = rengoku
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_defence_factor = 4
+			army_attack_factor = 4
+			acclimatization_hot_climate_gain_factor = 1
+			heat_attrition_factor = -0.85
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	udk_fes1 = {#絶対的思想の結束 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = udk_fes
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = udk_fes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			war_support_factor = 1
+			war_support_weekly = 0.25
+			command_power_gain_mult = 10
+			political_power_gain = 10
+			political_power_factor = 1
+			mobilization_laws_cost_factor = -0.75
+			trade_laws_cost_factor = -0.75
+			political_advisor_cost_factor = -0.75
+			justify_war_goal_time = -0.99
+			generate_wargoal_tension = -1
+			army_org_Factor = 0.50
+			army_core_defence_factor = 3
+			air_ace_generation_chance_factor = 0.75
+			production_factory_max_efficiency_factor = 0.50
+			industrial_capacity_factory = 0.50
+			consumer_goods_factor = -0.15
+			research_speed_factor = 0.35
+			MONTHLY_POPULATION = 3
+			
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	tis_fes1 = {#4700万の救済 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = tis_fes
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = tis_fes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			special_forces_attack_factor = 1.75
+			special_forces_defence_factor = 1.75
+			experience_gain_army = 1
+			experience_gain_navy = 1
+			production_speed_arms_factory_factor = 1
+			production_speed_infrastructure_factor = 1
+			naval_speed_factor = 0.50
+			navy_max_range_factor = 1
+			navy_capital_ship_attack_factor = 0.80
+			navy_capital_ship_defence_factor = 0.80
+			navy_screen_attack_factor = 0.80
+			navy_screen_defence_factor = 0.80
+			naval_coordination = 1
+			sortie_efficiency = 1
+			spotting_chance = 1
+			naval_retreat_speed = 1
+			political_power_factor = 0.75
+			political_power_gain = 5
+			lend_lease_tension = -0.99
+			send_volunteer_size = 10
+			max_planning = 1
+			planning_speed = 1
+			industrial_capacity_dockyard = 1
+			
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	hsi_fes1 = {#BB界の父 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = hsi_fes
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = hsi_fes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			land_reinforce_rate = 0.3
+			army_infantry_attack_factor = 1
+			army_infantry_defence_factor = 1
+			army_artillery_attack_factor = 1
+			army_artillery_defence_factor = 1
+			navy_screen_attack_factor = 0.85
+			navy_screen_defence_factor = 0.85
+			political_power_factor = 0.75
+			political_power_gain = 5
+			production_speed_buildings_factor = 0.75
+			industry_air_damage_factor = -0.75
+			production_speed_bunker_factor = 5
+			production_speed_coastal_bunker_factor = 2
+			production_speed_infrastructure_factor = 2
+			production_speed_anti_air_building_factor = 2
+			attrition = -0.25
+			recon_factor = 0.55
+			army_core_defence_factor = 0.75
+			army_core_attack_factor = 0.75
+			line_change_production_efficiency_factor = 0.85
+			local_resources_factor = 2
+			
+			
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	
+	joker_fes1 = {#真のネオ・カオス 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = joker_fes
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = joker_fes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			industry_air_damage_factor = -1
+			industry_free_repair_factor = 1
+			industry_repair_factor = 1
+			dig_in_speed_factor = 3
+			max_dig_in = 5
+			army_attack_factor = 0.75
+			army_defence_factor = 0.75
+			invasion_preparation = -0.99
+			amphibious_invasion = 1.50
+			encryption_factor = 2
+			max_planning = 3
+			political_power_factor = 0.75
+			political_power_gain = 5
+			drift_defence_factor = 10
+			supply_consumption_factor = -0.65
+			enemy_army_bonus_air_superiority_factor = -0.95
+			naval_retreat_chance = 1
+			min_export = -0.50
+			production_factory_efficiency_gain_factor = 0.50
+			production_factory_start_efficiency_factor = 0.50
+			
+			
+			
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	bnkrg_fes1 = {#冷徹な戦争狂 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = bnkrg_fes
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = bnkrg_fes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 3
+			army_speed_factor = 0.60
+			#enemy_partisan_effect = -1
+			#partisan_effect = 3
+			recon_factor = 0.75
+			army_core_attack_factor = 2
+			army_core_defence_factor = 2
+			land_reinforce_rate = 0.3
+			attrition = -0.50
+			terrain_penalty_reduction = 0.95
+			experience_gain_army = 5
+			experience_gain_army_factor = 1
+			army_bonus_air_superiority_factor = 0.75
+			air_close_air_support_attack_factor = 0.80
+			air_close_air_support_defence_factor = 0.80
+			air_close_air_support_agility_factor = 0.80
+			industrial_capacity_factory = 2
+			production_speed_arms_factory_factor = 3
+			production_speed_rocket_site_factor = 3
+			production_speed_synthetic_refinery_factor = 3
+			dig_in_speed_factor = 0.75
+			heat_attrition_factor = -0.85
+			winter_attrition_factor = -0.85
+			
+			
+			
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	sz_fes1 = {#財布マスタースパーク 
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = sz_fes
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = sz_fes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 2
+			army_defence_factor = 1
+			army_core_attack_factor = 1
+			army_core_defence_factor = 1
+			land_reinforce_rate = 1
+			max_dig_in = 10
+			no_supply_grace = 480
+			industrial_capacity_factory = 0.50
+			enemy_army_bonus_air_superiority_factor = -0.20
+			special_forces_attack_factor = 0.75
+			special_forces_defence_factor = 0.75
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	
+	
+	icg3_fes1 = {#本当…君は馬鹿だねぇ
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = icg3_fes
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = icg3_fes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			stability_weekly = 0.10
+			war_support_weekly = 0.20
+			political_power_factor = 2
+			political_power_gain = 10
+			production_factory_max_efficiency_factor = 1
+			line_change_production_efficiency_factor = 1
+			production_speed_buildings_factor = 1
+			industrial_capacity_factory = 1
+			industrial_capacity_dockyard = 1
+			production_factory_efficiency_gain_factor = 0.50
+			production_factory_start_efficiency_factor = 0.50	
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	icg3_fes2 = {#イクヨー
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = icg3_fes
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = icg3_fes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			navy_capital_ship_attack_factor = 0.75
+			navy_capital_ship_defence_factor = 0.70
+			navy_submarine_attack_factor = 0.50
+			navy_submarine_defence_factor = 0.80
+			navy_screen_attack_factor = 1
+			navy_screen_defence_factor = 1
+			army_attack_factor = 0.70
+			army_defence_factor = 0.70
+			army_artillery_attack_factor = 3
+			army_artillery_defence_factor = 3
+			special_forces_attack_factor = 4
+			special_forces_defence_factor = 4
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	shake_fes1 = {#「真夏の夜の夢」
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = shake_fes
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = shake_fes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 4
+			army_defence_factor = 4
+			army_core_attack_factor = 2
+			army_core_defence_factor = 2
+			command_power_gain_mult = 10
+			land_reinforce_rate = 1
+			air_ace_generation_chance_factor = 10
+			air_cas_present_factor = 3
+			heat_attrition_factor = -0.5
+			acclimatization_hot_climate_gain_factor = 3
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	
+	shake_fes2 = {#悲劇のハムレット
+
+		icon = decision_ger_mefo_bills
+
+		
+		available = {#使用するための条件
+				has_country_flag = shake_fes
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = shake_fes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			army_attack_factor = 2
+			army_defence_factor = 2
+			army_core_attack_factor = 4
+			army_core_defence_factor = 4
+			command_power_gain_mult = 10
+			stability_weekly = 0.10
+			war_support_weekly = 0.20
+			political_power_factor = 2
+			political_power_gain = 10
+			production_factory_max_efficiency_factor = 1
+			line_change_production_efficiency_factor = 1
+			production_factory_efficiency_gain_factor = 0.50
+			production_factory_start_efficiency_factor = 0.50	
+			
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+			modifier = {
+			factor = 0
+				has_war = no
+			}
+		}
+	}
+	
+	
+	
+	
+}

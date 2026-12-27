@@ -1,0 +1,28 @@
+
+state={
+	id=179
+	name="STATE_179"
+	manpower = 8122200
+	
+	state_category = megalopolis3
+
+	history={
+		owner = POR
+		buildings = {
+			infrastructure = 9
+			arms_factory = 10
+			industrial_complex = 7
+			dockyard = 15
+			nuclear_reactor = 1
+			3790 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = POR
+	}
+
+	provinces={
+		970 980 3790 3866 6880 6884 6933 9765 9819
+	}
+	local_supplies=0.0
+}

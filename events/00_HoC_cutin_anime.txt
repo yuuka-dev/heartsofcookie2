@@ -1,0 +1,583 @@
+﻿add_namespace = hoc_cutin
+
+#on_action でカットイン準備完了のフラグ"cutin_anime_true"を立てる
+#カットインディシジョンを発動時にフラグをクリアする。追加イベント決定時かカットインクリック。放置で
+#またカットイン準備フラグを立てる、これでかぶりがなくなる
+
+
+
+#カットイン消去？
+
+country_event = {
+	id = hoc_cutin.1
+	title = hoc_cutin.1.t
+	desc = hoc_cutin.1.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+	#major = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = cutin_anime_true
+		#
+		clr_global_flag = JNK_cutin_true
+		clr_global_flag = JNK_cutin_true2
+		clr_global_flag = JNK_cutin_true3
+		clr_global_flag = JNK_cutin_true4
+		clr_global_flag = JNK_cutin_true_tenohira
+		clr_global_flag = JNK_cutin_true_kegare
+		clr_global_flag = JNK_cutin_true_hurue
+		clr_global_flag = JNK_cutin_true_gendai
+		clr_global_flag = JNK_cutin_back
+		####
+		clr_global_flag = HEKA_cutin_true1			#スペカキャラ本体
+		clr_global_flag = HEKA_cutin_true_aporo		#スペカネーム画像
+		clr_global_flag = HEKA_cutin_true2			#スペカキャラ本体
+		clr_global_flag = HEKA_cutin_true_jigoku		#スペカネーム画像
+		clr_global_flag = HEKA_cutin_true3			#スペカキャラ本体
+		clr_global_flag = HEKA_cutin_true_luna		#スペカネーム画像
+		####
+		clr_global_flag = CROWN_cutin_true1			#スペカキャラ本体
+		clr_global_flag = CROWN_cutin_true_hell		#スペカネーム画像
+		clr_global_flag = CROWN_cutin_true2			#スペカキャラ本体
+		clr_global_flag = CROWN_cutin_true_gokui		#スペカネーム画像
+		clr_global_flag = CROWN_cutin_true3			#スペカキャラ本体
+		clr_global_flag = CROWN_cutin_true_aporo		#スペカネーム画像
+		####
+		clr_global_flag = OKINA_cutin_true1			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_reverse		#スペカネーム画像
+		clr_global_flag = OKINA_cutin_true2			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_muen		#スペカネーム画像
+		clr_global_flag = OKINA_cutin_true3			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_uragiri		#スペカネーム画像
+		clr_global_flag = OKINA_cutin_true4			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_buro		#スペカネーム画像
+		clr_global_flag = OKINA_cutin_true5			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_summer		#スペカネーム画像
+		clr_global_flag = OKINA_cutin_true6			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_aki		#スペカネーム画像
+		clr_global_flag = OKINA_cutin_true7			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_huyu		#スペカネーム画像
+		####
+		clr_global_flag = SATOMAI_cutin_true1			#スペカキャラ本体
+		clr_global_flag = SATOMAI_cutin_true_hutatu		#スペカネーム画像
+		clr_global_flag = SATOMAI_cutin_true2			#スペカキャラ本体
+		clr_global_flag = SATOMAI_cutin_true_dance		#スペカネーム画像
+		####
+		clr_global_flag = cutin_ITTEN_ITA_true			#一転攻勢カットイン　イタリア
+		clr_global_flag = cutin_ITTEN_KOUSEI
+		##################################
+		
+			}
+
+		
+}
+
+
+####		純狐カットイン
+country_event = {
+	id = hoc_cutin.2
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = JNK_cutin_true
+		#set_global_flag = JNK_cutin_back
+		
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+			if = { limit = { has_global_flag = jnk_shidou }
+					country_event = { id = hoc_cutin.1 hours = 5 }
+			}
+			else = {
+				country_event = { id = hoc_cutin.1 hours = 16 }
+			}
+		}
+
+		
+}
+
+
+####		純狐カットイン2
+country_event = {
+	id = hoc_cutin.3
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = JNK_cutin_true2
+		#set_global_flag = JNK_cutin_back
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+			if = { limit = { has_global_flag = jnk_shidou }
+					country_event = { id = hoc_cutin.1 hours = 5 }
+			}
+			else = {
+				country_event = { id = hoc_cutin.1 hours = 16 }
+			}
+		}
+
+		
+}
+
+
+
+####		純狐カットイン3
+country_event = {
+	id = hoc_cutin.4
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = JNK_cutin_true3
+		#set_global_flag = JNK_cutin_back
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+			if = { limit = { has_global_flag = jnk_shidou }
+				country_event = { id = hoc_cutin.1 hours = 5 }
+			}
+			else = {
+				country_event = { id = hoc_cutin.1 hours = 16 }
+			}
+		}
+
+		
+}
+
+
+
+####		純狐カットイン4
+country_event = {
+	id = hoc_cutin.5
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = JNK_cutin_true4
+		#set_global_flag = JNK_cutin_back
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+			if = { limit = { has_global_flag = jnk_shidou }
+				country_event = { id = hoc_cutin.1 hours = 5 }
+			}
+			else = {
+				country_event = { id = hoc_cutin.1 hours = 16 }
+			}
+		}
+
+		
+}
+
+
+
+####		ヘカーティアカットイン1
+country_event = {
+	id = hoc_cutin.6
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = HEKA_cutin_true1
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+			if = { limit = { has_global_flag = hkt_shidou }
+				country_event = { id = hoc_cutin.1 hours = 5 }
+			}
+			else = {
+				country_event = { id = hoc_cutin.1 hours = 16 }
+			}
+		}
+
+		
+}
+
+
+
+####		ヘカーティアカットイン2
+country_event = {
+	id = hoc_cutin.7
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = HEKA_cutin_true2
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		if = { limit = { has_global_flag = hkt_shidou }
+				country_event = { id = hoc_cutin.1 hours = 5 }
+			}
+			else = {
+				country_event = { id = hoc_cutin.1 hours = 16 }
+			}
+		}
+
+		
+}
+
+
+
+####		ヘカーティアカットイン3
+country_event = {
+	id = hoc_cutin.8
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = HEKA_cutin_true3
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		if = { limit = { has_global_flag = hkt_shidou }
+				country_event = { id = hoc_cutin.1 hours = 5 }
+			}
+			else = {
+				country_event = { id = hoc_cutin.1 hours = 16 }
+			}
+		}
+
+		
+}
+
+
+
+####		クラウンピースカットイン1
+country_event = {
+	id = hoc_cutin.9
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = CROWN_cutin_true1
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+			if = { limit = { has_global_flag = peace_shidou }
+				country_event = { id = hoc_cutin.1 hours = 5 }
+			}
+			else = {
+				country_event = { id = hoc_cutin.1 hours = 16 }
+			}
+		}
+
+		
+}
+
+
+####		クラウンピースカットイン2
+country_event = {
+	id = hoc_cutin.10
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = CROWN_cutin_true2
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		if = { limit = { has_global_flag = peace_shidou }
+				country_event = { id = hoc_cutin.1 hours = 5 }
+			}
+			else = {
+				country_event = { id = hoc_cutin.1 hours = 16 }
+			}
+		}
+
+		
+}
+
+
+
+####		クラウンピースカットイン3
+country_event = {
+	id = hoc_cutin.11
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = CROWN_cutin_true3
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		if = { limit = { has_global_flag = peace_shidou }
+				country_event = { id = hoc_cutin.1 hours = 5 }
+			}
+			else = {
+				country_event = { id = hoc_cutin.1 hours = 16 }
+			}
+		}
+
+		
+}
+
+
+
+####		隠岐奈カットイン1
+country_event = {
+	id = hoc_cutin.12
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = OKINA_cutin_true1
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		country_event = { id = hoc_cutin.1 hours = 6 }
+			}
+
+		
+}
+
+
+
+####		隠岐奈カットイン2
+country_event = {
+	id = hoc_cutin.13
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = OKINA_cutin_true2
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		country_event = { id = hoc_cutin.1 hours = 6 }
+			}
+
+		
+}
+
+
+
+####		隠岐奈カットイン3
+country_event = {
+	id = hoc_cutin.14
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = OKINA_cutin_true3
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		country_event = { id = hoc_cutin.1 hours = 6 }
+			}
+
+		
+}
+
+
+####		隠岐奈カットイン4
+country_event = {
+	id = hoc_cutin.15
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = OKINA_cutin_true4
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		country_event = { id = hoc_cutin.1 hours = 6 }
+			}
+
+		
+}
+
+
+
+####		隠岐奈カットイン5
+country_event = {
+	id = hoc_cutin.16
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = OKINA_cutin_true5
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		country_event = { id = hoc_cutin.1 hours = 6 }
+			}
+
+		
+}
+
+
+####		隠岐奈カットイン6
+country_event = {
+	id = hoc_cutin.17
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = OKINA_cutin_true6
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		country_event = { id = hoc_cutin.1 hours = 6 }
+			}
+
+		
+}
+
+
+
+####		隠岐奈カットイン7
+country_event = {
+	id = hoc_cutin.18
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = OKINA_cutin_true7
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		country_event = { id = hoc_cutin.1 hours = 6 }
+			}
+
+		
+}
+
+
+####		さとまいカットイン1
+country_event = {
+	id = hoc_cutin.19
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = SATOMAI_cutin_true1
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		country_event = { id = hoc_cutin.1 hours = 6 }
+			}
+
+		
+}
+
+
+
+####		さとまいカットイン2
+country_event = {
+	id = hoc_cutin.20
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = SATOMAI_cutin_true2
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		country_event = { id = hoc_cutin.1 hours = 6 }
+			}
+
+		
+}
+
+####		一転攻勢文字列発動(先にキャラクターのカットインを表示させないと文字列が後ろに隠れるのでこのイベントで順番をずらす)
+country_event = {
+	id = hoc_cutin.21
+	title = hoc_cutin.2.t
+	desc = hoc_cutin.2.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+
+	option = {
+	name = "hoc_cutin.1.a"
+		set_global_flag = cutin_ITTEN_KOUSEI
+		hidden_effect = {
+				sound_effect = "spell_card"
+				}
+		country_event = { id = hoc_cutin.1 hours = 6 }
+			}
+
+		
+}
+

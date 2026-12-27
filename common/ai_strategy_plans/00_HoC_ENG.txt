@@ -1,0 +1,245 @@
+ENG_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = ENG
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = ENG_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = ENG_DEFAULT
+	}
+	abort = {
+			GER = {
+				NOT = {
+					has_government = fascism
+				}
+			}
+	}
+
+	ai_national_focuses = {
+		ENG_2_new
+			#kaisen
+			ENG_newnf_tis14
+			ENG_newnf_tis15
+			ENG_tis8_new
+			ENG_newtis6_new
+			ENG_newtis7_new
+			ENG_newnf_tis16
+			ENG_newnf_tis26
+			ENG_newnf_tis27
+			#
+			#Keiteki
+			ENG_tis3_n
+			army_effort_eng
+			motorization_effort_eng
+			armor_effort_eng
+			mechanization_effort_eng
+			special_forces_eng_2
+			equipment_effort_eng
+			equipment_effort_2_eng
+			equipment_effort_3_eng
+			abadon_hans
+			naval_effort_eng
+			ENG_tis9_n
+			doctrine_effort_2_eng
+			special_forces_eng_n
+			ITA_alc17_eng
+			#
+			ENG_newnf_tis1
+			ENG_newnf_tis3
+			ENG_newnf_tis6
+			ENG_newnf_tis8
+			ENG_new_smell_1
+			ENG_newnf_tis11
+			ENG_newnf_tis12
+			ENG_newkaihatu_2_n
+			ENG_newkaihatu_6_n
+			ENG_newkaihatu_10_n
+			ENG_newkaihatu_11_n
+			ENG_newkaihatu_16_n
+			ENG_old12_n
+			ENG_newnf_tis19
+			ENG_newnf_tis21
+			ENG_newnf_tis22
+			ENG_new_smell_9
+			ENG_new_smell_11
+			ENG_new_smell_13
+			ENG_new_smell_14
+	}
+}
+
+
+
+
+
+
+
+
+ENG_historical_old = {
+	name = "旧NF仕様"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = ENG
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = ENG_ai_behavior
+					option = DEFAULT_2
+				}	
+			}
+			has_country_flag = ENG_DEFAULT_OLD
+	}
+	abort = {
+			GER = {
+				NOT = {
+					has_government = fascism
+				}
+			}
+	}
+
+	ai_national_focuses = {
+		# grab as fast as you can if available
+			ENG_2
+			ENG_tis1
+			ENG_tis2
+			ENG_tis4
+			ENG_tis5
+			ENG_tis6
+			ENG_old8
+			ENG_old12
+			ENG_newkaihatu_1
+			ENG_newkaihatu_3
+			ENG_newkaihatu_4
+			ENG_newkaihatu_5
+			ENG_newkaihatu_9
+			ENG_tis8#GER_war
+			ENG_newtis5
+			ENG_newtis6
+			ENG_newtis7
+			ENG_tis7
+			ENG_tis10
+			ENG_tis9
+			ENG_tis11
+			ENG_tis12
+			ENG_tis15
+			ENG_tis16
+			ENG_tis17
+			ENG_newtis1
+			ENG_newtis3
+			ENG_newtis4
+	}
+}
+
+ENG_HZN_ai = {#アリス皆殺し
+	name = "旧企画者"
+	desc = "HZNが地獄より復活します、蟹ッッッ！！！！！！！！！！！"
+
+	enable = {
+		original_tag = ENG
+		OR = {
+			has_country_flag = ENG_AI_HZN	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = ENG_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = HZN		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		ENG_1_new
+		ENG_hzn_5
+		ENG_old18_new
+		ENG_old19_new
+		ENG_old6_new
+		ENG_hzn_6
+		ENG_hzn_7
+		ENG_old20_new
+		ENG_hzn_8
+		ENG_old14_new
+		ENG_newhzn_3_n
+		ENG_newhzn_4_new
+		ENG_newhzn_5_new
+		ENG_old23_new
+		ENG_hzn_2
+		ENG_old24_new
+		ENG_newhzn_6_new
+		ENG_old21_new
+		ENG_hzn_3
+		ENG_hzn_4
+		ENG_newhzn_7_new
+		ENG_hzn_11
+		ENG_hzn_13
+		ENG_hzn_15
+		ENG_hzn_17
+		
+		#Keiteki
+		ENG_tis3_n
+		army_effort_eng
+		motorization_effort_eng
+		armor_effort_eng
+		mechanization_effort_eng
+		special_forces_eng_2
+		equipment_effort_eng
+		equipment_effort_2_eng
+		equipment_effort_3_eng
+		abadon_hans
+		naval_effort_eng
+		ENG_tis9_n
+		doctrine_effort_2_eng
+		special_forces_eng_n
+		ITA_alc17_eng
+		#
+	}
+
+}
+
+
+
+ENG_HZN_ai_OLD = {#アリス皆殺し
+	name = "旧NF　旧企画者"
+	desc = "HZNが地獄より復活します、蟹ッッッ！！！！！！！！！！！"
+
+	enable = {
+		original_tag = ENG
+		OR = {
+			has_country_flag = ENG_AI_HZN_OLD	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = ENG_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = HZN_2		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		ENG_1
+		ENG_old1
+		ENG_old3
+		ENG_old5
+		ENG_old7
+		ENG_old8
+		ENG_old12
+		ENG_old16
+		ENG_old6
+		ENG_old14
+		ENG_newhzn_3
+		ENG_newhzn_4
+		ENG_newhzn_5
+		ENG_newhzn_2
+		ENG_newhzn_6
+		ENG_newhzn_7
+		ENG_newhzn_8
+	}
+
+}

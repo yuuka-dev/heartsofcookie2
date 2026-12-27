@@ -1,0 +1,7022 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		
+		happy_kiss = {#名前
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1#外せない、元々最初から付いているのは関係ないと思います、多分
+			
+			modifier = {#国家精神の効果をここに
+				training_time_army_factor = -0.2
+				drift_defence_factor = 100.00
+				surrender_limit = -0.1
+				conscription = 0.025
+			}
+			
+
+		}
+		
+		great_depression2 = {
+			picture = generic_goods_red_bonus
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				has_government = democratic
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 2
+				political_power_factor = 0.25
+				political_advisor_cost_factor = -0.50
+				trade_laws_cost_factor = -0.50
+				mobilization_laws_cost_factor = -0.50
+				economy_cost_factor = -0.50
+				local_resources_factor = 0.50
+				production_speed_buildings_factor = 0.35
+				industrial_capacity_factory = 0.25
+			}
+		}
+		
+		houkou = {
+		removal_cost = -1
+		picture = houkou
+			
+			allowed = {
+				always = no # Added via focus
+			}
+			
+			modifier = {
+				army_org = 30
+				production_speed_rocket_site_factor = 0.25
+				line_change_production_efficiency_factor = 0.65
+				political_power_cost = -0.5
+				conscription = 0.01
+				army_defence_factor = 0.05
+				army_attack_factor = 0.1
+		}
+	}
+		
+		
+		
+		knn_def = {
+		removal_cost = -1
+		picture = undisturbed_isolation
+			
+			allowed = {
+				always = no # Added via focus
+			}
+			
+			modifier = {
+				attrition = 0.35
+				training_time_army_factor = 0.6
+				#political_power_gain = -1
+				#consumer_goods_factor = 0.10
+				conscription_factor = -0.40
+				stability_factor = 0.50
+				war_support_factor = -0.35
+				ai_focus_aggressive_factor = -0.5
+				generate_wargoal_tension = 1
+				mobilization_laws_cost_factor = 1000
+				economy_cost_factor = 1000
+				
+		}
+	}
+		
+		
+		kodoku = {
+		removal_cost = -1
+		picture = FRA_matignon_agreements
+			
+			allowed = {
+				always = no # Added via focus
+			}
+			
+			modifier = {
+				join_faction_tension = 1
+		}
+	}
+	
+	
+	kodoku2 = {
+		removal_cost = -1
+		picture = kazamidori
+			
+			allowed = {
+				always = no # Added via focus
+			}
+			
+			rule = {
+				can_join_factions = no
+			}
+	}
+	
+	
+	
+	
+		badcommunism = {
+		removal_cost = -1
+		picture = anti_soviet_pact
+			
+			allowed = {
+				always = no # Added via focus
+			}
+			
+			modifier = {
+				opinion_gain_monthly_factor = -0.05
+				}
+				
+				rule = {
+				can_create_factions = yes
+			}
+	}
+	
+	
+	
+		####alisonの国家精神ついでにここに#####
+		alison_life1 = {
+		
+			picture = generic_manpower_bonus
+			
+			modifier = {
+				conscription = 0.15
+				attrition = 0.10
+				army_defence_factor = -0.1
+				army_attack_factor = 0.25
+			}
+		}
+		alison_life2 = {
+		
+			picture = generic_manpower_bonus
+			
+			modifier = {
+				attrition = -0.05
+				army_defence_factor = 0.15
+			}
+		}
+		
+		alison4 = {
+		
+			picture = alison
+			
+			modifier = {
+				army_attack_factor = 0.25
+				army_defence_factor = 0.20
+				army_morale_factor = -0.25
+				attrition = -0.15
+				enemy_justify_war_goal_time = -0.3
+				training_time_army_factor = -0.25
+			}
+		}
+		
+		alison2 = {#ダイナモ感覚
+		
+			picture = alison2
+			
+			modifier = {
+				army_org = 50
+				planning_speed = 1
+				max_planning = -0.25
+				air_ace_generation_chance_factor = -0.15
+			}
+		}
+		
+		alison3 = {#葉っぱァ！
+		
+			picture = alison3
+			
+			modifier = {
+				trade_opinion_factor = 0.5
+				consumer_goods_factor = -0.05
+				ai_call_ally_desire_factor = -40
+				army_defence_factor = 0.25
+				army_speed_factor = 0.05
+				army_infantry_attack_factor = 0.15
+			}	
+			
+		}
+		
+		syamu1 = {#葉っぱァ！
+		
+			picture = syamu1
+			
+			modifier = {
+				political_power_gain = -1
+				ai_focus_aggressive_factor = -0.5
+				ai_call_ally_desire_factor = -40
+				ai_join_ally_desire_factor = -30
+				army_infantry_defence_factor = 0.3
+			}	
+			
+		}
+		
+		syamu2 = {#葉っぱァ！
+		
+			picture = syamu2
+			
+			modifier = {
+				political_power_gain = -0.5
+				army_armor_defence_factor = 0.15
+				motorized_defence_factor = 0.2
+			}	
+			
+		}
+		
+		syamu3 = {#葉っぱァ！
+		
+			picture = syamu3
+			
+			modifier = {
+				political_power_gain = -0.5
+				army_artillery_attack_factor = 0.15
+				army_artillery_defence_factor = 0.05
+			}	
+			
+		}
+		
+		ymn1 = {#淫夢之一太刀
+		
+			picture = ymn1
+			
+			modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.05
+				army_core_attack_factor = 0.3
+				land_night_attack = -0.25
+			}	
+			
+		}
+		
+		ymn2 = {#あっまい！
+		
+			picture = ymn1
+			
+			modifier = {
+				army_org_factor = 0.15
+				army_morale_factor = 0.35
+				fascism_drift = 0.02
+				
+			}	
+			
+		}
+		
+		koumakan = {#立教大学
+		
+			picture = koumakan
+			
+			modifier = {
+				max_dig_in_factor = 1
+				opinion_gain_monthly_same_ideology_factor = 1
+				political_power_factor = 0.25
+				production_factory_start_efficiency_factor = 0.25
+				research_speed_factor = 0.05
+				conscription = 0.1
+				
+				
+			}	
+			
+		}
+		
+		rikkyoutorai = {#立教トライアングル
+		
+			picture = rikkyoutorai
+			
+			modifier = {
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				trade_laws_cost_factor = -0.25
+				mobilization_laws_cost_factor = -0.25
+				economy_cost_factor = -0.25
+				
+				
+			}	
+			
+		}
+		
+		
+		
+		
+		
+		SWI_boss = {
+		
+			picture = generic_manpower_bonus
+			
+			modifier = {
+				army_attack_factor = 3
+				army_defence_factor = 3.00
+				attrition = -0.30
+				planning_speed	= 1.00
+				max_planning = 0.50
+				conscription = 0.80
+				army_speed_factor = 0.10
+				army_org_factor = 0.70
+				consumer_goods_factor = -1
+				communism_acceptance = -5000
+				democratic_acceptance = -5000
+				fascism_acceptance = -5000
+				communism_drift = 0.5
+				opinion_gain_monthly = -5000
+				ai_call_ally_desire_factor = -500
+				ai_join_ally_desire_factor = -500
+			}
+			rule = {
+				can_join_factions = no
+			}
+		}
+		
+		
+		SWI_boss3 = {
+		
+			picture = generic_manpower_bonus
+			
+			modifier = {
+				army_attack_factor = 3
+				army_defence_factor = 3.00
+				attrition = -0.30
+				planning_speed	= 1.00
+				max_planning = 0.50
+				conscription = 0.80
+				army_speed_factor = 0.10
+				army_org_factor = 0.70
+				consumer_goods_factor = -1
+				communism_drift = 0.05
+			}
+			rule = {
+				can_join_factions = no
+			}
+		}
+		
+		pin_boss = {
+		
+			picture = generic_manpower_bonus
+			
+			modifier = {
+				army_attack_factor = 1.50
+				army_defence_factor = 3.00
+				attrition = -0.30
+				planning_speed	= 1.00
+				max_planning = 0.50
+				conscription = 0.80
+				army_speed_factor = 0.10
+				army_org_factor = 0.70
+				consumer_goods_factor = -1
+				communism_acceptance = -5000
+				democratic_acceptance = -5000
+				fascism_acceptance = -5000
+				communism_drift = 0.05
+				opinion_gain_monthly = -5000
+			}
+			rule = {
+				can_join_factions = no
+			}
+		}
+		
+		
+		
+		
+		tis = {
+		
+			picture = tis
+			
+			modifier = {
+				conscription = 0.025
+			}
+		}
+		
+		ika = {
+		
+			picture = ika
+			
+			modifier = {
+				max_planning = 0.25
+				army_org = 20
+				planning_speed = 0.35
+				#enemy_#partisan_effect = -0.33
+				research_speed_factor = 0.05
+			}
+			
+			
+			equipment_bonus = {
+				fighter = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.10 instant = yes
+				}
+			}
+		}
+		
+		tsuyoshi = {
+		
+			picture = tsuyoshi
+			
+			equipment_bonus = {
+			
+				ARTILLERY = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.13 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				mechanized_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				armored_car_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				light_tank_chassis = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				super_heavy_tank_chassis = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				modern_tank_chassis = {
+					build_cost_ic = -0.25 instant = yes
+				}
+			}
+		}
+		
+		
+		
+		bbstar = {
+		
+			picture = bbstar
+			
+				modifier = {
+				opinion_gain_monthly_factor = 0.5
+				opinion_gain_monthly_same_ideology_factor = 1
+				out_of_supply_factor = -0.3
+			
+			}
+		}
+		
+		gunhsi = {
+		
+			picture = gunhsi
+			
+			equipment_bonus = {
+			
+				ARTILLERY = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.25 instant = yes
+				}
+			}
+				modifier = {
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.2
+			
+			}
+		}
+		mtlhsi = {
+		
+			picture = mtlhsi
+			
+				modifier = {
+				army_armor_attack_factor = 0.35
+				army_armor_defence_factor = 0.5
+				army_org = 20
+			}
+		}
+		mtlhsi2 = {
+		
+			picture = mtlhsi
+			
+				modifier = {
+				political_power_gain = -1.5
+				attrition = -0.1
+				conscription = 3
+				army_attack_factor = 1.50
+				army_defence_factor = 1
+				consumer_goods_factor = -1
+				industry_air_damage_factor = -1
+				drift_defence_factor = 100
+				navy_leader_cost_factor = 500
+				army_leader_cost_factor = 500
+			}
+			rule = {
+				can_join_factions = no
+			}
+		}
+		
+		
+		black_hsi = {
+		
+			picture = blackhsi
+			
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.10
+				#enemy_#partisan_effect = -0.15
+				recon_factor = 0.05
+				decryption_factor = 0.2
+			}
+		}
+		
+		
+		hsihtr = {
+		
+			picture = idea_portraithsi
+				
+			allowed = {
+				original_tag = "FRA"
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = communism
+				}
+				NOT = {
+					any_other_country = {
+						original_tag = FRA
+						has_government = democratic
+					}
+				}
+			}
+			
+			removal_cost = -1
+			
+			modifier = {	
+				stability_weekly = 0.025
+				war_support_weekly = 0.025
+				mobilization_speed = 0.50
+				defensive_war_stability_factor = 0.5
+				offensive_war_stability_factor = 0.5
+			}
+		}
+		
+		hsi_world = {
+		
+			picture = hsiwo
+			
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.30 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.30 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.30 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.30 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.3 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.2 instant = yes
+				}
+			}
+			modifier = {
+			training_time_army_factor = -0.20
+			production_speed_arms_factory_factor = 0.30
+			production_speed_dockyard_factor = 0.30
+			}
+		}
+		
+		
+		nippe = {
+		
+			picture = nippe
+			
+			equipment_bonus = {
+			
+				infantry_equipment = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			
+			
+			modifier = {
+				production_speed_synthetic_refinery_factor = 0.5
+				production_speed_arms_factory_factor = 0.35
+				production_speed_industrial_complex_factor = 0.35
+				production_speed_infrastructure_factor = 0.6
+				research_speed_factor = 0.05
+			}
+		}
+		
+		
+		nippe2 = {
+		
+			picture = nippe
+			
+			equipment_bonus = {
+			
+				infantry_equipment = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			
+			
+			modifier = {
+				production_speed_synthetic_refinery_factor = 0.5
+				production_speed_arms_factory_factor = 0.35
+				production_speed_industrial_complex_factor = 0.35
+				production_speed_infrastructure_factor = 0.6
+				research_speed_factor = 0.05
+			}
+		}
+		
+		
+		niku = {
+		
+			picture = niku
+			
+			modifier = {
+				army_morale_factor = 0.15
+				army_org = 30
+			}
+		}
+		
+		mgmg = {
+		
+			picture = mgmg
+			
+			modifier = {
+				supply_consumption_factor = 0.10
+				experience_loss_factor = -0.25
+				army_attack_factor = 0.25
+				army_defence_factor = 0.20
+				no_supply_grace = 48
+			}
+		}
+		
+		
+		daikon = {
+		
+			picture = daikon
+			
+			modifier = {
+				attrition = -0.25
+				army_org = 10
+				
+			}
+		}
+		
+		ideajoker = {
+		
+			picture = idea_joker
+			
+			modifier = {
+				experience_loss_factor = -0.1
+				acclimatization_cold_climate_gain_factor = 0.25
+				recon_factor = 0.05
+				ai_get_ally_desire_factor = 100
+			}
+		}
+		
+		green_eye_monster = {
+		
+			picture = FRA_army_of_aggression_focus
+			
+			modifier = {
+				political_power_gain = 1
+				justify_war_goal_time = -0.75
+				enemy_justify_war_goal_time = 0.35
+				political_advisor_cost_factor = -0.25
+				trade_laws_cost_factor = -0.25
+				mobilization_laws_cost_factor = -0.25
+				economy_cost_factor = -0.25
+				high_command_cost_factor = -0.25
+				air_chief_cost_factor = -0.25
+				army_chief_cost_factor = -0.25
+				navy_chief_cost_factor = -0.25
+				ai_focus_aggressive_factor = 0.5
+			}
+		}
+		
+		
+		chusha1 = {
+		
+			picture = chusha_dty
+			
+			available = {
+				has_government = neutrality
+			}
+			
+			modifier = {
+				stability_factor = 0.50
+				war_support_factor = 0.50
+				political_power_gain = 0.5
+				political_power_factor = 1
+				training_time_army_factor = -0.25
+				planning_speed = 0.80
+				max_planning = 0.80
+				army_attack_factor = 0.85
+				army_defence_factor = 0.85
+				production_speed_buildings_factor = 0.50
+				industrial_capacity_factory = 0.50
+				industrial_capacity_dockyard = 0.50
+				consumer_goods_factor = -0.15
+				research_speed_factor = 0.10
+				
+			}
+		}
+		
+		chusha2 = {
+		
+			picture = chusha_dty
+			
+			available = {
+				has_government = neutrality
+			}
+			
+			modifier = {
+				stability_factor = 0.30
+				war_support_factor = 0.30
+				political_power_gain = 0.25
+				political_power_factor = 0.5
+				training_time_army_factor = -0.10
+				planning_speed = 0.50
+				max_planning = 0.50
+				army_attack_factor = 0.45
+				army_defence_factor = 0.45
+				production_speed_buildings_factor = 0.25
+				industrial_capacity_factory = 0.25
+				industrial_capacity_dockyard = 0.25
+				consumer_goods_factor = -0.05
+				research_speed_factor = 0.05
+				
+			}
+		}
+		
+		chusha3 = {
+		
+			picture = chusha_dty
+			
+			available = {
+				has_government = neutrality
+			}
+			
+			modifier = {
+				stability_factor = 0.15
+				war_support_factor = 0.15
+				political_power_factor = 0.15
+				training_time_army_factor = -0.05
+				planning_speed = 0.20
+				max_planning = 0.20
+				army_attack_factor = 0.20
+				army_defence_factor = 0.20
+				production_speed_buildings_factor = 0.15
+				industrial_capacity_factory = 0.10
+				industrial_capacity_dockyard = 0.10
+				consumer_goods_factor = -0.02
+				research_speed_factor = 0.02
+				
+			}
+		}
+		
+		
+		
+		chusha_dead = {
+		
+			available = {
+				has_government = neutrality
+			}
+		
+		
+			picture = chusha_dty
+			
+			modifier = {
+				stability_factor = -0.35
+				war_support_factor = -0.35
+				surrender_limit = -0.50
+				political_power_factor = -0.50
+				training_time_army_factor = 0.50
+				planning_speed = -0.80
+				max_planning = -0.80
+				army_attack_factor = -0.70
+				army_defence_factor = -0.70
+				production_speed_buildings_factor = -0.75
+				industrial_capacity_factory = -0.70
+				industrial_capacity_dockyard = -0.70
+				consumer_goods_factor = 0.10
+				research_speed_factor = -0.10
+				
+			}
+		}
+		
+		
+		
+		
+		
+		SWI_boss2 = {
+		
+		
+		allowed = {
+				always = no # Added via focus
+			}
+			
+			picture = generic_manpower_bonus
+			
+			modifier = {
+		ai_call_ally_desire_factor = -500
+		ai_join_ally_desire_factor = -500
+			}
+			rule = {
+				can_join_factions = no
+			}
+		}
+		
+		GO_boss = {
+		
+			picture = generic_manpower_bonus
+			
+			modifier = {
+				army_attack_factor = 1.50
+				army_defence_factor = 0.5
+				attrition = -0.30
+				planning_speed	= 1.00
+				max_planning = 0.50
+				conscription = 0.80
+				army_speed_factor = 0.10
+				army_org_factor = 0.70
+				consumer_goods_factor = -1
+				communism_acceptance = -5000
+				democratic_acceptance = -5000
+				fascism_acceptance = -5000
+				neutrality_drift = 0.05
+				opinion_gain_monthly = -5000
+			}
+			rule = {
+				can_join_factions = no
+			}
+		}
+		
+		
+###############ポーランドボス専用アイデア#########################
+		
+		POL_boss = {
+		
+			picture = POL_boss
+			
+			modifier = {
+				political_power_factor = 3
+				army_attack_factor = 10
+				army_defence_factor = 10
+				army_core_attack_factor = 10
+				army_core_defence_factor = 10
+				production_factory_max_efficiency_factor = 0.25
+				production_speed_buildings_factor = 0.25
+				industrial_capacity_factory = 0.50
+				training_time_army_factor = -0.40
+				attrition = -0.30
+				planning_speed	= 1.00
+				max_planning = 0.50
+				conscription = 0.15
+				army_speed_factor = 0.10
+				army_org_factor = 0.70
+				consumer_goods_factor = -0.25
+				out_of_supply_factor = -1
+				#surrender_limit = 0.15
+				communism_acceptance = -5000
+				democratic_acceptance = -5000
+				fascism_acceptance = -5000
+				neutrality_drift = 100
+				opinion_gain_monthly = -5000
+			}
+			rule = {
+				can_join_factions = no
+				can_not_declare_war = yes
+			}
+		}
+		
+		
+		POL_boss2 = {
+		
+			picture = POL_boss
+			
+			modifier = {
+				political_power_factor = 3
+				army_attack_factor = 3
+				army_defence_factor = 3
+				army_core_attack_factor = 2
+				army_core_defence_factor = 2
+				#production_factory_max_efficiency_factor = 2.00
+				#production_speed_buildings_factor = 0.45
+				#industrial_capacity_factory = 0.45
+				#training_time_army_factor = -0.45
+				attrition = -0.30
+				planning_speed	= 0.5
+				max_planning = 0.50
+				conscription = 0.10
+				army_speed_factor = 0.10
+				army_org_factor = 0.70
+				consumer_goods_factor = -0.15
+				out_of_supply_factor = -1
+				#attrition = 1.35
+				#surrender_limit = 0.15
+				communism_acceptance = -5000
+				democratic_acceptance = -5000
+				fascism_acceptance = -5000
+				neutrality_drift = 100
+				opinion_gain_monthly = -5000
+			}
+			rule = {
+				can_join_factions = no
+				can_not_declare_war = yes
+			}
+		}
+		
+		
+		
+		POL_boss3 = {
+		
+			picture = POL_boss
+			
+			modifier = {
+				political_power_factor = 1
+				#army_attack_factor = -0.45
+				#army_defence_factor = -0.45
+				#army_core_attack_factor = -0.45
+				#army_core_defence_factor = -0.45
+				production_factory_max_efficiency_factor = -0.50
+				production_speed_buildings_factor = -0.25
+				industrial_capacity_factory = -0.75
+				training_time_army_factor = 0.75
+				attrition = 0.35
+				planning_speed	= -0.35
+				max_planning = -0.45
+				conscription = -0.25
+				army_speed_factor = -0.10
+				army_org_factor = -0.50
+				consumer_goods_factor = 0.50
+				out_of_supply_factor = -0.50
+				communism_acceptance = -5000
+				democratic_acceptance = -5000
+				fascism_acceptance = -5000
+				neutrality_drift = 100
+				opinion_gain_monthly = -5000
+			}
+			rule = {
+				can_join_factions = no
+				can_not_declare_war = yes
+			}
+		}
+		
+		
+		POL_mugen = {
+		
+			picture = generic_victors_of_ww1
+			
+			modifier = {
+			ai_call_ally_desire_factor = 500
+			ai_join_ally_desire_factor = 500
+			crypto_strength = 999
+			decryption_power = 999
+			intelligence_agency_defense = 100
+			}
+		}
+		
+		
+		
+		POL_enemydown = {
+		
+			picture = POL_enemydown
+			
+			modifier = {
+				production_factory_max_efficiency_factor = -0.1
+				industrial_capacity_factory = -0.15
+				industrial_capacity_dockyard = -0.15
+				consumer_goods_factor = 0.05
+				
+			}
+		}
+		
+		POL_enemychage = {
+		
+			picture = POL_enemychage
+			
+			modifier = {
+				production_factory_max_efficiency_factor = 0.40
+				industrial_capacity_factory = 0.45
+				industrial_capacity_dockyard = 0.45
+				consumer_goods_factor = -0.15
+				
+			}
+		}
+		
+		
+		
+		POL_bukkorosu = {#ポーランド戦中は各国喧嘩しないように
+		
+			picture = POL_enemychage
+			
+			rule = {
+				can_not_declare_war = no
+			}
+		}
+		
+		POL_shine = {
+		
+			picture = generic_victors_of_ww1
+			
+			modifier = {
+			surrender_limit = -10
+			}
+		}
+		
+		POL_kanzenhakai = {
+		
+			picture = FRA_scw_intervention_republicans_focus
+			
+			modifier = {
+			planning_speed = 1
+			max_planning = 1
+			recon_factor = 0.25
+			}
+		}
+		
+		
+		POL_nuke = {
+		
+			picture = combined_bomber_offensive
+			
+			modifier = {
+			army_attack_factor = 0.75
+			nuclear_production_factor = 25
+			production_speed_nuclear_reactor_factor = 10
+			}
+		}
+		
+		POL_douro = {
+		
+			picture = combined_bomber_offensive
+			
+			modifier = {
+			army_speed_factor = -0.15
+			planning_speed = -0.70
+			max_planning = -0.25
+			dig_in_speed_factor = -0.99
+			}
+		}
+		
+		POL_danmaku = {
+		
+			picture = idea_generic_oppression
+			
+			modifier = {
+			army_org = 75
+			army_attack_factor = 1.5
+			army_defence_factor = 1
+			supply_consumption_factor = -0.50
+			
+			}
+		}
+		
+		POL_palpal = {
+		
+			picture = idea_generic_purge
+			
+			modifier = {
+			#enemy_#partisan_effect = -1
+			#partisan_effect = 10
+			decryption_factor = 0.5
+			encryption_factor = 0.5
+			
+			}
+		}
+		
+		POL_niconico = {
+		
+			picture = idea_generic_purge
+			
+			modifier = {
+			production_speed_buildings_factor = 10
+			industrial_capacity_factory = 50
+			industrial_capacity_dockyard = 50
+			industry_air_damage_factor = -10
+			
+			}
+		}
+		
+		
+		POL_fatel = {
+		
+			picture = idea_prc_the_long_march2
+			
+			modifier = {
+			army_attack_factor = 0.25
+			army_defence_factor = 0.75
+			army_morale_factor = 0.55
+			}
+		}
+		
+		POL_deador = {
+		
+			picture = idea_prc_the_long_march2
+			
+			modifier = {
+			army_attack_factor = 2
+			army_defence_factor = 2
+			army_morale_factor = -0.75
+			army_org = -15
+			}
+		}
+		
+		
+		
+		pol1 = {
+		
+			picture = POL_enemychage
+			
+			modifier = {
+			army_attack_factor = 2
+			army_defence_factor = -1
+			army_morale_factor = 0.75
+			army_org = 30
+			}
+		}
+		
+		pol2 = {
+		
+			picture = POL_enemychage
+			
+			modifier = {
+			army_attack_factor = -0.5
+			army_defence_factor = 5
+			army_morale_factor = 0.75
+			army_org = 30
+			}
+		}
+		
+		
+		pol3 = {
+		
+			picture = POL_enemychage
+			
+			modifier = {
+			army_attack_factor = -0.25
+			army_defence_factor = -0.50
+			army_speed_factor = 0.50
+			army_morale_factor = 0.15
+			}
+		}
+		
+		pol4 = {
+		
+			picture = pol_nuke_inyume
+			
+			modifier = {
+			army_attack_factor = -0.75
+			army_defence_factor = -0.50
+			army_org = -20
+			attrition = 0.50
+			}
+		}
+		
+		
+		pol_sun = {
+		
+			picture = sun_inyume
+			
+			modifier = {
+			army_armor_attack_factor = 1.5
+			army_armor_defence_factor = 1.5
+			motorized_attack_factor = 1
+			motorized_defence_factor = 1
+			}
+			
+			equipment_bonus = {
+				armor = {
+					soft_attack = 1
+					reliability = 0.2
+					hard_attack = 0.5
+					ap_attack = 0.50
+				}
+			}
+			
+		}
+		
+		
+		pol_moon = {
+		
+			picture = moon_inyume
+			
+			modifier = {
+			army_infantry_attack_factor = 1.5
+			army_infantry_defence_factor = 1.5
+			army_artillery_attack_factor = 1
+			army_artillery_defence_factor = 1
+			}
+			
+			equipment_bonus = {
+				infantry_equipment = {
+					reliability = 0.2
+					hard_attack = 6
+					ap_attack = 0.80
+				}
+			}
+			
+		}
+		
+		
+		
+		pol_gingamari = {
+		
+			picture = gingamari
+			
+			modifier = {
+			nuclear_production_factor = 5
+			industry_free_repair_factor = 0.25
+			industry_repair_factor = 0.50
+			}
+		}
+		
+############################################################################
+
+		valentinesday = {
+		
+			picture = valentine
+			
+			modifier = {
+			political_power_gain = 1
+			research_speed_factor = 0.02
+			consumer_goods_factor = -0.05
+			experience_gain_army = 0.50
+			local_resources_factor = 0.35
+			political_advisor_cost_factor = -0.25
+			trade_laws_cost_factor = -0.25
+			mobilization_laws_cost_factor = -0.25
+			economy_cost_factor = -0.25
+			}
+		}
+
+
+
+
+
+
+
+
+
+#############################################################################
+
+	
+		sov_revo = {
+		
+			picture = state_shintoism
+			
+			modifier = {
+				attrition = -0.20
+				combat_width_factor = -0.40
+				land_reinforce_rate = 0.20
+			}
+		}
+		
+		sov_revo2 = {
+		
+			picture = state_shintoism2
+			
+			modifier = {
+				attrition = -0.10
+				combat_width_factor = -0.20
+				land_reinforce_rate = 0.10
+			}
+		}
+		
+		
+		
+		peace_time = {
+		
+			picture = idea_generic_free_trade
+		}
+		
+		
+		peace_time2 = {
+		
+			picture = idea_generic_free_trade
+			
+			rule = {
+				can_join_factions = no
+			}
+			
+			
+		}
+		
+		cub_revo = {
+		
+			picture = fourth_international
+			
+			available = {
+				has_government = communism 
+				}
+			
+			
+			modifier = {
+				attrition = -0.20
+				combat_width_factor = -0.40
+				land_reinforce_rate = 0.20
+				conscription_factor = 0.05
+				communism_drift = 0.05
+			}
+			rule = {
+				can_join_factions = yes
+			}
+		}
+		
+		
+		cub_revo2 = {
+		
+			picture = fourth_international
+			
+				available = {
+				has_government = communism 
+				}
+			
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.60 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.60 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.60 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.60 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.60 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.60 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.60 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.60 instant = yes
+				}
+			}
+			modifier = {
+			training_time_army_factor = -0.80
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			}
+			rule = {
+				can_join_factions = yes
+			}
+		}
+		
+		
+		
+		tur_revo = {
+		
+			picture = state_shintoism
+			
+			modifier = {
+				attrition = -0.10
+				cavalry_attack_factor = 0.5
+				special_forces_attack_factor = 0.5
+				special_forces_defence_factor = 0.2
+			}
+		}
+		
+		
+		freecrush = {
+		
+			picture = generic_communism_drift_bonus
+			
+			available = {
+				has_government = communism 
+				}
+			
+			
+			modifier = {
+				convoy_raiding_efficiency_factor = 2
+				democratic_acceptance = -500
+				drift_defence_factor = 500
+
+			}
+		}
+		
+		freecrushusa = {
+		
+			picture = generic_democratic_drift_bonus
+			
+			modifier = {
+				local_resources_factor = -0.5
+
+			}
+		}
+		
+		downpower = {
+		
+			picture = generic_manpower_bonus
+			
+			modifier = {
+				army_attack_factor = -0.1
+				army_defence_factor = -0.1
+				army_core_defence_factor = -0.1
+				army_org_factor = -0.25
+			}
+		}
+		
+		
+		downpower2 = {
+		
+			picture = generic_manpower_bonus
+			
+			modifier = {
+				army_attack_factor = -0.5
+				army_defence_factor = -0.8
+				army_core_defence_factor = -0.5
+				army_morale_factor = -0.66
+				army_org_factor = -0.75
+				attrition = 0.7
+				
+			}
+		}
+		
+		
+		aquacrush = {
+		
+			picture = combined_bomber_offensive
+			
+			equipment_bonus = {
+			
+				capital_ship = {
+					build_cost_ic = -0.30 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.30 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.30 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.30 instant = yes
+				}
+			}
+			
+			modifier = {
+				naval_morale_factor = 0.25
+				naval_speed_factor = 0.3
+				naval_strike_attack_factor = 0.5
+				naval_torpedo_screen_penetration_factor = 0.35
+				navy_capital_ship_attack_factor =0.5
+				navy_capital_ship_defence_factor = 0.25
+			}
+		}
+		
+		
+		ndk_nuku = {
+		
+			picture = ndknuka
+		}
+		
+		ndk_nuku2 = {
+		
+			picture = ndknuka
+			
+			modifier = {
+					attrition = 0.15
+					army_attack_factor = -0.10
+					army_defence_factor = -0.10
+					army_morale_factor = -0.20
+				}
+		}
+		
+		
+		melt = {
+		
+			picture = melt
+			
+			modifier = {
+					army_attack_factor = 0.25
+					army_defence_factor = 0.05
+					army_core_attack_factor = 0.25
+					army_core_defence_factor = 0.20
+					air_range_factor = 0.5
+					air_superiority_efficiency = 0.25
+					air_superiority_detect_factor = 0.5
+					air_ace_generation_chance_factor = 0.35
+					max_planning = 0.55
+					heat_attrition_factor = -0.5
+				}
+		}
+		
+		melt2 = {
+		
+			picture = melt2
+			
+			modifier = {
+					army_attack_factor = 0.5
+					army_defence_factor = 0.2
+					army_core_attack_factor = 0.25
+					army_core_defence_factor = 0.20
+					consumer_goods_factor = 0.05
+					air_range_factor = 1
+					industry_repair_factor = 1
+					nuclear_production_factor = 0.5
+				}
+		}
+		
+		
+		
+		astk = {
+		
+			picture = astkidea
+			
+			modifier = {
+				army_speed_factor = 0.1
+			}
+		}
+		
+		hksnkrtb = {
+		
+			picture = warrior_traditions_idea
+			
+		}
+		
+		
+		
+		
+		tur_sanae = {
+		
+			picture = generic_volunteer_expedition_bonus
+			
+			modifier = {
+				production_speed_buildings_factor = 0.25
+				production_factory_efficiency_gain_factor = 0.15
+				training_time_army_factor = -0.20
+				army_morale_factor = 0.1
+			}
+		}
+		
+		moriya = {
+		
+			picture = moriya
+			
+			modifier = {
+				special_forces_attack_factor = 0.25
+				special_forces_defence_factor = 0.25
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				army_speed_factor = 0.05
+				army_org_factor = 0.35
+				encryption_factor = 1
+				drift_defence_factor = 100
+			}
+		}
+		
+		
+		alc_boss = {
+		
+			picture = alcboss
+			
+			modifier = {
+				special_forces_attack_factor = 0.75
+				special_forces_defence_factor = 0.75
+				army_attack_factor = 0.50
+				army_defence_factor = 0.50
+			}
+		}
+		
+		biim_idea = {
+		
+			picture = biim_idea
+			
+			modifier = {
+				planning_speed = 0.15
+				max_planning = 0.10
+			}
+		}
+		
+		
+		seigyobou_1 = {#制御棒を付けてる
+		
+			picture = seigyobou
+			
+			available = {
+				has_country_leader = { name = "NDK姉貴" }
+			}
+			
+			
+			modifier = {
+				army_attack_factor = -0.25
+				army_defence_factor = -0.15
+				stability_weekly = 0.01
+				war_support_weekly = -0.005
+				training_time_factor = 0.1
+				army_org_Factor = 0.25
+				experience_gain_army = 0.1
+			}
+		}
+		
+		seigyobou_2 = {#制御棒を外した
+		
+			picture = seigyobou
+			
+			available = {
+				has_country_leader = { name = "NDK姉貴" }
+			}
+			
+			
+			modifier = {
+				army_attack_factor = 0.5
+				army_defence_factor = 0.30
+				stability_weekly = -0.005
+				war_support_weekly = 0.01
+				training_time_factor = -0.35
+				experience_gain_army = -0.1
+				acclimatization_cold_climate_gain_factor = -0.50
+			}
+		}
+		
+		
+		nyn_okashi = {
+		
+			picture = nyn
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {
+			
+			}
+			
+			modifier = {
+				cookie_idea3_cost_factor = -0.25
+				buki_idea_tag_cost_factor = -0.25
+				bougu_idea_tag_cost_factor = -0.25
+			}
+			
+			
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.20 instant = yes
+				}
+			}
+		}
+		
+		
+		alc_2 = {
+		
+			picture = alc_2
+			
+			
+			allowed_civil_war = {
+				NOT = {
+					any_other_country = {
+						original_tag = ITA
+						has_government = fascism
+					}
+				}
+			}
+			
+			
+			
+			modifier = {
+				special_forces_attack_factor = 0.15
+				special_forces_defence_factor = 0.1
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.1
+				stability_factor = 0.15
+				war_support_factor = 0.15
+				justify_war_goal_time = -0.25
+			}
+			
+			
+			
+			rule = {
+					can_use_kamikaze_pilots = yes
+				}
+		}
+		
+		
+		nameruna = {
+		
+			picture = FRA_scw_intervention_nationalists_focus
+			
+			
+			modifier = {
+				army_attack_factor = 0.5
+				army_defence_factor = 0.5
+				production_speed_buildings_factor = 0.35
+				industrial_capacity_factory = 0.5
+				ai_call_ally_desire_factor = 500
+				ai_join_ally_desire_factor = 500
+			}
+
+		}
+		
+		
+		
+		
+		
+		
+		
+		marisa = {
+		
+			picture = marisa
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+				
+
+				motorized_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				mechanized_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				armored_car_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				armor = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				
+				
+			}
+			modifier = {
+			consumer_goods_factor = 0.05
+			research_speed_factor = 0.1
+			production_factory_efficiency_gain_factor = 0.5
+			production_speed_arms_factory_factor = 0.5
+			}
+		}
+		
+		
+		betonamu = {
+		
+			picture = betonamu
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+				
+
+				infantry_equipment = {
+					build_cost_ic = -0.30 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.10 instant = yes
+				}
+			}
+			modifier = {
+			special_forces_attack_factor = 0.25
+			special_forces_defence_factor = 0.25
+			special_forces_min = 5000
+			}
+		}
+		
+		
+		
+		jiyuu = {
+		
+			picture = generic_volunteer_expedition_bonus
+			
+			removal_cost = -1
+			
+			
+			modifier = {
+			political_power_gain = 1.5
+			#justify_war_goal_time = -0.75
+			generate_wargoal_tension = -0.75
+			ai_call_ally_desire_factor = 50
+			ai_focus_aggressive_factor = 0.5
+			ai_join_ally_desire_factor = -100
+			}
+		}
+		
+		
+		
+		doronuma = {
+		
+			picture = chi_chinese_unity
+			
+			removal_cost = -1
+			
+				targeted_modifier = {tag = JAP attack_bonus_against = -0.25}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.75}
+		}
+		
+		
+		specialarmy = {
+		
+			picture = generic_spy_intel
+			
+			removal_cost = -1
+				modifier = {
+				special_forces_min = 9999
+				}
+		}
+		
+		
+		
+		nabe1 = {
+		
+			picture = nabe1
+			
+			removal_cost = -1
+				modifier = {
+				stability_weekly = 0.005
+				war_support_weekly = 0.005
+				political_power_factor = 0.15
+				autonomy_gain = 1
+				}
+		}
+		
+		
+		nabe2 = {
+		
+			picture = nabe2
+			
+			removal_cost = -1
+				modifier = {
+				conscription_factor = 0.25
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				production_speed_bunker_factor = 0.75
+				}
+		}
+		
+		
+		
+		
+		bnkrg_style = {
+		
+			picture = idea_bnkrg
+			
+			removal_cost = -1
+				modifier = {
+				production_speed_buildings_factor = 0.25
+				industrial_capacity_factory = 0.25
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_start_efficiency_factor = 0.10
+				global_building_slots_factor = 0.10
+				consumer_goods_factor = -0.02
+				production_speed_arms_factory_factor = 0.25
+				production_speed_infrastructure_factor = 0.35
+				production_speed_bunker_factor = 0.35
+				production_speed_rocket_site_factor = 0.15
+				production_speed_radar_station_factor = 0.15
+				}
+		}
+		
+		mgyu = {
+		
+			picture = mgyu
+			
+			removal_cost = -1
+				modifier = {
+				spotting_chance = 0.20
+				navy_submarine_detection_factor = 0.35
+				convoy_raiding_efficiency_factor = 0.50
+				navy_max_range_factor = 0.10
+				production_speed_naval_base_factor = 0.25
+				}
+		}
+		
+		tis_gaisen = {
+		
+			picture = tis2
+			
+			removal_cost = -1
+				modifier = {
+				stability_weekly = 0.015
+				war_support_factor = 0.25
+				training_time_factor = -0.15
+				invasion_preparation = -0.3
+				
+				}
+		}
+		
+		
+		kowaiyukuri = {
+		
+			picture = kowaiyukuri
+			
+			removal_cost = -1
+				modifier = {
+				army_attack_factor = 0.75
+				army_defence_factor = -0.35
+				
+				}
+		}
+		
+		judo = {
+		
+			picture = warrior_traditions_idea
+			
+			removal_cost = -1
+				modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				supply_consumption_factor = -0.20
+				
+				}
+		}
+		
+		
+		
+		rape = {
+		
+			picture = imperial_glory_idea
+			
+			removal_cost = -1
+				modifier = {
+				army_speed_factor = 0.05
+				army_morale_factor = -0.05
+				#partisan_effect = 0.75
+				decryption_factor = 0.35
+				
+				}
+		}
+		
+		
+		
+		new_knn2 = {
+		
+			picture = trotskyite_plot_purged
+			
+			removal_cost = -1
+				modifier = {
+				army_attack_factor = 0.45
+				army_defence_factor = 0.45
+				army_org = 50
+				army_speed_factor = 0.08
+				army_core_defence_factor = 0.75
+				army_morale_factor = 0.50
+				decryption_factor = 0.45
+				encryption_factor = 0.45
+				land_reinforce_rate = 0.10
+				
+				
+				}
+		}
+		
+		raj_noukou = {
+		
+			picture = ymnst
+			
+			removal_cost = -1
+				modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				army_speed_factor = -0.05
+				dig_in_speed_factor = -0.10
+				#terrain_penalty_reduction  = -0.20
+				
+				
+				}
+		}
+		
+		
+		ger_swi = {
+		
+			picture = prc_permit_opium_trade
+			
+			removal_cost = -1
+				modifier = {
+				production_speed_buildings_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				industrial_capacity_factory = 0.1
+				consumer_goods_factor = 0.05
+				political_power_factor = -0.25
+				generate_wargoal_tension = 1
+				}
+		}
+		
+		ger_himawari = {
+		
+			picture = prc_permit_opium_trade
+			
+			removal_cost = -1
+				modifier = {
+				production_factory_max_efficiency_factor = -0.25
+				production_speed_buildings_factor = -0.25
+				industrial_capacity_factory = -0.25
+				industry_air_damage_factor = 0.35
+				industry_repair_factor = -0.5
+				research_speed_factor = -0.10
+				consumer_goods_factor = 0.05
+				}
+		}
+		
+		swi_himawari = {
+		
+			picture = prc_permit_opium_trade
+			
+			removal_cost = -1
+				modifier = {
+				production_factory_max_efficiency_factor = 0.25
+				production_speed_buildings_factor = 0.25
+				industrial_capacity_factory = 0.25
+				industry_air_damage_factor = -0.35
+				industry_repair_factor = 0.20
+				research_speed_factor = 0.10
+				consumer_goods_factor = -0.05
+				}
+		}
+		
+		
+		swi_himawari2 = {
+		
+			picture = prc_permit_opium_trade
+			
+			removal_cost = -1
+			
+			available = {
+				has_government = communism
+			}
+			
+				modifier = {
+				production_factory_max_efficiency_factor = 0.15
+				production_speed_buildings_factor = 0.10
+				industrial_capacity_factory = 0.15
+				industry_air_damage_factor = -0.10
+				industry_repair_factor = 0.15
+				research_speed_factor = 0.15
+				consumer_goods_factor = -0.02
+				generate_wargoal_tension = 1
+				}
+		}
+		
+		swi_himawari3 = {
+		
+			picture = prc_permit_opium_trade
+			
+			removal_cost = -1
+				modifier = {
+				army_attack_factor = 1.5
+				army_defence_factor = 1.5
+				army_org_Factor = 0.75
+				max_planning = 1
+				planning_speed = 1
+				production_factory_max_efficiency_factor = 0.15
+				production_speed_buildings_factor = 0.10
+				industrial_capacity_factory = 0.15
+				industry_air_damage_factor = -0.10
+				industry_repair_factor = 0.15
+				research_speed_factor = 0.15
+				consumer_goods_factor = -0.02
+				justify_war_goal_time = -0.5 
+				}
+		}
+		
+		hsi_tis = {
+		
+			picture = kfji
+			
+			removal_cost = -1
+				modifier = {
+				consumer_goods_factor = -0.05
+				
+				}
+				
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.10 instant = yes
+				}
+			}
+		}
+		
+		
+		ton_idea = {
+		
+			picture = chi_wargaming_division
+			
+			removal_cost = -1
+			equipment_bonus = {
+				fighter = {
+					build_cost_ic = -0.75 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.25 instant = yes
+				}
+			}
+			modifier = {
+			air_range_factor = 1.5
+			naval_strike_attack_factor = 0.15
+			naval_strike_targetting_factor = 0.15
+			naval_strike_agility_factor = 0.15
+			air_interception_attack_factor = 0.15
+			air_interception_defence_factor = 0.15
+			air_interception_agility_factor = 0.15
+			air_air_superiority_attack_factor = 0.15
+			air_air_superiority_defence_factor = 0.15
+			air_air_superiority_agility_factor = 0.15
+			air_close_air_support_attack_factor = 0.15
+			air_close_air_support_defence_factor = 0.15
+			air_close_air_support_agility_factor = 0.15
+			air_strategic_bomber_attack_factor = 0.20
+			air_strategic_bomber_defence_factor = 0.20
+			air_strategic_bomber_agility_factor = 0.20
+			air_strategic_bomber_bombing_factor = 0.35
+			air_cas_present_factor = 0.50
+			enemy_army_bonus_air_superiority_factor = -0.35
+			army_bonus_air_superiority_factor = 0.50
+			air_accidents_factor = -0.50
+			experience_gain_air = 0.10
+			}
+		}
+		
+		
+		
+		ire_shop = {
+		
+			picture = generic_central_management
+			
+			removal_cost = -1
+				modifier = {
+				political_power_gain = 1
+				send_volunteers_tension = -1
+				send_volunteer_size = 10
+				lend_lease_tension = -1
+				opinion_gain_monthly_same_ideology_factor = -0.5
+				opinion_gain_monthly_factor = -0.75
+				}
+				
+				rule = {
+					can_use_kamikaze_pilots = yes
+					can_generate_female_aces = yes
+					can_declare_war_on_same_ideology = yes
+				}
+				
+		}
+		
+		mugensendou2 = {#無限の扇動
+		
+			picture = generic_infantry_bonus
+			
+			removal_cost = -1
+				modifier = {
+				}
+		}
+		
+		
+		
+		
+		hzn_idea = {
+		
+			picture = air_support_focus
+			
+			removal_cost = -1
+			equipment_bonus = {
+				fighter = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.10 instant = yes
+				}
+			}
+			modifier = {
+			air_range_factor = 2
+			naval_strike_attack_factor = 0.3
+			naval_strike_targetting_factor = 0.3
+			naval_strike_agility_factor = 0.3
+			air_interception_attack_factor = 0.3
+			air_interception_defence_factor = 0.3
+			air_interception_agility_factor = 0.3
+			air_air_superiority_attack_factor = 0.3
+			air_air_superiority_defence_factor = 0.3
+			air_air_superiority_agility_factor = 0.3
+			air_close_air_support_attack_factor = 0.05
+			air_close_air_support_defence_factor = 0.05
+			air_close_air_support_agility_factor = 0.05
+			air_strategic_bomber_attack_factor = 0.05
+			air_strategic_bomber_defence_factor = 0.05
+			air_strategic_bomber_agility_factor = 0.05
+			air_strategic_bomber_bombing_factor = 0.15
+			air_cas_present_factor = 0.50
+			enemy_army_bonus_air_superiority_factor = -0.35
+			army_bonus_air_superiority_factor = 0.50
+			air_accidents_factor = -0.50
+			experience_gain_air = 0.10
+			}
+		}
+		
+		
+		
+		tis_idea = {
+		
+			picture = air_support_focus
+			
+			removal_cost = -1
+			equipment_bonus = {
+				fighter = {
+					build_cost_ic = -0.35 instant = yes
+				}
+			}
+			modifier = {
+			air_range_factor = 2
+			}
+		}
+		
+		
+		
+		srmy_mgr_pact_idea = {
+		
+			picture = generic_deal_with_the_devil
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.07
+				industrial_capacity_factory = 0.20
+				consumer_goods_factor = -0.05
+				political_power_gain = 1
+			}
+		}
+			
+	
+		sanpouyoshi = {
+		
+			picture = generic_volunteer_expedition_bonus
+			
+			removal_cost = -1
+			
+			modifier = {
+			air_ace_generation_chance_factor = 0.35
+			army_armor_attack_factor = 0.20
+			army_armor_defence_factor = 0.15
+			army_infantry_attack_factor = 0.20
+			army_infantry_defence_factor = 0.15
+			political_power_factor = 0.25
+			}
+		}
+		
+		
+		hrn_1 = {
+		
+			picture = idea_hrn_1
+			
+			removal_cost = -1
+			
+			modifier = {
+			dig_in_speed = 20
+			army_defence_factor = 0.15
+			army_speed_factor = -0.01
+			}
+		}
+		
+		
+		kbtit_1 = {
+		
+			picture = idea_kbtit_1
+			
+			removal_cost = -1
+			
+			modifier = {
+			army_attack_factor = 0.10
+			army_defence_factor = 0.15
+			army_speed_factor = 0.01
+			}
+		}
+		
+		
+		shigemi = {
+		
+			picture = shigemi
+			
+			removal_cost = -1
+			
+			modifier = {
+			global_building_slots_factor = -0.10
+			#conscription = -0.05
+			political_power_gain = -2.5
+			training_time_factor = 0.50
+			}
+		}
+		
+		
+		
+		hae = {
+		
+			picture = hae
+			
+			removal_cost = -1
+			
+			modifier = {
+			research_speed_factor = 0.08
+			consumer_goods_factor = 0.05
+			army_attack_factor = 0.1
+			army_defence_factor = 0.40
+			army_org_factor = 0.20
+			army_core_defence_factor = 0.25
+			conscription = 0.025
+			supply_consumption_factor = -0.20
+			}
+		}
+		
+		
+		
+		hae2 = {
+		
+			picture = chi_forced_conscription
+			
+			removal_cost = -1
+			
+			modifier = {
+			high_command_cost_factor = 0.10
+			army_chief_cost_factor = 0.15
+			trade_laws_cost_factor = 0.15
+			mobilization_laws_cost_factor = 0.10
+			political_advisor_cost_factor = 0.15
+			political_power_factor = 0.25
+			
+			}
+		}
+		
+		
+		
+		
+		
+		bed = {
+		
+			picture = bed
+			
+			removal_cost = -1
+			
+			modifier = {
+			army_org_factor = 0.20
+			army_morale_factor = 0.20
+			attrition = -0.15
+			}
+		}
+		
+		
+		yamada = {
+		
+			picture = yamada
+			
+			removal_cost = -1
+			
+			modifier = {
+			max_planning = 0.25
+			army_morale_factor = 0.10
+			recon_factor = 0.05
+			}
+		}
+		
+		kansai = {
+		
+			picture = kansai
+			
+			removal_cost = -1
+			
+			modifier = {
+			offensive_war_stability_factor = 0.4
+			political_power_factor = 0.25
+			join_faction_tension = -0.20
+			justify_war_goal_time = -0.25
+			generate_wargoal_tension = -0.4
+			license_production_speed = -0.5
+			opinion_gain_monthly_same_ideology_factor = -0.85
+			enemy_justify_war_goal_time = 0.35
+			}
+		}
+		
+		
+		horie = {
+		
+			picture = horie
+			
+			removal_cost = -1
+			
+			modifier = {
+			ai_focus_aggressive_factor = 0.5
+			training_time_army_factor = -0.1
+			enemy_army_bonus_air_superiority_factor = -0.05
+			production_speed_rocket_site_factor = 0.15
+			consumer_goods_factor = -0.05
+			local_resources_factor = 0.10
+			}
+		}
+		
+		
+		fcoh = {
+		
+			picture = FRA_army_of_aggression_focus
+			
+			removal_cost = -1
+			
+			modifier = {
+			army_attack_factor = 0.25
+			army_defence_factor = 0.20
+			army_speed_factor = 0.05
+			army_armor_attack_factor = 0.20
+			army_armor_defence_factor = 0.05
+			}
+		}
+		
+		
+		gomi = {
+		
+			picture = gomi
+			
+			removal_cost = -1
+			
+			modifier = {
+			consumer_goods_factor = -0.05
+			local_resources_factor = 0.50
+			out_of_supply_factor = -0.5
+			no_supply_grace = 72
+			supply_consumption_factor = -0.20
+			research_speed_factor = -0.05
+			}
+		}
+		
+		udojun = {
+		
+			picture = udojun
+			
+			removal_cost = -1
+			
+			modifier = {
+			conscription = 0.30
+			army_core_attack_factor = 0.50
+			army_core_defence_factor = 1
+			max_planning = 0.75
+			army_attack_factor = 0.85
+			army_defence_factor = 0.85
+			army_speed_factor = 0.10
+			democratic_drift = 10
+			}
+		}
+		
+		
+		
+		ndk_nuke = {
+		
+			picture = melt
+			
+			removal_cost = -1
+			
+			modifier = {
+			stability_weekly = -0.01
+			war_support_weekly = -0.01
+			army_org_factor = -0.25
+			army_defence_factor = -0.25
+			heat_attrition_factor = 1
+			surrender_limit = -0.1
+			weekly_manpower = -5000
+			}
+		}
+		
+		
+		
+		bom = {
+		
+			picture = bom
+			
+			removal_cost = -1
+			
+			modifier = {
+			political_power_gain = 2
+			army_core_attack_factor = 0.1
+			army_core_defence_factor = 0.1
+			}
+		}
+		
+		toire = {
+		
+			picture = toire
+			
+			removal_cost = -1
+			
+			modifier = {
+			political_power_gain = 2
+			max_fuel_factor = 2
+			war_support_factor = 0.30
+			conscription = 0.05
+			}
+		}
+		
+		megaton_coin = {
+		
+			picture = biim_idea5
+			
+			removal_cost = -1
+			
+			modifier = {
+			army_attack_factor = 0.35
+			army_defence_factor = 0.10
+			political_power_factor = 0.15
+			war_support_factor = 0.25
+			army_core_defence_factor = 0.15
+			production_speed_buildings_factor = 0.15
+			industrial_capacity_factory = 0.15
+			consumer_goods_factor = -0.03
+			industry_repair_factor = 0.15
+			no_supply_grace = 48
+			stability_factor = -0.33
+			army_speed_factor = -0.20
+			}
+		}
+		
+		biim_ss = {
+		
+			picture = biim_ss
+			
+			removal_cost = -1
+			
+			modifier = {
+				experience_loss_factor = -0.35
+				training_time_army_factor = -0.15
+				max_planning = 0.70
+				army_morale_factor = 0.5
+				experience_gain_army = 0.10
+				research_speed_factor = 0.10
+				conversion_cost_civ_to_mil_factor = 0.5
+				production_speed_bunker_factor = -0.75
+				production_speed_coastal_bunker_factor = -0.75
+				production_speed_industrial_complex_factor = -0.5
+			}
+		}
+		
+		voice_project = {
+		
+			picture = generic_king_handled
+			
+			removal_cost = -1
+			
+			available = {
+					is_in_faction_with = ENG
+			}
+			
+			modifier = {
+				industrial_capacity_factory = 0.20
+				industrial_capacity_dockyard = 0.20
+				consumer_goods_factor = -0.05
+				global_building_slots_factor = 0.10
+				army_attack_factor = 0.25
+				army_defence_factor = 0.25
+				training_time_factor = -0.1
+				conscription = 0.02
+				political_power_factor = 0.10
+				special_forces_min = 3000
+				autonomy_gain = -0.2
+			}
+		}
+		
+		
+		
+		can_queen_load = {
+		
+			picture = FRA_scw_intervention_nationalists_focus
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				stability_factor = 0.25
+				war_support_factor = 0.25
+				political_power_factor = 0.20
+				army_org = 10
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				autonomy_gain = 0.5
+			}
+		}
+		
+		
+		taiyou_idea = {
+		
+			picture = taiyou
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				conscription = 0.95
+				army_core_attack_factor = 0.75
+				army_core_defence_factor = 0.70
+			}
+		}
+		
+		
+		yogaframe = {
+		
+			picture = yogaframe
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				acclimatization_hot_climate_gain_factor = 0.1
+				acclimatization_cold_climate_gain_factor = 0.1
+				heat_attrition_factor = -0.5
+				winter_attrition_factor = -0.5
+				army_attack_factor = 0.35
+				army_defence_factor = 0.55
+			}
+		}
+		
+		
+		midoriganai = {
+		
+			picture = midoriganai
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				cavalry_attack_factor = 0.50
+				cavalry_defence_factor = 0.50
+				attrition = 0.1
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_start_efficiency_factor = -0.05
+			}
+		}
+		
+		
+		iwananaikaku = {
+		
+			picture = iwananaikaku
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				conscription = 0.015
+				stability_weekly = 0.01
+				war_support_weekly = 0.01
+				political_power_factor = 0.25
+			}
+		}
+		
+		nenagashi = {
+		
+			picture = nenagashi
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.10
+				navy_submarine_attack_factor = 0.2
+				navy_submarine_defence_factor = 0.2
+				navy_screen_attack_factor = 0.10
+				navy_screen_defence_factor = 0.10
+				naval_hit_chance = 0.08
+				navy_max_range_factor = 0.15
+			}
+		}
+		
+		kuronuri = {
+		
+			picture = the_long_lance
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				motorized_attack_factor = 0.10
+				motorized_defence_factor = 0.55
+				army_armor_attack_factor = 0.1
+				army_armor_defence_factor = 0.22
+			}
+		}
+		
+		nor1 = {
+		
+			picture = nor1
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				opinion_gain_monthly_same_ideology_factor = -0.931
+				enemy_justify_war_goal_time = 0.50
+				dig_in_speed_factor = 0.50
+				supply_consumption_factor = -0.35
+				#partisan_effect = 0.25
+			}
+		}
+		
+		tib1 = {
+		
+			picture = tib1
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				army_infantry_attack_factor = 0.35
+				army_attack_factor = 0.25
+				army_infantry_defence_factor = -0.1
+			}
+		}
+		
+		
+		
+		rocket_idea = {
+		
+			picture = army_ordnance_department
+			
+			removal_cost = -1
+		}
+		
+		
+		
+		spy_sov = {
+		
+			picture = generic_spy_coup
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				intel_network_gain = 0.30
+				operative_slot = 5
+				army_intel_factor = 0.30
+				civilian_intel_factor = 0.10
+				decryption_power = 25
+				agency_upgrade_time = -0.15
+			}
+		}
+		
+		
+		spy_eng = {
+		
+			picture = generic_spy_coup
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				intel_network_gain = 0.50
+				operative_slot = 1
+				civilian_intel_factor = 0.15
+				navy_intel_factor = 0.20
+				airforce_intel_factor = 0.20
+				decryption_power = 25
+				agency_upgrade_time = -0.15
+			}
+		}
+		
+		
+		spy_nknb = {
+		
+			picture = generic_spy_coup
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				intel_network_gain = 0.15
+				operative_slot = 2
+				army_intel_factor = 0.20
+				civilian_intel_factor = 0.20
+				decryption_power = 10
+				agency_upgrade_time = -0.15
+			}
+		}
+		
+		
+		spy_prc = {
+		
+			picture = generic_spy_coup
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				intel_network_gain = 0.25
+				operative_slot = 2
+				army_intel_factor = 0.35
+				decryption_power = 30
+				agency_upgrade_time = -0.15
+			}
+		}
+		
+		
+		spy_bra = {
+		
+			picture = generic_spy_coup
+			
+			removal_cost = -1
+			
+			available = {
+			}
+			
+			modifier = {
+				intel_network_gain = 0.25
+				operative_slot = 2
+				civilian_intel_factor = 0.35
+				crypto_strength = 30
+				intelligence_agency_defense = 5
+				agency_upgrade_time = -0.15
+			}
+		}
+		
+		
+		jkm_1 = {
+		
+			picture = jkm_1
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				neutrality_drift = 0.85
+				communism_drift = 0.45
+				democratic_drift = -0.50
+				army_attack_factor = 0.45
+				army_defence_factor = 0.60
+				army_speed_factor = 0.05
+				land_reinforce_rate = 0.05
+				stability_factor = -0.35
+				war_support_factor = 0.50
+			}
+		}
+		jkm_1_2 = {
+		name = jkm_1
+			picture = jkm_1
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = 0.45
+				army_defence_factor = 0.60
+				army_speed_factor = 0.05
+				land_reinforce_rate = 0.05
+				stability_factor = -0.35
+				war_support_factor = 0.50
+			}
+		}
+		
+		jkm_2 = {
+		
+			picture = jkm_2
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				fascism_drift = 0.50
+				communism_drift = 0.50
+				democratic_drift = -0.50
+				planning_speed = 0.25
+				max_planning = 0.25
+				army_org_Factor = 0.25
+				army_morale_factor = 0.1
+				industrial_capacity_factory = 0.30
+				industrial_capacity_dockyard = 0.30
+				stability_factor = 0.50
+				war_support_factor = -0.35
+			}
+		}
+		jkm_2_2 = {
+		name = jkm_2
+		
+			picture = jkm_2
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				planning_speed = 0.25
+				max_planning = 0.25
+				army_org_Factor = 0.25
+				army_morale_factor = 0.1
+				industrial_capacity_factory = 0.30
+				industrial_capacity_dockyard = 0.30
+				stability_factor = 0.50
+				war_support_factor = -0.35
+			}
+		}
+		
+		
+		jkm_3 = {
+		
+			picture = jkm_3
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				democratic_drift = -0.50
+				fascism_drift = 0.85
+				neutrality_drift = 0.65
+				amphibious_invasion = 0.25
+				invasion_preparation = -0.3
+				land_reinforce_rate = 0.05
+				air_ace_generation_chance_factor = 0.20
+				political_power_gain = 0.5
+				surrender_limit = -0.20
+				production_factory_efficiency_gain_factor = 0.20
+				production_factory_start_efficiency_factor = 0.20
+			}
+		}
+		jkm_3_2 = {
+		name = jkm_3
+		
+			picture = jkm_3
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				amphibious_invasion = 0.25
+				invasion_preparation = -0.3
+				land_reinforce_rate = 0.05
+				air_ace_generation_chance_factor = 0.20
+				political_power_gain = 0.5
+				surrender_limit = -0.20
+				production_factory_efficiency_gain_factor = 0.20
+				production_factory_start_efficiency_factor = 0.20
+			}
+		}
+		
+		
+		karintou = {
+		
+			picture = karintou
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_morale_factor = 0.75
+				army_org_Factor = -0.20
+				land_reinforce_rate = 0.3
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.2
+				consumer_goods_factor = 0.02
+			}
+		}
+		
+		hsk_idea = {
+		
+			picture = hsk
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.35
+				air_accidents_factor = 0.33
+				army_bonus_air_superiority_factor = 0.66
+				political_power_factor = 0.25
+				army_attack_factor = 0.50
+				army_defence_factor = -0.50
+				army_speed_factor = 0.05
+			}
+		}
+		
+		taiyaki = {
+		
+			picture = taiyaki
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				operative_slot = 3
+				agency_upgrade_time = -0.15
+				conscription = 0.025
+				navy_capital_ship_attack_factor = 0.10
+				navy_capital_ship_defence_factor = 0.10
+				navy_submarine_attack_factor = 0.2
+				navy_submarine_defence_factor = 0.2
+				navy_submarine_detection_factor = 0.15
+				
+			}
+		}
+		
+		gorugon = {
+		
+			picture = gorugon
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				conscription = 0.015
+				research_speed_factor = 0.15
+				stability_factor = -0.25
+				war_support_factor = -0.25
+				army_attack_factor = 0.15
+				industrial_capacity_factory = 0.15
+				
+			}
+		}
+		
+		eth_italy_pact = {
+		
+			picture = FRA_matignon_agreements
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			available = {
+				ITA = { has_guaranteed = ETH }
+			}
+			
+			modifier = {
+				conscription = -0.025
+				political_power_factor = -0.15
+				training_time_army_factor = 0.15
+				
+			}
+		}
+		
+		ita_eth_pact = {
+		
+			picture = FRA_matignon_agreements
+			
+			removal_cost = -1
+			
+			available = {
+				ITA = { has_guaranteed = ETH }
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				conscription = 0.025
+				political_power_factor = 0.15
+				training_time_army_factor = -0.15
+				
+			}
+		}
+		
+		
+		mor_navy_submarin = {
+		
+			picture = strategic_bombing_focus
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				navy_submarine_attack_factor = 1.25
+				navy_submarine_defence_factor = 1.50
+				spotting_chance = 0.8
+				naval_hit_chance = 0.50
+				convoy_raiding_efficiency_factor = 3
+				
+			}
+		}
+		
+		
+		mor_idea1 = {
+		
+			picture = generic_oppression
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_leader_start_level = 64
+				army_leader_start_attack_level= 64
+				army_leader_start_planning_level= 64
+				army_leader_start_defense_level= 64
+				army_leader_start_logistics_level= 64
+				navy_leader_start_level = 64
+				navy_leader_start_attack_level = 64
+				navy_leader_start_coordination_level = 64
+				navy_leader_start_defense_level = 64
+				navy_leader_start_maneuvering_level = 64
+				
+			}
+		}
+		
+		
+		lba_idea1 = {
+		
+			picture = warrior_traditions_idea
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				war_support_factor = 0.25
+				mobilization_speed = 0.5
+				defensive_war_stability_factor = 0.4
+				offensive_war_stability_factor = 0.4
+				
+			}
+		}
+		
+		lba_idea2 = {
+		
+			picture = imperial_glory_idea
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = 0.45
+				army_defence_factor = 0.45
+				invasion_preparation = -0.3
+				amphibious_invasion = 0.50
+				
+			}
+		}
+		
+		den_idea_1 = {
+		
+			picture = den_1
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			targeted_modifier = {tag = GER attack_bonus_against = 3}
+			targeted_modifier = {tag = GER defense_bonus_against = 3}
+			
+			modifier = {
+				land_reinforce_rate = 0.50
+				army_defence_factor = 1
+				winter_attrition_factor = -0.5
+				heat_attrition_factor = 0.5
+				
+				
+			}
+		}
+		
+		azs_kaihatsu_shippai_1 = {
+		
+			picture = bul_zveno
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = 0.01
+				army_defence_factor = 0.02
+				army_speed_factor = -0.25
+			}
+		}
+		
+		azs_kaihatsu_shippai_2 = {
+		
+			picture = chi_incompetent_officers
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_armor_attack_factor = -0.75
+				army_armor_defence_factor = -0.98
+				consumer_goods_factor = -0.02
+			}
+		}
+		
+		azs_kaihatsu_shippai_3 = {
+		
+			picture = eng_tackle_capitalism
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_artillery_attack_factor = 0.15
+				army_defence_factor = -0.30
+				attrition = 0.20
+				max_planning = 0.05
+			}
+		}
+		
+		azs_kaihatsu_shippai_4 = {
+		
+			picture = eng_for_the_good_of_the_revolution
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = -0.25
+				army_defence_factor = -0.25
+				army_morale_factor = 0.30
+				army_org = 5
+				attrition = -0.1
+			}
+		}
+		
+		azs_kaihatsu_shippai_5 = {
+		
+			picture = usa_magic
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = -0.25
+				army_defence_factor = -0.25
+				encryption_factor = 0.2
+			}
+		}
+		
+		azs_kaihatsu_seikou_1 = {
+		
+			picture = spa_crusade_against_democracy
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_artillery_attack_factor = 0.50
+				army_armor_attack_factor = 0.50
+			}
+		}
+		
+		azs_kaihatsu_seikou_2 = {
+		
+			picture = por_volunteers_in_the_war2
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_infantry_attack_factor = 1
+				army_infantry_defence_factor = 1
+			}
+		}
+		
+		azs_kaihatsu_seikou_3 = {
+		
+			picture = hol_depillarization
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_morale_factor = 1
+				army_org_Factor = 0.25
+			}
+		}
+		
+		azs_kaihatsu_seikou_4 = {
+		
+			picture = generic_acquire_tanks
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_armor_attack_factor = 0.85
+				army_armor_defence_factor = -0.20
+				army_armor_speed_factor = 0.20
+			}
+		}
+		
+		azs_kaihatsu_daiseikou_1 = {
+		
+			picture = ittenudk
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = 1
+				army_armor_attack_factor = 1.75
+				motorized_attack_factor = 1.75
+				air_close_air_support_attack_factor = 0.10
+				air_close_air_support_defence_factor = 0.15
+				air_cas_present_factor = 0.50
+				army_armor_speed_factor = 0.50
+				land_reinforce_rate = 0.3
+			}
+		}
+		
+		azs_kaihatsu_daiseikou_2 = {
+		
+			picture = kill_master
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = 1
+				army_core_defence_factor = 1.50
+				army_defence_factor = 2
+				land_reinforce_rate = 0.3
+				attrition = -0.30
+				army_morale_factor = 1
+				army_org = 50
+				army_org_Factor = 1
+			}
+		}
+		
+		
+		
+		
+		mz_kaihatsu_shippai_1 = {
+		
+			picture = the_long_lance
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				industrial_capacity_factory = -0.45
+				industrial_capacity_dockyard = -0.35
+				consumer_goods_factor = -0.01
+			}
+		}
+		
+		
+		
+		mz_kaihatsu_shippai_2 = {
+		
+			picture = tur_disorganised_armed_forces
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				research_speed_factor = -0.50
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+			}
+		}
+		
+		
+		mz_kaihatsu_shippai_3 = {
+		
+			picture = tur_golden_age_of_the_wolf
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				political_power_factor = -0.25
+				political_advisor_cost_factor = -0.10
+				conscription = 0.01
+			}
+		}
+		
+		
+		mz_kaihatsu_shippai_4 = {
+		
+			picture = raj_risk_of_famine
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_morale_factor = -0.75
+				production_speed_buildings_factor = 0.15
+				industrial_capacity_factory = 0.1
+				min_export = 0.15
+			}
+		}
+		
+		
+		
+		mz_kaihatsu_seikou_1 = {
+		
+			picture = imperial_glory_idea
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				political_power_factor = 1.5
+				production_speed_buildings_factor = 0.50
+				industrial_capacity_factory = 0.50
+				industrial_capacity_dockyard = 0.50
+				industry_repair_factor = 0.33
+				research_speed_factor = 0.15
+			}
+		}
+		
+		
+		mz_kaihatsu_seikou_2 = {
+		
+			picture = melt
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				production_speed_nuclear_reactor_factor = 2
+				local_resources_factor = 1
+				production_factory_efficiency_gain_factor = 0.80
+				production_factory_start_efficiency_factor = 0.80
+				production_factory_max_efficiency_factor = 1
+				consumer_goods_factor = -0.30
+			}
+		}
+		
+		
+		
+		mz_kaihatsu_seikou_3 = {
+		
+			picture = mz_aneki
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				research_speed_factor = 1
+			}
+		}
+		
+		
+		mz_kaihatsu_seikou_4 = {
+		
+			picture = jap_supremacy_of_technology
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				production_speed_arms_factory_factor = 0.50
+				production_speed_industrial_complex_factor = 0.50
+				production_speed_infrastructure_factor = 1
+				industrial_capacity_factory = 0.30
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		
+		mz_kaihatsu_daiseikou_1 = {
+		
+			picture = jap_supremacy_of_will
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				research_speed_factor = 3
+			}
+		}
+		
+		mz_kaihatsu_daiseikou_2 = {
+		
+			picture = generic_neutrality_drift_bonus
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				industrial_capacity_factory = 3
+				industrial_capacity_dockyard = 3
+				local_resources_factor = 3
+				production_factory_max_efficiency_factor = 2
+				production_factory_efficiency_gain_factor = 2
+				political_power_factor = 5
+				
+			}
+		}
+		
+		mz_kaihatsu_daiseikou_3 = {
+		
+			picture = generic_neutrality_drift_bonus
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				production_speed_buildings_factor = 3
+				consumer_goods_factor = -0.50
+				line_change_production_efficiency_factor = 2
+				production_factory_start_efficiency_factor = 2
+				political_power_factor = 5
+			}
+		}
+		
+		ita_akys_cooking = {
+		
+			picture = guerilla_warfare
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_infantry_attack_factor = 1.25
+				army_infantry_defence_factor = 0.70
+				special_forces_attack_factor = 0.75
+				special_forces_defence_factor = 0.50
+				attrition = -0.30
+			}
+		}
+		
+		ita_usa_cooking = {
+		
+			picture = syousuusyugi
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = 1
+				industrial_capacity_factory = 0.50
+				industrial_capacity_dockyard = 1
+				research_speed_factor = 0.25
+			}
+		}
+		
+		
+		ita_bad_cooking = {
+		
+			picture = kaijyousyugi
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = 0.50
+				army_defence_factor = 0.50
+				navy_carrier_air_attack_factor = 0.20
+				navy_capital_ship_attack_factor = 0.40
+				navy_capital_ship_defence_factor = 0.40
+				navy_submarine_attack_factor = 0.60
+				navy_submarine_defence_factor = 0.60
+				navy_screen_attack_factor = 0.40
+				navy_screen_defence_factor = 0.40
+			}
+		}
+		
+		
+		
+		ita_bnk_cooking = {
+		
+			picture = bnkrg_1
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = 1.25
+				army_speed_factor = 0.30
+				army_org_Factor = 0.25
+				attrition = -0.1
+			}
+		}
+		
+		
+		
+		ita_udk_cooking = {
+		
+			picture = ittenudk
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_armor_attack_factor = 1
+				army_armor_speed_factor = 0.25
+				army_armor_defence_factor = 1
+				political_power_factor = 0.35
+				motorized_attack_factor = 1
+				motorized_defence_factor = 1
+			}
+		}
+		
+		
+		ita_tis_cooking = {
+		
+			picture = itteneng
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				naval_strike_attack_factor = 0.20
+				naval_strike_targetting_factor = 0.20
+				naval_strike_agility_factor = 0.20
+				air_interception_attack_factor = 0.20
+				air_interception_defence_factor = 0.20
+				air_interception_agility_factor = 0.20
+				air_air_superiority_attack_factor = 0.20
+				air_air_superiority_defence_factor = 0.20
+				air_air_superiority_agility_factor = 0.20
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_close_air_support_agility_factor = 0.20
+				air_strategic_bomber_attack_factor = 0.20
+				air_strategic_bomber_defence_factor = 0.20
+				air_strategic_bomber_agility_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.40
+			}
+		}
+		
+		
+		
+		ita_yaju_cooking = {
+		
+			picture = ittenjpn
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				training_time_army_factor = -0.20
+				army_core_attack_factor = 1
+				army_core_defence_factor = 1
+				max_planning = 1
+				planning_speed = 1
+				army_morale_factor = 1
+				consumer_goods_factor = -0.20
+				industrial_capacity_factory = 0.60
+			}
+		}
+		
+		
+		
+		ita_knn_cooking = {
+		
+			picture = ittensov
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = 0.60
+				army_defence_factor = 0.60
+				army_artillery_attack_factor = 1.25
+				army_artillery_defence_factor = 1.30
+				production_factory_max_efficiency_factor = 0.30
+				production_factory_efficiency_gain_factor = 0.30
+				production_factory_start_efficiency_factor = 0.30
+				local_resources_factor = 0.50
+			}
+		}
+		
+		
+		
+		ita_swk_cooking = {
+		
+			picture = kill_master
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = 0.60
+				army_defence_factor = 0.60
+				army_infantry_attack_factor = 1
+				special_forces_attack_factor = 1
+				cavalry_attack_factor = 1
+				land_reinforce_rate = 0.1
+			}
+		}
+		
+		
+		
+
+		
+		
+		
+		ita_ykr_cooking = {
+		
+			picture = idea_jkm_2
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				army_attack_factor = 1
+				army_defence_factor = 1
+				land_reinforce_rate = 0.3
+				amphibious_invasion = 0.75
+				production_speed_buildings_factor = 0.5
+				political_power_factor = 0.50
+			}
+		}
+		
+		
+		
+		ita_go_cooking = {
+		
+			picture = state_shintoism2
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				political_power_factor = 3
+				army_defence_factor = 2
+				army_attack_factor = 2
+				army_org = 100
+				army_speed_factor = 0.10
+				industrial_capacity_factory = 3
+				industrial_capacity_dockyard = 3
+			}
+		}
+		
+		
+		
+		ita_heka_cooking = {
+		
+			picture = hent
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				political_power_factor = 2
+				army_defence_factor = 1
+				army_attack_factor = 1
+				naval_strike_attack_factor = 1
+				naval_strike_targetting_factor = 1
+				naval_strike_agility_factor = 1
+				air_interception_attack_factor = 1
+				air_interception_defence_factor = 1
+				air_interception_agility_factor = 1
+				air_air_superiority_attack_factor = 1
+				air_air_superiority_defence_factor = 1
+				air_air_superiority_agility_factor = 1
+				air_close_air_support_attack_factor = 1
+				air_close_air_support_defence_factor = 1
+				air_close_air_support_agility_factor = 1
+				air_strategic_bomber_attack_factor = 1
+				air_strategic_bomber_defence_factor = 1
+				air_strategic_bomber_agility_factor = 1
+				air_strategic_bomber_bombing_factor = 1
+				air_cas_present_factor = 1
+			}
+		}
+		
+		
+		
+		
+		
+		ita_junko_cooking = {
+		
+			picture = jyunko
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				political_power_factor = 2
+				army_defence_factor = 1
+				army_attack_factor = 1
+				consumer_goods_factor = -0.25
+				local_resources_factor = 4
+				industrial_capacity_factory = 2
+				industrial_capacity_dockyard = 2
+				special_forces_attack_factor = 2
+				special_forces_defence_factor = 2
+				max_planning = 5
+				planning_speed = 3
+			}
+		}
+		
+		
+		
+		
+		ita_okina_cooking = {
+		
+			picture = okina
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				political_power_factor = 2
+				army_defence_factor = 1
+				army_attack_factor = 1
+				consumer_goods_factor = -0.25
+				local_resources_factor = 4
+				production_factory_max_efficiency_factor = 2
+				production_factory_efficiency_gain_factor = 2
+				production_factory_start_efficiency_factor = 2
+				army_armor_attack_factor = 2
+				army_armor_defence_factor = 2
+				max_planning = 5
+				planning_speed = 3
+			}
+		}
+		
+		
+		
+		
+		ita_peace_cooking = {
+		
+			picture = peace
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				political_power_factor = 2
+				army_defence_factor = 1
+				army_attack_factor = 1
+				navy_carrier_air_attack_factor = 1
+				navy_capital_ship_attack_factor = 1
+				navy_capital_ship_defence_factor = 1
+				navy_submarine_attack_factor = 1
+				navy_submarine_defence_factor = 1
+				navy_screen_attack_factor = 1
+				navy_screen_defence_factor = 1
+			}
+		}
+		
+		
+		
+		
+		arg_isr_yaku = {
+		
+			picture = chusha
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				mobilization_speed = 0.50
+				army_org_Factor = 0.20
+				army_morale_factor = 0.50
+				attrition = 0.1
+			}
+		}
+		
+		
+		akugyaku_indou = {
+		
+			picture = akugyaku
+			
+			removal_cost = -1
+			
+			available = {
+				
+			}
+			
+			allowed_civil_war = {#内戦時どのイデオロギーに付与されるかの設定
+			
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				local_resources_factor = -0.75
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				max_planning = 0.50
+				planning_speed = 0.75
+				training_time_factor = -0.1
+				army_core_defence_factor = 1
+				army_org_Factor = 0.25
+				invasion_preparation = -0.60
+				amphibious_invasion = 0.50
+				dig_in_speed_factor = 1
+				army_infantry_attack_factor = 0.40
+				army_infantry_defence_factor = 0.25
+			}
+		}
+		
+		
+		
+		
+		
+#################一転攻勢#########################
+		ittenudk = {
+		
+			picture = ittenudk
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				light_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				super_heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			modifier = {
+			army_armor_attack_factor = 1.5
+			army_armor_defence_factor = 0.8
+			motorized_attack_factor = 1.5
+			motorized_defence_factor = 0.8
+			army_attack_factor = 0.50
+			army_defence_factor = -0.50
+			#army_speed_factor = 0.05
+			planning_speed = 1
+			max_planning = 1
+			attrition = 0.40
+			army_morale_factor = -0.30
+			army_org_factor = 1.00
+			#ここから下は共通
+			training_time_army_factor = -0.25
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			ai_focus_aggressive_factor = 0.50
+			}
+		}
+			
+		ittenalc = {
+		
+			picture = ittenalc
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			modifier = {
+			special_forces_attack_factor = 1.5
+			special_forces_defence_factor = 0.8
+			max_dig_in_factor = 1
+			army_attack_factor = 0.50
+			army_defence_factor = -0.5
+			experience_loss_factor = -0.8	
+			attrition = 0.40
+			army_morale_factor = -0.30
+			army_org_factor = 1.00
+			#ここから下は共通
+			training_time_army_factor = -0.25
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			ai_focus_aggressive_factor = 1
+			}
+		}
+		
+			
+		ittenjpn = {
+		
+			picture = ittenjpn
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.13 instant = yes
+				}
+			}
+			modifier = {
+			army_infantry_attack_factor = 1.5
+			army_infantry_defence_factor = 0.8
+			land_night_attack = 2
+			army_attack_factor = 0.50
+			army_defence_factor = -0.5
+			air_ace_generation_chance_factor = 1
+			air_cas_efficiency = 0.7
+			attrition = 0.40
+			army_morale_factor = -0.30
+			army_org_factor = 1.00
+			#ここから下は共通
+			training_time_army_factor = -0.25
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			ai_focus_aggressive_factor = 1
+			}
+		}
+		
+			
+		ittensov = {
+		
+			picture = ittensov
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				light_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				super_heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.13 instant = yes
+				}
+			}
+			modifier = {
+			army_armor_attack_factor = 1.5
+			army_armor_defence_factor = 0.8
+			army_artillery_attack_factor = 2
+			army_artillery_defence_factor = 0.5
+			planning_speed = 0.5
+			army_attack_factor = 0.50
+			army_defence_factor = -0.5
+			attrition = 0.40
+			army_morale_factor = -0.30
+			army_org_factor = 1.00
+			#ここから下は共通
+			training_time_army_factor = -0.25
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			ai_focus_aggressive_factor = 10
+			}
+		}
+		
+			
+		itteneng = {
+		
+			picture = itteneng
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.13 instant = yes
+				}
+			}
+			modifier = {
+			special_forces_attack_factor = 0.9
+			special_forces_defence_factor = 1.2
+			army_core_attack_factor = 1.5
+			convoy_raiding_efficiency_factor = 2
+			army_attack_factor = 0.50
+			army_defence_factor = -0.5
+			navy_capital_ship_attack_factor = 1.5
+			navy_capital_ship_defence_factor = 0.8
+			#ここから下は共通
+			training_time_army_factor = -0.25
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			ai_focus_aggressive_factor = 0.50
+			}
+		}
+		
+		ittenusa = {
+		
+			picture = ittenusa
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				light_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				super_heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.45 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.25 instant = yes
+				}
+			}
+			modifier = {
+			army_armor_attack_factor = 1
+			army_armor_defence_factor = 1
+			motorized_attack_factor = 1
+			motorized_defence_factor = 1
+			air_range_factor = 2
+			army_attack_factor = 0.50
+			army_defence_factor = -0.5
+			navy_capital_ship_attack_factor = 1.5
+			navy_capital_ship_defence_factor = 0.8
+			#ここから下は共通
+			training_time_army_factor = -0.25
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			ai_focus_aggressive_factor = 1
+			}
+		}
+		
+		
+		ittenfra = {
+		
+			picture = ittenfra
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			modifier = {
+			army_infantry_attack_factor = 0.80
+			army_infantry_defence_factor = 1.5
+			land_night_attack = 2
+			army_attack_factor = 0.75
+			army_defence_factor = 1
+			air_ace_generation_chance_factor = 1
+			air_cas_efficiency = 0.7
+			attrition = 0.40
+			army_morale_factor = -0.30
+			army_org_factor = 1.00
+			#ここから下は共通
+			training_time_army_factor = -0.25
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			ai_focus_aggressive_factor = 1
+			}
+		}
+		
+		
+		
+		ittenbra = {
+		
+			picture = ittenbra
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				light_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				super_heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.45 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.25 instant = yes
+				}
+			}
+			modifier = {
+			army_armor_attack_factor = 1
+			army_armor_defence_factor = 1
+			motorized_attack_factor = 1
+			motorized_defence_factor = 1
+			air_range_factor = 2
+			army_attack_factor = 0.50
+			army_defence_factor = -0.5
+			amphibious_invasion = 1
+			#ここから下は共通
+			training_time_army_factor = -0.25
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			ai_focus_aggressive_factor = 1
+			}
+		}
+		
+		
+		
+	ittenchi = {
+			name = ittenbra
+			picture = chi_hyper_inflation5
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				light_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				super_heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.45 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.25 instant = yes
+				}
+			}
+			modifier = {
+			army_artillery_attack_factor  = 1
+			army_artillery_defence_factor  = 1
+			army_infantry_attack_factor  = 1
+			army_infantry_defence_factor  = 1
+			army_attack_factor = 0.50
+			#ここから下は共通
+			training_time_army_factor = -0.25
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			ai_focus_aggressive_factor = 1
+			}
+		}
+		
+		
+		
+		
+		ittenbnk = {
+			name = ittenbra
+			picture = mutagutisyugi
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				light_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				super_heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.45 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.25 instant = yes
+				}
+			}
+			modifier = {
+			army_artillery_attack_factor  = 0.50
+			army_artillery_defence_factor  = 0.50
+			army_infantry_attack_factor  = 1.50
+			army_infantry_defence_factor  = 1.50
+			army_attack_factor = 0.85
+			army_defence_factor = -0.5
+			#ここから下は共通
+			training_time_army_factor = -0.25
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			ai_focus_aggressive_factor = 1
+			}
+		}
+		
+		
+		
+		
+				#############イタリア################
+			italy_poseidon = {			
+			
+			allowed = {
+				original_tag = "ITA"
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					OR = {
+						has_government = communism
+						has_government = democratic
+					}
+				}
+			}
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+
+				capital_ship = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.20 instant = yes
+				}
+			}
+		}
+		
+		
+		icg_king = {
+			picture = idea_icgking
+			
+			allowed = {
+				original_tag = "ITA"
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					any_other_country = {
+						original_tag = ITA
+						has_government = communism
+					}
+				}
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.15
+			}
+		}
+		
+		
+		lux_war = {
+			picture = generic_intel_bonus
+			
+			allowed = {
+				original_tag = "LUX"
+			}
+
+			allowed_civil_war = {
+
+			}
+			
+			removal_cost = -1
+			
+			rule = {
+				can_not_declare_war = no
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				army_attack_factor = 0.50
+				army_defence_factor = 0.50
+				army_core_attack_factor = 1
+				army_core_defence_factor = 1
+				justify_war_goal_time = -0.75
+				conscription = 0.05
+			}
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		########ランダム成果のアイデア#############
+		ixabata = {
+		
+			picture = ixabata
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				opinion_gain_monthly_same_ideology_factor = 1.5
+			}
+		}
+		nyn1 = {
+		
+			picture = nyn
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+			}
+		}
+		nyn2 = {
+		
+			picture = nyn
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+
+				support_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+			}
+		}
+		
+		
+		nyn3 = {
+		
+			picture = nyn
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+				capital_ship = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.20 instant = yes
+				}
+			}
+		}
+		
+		nyn4 = {
+		
+			picture = nyn
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+				screen_ship = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.20 instant = yes
+				}
+			}
+		}
+		
+		buki = {
+		
+			picture = generic_infantry_bonus
+			
+			modifier = {
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+			}
+		}
+		
+		kenkyuu = {
+		
+			picture = generic_goods_red_bonus
+			
+			modifier = {
+				research_speed_factor = 0.3
+			}
+		}
+		
+		kenkyuu2 = {
+		
+			picture = generic_goods_red_bonus
+			
+			modifier = {
+				research_speed_factor = -0.3
+			}
+		}
+		
+		pnk = {
+		
+			picture = pnk
+			
+			modifier = {
+				army_attack_factor = -0.2
+				army_defence_factor = -0.2
+				attrition = 0.5
+				army_org_factor = -0.5
+			}
+		}
+		
+		GER_mahou = {
+		
+			picture = general_staff
+			
+			
+			modifier = {
+				training_time_army_factor = -0.1
+				production_speed_arms_factory_factor = 0.1
+				production_lack_of_resource_penalty_factor = -0.25
+				research_speed_factor = 0.05
+				conscription = 0.05
+			}
+		}
+
+		
+		seiken = {#聖拳解禁
+		
+			picture = generic_volunteer_expedition_bonus
+			
+			modifier = {
+				army_infantry_attack_factor = 1.5
+				army_infantry_defence_factor = 1.5
+				army_speed_factor = 0.15
+				ai_join_ally_desire_factor = -30
+				ai_call_ally_desire_factor = -40
+				ai_get_ally_desire_factor = -100
+				army_org_Factor = 0.25
+				motorized_attack_factor = -5
+				motorized_defence_factor = -5
+				special_forces_attack_factor = -5
+				special_forces_defence_factor = -5
+				army_artillery_attack_factor = -5
+				army_artillery_defence_factor = -5
+				army_armor_attack_factor = -5
+				army_armor_defence_factor = -5
+			}
+			
+		}
+		
+		
+		white_wolf_akys = {#雪原の拳士達
+		
+			picture = kill_master
+			
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.90
+				army_infantry_attack_factor = 0.50
+				army_infantry_defence_factor = 0.75
+				experience_gain_army_factor = 0.50
+				attrition = -0.25
+				acclimatization_cold_climate_gain_factor = 2
+			}
+			
+		}
+		
+		
+		hakushin_kaikan_honbu = {#迫真空手会館本部
+		
+			picture = jap_militarism_showa
+			
+			modifier = {
+				
+			}
+			
+		}
+		
+		
+		
+		strong_akys = {#真の強者
+		
+			picture = hol_aloof_neutrality
+			
+			modifier = {
+				
+			}
+			
+			rule = {
+				can_join_factions = no
+			}
+		}
+		
+		
+		maina_dubaff = {#聖拳解禁
+		
+			
+		
+		
+			picture = joseph_goebbels
+			
+			modifier = {
+				conscription = -0.075
+				political_power_gain = -1
+				research_speed_factor = -0.10
+				industrial_capacity_factory = -0.30
+			}
+		}
+		
+		
+		syuukyou_alison = {#聖拳解禁
+		
+			
+		
+		
+			picture = syuukyou_katsudou
+			
+			modifier = {
+				resistance_activity = -0.35
+				resistance_damage_to_garrison = -0.20
+				resistance_decay = 0.25
+				resistance_damage_to_garrison_on_our_occupied_states = 0.40
+				
+			}
+		}
+		
+		syuukyou_sww = {#聖拳解禁
+		
+			
+		
+		
+			picture = syuukyou_katsudou
+			
+			modifier = {
+				resistance_activity = -0.25
+				resistance_growth = -0.40
+				resistance_decay = 0.35
+				resistance_growth_on_our_occupied_states = 0.30
+				
+			}
+		}
+		
+		
+		syuukyou_ikd = {#聖拳解禁
+		
+			name = syuukyou_sww
+		
+		
+			picture = syuukyou_katsudou
+			
+			modifier = {
+				resistance_activity = -0.10
+				resistance_growth = -0.15
+				resistance_decay = 0.10
+				resistance_growth_on_our_occupied_states = 0.10
+				resistance_damage_to_garrison_on_our_occupied_states = 0.15
+				resistance_damage_to_garrison = -0.10
+				
+			}
+		}
+		
+		
+		
+		test_idea = {
+		
+			picture = general_staff
+			
+			
+			modifier = {
+				legitimacy_daily = 0.1
+				master_ideology_drift = 0.2
+				license_infantry_eq_tech_difference_speed_factor = 0.3
+				license_artillery_eq_tech_difference_speed_factor = 0.4
+				license_light_tank_eq_tech_difference_speed_factor = 0.5
+				license_anti_tank_eq_tech_difference_speed_factor = 0.6
+				license_infantry_eq_production_speed_factor = 0.7
+				license_artillery_eq_production_speed_factor = 0.8
+				license_light_tank_eq_production_speed_factor = 0.9
+				license_infantry_eq_cost_factor = 1
+				license_artillery_eq_cost_factor = 1.1
+				license_light_tank_eq_cost_factor = 1.2
+				weekly_manpower = 1300
+				refit_speed = 1.4
+				refit_ic_cost = 1.6
+				naval_equipment_upgrade_xp_cost = 1.8
+				land_equipment_upgrade_xp_cost = 1.9
+				air_equipment_upgrade_xp_cost = 2
+				repair_speed_factor = 2.1
+				fuel_gain_factor = 2.2
+				fuel_gain_factor_from_states = 2.3
+				max_fuel_factor = 2.4
+				production_lack_of_resource_penalty_factor = 2.5
+			}
+		}
+		
+		
+		
+		
+		mask_idea = {
+		
+			picture = mask
+			
+			
+			modifier = {
+				resistance_target = -0.15
+				stability_factor = 0.15
+				war_support_factor = 0.15
+				political_power_gain = 0.5
+				army_core_defence_factor = 0.25
+				max_planning = 0.25
+				army_org_factor = 0.15
+				army_morale_factor = 0.15
+			}
+		}
+		
+		
+		
+		
+##########################################################################		
+		
+		event_idea = {#聖拳解禁
+		
+			picture = cookie_m
+			
+			modifier = {
+				experience_gain_army = 0.50
+				experience_gain_air = 0.50
+				experience_gain_navy = 0.50
+				local_resources_factor = 0.50
+				min_export = -0.15
+			}
+		}
+		
+		
+		
+		
+		
+###################貢献度システムの国家精神#########################################
+
+		kouken1 = {
+		
+			picture = kouken1
+			
+			modifier = {
+				political_power_gain = 0.5
+				political_advisor_cost_factor = -0.25
+				trade_laws_cost_factor = -0.25
+				mobilization_laws_cost_factor = -0.25
+				economy_cost_factor = -0.25
+				conscription = 0.01
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+			}
+		}
+		
+		
+		kouken2 = {
+		
+			picture = kouken2
+			
+			modifier = {
+				political_power_gain = 0.5
+				attrition = -0.1
+				#surrender_limit = 0.2
+				mobilization_speed = 0.75
+				conscription = 0.01
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+			}
+		}
+		
+		
+		kouken3 = {
+		
+			picture = kouken3
+			
+			modifier = {
+				political_power_gain = 0.5
+				production_speed_buildings_factor = 0.15
+				industrial_capacity_factory = 0.25
+				industrial_capacity_dockyard = 0.2
+				consumer_goods_factor = -0.05
+				conscription = 0.03
+				army_core_attack_factor = 0.10
+				army_core_defence_factor = 0.10
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+			}
+		}
+		
+		
+		kouken4 = {
+		
+			picture = kouken4
+			
+			modifier = {
+				political_power_gain = 0.5
+				air_range_factor = 0.50
+				navy_max_range_factor = 0.50
+				local_resources_factor = 0.30
+				global_building_slots_factor = 0.25
+				conscription = 0.05
+				army_core_attack_factor = 0.10
+				army_core_defence_factor = 0.10
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+			}
+		}
+		
+		kouken5 = {
+		
+			picture = kouken5
+			
+			modifier = {
+				political_power_gain = 0.5
+				land_reinforce_rate = 0.3
+				army_speed_factor = 0.05
+				supply_consumption_factor = -0.35
+				out_of_supply_factor = -0.5
+				conscription = 0.10
+				army_core_attack_factor = 0.10
+				army_core_defence_factor = 0.10
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+			}
+		}
+		
+		
+		kouken6 = {
+		
+			picture = kouken6
+			
+			modifier = {
+				political_power_gain = 0.5
+				drift_defence_factor = 0.25
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.1
+				local_resources_factor = 0.10
+				min_export = -0.05
+				consumer_goods_factor = -0.02
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+			}
+		}
+		
+		
+		kouken7 = {
+		
+			picture = kouken7
+			
+			modifier = {
+				political_power_gain = 0.5
+				drift_defence_factor = 0.25
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.1
+				local_resources_factor = 0.10
+				min_export = -0.05
+				consumer_goods_factor = -0.02
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+			}
+		}
+		
+		
+		kouken8 = {
+		
+			picture = kouken8
+			
+			modifier = {
+				political_power_gain = 0.5
+				drift_defence_factor = 0.25
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.1
+				local_resources_factor = 0.10
+				min_export = -0.05
+				consumer_goods_factor = -0.02
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				naval_equipment_upgrade_xp_cost = -0.1
+				land_equipment_upgrade_xp_cost = -0.1
+				air_equipment_upgrade_xp_cost = -0.1
+			}
+		}
+		
+		
+		kouken9 = {
+		
+			picture = kouken9
+			
+			modifier = {
+				political_power_gain = 0.5
+				drift_defence_factor = 0.25
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.1
+				local_resources_factor = 0.10
+				min_export = -0.05
+				consumer_goods_factor = -0.02
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				naval_equipment_upgrade_xp_cost = -0.1
+				land_equipment_upgrade_xp_cost = -0.1
+				air_equipment_upgrade_xp_cost = -0.1
+			}
+		}
+		
+		
+		kouken10 = {
+		
+			picture = kouken10
+			
+			modifier = {
+				political_power_gain = 0.5
+				drift_defence_factor = 0.25
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.1
+				local_resources_factor = 0.10
+				min_export = -0.05
+				consumer_goods_factor = -0.02
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				naval_equipment_upgrade_xp_cost = -0.1
+				land_equipment_upgrade_xp_cost = -0.1
+				air_equipment_upgrade_xp_cost = -0.1
+			}
+		}
+		
+		
+###########		ミッション		
+		
+	africa_win = {
+		
+			picture = air_support_focus
+			
+		modifier = {
+			stability_weekly = 0.005
+			war_support_weekly = 0.0025
+			political_power_gain = 5
+			industrial_capacity_factory = 0.25
+			industrial_capacity_dockyard = 0.25
+			consumer_goods_factor = -0.08
+			army_attack_factor = 0.75
+			army_defence_factor = 0.75
+				}
+		}
+		
+		
+	africa_lose = {
+		
+			picture = all_adults_serve
+			
+		modifier = {
+			stability_weekly = -0.005
+			war_support_weekly = -0.0025
+			political_power_gain = -3
+			industrial_capacity_factory = -0.25
+			industrial_capacity_dockyard = -0.25
+			consumer_goods_factor = 0.08
+			army_attack_factor = -0.50
+			army_defence_factor = -0.50
+				}
+		}
+
+		
+
+
+#################################継続方針のアイデア
+
+		aqua_nf = {
+		
+			
+			equipment_bonus = {
+			
+				capital_ship = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.20 instant = yes
+				}
+			}
+		
+		}
+				
+		
+		
+		nisenyn = {
+		
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				light_tank_chassis = {
+					build_cost_ic = -0.2 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.2 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.2 instant = yes
+				}
+			}
+		}
+		
+	
+		
+		
+		
+		
+		
+		
+######ここまで追加		
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+hidden_ideas = {
+	
+	
+	heiten = {
+		
+			picture = heiten
+			
+			
+			removal_cost = -1
+			
+			modifier = {
+			stability_factor = 0.5
+			war_support_factor = 0.5
+			political_power_gain = 0.5
+			conscription_factor = 0.50
+			army_core_attack_factor = 1
+			army_core_defence_factor = 0.70
+			training_time_army_factor = -0.25
+			planning_speed = 0.35
+			army_morale_factor = 0.75
+			army_attack_factor = 1.25
+			army_defence_factor = 1.25
+			army_speed_factor = 0.05
+			supply_consumption_factor = 0.50
+			
+			enemy_army_bonus_air_superiority_factor = -0.5
+			army_bonus_air_superiority_factor = 0.8
+			
+			naval_retreat_chance = 0.5
+			naval_retreat_speed = 0.25
+			ships_at_battle_start = 1
+			
+			navy_max_range_factor = 0.50
+			
+			
+			production_factory_max_efficiency_factor = 0.5
+			production_speed_buildings_factor = 0.5
+			industrial_capacity_factory =0.5
+			industrial_capacity_dockyard = 0.5
+			production_factory_efficiency_gain_factor = -0.20
+			production_factory_start_efficiency_factor = 0.5
+			research_speed_factor = 0.2
+			mobilization_speed = 5
+			}
+			
+			targeted_modifier = {tag = GER attack_bonus_against = 0.65}
+				targeted_modifier = {tag = GER defense_bonus_against = 0.65}
+				targeted_modifier = {tag = ITA attack_bonus_against = 0.65}
+				targeted_modifier = {tag = ITA defense_bonus_against = 0.65}
+				targeted_modifier = {tag = SOV attack_bonus_against = 0.65}
+				targeted_modifier = {tag = SOV defense_bonus_against = 0.65}
+				targeted_modifier = {tag = TUR attack_bonus_against = 0.65}
+				targeted_modifier = {tag = TUR defense_bonus_against = 0.65}
+				targeted_modifier = {tag = POL attack_bonus_against = 0.65}
+				targeted_modifier = {tag = POL defense_bonus_against = 0.65}
+				targeted_modifier = {tag = ISR attack_bonus_against = 0.65}
+				targeted_modifier = {tag = ISR defense_bonus_against = 0.65}
+				targeted_modifier = {tag = JAP attack_bonus_against = 0.65}
+				targeted_modifier = {tag = JAP defense_bonus_against = 0.65}
+				targeted_modifier = {tag = RAJ attack_bonus_against = 0.65}
+				targeted_modifier = {tag = RAJ defense_bonus_against = 0.65}
+				targeted_modifier = {tag = USA attack_bonus_against = 0.65}
+				targeted_modifier = {tag = USA defense_bonus_against = 0.65}
+				targeted_modifier = {tag = FRA attack_bonus_against = 0.65}
+				targeted_modifier = {tag = FRA defense_bonus_against = 0.65}
+				targeted_modifier = {tag = POR attack_bonus_against = 0.65}
+				targeted_modifier = {tag = POR defense_bonus_against = 0.65}
+				targeted_modifier = {tag = ROM attack_bonus_against = 0.65}
+				targeted_modifier = {tag = ROM defense_bonus_against = 0.65}
+			
+			
+		}
+			
+		
+		
+		
+			mania_player = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				surrender_limit = -0.35
+			}
+		}
+		
+		mania_player_com = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				#surrender_limit = -0.50
+			}
+		}
+		
+		
+		
+		
+		mania1 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				stability_factor = 10
+				war_support_factor = 10
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_org = 50
+				army_attack_factor = 1
+				army_defence_factor = 1
+				army_speed_factor = 0.15
+				attrition = -0.05
+				encryption_factor = 0.25
+				invasion_preparation = -0.08
+				amphibious_invasion = 0.10
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+				navy_max_range_factor = 0.10
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.10
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_defence_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.15
+				naval_torpedo_screen_penetration_factor = 0.20
+			}
+		}
+		
+		
+		
+		mania2 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_org = 20
+				army_attack_factor = 0.30
+				army_defence_factor = 0.30
+				army_speed_factor = 0.05
+				attrition = -0.05
+				encryption_factor = 0.05
+				invasion_preparation = -0.08
+				amphibious_invasion = 0.10
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+				navy_max_range_factor = 0.10
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.10
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_defence_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.15
+				naval_torpedo_screen_penetration_factor = 0.20
+			}
+		}
+		
+		
+		
+		mania3 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_org = 20
+				army_attack_factor = 0.30
+				army_defence_factor = 0.30
+				army_speed_factor = 0.05
+				attrition = -0.05
+				encryption_factor = 0.05
+				invasion_preparation = -0.08
+				amphibious_invasion = 0.10
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+				navy_max_range_factor = 0.10
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.10
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_defence_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.15
+				naval_torpedo_screen_penetration_factor = 0.20
+			}
+		}
+		
+		
+		mania4 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_org = 20
+				army_attack_factor = 0.30
+				army_defence_factor = 0.30
+				army_speed_factor = 0.05
+				attrition = -0.05
+				encryption_factor = 0.05
+				invasion_preparation = -0.08
+				amphibious_invasion = 0.10
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+				navy_max_range_factor = 0.10
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.10
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_defence_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.15
+				naval_torpedo_screen_penetration_factor = 0.20
+			}
+		}
+		
+		
+		
+		mania5 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_org = 20
+				army_attack_factor = 0.30
+				army_defence_factor = 0.30
+				army_speed_factor = 0.05
+				attrition = -0.05
+				encryption_factor = 0.05
+				invasion_preparation = -0.08
+				amphibious_invasion = 0.10
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+				navy_max_range_factor = 0.10
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.10
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_defence_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.15
+				naval_torpedo_screen_penetration_factor = 0.20
+			}
+		}
+		
+		
+		mania6 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_org = 20
+				army_attack_factor = 0.30
+				army_defence_factor = 0.30
+				army_speed_factor = 0.05
+				attrition = -0.05
+				encryption_factor = 0.05
+				invasion_preparation = -0.08
+				amphibious_invasion = 0.10
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+				navy_max_range_factor = 0.10
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.10
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_defence_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.15
+				naval_torpedo_screen_penetration_factor = 0.20
+			}
+		}
+		
+		
+		mania7 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+			political_power_factor = 0.25
+				conscription = 0.02
+				army_org = 20
+				army_attack_factor = 0.30
+				army_defence_factor = 0.30
+				army_speed_factor = 0.05
+				attrition = -0.05
+				encryption_factor = 0.05
+				invasion_preparation = -0.08
+				amphibious_invasion = 0.10
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+				navy_max_range_factor = 0.10
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.10
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_defence_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.15
+				naval_torpedo_screen_penetration_factor = 0.20
+			}
+		}
+		
+		
+		
+		mania8 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_org = 20
+				army_attack_factor = 0.30
+				army_defence_factor = 0.30
+				army_speed_factor = 0.05
+				attrition = -0.05
+				encryption_factor = 0.05
+				invasion_preparation = -0.08
+				amphibious_invasion = 0.10
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+				navy_max_range_factor = 0.10
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.10
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_defence_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.15
+				naval_torpedo_screen_penetration_factor = 0.20
+			}
+		}
+		
+		
+		
+		mania9 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_org = 20
+				army_attack_factor = 0.30
+				army_defence_factor = 0.30
+				army_speed_factor = 0.05
+				attrition = -0.05
+				encryption_factor = 0.05
+				invasion_preparation = -0.08
+				amphibious_invasion = 0.10
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+				navy_max_range_factor = 0.10
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.10
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_defence_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.15
+				naval_torpedo_screen_penetration_factor = 0.20
+			}
+		}
+		
+		
+		
+		
+		mania10 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_org = 20
+				army_attack_factor = 0.30
+				army_defence_factor = 0.30
+				army_speed_factor = 0.05
+				attrition = -0.05
+				encryption_factor = 0.05
+				invasion_preparation = -0.08
+				amphibious_invasion = 0.10
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+				navy_max_range_factor = 0.10
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.10
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_defence_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.15
+				naval_torpedo_screen_penetration_factor = 0.20
+			}
+		}
+		
+		
+		
+		
+		
+		mania_fra_down = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_attack_factor = 0.80
+				army_defence_factor = 0.80
+				army_core_attack_factor = 0.50
+				army_core_defence_factor = 0.50
+				land_reinforce_rate = 0.10
+				#partisan_effect = 0.25
+				max_planning = 0.50
+				planning_speed = 0.50
+			}
+		}
+		
+		
+		mania_eng_down = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_attack_factor = 0.80
+				army_defence_factor = 0.80
+				army_core_attack_factor = 0.50
+				army_core_defence_factor = 0.50
+				land_reinforce_rate = 0.10
+				#partisan_effect = 0.25
+				max_planning = 0.50
+				planning_speed = 0.50
+			}
+		}
+		
+		
+		mania_sov_down = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_attack_factor = 0.80
+				army_defence_factor = 0.80
+				army_core_attack_factor = 0.50
+				army_core_defence_factor = 0.50
+				land_reinforce_rate = 0.10
+				#partisan_effect = 0.25
+				max_planning = 0.50
+				planning_speed = 0.50
+			}
+		}
+		
+		
+		mania_ger_down = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_attack_factor = 0.80
+				army_defence_factor = 0.80
+				army_core_attack_factor = 0.50
+				army_core_defence_factor = 0.50
+				land_reinforce_rate = 0.10
+				#partisan_effect = 0.25
+				max_planning = 0.50
+				planning_speed = 0.50
+			}
+		}
+		
+		
+		mania_usa_down = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_attack_factor = 0.80
+				army_defence_factor = 0.80
+				army_core_attack_factor = 0.50
+				army_core_defence_factor = 0.50
+				land_reinforce_rate = 0.10
+				#partisan_effect = 0.25
+				max_planning = 0.50
+				planning_speed = 0.50
+			}
+		}
+		
+		
+		mania_ita_down = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_attack_factor = 0.80
+				army_defence_factor = 0.80
+				army_core_attack_factor = 0.50
+				army_core_defence_factor = 0.50
+				land_reinforce_rate = 0.10
+				#partisan_effect = 0.25
+				max_planning = 0.50
+				planning_speed = 0.50
+			}
+		}
+		
+		
+		mania_jap_down = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_attack_factor = 0.80
+				army_defence_factor = 0.80
+				army_core_attack_factor = 0.50
+				army_core_defence_factor = 0.50
+				land_reinforce_rate = 0.10
+				#partisan_effect = 0.25
+				max_planning = 0.50
+				planning_speed = 0.50
+			}
+		}
+		
+		
+		mania_bnk_down = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_attack_factor = 0.80
+				army_defence_factor = 0.80
+				army_core_attack_factor = 0.50
+				army_core_defence_factor = 0.50
+				land_reinforce_rate = 0.10
+				#partisan_effect = 0.25
+				max_planning = 0.50
+				planning_speed = 0.50
+			}
+		}
+		
+		
+		mania_chi_down = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_attack_factor = 0.80
+				army_defence_factor = 0.80
+				army_core_attack_factor = 0.50
+				army_core_defence_factor = 0.50
+				land_reinforce_rate = 0.10
+				#partisan_effect = 0.25
+				max_planning = 0.50
+				planning_speed = 0.50
+			}
+		}
+		
+		
+		mania_bra_down = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_attack_factor = 0.80
+				army_defence_factor = 0.80
+				army_core_attack_factor = 0.50
+				army_core_defence_factor = 0.50
+				land_reinforce_rate = 0.10
+				#partisan_effect = 0.25
+				max_planning = 0.50
+				planning_speed = 0.50
+			}
+		}
+		
+		
+		
+		mania_pena = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_factor = 0.25
+				conscription = 0.02
+				army_org = 20
+				army_attack_factor = 0.50
+				army_defence_factor = 0.50
+				army_speed_factor = 0.05
+				attrition = -0.1
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+				navy_max_range_factor = 0.10
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.10
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_defence_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.15
+				naval_torpedo_screen_penetration_factor = 0.20
+			}
+		}
+		
+		
+		
+		
+		
+	zako = {
+		
+			picture = heiten
+			
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = -2
+				army_defence_factor = -2
+				army_speed_factor = -2
+				supply_consumption_factor = 0.80
+				army_core_attack_factor = -0.95
+				army_core_defence_factor = -0.90
+				planning_speed = -0.50
+				surrender_limit = -0.50
+			}
+			
+			
+		}
+		
+		siam_new = {
+		
+			picture = generic_intel_bonus
+			
+			
+			removal_cost = -1
+			
+			available = {
+				OR = {
+					has_country_leader = { name = "ウォンツ浜崎" }
+					has_country_leader = { name = "syamu_game" }
+					}
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				neutrality_drift = 100
+				planning_speed = 0.10
+				max_planning = 0.25
+				land_reinforce_rate = 0.03
+				army_speed_factor = 0.025
+			}
+			
+			
+		}
+		
+		
+		
+	jinei_muri_ita = {
+		
+			picture = heiten
+			
+			allowed_civil_war = {
+				NOT = {
+					any_other_country = {
+						original_tag = ITA
+						has_government = fascism
+					}
+				}
+			}
+			removal_cost = -1
+			
+			modifier = {
+				join_faction_tension = 1
+				
+			}
+			
+			
+		}
+		
+		omoi = {
+		
+			picture = heiten
+			
+			allowed_civil_war = {
+			}
+			removal_cost = -1
+			
+			modifier = {
+				training_time_army_factor = 0.75
+				army_org_Factor = 0.25
+				army_defence_factor = 0.25
+				attrition = -0.25
+				
+				
+				
+			}
+			
+			
+		}
+		
+		
+		
+		
+		makenna = {
+		
+			picture = heiten
+			
+			
+			removal_cost = -1
+			
+			modifier = {
+			stability_factor = 1
+			war_support_factor = 1
+			mobilization_speed = 0.50
+			political_power_gain = 0.5
+			conscription_factor = 0.50
+			army_core_defence_factor = 100
+			training_time_army_factor = -0.25
+			planning_speed = 50
+			army_morale_factor = 50
+			army_attack_factor = 25
+			army_defence_factor = 50
+			army_speed_factor = 30
+			}
+		}
+		
+		
+		continuous_air_production2 = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			
+			modifier = {
+			political_power_factor = 0.25
+			air_range_factor = 0.25
+			army_bonus_air_superiority_factor = 0.10
+			enemy_army_bonus_air_superiority_factor = -0.05
+			air_ace_generation_chance_factor = 0.10
+			air_close_air_support_attack_factor = 0.05
+			air_close_air_support_defence_factor = 0.05
+			air_close_air_support_agility_factor = 0.05
+			air_strategic_bomber_attack_factor = 0.05
+			air_strategic_bomber_defence_factor = 0.05
+			air_strategic_bomber_bombing_factor = 0.15
+			air_cas_present_factor = 0.20
+			}
+			
+			
+			
+			
+			equipment_bonus = {
+				small_plane_airframe = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				cv_small_plane_airframe = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				jet_fighter_equipment = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				cv_small_plane_cas_airframe = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				small_plane_cas_airframe = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				small_plane_naval_bomber_airframe = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				cv_small_plane_naval_bomber_airframe = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				rocket_interceptor_equipment = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				medium_plane_airframe = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				jet_tac_bomber_equipment = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				jet_strat_bomber_equipment = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				medium_plane_fighter_airframe = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				large_plane_airframe = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				transport_plane_equipment = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+				guided_missile_equipment = {
+					instant = yes
+					build_cost_ic = -0.20
+				}
+			}		
+		}
+		
+		
+		
+	continuous_naval_production2 = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.25
+				experience_gain_navy = 0.05
+				industrial_capacity_dockyard = 0.35
+				navy_max_range_factor = 0.25
+				naval_speed_factor = 0.1
+				convoy_escort_efficiency = 0.25
+				navy_carrier_air_attack_factor = 0.10
+				navy_carrier_air_targetting_factor 0.10
+				navy_carrier_air_agility_factor = 0.12
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.2
+				navy_submarine_defence_factor = 0.2
+				navy_screen_attack_factor = 0.10
+				navy_screen_defence_factor = 0.10
+				naval_torpedo_screen_penetration_factor = 0.50
+				
+				
+			}
+		}
+		
+		
+		
+		exp_idea = {#EXP
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				experience_gain_army = 0.80
+				experience_gain_air = 0.80
+				experience_gain_navy = 0.80
+				stability_weekly = 0.0001
+				war_support_weekly = 0.0001
+			}
+		}
+		
+		
+		
+		sov_rocket = {
+		
+			picture = army_ordnance_department
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+
+				artillery = {
+					build_cost_ic = -0.60 instant = yes
+					max_organisation = 0.50
+					soft_attack = 1
+					hard_attack = 3
+					ap_attack = 0.20
+					breakthrough = 0.30
+					defense = 0.25
+				}
+				
+				
+				
+			}
+			
+			
+			
+		}
+		
+		
+		
+		
+		hyper_mode = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				local_resources_factor = 10
+			}
+		}
+		
+		
+		keiryouka_lv1 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				political_power_gain = -2
+				training_time_factor = -20
+				production_speed_buildings_factor = -1
+				industrial_capacity_factory = -10
+				industrial_capacity_dockyard = -10
+			}
+		}
+		
+		
+		keiryouka_main = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				training_time_factor = 0.30
+				production_speed_buildings_factor = 0.25
+				industrial_capacity_factory = -0.30
+				industrial_capacity_dockyard = -0.30
+			}
+		}
+		
+		
+		keiryouka_lv3 = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				training_time_factor = 0.50
+				production_speed_buildings_factor = 0.50
+				industrial_capacity_factory = -0.50
+				industrial_capacity_dockyard = -0.50
+			}
+		}
+		
+		
+		unit_down_idea = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				production_factory_max_efficiency_factor = -0.35
+				production_factory_efficiency_gain_factor = -0.15
+				production_factory_start_efficiency_factor = -0.15
+				production_speed_buildings_factor = -0.88
+				industrial_capacity_factory = -0.50
+				industrial_capacity_dockyard = -0.50
+				consumer_goods_factor = 0.10
+				training_time_army_factor = 0.50
+				attrition = -0.20
+			}
+		}
+		
+		
+		
+		
+		
+		ittentan = {
+		
+			picture = ittensov
+			
+			removal_cost = -1
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				light_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				super_heavy_tank_chassis = {
+					build_cost_ic = -0.4 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.40 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.25 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.13 instant = yes
+				}
+			}
+			modifier = {
+			army_armor_attack_factor = 3
+			army_armor_defence_factor = 1.5
+			army_infantry_attack_factor = 4
+			army_infantry_defence_factor = 4
+			planning_speed = 0.7
+			army_attack_factor = 1
+			army_defence_factor = 0.75
+			attrition = -0.33
+			army_morale_factor = 0.70
+			army_org_factor = 6.00
+			#ここから下は共通
+			training_time_army_factor = -0.25
+			consumer_goods_factor = -1
+			production_speed_arms_factory_factor = 0.80
+			production_speed_dockyard_factor = 0.80
+			ai_focus_aggressive_factor = 10
+			}
+		}
+		
+		
+		
+		
+		
+		
+		navy_doctrin_max = {#
+		
+			picture = cookie_m
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				naval_doctrine_cost_factor = 2
+			}
+		}
+		
+		
+		
+		
+		
+		
+	}	
+		
+}
+		

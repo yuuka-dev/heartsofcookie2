@@ -1,0 +1,5776 @@
+focus_tree = {
+	id = french_focus_hsi
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = FRA
+		}
+	}
+	
+	default = no
+
+	
+	
+	focus = {
+		id = hsi_kougyou_1
+		#text = FRA_metropolitan_france
+		icon = GFX_goal_nise
+		available = {
+		}
+		x = 2
+		y = 0
+		cost = 6
+		ai_will_do = {
+			factor = 1
+		}	
+		
+		completion_reward = {
+			add_ideas = hsi_nise_idea
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		
+	}
+
+
+
+
+	focus = {
+		id = hsi_kougyou_2
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = hsi_kougyou_1 }
+		x = -2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_kougyou_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_war_support = 0.25
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_kougyou_3
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = hsi_kougyou_1 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_kougyou_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_kougyou_4
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = hsi_kougyou_1 }
+		x = 4
+		y = 1
+		cost = 6
+		relative_position_id = hsi_kougyou_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_stability = 0.30
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_kougyou_5
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = hsi_kougyou_3 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_kougyou_3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				add_ideas = GER_mz6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_kougyou_6
+		icon = GFX_focus_generic_industry_1
+		prerequisite = { focus = hsi_kougyou_3  focus = hsi_kougyou_4}
+		mutually_exclusive = { focus = hsi_kougyou_7 focus = hsi_kougyou_8 focus = hsi_kougyou_9}
+		x = 2
+		y = 1
+		cost = 1
+		relative_position_id = hsi_kougyou_3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = industrial_complex
+					level = 7
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_kougyou_7
+		icon = GFX_focus_generic_industry_1
+		prerequisite = { focus = hsi_kougyou_4 }
+		mutually_exclusive = { focus = hsi_kougyou_6 focus = hsi_kougyou_8 focus = hsi_kougyou_9}
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = hsi_kougyou_4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = industrial_complex
+					level = 7
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = dockyard
+					level = 7
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+	
+	focus = {
+		id = hsi_kougyou_8
+		icon = GFX_focus_generic_industry_2
+		prerequisite = { focus = hsi_kougyou_4 }
+		mutually_exclusive = { focus = hsi_kougyou_7 focus = hsi_kougyou_6 focus = hsi_kougyou_9}
+		x = 2
+		y = 1
+		cost = 3
+		relative_position_id = hsi_kougyou_4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = industrial_complex
+					level = 10
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = dockyard
+					level = 10
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = hsi_kougyou_9
+		icon = GFX_focus_generic_industry_3
+		prerequisite = { focus = hsi_kougyou_4 }
+		prerequisite = { focus = hsi_ri2 }
+		mutually_exclusive = { focus = hsi_kougyou_7 focus = hsi_kougyou_8 focus = hsi_kougyou_6}
+		x = 4
+		y = 1
+		cost = 5
+		relative_position_id = hsi_kougyou_4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = dockyard
+					level = 12
+					instant_build = yes
+				}
+			}
+			
+			add_timed_idea = {idea = hard_work_sp3 days = 60}
+			add_manpower = 400000
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_kougyou_10
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = hsi_kougyou_5 focus = hsi_kougyou_9}
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_kougyou_5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_kougyou_11
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = hsi_kougyou_10 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_kougyou_10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = hsi_kougyou_12
+		icon = GFX_focus_generic_home_defense
+		prerequisite = { focus = hsi_kougyou_6 focus = hsi_kougyou_7 focus = hsi_kougyou_8 focus = hsi_kougyou_9 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_kougyou_7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				swap_ideas = {
+					remove_idea = FRA_protected_by_the_maginot_line
+					add_idea = FRA_protected_by_the_maginot_line2
+					}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_kougyou_13
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = hsi_kougyou_12 }
+		x = -2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_kougyou_12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}	
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}	
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_kougyou_14
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = hsi_kougyou_12 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_kougyou_12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = hsi_kougyou_15
+		text = secret_weapons_mob
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = hsi_kougyou_12 }
+		x = 2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_kougyou_12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+		}
+	}
+	
+############################################################################	
+	focus = {
+		id = hsi_ri
+		icon = GFX_goal_ri
+		#prerequisite = { focus = hsi_kougyou_12 }
+		x = 18
+		y = 0
+		cost = 6
+		#relative_position_id = hsi_kougyou_12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = mtlhsi	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_ri2
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = hsi_ri }
+		x = -6
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = gunhsi	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_ri3
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = hsi_ri }
+		x = -3
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			army_experience = 100
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_ri4
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = hsi_ri }
+		x = 3
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			air_experience = 100
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}			
+		}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_ri5
+		icon = GFX_goal_continuous_increase_nu
+		prerequisite = { focus = hsi_ri }
+		prerequisite = { focus = hsi_rrm }
+		x = 8
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = hsi_ri6
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = hsi_ri2 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_ri7
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = { focus = hsi_ri6 }
+		x = -1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 0.50
+				uses = 1
+				category = armor
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 0.50
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+			add_ideas = hsi_ri7			
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_ri8
+		icon = GFX_focus_generic_army_tanks2
+		prerequisite = { focus = hsi_ri6 }
+		x = 1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_ri8	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_ri9
+		icon = GFX_focus_generic_commonwealth_build_infantry
+		prerequisite = { focus = hsi_ri3 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 2
+				uses = 2
+				category = infantry_weapons
+				category = artillery
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_ri10
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = hsi_ri9 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri9
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 2
+				uses = 2
+				category = artillery
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_ri11
+		icon = GFX_focus_generic_license_production
+		prerequisite = { focus = hsi_ri10 }
+		x = -2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_ri11			
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_ri12
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = hsi_ri10 }
+		x = 2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FRA_victors_of_wwi
+				add_idea = FRA_victors_of_wwi2
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_ri13
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = hsi_ri4 }
+		x = -3
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_ri14
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = { focus = hsi_ri4 }
+		x = 1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}	
+		}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_ri15
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = { focus = hsi_ri13 }
+		mutually_exclusive = { focus = hsi_ri16 }
+		x = -1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_ri15	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_ri16
+		icon = GFX_goal_generic_air_production
+		prerequisite = { focus = hsi_ri13 }
+		mutually_exclusive = { focus = hsi_ri15 }
+		x = 1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_ri16	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_ri17
+		icon = GFX_goal_generic_air_naval_bomber
+		prerequisite = { focus = hsi_ri14 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_ri17	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_ri18
+		icon = GFX_goal_continuous_boost_freedom
+		prerequisite = { focus = hsi_ri17 }
+		prerequisite = { focus = hsi_ri16 }
+		x = -2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 5
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 5
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}		
+		}
+	}
+	
+	
+######################################################################
+
+
+
+
+	focus = {
+		id = hsi_rrm
+		icon = GFX_goal_rrm
+		#prerequisite = { focus = hsi_ri17 }
+		#prerequisite = { focus = hsi_ri16 }
+		x = 30
+		y = 0
+		cost = 6
+		#relative_position_id = hsi_ri17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 250
+			
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm2
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = hsi_rrm }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = dockyard
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = dockyard
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = dockyard
+					level = 12
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm3
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = hsi_rrm }
+		x = 4
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			#air_experience = 100
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm4
+		icon = GFX_goal_generic_amphibious_assault
+		prerequisite = { focus = hsi_rrm2 }
+		x = -1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = naval_base
+					level = 3
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = naval_base
+					level = 3
+					instant_build = yes
+				}
+			}			
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm5
+		icon = GFX_goal_continuous_naval_production
+		prerequisite = { focus = hsi_rrm2 }
+		prerequisite = { focus = hsi_rrm3 }
+		x = 2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_rrm5	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm6
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = hsi_rrm5 }
+		x = -2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm7
+		icon = GFX_goal_generic_navy_carrier
+		prerequisite = { focus = hsi_rrm5 }
+		x = 2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 1
+				category = cv_tech
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm8
+		icon = GFX_goal_generic_navy_cruiser
+		prerequisite = { focus = hsi_rrm6 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm9
+		icon = GFX_goal_generic_navy_submarine
+		prerequisite = { focus = hsi_rrm7 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = ss_tech
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm10
+		icon = GFX_goal_generic_wolf_pack
+		prerequisite = { focus = hsi_rrm8 }
+		prerequisite = { focus = hsi_rrm9 }
+		x = -2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm9
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_rrm10	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+##############################################################################
+
+
+
+
+
+	focus = {
+		id = hsi_rrm_ri1
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = hsi_ri5 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_ri5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1	
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm_ri2
+		icon = GFX_goal_generic_production2
+		prerequisite = { focus = hsi_rrm_ri1 }
+		x = -1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm_ri1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_rrm_ri2	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm_ri3
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = hsi_rrm_ri1 }
+		x = 1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm_ri1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_rrm_ri3	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+	
+	
+	focus = {
+		id = hsi_rrm_ri4
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = { focus = hsi_rrm_ri2 }
+		mutually_exclusive = { focus = hsi_rrm_ri5 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm_ri2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_rrm_ri4	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm_ri5
+		icon = GFX_focus_hol_legacy_of_the_de_zeven_provincien_mutiny
+		prerequisite = { focus = hsi_rrm_ri3 }
+		mutually_exclusive = { focus = hsi_rrm_ri4 }
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm_ri3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_rrm_ri5	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm_ri6
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = hsi_rrm_ri4 focus = hsi_rrm_ri5 }
+		x = 1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm_ri4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_rrm_ri6	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_rrm_ri7
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = hsi_rrm_ri6}
+		x = -1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm_ri6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_rrm_ri7	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = hsi_rrm_ri8
+		icon = GFX_focus_generic_cryptologic_bomb
+		prerequisite = { focus = hsi_rrm_ri6 }
+		x = 1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_rrm_ri6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_rrm_ri8	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+################################################
+
+	focus = {
+		id = hsi_main
+		icon = GFX_goal_generic_demand_territory
+		#prerequisite = { focus = hsi_rrm_ri8 }
+		x = 65
+		y = 0
+		cost = 10
+		#relative_position_id = hsi_rrm_ri8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 350	
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_hsi1
+		icon = GFX_focus_chi_british_cooperation
+		prerequisite = { focus = hsi_main }
+		mutually_exclusive = { focus = hsi_main_hsifirst focus = hsi_main_ri_rrm }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			ENG = {
+				exists = yes
+				has_government = democratic
+			}
+			NOT = { has_war_with = ENG }
+			is_in_faction = no
+		}
+		bypass = {
+			is_in_faction_with = ENG
+		}
+		x = -20
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			ENG = { country_event = { id = britain.13 } }	
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_hsi2
+		icon = GFX_goal_hsi
+		prerequisite = { focus = hsi_main_hsi1 }
+		mutually_exclusive = { focus = hsi_main_hsi3 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = -5
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 300	
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi3
+		icon = GFX_goal_hsi2
+		prerequisite = { focus = hsi_main_hsi1 }
+		mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 5
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 75	
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi4
+		icon = GFX_goal_generic_construct_civilian
+		prerequisite = { focus = hsi_main_hsi2 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+			735 = { is_controlled_by = FRA }
+			18 = { is_controlled_by = FRA }
+			29 = { is_controlled_by = FRA }	
+		}
+		x = -2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			ROOT = { country_event = { id = france.3 } }
+			ROOT = { country_event = { id = france.2 } }
+			ITA = {
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = FRA_alpine_forts
+				}
+			}
+			BEL = {
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = FRA_extend_the_maginot_line_focus_neg
+				}
+				add_opinion_modifier = {
+					target = GER
+					modifier = FRA_extend_the_maginot_line_focus_pos
+				}
+			}			
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi5
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = hsi_main_hsi2 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}			
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi6
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = hsi_main_hsi2 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+				}
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi7
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = hsi_main_hsi4 }
+		prerequisite = { focus = hsi_main_hsi5 }
+		prerequisite = { focus = hsi_main_hsi6 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				add_ideas = hsi_main_hsi7
+				remove_ideas = FRA_victors_of_wwi
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi8
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = hsi_main_hsi4 }
+		prerequisite = { focus = hsi_main_hsi5 }
+		prerequisite = { focus = hsi_main_hsi6 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 3
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			remove_ideas = FRA_disjointed_government	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_hsi10
+		icon = GFX_focus_generic_air_defense
+		prerequisite = { focus = hsi_main_hsi7 focus = hsi_main_hsi8 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+			31 = { is_controlled_by = FRA }
+			735 = { is_controlled_by = FRA }
+		}
+		x = -1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			31 = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = anti_air_building
+					level = 5
+					instant_build = yes
+				}
+			}
+			735 = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = anti_air_building
+					level = 5
+					instant_build = yes
+				}
+			}			
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi11
+		icon = GFX_focus_generic_concessions
+		prerequisite = { focus = hsi_main_hsi7 focus = hsi_main_hsi8 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+			country_exists = BEL
+			country_exists = HOL
+			country_exists = LUX
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = BEL }
+				NOT = { country_exists = HOL }
+				NOT = { country_exists = LUX }
+				}
+			}
+		x = 1
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			HOL = { country_event = { id = new_fra.1 } }
+			BEL = { country_event = { id = new_fra.1 } }
+			LUX = { country_event = { id = new_fra.1 } }
+			army_experience = 75
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi12
+		icon = GFX_focus_prc_infiltration
+		prerequisite = { focus = hsi_main_hsi10 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi12
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi13
+		icon = GFX_focus_mex_privatisation
+		prerequisite = { focus = hsi_main_hsi11 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 0
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 750
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi14
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		prerequisite = { focus = hsi_main_hsi12 focus = hsi_main_hsi13 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi14	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi15
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = hsi_main_hsi14 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = -2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}		
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi16
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = hsi_main_hsi14 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 2
+		y = 1
+		cost = 6
+		relative_position_id = hsi_main_hsi14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi17
+		icon = GFX_focus_hol_liberation
+		prerequisite = { focus = hsi_main_hsi3 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+			country_exists = BEL
+			country_exists = HOL
+			country_exists = LUX
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = BEL }
+				NOT = { country_exists = HOL }
+				NOT = { country_exists = LUX }
+				has_war_with = BEL
+				has_war_with = HOL
+				has_war_with = LUX
+				}
+		}	
+		x = -5
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			HOL = { country_event = { id = new_fra.2 } }
+			BEL = { country_event = { id = new_fra.2 } }
+			LUX = { country_event = { id = new_fra.2 } }			
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_hsi18
+		icon = GFX_focus_chi_british_cooperation
+		prerequisite = { focus = hsi_main_hsi3 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		completion_reward = {
+			add_political_power = 250	
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi19
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		prerequisite = { focus = hsi_main_hsi3 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 6
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi20
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = hsi_main_hsi17 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = hsi_main_hsi20 days = 90}	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi21
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = hsi_main_hsi17 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = hsi_main_hsi21 days = 90}	
+			
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = BEL
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+				
+				
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = ITA
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			
+			
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi22
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = hsi_main_hsi21 }
+		prerequisite = { focus = hsi_main_hsi20 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi20
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi7
+			remove_ideas = FRA_victors_of_wwi
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi23
+		icon = GFX_goal_tfv_generic_tech_sharing
+		prerequisite = { focus = hsi_main_hsi18 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi18
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+			ENG = { country_event = { id = new_fra.3 } }	
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi24
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = { focus = hsi_main_hsi23 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi23
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi24
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi25
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = hsi_main_hsi23 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi23
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			ENG = { country_event = { id = new_fra.5 } }	
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi26
+		icon = GFX_focus_generic_coastal_fort
+		prerequisite = { focus = hsi_main_hsi24 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi24
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi26	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi27
+		icon = GFX_focus_chi_flying_tigers
+		prerequisite = { focus = hsi_main_hsi25 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi25
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_tis9	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_hsi28
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = hsi_main_hsi27 focus = hsi_main_hsi26 }
+		#prerequisite = { }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi26
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				remove_ideas = FRA_disjointed_government
+				add_ideas = FRA_disjointed_government2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi29
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = hsi_main_hsi19 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi29	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi30
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = hsi_main_hsi29 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = -2
+		y = 1
+		cost = 7
+		relative_position_id = hsi_main_hsi29
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi31
+		icon = GFX_goal_continuous_armor_production
+		prerequisite = { focus = hsi_main_hsi29 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi29
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi31	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi32
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = hsi_main_hsi29 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi29
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_war_support = 0.60
+			add_political_power = 250			
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi33
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = hsi_main_hsi30 focus = hsi_main_hsi31 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi30
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi33	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi34
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = hsi_main_hsi32 focus = hsi_main_hsi31 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi32
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi34	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi35
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = hsi_main_hsi33 }
+		prerequisite = { focus = hsi_main_hsi34 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi33
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi35	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi36
+		icon = GFX_focus_generic_industry_3
+		prerequisite = { focus = hsi_main_hsi22 }
+		#prerequisite = { focus = hsi_main_hsi34 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {	
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi38
+		icon = GFX_goal_continuous_repairments
+		prerequisite = { focus = hsi_main_hsi36 }
+		#prerequisite = { focus = hsi_main_hsi34 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi36
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi38	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+
+	
+
+	focus = {
+		id = hsi_main_hsi41
+		icon = GFX_goal_hsi2
+		#prerequisite = { focus = hsi_main_hsi37 }
+		prerequisite = { focus = hsi_main_hsi38 }
+		#prerequisite = { focus = hsi_main_hsi39 }
+		prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+			has_war = yes
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi28
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+			remove_unit_leader = 631
+			}
+			create_country_leader = { name = "FRA_HSI2" desc = "POLITICS_EDOUARD_DALADIER_DESC" picture = "bosshsi.dds" expire = "1965.1.1" ideology = socialism traits = { hsiboss } }
+			
+			create_field_marshal = {
+			name = "FRA_HSI3"
+			portrait_path = GFX_portrait_FRA_bosshsi
+			traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+			skill = 80
+			attack_skill = 80
+			defense_skill = 80
+			planning_skill = 80
+			logistics_skill = 80
+					}	
+					
+			hidden_effect = {
+			FRA = { country_event = { id = h_weapon.1 } }
+			}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_hsi42
+		icon = GFX_goal_continuous_restrict_freedom
+		prerequisite = { focus = hsi_main_hsi19 }
+		#prerequisite = { focus = hsi_main_hsi38 }
+		#prerequisite = { focus = hsi_main_hsi39 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsi42	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi43
+		icon = GFX_focus_hol_united_netherlands
+		prerequisite = { focus = hsi_main_hsi42 }
+		#prerequisite = { focus = hsi_main_hsi38 }
+		#prerequisite = { focus = hsi_main_hsi39 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi42
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = hsi_main_hsi43_TT 	
+		}
+	}
+
+	
+	focus = {
+		id = hsi_main_hsi45
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		prerequisite = { focus = hsi_main_hsi42 }
+		#prerequisite = { focus = hsi_main_hsi38 }
+		#prerequisite = { focus = hsi_main_hsi39 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi42
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = hsi_main_hsi45_TT
+		}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_hsi46
+		icon = GFX_focus_attack_germany
+		prerequisite = { focus = hsi_main_hsi35 }
+		#prerequisite = { focus = hsi_main_hsi38 }
+		#prerequisite = { focus = hsi_main_hsi39 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+			country_exists = GER
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi35
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = GER}	
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsi47
+		icon = GFX_focus_attack_soviet
+		prerequisite = { focus = hsi_main_hsi35 }
+		#prerequisite = { focus = hsi_main_hsi38 }
+		#prerequisite = { focus = hsi_main_hsi39 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			NOT = { has_war_with = ENG }
+			is_in_faction_with = ENG
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsi35
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SOV}	
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+################################################################
+
+
+
+
+
+	
+	focus = {
+		id = hsi_main_hsifirst
+		icon = GFX_goal_mtlhsi
+		prerequisite = { focus = hsi_main }
+		mutually_exclusive = { focus = hsi_main_hsi1 focus = hsi_main_ri_rrm }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_in_faction = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.35
+			add_war_support = 0.35
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst2
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = hsi_main_hsifirst }
+		#prerequisite = { focus = hsi_main_hsi38 }
+		#prerequisite = { focus = hsi_main_hsi39 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_in_faction = no
+		}
+		x = -2
+		y = 1
+		cost = 12
+		relative_position_id = hsi_main_hsifirst
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			remove_unit_leader = 614
+			remove_unit_leader = 615
+			remove_unit_leader = 616
+			remove_unit_leader = 617	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst3
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = hsi_main_hsifirst }
+		#prerequisite = { focus = hsi_main_hsi38 }
+		#prerequisite = { focus = hsi_main_hsi39 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_in_faction = no
+		}
+		x = 0
+		y = 1
+		cost = 12
+		relative_position_id = hsi_main_hsifirst
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			remove_unit_leader = 618
+			remove_unit_leader = 619
+			remove_unit_leader = 620
+			remove_unit_leader = 621
+			remove_unit_leader = 622
+			
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst4
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = hsi_main_hsifirst }
+		#prerequisite = { focus = hsi_main_hsi38 }
+		#prerequisite = { focus = hsi_main_hsi39 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_in_faction = no
+		}
+		x = 2
+		y = 1
+		cost = 12
+		relative_position_id = hsi_main_hsifirst
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			remove_unit_leader = 623
+			remove_unit_leader = 624
+			remove_unit_leader = 625
+			remove_unit_leader = 626
+			remove_unit_leader = 627
+			remove_unit_leader = 628
+			remove_unit_leader = 629
+			remove_unit_leader = 630
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst5
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = hsi_main_hsifirst2 }
+		prerequisite = { focus = hsi_main_hsifirst3 }
+		prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_in_faction = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			news_event = { hours = 1 id = news2.19 }
+			set_country_flag = HSI_mtl
+			set_cosmetic_tag = HSI
+			hold_election = FRA
+				set_province_name = {id = 11506 name = "ヒスイタウン"}
+				16 = {set_state_name = "イル・ド・ヒスイ"}
+			create_faction = "hsi_island"
+			#remove_ideas = hsihtr
+			add_ideas = mtlhsi
+			add_ideas = mtlhsi2	
+			remove_ideas = FRA_victors_of_wwi
+			remove_ideas = FRA_disjointed_government
+			remove_ideas = FRA_protected_by_the_maginot_line
+			hidden_effect = {
+				create_country_leader = { name = "FRA_HSI2" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "bosshsi.dds" expire = "1965.1.1" ideology = socialism traits = { hsiboss } }
+				create_country_leader = { name = "FRA_HSI3" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "bosshsi.dds" expire = "1965.1.1" ideology = stalinism traits = { hsiboss } }
+				create_country_leader = { name = "FRA_HSI4" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "bosshsi.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { hsiboss } }
+			
+			
+			create_corps_commander = {
+				name = "FRA_MTLHSI"
+				portrait_path = GFX_portrait_FRA_mtlhsia
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 80
+				attack_skill = 80
+				defense_skill = 80
+				planning_skill = 80
+				logistics_skill = 80
+			}
+			
+			create_corps_commander = {
+				name = "FRA_MTLHSI_B"
+				portrait_path = GFX_portrait_FRA_mtlhsib
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				planning_skill = 70
+				logistics_skill = 70
+			}
+			
+			create_corps_commander = {
+				name = "FRA_MTLHSI_C"
+				portrait_path = GFX_portrait_FRA_mtlhsic
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				planning_skill = 70
+				logistics_skill = 70
+			}
+			
+			create_corps_commander = {
+				name = "FRA_MTLHSI_D"
+				portrait_path = GFX_portrait_FRA_mtlhsid
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				planning_skill = 70
+				logistics_skill = 70
+			}
+			
+			create_corps_commander = {
+				name = "FRA_MTLHSI_E"
+				portrait_path = GFX_portrait_FRA_mtlhsie
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				planning_skill = 70
+				logistics_skill = 70
+			}
+			
+			create_corps_commander = {
+				name = "FRA_MTLHSI_F"
+				portrait_path = GFX_portrait_FRA_mtlhsif
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				planning_skill = 70
+				logistics_skill = 70
+			}
+			
+			
+			create_corps_commander = {
+				name = "FRA_MTLHSI_G"
+				portrait_path = GFX_portrait_FRA_mtlhsig
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				planning_skill = 70
+				logistics_skill = 70
+			}
+			
+			create_navy_leader = {
+				name = "FRA_MTLHSI_H"
+				portrait_path = GFX_portrait_FRA_mtlhsia
+				traits = {  }
+				skill = 80
+				attack_skill = 80
+				defense_skill = 80
+				maneuvering_skill = 80
+				coordination_skill = 80
+			}
+			
+			create_navy_leader = {
+				name = "FRA_MTLHSI_I"
+				portrait_path = GFX_portrait_FRA_mtlhsib
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				maneuvering_skill = 70
+				coordination_skill = 70
+			}
+			
+			create_navy_leader = {
+				name = "FRA_MTLHSI_J"
+				portrait_path = GFX_portrait_FRA_mtlhsic
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				maneuvering_skill = 70
+				coordination_skill = 70
+			}
+			
+			create_navy_leader = {
+				name = "FRA_MTLHSI_K"
+				portrait_path = GFX_portrait_FRA_mtlhsid
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				maneuvering_skill = 70
+				coordination_skill = 70
+			}
+			
+			create_navy_leader = {
+				name = "FRA_MTLHSI_L"
+				portrait_path = GFX_portrait_FRA_mtlhsie
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				maneuvering_skill = 70
+				coordination_skill = 70
+			}
+			
+			create_navy_leader = {
+				name = "FRA_MTLHSI_M"
+				portrait_path = GFX_portrait_FRA_mtlhsif
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				maneuvering_skill = 70
+				coordination_skill = 70
+			}
+			
+			create_navy_leader = {
+				name = "FRA_MTLHSI_N"
+				portrait_path = GFX_portrait_FRA_mtlhsig
+				traits = {  }
+				skill = 70
+				attack_skill = 70
+				defense_skill = 70
+				maneuvering_skill = 70
+				coordination_skill = 70
+			}
+			
+			add_stability = 100
+			add_war_support = 100
+					if = {
+					limit = {
+					FRA = {controls_state = 19}#9737
+					}
+					FRA = { load_oob = itten_fra19 }
+					FRA = { load_oob = itten_fra19 }
+					FRA = { load_oob = itten_fra19 }
+					}
+					if = {
+					limit = {
+					FRA = {controls_state = 14}#3552
+					}
+					FRA = { load_oob = itten_fra14 }
+					FRA = { load_oob = itten_fra14 }
+					FRA = { load_oob = itten_fra14 }
+					}
+					if = {
+					limit = {
+					FRA = {controls_state = 16}#11506
+					}
+					FRA = { load_oob = itten_fra16 }
+					FRA = { load_oob = itten_fra16 }
+					FRA = { load_oob = itten_fra16 }
+					}
+						every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_hsifirst6
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = hsi_main_hsifirst5 }
+		#prerequisite = { focus = hsi_main_hsifirst3 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_manpower = 1000000	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst7
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = hsi_main_hsifirst5 }
+		#prerequisite = { focus = hsi_main_hsifirst3 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsifirst7	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst8
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = hsi_main_hsifirst6 }
+		#prerequisite = { focus = hsi_main_hsifirst3 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsifirst8	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst9
+		icon = GFX_goal_generic_forceful_treaty
+		prerequisite = { focus = hsi_main_hsifirst6 }
+		#prerequisite = { focus = hsi_main_hsifirst3 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsifirst9	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = hsi_main_hsifirst10
+		icon = GFX_focus_hol_united_netherlands
+		prerequisite = { focus = hsi_main_hsifirst8 }
+		prerequisite = { focus = hsi_main_hsifirst9 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = closed_economy2	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst11
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = { focus = hsi_main_hsifirst7 }
+		#prerequisite = { focus = hsi_main_hsifirst9 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_highpower	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst12
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = hsi_main_hsifirst7 }
+		#prerequisite = { focus = hsi_main_hsifirst9 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsifirst12	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst13
+		icon = GFX_focus_hol_abandon_the_gold_standard
+		prerequisite = { focus = hsi_main_hsifirst12 }
+		prerequisite = { focus = hsi_main_hsifirst11 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 2500	
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst14
+		icon = GFX_focus_hol_gateway_to_europe
+		prerequisite = { focus = hsi_main_hsifirst5 }
+		#prerequisite = { focus = hsi_main_hsifirst11 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = BEL}
+			create_wargoal = {type = annex_everything target = LUX}			
+			create_wargoal = {type = annex_everything target = HOL}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst15
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = hsi_main_hsifirst14 }
+		#prerequisite = { focus = hsi_main_hsifirst11 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = ENG}	
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_hsifirst16
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = hsi_main_hsifirst15 }
+		#prerequisite = { focus = hsi_main_hsifirst11 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst15
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_stability = 1
+			add_war_support = 1
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst17
+		icon = GFX_focus_prc_infiltration
+		prerequisite = { focus = hsi_main_hsifirst15 }
+		#prerequisite = { focus = hsi_main_hsifirst11 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst15
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = kenkyuu days = 365}
+			add_timed_idea = {idea = hard_work_sp days = 300}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst18
+		icon = GFX_goal_mtlhsi2
+		prerequisite = { focus = hsi_main_hsifirst16 }
+		prerequisite = { focus = hsi_main_hsifirst17 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst16
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			
+				create_country_leader = { name = "FRA_HSI2" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "hsi3.dds" expire = "1965.1.1" ideology = socialism traits = { hsiboss2 } }
+				hidden_effect = {
+				create_country_leader = { name = "FRA_HSI3" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "hsi3.dds" expire = "1965.1.1" ideology = stalinism traits = { hsiboss2 } }
+				create_country_leader = { name = "FRA_HSI4" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "hsi3.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { hsiboss2 } }
+				
+				remove_unit_leader = 631
+				
+				create_field_marshal = {
+					name = "FRA_HSI5"
+					portrait_path = GFX_portrait_FRA_bosshsi
+					traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+					skill = 95
+					attack_skill = 95
+					defense_skill = 95
+					planning_skill = 95
+					logistics_skill = 95
+					}
+				}
+				
+				
+				hidden_effect = {
+					FRA = { country_event = { id = h_weapon.1 } }
+					}
+		}
+		
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst19
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = hsi_main_hsifirst16 }
+		prerequisite = { focus = hsi_main_hsifirst17 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = -3
+		y = 1
+		cost = 25
+		relative_position_id = hsi_main_hsifirst16
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			set_technology = {
+				atomic_research = 1
+				nuclear_reactor = 1
+				nukes = 1
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst20
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = hsi_main_hsifirst16 }
+		prerequisite = { focus = hsi_main_hsifirst17 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsifirst20	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst21
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = hsi_main_hsifirst19 }
+		#prerequisite = { focus = hsi_main_hsifirst17 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst22
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = hsi_main_hsifirst19 }
+		#prerequisite = { focus = hsi_main_hsifirst17 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst23
+		#text = ENG_old12
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = hsi_main_hsifirst21 }
+		#prerequisite = { focus = hsi_main_hsifirst17 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 0
+		y = 1
+		cost = 20
+		relative_position_id = hsi_main_hsifirst21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			army_experience = 999
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst24
+		#text = ENG_old12
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = hsi_main_hsifirst22 }
+		#prerequisite = { focus = hsi_main_hsifirst17 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 0
+		y = 1
+		cost = 20
+		relative_position_id = hsi_main_hsifirst22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst25
+		#text = ENG_old12
+		icon = GFX_focus_attack_germany
+		prerequisite = { focus = hsi_main_hsifirst23 }
+		prerequisite = { focus = hsi_main_hsifirst24 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst23
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = GER}	
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst26
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = hsi_main_hsifirst20 }
+		#prerequisite = { focus = hsi_main_hsifirst24 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst20
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst27
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = hsi_main_hsifirst20 }
+		#prerequisite = { focus = hsi_main_hsifirst24 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst20
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_hsifirst28
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = hsi_main_hsifirst26 }
+		#prerequisite = { focus = hsi_main_hsifirst24 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 0
+		y = 1
+		cost = 20
+		relative_position_id = hsi_main_hsifirst26
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsifirst28
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst29
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = hsi_main_hsifirst27 }
+		#prerequisite = { focus = hsi_main_hsifirst24 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 0
+		y = 1
+		cost = 20
+		relative_position_id = hsi_main_hsifirst27
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsifirst29
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst30
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_attack_soviet
+		prerequisite = { focus = hsi_main_hsifirst28 }
+		prerequisite = { focus = hsi_main_hsifirst29 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst28
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SOV}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst31
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_industry_3
+		prerequisite = { focus = hsi_main_hsifirst18 }
+		#prerequisite = { focus = hsi_main_hsifirst29 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst18
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsifirst31
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst32
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_japanese_imperial_glory
+		prerequisite = { focus = hsi_main_hsifirst18 }
+		#prerequisite = { focus = hsi_main_hsifirst29 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_hsifirst18
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_hsifirst32
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_hsifirst33
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_concessions
+		prerequisite = { focus = hsi_main_hsifirst31 }
+		prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			is_puppet = no
+			has_government = democratic
+			is_faction_leader = yes
+		}
+		x = 1
+		y = 1
+		cost = 20
+		relative_position_id = hsi_main_hsifirst31
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_world
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+
+
+#####################################################################
+
+
+	focus = {
+		id = hsi_main_ri_rrm
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = hsi_main }
+		mutually_exclusive = { focus = hsi_main_hsi1 focus = hsi_main_hsifirst }
+		x = 20
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 250	
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_rrm
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_rrm
+		prerequisite = { focus = hsi_main_ri_rrm }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		mutually_exclusive = { focus = hsi_main_ri }
+		x = -9
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri_rrm
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			set_politics = {
+					ruling_party = communism
+					}
+				set_popularities = {
+					communism = 100
+				}
+			remove_ideas = FRA_victors_of_wwi
+			remove_ideas = FRA_disjointed_government
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_rrm2
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_soviet_politics
+		prerequisite = { focus = hsi_main_rrm }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm3
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_provoke_border_clashes
+		prerequisite = { focus = hsi_main_rrm }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm4
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_socialist_science
+		prerequisite = { focus = hsi_main_rrm }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		x = 6
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			army_experience = 100
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm5
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_anschluss
+		prerequisite = { focus = hsi_main_rrm2 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		mutually_exclusive = { focus = hsi_main_rrm6 }
+		available = {
+			is_in_faction = no
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_faction = "rrm_ninjin"
+			hidden_effect = {
+				news_event = { hours = 1 id = news2.74 }
+				}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm6
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		prerequisite = { focus = hsi_main_rrm2 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		mutually_exclusive = { focus = hsi_main_rrm5 }
+		available = {
+			is_in_faction = no
+			SOV = { has_government = communism }
+		}
+		bypass = {
+			is_in_faction_with = SOV
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			SOV = { country_event = { id = new_fra.7 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm7
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_hol_oranje_boven
+		prerequisite = { focus = hsi_main_rrm5 focus = hsi_main_rrm6 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = HOL}
+			create_wargoal = {type = annex_everything target = BEL}
+			create_wargoal = {type = annex_everything target = LUX}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm8
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = hsi_main_rrm5 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm9
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_license_production
+		prerequisite = { focus = hsi_main_rrm6 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm10
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = hsi_main_rrm8 focus = hsi_main_rrm9 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm10
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm11
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = hsi_main_rrm10 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm12
+		text = secret_weapons_mob
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = hsi_main_rrm10 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+		}
+	}
+	
+	focus = {
+		id = hsi_main_rrm13
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = hsi_main_rrm10 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm14
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = hsi_main_rrm11 focus = hsi_main_rrm12 focus = hsi_main_rrm13 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm14
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_rrm15
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = hsi_main_rrm11 focus = hsi_main_rrm12 focus = hsi_main_rrm13 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm15
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_rrm16
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_wolf_pack
+		prerequisite = { focus = hsi_main_rrm14 }
+		prerequisite = { focus = hsi_main_rrm15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm16
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm17
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = hsi_main_rrm3 }
+		#prerequisite = { focus = hsi_main_rrm15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		mutually_exclusive = { focus = hsi_main_rrm18 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm17
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm18
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = hsi_main_rrm3 }
+		#prerequisite = { focus = hsi_main_rrm15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		mutually_exclusive = { focus = hsi_main_rrm17 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm18
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm19
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_neutrality_focus
+		prerequisite = { focus = hsi_main_rrm17 }
+		#prerequisite = { focus = hsi_main_rrm15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_rrm17 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm19
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm20
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = hsi_main_rrm18 }
+		#prerequisite = { focus = hsi_main_rrm15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_rrm17 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm18
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm20
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_rrm21
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_more_territorial_claims
+		prerequisite = { focus = hsi_main_rrm19 focus = hsi_main_rrm20}
+		#prerequisite = { focus = hsi_main_rrm15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_rrm17 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_rrm21
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm22
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = hsi_main_rrm21 }
+		#prerequisite = { focus = hsi_main_rrm15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_rrm17 }
+		available = {
+			has_government = communism
+			country_exists = ENG
+		}
+		bypass = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = ENG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_rrm23
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_attack_germany
+		prerequisite = { focus = hsi_main_rrm21 }
+		#prerequisite = { focus = hsi_main_rrm15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_rrm17 }
+		available = {
+			has_government = communism
+			country_exists = GER
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = GER}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = hsi_main_rrm24
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy3
+		prerequisite = { focus = hsi_main_rrm21 }
+		#prerequisite = { focus = hsi_main_rrm15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_rrm17 }
+		available = {
+			has_government = communism
+			country_exists = USA
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_rrm21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = USA}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+#################################################################################	
+
+
+
+
+
+	focus = {
+		id = hsi_main_ri
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_ri
+		prerequisite = { focus = hsi_main_ri_rrm }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		mutually_exclusive = { focus = hsi_main_rrm }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		x = 9
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri_rrm
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			set_politics = {
+					ruling_party = fascism
+					}
+				set_popularities = {
+					fascism = 100
+				}
+			remove_ideas = FRA_victors_of_wwi
+			remove_ideas = FRA_disjointed_government
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_ri2
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_tfv_generic_tech_sharing
+		prerequisite = { focus = hsi_main_ri }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = -6
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			army_experience = 100
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri3
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = { focus = hsi_main_ri }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 1
+				category = armor
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_ri4
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_ger_reichskommisariats
+		prerequisite = { focus = hsi_main_ri }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_hsi2 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_ri5
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_anschluss
+		prerequisite = { focus = hsi_main_ri4 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		mutually_exclusive = { focus = hsi_main_ri6 }
+		available = {
+			has_government = fascism
+			is_in_faction = no
+		}
+		bypass = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_faction = "RI_dotou"
+			hidden_effect = {
+				news_event = { hours = 1 id = news2.77 }
+				}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_ri6
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_chi_mission_to_germany
+		prerequisite = { focus = hsi_main_ri4 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		mutually_exclusive = { focus = hsi_main_ri5 }
+		available = {
+			has_government = fascism
+			GER = { is_faction_leader = yes }
+			GER = { has_government = fascism }
+		}
+		bypass = {
+			is_in_faction_with = GER
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			GER = { country_event = { id = new_fra.9 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri7
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_eng_crush_the_dream
+		prerequisite = { focus = hsi_main_ri5 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri5 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri8
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_ger_revive_kaiserreich
+		prerequisite = { focus = hsi_main_ri6 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri5 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri9
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_hol_oranje_boven
+		prerequisite = { focus = hsi_main_ri5 focus = hsi_main_ri6 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri5 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = HOL}
+			create_wargoal = {type = annex_everything target = BEL}
+			create_wargoal = {type = annex_everything target = LUX}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_ri10
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = hsi_main_ri7 focus = hsi_main_ri8 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri5 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri10
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_ri11
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = hsi_main_ri10 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri5 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri12
+		text = secret_weapons_mob
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = hsi_main_ri10 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri5 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri13
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = hsi_main_ri10 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri5 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri14
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = hsi_main_ri11 focus = hsi_main_ri12 focus = hsi_main_ri13 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri5 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri15
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = hsi_main_ri11 focus = hsi_main_ri12 focus = hsi_main_ri13 }
+		#prerequisite = { focus = hsi_main_hsifirst32 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri5 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri16
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_prc_infiltration
+		prerequisite = { focus = hsi_main_ri14 }
+		prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri5 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 1500
+			add_ideas = hsi_main_ri16
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	
+	
+	focus = {
+		id = hsi_main_ri17
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_jap_zero
+		prerequisite = { focus = hsi_main_ri3 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			set_rule = {
+				can_use_kamikaze_pilots = yes
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri18
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_jap_spiritual_mobilization
+		prerequisite = { focus = hsi_main_ri3 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		mutually_exclusive = { focus = hsi_main_ri17 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri18
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_ri19
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = hsi_main_ri17 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri19
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri20
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_demand_sudetenland
+		prerequisite = { focus = hsi_main_ri18 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri18
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri20
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_ri21
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = hsi_main_ri19 focus = hsi_main_ri20}
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			has_government = fascism
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri21
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri22
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = hsi_main_ri21 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			has_government = fascism
+			country_exists = ENG
+		}
+		bypass = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = ENG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_ri23
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_attack_soviet
+		prerequisite = { focus = hsi_main_ri21 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			has_government = fascism
+			country_exists = SOV
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SOV}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri24
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy3
+		prerequisite = { focus = hsi_main_ri21 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			has_government = fascism
+			country_exists = USA
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = USA}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+#######################################################################	
+	focus = {
+		id = hsi_main_ri_rrm2
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = hsi_main_rrm4 focus = hsi_main_ri2 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 3
+		cost = 10
+		relative_position_id = hsi_main_ri_rrm
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri_rrm2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri_rrm3
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_air_production
+		prerequisite = { focus = hsi_main_ri_rrm2 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri_rrm2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri_rrm3
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri_rrm4
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_armor_production
+		prerequisite = { focus = hsi_main_ri_rrm2 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri_rrm2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri_rrm4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri_rrm5
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_naval_production
+		prerequisite = { focus = hsi_main_ri_rrm2 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri_rrm2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri_rrm5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri_rrm6
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_air_naval_bomber
+		prerequisite = { focus = hsi_main_ri_rrm3 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri_rrm3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri_rrm6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri_rrm7
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = hsi_main_ri_rrm4 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri_rrm4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri_rrm7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri_rrm8
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_navy_carrier
+		prerequisite = { focus = hsi_main_ri_rrm5 }
+		#prerequisite = { focus = hsi_main_ri15 }
+		#prerequisite = { focus = hsi_main_hsifirst4 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri_rrm5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri_rrm8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = hsi_main_ri_rrm9
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_army_tanks2
+		prerequisite = { focus = hsi_main_ri_rrm6 }
+		prerequisite = { focus = hsi_main_ri_rrm7 }
+		prerequisite = { focus = hsi_main_ri_rrm8 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri_rrm7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri_rrm9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = hsi_main_ri_rrm10
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = hsi_main_ri_rrm6 }
+		prerequisite = { focus = hsi_main_ri_rrm7 }
+		prerequisite = { focus = hsi_main_ri_rrm8 }
+		#prerequisite = { focus = hsi_main_hsi28 }
+		#mutually_exclusive = { focus = hsi_main_ri18 }
+		available = {
+			
+		}
+		bypass = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = hsi_main_ri_rrm7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = hsi_main_ri_rrm10
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	

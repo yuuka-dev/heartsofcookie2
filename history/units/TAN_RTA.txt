@@ -1,0 +1,609 @@
+﻿division_template = {
+	name = "Strelkovaya Polk"		# Army was a single infantry regiment of militia	
+
+	division_names_group = TAN_INF_01
+
+	regiments = {
+		tan_inf = { x = 0 y = 0 }
+		tan_inf = { x = 0 y = 1 }
+		tan_inf = { x = 0 y = 2 }
+		tan_inf = { x = 0 y = 3 }
+		tan_inf = { x = 0 y = 4 }
+		tan_inf = { x = 1 y = 0 }
+		tan_inf = { x = 1 y = 1 }
+		tan_inf = { x = 1 y = 2 }
+		tan_inf = { x = 1 y = 3 }
+		tan_inf = { x = 1 y = 4 }
+		tan_inf = { x = 2 y = 0 }
+		tan_inf = { x = 2 y = 1 }
+		tan_inf = { x = 2 y = 2 }
+		tan_inf = { x = 2 y = 3 }
+		tan_inf = { x = 2 y = 4 }
+		tan_inf = { x = 3 y = 0 }
+		tan_inf = { x = 3 y = 1 }
+		tan_inf = { x = 3 y = 2 }
+		tan_inf = { x = 3 y = 3 }
+		tan_inf = { x = 3 y = 4 }
+	}
+}
+
+
+units = {
+	##### Natsional'naya Revolyutsionnaya Armiya Tuvy #####
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "1ya Revolyutsionnaya Polk"
+		location = 10627
+		division_template = "Strelkovaya Polk"		
+		start_equipment_factor = 1
+	}
+}

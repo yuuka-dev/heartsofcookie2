@@ -1,0 +1,605 @@
+﻿add_namespace = h_cze
+
+
+
+
+
+
+
+##############オープニング############
+country_event = {
+	id = h_cze.1
+	title = h_cze.1.t
+	desc = h_cze.1.d
+	picture = GFX_report_event_military_planning
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		tag = CZE
+		date > 1936.1.25
+
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_cze.1.a
+		ai_chance = { factor = 0 }
+				hidden_effect = {
+			set_global_flag = cze_flag1
+							}
+				remove_ideas = nameruna
+				add_ideas = POL_enemydown
+			}
+		
+		
+		
+		
+	option = { # OptionA
+		name = h_cze.1.b
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = h_cze.1.b_tt
+		remove_ideas = nabe1
+		}
+	}
+
+
+
+##############独立のために############
+country_event = {
+	id = h_cze.2
+	title = h_cze.2.t
+	desc = h_cze.2.d
+	picture = GFX_report_event_military_planning
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		tag = CZE
+		date > 1936.2.1
+		has_global_flag = cze_flag1
+		has_government = democratic
+	}
+	
+	mean_time_to_happen = {
+		days = 15
+	}
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_cze.2.a
+		ai_chance = { factor = 0 }
+				hidden_effect = {
+			set_global_flag = cze_flag2
+							}
+							
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = POL
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = GER
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = AST
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+				
+				
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = ROM
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+				
+			
+			}
+		
+		
+		
+		
+	option = { # OptionA
+		name = h_cze.2.b
+		ai_chance = { factor = 100 }
+					hidden_effect = {
+			set_global_flag = cze_flag2
+							}
+		every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+			
+		}
+		
+		
+		
+		
+	option = { # OptionA
+		name = h_cze.2.c	
+		hidden_effect = {
+			set_global_flag = cze_flag2
+							}
+		add_political_power = 500
+		
+	}
+
+
+
+}
+
+
+
+
+
+
+##############定期イベント############
+country_event = {
+	id = h_cze.3
+	title = h_cze.3.t
+	desc = h_cze.3.d
+	picture = GFX_report_event_military_planning
+	
+	
+	
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		tag = CZE
+		date > 1936.3.1
+		has_global_flag = cze_flag2
+		NOT = { has_global_flag = cze_flag3 }
+		has_government = democratic
+		is_subject = yes
+
+	}
+	
+	mean_time_to_happen = {
+		days = 25
+	}
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_cze.3.a
+		ai_chance = { factor = 0 }
+				random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+		
+		
+		
+		
+	option = { # OptionA
+		name = h_cze.3.b
+		ai_chance = { factor = 100 }
+		
+		random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+			
+		}
+		
+		
+		
+		
+	option = { # OptionA
+		name = h_cze.3.c	
+		add_manpower = 250000
+		add_autonomy_ratio = {
+				value = 0.05
+				localization = CZE_autonomy_dominion
+			}
+		
+	}
+	
+	
+	
+	option = { # OptionA
+		name = h_cze.3.e	
+		add_political_power = 100
+		add_autonomy_ratio = {
+				value = 0.10
+				localization = CZE_autonomy_dominion
+			}
+	}
+	
+
+
+
+}
+
+
+
+
+
+
+##############ホンシャの嫌がらせ############
+country_event = {
+	id = h_cze.5
+	title = h_cze.5.t
+	desc = h_cze.5.d
+	picture = GFX_inyume
+	
+	
+	
+	trigger = {
+		NOT = { has_global_flag = niconico_del }
+		tag = CZE
+		date > 1936.3.1
+		has_global_flag = cze_flag2
+		NOT = { has_global_flag = cze_flag3 }
+		has_government = democratic
+		is_subject = yes
+
+	}
+	
+	mean_time_to_happen = {
+		days = 45
+	}
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_cze.5.a
+		random_list = {
+			25 = {
+				add_stability = -0.1
+				}
+			25 = {
+				add_manpower = -70000
+				}
+			25 = {
+				add_war_support = -0.1
+					}
+			25 = {
+				add_political_power = -150
+				add_autonomy_ratio = {
+				value = -0.10
+				localization = CZE_autonomy_dominion
+			}
+						}
+				}
+		}
+
+}
+
+
+
+
+
+
+
+##############独立完了############
+country_event = {
+	id = h_cze.4
+	title = h_cze.4.t
+	desc = h_cze.4.d
+	picture = GFX_report_event_military_planning
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CZE
+		is_subject = no
+		has_government = democratic
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_cze.4.a
+		add_ideas = nameruna
+		remove_ideas = POL_enemydown
+		hidden_effect = {
+			set_global_flag = cze_flag3 
+			news_event = { hours = 1 id = news2.25 }}
+		}
+}
+
+
+
+##############独立完了(DLCナシ)############
+country_event = {
+	id = h_cze.7
+	title = h_cze.4.t
+	desc = h_cze.4.d
+	picture = GFX_report_event_military_planning
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		date > 1937.1.1
+		tag = CZE
+		NOT = { has_dlc = "Together for Victory" }
+		has_government = democratic
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_cze.4.a
+		POL = { end_puppet = CZE }
+		add_ideas = nameruna
+		remove_ideas = POL_enemydown
+		hidden_effect = {
+			set_global_flag = cze_flag3 
+			news_event = { hours = 1 id = news2.25 }}
+		}
+}
+
+
+
+
+
+##############これからの方針############
+country_event = {
+	id = h_cze.6
+	title = h_cze.6.t
+	desc = h_cze.6.d
+	picture = GFX_report_event_military_planning
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CZE
+		is_subject = no
+		has_global_flag = cze_flag3
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	
+	
+	
+	option = { # 民主主義
+		name = h_cze.6.a
+		ai_chance = { factor = 33 }
+		CZE = {
+					hidden_effect = {
+				kill_country_leader = yes 
+				CZE_ZNM = { remove_unit_leader_role = yes } }
+				create_country_leader = {
+				name = "CZE_ZNM2"
+				desc = ""
+				picture = "znm.dds"
+				expire = "1965.1.1"
+				ideology = liberalism
+					traits = {
+							zenima zenima2
+							}
+										}
+	
+										
+										
+					}
+					CZE = { leave_faction = yes }
+				}
+
+
+		option = { # ファシズム
+		name = h_cze.6.b
+		ai_chance = { factor = 33 }
+		CZE = {
+					hidden_effect = {
+				kill_country_leader = yes 
+				CZE_ZNM = { remove_unit_leader_role = yes }
+				
+				
+				CZE = { 
+				set_popularities = {
+					fascism = 100
+				}
+				set_politics = {
+					ruling_party = fascism
+								}	
+								
+			}						}
+			
+			
+			
+				create_country_leader = {
+				name = "CZE_ZNM3"
+				desc = ""
+				picture = "znm3.dds"
+				expire = "1965.1.1"
+				ideology = nazism
+					traits = {
+							zenima zenima2
+							}
+										}					
+										
+										
+										
+					}
+					CZE = { leave_faction = yes }
+				}
+
+
+
+
+	option = { # コミュニズム
+		name = h_cze.6.c
+		ai_chance = { factor = 34 }
+		CZE = {
+					hidden_effect = {
+				kill_country_leader = yes 
+				CZE_ZNM = { remove_unit_leader_role = yes } 
+				
+				
+				CZE = { 
+				set_popularities = {
+					communism = 100
+						}
+				set_politics = {
+					ruling_party = communism
+								}	
+								
+			}						}
+			
+			
+			
+				create_country_leader = {
+				name = "CZE_ZNM4"
+				desc = ""
+				picture = "znm2.dds"
+				expire = "1965.1.1"
+				ideology = leninism
+					traits = {
+							zenima zenima2
+							}
+										}
+															
+										
+										
+										
+					}
+					CZE = { leave_faction = yes }
+				}
+
+
+
+
+
+
+
+}

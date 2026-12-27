@@ -1,0 +1,2623 @@
+﻿add_namespace = hoc_ger
+
+
+
+
+
+#イタリアに対してヴォイスドラマキカク勧誘、イタリア側イベント
+
+country_event = {
+	id = hoc_ger.1
+	title = hoc_ger.1.t
+	desc = hoc_ger.1.d
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.1.a
+		ai_chance = { base = 99 }
+			GER = { country_event = { id = hoc_ger.2 days = 1 } }
+		
+				}
+				
+	option = {
+		name = hoc_ger.1.b
+		ai_chance = { base = 1 }
+			GER = { country_event = { id = hoc_ger.3 days = 1 } }
+		
+				}			
+				
+				
+				
+				
+				
+				
+				
+				
+		
+}
+
+#勧誘成功,ドイツ
+country_event = {
+	id = hoc_ger.2
+	title = hoc_ger.2.t
+	desc = hoc_ger.2.d
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {#UDK、ALCを筆頭にする
+		name = hoc_ger.2.a
+		ai_chance = { base = 50 }
+			
+			
+			
+			create_country_leader = {
+				name = "GER_UDK6"
+				desc = "POLITICS_ADOLF_HITLER_DESC"
+				picture = "udk.dds"
+				expire = "1965.1.1"
+				ideology = socialism
+				traits = {
+					udk1
+				}
+			}
+			country_event = { id = h_weapon.1 }
+			
+			
+			
+			ITA = { create_country_leader = {
+				name = "ITA_ALC2"
+				desc = "POLITICS_BENITO_MUSSOLINI_DESC"
+				picture = "alc.dds"
+				expire = "1965.1.1"
+				ideology = socialism
+				traits = {
+					alc1
+					}
+				}
+			}
+			
+		
+			
+			ITA = {
+			set_politics = {
+				ruling_party = democratic
+				}
+			set_popularities = {
+				democratic = 100
+				}
+			}
+			
+			ENG = { add_to_faction = ITA }
+			ITA = { country_event = { id = h_weapon.1 } }
+		
+				}
+				
+	option = {#変わらずイタリア政党変更
+		name = hoc_ger.2.b
+		ai_chance = { base = 50 }
+				
+		
+		
+			ITA = {
+			set_politics = {
+				ruling_party = democratic
+				}
+			set_popularities = {
+				democratic = 100
+				}
+			}
+			
+			ENG = { add_to_faction = ITA }
+				}			
+							
+				
+		
+}
+
+
+
+
+
+#勧誘失敗
+
+country_event = {
+	id = hoc_ger.3
+	title = hoc_ger.3.t
+	desc = hoc_ger.3.d
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.3.a
+			declare_war_on = {type = annex_everything target = ITA}
+		
+				}		
+}
+
+
+
+
+
+#ブラジルから白紙講話
+
+country_event = {
+	id = hoc_ger.4
+	title = hoc_ger.4.t
+	desc = hoc_ger.4.d
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.4.a
+		ai_chance = { base = 99 }
+			BRA = { white_peace = GER
+					white_peace = ITA
+					white_peace = POL }
+		
+				}
+				
+	option = {
+		name = hoc_ger.4.b
+		ai_chance = { base = 1 }
+			BRA = { country_event = { id = hoc_ger.5 days = 1 } }
+		
+				}			
+								
+		
+}
+
+
+#白紙講話拒否
+
+country_event = {
+	id = hoc_ger.5
+	title = hoc_ger.5.t
+	desc = hoc_ger.5.d
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.5.a
+		ai_chance = { base = 99 }
+				}				
+		
+}
+
+
+
+
+#シロミヤ＝メグル協定　ソ連側
+
+country_event = {
+	id = hoc_ger.6
+	title = hoc_ger.6.t
+	desc = hoc_ger.6.d
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.6.a
+		ai_chance = { base = 99 }
+				diplomatic_relation = {
+				country = GER
+				relation = non_aggression_pact
+							}
+				add_political_power = 450
+				add_tech_bonus = {
+				name = armor_bonus
+				bonus = 0.50
+				uses = 2
+				category = armor
+			}
+				hidden_effect = { 
+
+				GER = { diplomatic_relation = {
+				country = SOV
+				relation = non_aggression_pact
+							}
+					}
+					
+				add_timed_idea = {
+					idea = srmy_mgr_pact_idea
+					days = 500 }
+				
+				GER = { add_timed_idea = {
+					idea = srmy_mgr_pact_idea
+					days = 500 }
+					}
+					
+					news_event = { hours = 1 id = news2.35 }
+					add_threat = 5
+					
+					}
+		
+				}
+				
+	option = {
+		name = hoc_ger.6.b
+		ai_chance = { base = 1 }
+			GER = { country_event = { id = hoc_ger.7 days = 1 } }
+		
+				}			
+				
+				
+				
+				
+				
+				
+				
+				
+		
+}
+
+
+#ソ連、拒否！
+
+country_event = {
+	id = hoc_ger.7
+	title = hoc_ger.7.t
+	desc = hoc_ger.7.d
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.7.a
+		ai_chance = { base = 99 }
+				}				
+		
+}
+
+
+##############人材探索############
+country_event = {
+	id = hoc_ger.8
+	title = hoc_ger.8.t
+	desc = hoc_ger.8.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # OptionA
+		name = hoc_ger.8.a
+		random_list = {
+			70 = {
+				GER = { country_event = { id = hoc_ger.9 days = 1 } }
+				}
+			30 = {
+				GER = { country_event = { id = hoc_ger.10 days = 1 } }
+						}
+					}
+			}
+}
+
+
+##############人材探索成功############
+country_event = {
+	id = hoc_ger.9
+	title = hoc_ger.9.t
+	desc = hoc_ger.9.d
+	picture = GFX_ruder_event
+	
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # OptionA
+		name = hoc_ger.9.a
+		create_corps_commander = {
+				name = "HansUlrich Rudel(淫夢)"
+				picture = "ruder.dds"
+				traits = { defensive_doctrine offensive_doctrine trickster trait_reckless war_hero career_officer inflexible_strategist}
+				skill = 30
+				attack_skill = 99
+				defense_skill = 22
+				planning_skill = 30
+				logistics_skill = 30
+										}
+			hidden_effect = {
+				set_country_flag = ruder 
+				}
+			}
+}
+
+
+##############人材探索失敗############
+country_event = {
+	id = hoc_ger.10
+	title = hoc_ger.10.t
+	desc = hoc_ger.10.d
+	picture = GFX_report_event_generic_riot
+	
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # OptionA
+		name = hoc_ger.10.a
+			}
+}
+
+
+
+
+country_event = {
+	id = hoc_ger.11
+	title = hoc_ger.11.t
+	desc = hoc_ger.11.d
+	picture = GFX_report_event_partition_of_india
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.11.a
+		ai_chance = { base = 99 }
+			GER = { country_event = { id = hoc_ger.12 days = 1 } }
+				add_timed_idea = {
+					idea = GER_jyunbi5
+					days = 730 }
+				add_timed_idea = {
+					idea = van
+					days = 730 }
+					
+				set_technology = {
+					motorized_ger_infantry = 1
+					}
+				}
+				
+	option = {
+		name = hoc_ger.11.b
+		ai_chance = { base = 1 }
+			GER = { country_event = { id = hoc_ger.13 days = 1 } }
+		
+				}			
+				
+				
+				
+				
+				
+				
+				
+				
+		
+}
+
+
+
+country_event = {
+	id = hoc_ger.12
+	title = hoc_ger.12.t
+	desc = hoc_ger.12.d
+	picture = GFX_report_event_physics_lab_01
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.12.a
+				add_timed_idea = {
+					idea = nyn_okashi
+					days = 730 }
+				add_timed_idea = {
+					idea = alc_2
+					days = 730 }
+					
+				
+				set_technology = {
+					ita_artillery = 1
+					}
+					
+		
+				}	
+}
+
+
+country_event = {
+	id = hoc_ger.13
+	title = hoc_ger.13.t
+	desc = hoc_ger.13.d
+	picture = GFX_report_event_physics_lab_01
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.13.a
+				}	
+}
+
+
+#アンシュルス
+country_event = {
+	id = hoc_ger.14
+	title = hoc_ger.14.t
+	desc = hoc_ger.14.d
+	picture = GFX_report_event_generic_factory
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.14.a
+		ai_chance = { base = 99 }
+		custom_effect_tooltip = GAME_OVER_TT
+		GER = { country_event = { id = hoc_ger.15 days = 1 } }
+		
+				}
+
+	option = {
+		name = hoc_ger.14.b
+		ai_chance = { base = 1 }
+			GER = { country_event = { id = hoc_ger.16 days = 1 } }
+		
+				}
+}
+
+
+
+
+country_event = {
+	id = hoc_ger.15
+	title = hoc_ger.15.t
+	desc = hoc_ger.15.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.15.a
+		GER = {
+			transfer_state = 4
+			transfer_state = 152
+			transfer_state = 153
+			transfer_state = 848
+					}
+		add_threat = 5
+		hidden_effect = {
+			news_event = { hours = 1 id = news2.54 }
+		}
+				}	
+}
+
+
+country_event = {
+	id = hoc_ger.16
+	title = hoc_ger.16.t
+	desc = hoc_ger.16.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.16.a
+		GER = { 
+			declare_war_on = {
+			target = AUS
+			type = take_state
+			generator = { 1 }	}
+		}
+				}	
+}
+##アンシュルス終わり
+
+
+
+
+
+
+#チェコ併合
+country_event = {
+	id = hoc_ger.17
+	title = hoc_ger.17.t
+	desc = hoc_ger.17.d
+	picture = GFX_report_event_generic_factory
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.17.a
+		ai_chance = { base = 85 }
+		custom_effect_tooltip = GAME_OVER_TT
+		GER = { country_event = { id = hoc_ger.18 days = 1 } }
+		
+				}
+
+	option = {
+		name = hoc_ger.17.b
+		ai_chance = { base = 15 }
+			CZE = { leave_faction = yes }
+			GER = { country_event = { id = hoc_ger.19 days = 1 } }
+			POL = { end_puppet = CZE }
+			add_timed_idea = {
+					idea = kodoku2
+					days = 90 }
+		
+				}
+}
+
+
+
+
+country_event = {
+	id = hoc_ger.18
+	title = hoc_ger.18.t
+	desc = hoc_ger.18.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.18.a
+		GER = {
+			transfer_state = 9
+			transfer_state = 69
+			transfer_state = 75
+			transfer_state = 74
+			transfer_state = 72
+			transfer_state = 70
+			transfer_state = 664
+			transfer_state = 71
+			transfer_state = 73
+					}
+			CZE = {every_unit_leader = {set_nationality = GER}}
+		add_threat = 5
+		hidden_effect = {
+			news_event = { hours = 1 id = news2.62 }
+			}
+				}	
+}
+
+
+country_event = {
+	id = hoc_ger.19
+	title = hoc_ger.19.t
+	desc = hoc_ger.19.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.19.a
+		GER = { 
+			declare_war_on = {
+			target = CZE
+			type = puppet_wargoal_focus
+				}
+		}
+				}	
+}
+##終わり
+
+
+
+
+
+#ブラジル友好
+country_event = {
+	id = hoc_ger.20
+	title = hoc_ger.20.t
+	desc = hoc_ger.20.d
+	picture = GFX_report_event_generic_factory
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.20.a
+		ai_chance = { base = 95 }
+			diplomatic_relation = {
+				country = GER
+				relation = non_aggression_pact
+				active = yes
+				}
+			diplomatic_relation = {
+				country = GER
+				relation = military_access
+				active = yes
+				}
+			GER = { country_event = { id = hoc_ger.21 days = 1 } }
+				}
+
+	option = {
+		name = hoc_ger.20.b
+		ai_chance = { base = 5 }
+			GER = { country_event = { id = hoc_ger.22 days = 1 } }
+		
+				}
+}
+
+
+
+country_event = {
+	id = hoc_ger.21
+	title = hoc_ger.21.t
+	desc = hoc_ger.21.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.21.a
+			diplomatic_relation = {
+				country = BRA
+				relation = non_aggression_pact
+				active = yes
+				}
+			diplomatic_relation = {
+				country = BRA
+				relation = military_access
+				active = yes
+				}
+			}	
+}
+
+
+country_event = {
+	id = hoc_ger.22
+	title = hoc_ger.22.t
+	desc = hoc_ger.22.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.22.a
+
+				}	
+}
+##終わり
+
+
+
+country_event = {
+	id = hoc_ger.23
+	title = hoc_ger.23.t
+	desc = hoc_ger.23.d
+	picture = GFX_report_event_generic_factory
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.23.a
+		ai_chance = { base = 100 }
+			add_timed_idea = {idea = GER_bra_debaff days = 60}
+				}
+
+	option = {
+		name = hoc_ger.23.b
+		ai_chance = { base = 0 }
+			add_political_power = -450
+				}
+}
+
+
+
+
+
+
+
+#MZ、イタリア勧誘
+country_event = {
+	id = hoc_ger.24
+	title = hoc_ger.24.t
+	desc = hoc_ger.24.d
+	picture = GFX_report_event_generic_factory
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.24.a
+		ai_chance = { base = 100 }
+			ENG = { add_to_faction = ITA }
+			
+			
+			ITA = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+				
+			ITA = { add_ai_strategy = {
+						type = alliance
+						id = ENG
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = ENG
+						value = 200
+						}
+				}
+			GER = { country_event = { id = hoc_ger.25 days = 1 } }
+			ENG = { country_event = { id = hoc_ger.26 days = 1 } }
+				}
+
+	option = {
+		name = hoc_ger.20.b
+		ai_chance = { base = 0 }
+			GER = { country_event = { id = hoc_ger.27 days = 1 } }
+		
+				}
+}
+
+
+
+country_event = {
+	id = hoc_ger.25
+	title = hoc_ger.25.t
+	desc = hoc_ger.25.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.25.a
+			}	
+}
+
+
+country_event = {
+	id = hoc_ger.26
+	title = hoc_ger.26.t
+	desc = hoc_ger.26.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.26.a
+
+				}	
+}
+
+country_event = {
+	id = hoc_ger.27
+	title = hoc_ger.27.t
+	desc = hoc_ger.27.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.27.a
+
+				}	
+}
+
+##終わり
+
+
+
+
+#毒素同盟
+country_event = {
+	id = hoc_ger.28
+	title = hoc_ger.28.t
+	desc = hoc_ger.28.d
+	picture = GFX_report_event_generic_factory
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.28.a
+		ai_chance = { base = 100 }
+		GER = { country_event = { id = hoc_ger.29 days = 1 } }
+				}
+
+	option = {
+		name = hoc_ger.28.b
+		ai_chance = { base = 0 }
+		GER = { country_event = { id = hoc_ger.30 days = 1 } }
+				}
+}
+
+
+
+
+country_event = {
+	id = hoc_ger.29
+	title = hoc_ger.29.t
+	desc = hoc_ger.29.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.29.a
+		create_faction = "霧雨=博麗枢軸"
+		SOV = { dismantle_faction = yes }
+		GER = { add_to_faction = SOV }
+		hidden_effect = {
+			country_event = { id = HoC_super.15}
+		}
+				}	
+}
+
+
+country_event = {
+	id = hoc_ger.30
+	title = hoc_ger.30.t
+	desc = hoc_ger.30.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.30.a
+				}	
+}
+##終わり
+
+
+
+
+##############魅魔############
+country_event = {
+	id = hoc_ger.31
+	title = hoc_ger.31.t
+	desc = hoc_ger.31.d
+	picture = GFX_event_mm
+	
+	fire_only_once = yes
+	#hidden = yes
+	
+	trigger = {
+		tag = GER
+		date > 1937.2.1
+		has_government = fascism
+	}
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = hoc_ger.31.a
+		ai_chance = { base = 100 }
+			create_field_marshal = {
+			name = "GER_MM"
+			portrait_path = GFX_portrait_GER_mm
+			#desc = "SHINKI_DESC"
+			traits = {  trait_cautious career_officer defensive_doctrine inspirational_leader fortress_buster logistics_wizard trickster war_hero}
+			skill = 91
+			attack_skill = 90
+			defense_skill = 81
+			planning_skill = 85
+			logistics_skill = 85
+				}
+			set_global_flag = mm
+			}
+	}
+
+
+	
+###カイザーマリナ、イタリアと交流
+country_event = {
+	id = hoc_ger.32
+	title = hoc_ger.32.t
+	desc = hoc_ger.32.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.32.a
+		ai_chance = { base = 100 }
+			GER = { country_event = { id = hoc_ger.33 days = 0 } }
+			ITA = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+			effect_tooltip = {
+				GER = {create_faction = "枢軸国" }
+				GER = { add_to_faction = ITA }
+				}
+		}
+
+	option = {
+		name = hoc_ger.32.a
+		ai_chance = { base = 0 }
+			GER = { country_event = { id = hoc_ger.34 days = 0 } }
+			ITA = { add_ai_strategy = {
+						type = declare_war
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = antagonize
+						id = GER
+						value = 200
+						}
+				}
+		}
+				
+				
+}
+
+
+
+###カイザーマリナ、イタリアと交流、イタリア賛同
+country_event = {
+	id = hoc_ger.33
+	title = hoc_ger.33.t
+	desc = hoc_ger.33.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.33.a
+		ai_chance = { base = 100 }
+		create_faction = "枢軸国"
+		GER = { add_to_faction = ITA }
+		GER = { add_ai_strategy = {
+						type = alliance
+						id = ITA
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = ITA
+						value = 200
+						}
+				}
+		}
+
+				
+				
+}
+
+
+###カイザーマリナ、イタリアと交流、イタリア拒否
+country_event = {
+	id = hoc_ger.34
+	title = hoc_ger.34.t
+	desc = hoc_ger.34.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.34.a
+		ai_chance = { base = 100 }
+		}
+
+				
+				
+}
+
+
+###カイザーマリナ、ベネルクスと友好
+country_event = {
+	id = hoc_ger.35
+	title = hoc_ger.35.t
+	desc = hoc_ger.35.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.35.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		}
+
+				
+				
+}
+
+
+
+###カイザーマリナ、真のマリアリ
+country_event = {
+	id = hoc_ger.36
+	title = hoc_ger.36.t
+	desc = hoc_ger.36.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.36.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		add_ideas = mariari_power
+		}
+
+				
+				
+}
+
+
+
+###カイザーマリナ、日本と交流、日本側
+country_event = {
+	id = hoc_ger.37
+	title = hoc_ger.37.t
+	desc = hoc_ger.37.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.37.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		set_technology = {
+			motorized_ger_infantry = 1
+			}
+		JAP = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+		GER = { country_event = { id = hoc_ger.38 days = 0 } }
+		}
+
+				
+				
+}
+
+
+
+###カイザーマリナ、日本と交流、ドイツ側
+country_event = {
+	id = hoc_ger.38
+	title = hoc_ger.38.t
+	desc = hoc_ger.38.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.38.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		set_technology = {
+			jap_infantry = 1
+			}
+		}
+
+				
+				
+}
+
+
+
+
+###カイザーマリナ、ポルトガルと交流、ポルトガル側
+country_event = {
+	id = hoc_ger.39
+	title = hoc_ger.37.t
+	desc = hoc_ger.37.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.37.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		set_technology = {
+			motorized_ger_infantry = 1
+			}
+		POR = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+		GER = { country_event = { id = hoc_ger.40 days = 0 } }
+		}
+
+				
+				
+}
+
+
+
+###カイザーマリナ、ポルトガルと交流、ドイツ側
+country_event = {
+	id = hoc_ger.40
+	title = hoc_ger.40.t
+	desc = hoc_ger.40.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.40.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		set_technology = {
+			por_infantry = 1
+			}
+		add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 0.5
+				category = nuclear
+			}
+		add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 2
+				category = nuclear
+			}
+		}
+
+				
+				
+}
+
+
+
+
+###カイザーマリナ、BRAと交流、BRA側
+country_event = {
+	id = hoc_ger.41
+	title = hoc_ger.37.t
+	desc = hoc_ger.37.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.37.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		set_technology = {
+			motorized_ger_infantry = 1
+			}
+		BRA = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+		GER = { country_event = { id = hoc_ger.42 days = 0 } }
+		}
+
+				
+				
+}
+
+
+
+###カイザーマリナ、BRAと交流、ドイツ側
+country_event = {
+	id = hoc_ger.42
+	title = hoc_ger.42.t
+	desc = hoc_ger.42.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.42.a
+		ai_chance = { base = 100 }
+		add_political_power = 300
+		set_technology = {
+			bra_infantry = 1
+			}
+		}
+
+				
+				
+}
+
+
+
+
+###カイザーマリナ、FRAと交流、FRA側
+country_event = {
+	id = hoc_ger.43
+	title = hoc_ger.37.t
+	desc = hoc_ger.37.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.37.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		set_technology = {
+			motorized_ger_infantry = 1
+			}
+		FRA = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+		GER = { country_event = { id = hoc_ger.44 days = 0 } }
+		}
+
+				
+				
+}
+
+
+
+###カイザーマリナ、FRAと交流、ドイツ側
+country_event = {
+	id = hoc_ger.44
+	title = hoc_ger.44.t
+	desc = hoc_ger.44.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.44.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		set_technology = {
+			fra_infantry = 1
+			}
+		}
+
+				
+				
+}
+
+
+
+###カイザーマリナ、ENGと交流、ENG側
+country_event = {
+	id = hoc_ger.45
+	title = hoc_ger.37.t
+	desc = hoc_ger.37.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.37.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		set_technology = {
+			motorized_ger_infantry = 1
+			}
+		ENG = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+		GER = { country_event = { id = hoc_ger.46 days = 0 } }
+		}
+
+				
+				
+}
+
+
+
+###カイザーマリナ、ENGと交流、ドイツ側
+country_event = {
+	id = hoc_ger.46
+	title = hoc_ger.46.t
+	desc = hoc_ger.46.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.46.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		set_technology = {
+			hensyuusya_infantry = 1
+			}
+		}
+
+				
+				
+}
+
+
+
+
+###カイザーマリナ、USAと交流、USA側
+country_event = {
+	id = hoc_ger.47
+	title = hoc_ger.37.t
+	desc = hoc_ger.37.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.37.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		set_technology = {
+			motorized_ger_infantry = 1
+			}
+		USA = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+		GER = { country_event = { id = hoc_ger.48 days = 0 } }
+		}
+
+				
+				
+}
+
+
+
+###カイザーマリナ、USAと交流、ドイツ側
+country_event = {
+	id = hoc_ger.48
+	title = hoc_ger.48.t
+	desc = hoc_ger.48.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.48.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		set_technology = {
+			riba_armor = 1
+			}
+		}
+
+				
+				
+}
+
+
+
+###カイザーマリナ、SOVと交流、SOV側
+country_event = {
+	id = hoc_ger.49
+	title = hoc_ger.37.t
+	desc = hoc_ger.37.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.37.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		set_technology = {
+			motorized_ger_infantry = 1
+			}
+		SOV = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+		GER = { country_event = { id = hoc_ger.50 days = 0 } }
+		}
+
+				
+				
+}
+
+
+###カイザーマリナ、SOVと交流、ドイツ側
+country_event = {
+	id = hoc_ger.50
+	title = hoc_ger.50.t
+	desc = hoc_ger.50.d
+	picture = GFX_report_event_hitler_handshake
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hoc_ger.48.a
+		ai_chance = { base = 100 }
+		add_political_power = 150
+		set_technology = {
+			shago_armor = 1
+			}
+		}
+
+				
+				
+}
+
+
+
+###AZS姉貴開発
+country_event = {
+	id = hoc_ger.100
+	title = hoc_ger.100.t
+	desc = hoc_ger.100.d
+	picture = GFX_event_azs4
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.100.a
+		hidden_effect = {
+		if = { limit = { check_variable = { ger_azs_kaihatsu < 4 } }
+			random_list = {
+				40 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.101 days = 5 } }
+						15 = { country_event = { id = hoc_ger.102 days = 5 } }
+						15 = { country_event = { id = hoc_ger.103 days = 5 } }
+						15 = { country_event = { id = hoc_ger.104 days = 5 } }
+						15 = { country_event = { id = hoc_ger.105 days = 5 } }
+						15 = { country_event = { id = hoc_ger.106 days = 5 } }
+					}
+				}
+				60 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.107 days = 5 } }
+						15 = { country_event = { id = hoc_ger.108 days = 5 } }
+						15 = { country_event = { id = hoc_ger.109 days = 5 } }
+						15 = { country_event = { id = hoc_ger.110 days = 5 } }
+						15 = { country_event = { id = hoc_ger.111 days = 5 } }
+						15 = { country_event = { id = hoc_ger.112 days = 5 } }
+					}
+				}
+				0 = {
+					random_list = {
+						20 = { country_event = { id = hoc_ger.113 days = 5 } }
+						20 = { country_event = { id = hoc_ger.114 days = 5 } }
+						20 = { country_event = { id = hoc_ger.115 days = 5 } }
+						20 = { country_event = { id = hoc_ger.116 days = 5 } }
+						20 = { country_event = { id = hoc_ger.117 days = 5 } }
+					}
+				}
+			}
+		}
+		else_if = { limit = { check_variable = { ger_azs_kaihatsu < 7 } check_variable = { ger_azs_kaihatsu > 3 }}
+			random_list = {
+				25 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.101 days = 5 } }
+						15 = { country_event = { id = hoc_ger.102 days = 5 } }
+						15 = { country_event = { id = hoc_ger.103 days = 5 } }
+						15 = { country_event = { id = hoc_ger.104 days = 5 } }
+						15 = { country_event = { id = hoc_ger.105 days = 5 } }
+						15 = { country_event = { id = hoc_ger.106 days = 5 } }
+					}
+				}
+				65 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.107 days = 5 } }
+						15 = { country_event = { id = hoc_ger.108 days = 5 } }
+						15 = { country_event = { id = hoc_ger.109 days = 5 } }
+						15 = { country_event = { id = hoc_ger.110 days = 5 } }
+						15 = { country_event = { id = hoc_ger.111 days = 5 } }
+						15 = { country_event = { id = hoc_ger.112 days = 5 } }
+					}
+				}
+				10 = {
+					random_list = {
+						20 = { country_event = { id = hoc_ger.113 days = 5 } }
+						20 = { country_event = { id = hoc_ger.114 days = 5 } }
+						20 = { country_event = { id = hoc_ger.115 days = 5 } }
+						20 = { country_event = { id = hoc_ger.116 days = 5 } }
+						20 = { country_event = { id = hoc_ger.117 days = 5 } }
+					}
+				}
+			}
+		}
+		else_if = { limit = { check_variable = { ger_azs_kaihatsu < 11 } check_variable = { ger_azs_kaihatsu > 6 }}
+			random_list = {
+				10 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.101 days = 5 } }
+						15 = { country_event = { id = hoc_ger.102 days = 5 } }
+						15 = { country_event = { id = hoc_ger.103 days = 5 } }
+						15 = { country_event = { id = hoc_ger.104 days = 5 } }
+						15 = { country_event = { id = hoc_ger.105 days = 5 } }
+						15 = { country_event = { id = hoc_ger.106 days = 5 } }
+					}
+				}
+				75 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.107 days = 5 } }
+						15 = { country_event = { id = hoc_ger.108 days = 5 } }
+						15 = { country_event = { id = hoc_ger.109 days = 5 } }
+						15 = { country_event = { id = hoc_ger.110 days = 5 } }
+						15 = { country_event = { id = hoc_ger.111 days = 5 } }
+						15 = { country_event = { id = hoc_ger.112 days = 5 } }
+					}
+				}
+				15 = {
+					random_list = {
+						20 = { country_event = { id = hoc_ger.113 days = 5 } }
+						20 = { country_event = { id = hoc_ger.114 days = 5 } }
+						20 = { country_event = { id = hoc_ger.115 days = 5 } }
+						20 = { country_event = { id = hoc_ger.116 days = 5 } }
+						20 = { country_event = { id = hoc_ger.117 days = 5 } }
+					}
+				}
+			}
+		}
+		else_if = { limit = { check_variable = { ger_azs_kaihatsu > 10 } }
+			random_list = {
+				0 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.101 days = 5 } }
+						15 = { country_event = { id = hoc_ger.102 days = 5 } }
+						15 = { country_event = { id = hoc_ger.103 days = 5 } }
+						15 = { country_event = { id = hoc_ger.104 days = 5 } }
+						15 = { country_event = { id = hoc_ger.105 days = 5 } }
+						15 = { country_event = { id = hoc_ger.106 days = 5 } }
+					}
+				}
+				70 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.107 days = 5 } }
+						15 = { country_event = { id = hoc_ger.108 days = 5 } }
+						15 = { country_event = { id = hoc_ger.109 days = 5 } }
+						15 = { country_event = { id = hoc_ger.110 days = 5 } }
+						15 = { country_event = { id = hoc_ger.111 days = 5 } }
+						15 = { country_event = { id = hoc_ger.112 days = 5 } }
+					}
+				}
+				30 = {
+					random_list = {
+						20 = { country_event = { id = hoc_ger.113 days = 5 } }
+						20 = { country_event = { id = hoc_ger.114 days = 5 } }
+						20 = { country_event = { id = hoc_ger.115 days = 5 } }
+						20 = { country_event = { id = hoc_ger.116 days = 5 } }
+						20 = { country_event = { id = hoc_ger.117 days = 5 } }
+					}
+				}
+			}
+		}
+	}
+		
+		
+		
+	}
+		
+
+		
+		
+				
+				
+}
+
+
+
+
+###AZS姉貴開発、失敗1
+country_event = {
+	id = hoc_ger.101
+	title = hoc_ger.101.t
+	desc = hoc_ger.101.d
+	picture = GFX_event_azs1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.101.a
+			add_political_power = -150
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、失敗2
+country_event = {
+	id = hoc_ger.102
+	title = hoc_ger.102.t
+	desc = hoc_ger.102.d
+	picture = GFX_event_azs1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.102.a
+			add_timed_idea = { idea = azs_kaihatsu_shippai_1 days = 120 }
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、失敗3
+country_event = {
+	id = hoc_ger.103
+	title = hoc_ger.103.t
+	desc = hoc_ger.103.d
+	picture = GFX_event_azs1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.103.a
+			add_timed_idea = { idea = azs_kaihatsu_shippai_2 days = 120 }
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、失敗4
+country_event = {
+	id = hoc_ger.104
+	title = hoc_ger.104.t
+	desc = hoc_ger.104.d
+	picture = GFX_event_azs1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.104.a
+			add_timed_idea = { idea = azs_kaihatsu_shippai_3 days = 120 }
+		}
+
+				
+				
+}
+
+###AZS姉貴開発、失敗5
+country_event = {
+	id = hoc_ger.105
+	title = hoc_ger.105.t
+	desc = hoc_ger.105.d
+	picture = GFX_event_azs1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.105.a
+			add_timed_idea = { idea = azs_kaihatsu_shippai_4 days = 120 }
+		}
+
+				
+				
+}
+
+###AZS姉貴開発、失敗6
+country_event = {
+	id = hoc_ger.106
+	title = hoc_ger.106.t
+	desc = hoc_ger.106.d
+	picture = GFX_event_azs1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.106.a
+			add_timed_idea = { idea = azs_kaihatsu_shippai_5 days = 120 }
+		}
+
+				
+				
+}
+
+###AZS姉貴開発、成功1
+country_event = {
+	id = hoc_ger.107
+	title = hoc_ger.107.t
+	desc = hoc_ger.107.d
+	picture = GFX_event_azs2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.107.a
+			add_political_power = 300
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、成功2
+country_event = {
+	id = hoc_ger.108
+	title = hoc_ger.108.t
+	desc = hoc_ger.108.d
+	picture = GFX_event_azs2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.108.a
+			add_timed_idea = { idea = azs_kaihatsu_seikou_1 days = 120 }
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、成功3
+country_event = {
+	id = hoc_ger.109
+	title = hoc_ger.109.t
+	desc = hoc_ger.109.d
+	picture = GFX_event_azs2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.109.a
+			add_timed_idea = { idea = azs_kaihatsu_seikou_2 days = 120 }
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、成功4
+country_event = {
+	id = hoc_ger.110
+	title = hoc_ger.110.t
+	desc = hoc_ger.110.d
+	picture = GFX_event_azs2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.110.a
+			add_timed_idea = { idea = azs_kaihatsu_seikou_3 days = 120 }
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、成功5
+country_event = {
+	id = hoc_ger.111
+	title = hoc_ger.111.t
+	desc = hoc_ger.111.d
+	picture = GFX_event_azs2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.111.a
+			add_timed_idea = { idea = azs_kaihatsu_seikou_4 days = 120 }
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、成功6
+country_event = {
+	id = hoc_ger.112
+	title = hoc_ger.112.t
+	desc = hoc_ger.112.d
+	picture = GFX_event_azs2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.112.a
+			load_oob = azs_unit
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、大成功1
+country_event = {
+	id = hoc_ger.113
+	title = hoc_ger.113.t
+	desc = hoc_ger.113.d
+	picture = GFX_event_azs3
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.113.a
+			load_oob = azs_unit2
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、大成功2
+country_event = {
+	id = hoc_ger.114
+	title = hoc_ger.114.t
+	desc = hoc_ger.114.d
+	picture = GFX_event_azs3
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.114.a
+			add_timed_idea = { idea = azs_kaihatsu_daiseikou_1 days = 120 }
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、大成功3
+country_event = {
+	id = hoc_ger.115
+	title = hoc_ger.115.t
+	desc = hoc_ger.115.d
+	picture = GFX_event_azs3
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.115.a
+			add_timed_idea = { idea = azs_kaihatsu_daiseikou_1 days = 120 }
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、大成功4
+country_event = {
+	id = hoc_ger.116
+	title = hoc_ger.116.t
+	desc = hoc_ger.116.d
+	picture = GFX_event_azs3
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.116.a
+			add_political_power = 1500
+			load_oob = azs_unit
+			load_oob = azs_unit
+			load_oob = azs_unit
+		}
+
+				
+				
+}
+
+
+###AZS姉貴開発、大成功5
+country_event = {
+	id = hoc_ger.117
+	title = hoc_ger.117.t
+	desc = hoc_ger.117.d
+	picture = GFX_event_azs3
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.117.a
+			add_timed_idea = { idea = azs_kaihatsu_daiseikou_2 days = 120 }
+		}
+
+				
+				
+}
+
+
+	
+	
+	
+	
+###MZ姉貴開発
+country_event = {
+	id = hoc_ger.120
+	title = hoc_ger.120.t
+	desc = hoc_ger.120.d
+	picture = GFX_event_mz4
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.100.a
+		hidden_effect = {
+		if = { limit = { check_variable = { ger_mz_kaihatsu < 4 } }
+			random_list = {
+				40 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.121 days = 5 } }
+						15 = { country_event = { id = hoc_ger.122 days = 5 } }
+						15 = { country_event = { id = hoc_ger.123 days = 5 } }
+						15 = { country_event = { id = hoc_ger.124 days = 5 } }
+						15 = { country_event = { id = hoc_ger.125 days = 5 } }
+						15 = { country_event = { id = hoc_ger.126 days = 5 } }
+					}
+				}
+				60 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.127 days = 5 } }
+						15 = { country_event = { id = hoc_ger.128 days = 5 } }
+						15 = { country_event = { id = hoc_ger.129 days = 5 } }
+						15 = { country_event = { id = hoc_ger.130 days = 5 } }
+						15 = { country_event = { id = hoc_ger.131 days = 5 } }
+						15 = { country_event = { id = hoc_ger.132 days = 5 } }
+					}
+				}
+				0 = {
+					random_list = {
+						20 = { country_event = { id = hoc_ger.133 days = 5 } }
+						20 = { country_event = { id = hoc_ger.134 days = 5 } }
+						20 = { country_event = { id = hoc_ger.135 days = 5 } }
+						20 = { country_event = { id = hoc_ger.136 days = 5 } }
+						20 = { country_event = { id = hoc_ger.137 days = 5 } }
+					}
+				}
+			}
+		}
+		else_if = { limit = { check_variable = { ger_mz_kaihatsu < 7 } check_variable = { ger_mz_kaihatsu > 3 }}
+			random_list = {
+				25 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.121 days = 5 } }
+						15 = { country_event = { id = hoc_ger.122 days = 5 } }
+						15 = { country_event = { id = hoc_ger.123 days = 5 } }
+						15 = { country_event = { id = hoc_ger.124 days = 5 } }
+						15 = { country_event = { id = hoc_ger.125 days = 5 } }
+						15 = { country_event = { id = hoc_ger.126 days = 5 } }
+					}
+				}
+				65 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.127 days = 5 } }
+						15 = { country_event = { id = hoc_ger.128 days = 5 } }
+						15 = { country_event = { id = hoc_ger.129 days = 5 } }
+						15 = { country_event = { id = hoc_ger.130 days = 5 } }
+						15 = { country_event = { id = hoc_ger.131 days = 5 } }
+						15 = { country_event = { id = hoc_ger.132 days = 5 } }
+					}
+				}
+				10 = {
+					random_list = {
+						20 = { country_event = { id = hoc_ger.133 days = 5 } }
+						20 = { country_event = { id = hoc_ger.134 days = 5 } }
+						20 = { country_event = { id = hoc_ger.135 days = 5 } }
+						20 = { country_event = { id = hoc_ger.136 days = 5 } }
+						20 = { country_event = { id = hoc_ger.137 days = 5 } }
+					}
+				}
+			}
+		}
+		else_if = { limit = { check_variable = { ger_mz_kaihatsu < 11 } check_variable = { ger_mz_kaihatsu > 6 }}
+			random_list = {
+				10 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.121 days = 5 } }
+						15 = { country_event = { id = hoc_ger.122 days = 5 } }
+						15 = { country_event = { id = hoc_ger.123 days = 5 } }
+						15 = { country_event = { id = hoc_ger.124 days = 5 } }
+						15 = { country_event = { id = hoc_ger.125 days = 5 } }
+						15 = { country_event = { id = hoc_ger.126 days = 5 } }
+					}
+				}
+				75 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.127 days = 5 } }
+						15 = { country_event = { id = hoc_ger.128 days = 5 } }
+						15 = { country_event = { id = hoc_ger.129 days = 5 } }
+						15 = { country_event = { id = hoc_ger.130 days = 5 } }
+						15 = { country_event = { id = hoc_ger.131 days = 5 } }
+						15 = { country_event = { id = hoc_ger.132 days = 5 } }
+					}
+				}
+				15 = {
+					random_list = {
+						20 = { country_event = { id = hoc_ger.133 days = 5 } }
+						20 = { country_event = { id = hoc_ger.134 days = 5 } }
+						20 = { country_event = { id = hoc_ger.135 days = 5 } }
+						20 = { country_event = { id = hoc_ger.136 days = 5 } }
+						20 = { country_event = { id = hoc_ger.137 days = 5 } }
+					}
+				}
+			}
+		}
+		else_if = { limit = { check_variable = { ger_mz_kaihatsu > 10 } }
+			random_list = {
+				0 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.121 days = 5 } }
+						15 = { country_event = { id = hoc_ger.122 days = 5 } }
+						15 = { country_event = { id = hoc_ger.123 days = 5 } }
+						15 = { country_event = { id = hoc_ger.124 days = 5 } }
+						15 = { country_event = { id = hoc_ger.125 days = 5 } }
+						15 = { country_event = { id = hoc_ger.126 days = 5 } }
+					}
+				}
+				70 = {
+					random_list = {
+						25 = { country_event = { id = hoc_ger.127 days = 5 } }
+						15 = { country_event = { id = hoc_ger.128 days = 5 } }
+						15 = { country_event = { id = hoc_ger.129 days = 5 } }
+						15 = { country_event = { id = hoc_ger.130 days = 5 } }
+						15 = { country_event = { id = hoc_ger.131 days = 5 } }
+						15 = { country_event = { id = hoc_ger.132 days = 5 } }
+					}
+				}
+				30 = {
+					random_list = {
+						20 = { country_event = { id = hoc_ger.133 days = 5 } }
+						20 = { country_event = { id = hoc_ger.134 days = 5 } }
+						20 = { country_event = { id = hoc_ger.135 days = 5 } }
+						20 = { country_event = { id = hoc_ger.136 days = 5 } }
+						20 = { country_event = { id = hoc_ger.137 days = 5 } }
+					}
+				}
+			}
+		}
+	}
+		
+		
+		
+	}
+		
+
+		
+		
+				
+				
+}
+
+
+
+###MZ姉貴開発、失敗1
+country_event = {
+	id = hoc_ger.121
+	title = hoc_ger.121.t
+	desc = hoc_ger.121.d
+	picture = GFX_event_mz1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.121.a
+			add_political_power = -150
+		}
+
+				
+				
+}
+
+
+###MZ姉貴開発、失敗2
+country_event = {
+	id = hoc_ger.122
+	title = hoc_ger.122.t
+	desc = hoc_ger.122.d
+	picture = GFX_event_mz1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.122.a
+			add_timed_idea = { idea = mz_kaihatsu_shippai_1 days = 120 }
+		}
+
+				
+				
+}
+
+
+###MZ姉貴開発、失敗3
+country_event = {
+	id = hoc_ger.123
+	title = hoc_ger.123.t
+	desc = hoc_ger.123.d
+	picture = GFX_event_mz1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.123.a
+			add_timed_idea = { idea = mz_kaihatsu_shippai_2 days = 120 }
+		}
+
+				
+				
+}
+
+
+###MZ姉貴開発、失敗4
+country_event = {
+	id = hoc_ger.124
+	title = hoc_ger.124.t
+	desc = hoc_ger.124.d
+	picture = GFX_event_mz1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.124.a
+			add_timed_idea = { idea = mz_kaihatsu_shippai_3 days = 120 }
+		}
+
+				
+				
+}
+
+
+###MZ姉貴開発、失敗5
+country_event = {
+	id = hoc_ger.125
+	title = hoc_ger.125.t
+	desc = hoc_ger.125.d
+	picture = GFX_event_mz1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.125.a
+			add_timed_idea = { idea = mz_kaihatsu_shippai_4 days = 120 }
+		}
+
+				
+				
+}
+
+
+###MZ姉貴開発、失敗6
+country_event = {
+	id = hoc_ger.126
+	title = hoc_ger.126.t
+	desc = hoc_ger.126.d
+	picture = GFX_event_mz1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.126.a
+			add_manpower = -300000
+		}
+
+				
+				
+}
+
+
+
+###MZ姉貴開発、成功1
+country_event = {
+	id = hoc_ger.127
+	title = hoc_ger.127.t
+	desc = hoc_ger.127.d
+	picture = GFX_event_mz2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.127.a
+			add_political_power = 300
+		}
+
+				
+				
+}
+
+
+
+
+###MZ姉貴開発、成功2
+country_event = {
+	id = hoc_ger.128
+	title = hoc_ger.128.t
+	desc = hoc_ger.128.d
+	picture = GFX_event_mz2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.128.a
+			random_owned_state = { add_resource = { type = steel amount = 20 }}
+			random_owned_state = { add_resource = { type = rubber amount = 20 }}
+			random_owned_state = { add_resource = { type = tungsten amount = 20 }}
+			random_owned_state = { add_resource = { type = oil amount = 20 }}
+			random_owned_state = { add_resource = { type = aluminium amount = 20 }}
+			random_owned_state = { add_resource = { type = chromium amount = 20 }}
+		}
+
+				
+				
+}
+
+
+
+###MZ姉貴開発、成功3
+country_event = {
+	id = hoc_ger.129
+	title = hoc_ger.129.t
+	desc = hoc_ger.129.d
+	picture = GFX_event_mz2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.129.a
+			add_timed_idea = { idea = mz_kaihatsu_seikou_1 days = 120 }
+		}
+
+				
+				
+}
+
+
+###MZ姉貴開発、成功4
+country_event = {
+	id = hoc_ger.130
+	title = hoc_ger.130.t
+	desc = hoc_ger.130.d
+	picture = GFX_event_mz2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.130.a
+			add_timed_idea = { idea = mz_kaihatsu_seikou_2 days = 120 }
+		}
+
+				
+				
+}
+
+
+
+###MZ姉貴開発、成功5
+country_event = {
+	id = hoc_ger.131
+	title = hoc_ger.131.t
+	desc = hoc_ger.131.d
+	picture = GFX_event_mz2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.131.a
+			add_timed_idea = { idea = mz_kaihatsu_seikou_3 days = 120 }
+		}
+
+				
+				
+}
+
+
+
+###MZ姉貴開発、成功6
+country_event = {
+	id = hoc_ger.132
+	title = hoc_ger.132.t
+	desc = hoc_ger.132.d
+	picture = GFX_event_mz2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.132.a
+			add_timed_idea = { idea = mz_kaihatsu_seikou_4 days = 120 }
+		}
+
+				
+				
+}
+
+
+
+###MZ姉貴開発、大成功1
+country_event = {
+	id = hoc_ger.133
+	title = hoc_ger.133.t
+	desc = hoc_ger.133.d
+	picture = GFX_event_mz3
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.133.a
+			add_political_power = 1500
+			add_timed_idea = {idea = hard_work_sp3 days = 120}
+		}
+
+				
+				
+}
+
+
+
+###MZ姉貴開発、大成功2
+country_event = {
+	id = hoc_ger.134
+	title = hoc_ger.134.t
+	desc = hoc_ger.134.d
+	picture = GFX_event_mz3
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.134.a
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+
+				
+				
+}
+
+
+
+
+###MZ姉貴開発、大成功3
+country_event = {
+	id = hoc_ger.135
+	title = hoc_ger.135.t
+	desc = hoc_ger.135.d
+	picture = GFX_event_mz3
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.135.a
+			add_timed_idea = { idea = mz_kaihatsu_daiseikou_1 days = 120 }
+		}
+
+				
+				
+}
+
+
+
+###MZ姉貴開発、大成功4
+country_event = {
+	id = hoc_ger.136
+	title = hoc_ger.136.t
+	desc = hoc_ger.136.d
+	picture = GFX_event_mz3
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.136.a
+			add_timed_idea = { idea = mz_kaihatsu_daiseikou_2 days = 120 }
+		}
+
+				
+				
+}
+
+
+
+###MZ姉貴開発、大成功5
+country_event = {
+	id = hoc_ger.137
+	title = hoc_ger.137.t
+	desc = hoc_ger.137.d
+	picture = GFX_event_mz3
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hoc_ger.137.a
+			add_timed_idea = { idea = mz_kaihatsu_daiseikou_3 days = 120 }
+		}
+
+				
+				
+}
+
+
+
+
+	

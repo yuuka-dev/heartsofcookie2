@@ -1,0 +1,3464 @@
+technologies = {
+
+	
+#########Magic New Doctrine################	
+	magic_power = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 500
+		
+		xor = { world_hero letro_battle last_battle} 
+
+		path = {
+			leads_to_tech = magic_gun 
+			research_cost_coeff = 1
+		}
+		
+		category_all_infantry = {
+			max_organisation = 4
+			defense = 0.05
+			max_strength = 0.05
+		}
+		
+		category_line_artillery = {
+			max_organisation = 4
+			soft_attack = 0.10
+			hard_attack = 0.08
+			defense = 0.05
+			air_attack = 0.10
+		}
+		
+		category_tanks = {
+			max_organisation = 4
+			defense = 0.05
+			max_strength = 0.05
+		}
+		
+
+		doctrine = yes	
+		research_cost = 2
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 0 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+		
+		ai_will_do = {
+			factor = 20 
+		}
+		
+		ai_research_weights = {
+		}
+	}
+	
+	
+	magic_gun = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 500
+		
+		xor = { } 
+
+		path = {
+			leads_to_tech = magic_guard 
+			research_cost_coeff = 1
+		}
+		
+		category_all_infantry = {
+			soft_attack = 0.05
+			hard_attack = 0.05
+			ap_attack = 0.05
+		}
+		category_line_artillery = {
+			ap_attack = 0.05
+			hardness = 0.25
+		}
+		
+		#category_tanks = {
+		#
+		#}
+		
+
+		doctrine = yes	
+		research_cost = 2
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 2 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+		
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				tag = ENG
+				factor = 25
+			}
+			modifier = {
+				tag = GER
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+		}
+	}
+	
+	
+	
+	magic_guard = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 500
+		
+		xor = { } 
+
+		path = {
+			leads_to_tech = magic_meteo 
+			research_cost_coeff = 1
+		}
+		
+		heat_attrition_factor = -0.25
+		winter_attrition_factor = -0.25
+		attrition = -0.03
+		
+		#category_tanks = {
+		#
+		#}
+		
+
+		doctrine = yes	
+		research_cost = 2
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 4 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+		
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				tag = ENG
+				factor = 25
+			}
+			modifier = {
+				tag = GER
+				factor = 25
+			}			
+		}
+		
+		ai_research_weights = {
+		}
+	}
+	
+	
+	magic_meteo = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 500
+		
+		xor = { } 
+
+		path = {
+			leads_to_tech = magic_tank_gun 
+			research_cost_coeff = 1
+		}
+		
+		army_core_attack_factor = 0.10
+		#enemy_##partisan_effect = -0.15
+		
+		#category_tanks = {
+		#
+		#}
+		
+
+		doctrine = yes	
+		research_cost = 2
+		
+		enable_tactic = tactic_meteo
+		
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 6 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = ENG
+				factor = 25
+			}
+			modifier = {
+				tag = GER
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	magic_tank_gun = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 500
+		
+		xor = { } 
+
+		path = {
+			leads_to_tech = magic_support 
+			research_cost_coeff = 1
+		}
+		
+		path = {
+			leads_to_tech = magic_main 
+			research_cost_coeff = 1
+		}
+		
+		
+		category_tanks = {
+			hard_attack = 0.07
+			ap_attack = 0.10
+			soft_attack = 0.10
+		}
+		
+
+		doctrine = yes	
+		research_cost = 2
+		
+		#enable_tactic = tactic_meteo
+		
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 8 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = ENG
+				factor = 25
+			}
+			modifier = {
+				tag = GER
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	magic_support = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 500
+		
+		xor = { magic_main } 
+
+		path = {
+			leads_to_tech = magic_shock_and_awe 
+			research_cost_coeff = 1
+		}
+		
+		
+		conscription = 0.010
+		
+
+		doctrine = yes	
+		research_cost = 2.1
+		
+		#enable_tactic = tactic_meteo
+		
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 10 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = GER
+				factor = 25
+			}
+			modifier = {
+				tag = ISR
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	magic_main = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		xor = { magic_support } 
+
+		path = {
+			leads_to_tech = magic_counter 
+			research_cost_coeff = 1
+		}
+		
+		
+		motorized = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.10
+			maximum_speed = 0.1
+			default_morale = 0.1
+		}
+		mot_artillery_brigade = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.10
+			maximum_speed = 0.1
+			default_morale = 0.1
+		}
+		category_line_artillery = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.10
+			maximum_speed = 0.1
+			default_morale = 0.1
+		}
+		mot_anti_tank_brigade = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.10
+			maximum_speed = 0.1
+			default_morale = 0.1
+		}
+		mot_anti_air_brigade = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.10
+			maximum_speed = 0.1
+			default_morale = 0.1
+		}
+		mechanized = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.10
+			maximum_speed = 0.1
+			default_morale = 0.1
+		}
+		amphibious_mechanized = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.10
+			maximum_speed = 0.1
+			default_morale = 0.1
+		}
+		category_tanks = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.10
+			maximum_speed = 0.1
+			default_morale = 0.1
+		}
+		
+
+		doctrine = yes	
+		research_cost = 5
+		
+		#enable_tactic = tactic_meteo
+		
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 10 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = ENG
+				factor = 25
+			}
+			modifier = {
+				tag = POR
+				factor = 25
+			}
+			modifier = {
+				tag = TUR
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	magic_shock_and_awe = {
+		xp_research_type = army
+		xp_unlock_cost = 750
+		category_all_infantry = { 
+			soft_attack = 0.15
+			hard_attack = 0.10
+		}
+		category_artillery = { 
+			soft_attack = 0.15
+			hard_attack = 0.10
+		}
+		enable_tactic = tactic_breakthrough
+				
+		doctrine = yes	
+		research_cost = 3.5
+		
+		categories = {
+			HoC_land_doctrine
+			cat_superior_firepower
+		}
+
+		
+		path = {
+			leads_to_tech = magic_modern_blitzkrieg 
+			research_cost_coeff = 1
+		}
+		
+		
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 12 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+			
+			modifier = {
+				not = { ai_air_doctrine_tier_1_trigger = yes }
+				factor = 0.15
+			}
+			modifier = {
+				not = { ai_air_doctrine_tier_2_trigger = yes }
+				factor = 0.5
+			}
+			modifier = {
+				tag = GER
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			artillery = 1.0
+		}
+	}
+	
+	magic_modern_blitzkrieg = {
+		xp_research_type = army
+		xp_unlock_cost = 750
+		category_tanks = {
+			max_organisation = 10
+			breakthrough = 0.20
+		}
+
+		category_all_armor = {
+			default_morale = 0.15
+		}
+		
+		doctrine = yes	
+		research_cost = 3.5
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+
+		path = {
+			leads_to_tech = magic_c3i_theory 
+			research_cost_coeff = 1
+		}
+		
+		
+		
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+			
+			modifier = {
+				not = { ai_air_doctrine_tier_1_trigger = yes }
+				factor = 0.15
+			}
+			modifier = {
+				not = { ai_air_doctrine_tier_2_trigger = yes }
+				factor = 0.5
+			}
+			modifier = {
+				tag = GER
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			armor = 2.0
+		}
+	}
+	
+	
+	
+	magic_c3i_theory = {
+		xp_research_type = army
+		xp_unlock_cost = 750
+		land_reinforce_rate = 0.02
+		category_all_infantry = {
+			max_organisation = 15
+		}
+		category_tanks = {
+			max_organisation = 8
+		}
+
+		doctrine = yes	
+		research_cost = 3.5
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+
+		
+		path = {
+			leads_to_tech = magic_continuous_offensive 
+			research_cost_coeff = 1
+		}
+		
+		
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 16 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+			
+			modifier = {
+				not = { ai_air_doctrine_tier_1_trigger = yes }
+				factor = 0.1
+			}
+			modifier = {
+				not = { ai_air_doctrine_tier_2_trigger = yes }
+				factor = 0.4
+			}
+			modifier = {
+				tag = GER
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	magic_continuous_offensive = {
+		xp_research_type = army
+		xp_unlock_cost = 750
+		
+		org_loss_when_moving = -0.18
+		land_reinforce_rate = 0.04
+		
+		enable_tactic = tactic_backhand_blow
+
+		doctrine = yes	
+		research_cost = 3.5
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+
+		
+		category_all_infantry = {
+			soft_attack = 0.1
+			ap_attack = 0.1
+			max_organisation = 10
+		}
+		
+		
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 18 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+			
+			modifier = {
+				not = { ai_air_doctrine_tier_1_trigger = yes }
+				factor = 0.1
+			}
+			modifier = {
+				not = { ai_air_doctrine_tier_2_trigger = yes }
+				factor = 0.35
+			}
+			modifier = {
+				tag = GER
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			industry = 2.0
+		}
+	}
+	
+	
+	
+	
+	magic_counter = {
+		xp_research_type = army
+		xp_unlock_cost = 2500
+		
+		enable_tactic = tactic_magic_counter
+		
+
+		doctrine = yes	
+		research_cost = 5.5
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+
+		
+		path = {
+			leads_to_tech = magic_chage_gun 
+			research_cost_coeff = 1
+		}
+		
+		
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 12 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+			
+			modifier = {
+				not = { ai_air_doctrine_tier_1_trigger = yes }
+				factor = 0.1
+			}
+			modifier = {
+				not = { ai_air_doctrine_tier_2_trigger = yes }
+				factor = 0.4
+			}
+			modifier = {
+				tag = ENG
+				factor = 25
+			}
+			modifier = {
+				tag = POR
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	
+	magic_chage_gun = {
+		xp_research_type = army
+		xp_unlock_cost = 2500
+		
+		#enable_tactic = tactic_magic_counter
+		
+
+		doctrine = yes	
+		research_cost = 6
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+
+		
+		category_all_infantry = {
+			soft_attack = 0.20
+			hard_attack = 0.10
+			breakthrough = 0.5
+		}
+		attrition = -0.05
+		
+		
+		path = {
+			leads_to_tech = magic_sea_hunter 
+			research_cost_coeff = 1
+		}
+		
+		
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+			
+			modifier = {
+				not = { ai_air_doctrine_tier_1_trigger = yes }
+				factor = 0.1
+			}
+			modifier = {
+				not = { ai_air_doctrine_tier_2_trigger = yes }
+				factor = 0.4
+			}
+			modifier = {
+				tag = ENG
+				factor = 25
+			}
+			modifier = {
+				tag = POR
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	magic_sea_hunter = {
+		xp_research_type = army
+		xp_unlock_cost = 2500
+		
+		#enable_tactic = tactic_magic_counter
+		
+
+		doctrine = yes	
+		research_cost = 6
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+
+		
+		category_all_armor = {
+			soft_attack = 0.10
+			hard_attack = 0.20
+			breakthrough = 0.25
+			max_organisation = 8
+		}
+		category_line_artillery = {
+			soft_attack = 0.10
+			hard_attack = 0.20
+			breakthrough = 0.25
+			max_organisation = 8
+		}
+		
+		
+		path = {
+			leads_to_tech = magic_good_bye_world 
+			research_cost_coeff = 1
+		}
+		
+		
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 16 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+			
+			modifier = {
+				not = { ai_air_doctrine_tier_1_trigger = yes }
+				factor = 0.1
+			}
+			modifier = {
+				not = { ai_air_doctrine_tier_2_trigger = yes }
+				factor = 0.4
+			}
+			modifier = {
+				tag = ENG
+				factor = 25
+			}
+			modifier = {
+				tag = POR
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	magic_good_bye_world = {
+		xp_research_type = army
+		xp_unlock_cost = 2500
+		
+		enable_tactic = tactic_arutema
+		
+
+		doctrine = yes	
+		research_cost = 9
+		
+		categories = {
+			HoC_land_doctrine
+			cat_magic_power
+		}
+
+		
+		category_all_infantry = {
+			soft_attack = 0.10
+			hard_attack = 0.10
+			air_attack = 0.25
+			ap_attack = 0.25
+			breakthrough = 0.25
+		}
+		category_all_armor = {
+			soft_attack = 0.10
+			hard_attack = 0.10
+			air_attack = 0.25
+			ap_attack = 0.25
+			breakthrough = 0.25
+		}
+		category_line_artillery = {
+			soft_attack = 0.10
+			hard_attack = 0.10
+			air_attack = 0.25
+			ap_attack = 0.25
+			breakthrough = 0.25
+		}
+		
+		
+		
+		
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 18 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+			
+			modifier = {
+				not = { ai_air_doctrine_tier_1_trigger = yes }
+				factor = 0.1
+			}
+			modifier = {
+				not = { ai_air_doctrine_tier_2_trigger = yes }
+				factor = 0.4
+			}
+			modifier = {
+				tag = ENG
+				factor = 25
+			}
+			modifier = {
+				tag = POR
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	#########World Hero Doctrine################	
+	world_hero = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = { magic_power letro_battle last_battle} 
+
+		path = {
+			leads_to_tech = world_muscle 
+			research_cost_coeff = 1
+		}
+		
+		category_light_infantry = {
+			max_organisation = 15
+			soft_attack = 0.10
+			hard_attack = 0.10
+			#air_attack = 0.05
+			maximum_speed = 0.05
+			default_morale = 0.05
+			supply_consumption = -0.10
+		}
+		
+		category_tanks = {
+			max_organisation = -5
+			soft_attack = -0.15
+			hard_attack = -0.15
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		mechanized = {
+			max_organisation = -5
+			soft_attack = -0.15
+			hard_attack = -0.15
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		amphibious_mechanized = {
+			max_organisation = -5
+			soft_attack = -0.15
+			hard_attack = -0.15
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		motorized_ger = {
+			max_organisation = -5
+			soft_attack = -0.15
+			hard_attack = -0.15
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		motorized_swe = {
+			max_organisation = -5
+			soft_attack = -0.15
+			hard_attack = -0.15
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+
+		doctrine = yes	
+		research_cost = 2
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 0 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+		}
+		
+		ai_research_weights = {
+			offensive = 2.0
+		}
+	}
+	
+	
+	world_muscle = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = {  } 
+
+		path = {
+			leads_to_tech = world_stans 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_light_infantry = {
+			max_organisation = 10
+			defense = 0.10
+			entrenchment = 0.10
+			max_strength = 0.10
+		}
+
+		doctrine = yes	
+		research_cost = 3.5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 2 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 5
+			}
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	world_stans = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = {  } 
+
+		path = {
+			leads_to_tech = world_dance 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_light_infantry = {
+			max_organisation = 6
+			maximum_speed = 0.10
+			soft_attack = 0.10
+			#air_attack = 0
+		}
+
+		doctrine = yes	
+		research_cost = 4
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 4 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 5
+			}
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	world_dance = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = {  } 
+
+		path = {
+			leads_to_tech = hakushin_karate 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = wrestling 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_light_infantry = {
+			max_organisation = 18
+			experience_loss_factor = -0.005
+		}
+		army_core_attack_factor = 0.10
+		conscription = 0.005
+
+		doctrine = yes	
+		research_cost = 4
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 6 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 5
+			}
+			modifier = {
+				tag = JAP
+				factor = 5
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	hakushin_karate = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = { wrestling } 
+
+		path = {
+			leads_to_tech = hakushin_kiai 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_light_infantry = {
+			max_organisation = 10
+		}
+		category_tanks = {
+			max_organisation = -5
+			soft_attack = -0.15
+			hard_attack = -0.15
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		mechanized = {
+			max_organisation = -5
+			soft_attack = -0.15
+			hard_attack = -0.15
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		amphibious_mechanized = {
+			max_organisation = -5
+			soft_attack = -0.15
+			hard_attack = -0.15
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		motorized_ger = {
+			max_organisation = -5
+			soft_attack = -0.15
+			hard_attack = -0.15
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		motorized_swe = {
+			max_organisation = -5
+			soft_attack = -0.15
+			hard_attack = -0.15
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		
+		army_infantry_attack_factor = 0.20
+		army_infantry_defence_factor = 0.10
+
+		doctrine = yes	
+		research_cost = 4.5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 8 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = JAP
+				factor = 30
+			}
+			modifier = {
+				tag = RAJ
+				factor = 30
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	wrestling = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = { hakushin_karate } 
+
+		path = {
+			leads_to_tech = wrestling_kiai 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_line_artillery = {
+			soft_attack = 0.05
+			hard_attack = 0.10
+			air_attack = 0.15
+		}
+		army_infantry_attack_factor = 0.05
+		army_infantry_defence_factor = 0.10
+
+		doctrine = yes	
+		research_cost = 4.5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 8 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 30
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	
+	hakushin_kiai = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = {  } 
+
+		path = {
+			leads_to_tech = hakushin_kick 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_light_infantry = {
+			max_organisation = 10
+			defense = 0.15
+		}
+		
+		doctrine = yes	
+		research_cost = 4.5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 10 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = JAP
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	hakushin_kick = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { world_support }
+
+		path = {
+			leads_to_tech = hakushin_punch 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_light_infantry = {
+			max_organisation = 10
+			hard_attack = 0.35
+		}
+		army_armor_attack_factor = -0.25
+		army_armor_defence_factor = -0.15
+		
+		doctrine = yes	
+		research_cost = 4.5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 12 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = JAP
+				factor = 30
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	hakushin_punch = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = {  } 
+
+		path = {
+			leads_to_tech = hakushin_kiwami 
+			research_cost_coeff = 1
+		}
+		
+		enable_tactic = tactic_hakushin_punch
+		
+		
+		category_light_infantry = {
+			max_organisation = 6
+			soft_attack = 0.35
+			ap_attack = 0.20
+			breakthrough = 0.30
+		}
+		category_tanks = {
+			max_organisation = -10
+			soft_attack = -0.20
+			hard_attack = -0.20
+			#air_attack = -0.20
+			maximum_speed = -0.05
+			default_morale = -0.10
+		}
+		mechanized = {
+			max_organisation = -10
+			soft_attack = -0.20
+			hard_attack = -0.20
+			#air_attack = -0.20
+			maximum_speed = -0.05
+			default_morale = -0.10
+		}
+		amphibious_mechanized = {
+			max_organisation = -10
+			soft_attack = -0.20
+			hard_attack = -0.20
+			#air_attack = -0.20
+			maximum_speed = -0.05
+			default_morale = -0.10
+		}
+		motorized_ger = {
+			max_organisation = -10
+			soft_attack = -0.20
+			hard_attack = -0.20
+			#air_attack = -0.20
+			maximum_speed = -0.05
+			default_morale = -0.10
+		}
+		motorized_swe = {
+			max_organisation = -10
+			soft_attack = -0.20
+			hard_attack = -0.20
+			#air_attack = -0.20
+			maximum_speed = -0.05
+			default_morale = -0.10
+		}
+		
+		doctrine = yes	
+		research_cost = 4.5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 14 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = JAP
+				factor = 30
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	hakushin_kiwami = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = {  } 
+
+		path = {
+			#leads_to_tech = magic_gun 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_light_infantry = {
+			max_organisation = 15
+			soft_attack = 0.85
+			hard_attack = 0.50
+			defense = 0.50
+			default_morale = 0.30
+		}
+		category_tanks = {
+			max_organisation = -10
+			soft_attack = -0.20
+			hard_attack = -0.20
+			#air_attack = -0.20
+			maximum_speed = -0.05
+			default_morale = -0.10
+		}
+		mechanized = {
+			max_organisation = -10
+			soft_attack = -0.20
+			hard_attack = -0.20
+			#air_attack = -0.20
+			maximum_speed = -0.05
+			default_morale = -0.10
+		}
+		amphibious_mechanized = {
+			max_organisation = -10
+			soft_attack = -0.20
+			hard_attack = -0.20
+			#air_attack = -0.20
+			maximum_speed = -0.05
+			default_morale = -0.10
+		}
+		motorized_ger = {
+			max_organisation = -10
+			soft_attack = -0.20
+			hard_attack = -0.20
+			#air_attack = -0.20
+			maximum_speed = -0.05
+			default_morale = -0.10
+		}
+		motorized_swe = {
+			max_organisation = -10
+			soft_attack = -0.20
+			hard_attack = -0.20
+			#air_attack = -0.20
+			maximum_speed = -0.05
+			default_morale = -0.10
+		}
+		
+		doctrine = yes	
+		research_cost = 4.5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 16 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = JAP
+				factor = 30
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	world_support = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = { wrestling_nage }		
+
+		path = {
+			leads_to_tech = world_support2 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_support_battalions = {
+			max_organisation = 15
+			soft_attack = 0.25
+		}
+		
+		doctrine = yes	
+		research_cost = 5.25
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 12 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 30
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	world_support2 = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { wrestling_worrier } 
+
+		path = {
+			leads_to_tech = world_support3 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		army_bonus_air_superiority_factor = 0.20
+		
+		
+		category_line_artillery = {
+			soft_attack = 0.15
+			ap_attack = 0.15
+			defense = 0.10
+		}
+		
+		doctrine = yes	
+		research_cost = 5.25
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 14 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 30
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	world_support3 = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = {  } 
+
+		path = {
+			leads_to_tech = world_support4
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_support_battalions = {
+			soft_attack = 0.10
+			hard_attack = 0.15
+		}
+		category_artillery = {
+			max_organisation = 10
+			soft_attack = 0.15
+			hard_attack = 0.15
+			defense = 0.15
+			air_attack = 0.15
+		}
+		category_line_artillery = {
+			max_organisation = 10
+			soft_attack = 0.15
+			hard_attack = 0.15
+			defense = 0.15
+			air_attack = 0.15
+		}
+		
+		doctrine = yes	
+		research_cost = 5.25
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 16 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 30
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	world_support4 = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = {  } 
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_all_armor = {
+			max_organisation = 8
+			soft_attack = 0.20
+			hard_attack = 0.20
+			air_attack = 0.15
+			defense = 0.20
+		}
+		
+		doctrine = yes	
+		research_cost = 5.25
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 18 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 30
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	wrestling_kiai = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = {  } 
+
+		path = {
+			leads_to_tech = wrestling_nage 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = world_support 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_light_infantry = {
+			defense = 0.20
+			soft_attack = 0.05
+			hard_attack = 0.05
+		}
+
+		doctrine = yes	
+		research_cost = 4.75
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 10 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	wrestling_nage = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = { world_support }
+		
+		path = {
+			leads_to_tech = wrestling_worrier 
+			research_cost_coeff = 1
+		}
+		
+		enable_tactic = tactic_wrestling_nage
+		
+		
+		category_light_infantry = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+		}
+
+
+		doctrine = yes	
+		research_cost = 4.75
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 12 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	wrestling_worrier = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { world_support2 }
+		
+		path = {
+			leads_to_tech = wrestling_kiwami 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_light_infantry = {
+			max_organisation = 15
+		}
+		
+		army_infantry_attack_factor = 0.05
+		army_infantry_defence_factor = 0.10
+		army_attack_factor = 0.1
+		army_defence_factor = 0.1
+
+		doctrine = yes	
+		research_cost = 4.75
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 14 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	wrestling_kiwami = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { world_support2 }
+		path = {
+			leads_to_tech = world_support4
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_magic_counter
+		
+		
+		category_light_infantry = {
+			max_organisation = 10
+			soft_attack = 0.25
+			hard_attack = 0.35
+			defense = 0.35
+		}
+		category_tanks = {
+			max_organisation = -5
+			soft_attack = -0.10
+			hard_attack = -0.05
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		mechanized = {
+			max_organisation = -5
+			soft_attack = -0.10
+			hard_attack = -0.05
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		amphibious_mechanized = {
+			max_organisation = -5
+			soft_attack = -0.10
+			hard_attack = -0.05
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		motorized_ger = {
+			max_organisation = -5
+			soft_attack = -0.10
+			hard_attack = -0.05
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+		motorized_swe = {
+			max_organisation = -5
+			soft_attack = -0.10
+			hard_attack = -0.05
+			#air_attack = -0.10
+			maximum_speed = -0.05
+			default_morale = -0.05
+		}
+
+		doctrine = yes	
+		research_cost = 4.75
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 16 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_world_hero
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = USA
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	#########Letro Battle Doctrine################
+	letro_battle = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = { world_hero magic_power last_battle }
+		
+		path = {
+			leads_to_tech = letro_uma_kougeki 
+			research_cost_coeff = 1
+		}
+		
+		enable_tactic = tactic_phalanx
+		enable_tactic = tactic_legion
+		
+		
+		category_light_infantry = {
+			max_organisation = 8
+			soft_attack = 0.15
+			hard_attack = -0.05
+		}
+		research_speed_factor = -0.03
+		
+		doctrine = yes	
+		research_cost = 2
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 0 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20
+			
+			modifier = {
+				tag = FRA
+				factor = 25
+			}
+			modifier = {
+				tag = MON
+				factor = 25
+			}
+			modifier = {
+				tag = TAN
+				factor = 25
+			}
+			modifier = {
+				tag = BRA
+				factor = 25
+			}
+			modifier = {
+				tag = FRA
+				factor = 25
+			}
+			modifier = {
+				tag = CHI
+				factor = 25
+			}
+			modifier = {
+				tag = PRC
+				factor = 25
+			}
+			modifier = {
+				tag = SIA
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			infantry_weapons = 1.5
+		}
+	}
+	
+	
+	letro_uma_kougeki = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { world_support2 }
+		
+		path = {
+			leads_to_tech = letro_uma_yumi 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_phalanx
+		
+		
+		cavalry_attack_factor = 0.20
+		cavalry_defence_factor = 0.15
+		research_speed_factor = -0.03
+		
+		doctrine = yes	
+		research_cost = 3.5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 2 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = FRA
+				factor = 12
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	letro_uma_yumi = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { world_support2 }
+		
+		path = {
+			leads_to_tech = letro_artillery 
+			research_cost_coeff = 1
+		}
+		
+		path = {
+			leads_to_tech = letro_uma_kougeki2 
+			research_cost_coeff = 1
+		}
+		
+		
+		#enable_tactic = tactic_phalanx
+		
+		category_all_infantry = {
+			soft_attack = 0.20
+			hard_attack = 0.35
+		}
+		cavalry_attack_factor = 0.10
+		cavalry_defence_factor = 0.15
+		
+		max_planning = 0.15
+		Planning_speed = 0.15
+
+		doctrine = yes	
+		research_cost = 4
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 4 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	letro_artillery = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = { letro_uma_kougeki2 }
+		
+		path = {
+			leads_to_tech = letro_artillery2 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_phalanx
+		
+		category_artillery = {
+			soft_attack = 0.20
+			hard_attack = 0.20
+			air_attack = 0.25
+		}
+		category_line_artillery = {
+			soft_attack = 0.20
+			hard_attack = 0.20
+			air_attack = 0.25
+		}
+		
+
+		doctrine = yes	
+		research_cost = 4
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 6 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = FRA
+				factor = 12
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	letro_uma_kougeki2 = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		xor = { letro_artillery }
+		
+		path = {
+			leads_to_tech = letro_kurumagakari 
+			research_cost_coeff = 1
+		}
+		
+		enable_tactic = tactic_uma_kougeki2
+		
+		cavalry_attack_factor = 0.10
+		cavalry_defence_factor = 0.15
+		
+		max_planning = 0.15
+		Planning_speed = 0.15
+
+		doctrine = yes	
+		research_cost = 4
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 6 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	letro_artillery2 = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { letro_uma_kougeki2 }
+		
+		path = {
+			leads_to_tech = letro_senretsuhohei 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_phalanx
+		
+		category_artillery = {
+			soft_attack = 0.15
+			hard_attack = 0.20
+			air_attack = 0.15
+			defense = 0.1
+		}
+		category_line_artillery = {
+			soft_attack = 0.15
+			hard_attack = 0.20
+			air_attack = 0.15
+			defense = 0.1
+		}
+		
+		category_support_battalions = {
+			defense = 0.15
+			max_organisation = 8
+			soft_attack = 0.20
+			hard_attack = 0.20
+			defense = 0.1
+		}
+
+		doctrine = yes	
+		research_cost = 4
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 8 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = FRA
+				factor = 12
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	letro_kurumagakari = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { letro_artillery }
+		
+		path = {
+			leads_to_tech = letro_senretsuhohei 
+			research_cost_coeff = 1
+		}
+		
+		enable_tactic = tactic_kurumagakari
+		
+		cavalry_attack_factor = 0.15
+		cavalry_defence_factor = 0.20
+
+		doctrine = yes	
+		research_cost = 4
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 8 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	letro_senretsuhohei = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { letro_artillery }
+		
+		path = {
+			leads_to_tech = letro_tank 
+			research_cost_coeff = 1
+		}
+		
+		enable_tactic = tactic_overwhelming_fire
+		enable_tactic = tactic_senretsuhohei
+		
+		category_light_infantry = {
+			soft_attack = 0.35
+			hard_attack = 0.5
+			defense = -0.25
+			default_morale = -0.2
+		}
+		out_of_supply_factor = -0.1
+		attrition = -0.05
+		Planning_speed = 0.10
+		conscription = 0.005
+
+		doctrine = yes	
+		research_cost = 4
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 10 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = FRA
+				factor = 12
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	letro_tank = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { letro_artillery }
+		
+		path = {
+			leads_to_tech = letro_tank2 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_overwhelming_fire
+		#enable_tactic = tactic_senretsuhohei
+		
+		category_all_armor = {
+			soft_attack = 0.10
+			hard_attack = 0.10
+			defense = 0.05
+		}
+
+		doctrine = yes	
+		research_cost = 4
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 12 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = FRA
+				factor = 12
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	letro_tank2 = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { letro_artillery }
+		
+		path = {
+			leads_to_tech = letro_doron 
+			research_cost_coeff = 1
+		}
+		
+		enable_tactic = tactic_blitz
+		
+		category_all_armor = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			defense = 0.10
+		}
+
+		doctrine = yes	
+		research_cost = 4
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 14 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = FRA
+				factor = 12
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	letro_doron = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { letro_artillery }
+		
+		path = {
+			leads_to_tech = letro_stealth 
+			research_cost_coeff = 1
+		}
+		
+		enable_tactic = tactic_letro_doron
+		
+		category_all_infantry = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.50
+			ap_attack = 0.35
+		}
+		category_line_artillery = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.50
+			ap_attack = 0.35
+		}
+		category_all_armor = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.50
+			ap_attack = 0.35
+		}
+		army_bonus_air_superiority_factor = 0.20
+		research_speed_factor = 0.05
+
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 16 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = FRA
+				factor = 12
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	letro_stealth = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 1500
+		
+		#xor = { letro_artillery }
+		
+		path = {
+			#leads_to_tech = wrestling_kiwami 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_overwhelming_fire
+		#enable_tactic = tactic_senretsuhohei
+		
+		category_all_infantry = {
+			defense = 0.35
+			entrenchment = 8
+			hardness = 0.5
+		}
+		category_line_artillery = {
+			defense = 0.35
+			entrenchment = 8
+			hardness = 0.5
+		}
+		category_all_armor = {
+			defense = 0.35
+			entrenchment = 8
+			hardness = 0.5
+		}
+		army_bonus_air_superiority_factor = 0.20
+		enemy_army_bonus_air_superiority_factor = -0.30
+		research_speed_factor = 0.15
+
+		doctrine = yes	
+		research_cost = 5.5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 18 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_letro_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = FRA
+				factor = 22
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	#########Last Battle Doctrine################
+	last_battle = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		xor = { letro_battle world_hero magic_power }
+		
+		path = {
+			leads_to_tech = last_battle_gekikou 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_overwhelming_fire
+		#enable_tactic = tactic_senretsuhohei
+		
+		conscription = -0.005
+		Planning_speed = 0.25
+		max_planning = 0.50
+		army_org = 10
+
+		doctrine = yes	
+		research_cost = 3.5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 0 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 5 
+			modifier = {
+				tag = SWI
+				factor = 25
+			}
+			modifier = {
+				tag = SIK
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	last_battle_gekikou = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		#xor = { letro_artillery }
+		
+		path = {
+			leads_to_tech = last_battle_lavos 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_overwhelming_fire
+		#enable_tactic = tactic_senretsuhohei
+		
+		conscription = -0.005
+		invasion_preparation = -0.3
+		army_attack_factor = 0.25
+		army_defence_factor = 0.25
+		army_speed_factor = 0.05
+		attrition = 0.15
+		opinion_gain_monthly_same_ideology_factor = -0.20
+
+		doctrine = yes	
+		research_cost = 4.5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 2 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = ITA
+				factor = 25
+			}
+			modifier = {
+				tag = SOV
+				factor = 25
+			}
+			modifier = {
+				tag = POL
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	last_battle_lavos = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		#xor = { letro_artillery }
+		
+		path = {
+			leads_to_tech = last_battle_missing 
+			research_cost_coeff = 1
+		}
+		
+		enable_tactic = tactic_lavos
+		
+		conscription = -0.005
+		political_power_factor  = -0.10
+		army_artillery_attack_factor = 0.35
+		army_artillery_defence_factor = 0.30
+		category_artillery = {
+			soft_attack = 0.15
+			hard_attack = 0.20
+			air_attack = 0.45
+			max_organisation = 8
+			defense = 0.25
+		}
+		category_line_artillery = {
+			soft_attack = 0.15
+			hard_attack = 0.20
+			air_attack = 0.45
+			max_organisation = 8
+			defense = 0.25
+		}
+
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 4 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = ITA
+				factor = 25
+			}
+			modifier = {
+				tag = SOV
+				factor = 25
+			}
+			modifier = {
+				tag = POL
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	
+	
+	last_battle_missing = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		#xor = { letro_artillery }
+		
+		path = {
+			leads_to_tech = last_battle_niconico 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = last_battle_jyunko 
+			research_cost_coeff = 1
+		}
+		
+		enable_tactic = tactic_missing
+		
+		conscription = -0.005
+		political_power_factor  = -0.10
+		army_armor_attack_factor = 0.35
+		army_armor_defence_factor  = 0.30
+		category_all_armor = {
+			soft_attack = 0.15
+			hard_attack = 0.20
+			air_attack = 0.45
+			max_organisation = 8
+		}
+
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 6 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = ITA
+				factor = 25
+			}
+			modifier = {
+				tag = SOV
+				factor = 25
+			}
+			modifier = {
+				tag = POL
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	
+	last_battle_niconico = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		xor = { last_battle_jyunko }
+		
+		path = {
+			leads_to_tech = last_battle_support 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_missing
+		
+		conscription = -0.005
+		political_power_factor  = -0.10
+		army_armor_attack_factor = 0.35
+		army_armor_defence_factor  = 0.30
+		category_all_armor = {
+			soft_attack = 0.15
+			hard_attack = 0.20
+			air_attack = 0.45
+			max_organisation = 8
+		}
+
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 8 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			modifier = {
+				tag = POL
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	
+	last_battle_jyunko = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		xor = { last_battle_niconico }
+		
+		path = {
+			leads_to_tech = last_battle_support 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_missing
+		
+		political_power_factor  = -0.10
+		army_armor_attack_factor = 0.10
+		army_armor_defence_factor  = 0.10
+		category_all_armor = {
+			defense = 0.35
+			hardness = 0.20
+			ap_attack = 0.25
+			max_organisation = 8
+		}
+
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 8 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = ITA
+				factor = 25
+			}
+			modifier = {
+				tag = SOV
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	last_battle_support = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		#xor = { last_battle_niconico }
+		
+		path = {
+			leads_to_tech = last_battle_yaju 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = last_battle_udk 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_missing
+		
+		category_support_battalions = {
+			defense = 0.1
+			max_organisation = 15
+			soft_attack = 0.1
+			hard_attack = 0.1
+		}
+
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 10 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = ITA
+				factor = 25
+			}
+			modifier = {
+				tag = SOV
+				factor = 25
+			}
+			modifier = {
+				tag = POL
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	last_battle_yaju = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		xor = { last_battle_udk }
+		
+		path = {
+			leads_to_tech = last_battle_support2 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_missing
+		
+		category_all_infantry = {
+			defense = 0.15
+			max_organisation = 15
+			soft_attack = 0.15
+			hard_attack = 0.15
+		}
+
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 12 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			modifier = {
+				tag = POL
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	last_battle_udk = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		xor = { last_battle_yaju }
+		
+		path = {
+			leads_to_tech = last_battle_support2 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_missing
+		
+		category_all_armor = {
+			defense = 0.15
+			max_organisation = 8
+			soft_attack = 0.2
+			hard_attack = 0.2
+		}
+
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 12 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = ITA
+				factor = 25
+			}
+			modifier = {
+				tag = SOV
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	last_battle_support2 = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		#xor = { last_battle_yaju }
+		
+		path = {
+			leads_to_tech = last_battle_go 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = last_battle_swk
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_missing
+		
+		category_support_battalions = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.15
+		}
+
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 14 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = ITA
+				factor = 25
+			}
+			modifier = {
+				tag = SOV
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	last_battle_go = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		xor = { last_battle_swk }
+		
+		path = {
+			leads_to_tech = last_battle_final 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_missing
+		
+		army_attack_factor = 0.20
+		army_defence_factor = 0.20
+		army_speed_factor = 0.05
+
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = -2 y = 16 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			modifier = {
+				tag = POL
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	last_battle_swk = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		xor = { last_battle_go }
+		
+		path = {
+			leads_to_tech = last_battle_final 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_missing
+		
+		special_forces_attack_factor = 0.40
+		special_forces_defence_factor = 0.40
+		army_bonus_air_superiority_factor = 0.05
+		enemy_army_bonus_air_superiority_factor = -0.05
+
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 2 y = 16 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+			modifier = {
+				tag = ITA
+				factor = 25
+			}
+			modifier = {
+				tag = SOV
+				factor = 25
+			}
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	last_battle_final = {
+		
+		xp_research_type = army
+		xp_unlock_cost = 2000
+		
+		#xor = { last_battle_go }
+		
+		path = {
+			#leads_to_tech = wrestling_kiwami 
+			research_cost_coeff = 1
+		}
+		
+		#enable_tactic = tactic_missing
+		
+		conscription = 0.025
+		political_power_factor = 0.40
+		army_core_attack_factor = 0.35
+		army_core_defence_factor = 0.30
+		training_time_army_factor = -0.1
+		army_attack_factor = 0.25
+		army_defence_factor = 0.25
+		
+		
+		doctrine = yes	
+		research_cost = 5
+
+		folder = {
+			name = HoC_land_doctrine_folder
+			position = { x = 0 y = 18 }
+		}
+		
+		categories = {
+			HoC_land_doctrine
+			cat_last_battle
+		}
+		
+		ai_will_do = {
+			factor = 20 
+			
+		}
+		
+		ai_research_weights = {
+			
+		}
+	}
+	
+	
+	
+	
+	
+
+}

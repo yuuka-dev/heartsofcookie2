@@ -1,0 +1,2055 @@
+hoc_dicision = {
+
+
+
+
+	jyunko1 = {#酷使夢想
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = CHI
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = CHI
+				has_global_flag = jyunko_flag2
+				controls_state = 613
+				difficulty < 4
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 150
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+		hidden_effect = {
+			load_oob = jyunko_boss3
+			load_oob = jyunko_boss3
+			load_oob = jyunko_boss
+			}
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	
+	jyunko1_ex = {#酷使夢想
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = CHI
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = CHI
+				has_global_flag = jyunko_flag2
+				controls_state = 613
+				OR = { 
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO
+					}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+					}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA
+					}
+				}
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 100
+		days_remove = 80
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+		hidden_effect = {
+			load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				}
+			}
+		
+		ai_will_do = {
+			factor = 30
+			
+		}
+	}
+	
+	
+	jyunko1_ex2 = {#酷使夢想
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = CHI
+				num_divisions < 1000
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = CHI
+				has_global_flag = jyunko_flag2
+				controls_state = 613
+				OR = { 
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO
+					}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+					}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA
+					}
+				}
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 100
+		days_remove = 25
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+		hidden_effect = {
+			load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				}
+			}
+		
+		ai_will_do = {
+			factor = 50
+			
+		}
+	}
+	
+
+	jyunko2 = {#掌の純光
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = CHI
+				has_war = yes
+				NOT = { has_global_flag = jyunko_flag5 }
+				has_global_flag = cutin_anime_true
+				
+		}
+		
+		visible = {#ディシジョンが見える条件
+				tag = CHI
+				has_global_flag = jyunko_flag2
+				NOT = { has_country_flag = jyunko_tenohira_koudou }
+				NOT = { has_global_flag = jyunko_zako }
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		
+		cost = 50
+		days_remove = 25
+		days_re_enable = 0
+		
+		
+		
+		modifier = {
+			political_power_factor = 0.50
+			army_attack_factor = 0.75
+			army_defence_factor = 0.75
+			army_speed_factor = 0.05
+			training_time_army_factor = -0.25
+		}
+		
+		complete_effect = {
+			every_enemy_country = { if = { limit = { NOT = { has_idea = jyunko_6 } }
+				country_event = { id = h_boss.4 hours = 15 } }
+				}
+				
+				
+				#カットイン演出用イベントセット
+				hidden_effect = {
+					country_event = { id = hoc_cutin.2 hours = 1 }
+					}
+				hidden_effect = { #名前識別用フラグ
+					set_global_flag = JNK_cutin_true_tenohira
+					}
+				#カットイン演出用イベントセット	ここまで	
+				
+				clr_global_flag = cutin_anime_true
+					
+				
+				
+					
+		}
+		
+		
+		remove_effect = {
+               set_country_flag = jyunko_tenohira_koudou
+          }
+		
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	jyunko7 = {#掌の純光
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = CHI
+				has_war = yes
+				has_global_flag = cutin_anime_true
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = CHI
+				NOT = { has_country_flag = jyunko_tenohira_koudou }
+				NOT = { has_global_flag = jyunko_zako }
+				has_global_flag = jyunko_flag5
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 150
+		days_remove = 10
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			every_enemy_country = { if = { limit = { NOT = { has_idea = jyunko_6 } }
+				country_event = { id = h_boss.4 hours = 15 } }
+				}
+				
+				
+				
+				
+				#カットイン演出用イベントセット
+				hidden_effect = {
+					country_event = { id = hoc_cutin.2 hours = 1 }
+					}
+				hidden_effect = { #名前識別用フラグ
+					set_global_flag = JNK_cutin_true_tenohira
+					}
+				#カットイン演出用イベントセット	ここまで	
+				
+				clr_global_flag = cutin_anime_true
+				
+				
+				
+		}
+		
+		remove_effect = {
+               set_country_flag = jyunko_tenohira_koudou
+          }
+		
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	jyunko3 = {#地上穢の純化
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = CHI
+				has_war = yes
+				has_global_flag = cutin_anime_true
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = CHI
+				has_war = yes
+				has_global_flag = jyunko_flag2
+				has_country_flag = jyunko_tenohira_koudou
+				NOT = { has_global_flag = jyunko_zako }
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 20
+		days_re_enable = 0
+		
+		modifier = {
+			political_power_factor = 0.50
+			army_attack_factor = 0.75
+			army_defence_factor = 0.75
+			army_speed_factor = 0.05
+			training_time_army_factor = -0.25
+		}
+		
+		complete_effect = {
+			every_enemy_country = { if = { limit = { has_idea = jyunko_5 }
+				country_event = { id = h_boss.5 hours = 15 }
+					}
+				}
+				#カットイン演出用イベントセット
+				hidden_effect = {
+					country_event = { id = hoc_cutin.3 hours = 1 }
+					}
+				hidden_effect = { #名前識別用フラグ
+					set_global_flag = JNK_cutin_true_kegare
+					}
+				clr_global_flag = cutin_anime_true
+				#カットイン演出用イベントセット	ここまで
+		}
+		
+		
+		remove_effect = {
+              clr_country_flag = jyunko_tenohira_koudou
+          }
+		
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	
+	jyunko10 = {#震え凍える星
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = CHI
+				has_war = yes
+				has_global_flag = cutin_anime_true
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = CHI
+				#NOT = { has_country_flag = jyunko_tenohira_koudou }
+				has_global_flag = jyunko_flag2
+				NOT = { has_global_flag = jyunko_zako }
+				OR = {
+				has_global_flag = jyunko_flag5
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO
+					}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+					}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA
+					}
+					}
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 175
+		days_remove = 50
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			every_enemy_country = { if = { limit = { NOT = { has_idea = jyunko_8 } }
+				country_event = { id = h_boss.26 hours = 15 } }
+				}
+				
+				
+				
+				
+				#カットイン演出用イベントセット
+				hidden_effect = {
+					country_event = { id = hoc_cutin.4 hours = 1 }
+					}
+				hidden_effect = { #名前識別用フラグ
+					set_global_flag = JNK_cutin_true_hurue
+					}
+				#カットイン演出用イベントセット	ここまで	
+				
+				clr_global_flag = cutin_anime_true
+				
+				
+				
+		}
+		
+		remove_effect = {
+          }
+		
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	jyunko11 = {#掌の純光をくらった国家専用
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				has_idea = jyunko_8
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_idea = jyunko_8
+				has_global_flag = jyunko_flag2
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 250
+		days_remove = 0
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			remove_ideas = jyunko_8
+			hidden_effect = {
+			sound_effect = command_power_ability_offensive
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+			}
+	}
+	
+	
+	jyunko5 = {#モード解除
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = CHI
+				has_war = no
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = CHI
+				has_global_flag = jyunko_flag2
+				has_country_flag = jyunko_tenohira_koudou
+				has_war = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			clr_country_flag = jyunko_tenohira_koudou
+		}
+		
+		ai_will_do = {
+			factor = 50
+			
+		}
+	}
+	
+	
+	
+	jyunko4 = {#掌の純光をくらった国家専用
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				has_idea = jyunko_5
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_idea = jyunko_5
+				has_global_flag = jyunko_flag2
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 100
+		days_remove = 0
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			remove_ideas = jyunko_5
+			hidden_effect = {
+			sound_effect = command_power_ability_offensive
+			}
+			CHI = { add_to_variable = { var = jyunko_status value = -50 } }
+			if = { limit = { check_variable = { CHI.jyunko_status < 1 }  NOT = { has_global_flag = jyunko_zako } }
+				hidden_effect = {
+					CHI = { country_event = { id = h_boss.6 days = 0 } }
+							}
+					}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+			}
+	}
+	
+	
+	
+	jyunko6 = {#原始の神霊界
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = CHI
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = CHI
+				has_global_flag = jyunko_flag2
+				NOT = { has_country_flag = jyunko_zako }
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 90
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			add_political_power = 500
+		}
+		
+		ai_will_do = {
+			factor = 50
+			
+		}
+	}
+	
+	jyunko8 = {#うどんちゃ～ん？
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件 
+				tag = CHI
+				OR = {
+				NOT = { has_war_with = PRC }
+				PRC = { has_capitulated = yes }
+				}
+				OR = {
+				date > 1938.3.22
+				CHI = { surrender_progress> 0.1 }
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = CHI
+				has_global_flag = jyunko_flag2
+				#NOT = { has_country_flag = jyunko_zako }
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		days_remove = 180
+		
+		modifier = {
+			industrial_capacity_factory = 1
+			industrial_capacity_dockyard = 1
+			production_speed_buildings_factor = 0.5
+			research_speed_factor = 0.20
+			nuclear_production_factor = 10
+		}
+		fixed_random_seed = no
+		complete_effect = {
+		if = { limit = { NOT = { has_war_with = ENG } ENG = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ENG }
+			}
+		if = { limit = { NOT = { has_war_with = SOV } SOV = { exists = yes } }
+			declare_war_on = {type = annex_everything target = SOV }
+			}
+		if = { limit = { NOT = { has_war_with = JAP } JAP = { exists = yes } }
+			declare_war_on = {type = annex_everything target = JAP }
+			}
+		if = { limit = { NOT = { has_war_with = GER } GER = { exists = yes } }
+			declare_war_on = {type = annex_everything target = GER }
+			}
+		if = { limit = { NOT = { has_war_with = ITA } ITA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ITA }
+			}
+		if = { limit = { NOT = { has_war_with = USA } USA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = USA }
+			}
+		if = { limit = { NOT = { has_war_with = BNK } BNK = { exists = yes } }
+			declare_war_on = {type = annex_everything target = BNK }
+			}
+		if = { limit = { NOT = { has_war_with = TUR } TUR = { exists = yes } }	
+			declare_war_on = {type = annex_everything target = TUR }
+			}
+		if = { limit = { NOT = { has_war_with = ISR } ISR = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ISR }
+			}
+		if = { limit = { NOT = { has_war_with = BRA } BRA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = BRA }
+			}
+		if = { limit = { NOT = { has_war_with = VIN } VIN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = VIN }
+			}
+		if = { limit = { NOT = { has_war_with = RAJ } RAJ = { exists = yes } }
+			declare_war_on = {type = annex_everything target = RAJ }
+			}
+		if = { limit = { NOT = { has_war_with = TIB } TIB = { exists = yes } }
+			declare_war_on = {type = annex_everything target = TIB }
+			}
+		if = { limit = { NOT = { has_war_with = SIK } SIK = { exists = yes } }
+			declare_war_on = {type = annex_everything target = SIK }
+			}
+		if = { limit = { NOT = { has_war_with = MON } MON = { exists = yes } }	
+			declare_war_on = {type = annex_everything target = MON }
+			}
+		if = { limit = { NOT = { has_war_with = MAN } MAN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = MAN }
+			}
+		if = { limit = { NOT = { has_war_with = ROM } ROM = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ROM }
+			}
+		if = { limit = { NOT = { has_war_with = PRC } PRC = { exists = yes } }
+			declare_war_on = {type = annex_everything target = PRC }
+			}
+		if = { limit = { NOT = { has_war_with = MEX } MEX = { exists = yes } }
+			declare_war_on = {type = annex_everything target = MEX }
+			}
+		if = { limit = { NOT = { has_war_with = TAN } TAN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = TAN }
+			}
+		if = { limit = { NOT = { has_war_with = CUB } CUB = { exists = yes } }
+			declare_war_on = {type = annex_everything target = CUB }
+			}
+		if = { limit = { NOT = { has_war_with = JKM } JKM = { exists = yes } }
+			declare_war_on = {type = annex_everything target = JKM }
+			}
+			add_political_power = 1500
+			set_global_flag = jnk_shidou
+			hidden_effect = {
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				random_enemy_country = {
+					limit = { is_ai = no } 
+						country_event = { id = h_boss.12 days = 2 }
+					}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 50			
+		}
+	}
+	
+	
+	
+	
+	jyunko9 = {#補給改善！！
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				has_global_flag = jyunko_flag2
+				has_war_with = CHI
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_global_flag = jyunko_flag2
+				has_war_with = CHI
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 150
+		days_remove = 60
+		days_re_enable = 0
+		
+		modifier = {
+			no_supply_grace = 1440
+			OUT_OF_SUPPLY_FACTOR = -0.75
+			SUPPLY_CONSUMPTION_FACTOR = -0.85
+		
+		
+		
+		}
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+			}
+	}
+	
+	
+	
+	jyunko12 = {#現代の神霊界
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = CHI
+				has_war = yes
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO
+							}
+				date > 1938.6.1
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = CHI
+				#NOT = { has_country_flag = jyunko_tenohira_koudou }
+				#NOT = { has_global_flag = jyunko_zako }
+				has_global_flag = jyunko_flag2
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO
+							}
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			CHI = { set_state_controller = 30
+						set_state_controller = 23
+						set_state_controller = 33
+						#ENG
+						set_state_controller = 136
+						set_state_controller = 120
+						set_state_controller = 133
+						set_state_controller = 121
+						#TUR
+						set_state_controller = 339
+						set_state_controller = 342
+						#ISR
+						set_state_controller = 679
+						#JAP
+						set_state_controller = 533
+						#USA
+						set_state_controller = 364
+						set_state_controller = 365
+						set_state_controller = 366
+						set_state_controller = 367
+						#BRA
+						set_state_controller = 497
+						set_state_controller = 498
+						set_state_controller = 499
+						
+						load_oob = HoC_jnk_sinsyoku
+						if = { #真・純狐フラグの場合
+							limit = { 
+								OR = { 
+									has_game_rule = {
+										rule = NICONICO_DEL
+										option = SHIN_JYUNKO
+										}
+									has_game_rule = {
+										rule = NICONICO_DEL
+										option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+										}
+									has_game_rule = {
+										rule = NICONICO_DEL
+										option = SHIN_JYUNKO_HONSYA
+										}
+									} 
+								}
+							load_oob = HoC_jnk_sinsyoku2	
+								
+							}
+							
+							add_timed_idea = {idea = jyunko_9 days = 365} 
+							hidden_effect = {
+								sound_effect = "failed"
+								}
+							news_event = { id = news2.49 }
+						
+						
+						
+						}
+						
+				#カットイン演出用イベントセット
+				hidden_effect = {
+					country_event = { id = hoc_cutin.5 hours = 1 }
+					}
+				hidden_effect = { #名前識別用フラグ
+					set_global_flag = JNK_cutin_true_gendai
+					}
+				clr_global_flag = cutin_anime_true
+				#カットイン演出用イベントセット	ここまで
+				
+		}
+		
+		remove_effect = {
+          }
+		
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	
+	
+	hent1 = {#酷使夢想
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = GRE
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = GRE
+				has_global_flag = hent_flag
+				controls_state = 47
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 150
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+		if = { limit = { has_global_flag = hent_first_flag2 }
+		hidden_effect = {
+			load_oob = hent_boss2_ex
+			load_oob = hent_boss2_ex
+			load_oob = hent_boss_ex
+			load_oob = hent_boss2_ex
+			load_oob = hent_boss2_ex
+			load_oob = hent_boss_ex
+				}
+			}
+		else = {
+			hidden_effect = {
+			load_oob = hent_boss2
+			load_oob = hent_boss2
+			load_oob = hent_boss
+			load_oob = hent_boss2
+			load_oob = hent_boss2
+			load_oob = hent_boss
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	
+	hent2 = {#きらりりゅうせいぐん
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = GRE
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = GRE
+				has_global_flag = hent_flag
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 50
+		days_remove = 60
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			add_nuclear_bombs = 50
+			hidden_effect = {
+			country_event = { id = h_boss.25 }
+			}
+		}
+		
+		ai_will_do = {
+			factor = 50
+			
+		}
+	}
+	
+	
+	
+	peace1 = {#酷使夢想
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = USA
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_global_flag = peace_flag
+				controls_state = 361
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 150
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+		if = { limit = { has_global_flag = peace_first_flag }
+			hidden_effect = {
+				load_oob = peace_boss2_ex
+				load_oob = peace_boss2_ex
+				load_oob = peace_boss_ex
+				load_oob = peace_boss2_ex
+				load_oob = peace_boss2_ex
+				load_oob = peace_boss_ex
+				}
+			}
+		else = { 
+			hidden_effect = {
+				load_oob = peace_boss2
+				load_oob = peace_boss2
+				load_oob = peace_boss
+				load_oob = peace_boss2
+				load_oob = peace_boss2
+				load_oob = peace_boss
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	
+	hent3 = {#原始の神霊界
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = GRE
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = GRE
+				has_global_flag = hent_flag
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 90
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			add_political_power = 500
+		}
+		
+		ai_will_do = {
+			factor = 50
+			
+		}
+	}
+	
+	
+	
+	peace2 = {#原始の神霊界
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = USA
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_global_flag = peace_flag
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 90
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			add_political_power = 500
+		}
+		
+		ai_will_do = {
+			factor = 50
+			
+		}
+	}
+	
+	
+	peace3 = {#宣戦布告
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = USA
+				date > 1938.3.28
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_global_flag = peace_flag
+				has_global_flag = jnk_shidou
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			if = { limit = { NOT = { has_war_with = ENG } ENG = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ENG }
+			}
+		if = { limit = { NOT = { has_war_with = SOV } SOV = { exists = yes } }
+			declare_war_on = {type = annex_everything target = SOV }
+			}
+		if = { limit = { NOT = { has_war_with = JAP } JAP = { exists = yes } }
+			declare_war_on = {type = annex_everything target = JAP }
+			}
+		if = { limit = { NOT = { has_war_with = GER } GER = { exists = yes } }
+			declare_war_on = {type = annex_everything target = GER }
+			}
+		if = { limit = { NOT = { has_war_with = ITA } ITA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ITA }
+			}
+		if = { limit = { NOT = { has_war_with = BNK } BNK = { exists = yes } }
+			declare_war_on = {type = annex_everything target = BNK }
+			}
+		if = { limit = { NOT = { has_war_with = TUR } TUR = { exists = yes } }	
+			declare_war_on = {type = annex_everything target = TUR }
+			}
+		if = { limit = { NOT = { has_war_with = ISR } ISR = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ISR }
+			}
+		if = { limit = { NOT = { has_war_with = BRA } BRA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = BRA }
+			}
+		if = { limit = { NOT = { has_war_with = VIN } VIN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = VIN }
+			}
+		if = { limit = { NOT = { has_war_with = RAJ } RAJ = { exists = yes } }
+			declare_war_on = {type = annex_everything target = RAJ }
+			}
+		if = { limit = { NOT = { has_war_with = TIB } TIB = { exists = yes } }
+			declare_war_on = {type = annex_everything target = TIB }
+			}
+		if = { limit = { NOT = { has_war_with = SIK } SIK = { exists = yes } }
+			declare_war_on = {type = annex_everything target = SIK }
+			}
+		if = { limit = { NOT = { has_war_with = MON } MON = { exists = yes } }	
+			declare_war_on = {type = annex_everything target = MON }
+			}
+		if = { limit = { NOT = { has_war_with = MAN } MAN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = MAN }
+			}
+		if = { limit = { NOT = { has_war_with = ROM } ROM = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ROM }
+			}
+		if = { limit = { NOT = { has_war_with = PRC } PRC = { exists = yes } }
+			declare_war_on = {type = annex_everything target = PRC }
+			}
+		}
+		
+		ai_will_do = {
+			factor = 50
+			
+		}
+	}
+	
+	
+	
+	hent4 = {#宣戦布告
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = GRE
+				date > 1938.3.28
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = GRE
+				has_global_flag = hent_flag
+				has_global_flag = jnk_shidou
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			if = { limit = { NOT = { has_war_with = ENG } ENG = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ENG }
+			}
+		if = { limit = { NOT = { has_war_with = SOV } SOV = { exists = yes } }
+			declare_war_on = {type = annex_everything target = SOV }
+			}
+		if = { limit = { NOT = { has_war_with = JAP } JAP = { exists = yes } }
+			declare_war_on = {type = annex_everything target = JAP }
+			}
+		if = { limit = { NOT = { has_war_with = GER } GER = { exists = yes } }
+			declare_war_on = {type = annex_everything target = GER }
+			}
+		if = { limit = { NOT = { has_war_with = ITA } ITA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ITA }
+			}
+		if = { limit = { NOT = { has_war_with = BNK } BNK = { exists = yes } }
+			declare_war_on = {type = annex_everything target = BNK }
+			}
+		if = { limit = { NOT = { has_war_with = TUR } TUR = { exists = yes } }	
+			declare_war_on = {type = annex_everything target = TUR }
+			}
+		if = { limit = { NOT = { has_war_with = ISR } ISR = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ISR }
+			}
+		if = { limit = { NOT = { has_war_with = BRA } BRA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = BRA }
+			}
+		if = { limit = { NOT = { has_war_with = VIN } VIN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = VIN }
+			}
+		if = { limit = { NOT = { has_war_with = RAJ } RAJ = { exists = yes } }
+			declare_war_on = {type = annex_everything target = RAJ }
+			}
+		if = { limit = { NOT = { has_war_with = TIB } TIB = { exists = yes } }
+			declare_war_on = {type = annex_everything target = TIB }
+			}
+		if = { limit = { NOT = { has_war_with = SIK } SIK = { exists = yes } }
+			declare_war_on = {type = annex_everything target = SIK }
+			}
+		if = { limit = { NOT = { has_war_with = MON } MON = { exists = yes } }	
+			declare_war_on = {type = annex_everything target = MON }
+			}
+		if = { limit = { NOT = { has_war_with = MAN } MAN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = MAN }
+			}
+		if = { limit = { NOT = { has_war_with = ROM } ROM = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ROM }
+			}
+		if = { limit = { NOT = { has_war_with = PRC } PRC = { exists = yes } }
+			declare_war_on = {type = annex_everything target = PRC }
+			}
+		}
+		
+		ai_will_do = {
+			factor = 50
+			
+		}
+	}
+	
+	
+	
+	
+	peace_first = {#クラウンピース単独宣戦布告
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = USA
+				OR = {
+				date > 1938.3.22
+				USA = { surrender_progress> 0.1 }
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_global_flag = crown_first_flag
+				has_global_flag = peace_flag
+				#NOT = { has_country_flag = jyunko_zako }
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		days_remove = 180
+		
+		modifier = {
+			industrial_capacity_factory = 1
+			industrial_capacity_dockyard = 1
+			production_speed_buildings_factor = 0.5
+			research_speed_factor = 0.20
+			nuclear_production_factor = 10
+		}
+		fixed_random_seed = no
+		complete_effect = {
+		if = { limit = { NOT = { has_war_with = ENG } ENG = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ENG }
+			}
+		if = { limit = { NOT = { has_war_with = SOV } SOV = { exists = yes } }
+			declare_war_on = {type = annex_everything target = SOV }
+			}
+		if = { limit = { NOT = { has_war_with = JAP } JAP = { exists = yes } }
+			declare_war_on = {type = annex_everything target = JAP }
+			}
+		if = { limit = { NOT = { has_war_with = GER } GER = { exists = yes } }
+			declare_war_on = {type = annex_everything target = GER }
+			}
+		if = { limit = { NOT = { has_war_with = ITA } ITA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ITA }
+			}
+		if = { limit = { NOT = { has_war_with = USA } USA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = USA }
+			}
+		if = { limit = { NOT = { has_war_with = BNK } BNK = { exists = yes } }
+			declare_war_on = {type = annex_everything target = BNK }
+			}
+		if = { limit = { NOT = { has_war_with = TUR } TUR = { exists = yes } }	
+			declare_war_on = {type = annex_everything target = TUR }
+			}
+		if = { limit = { NOT = { has_war_with = ISR } ISR = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ISR }
+			}
+		if = { limit = { NOT = { has_war_with = BRA } BRA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = BRA }
+			}
+		if = { limit = { NOT = { has_war_with = VIN } VIN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = VIN }
+			}
+		if = { limit = { NOT = { has_war_with = RAJ } RAJ = { exists = yes } }
+			declare_war_on = {type = annex_everything target = RAJ }
+			}
+		if = { limit = { NOT = { has_war_with = TIB } TIB = { exists = yes } }
+			declare_war_on = {type = annex_everything target = TIB }
+			}
+		if = { limit = { NOT = { has_war_with = SIK } SIK = { exists = yes } }
+			declare_war_on = {type = annex_everything target = SIK }
+			}
+		if = { limit = { NOT = { has_war_with = MON } MON = { exists = yes } }	
+			declare_war_on = {type = annex_everything target = MON }
+			}
+		if = { limit = { NOT = { has_war_with = MAN } MAN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = MAN }
+			}
+		if = { limit = { NOT = { has_war_with = ROM } ROM = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ROM }
+			}
+		if = { limit = { NOT = { has_war_with = PRC } PRC = { exists = yes } }
+			declare_war_on = {type = annex_everything target = PRC }
+			}
+		if = { limit = { NOT = { has_war_with = MEX } MEX = { exists = yes } }
+			declare_war_on = {type = annex_everything target = MEX }
+			}
+		if = { limit = { NOT = { has_war_with = TAN } TAN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = TAN }
+			}
+		if = { limit = { NOT = { has_war_with = CUB } CUB = { exists = yes } }
+			declare_war_on = {type = annex_everything target = CUB }
+			}
+			add_political_power = 1500
+			set_global_flag = peace_shidou
+			hidden_effect = { 
+				random_enemy_country = {
+					limit = { is_ai = no } 
+						country_event = { id = h_boss.31 days = 2 }
+					}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 50			
+		}
+	}
+	
+	
+	
+	
+	hent_first = {#ヘカーティア単独宣戦布告
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = GRE
+				OR = {
+				date > 1938.3.22
+				GRE = { surrender_progress> 0.1 }
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = GRE
+				has_global_flag = hent_first_flag
+				has_global_flag = hent_flag
+				#NOT = { has_country_flag = jyunko_zako }
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		days_remove = 180
+		
+		modifier = {
+			industrial_capacity_factory = 1
+			industrial_capacity_dockyard = 1
+			production_speed_buildings_factor = 0.5
+			research_speed_factor = 0.20
+			nuclear_production_factor = 10
+		}
+		fixed_random_seed = no
+		complete_effect = {
+		if = { limit = { NOT = { has_war_with = ENG } ENG = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ENG }
+			}
+		if = { limit = { NOT = { has_war_with = SOV } SOV = { exists = yes } }
+			declare_war_on = {type = annex_everything target = SOV }
+			}
+		if = { limit = { NOT = { has_war_with = JAP } JAP = { exists = yes } }
+			declare_war_on = {type = annex_everything target = JAP }
+			}
+		if = { limit = { NOT = { has_war_with = GER } GER = { exists = yes } }
+			declare_war_on = {type = annex_everything target = GER }
+			}
+		if = { limit = { NOT = { has_war_with = ITA } ITA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ITA }
+			}
+		if = { limit = { NOT = { has_war_with = USA } USA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = USA }
+			}
+		if = { limit = { NOT = { has_war_with = BNK } BNK = { exists = yes } }
+			declare_war_on = {type = annex_everything target = BNK }
+			}
+		if = { limit = { NOT = { has_war_with = TUR } TUR = { exists = yes } }	
+			declare_war_on = {type = annex_everything target = TUR }
+			}
+		if = { limit = { NOT = { has_war_with = ISR } ISR = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ISR }
+			}
+		if = { limit = { NOT = { has_war_with = BRA } BRA = { exists = yes } }
+			declare_war_on = {type = annex_everything target = BRA }
+			}
+		if = { limit = { NOT = { has_war_with = VIN } VIN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = VIN }
+			}
+		if = { limit = { NOT = { has_war_with = RAJ } RAJ = { exists = yes } }
+			declare_war_on = {type = annex_everything target = RAJ }
+			}
+		if = { limit = { NOT = { has_war_with = TIB } TIB = { exists = yes } }
+			declare_war_on = {type = annex_everything target = TIB }
+			}
+		if = { limit = { NOT = { has_war_with = SIK } SIK = { exists = yes } }
+			declare_war_on = {type = annex_everything target = SIK }
+			}
+		if = { limit = { NOT = { has_war_with = MON } MON = { exists = yes } }	
+			declare_war_on = {type = annex_everything target = MON }
+			}
+		if = { limit = { NOT = { has_war_with = MAN } MAN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = MAN }
+			}
+		if = { limit = { NOT = { has_war_with = ROM } ROM = { exists = yes } }
+			declare_war_on = {type = annex_everything target = ROM }
+			}
+		if = { limit = { NOT = { has_war_with = PRC } PRC = { exists = yes } }
+			declare_war_on = {type = annex_everything target = PRC }
+			}
+		if = { limit = { NOT = { has_war_with = MEX } MEX = { exists = yes } }
+			declare_war_on = {type = annex_everything target = MEX }
+			}
+		if = { limit = { NOT = { has_war_with = TAN } TAN = { exists = yes } }
+			declare_war_on = {type = annex_everything target = TAN }
+			}
+		if = { limit = { NOT = { has_war_with = CUB } CUB = { exists = yes } }
+			declare_war_on = {type = annex_everything target = CUB }
+			}
+			add_political_power = 1500
+			set_global_flag = hkt_shidou
+			hidden_effect = { 
+				random_enemy_country = {
+					limit = { is_ai = no } 
+						country_event = { id = h_boss.30 days = 2 }
+					}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 50			
+		}
+	}
+	
+	
+	hent_first_1 = {#月「アポロ反射鏡」
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = GRE
+				#has_global_flag = hent_flag
+				has_war = no
+				has_global_flag = cutin_anime_true
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = GRE
+				has_global_flag = hent_flag
+				has_war = no
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		
+		cost = 150
+		days_remove = 90
+		days_re_enable = 0
+		
+		fixed_random_seed = no
+		
+		
+		
+		modifier = {
+			political_power_factor = 0.50
+			army_attack_factor = 0.75
+			army_defence_factor = 0.75
+			army_speed_factor = 0.05
+			training_time_army_factor = -0.25
+		}
+		
+		complete_effect = {
+		hidden_effect = {
+			random_list = {
+				34 = {
+					every_country = { if = { limit = { has_government = fascism NOT = { tag = GRE } }
+						country_event = { id = h_boss.110 hours = 24 } }
+						}
+					}
+				33 = {
+					every_country = { if = { limit = { has_government = communism NOT = { tag = GRE } }
+						country_event = { id = h_boss.110 hours = 24 } }
+						}
+					}
+				33 = {
+					every_country = { if = { limit = { has_government = democratic NOT = { tag = GRE } }
+						country_event = { id = h_boss.110 hours = 24 } }
+						}
+					}
+				}
+			}
+				
+				
+				#カットイン演出用イベントセット
+				hidden_effect = {
+					country_event = { id = hoc_cutin.6 hours = 1 }
+					}
+				hidden_effect = { #名前識別用フラグ
+					set_global_flag = HEKA_cutin_true_aporo
+					}
+				#カットイン演出用イベントセット	ここまで	
+				
+				clr_global_flag = cutin_anime_true
+					
+					
+					
+		}
+		
+		
+		remove_effect = {
+          
+          }
+		
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	
+	
+	hent_first_2 = {#異界「地獄のノンイデアル弾幕」
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = GRE
+				#has_global_flag = hent_flag
+				has_war = yes
+				has_global_flag = cutin_anime_true
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = GRE
+				has_global_flag = hent_flag
+				has_war = yes
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		
+		cost = 333
+		days_remove = 90
+		days_re_enable = 0
+		
+		fixed_random_seed = no
+		
+		
+		
+		modifier = {
+			political_power_factor = 0.50
+			army_attack_factor = 0.75
+			army_defence_factor = 0.75
+			army_speed_factor = 0.05
+			training_time_army_factor = -0.25
+		}
+		
+		complete_effect = {
+			add_timed_idea = {idea = hent_jigoku days = 60}
+			every_enemy_country = { if = { limit = { NOT = { tag = GRE } is_ai = no }
+				country_event = { id = h_boss.111 hours = 24 } }
+				}
+				
+				
+				#カットイン演出用イベントセット
+				hidden_effect = {
+					country_event = { id = hoc_cutin.7 hours = 1 }
+					}
+				hidden_effect = { #名前識別用フラグ
+					set_global_flag = HEKA_cutin_true_jigoku
+					}
+				#カットイン演出用イベントセット	ここまで	
+				
+				clr_global_flag = cutin_anime_true
+					
+					
+					
+		}
+		
+		
+		remove_effect = {
+          
+          }
+		
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	
+	
+	hent_first_3 = {#月「ルナティックインパクト」
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = GRE
+				#has_global_flag = hent_flag
+				has_war = yes
+				has_global_flag = cutin_anime_true
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = GRE
+				has_global_flag = hent_flag
+				has_war = yes
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		
+		cost = 150
+		days_remove = 60
+		days_re_enable = 0
+		
+		fixed_random_seed = no
+		
+		
+		
+		modifier = {
+			political_power_factor = 0.50
+			army_attack_factor = 0.75
+			army_defence_factor = 0.75
+			army_speed_factor = 0.05
+			training_time_army_factor = -0.25
+		}
+		
+		complete_effect = {
+			#add_timed_idea = {idea = hent_jigoku days = 60}
+			every_enemy_country = { if = { limit = { NOT = { tag = GRE } }
+				country_event = { id = h_boss.112 hours = 24 } }
+				}
+				
+				
+				#カットイン演出用イベントセット
+				hidden_effect = {
+					country_event = { id = hoc_cutin.8 hours = 1 }
+					}
+				hidden_effect = { #名前識別用フラグ
+					set_global_flag = HEKA_cutin_true_luna
+					}
+				#カットイン演出用イベントセット	ここまで	
+				
+				clr_global_flag = cutin_anime_true
+					
+					
+					
+		}
+		
+		
+		remove_effect = {
+          
+          }
+		
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	
+	hent_first_3_kaijo = {#掌の純光をくらった国家専用
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				has_idea = hent_luna
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_idea = hent_luna
+				has_global_flag = hent_flag
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 350
+		days_remove = 0
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			remove_ideas = hent_luna
+			hidden_effect = {
+			sound_effect = command_power_ability_offensive
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+			}
+	}
+	
+	
+	
+	
+	crown_first_1 = {#獄符「ヘルエクリプス」
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = USA
+				#has_global_flag = peace_flag
+				#has_war = no
+				has_global_flag = cutin_anime_true
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_global_flag = peace_flag
+				#has_war = no
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		
+		cost = 0
+		days_remove = 270
+		days_re_enable = 0
+		
+		fixed_random_seed = no
+		
+		
+		
+		modifier = {
+			political_power_factor = 0.50
+			army_attack_factor = 0.75
+			army_defence_factor = 0.75
+			army_speed_factor = 0.05
+			training_time_army_factor = -0.25
+		}
+		
+		complete_effect = {
+		every_country = { if = { limit = { NOT = { tag = USA } }
+				country_event = { id = h_boss.211 hours = 24 } }
+				}
+				
+				
+				#カットイン演出用イベントセット
+				hidden_effect = {
+					country_event = { id = hoc_cutin.9 hours = 1 }
+					}
+				hidden_effect = { #名前識別用フラグ
+					set_global_flag = CROWN_cutin_true_hell
+					}
+				#カットイン演出用イベントセット	ここまで	
+				
+				clr_global_flag = cutin_anime_true
+					
+					
+					
+		}
+		
+		
+		
+		remove_effect = {
+          
+          }
+		
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	
+	
+	crown_first_2 = {#獄炎「補給の獄意」
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = USA
+				#has_global_flag = peace_flag
+				has_war = yes
+				has_global_flag = cutin_anime_true
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_global_flag = peace_flag
+				#has_war = no
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		
+		cost = 333
+		days_remove = 90
+		days_re_enable = 0
+		
+		fixed_random_seed = no
+		
+		
+		
+		modifier = {
+			political_power_factor = 0.50
+			army_attack_factor = 0.75
+			army_defence_factor = 0.75
+			army_speed_factor = 0.05
+			training_time_army_factor = -0.25
+		}
+		
+		complete_effect = {
+			every_enemy_country = { if = { limit = { NOT = { tag = USA } }
+				country_event = { id = h_boss.212 hours = 24 } }
+				}
+				
+				
+				#カットイン演出用イベントセット
+				hidden_effect = {
+					country_event = { id = hoc_cutin.10 hours = 1 }
+					}
+				hidden_effect = { #名前識別用フラグ
+					set_global_flag = CROWN_cutin_true_gokui
+					}
+				#カットイン演出用イベントセット	ここまで	
+				
+				clr_global_flag = cutin_anime_true
+					
+					
+					
+		}
+		
+		
+		remove_effect = {
+          
+          }
+		
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	
+	crown_first_2_kaijo = {#掌の純光をくらった国家専用
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				has_idea = crown_hell2
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_idea = crown_hell2
+				has_global_flag = peace_flag
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 150
+		days_remove = 0
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			remove_ideas = crown_hell2
+			hidden_effect = {
+			sound_effect = command_power_ability_offensive
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+			}
+	}
+	
+	
+	
+	
+	
+	crown_first_3 = {#「アポロ捏造説」
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = USA
+				#has_global_flag = peace_flag
+				has_war = yes
+				has_global_flag = cutin_anime_true
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_global_flag = peace_flag
+				#has_war = no
+				is_puppet = no
+				has_capitulated = no
+		}
+		
+		#fire_only_once = yes
+		
+		
+		cost = 0
+		days_remove = 120
+		days_re_enable = 0
+		
+		fixed_random_seed = no
+		
+		
+		
+		modifier = {
+			political_power_factor = 0.50
+			army_attack_factor = 0.75
+			army_defence_factor = 0.75
+			army_speed_factor = 0.05
+			training_time_army_factor = -0.25
+		}
+		
+		complete_effect = {
+			add_timed_idea = {idea = crown_aporo days = 90}
+				
+				
+				#カットイン演出用イベントセット
+				hidden_effect = {
+					country_event = { id = hoc_cutin.11 hours = 1 }
+					}
+				hidden_effect = { #名前識別用フラグ
+					set_global_flag = CROWN_cutin_true_aporo
+					}
+				#カットイン演出用イベントセット	ここまで	
+				
+				clr_global_flag = cutin_anime_true
+					
+					
+		}
+		
+		
+		remove_effect = {
+          
+          }
+		
+		
+		ai_will_do = {
+			factor = 10
+			
+		}
+	}
+	
+	
+	
+}

@@ -1,0 +1,38 @@
+
+state={
+	id=277
+	name="STATE_277"
+	manpower = 34240403
+	
+	state_category = megalopolis3
+	
+	resources={
+		steel=8 # was: 40
+		aluminium=9 # was: 28
+		chromium = 0 # was: 4
+		tungsten = 55 # was: 2
+		oil = 15
+	}
+	
+	
+	history={
+		owner = MEX
+		buildings = {
+			infrastructure = 10
+			arms_factory = 15
+			industrial_complex = 15
+			air_base = 10
+		}
+		add_core_of = MEX
+		victory_points = {
+			1965 10 
+		}
+	}
+
+	provinces={
+		1965 2008 2011 7913 12755 
+	}
+	
+	local_supplies=0.0
+	
+}

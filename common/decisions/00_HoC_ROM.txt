@@ -1,0 +1,365 @@
+hoc_sz = {
+
+	
+	
+	sz_syunpo = {
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = ROM
+				has_country_leader = { name = "SZ姉貴" }
+				has_completed_focus = rom_kaihatu_13
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = ROM
+				has_country_leader = { name = "SZ姉貴" }
+				has_completed_focus = rom_kaihatu_13
+				NOT = { has_country_flag = sz_combo1 }
+				NOT = { has_country_flag = sz_combo2 }
+				NOT = { has_country_flag = sz_combo3 }
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		days_remove = 7
+		days_re_enable = 5
+		
+		remove_effect = {
+               clr_country_flag = sz_combo1
+			   #clr_country_flag = sz_combo2
+          }
+		
+		modifier = {
+			army_speed_factor = 0.50
+			army_attack_factor = -0.75
+			army_defence_factor = -0.75
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+			country_event = { id = h_rom.20}
+			sound_effect = command_power_ability_offensive
+			sound_effect = sz_voice
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	sz_kougeki = {
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = ROM
+				has_country_leader = { name = "SZ姉貴" }
+				has_completed_focus = rom_kaihatu_16
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = ROM
+				has_country_leader = { name = "SZ姉貴" }
+				has_completed_focus = rom_kaihatu_16
+				has_country_flag = sz_combo1
+				NOT = { has_country_flag = sz_combo2 }
+				NOT = { has_country_flag = sz_combo3 }
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		days_remove = 20
+		days_re_enable = 5
+		
+		remove_effect = {
+			#clr_country_flag = sz_combo2
+			clr_country_flag = sz_combo1
+          }
+		
+		modifier = {
+			army_speed_factor = -0.50
+			army_attack_factor = 2
+			army_defence_factor = 0.75
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+			country_event = { id = h_rom.21 }
+			sound_effect = command_power_ability_offensive
+			sound_effect = sz_voice
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	sz_bougyo = {
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = ROM
+				has_country_leader = { name = "SZ姉貴" }
+				has_completed_focus = rom_kaihatu_18
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = ROM
+				has_country_leader = { name = "SZ姉貴" }
+				has_completed_focus = rom_kaihatu_18
+				#has_country_flag = sz_combo1
+				NOT = { has_country_flag = sz_combo2 }
+				NOT = { has_country_flag = sz_combo3 }
+				
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		days_remove = 20
+		days_re_enable = 5
+		
+		remove_effect = {
+			#clr_country_flag = sz_combo2
+			clr_country_flag = sz_combo1
+          }
+		
+		modifier = {
+			army_speed_factor = -0.10
+			army_defence_factor = 2
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+			country_event = { id = h_rom.21 }
+			country_event = { id = h_rom.20 }
+			sound_effect = command_power_ability_offensive
+			sound_effect = sz_voice
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	sz_last1 = {
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = ROM
+				has_country_leader = { name = "SZ姉貴" }
+				has_completed_focus = rom_kaihatu_17
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = ROM
+				has_country_leader = { name = "SZ姉貴" }
+				has_completed_focus = rom_kaihatu_17
+				has_country_flag = sz_combo2
+				NOT = { has_country_flag = sz_combo3 }
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		days_remove = 20
+		days_re_enable = 5
+		
+		remove_effect = {
+			clr_country_flag = sz_combo3
+          }
+		
+		modifier = {
+			army_speed_factor = 0.45
+			army_attack_factor = 0.50
+			army_defence_factor = 0.55
+			attrition = -0.30
+			army_morale_factor = 0.60
+		}
+		
+		complete_effect = {
+			set_country_flag = sz_combo3
+			clr_country_flag = sz_combo2
+			clr_country_flag = sz_combo1
+			hidden_effect = {
+			sound_effect = command_power_ability_offensive
+			sound_effect = sz_voice
+			sound_effect = explosion
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	sz_last2 = {
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = ROM
+				has_country_leader = { name = "SZ姉貴" }
+				has_completed_focus = rom_kaihatu_19
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = ROM
+				has_country_leader = { name = "SZ姉貴" }
+				has_completed_focus = rom_kaihatu_19
+				has_country_flag = sz_combo2
+				NOT = { has_country_flag = sz_combo3 }
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		days_remove = 20
+		days_re_enable = 5
+		
+		remove_effect = {
+			clr_country_flag = sz_combo3
+          }
+		
+		modifier = {
+			air_interception_attack_factor = 0.35
+			air_air_superiority_attack_factor = 0.35
+			air_air_superiority_defence_factor = 0.35
+			air_air_superiority_agility_factor = 0.35
+			air_close_air_support_attack_factor = 0.35
+			air_close_air_support_defence_factor = 0.35
+			air_close_air_support_agility_factor = 0.35
+			air_cas_present_factor = 0.85
+			army_attack_factor = 0.25
+			army_defence_factor = 0.25
+		}
+		
+		complete_effect = {
+			set_country_flag = sz_combo3
+			clr_country_flag = sz_combo2
+			clr_country_flag = sz_combo1
+			hidden_effect = {
+			sound_effect = command_power_ability_offensive
+			sound_effect = sz_voice
+			sound_effect = explosion
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	sz_clr = {
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				OR = {
+					has_country_flag = sz_combo2
+					has_country_flag = sz_combo1
+					has_country_flag = sz_combo3
+					}
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				OR = {
+					has_country_flag = sz_combo2
+					has_country_flag = sz_combo1
+					has_country_flag = sz_combo3
+					}
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 0
+		
+		remove_effect = {
+          }
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+		hidden_effect = {
+			clr_country_flag = sz_combo2
+			clr_country_flag = sz_combo1
+			clr_country_flag = sz_combo3
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+}
+
+
+hoc_dicision = {
+		sz_lemove = {
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				has_idea = yarukinashi
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_idea = yarukinashi
+		}
+		
+		fire_only_once = yes
+		
+		cost = 450
+		days_remove = 0
+		days_re_enable = 0
+		
+		remove_effect = {
+          }
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			remove_ideas = yarukinashi
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}
+
+
+
+	

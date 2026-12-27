@@ -1,0 +1,148 @@
+﻿division_template = {
+				name = "イワナ・バタリオン" 
+
+				regiments = {
+					iwana = { x = 0 y = 0 }
+					iwana = { x = 0 y = 1 }
+					iwana = { x = 0 y = 2 }
+					iwana = { x = 0 y = 3 }
+					iwana = { x = 0 y = 4 }
+					
+					iwana = { x = 1 y = 0 }
+					iwana = { x = 1 y = 1 }
+					iwana = { x = 1 y = 2 }
+					iwana = { x = 1 y = 3 }
+					iwana = { x = 1 y = 4 }
+					
+					iwana = { x = 2 y = 0 }
+					iwana = { x = 2 y = 1 }
+					iwana = { x = 2 y = 2 }
+					iwana = { x = 2 y = 3 }
+					iwana = { x = 2 y = 4 }
+					
+					motorized_ger = { x = 3 y = 0 }
+					motorized_ger = { x = 3 y = 1 }
+					motorized_ger = { x = 3 y = 2 }
+					motorized_ger = { x = 3 y = 3 }
+					motorized_ger = { x = 3 y = 4 }
+				}
+				support = {
+						mot_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+
+units = {
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "イワナ・バタリオン"
+		location = 6488
+		division_template = "イワナ・バタリオン"
+		start_experience_factor = 5
+	}
+	
+}

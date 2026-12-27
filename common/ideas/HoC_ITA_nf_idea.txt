@@ -1,0 +1,637 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		ICG_power = {
+			picture = huwahuwa
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				political_power_factor = 0.15
+				army_org_Factor = 0.25
+				army_attack_factor = 0.20
+				army_defence_factor = 0.15
+				army_morale_factor = 0.10
+			}
+			
+		}
+		
+		
+		NYN_power = {
+			picture = generic_deal_with_the_devil
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.10
+				political_power_factor = 0.35
+				army_attack_factor = 0.40
+				army_defence_factor = 0.30
+				army_morale_factor = 0.35
+				mobilization_speed = 1.5
+				
+				
+			}
+			
+		}
+		
+		
+		
+		ITA_nyn_idea = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+				industrial_capacity_factory = 0.1
+				production_factory_start_efficiency_factor = 0.05
+				
+				
+			}
+			
+		}
+		
+		
+		ITA_nyn2 = {
+			picture = ast_volunteer_defence_corps
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.15
+				cavalry_attack_factor = 0.15
+				special_forces_attack_factor = 0.15
+				
+				
+			}
+			
+		}
+		
+		
+		ITA_nyn8 = {
+			picture = chi_chinese_support
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_max_efficiency_factor = 0.1
+				line_change_production_efficiency_factor = 0.2
+				industrial_capacity_factory = 0.1
+				global_building_slots_factor = 0.10
+				
+				
+			}
+			
+		}
+		
+		
+		
+		nyn2_idea = {
+		
+			picture = nyn
+			
+			removal_cost = -1
+			
+			allowed_civil_war = {
+			}
+			
+			
+			
+			
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.35 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.35 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.35 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.35 instant = yes
+				}
+				capital_ship = {
+					build_cost_ic = -0.35 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.35 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.35 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.35 instant = yes
+				}
+			}
+		}
+		
+		
+		
+		ITA_jgn5 = {
+			picture = chi_army_corruption3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				max_planning = 0.25
+				planning_speed = 0.50
+				army_attack_factor = 0.1
+				
+				
+			}
+			
+		}
+		
+		
+		ITA_jgn6 = {
+			picture = chi_war_of_resistance3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.75
+				army_defence_factor = -0.35	
+			}
+			
+		}
+		
+		
+		ITA_jgn8 = {
+			picture = chi_forced_conscription
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.40
+			}
+			
+		}
+		
+		
+		ITA_icg3 = {
+			picture = newport_news_shipbuilding
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				navy_capital_ship_defence_factor = 0.25
+			}
+			
+		}
+		
+		
+		
+		ITA_icg7 = {
+			picture = liberty_ships_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				spotting_chance = 0.1
+				naval_hit_chance = 0.15
+				naval_coordination = 0.05
+				navy_submarine_detection_factor = 0.25
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.20
+			}
+			
+		}
+		
+		
+		ITA_icg9 = {
+			picture = generic_coastal_defense_ships2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				navy_capital_ship_attack_factor = 0.35
+				navy_capital_ship_defence_factor = 0.25
+				navy_screen_attack_factor = 0.25
+				navy_screen_defence_factor = 0.20
+			}
+			
+		}
+		
+		
+		ITA_skrnbu3 = {
+			picture = rock_island_arsenal
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_artillery_attack_factor = 0.45
+				army_artillery_defence_factor = 0.20
+			}
+			
+		}
+		
+		
+		ITA_skrnbu4 = {
+			picture = generic_infantry_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_defence_factor = 0.35
+				special_forces_defence_factor = 0.40
+			}
+			
+		}
+		
+		
+		ITA_skrnbu5 = {
+			picture = FRA_scw_intervention_republicans_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				attrition = -0.25
+				army_morale_factor = 0.1
+			}
+			
+		}
+		
+		
+		ITA_skrnbu6 = {
+			picture = generic_wall_line
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				industry_air_damage_factor = -0.35
+				industry_free_repair_factor = 1
+			}
+			
+		}
+		
+		
+		
+		ITA_skrnbu7 = {
+			picture = hol_expand_the_colonial_army
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_paradrop_attack_factor = 0.15
+				air_paradrop_defence_factor = 0.10
+				air_close_air_support_attack_factor = 0.08
+				air_close_air_support_defence_factor = 0.08
+				air_cas_present_factor = 0.1
+			}
+			
+		}
+		
+		
+		
+		
+		ITA_skrnbu8 = {
+			picture = generic_spy_coup
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				special_forces_attack_factor = 0.40
+				special_forces_defence_factor = 0.25
+			}
+			
+		}
+		
+		
+		
+		ITA_skrnbu9 = {
+			picture = tfv_can_conscription_crisis
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.55
+				army_defence_factor = 0.55
+			}
+			
+		}
+		
+		
+		ITA_berserker = {
+			picture = sisu
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				special_forces_attack_factor = 0.25
+				special_forces_defence_factor = 0.20
+				justify_war_goal_time = -0.50
+				drift_defence_factor = 0.25
+				army_morale_factor = 0.30
+				army_org_Factor = 0.20
+			}
+			
+		}
+		
+		
+		ITA_alc9 = {
+			picture = FRA_army_of_aggression_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				democratic_acceptance = -100
+				communism_acceptance = -100
+				foreign_subversive_activites = -0.50
+				political_power_factor = 0.25
+				opinion_gain_monthly_same_ideology_factor = -9.99
+			}
+			
+		}
+		
+		
+		
+		marisa_power = {
+			picture = generic_purge
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription = 0.025
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				planning_speed = 0.25
+				max_planning = 0.25
+			}
+			
+		}
+		
+		
+		marisa_power2 = {
+			picture = generic_purge
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.35
+				army_defence_factor = 0.25
+				conscription = 0.085
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				planning_speed = 0.25
+				max_planning = 0.25
+			}
+			
+		}
+		
+		
+		
+		ita_special = {
+			picture = 13shiniggamiA
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				special_forces_attack_factor = 0.60
+				special_forces_defence_factor = 0.60
+			}
+			
+		}
+		
+		
+		ita_alc_bomb = {
+			picture = 13shiniggamiB
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_org_Factor = -0.50
+				army_morale_factor = -0.25
+				industrial_capacity_factory = -0.50
+				production_speed_buildings_factor = -0.25
+				stability_weekly = -0.025
+				war_support_weekly = -0.025
+			}
+			
+		}
+		
+		
+		ITA_nynicg13 = {
+			picture = prc_low_popular_support3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				attrition = -0.15
+				army_defence_factor = 0.35
+				supply_consumption_factor = -0.20
+			}
+			
+		}
+		
+		
+		ITA_nynicg19 = {
+			picture = generic_flexible_foreign_policy2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				attrition = -0.1
+				heat_attrition_factor = -0.5
+				winter_attrition_factor = -0.5
+				supply_consumption_factor = -0.20
+				out_of_supply_factor = -0.5
+			}
+			
+		}
+		
+		
+		
+		ITA_nynicg21 = {
+			picture = generic_free_trade
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				local_resources_factor = 1
+			}
+			
+		}
+		
+		
+		
+		
+		
+		
+	}
+	
+}
+		

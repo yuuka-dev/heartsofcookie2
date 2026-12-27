@@ -1,0 +1,4127 @@
+music_station = "base_music"
+music = {
+	song = "maintheme"
+	chance = {
+		modifier = {
+			factor = 0.2
+		}		
+	}
+}
+music = {
+	song = "東方光耀夜  風祝之儀"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				OR ={
+					tag = BNK
+					tag = TUR
+				}
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = BNK tag = TUR } }
+					has_war = no
+				}
+		}
+		
+	}	
+}
+
+
+music = {
+	song = "Mass Destruction"
+	
+	chance = {
+		modifier = {
+			factor = 60
+				OR ={
+					tag = GER
+					tag = ENG
+					tag = BRA
+				}
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = GER tag = ENG tag = BRA } }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+music = {
+	song = "Its Going Down Now"
+	
+	chance = {
+		modifier = {
+			factor = 60
+				OR ={
+					tag = GER
+					tag = ENG
+					tag = BRA
+				}
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = GER tag = ENG tag = BRA } }
+					has_war = no
+				}
+		}
+	}	
+}
+# 平時 ##################
+music = {
+	song = "威風堂々神社"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			tag = ENG
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "革命神社"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			tag = SOV
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "カチューシャ神社"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			tag = SOV
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+
+
+music = {
+	song = "邪教の神社"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			tag = ISR
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+
+music = {
+	song = "ほのぼの神社の星条旗よ永遠なれ"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			tag = USA
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+
+music = {
+	song = "ラインの守り神社"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			tag = GER
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "LAB=01☆"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			tag = GER
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "論理空軍"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			tag = GER
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "パレード☆"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			tag = GER
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "Erika"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			tag = GER
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "メフテル神社"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			tag = TUR
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "We Love Burning Town"
+	
+	chance = {
+		modifier = {
+			factor = 45
+			OR = {
+				tag = TUR
+				tag = ISR
+				tag = BNK
+			}
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+music = {
+	song = "砲撃神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "ルネシティ神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+music = {
+	song = "ほのぼのショップ-Undertale"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+music = {
+	song = "ピアノハウス神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+music = {
+	song = "ケルティック神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+
+music = {
+	song = "サッキヤルバンポルッカ神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+music = {
+	song = "英国風神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+music = {
+	song = "ギャングスタ神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "ロシアン神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "無双です！神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "ジャバループ神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "2ループごとに国が変わる神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "石畳の遊歩道神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "ヴァイキング神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "スウィングサイコレズ戦神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "50sアメリカン神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "ほのぼのイタリアンマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "amber simoyuki Remix"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "屋根裏の神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "RPG神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "新約雪原神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "異郷神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "40's深夜のパリのバイオリンジャズ神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "201ばんどうろ神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "ディスコファンク神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "ほのボサ神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "カナリアスキップ"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "神社が恋した幻想郷"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "ケルティックダンス神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "ほのぼの神Jazz"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "街角神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "3時のおやつ神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "釣りバカ神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "Every_Day_Is_Night神社"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "YO-KAI Disco"
+	
+	chance = {
+		modifier = {
+			factor = 15
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+
+			has_war = yes
+		}
+	}	
+}
+
+
+# 戦時共通 ####################
+
+music = {
+	song = "その動画は、きっと無限の神社で出来ていた。"
+	
+	chance = {
+		modifier = {
+			factor = 5
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "戦いの中で強くなるドラムンベース神社"
+	
+	chance = {
+		modifier = {
+			factor = 5
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "全ての元凶神社"
+	
+	chance = {
+		modifier = {
+			factor = 5
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "徹底抗戦神社"
+	
+	chance = {
+		modifier = {
+			factor = 5
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "東方神社"
+	
+	chance = {
+		modifier = {
+			factor = 5
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "高速戦闘神社"
+	
+	chance = {
+		modifier = {
+			factor = 5
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "M3GAL6V4NIA"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				tag = GER
+				tag = SOV
+				tag = JAP
+			}
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}		
+	}	
+}
+
+music = {
+	song = "神社忍法帖"
+	
+	chance = {
+		modifier = {
+			factor = 5
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "ラスボス神社"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "クッキー☆ギア神社"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "夕立戦神社"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "通常海域ボス戦神社2"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "閃光神社"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "幻覚神社"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}		
+	}	
+}
+
+music = {
+	song = "ジェリーストーン神社"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "魔王魂～淫夢MADRemix～"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}		
+	}	
+}
+
+music = {
+	song = "Karakuri Spirits (MEIKAI ARRANGE)"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 1
+			OR = { tag = GER tag = SOV tag = JAP tag = USA tag = ITA tag = ENG tag = FRA tag = BNK tag = BRA }
+		}
+	}	
+}
+
+music = {
+	song = "Genocide Route  ICGAneki Boss Fight"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			
+			has_country_flag = icg3_fes
+			has_war = yes
+		}	
+	}	
+}
+
+######GER###
+music = {
+	song = "星の器神社"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = GER
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+		
+	}	
+}
+
+music = {
+	song = "B4UDK"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = GER
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "ウヅキ"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = GER
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Big Brother☆"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = GER
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "黒白来航"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = GER
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "さぁ、ちからみなぎる、おれが相手だ!"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = GER
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Deltarune BIG SHOT"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = GER
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Big Brother☆"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = GER
+
+			has_war_with = SOV
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "ウヅキ"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				
+			has_war_with = GER
+			has_war = yes
+			GER = { surrender_progress > 0.75 }
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+music = {
+	song = "the Nightmare Diary"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = GER
+			has_completed_focus = GER_marina
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+music = {
+	song = "ラストオカルティズム～ 現し世の秘術師"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = GER
+			has_completed_focus = GER_marina
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Unser Panzerdivision"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			tag = GER
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "朱に染むる夜宴"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			tag = GER
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = GER }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+music = {
+	song = "Theme of phoebus"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				OR ={
+					tag = GER
+					tag = ISR
+					has_war_with = GER
+					has_war_with = ISR
+				}
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = GER tag = ISR has_war_with = ISR has_war_with = GER} }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+####ITA####
+music = {
+	song = "クレイジーサイコレズ戦神社"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			tag = ITA
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ITA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "CrAzypsychoLesbian神社"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			tag = ITA
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ITA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Super Psycho Love"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			tag = ITA
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ITA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+music = {
+	song = "Bella Ciao☆"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				AND = {
+					tag = ITA
+					has_war = no
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ITA }
+					has_war = yes
+				}
+		}
+	}	
+}
+
+music = {
+	song = "ベリーダンスしながらあたまわるわる"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			tag = ITA
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ITA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+######ISRTUR###
+music = {
+	song = "EpicaTheLastCrusade"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				tag = TUR
+				tag = ISR
+			}
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = TUR tag = ISR } }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "隠しボス神社"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				tag = TUR
+				tag = ISR
+			}
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = TUR tag = ISR tag = BRA } }
+					has_war = no
+				}
+		}
+	}	
+}
+
+#####phi####
+music = {
+	song = "柴又☆"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = PHI
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = PHI }
+					has_war = no
+				}
+		}		
+	}	
+}
+
+#####jap####
+music = {
+	song = "bigyajue"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = JAP
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = JAP }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "MHRise 大社跡 戦闘"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = { 
+				AND = {
+					tag = JAP
+					has_war = yes
+				}
+				has_war_with = JAP
+			}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = JAP }
+					NOT = { has_war_with = JAP }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "悪逆無道"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = { 
+				AND = {
+					tag = JAP
+					has_war = yes
+				}
+				has_war_with = JAP
+			}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = JAP }
+					NOT = { has_war_with = JAP }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "SEKIRO 破戒僧　BGM"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = { 
+				AND = {
+					tag = JAP
+					has_war = yes
+				}
+				has_war_with = JAP
+			}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = JAP }
+					NOT = { has_war_with = JAP }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "タマミツネ 戦闘曲"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = { 
+				AND = {
+					tag = JAP
+					has_war = yes
+				}
+				has_war_with = JAP
+			}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = JAP }
+					NOT = { has_war_with = JAP }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Sandstorm"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = JAP
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = JAP }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "ビルマ"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = JAP
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = JAP }
+					has_war = no
+				}
+		}
+	}	
+}
+#####jap or chi or prc####
+music = {
+	song = "S.S.H - Shanghai Teahouse"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				OR = {
+					AND = {
+						OR = {
+							tag = JAP
+							tag = RAJ
+							}
+						OR = {
+							has_war_with = CHI
+							has_war_with = PRC
+						}
+					}
+				tag = CHI
+				tag = PRC
+				}
+
+			has_war = yes
+		}
+	}	
+}
+
+#####fra####
+music = {
+	song = "bighsi"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = FRA
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = FRA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "狂気の瞳～InvisibleFullMoon～"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = FRA
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = FRA }
+					has_war = no
+				}
+		}		
+	}	
+}
+
+#####eng####
+music = {
+	song = "SpitfireブレンドSver"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = ENG
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ENG }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "PerituneMaterial_Puppeteer"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = ENG
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ENG }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "シオカラ節"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				tag = ENG
+		}
+		modifier = {
+			factor = 0
+			NOT = { tag = ENG }
+		}
+	}	
+}
+
+
+
+music = {
+	song = "R.I.P"
+	
+	chance = {
+		modifier = {
+			factor = 35
+				OR = {
+					AND = {
+						NOT = { tag = ENG }
+						has_war_with = ENG
+					}
+					tag = ENG
+				}
+				OR = {
+					ENG = { has_completed_focus = ENG_newnf_tis16 }
+					ENG = { has_completed_focus = ENG_1_new }
+				}
+			has_war = yes
+		}
+	}	
+}
+
+
+music = {
+	song = "健啖の悪魔"
+	
+	chance = {
+		modifier = {
+			factor = 35
+				NOT = { tag = ENG }
+				has_war_with = ENG
+				OR = {
+					ENG = { has_completed_focus = ENG_newnf_tis16 }
+					ENG = { has_completed_focus = ENG_1_new }
+				}
+		}
+	}	
+}
+
+
+#####ENGorFRA####
+music = {
+	song = "M2U - A Bella!"
+	
+	chance = {
+		modifier = {
+			factor = 5
+				OR = {
+					tag = ENG
+					tag = FRA
+					}
+
+			has_war = yes
+		}
+	}	
+}
+
+#####swi####
+music = {
+	song = "Splendid_and_Honorable"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = SWI
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SWI }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+#####sov####
+music = {
+	song = "ソビエトマーチ_MGR"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = SOV
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SOV }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Russian  Apple!!"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = SOV
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SOV }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Russian  Apple!!"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				tag = SOV
+				has_war_with = SOV
+			}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SOV }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "ガムート　戦闘曲"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				AND = {
+					tag = SOV
+					has_war = yes
+				}
+				has_war_with = SOV
+			}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SOV }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Fall Out Boy - THE PHOENIX"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			tag = SOV
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SOV }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "三七七七七七七七七七"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = SOV
+				has_war = yes
+				has_government = fascism
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SOV }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+
+music = {
+	song = "うるさい熱血高校ドッジボール部ソ連ロシア戦"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				OR = {
+					tag = SOV
+					AND = {
+						tag = GER
+						has_war_with = SOV
+					}
+				}
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SOV }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+music = {
+	song = "さぁ、ほのぼのみなぎる、おれが神社"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = SOV
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SOV }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "「こちら、幸福安心委員会です。」歌ってみた"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			tag = SOV
+			has_war = yes
+			has_country_flag = knn_purge_FLAG
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SOV }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+#####BRA####
+music = {
+	song = "THE WHORLD REVOLVING☆"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = BRA
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = BRA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Spider Dance"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = BRA
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = BRA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Alphys Takes Action"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = BRA
+
+			has_war_with = USA
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = BRA }
+					has_war = no
+				}
+		}		
+	}	
+}
+
+music = {
+	song = "Take Over"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = BRA
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = BRA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Rivers In the Desert"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = BRA
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = BRA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+#####USA####
+music = {
+	song = "Evan様"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = USA
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = USA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "ボッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = USA
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = USA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Firewatch Palace - Loan Digger"
+	
+	chance = {
+		modifier = {
+			factor = 20
+				tag = USA
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = USA }
+					has_war = yes
+				}
+		}
+	}	
+}
+
+
+
+#####ARG####
+music = {
+	song = "はたたんダンス"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = ARG
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ARG }
+					has_war = yes
+				}
+		}
+	}	
+}
+
+
+########ROM.FRA.ITA##############
+music = {
+	song = "こんなものこんなダブステップなんて"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				tag = ITA
+				tag = ROM
+				tag = FRA
+				}
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = ITA tag = ROM tag = FRA } }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+########SIA##############
+music = {
+	song = "Hopes and YouTubeDreams"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = SIA
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SIA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+music = {
+	song = "順平ハネムーン"
+	
+	chance = {
+		modifier = {
+			factor = 30
+				tag = SIA
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SIA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "ぼっきまぐれハマンティック"
+	
+	chance = {
+		modifier = {
+			factor = 30
+				tag = SIA
+
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SIA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+
+########ROM##############
+music = {
+	song = "シリアルキラー戦神社"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = ROM
+				has_country_leader = { name = "SZ姉貴" }
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ROM }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Megalo Strike Back"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = ROM
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ROM }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "狂気を継ぐ者～The Trigger of Inferno"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = ROM
+				has_country_leader = { name = "ミラミカルリラン" }
+
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ROM }
+					has_war = no
+				}
+		}
+	}	
+}
+
+########POR##############
+
+music = {
+	song = "xi-on-Nuclear Fusion"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = POR
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = POR }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+music = {
+	song = "Radiant Radiant Symphony"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = POR
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = POR }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "ルマ(ンコ)☆"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = POR
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = POR }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Super Street Fighter 4 Vega Theme"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = POR
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = POR }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+
+
+########TAN##############
+
+music = {
+	song = "遥かなる旅路"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = TAN
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = TAN }
+					has_war = yes
+				}
+		}
+	}	
+}
+music = {
+	song = "果てしなき世界"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = TAN
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = TAN }
+					has_war = yes
+				}
+		}
+	}	
+}
+
+
+
+music = {
+	song = "天地を喰らうⅡ戦闘曲メドレー"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = TAN
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = TAN }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "メタルマックス1~2戦闘曲メドレー"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = TAN
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = TAN }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "勇者の挑戦"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = TAN
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = TAN }
+					has_war = no
+				}
+		}
+	}	
+}
+
+########CAN##############
+
+music = {
+	song = "Ksife Party - Give Me Egg☆"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = CAN
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = CAN }
+					has_war = no
+				}
+		}
+	}	
+}
+
+########MAL##############
+
+music = {
+	song = "Pepper Steak All Levels At Once Remix"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = MAL
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = MAL }
+					has_war = no
+				}
+		}
+	}	
+}
+
+########RAJ##############
+music = {
+	song = "Suika☆"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = RAJ
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = RAJ }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+music = {
+	song = "YMN姉貴が歌うLOVE TOGETHER☆"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = RAJ
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = RAJ }
+					has_war = yes
+				}
+		}
+	}	
+}
+
+
+########PRC##############
+music = {
+	song = "Flowers Blowing within Life and Death"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = PRC
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = PRC }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+########CHI##############
+music = {
+	song = "Beelzebub - Shin Megami Tensei_ Nocturne"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = CHI
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = CHI }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+########SPR##############
+music = {
+	song = "マッタクニテイナイザー"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = SPR
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SPR }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "ウリっぽいな"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = SPR
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SPR }
+					has_war = no
+				}
+		}
+		
+	}	
+}
+
+music = {
+	song = "KBTICK-TACK"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = SPR
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SPR }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+
+
+
+########BNK##############
+music = {
+	song = "兄くらげ"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			tag = BNK
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = BNK }
+					has_war = yes
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Aqadal azma"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+			tag = BNK
+			tag = ISR
+			}
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = BNK tag = ISR } }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Hebbit_kerrih"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+			tag = BNK
+			tag = ISR
+			}
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = BNK tag = ISR } }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "I WAS DEAD"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+			tag = BNK
+			tag = ISR
+			}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = BNK tag = ISR } }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+
+########IKD##############
+music = {
+	song = "決戦！サルーイン  Parn Battle With SGI All Stars"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			tag = IKD
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = SPR }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+########VIN##############
+music = {
+	song = "The Magic StrawHat Jizo"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			tag = VIN
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = VIN }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+
+########JKM##############
+
+#music = {
+#	song = "CR北斗の拳5トキバトル10連~"
+#	
+#	chance = {
+#		modifier = {
+#			factor = 50
+#			tag = JKM
+#			has_war = yes
+#			has_civil_war = no
+#		}
+#	}	
+#}
+
+#music = {
+#	song = "激突、店主VS巫女"
+#	
+#	chance = {
+#		modifier = {
+#			factor = 50
+#			tag = JKM
+#			has_war = yes
+#			has_civil_war = no
+#		}
+#	}	
+#}
+
+music = {
+	song = "FF14 EDEN4"
+	
+	chance = {
+		modifier = {
+			factor = 40
+			tag = JKM
+			has_war = yes
+			has_civil_war = no
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = JKM }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+########VEN##############
+
+music = {
+	song = "デビルマンのうた"
+	
+	chance = {
+		modifier = {
+			factor = 10
+			tag = VEN
+		}
+		
+		modifier = {
+			factor = 50
+			tag = VEN
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = VEN }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "空と君のあいだに"
+	
+	chance = {
+		modifier = {
+			factor = 10
+			tag = VEN
+		}
+		
+		modifier = {
+			factor = 50
+			tag = VEN
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = VEN }
+					has_war = no
+				}
+		}
+	}	
+}
+
+#music = {
+#	song = "激突、店主VS巫女"
+#	
+#	chance = {
+#		modifier = {
+#			factor = 50
+#			tag = VEN
+#			has_war = yes
+#			has_civil_war = no
+#		}
+#	}	
+#}
+
+########LBA##############
+
+music = {
+	song = "銀の龍の背に乗って"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = LBA
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = LBA }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+########ETH##############
+
+music = {
+	song = "スシトレイン"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = ETH
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = ETH }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+########LUX##############
+
+music = {
+	song = "アイドル  Hitler AI Cover"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				tag = LUX
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					NOT = { tag = LUX }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+########NOR LUX##############
+
+music = {
+	song = "SHIT-FUCK"
+	
+	chance = {
+		modifier = {
+			factor = 50
+				OR ={
+					tag = NOR
+					tag = LUX
+				}
+				has_war = yes
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = NOR tag = LUX } }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+########GERvsSOV戦##################
+music = {
+	song = "怨魔の契り 閻魔の誓い"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				tag = GER
+				tag = SOV
+				is_in_faction_with = GER
+				is_in_faction_with = SOV
+				}
+				has_global_flag = niconico_del
+				has_war = yes
+				OR = {
+				GER = { has_war_with = SOV }
+				SOV = { has_war_with = GER }
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = GER tag = SOV } }
+					has_war = no
+				}
+		}
+	}
+}
+
+
+music = {
+	song = "Devil Trigger"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				tag = GER
+				tag = SOV
+				is_in_faction_with = GER
+				is_in_faction_with = SOV
+				}
+				has_global_flag = niconico_del
+				has_war = yes
+				OR = {
+				GER = { has_war_with = SOV }
+				SOV = { has_war_with = GER }
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = GER tag = SOV } }
+					has_war = no
+				}
+		}
+	}
+}
+
+
+
+music = {
+	song = "スマブラX　終点"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				tag = GER
+				tag = SOV
+				is_in_faction_with = GER
+				is_in_faction_with = SOV
+				}
+				has_global_flag = niconico_del
+				has_war = yes
+				OR = {
+				GER = { has_war_with = SOV }
+				SOV = { has_war_with = GER }
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = GER tag = SOV } }
+					has_war = no
+				}
+		}
+	}
+}
+
+music = {
+	song = "BEAT NEW WORLD"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				tag = GER
+				tag = SOV
+				is_in_faction_with = GER
+				is_in_faction_with = SOV
+				}
+				has_global_flag = niconico_del
+				has_war = yes
+				OR = {
+				GER = { has_war_with = SOV }
+				SOV = { has_war_with = GER }
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = GER tag = SOV } }
+					has_war = no
+				}
+		}
+	}
+}
+
+music = {
+	song = "Teminite-Spider"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				tag = GER
+				tag = SOV
+				is_in_faction_with = GER
+				is_in_faction_with = SOV
+				}
+				has_global_flag = niconico_del
+				has_war = yes
+				OR = {
+				GER = { has_war_with = SOV }
+				SOV = { has_war_with = GER }
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = GER tag = SOV } }
+					has_war = no
+				}
+		}
+	}
+}
+
+music = {
+	song = "USAO Chariot"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				tag = GER
+				tag = SOV
+				is_in_faction_with = GER
+				is_in_faction_with = SOV
+				}
+				has_global_flag = niconico_del
+				has_war = yes
+				OR = {
+				GER = { has_war_with = SOV }
+				SOV = { has_war_with = GER }
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = GER tag = SOV } }
+					has_war = no
+				}
+		}
+	}
+}
+
+
+
+########特殊##############
+music = {
+	song = "Fierce Battle - Shin Megami Tensei_ Nocturne Music Extended"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			OR = {
+				AND = {
+					tag = PRC
+					has_war_with = JAP
+					}
+				AND = {
+					tag = CHI
+					has_war_with = JAP
+					}
+				AND = {
+					tag = BNK
+					has_war_with = SOV
+					}
+				AND = {
+					tag = FRA
+					has_war_with = GER
+					}
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = PRC tag = CHI tag = BNK tag = FRA } }
+					has_war = no
+				}
+		}
+	}	
+}	
+
+music = {
+	song = "招かれざる強敵を迎撃する神社"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			has_war = yes
+			OR = {
+				AND = {
+					tag = PRC
+					has_war_with = JAP
+					}
+				AND = {
+					tag = CHI
+					has_war_with = JAP
+					}
+				AND = {
+					tag = BNK
+					has_war_with = SOV
+					}
+				AND = {
+					tag = FRA
+					has_war_with = GER
+					}
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = PRC tag = CHI tag = BNK tag = FRA } }
+					has_war = no
+				}
+		}
+	}	
+}
+
+music = {
+	song = "オクトラ２戦闘BGM組曲"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			has_war = yes
+			OR = {
+				AND = {
+					tag = PRC
+					has_war_with = JAP
+					}
+				AND = {
+					tag = CHI
+					has_war_with = JAP
+					}
+				AND = {
+					tag = BNK
+					has_war_with = SOV
+					}
+				AND = {
+					tag = FRA
+					has_war_with = GER
+					}
+				AND = {
+					tag = ENG
+					has_war_with = GER
+					}
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = PRC tag = CHI tag = BNK tag = FRA tag = ENG } }
+					has_war = no
+				}
+		}
+	}	
+}		
+
+
+
+
+music = {
+	song = "Highcharge Divolt☆"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			has_war = yes
+			OR = {
+				tag = GER
+				tag = ITA
+				tag = SOV
+				tag = JAP
+				tag = ENG
+				tag = FRA
+				tag = USA
+				tag = BRA
+				tag = BNK
+				}
+		}
+	}	
+}
+
+music = {
+	song = "Kubotite Umainer"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			has_war = yes
+			OR = {
+				tag = GER
+				tag = ITA
+				tag = SOV
+				tag = JAP
+				tag = ENG
+				tag = FRA
+				tag = USA
+				tag = BRA
+				tag = BNK
+				}
+		}
+	}	
+}
+
+
+music = {
+	song = "クッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			has_war = yes
+			OR = {
+				tag = GER
+				tag = ITA
+				tag = SOV
+				tag = JAP
+				tag = ENG
+				tag = FRA
+				tag = BRA
+				tag = BNK
+				}
+		}
+	}	
+}
+
+
+
+
+music = {
+	song = "クッキーマウスマーチVSボッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			has_war = yes
+			OR = {
+				tag = GER
+				tag = ITA
+				tag = SOV
+				tag = JAP
+				tag = ENG
+				tag = FRA
+				tag = USA
+				tag = BRA
+				tag = BNK
+			}
+			OR = {
+				has_war_with = USA
+				has_war_with = JAP
+			}
+		}
+	}	
+}	
+
+
+music = {
+	song = "めざせモスクワ"
+	
+	chance = {
+		modifier = {
+			factor = 35
+			OR = {
+				tag = SOV
+				has_war_with = SOV
+			}
+		}
+	}	
+}
+
+music = {
+	song = "ポケモン剣盾ジムリーダー戦"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			has_war = yes
+			OR = {
+				tag = GER
+				tag = ENG
+				tag = MEX
+				tag = TAN
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = GER tag = ENG tag = MEX tag = TAN } }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+music = {
+	song = "マイドアリンダンス"
+	
+	chance = {
+		modifier = {
+			factor = 50
+			has_war = yes
+			OR = {
+				tag = FRA
+				tag = ITA
+				tag = SWI
+				tag = ROM
+				tag = RAJ
+				}
+		}
+		modifier = {
+			factor = 0
+				OR = {
+					AND = { NOT = { tag = FRA tag = ITA tag = SWI tag = ROM tag = RAJ } }
+					has_war = no
+				}
+		}
+	}	
+}
+
+
+
+########SuperEvent##################
+music = {
+	song = "Receive_and_Bite_You"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			tag = ITA
+		}
+	}	
+}
+music = {
+	song = "Hard_Mode_Disbelief_Themes"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			tag = GER
+		}
+	}	
+}
+music = {
+	song = "決着京浜同盟"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			tag = JAP
+		}
+	}	
+}
+music = {
+	song = "soviet_march_remix"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			tag = SOV
+		}
+	}	
+}
+music = {
+	song = "イスラム抵抗運動ハマス"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			tag = BNK
+		}
+	}	
+}
+music = {
+	song = "WARNING Attack of the Hyakki Yako"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			tag = TAN
+		}
+	}	
+}
+music = {
+	song = "Aquarius 4V8"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			tag = ENG
+		}
+	}	
+}
+music = {
+	song = "壮麗纏いし銀盤の貴人"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			tag = ENG
+		}
+	}	
+}
+music = {
+	song = "Entrance piano extended"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			tag = FRA
+		}
+	}	
+}
+music = {
+	song = "Life Will Change"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			tag = BRA
+		}
+	}	
+}
+music = {
+	song = "Otherworld"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			tag = USA
+		}
+	}	
+}
+music = {
+	song = "OCTOPATH TRAVELERボスバトル"
+	
+	chance = {
+		modifier = {
+			factor = 0
+			has_war = yes
+			OR = {
+				tag = CHI
+				tag = PRC
+			}
+		}
+	}	
+}
+
+
+########ポーランド戦##################
+music = {
+	song = "CR北斗の拳5トキバトル10連"
+	
+	chance = {
+		modifier = {
+			factor = 999999	
+			has_war_with = POL
+			has_war = yes
+			has_game_rule = {
+				rule = NICONICO_DEL
+				option = YES
+			}
+		}		
+	}
+}
+
+
+
+music = {
+	song = "激突、店主VS巫女"
+	
+	chance = {
+		modifier = {
+			factor = 999999
+				NOT = { tag = POL }
+						POL = { is_puppet = no }
+						country_exists = POL
+					
+				has_war_with = POL
+			
+			has_war = yes
+			surrender_progress < 0.4
+			
+			OR = {
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHINHONSYA
+						}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA
+						}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}		
+	}
+}	
+
+
+music = {
+	song = "神社の法則、壊れる"
+	
+	chance = {
+		modifier = {
+			factor = 999999
+				NOT = { tag = POL }
+						POL = { is_puppet = no }
+						country_exists = POL
+					
+				has_war_with = POL
+			
+			has_war = yes
+			surrender_progress > 0.4
+			
+			
+			OR = {
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHINHONSYA
+						}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA
+						}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}		
+	}
+}	
+
+music = {
+	song = "神社の法則、壊れる2"
+	
+	chance = {
+		modifier = {
+			factor = 999999
+				NOT = { tag = POL }
+						POL = { is_puppet = no }
+						country_exists = POL
+					
+				has_war_with = POL
+			
+			has_war = yes
+			POL = { surrender_progress > 0.4 }
+			
+			OR = {
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHINHONSYA
+						}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA
+						}
+				has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+			
+		}		
+	}
+}
+	
+
+#######ポーランド滅亡間近#################
+music = {
+	song = "CR北斗の拳ボーナスBGM"
+	
+	chance = {
+		modifier = {
+			factor = 0
+				NOT = { tag = POL } 
+						POL = { is_puppet = no }
+						country_exists = POL
+				POL = { surrender_progress> 0.9 }
+
+			has_war = yes
+		}		
+	}
+}
+
+
+
+#######ソロのネクロマンサー戦#################
+music = {
+	song = "Those Chosen by the Planet"
+	
+	chance = {
+		modifier = {
+			factor = 50000
+				NOT = { tag = DEN } 
+						has_war_with = DEN
+						country_exists = DEN
+				has_global_flag = necro_first_flag
+
+			has_war = yes
+		}		
+	}
+}
+
+music = {
+	song = "Iwana Mystery"
+	
+	chance = {
+		modifier = {
+			factor = 0
+
+			has_war = no
+		}		
+	}
+}
+
+
+#############jyunko#######################
+music = {
+	song = "ピュアフゥーレズ～心の此↑処↓"
+	
+	chance = {
+		modifier = {
+			factor = 999999
+						CHI = { is_puppet = no }
+						country_exists = CHI
+						has_global_flag = jyunko_flag2
+				OR = {
+						has_war_with = CHI
+						tag = CHI
+						tag = JNK
+						is_in_faction_with = CHI
+					}
+
+			has_war = yes
+		}		
+	}
+}
+
+music = {
+	song = "星条旗のピエロ神社"
+	
+	chance = {
+		modifier = {
+			factor = 999999
+						USA = { is_puppet = no }
+						country_exists = USA
+						has_global_flag = peace_flag
+				OR = {
+						has_war_with = USA
+						tag = USA
+						tag = PEC
+						is_in_faction_with = USA
+					}
+
+			has_war = yes
+		}		
+	}
+}
+music = {
+	song = "パンデモニックプラネット~淫夢mixアレンジ~"
+	
+	chance = {
+		modifier = {
+			factor = 999999
+						GRE = { is_puppet = no }
+						country_exists = GRE
+						has_global_flag = hent_flag
+				OR = {
+						has_war_with = GRE
+						tag = GRE
+						tag = HNT
+						is_in_faction_with = HNT
+					}
+
+			has_war = yes
+		}		
+	}
+}
+music = {
+	song = "故郷の星が映る海"
+	chance = {
+		modifier = {
+			factor = 999999
+						CHI = { is_puppet = no }
+						country_exists = CHI
+						has_global_flag = jyunko_flag
+						
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = JYUNKO
+							} 
+						
+			has_war = no
+		}		
+	}
+}
+
+music = {
+	song = "見た事も無い悪夢の世界"
+	chance = {
+		modifier = {
+			factor = 999999
+						GRE = { is_puppet = no }
+						country_exists = GRE
+						has_global_flag = hent_first_flag
+						NOT = { has_global_flag = hent_first_flag2 }
+						
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = HENT
+							} 
+						
+			has_war = no
+		}		
+	}
+}
+
+
+music = {
+	song = "遥か38万キロのボヤージュ"
+	chance = {
+		modifier = {
+			factor = 999999
+						USA = { is_puppet = no }
+						country_exists = USA
+						has_global_flag = crown_first_flag
+						NOT = { has_global_flag = peace_flag }
+						
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = CROWNPEACE
+							} 
+						
+			has_war = no
+		}		
+	}
+}

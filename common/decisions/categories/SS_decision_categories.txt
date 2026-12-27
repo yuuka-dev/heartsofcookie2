@@ -1,0 +1,21 @@
+SS_demands = { 
+	allowed = { always = no }
+
+	visible = {
+		has_idea = heinrich_himmler
+	}
+}
+SS_recruitment = { 
+	allowed = { always = no }
+
+	available = {
+		has_government = fascism
+	}
+
+	visible = {
+		has_idea = heinrich_himmler
+	}
+}
+wehrmacht_demands = {
+	allowed = { always = no }
+}

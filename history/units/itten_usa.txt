@@ -1,0 +1,222 @@
+﻿division_template = {
+				name = "USAガーディアン" 
+
+				regiments = {
+					heavy_armor = { x = 0 y = 0 }
+					heavy_armor = { x = 0 y = 1 }
+					heavy_armor = { x = 0 y = 2 }
+					heavy_armor = { x = 0 y = 3 }
+					heavy_armor = { x = 0 y = 4 }
+					
+					heavy_armor = { x = 1 y = 0 }
+					heavy_armor = { x = 1 y = 1 }
+					heavy_armor = { x = 1 y = 2 }
+					heavy_armor = { x = 1 y = 3 }
+					heavy_armor = { x = 1 y = 4 }
+					
+					motorized = { x = 2 y = 0 }
+					motorized = { x = 2 y = 1 }
+					motorized = { x = 2 y = 2 }
+					motorized = { x = 2 y = 3 }
+					motorized = { x = 2 y = 4 }
+					
+					motorized = { x = 3 y = 0 }
+					motorized = { x = 3 y = 1 }
+					motorized = { x = 3 y = 2 }
+					motorized = { x = 3 y = 3 }
+					motorized = { x = 3 y = 4 }
+				}
+				support = {
+						mot_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+
+			
+division_template = {
+	name = "Liberty Prime"  		# used for island defense (older equipment, lower experience)
+
+	regiments = {
+		riba = { x = 0 y = 0 }
+	}
+	support = {
+	}
+	priority = 1
+}
+units = {
+	division = {
+		name = "Liberty PrimeA"
+		location = 9671
+		division_template = "Liberty Prime"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 9671
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 9671
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 9671
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 9671
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 9671
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 9450
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 9450
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 9450
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 9450
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 9450
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 9450
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 6710
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 6710
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 6710
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 6710
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 6710
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 3957
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 3957
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 3957
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 3957
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 3957
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 3957
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 6845
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 6845
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 6845
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 6845
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 6845
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}
+division = {
+		name = "USAガーディアン"
+		location = 6845
+		division_template = "USAガーディアン"
+		start_experience_factor = 5
+	}	
+}

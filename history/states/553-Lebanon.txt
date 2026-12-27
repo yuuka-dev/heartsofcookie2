@@ -1,0 +1,32 @@
+
+state={
+	id=553
+	name="STATE_553"
+	manpower = 1104000
+	
+	state_category = megalopolis3
+
+	history={
+		owner = IKD
+		victory_points = {
+			792 5 
+		}
+		buildings = {
+			infrastructure = 10
+			arms_factory = 10
+			industrial_complex = 15
+			dockyard = 15
+			air_base = 5
+			792 = {
+				naval_base = 3
+			}
+		}
+
+		add_core_of = IKD
+	}
+
+	provinces={
+		792 1108 11919 
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,1575 @@
+#
+# List of options showing in the Game Rules screen
+#
+# format is:
+# rule_token = {
+#	name = "TEXT_KEY_FOR_NAME"
+#	required_dlc = "Name of the Required DLC"
+#	desc = "TEXT_KEY_FOR_LONG_DESC"
+#	group = "TEXT_KEY_FOR_GROUP"					# Used for filtering. A single rule can be in multiple groups 
+#	icon = gfx_option_token							# Optional icon
+#	option = {										# Unless other specified, the first option is the default option
+#		name = option_token
+#		text = "TEXT_KEY_FOR_OPTION_NAME"
+#		allow_achievements = no						# Achievements cannot be earned if one or more game rules are set to an option that has this property set to no.
+#													# If not specified, this is set to yes for default options and no for all other options.
+#	}
+#	default = {										# Specify an option with the "default" token to override the behavior of treating the first option as the default.
+#		name = option_token
+#		text = "TEXT_KEY_FOR_OPTION_NAME"
+#		...
+#	}
+# }
+
+NICONICO_DEL = {
+	name = "GR_BOSS_SELECT"
+	group = "GR_BOSS_GROUP"
+	option = {
+		name = YES
+		text = "GR_NICONICO"
+		desc = "GR_NICONICO_TEXT"
+		allow_achievements = yes
+	}
+	default = {
+		name = NO
+		text = "GR_BOSS_DELETE"
+		desc = "GR_BOSS_DELETE_TEXT"
+		allow_achievements = yes
+	}
+	#option = {
+	#	name = NECRO
+	#	text = "GR_BOSS_IWANA"
+	#	desc = "GR_BOSS_IWANA_TEXT"
+	#	allow_achievements = yes
+	#}
+	option = {
+		name = JYUNKO
+		text = "GR_BOSS_JYUNKO"
+		desc = "GR_BOSS_JYUNKO_TEXT"
+		allow_achievements = yes
+	}
+	
+	option = {
+		name = HEKAJUNPEACE
+		text = "GR_BOSS_HECA_JUN_PEACE"
+		desc = "GR_BOSS_HECA_JUN_PEACE_TEXT"
+		allow_achievements = yes
+	}
+	
+	option = {
+		name = HENT
+		text = "GR_BOSS_HECATE"
+		desc = "GR_BOSS_HECATE_TEXT"
+		allow_achievements = yes
+	}
+	
+	option = {
+		name = CROWNPEACE
+		text = "GR_BOSS_PEACE"
+		desc = "GR_BOSS_PEACE_TEXT"
+		allow_achievements = yes
+	}
+	
+	#option = {
+	#	name = YUKARI
+	#	text = "GR_BOSS_YUKARI"
+	#	desc = "GR_BOSS_YUKARI_TEXT"
+	#	allow_achievements = yes
+	#}
+	
+	option = {
+		name = HONSYAJUNKO
+		text = "GR_BOSS_NICONICO_JYUNKO"
+		desc = "GR_BOSS_NICONICO_JYUNKO_TEXT"
+		allow_achievements = yes
+	}
+	
+	option = {
+		name = NIGHTMARE
+		text = "GR_BOSS_NICONICO_HECA_JUN_PEACE"
+		desc = "GR_BOSS_NICONICO_HECA_JUN_PEACE_TEXT"
+		allow_achievements = yes
+	}
+	
+	option = {
+		name = SHINHONSYA
+		text = "GR_SHIN_NICONICO"
+		desc = "GR_SHIN_NICONICO_TEXT"
+		allow_achievements = yes
+	}
+	
+	option = {
+		name = SHIN_JYUNKO
+		text = "GR_SHIN_JYUNKO"
+		desc = "GR_SHIN_JYUNKO_TEXT"
+		allow_achievements = yes
+	}
+	
+	option = {
+		name = SHIN_JYUNKO_HONSYA
+		text = "GR_SHIN_NICONICO_JYUNKO"
+		desc = "GR_SHIN_NICONICO_JYUNKO_TEXT"
+		allow_achievements = yes
+	}
+	
+	option = {
+		name = SHIN_JYUNKO_HONSYA_NIGHTMARE
+		text = "GR_SHIN_NICONICO_JYUNKO_HECA_PEACE"
+		desc = "GR_SHIN_NICONICO_JYUNKO_HECA_PEACE_TEXT"
+		allow_achievements = yes
+	}
+	
+	#option = {
+	#	name = OKINA
+	#	text = "GR_BOSS_OKINA"
+	#	desc = "GR_BOSS_OKINA_TEXT"
+	#	allow_achievements = yes
+	#}
+}
+
+
+
+
+KEIRYOUKA_FLAG = {
+	name = "GR_WEIGHT_SAVING"
+	group = "GR_WEIGHT_SAVING_GROUP_NAME"
+	
+	option = {
+		name = NORMAL
+		text = "GR_WEIGHT_SAVING_NORMAL"
+		desc = "GR_WEIGHT_SAVING_NORMAL_TEXT"
+		allow_achievements = yes
+	}
+	default = {
+		name = DEFAULT
+		text = "GR_WEIGHT_SAVING_LV1"
+		desc = "GR_WEIGHT_SAVING_LV1_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = LV2
+		text = "GR_WEIGHT_SAVING_LV2"
+		desc = "GR_WEIGHT_SAVING_LV2_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = LV3
+		text = "GR_WEIGHT_SAVING_LV3"
+		desc = "GR_WEIGHT_SAVING_LV3_TEXT"
+		allow_achievements = yes
+	}
+}
+
+
+
+
+
+
+AI_DIVISION_CAP_FLAG = {
+	name = "GR_DIVISION_CAP"
+	group = "GR_WEIGHT_SAVING_GROUP_NAME"
+	
+	option = {
+		name = NORMAL
+		text = "GR_DIVISION_CAP_NORMAL"
+		desc = "GR_DIVISION_CAP_NORMAL_TEXT"
+		allow_achievements = yes
+	}
+	default = {
+		name = CAP500
+		text = "GR_DIVISION_CAP_500"
+		desc = "GR_DIVISION_CAP_500_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = CAP700
+		text = "GR_DIVISION_CAP_700"
+		desc = "GR_DIVISION_CAP_700_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = CAP300
+		text = "GR_DIVISION_CAP_300"
+		desc = "GR_DIVISION_CAP_300_TEXT"
+		allow_achievements = yes
+	}
+}
+
+
+
+
+
+
+
+
+FINALATTACK_FLAG = {
+	name = "GR_FINALATTACK"
+	group = "GR_ORGINAL_RULES"
+	default = {
+		name = YES
+		text = "GR_FINALATTACK_AI_ONLY"
+		desc = "GR_FINALATTACK_AI_ONLY_TEXT"
+	}
+	option = {
+		name = NO
+		text = "GR_FINALATTACK_NOTUSE"
+		desc = "GR_FINALATTACK_NOTUSE_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = YES2
+		text = "GR_FINALATTACK_AI_PLAYER"
+		desc = "GR_FINALATTACK_AI_PLAYER_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = YES3
+		text = "GR_FINALATTACK_PLAYER_ONLY"
+		desc = "GR_FINALATTACK_PLAYER_ONLY_TEXT"
+		allow_achievements = yes
+	}
+}
+
+WEAPON_USE = {
+	name = "GR_WEAPON_SYSTEM"
+	group = "GR_ORGINAL_RULES"
+	default = {
+		name = YES
+		text = "GR_WEAPON_SYSTEM_TRUE"
+		desc = "GR_WEAPON_SYSTEM_TRUE_TEXT"
+	}
+	option = {
+		name = NO
+		text = "GR_WEAPON_SYSTEM_FALSE"
+		desc = "GR_WEAPON_SYSTEM_FALSE_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = AIONLY
+		text = "GR_WEAPON_SYSTEM_AI_ONLY"
+		desc = "GR_WEAPON_SYSTEM_AI_ONLY_TEXT"
+		allow_achievements = yes
+	}
+}
+
+HYPER_MODE = {
+	name = "GR_HYPER_MODE"
+	group = "GR_ORGINAL_RULES"
+	default = {
+		name = NO
+		text = "GR_HYPER_MODE_OFF"
+		desc = "GR_HYPER_MODE_OFF_TEXT"
+	}
+	option = {
+		name = YES
+		text = "GR_HYPER_MODE_ON"
+		desc = "GR_HYPER_MODE_ON_TEXT"
+		allow_achievements = yes
+	}
+
+}
+
+GATYA_RULE = {
+	name = "GR_GATYA_USE"
+	group = "GR_ORGINAL_RULES"
+	default = {
+		name = CPU
+		text = "GR_GATYA_PLAYER_USE"
+		desc = "GR_GATYA_PLAYER_USE_TEXT"
+		
+	}
+	option = {
+		name = YES
+		text = "GR_GATYA_ALL_USE"
+		desc = "GR_GATYA_ALL_USE_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = NO
+		text = "GR_GATYA_USE_FALSE"
+		desc = "GR_GATYA_USE_FALSE_TEXT"
+		allow_achievements = yes
+	}
+
+}
+
+
+RESEACHI_SLOT_PLUS = {
+	name = "GR_RESEARCH_PLUS"
+	group = "GR_ORGINAL_RULES"
+	default = {
+		name = add0
+		text = "GR_RESEARCH_PLUS_0"
+		desc = "GR_RESEARCH_PLUS_0_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = add1
+		text = "GR_RESEARCH_PLUS_1"
+		desc = "GR_RESEARCH_PLUS_1_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = add2
+		text = "GR_RESEARCH_PLUS_2"
+		desc = "GR_RESEARCH_PLUS_2_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = add3
+		text = "GR_RESEARCH_PLUS_3"
+		desc = "GR_RESEARCH_PLUS_3_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = add5
+		text = "GR_RESEARCH_PLUS_5"
+		desc = "GR_RESEARCH_PLUS_5_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = add10
+		text = "GR_RESEARCH_PLUS_10"
+		desc = "GR_RESEARCH_PLUS_10_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = add187
+		text = "GR_RESEARCH_PLUS_187"
+		desc = "GR_RESEARCH_PLUS_187_TEXT"
+		allow_achievements = yes
+	}
+}
+
+GATYA_STONE_PLUS = {
+	name = "GR_GATYASTONE_PLUS"
+	group = "GR_ORGINAL_RULES"
+	default = {
+		name = add0
+		text = "GR_GATYASTONE_PLUS_0"
+		desc = "GR_GATYASTONE_PLUS_0_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = add20
+		text = "GR_GATYASTONE_PLUS_20"
+		desc = "GR_GATYASTONE_PLUS_20_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = add50
+		text = "GR_GATYASTONE_PLUS_50"
+		desc = "GR_GATYASTONE_PLUS_50_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = add500
+		text = "GR_GATYASTONE_PLUS_500"
+		desc = "GR_GATYASTONE_PLUS_500_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = add10000
+		text = "GR_GATYASTONE_PLUS_10000"
+		desc = "GR_GATYASTONE_PLUS_10000_TEXT"
+		allow_achievements = yes
+	}
+}
+
+
+CUTIN_MODE = {
+	name = "GR_CUTIN_USE"
+	group = "GR_ETC_SETTING"
+	default = {
+		name = YES
+		text = "GR_CUTIN_USE_ON"
+		desc = "GR_CUTIN_USE_ON_TEXT"
+	}
+	option = {
+		name = NO
+		text = "GR_CUTIN_USE_OFF"
+		desc = "GR_CUTIN_USE_OFF_TEXT"
+		allow_achievements = yes
+	}
+
+}
+
+
+SUPEREVENT_SE = {
+	name = "GR_SUPER_EVENT"
+	group = "GR_ETC_SETTING"
+	option = {
+		name = YES
+		text = "GR_SUPER_EVENT_ON"
+		desc = "GR_SUPER_EVENT_ON_TEXT"
+		allow_achievements = yes
+	}
+	default = {
+		name = FA_ONLY
+		text = "GR_SUPER_EVENT_ON_2"
+		desc = "GR_SUPER_EVENT_ON_2_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = NO
+		text = "GR_SUPER_EVENT_OFF"
+		desc = "GR_SUPER_EVENT_OFF_TEXT"
+		allow_achievements = yes
+	}
+
+}
+
+
+MIZUGI_MODE = {
+	name = "GR_MIZUGI"
+	group = "GR_ETC_SETTING"
+	option = {
+		name = YES
+		text = "GR_MIZUGI_ON"
+		desc = "GR_MIZUGI_ON_TEXT"
+		allow_achievements = yes
+	}
+	default = {
+		name = NO
+		text = "GR_MIZUGI_OFF"
+		desc = "GR_MIZUGI_OFF_TEXT"
+		allow_achievements = yes
+	}
+
+}
+
+ ##  ###     ###  ### #  #  ##  #   # ###  ##  ###  
+#  #  #      #  # #   #  # #  # #   #  #  #  # #  # 
+####  #      ###  ##  #### ####  # #   #  #  # ###  
+#  #  #      #  # #   #  # #  #  # #   #  #  # #  # 
+#  # ###     ###  ### #  # #  #   #   ###  ##  #  # 
+
+POL_ai_behavior = {
+	name = "POL_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "GR_POL_AI_DEF_TEXT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = JUNKOKILL
+		text = "GR_POL_AI_JYUNKO_KILL"
+		desc = "GR_POL_AI_JYUNKO_KILL_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+
+
+GER_ai_behavior = {
+	name = "GER_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = FASCIST
+		text = "RULE_OPTION_FASCIST"
+		desc = "RULE_OPTION_FASCIST_GER_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = DEMOCRATIC
+		text = "GR_GER_AI_DEMOCRATIC"
+		desc = "GR_GER_AI_DEMOCRATIC_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = KODOKU
+		text = "GR_GER_AI_KODOKU"
+		desc = "GR_GER_AI_KODOKU_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = REIMARI
+		text = "GR_GER_AI_REIMARI"
+		desc = "GR_GER_AI_REIMARI_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = KAISER
+		text = "GR_GER_AI_KAISER"
+		desc = "GR_GER_AI_KAISER_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+SOV_ai_behavior = {
+	name = "SOV_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SOV_PURGE
+		text = "GR_SOV_AI_PURGE"
+		desc = "GR_SOV_AI_PURGE_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = SNNN
+		text = "GR_SOV_AI_SNNN"
+		desc = "GR_SOV_AI_SNNN_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RU
+		text = "GR_SOV_AI_RU"
+		desc = "GR_SOV_AI_RU_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+ITA_ai_behavior = {
+	name = "ITA_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = FASCIST
+		text = "RULE_OPTION_FASCIST"
+		desc = "GR_ITA_AI_FASCIST_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = MINAGOROSHI
+		text = "GR_ITA_AI_MINAGOROSHI"
+		desc = "GR_ITA_AI_MINAGOROSHI_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = NYN
+		text = "GR_ITA_AI_NYN"
+		desc = "GR_ITA_AI_NYN_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = ICG
+		text = "GR_ITA_AI_ICG"
+		desc = "GR_ITA_AI_ICG_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+
+ENG_ai_behavior = {
+	name = "ENG_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = HZN
+		text = "GR_ENG_AI_HZN"
+		desc = "GR_ENG_AI_HZN_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = DEFAULT_2
+		text = "GR_ENG_AI_TIS"
+		desc = "GR_ENG_AI_TIS_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = HZN_2
+		text = "GR_ENG_AI_HZN_2"
+		desc = "GR_ENG_AI_HZN_2_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+JAP_ai_behavior = {
+	name = "JAP_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = FASCIST
+		text = "RULE_OPTION_FASCIST"
+		desc = "GR_JAP_AI_FASCIST_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = JAP_UDK
+		text = "GR_JAP_AI_UDK"
+		desc = "GR_JAP_AI_UDK_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = JAP_USA
+		text = "GR_JAP_AI_USA"
+		desc = "GR_JAP_AI_USA_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = JAP_COM_YAJU
+		text = "GR_JAP_AI_COM_YAJU"
+		desc = "GR_JAP_AI_COM_YAJU_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = JAP_COM_MUR
+		text = "GR_JAP_AI_COM_MUR"
+		desc = "GR_JAP_AI_COM_MUR_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = DEMOCRATIC
+		text = "GR_JAP_AI_DEMOCRATIC"
+		desc = "GR_JAP_AI_DEMOCRATIC_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+FRA_ai_behavior = {
+	name = "FRA_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = RRM
+		text = "GR_FRA_AI_RRM"
+		desc = "GR_FRA_AI_RRM_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RI
+		text = "GR_FRA_AI_RI"
+		desc = "GR_FRA_AI_RI_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = HSI
+		text = "GR_FRA_AI_HSI"
+		desc = "GR_FRA_AI_HSI_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+
+
+
+USA_ai_behavior = {
+	name = "USA_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = FASCISM
+		text = "GR_USA_AI_FASCISM"
+		desc = "GR_USA_AI_FASCISM_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = DEMOCRATIC
+		text = "GR_USA_AI_DEMOCRATIC"
+		desc = "GR_USA_AI_DEMOCRATIC_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = FASCISMPLUS
+		text = "GR_USA_AI_FASCISMPLUS"
+		desc = "GR_USA_AI_FASCISMPLUS_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+
+
+BNK_ai_behavior = {
+	name = "BNK_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = BNK_COM
+		text = "GR_BNK_AI_COM"
+		desc = "GR_BNK_AI_COM_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+BRA_ai_behavior = {
+	name = "BRA_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = BRA_HOL
+		text = "GR_BRA_AI_HOL"
+		desc = "GR_BRA_AI_HOL_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = BRA_MYOURENJI
+		text = "GR_BRA_AI_MYOURENJI"
+		desc = "GR_BRA_AI_MYOURENJI_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+
+SIA_ai_behavior = {
+	name = "SIA_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = SEINA
+		text = "GR_SIA_AI_SEINA"
+		desc = "GR_SIA_AI_SEINA_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+SPR_ai_behavior = {
+	name = "SPR_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	#option = {
+	#	name = HRN
+	#	text = "GR_SPR_AI_HIRANO"
+	#	desc = "GR_SPR_AI_HIRANO_TEXT"
+	#	allow_achievements = yes
+	#}
+	#option = {
+	#	name = KBTIT
+	#	text = "GR_SPR_AI_KBTIT"
+	#	desc = "GR_SPR_AI_KBTIT_TEXT"
+	#	allow_achievements = yes
+	#}
+	option = {
+		name = HRN_KBTIT
+		text = "GR_SPR_AI_HRN_KBTIT"
+		desc = "GR_SPR_AI_HRN_KBTIT_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+POR_ai_behavior = {
+	name = "POR_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = ANNYUI
+		text = "GR_POR_AI_ANNYUI"
+		desc = "GR_POR_AI_ANNYUI_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = ONRU
+		text = "GR_POR_AI_ONRU"
+		desc = "GR_POR_AI_ONRU_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+ISR_ai_behavior = {
+	name = "ISR_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = GO
+		text = "GR_ISR_AI_GO"
+		desc = "GR_ISR_AI_GO_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+TUR_ai_behavior = {
+	name = "TUR_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = TUR_JAP
+		text = "GR_TUR_AI_JAP"
+		desc = "GR_TUR_AI_JAP_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = TUR_GER
+		text = "GR_TUR_AI_GER"
+		desc = "GR_TUR_AI_GER_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+ROM_ai_behavior = {
+	name = "ROM_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = ROM_POR
+		text = "GR_ROM_AI_POR"
+		desc = "GR_ROM_AI_POR_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = ROM_BRA
+		text = "GR_ROM_AI_BRA"
+		desc = "GR_ROM_AI_BRA_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = ROM_RRN
+		text = "GR_ROM_AI_RRN"
+		desc = "GR_ROM_AI_RRN_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+
+
+
+TAN_ai_behavior = {
+	name = "TAN_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = DOKURITSU
+		text = "GR_TAN_AI_DOKURITSU"
+		desc = "GR_TAN_AI_DOKURITSU_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RTA
+		text = "GR_TAN_AI_RTA"
+		desc = "GR_TAN_AI_RTA_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+
+RAJ_ai_behavior = {
+	name = "RAJ_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = DOKURITSU
+		text = "GR_RAJ_AI_DOKURITSU"
+		desc = "GR_RAJ_AI_DOKURITSU_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = GYUUKOMU
+		text = "GR_RAJ_AI_GYUUKOMU"
+		desc = "GR_RAJ_AI_GYUUKOMU_TEXT"
+		allow_achievements = yes
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_RANDOM"
+		desc = "RULE_OPTION_RANDOM_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+
+
+CHI_ai_behavior = {
+	name = "CHI_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+}
+
+
+PRC_ai_behavior = {
+	name = "PRC_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+}
+
+
+
+
+
+
+
+
+####################################################################################################################
+
+
+allow_wargoals = {
+	name = "RULE_ALLOW_WARGOALS"
+	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
+	option = {
+		name = "ALWAYS_FREE"
+		text = RULE_OPTION_ALWAYS_FREE
+		desc = "RULE_ALLOW_WARGOALS_ALWAYS_FREE_DESC"
+	}
+	default = {
+		name = "LIMITED"
+		text = "RULE_OPTION_LIMITED"
+		desc = "RULE_ALLOW_WARGOALS_LIMITED_DESC"
+	}
+	option = {
+		name = "FREE_25"
+		text = RULE_OPTION_FREE_25
+		desc = "RULE_ALLOW_WARGOALS_FREE_25_DESC"
+	}
+	option = {
+		name = "FREE_50"
+		text = RULE_OPTION_FREE_50
+		desc = "RULE_ALLOW_WARGOALS_FREE_50_DESC"
+	}
+	option = {
+		name = "FREE_75"
+		text = RULE_OPTION_FREE_75
+		desc = "RULE_ALLOW_WARGOALS_FREE_75_DESC"
+	}
+	option = {
+		name = "FREE_100"
+		text = RULE_OPTION_FREE_100
+		desc = "RULE_ALLOW_WARGOALS_FREE_100_DESC"
+	}
+	option = {
+		name = "FOCUSES_ONLY"
+		text = RULE_OPTION_FOCUSES_ONLY
+		desc = "RULE_ALLOW_WARGOALS_FOCUSES_ONLY_DESC"
+	}
+}
+allow_access = {
+	name = "RULE_ALLOW_MILITARY_ACCESS"
+	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
+	default = {
+		name = "FREE"
+		text = RULE_OPTION_FREE
+		desc = "RULE_ALLOW_ACCESS_FREE_DESC"
+	}
+	option = {
+		name = "SAME_IDEOLOGY"
+		text = "RULE_OPTION_SAME_IDEOLOGY"
+		desc = "RULE_ALLOW_ACCESS_SAME_IDEOLOGY_DESC"
+	}
+	option = {
+		name = "BLOCKED"
+		text = RULE_OPTION_BLOCKED
+		desc = "RULE_ALLOW_ACCESS_BLOCKED_DESC"
+	}
+}
+
+allow_release_nations = {
+	name = "RULE_ALLOW_RELEASE_NATIONS"
+	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
+	default = {
+		name = "FREE"
+		text = RULE_OPTION_FREE
+		desc = "RULE_ALLOW_RELEASE_NATIONS_FREE_DESC"
+	}
+	option = {
+		name = "PEACE_ONLY"
+		text = "RULE_OPTION_PEACE_ONLY"
+		desc = "RULE_ALLOW_RELEASE_NATIONS_PEACE_ONLY_DESC"
+	}
+	option = {
+		name = "BLOCKED"
+		text = RULE_OPTION_BLOCKED
+		desc = "RULE_ALLOW_RELEASE_NATIONS_BLOCKED_DESC"
+	}
+}
+
+allow_licensing = {
+	name = "RULE_ALLOW_LICENSING"
+	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
+	required_dlc = "Death or Dishonor"
+	option = {
+		name = "FREE"
+		text = "RULE_OPTION_FREE"
+		desc = "RULE_ALLOW_LICENSING_FREE_DESC"
+	}
+	option = {
+		name = SAME_IDEOLOGY
+		text = "RULE_OPTION_SAME_IDEOLOGY"
+		desc = "RULE_ALLOW_LICENSING_SAME_IDEOLOGY_DESC"
+	}
+	option = {
+		name = SAME_FACTION
+		text = "RULE_OPTION_SAME_FACTION"
+		desc = "RULE_ALLOW_LICENSING_SAME_FACTION_DESC"
+	}
+	option = {
+		name = BLOCKED
+		text = "RULE_OPTION_BLOCKED"
+		desc = "RULE_ALLOW_LICENSING_BLOCKED_DESC"
+	}
+}
+
+allow_lend_lease = {
+	name = "RULE_ALLOW_LEND_LEASE"
+	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
+	option = {
+		name = "FREE"
+		text = "RULE_OPTION_FREE"
+		desc = "RULE_ALLOW_LEND_LEASE_FREE_DESC"
+	}
+	default = {
+		name = "LIMITED"
+		text = "RULE_OPTION_LIMITED"
+		desc = "RULE_ALLOW_LEND_LEASE_LIMITED_DESC"
+	}
+	option = {
+		name = SAME_IDEOLOGY
+		text = "RULE_OPTION_SAME_IDEOLOGY"
+		desc = "RULE_ALLOW_LEND_LEASE_SAME_IDEOLOGY_DESC"
+	}
+	option = {
+		name = SAME_FACTION
+		text = "RULE_OPTION_SAME_FACTION"
+		desc = "RULE_ALLOW_LEND_LEASE_SAME_FACTION_DESC"
+	}
+	option = {
+		name = BLOCKED
+		text = "RULE_OPTION_BLOCKED"
+		desc = "RULE_ALLOW_LEND_LEASE_BLOCKED_DESC"
+	}
+}
+
+allow_volunteers = {
+	name = "RULE_ALLOW_VOLUNTEERS"
+	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
+	option = {
+		name = "ALWAYS_FREE"
+		text = "RULE_OPTION_FREE"
+		desc = "RULE_ALLOW_VOLUNTEERS_FREE_DESC"
+	}
+	default = {
+		name = "LIMITED"
+		text = "RULE_OPTION_LIMITED"
+		desc = "RULE_ALLOW_VOLUNTEERS_LIMITED_DESC"
+	}
+	option = {
+		name = SAME_IDEOLOGY
+		text = "RULE_OPTION_SAME_IDEOLOGY"
+		desc = "RULE_ALLOW_VOLUNTEERS_SAME_IDEOLOGY_DESC"
+	}
+	option = {
+		name = BLOCKED
+		text = "RULE_OPTION_BLOCKED"
+		desc = "RULE_ALLOW_VOLUNTEERS_BLOCKED_DESC"
+	}
+}
+
+allow_guarantees = {
+	name = "RULE_ALLOW_GUARANTEES"
+	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
+	option = {
+		name = "ALWAYS_FREE"
+		text = "RULE_OPTION_FREE"
+		desc = "RULE_ALLOW_GUARANTEES_FREE_DESC"
+	}
+	default = {
+		name = "LIMITED"
+		text = "RULE_OPTION_LIMITED"
+		desc = "RULE_ALLOW_GUARANTEES_LIMITED_DESC"
+	}
+	option = {
+		name = SAME_IDEOLOGY
+		text = "RULE_OPTION_SAME_IDEOLOGY"
+		desc = "RULE_ALLOW_GUARANTEES_SAME_IDEOLOGY_DESC"
+	}
+	option = {
+		name = BLOCKED
+		text = "RULE_OPTION_BLOCKED"
+		desc = "RULE_ALLOW_GUARANTEES_BLOCKED_DESC"
+	}
+}
+
+allow_revoke_guarantees = {
+	name = "RULE_ALLOW_REVOKE_GUARANTEES"
+	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
+	default = {
+		name = "ALLOWED"
+		text = "RULE_OPTION_ALLOWED"
+		desc = "RULE_ALLOW_REVOKE_GUARANTEES_ALLOWED_DESC"
+	}
+	option = {
+		name = "BLOCKED"
+		text = "RULE_OPTION_BLOCKED"
+		desc = "RULE_ALLOW_REVOKE_GUARANTEES_BLOCKED_DESC"
+	}
+}
+
+allow_leave_faction = {
+	name = "RULE_ALLOW_LEAVE_FACTION"
+	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
+	default = {
+		name = "ALLOWED"
+		text = "RULE_OPTION_ALLOWED"
+		desc = "RULE_ALLOW_LEAVE_FACTION_ALLOWED_DESC"
+	}
+	option = {
+		name = "BLOCKED"
+		text = "RULE_OPTION_BLOCKED"
+		desc = "RULE_ALLOW_LEAVE_FACTION_BLOCKED_DESC"
+	}
+}
+
+allow_kick_faction = {
+	name = "RULE_ALLOW_KICK_FACTION"
+	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
+	option = {
+		name = "ALLOWED"
+		text = "RULE_OPTION_ALLOWED"
+		desc = "RULE_ALLOW_KICK_FACTION_ALLOWED_DESC"
+	}
+	option = {
+		name = "BLOCKED"
+		text = "RULE_OPTION_BLOCKED"
+		desc = "RULE_ALLOW_KICK_FACTION_BLOCKED_DESC"
+	}
+}
+
+allow_take_over_faction = {
+	name = "RULE_ALLOW_TAKE_OVER_FACTION"
+	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
+	required_dlc = "Man the Guns"
+	option = {
+		name = "ALLOWED"
+		text = "RULE_OPTION_ALLOWED"
+		desc = "RULE_ALLOW_TAKE_OVER_FACTION_ALLOWED_DESC"
+	}
+	option = {
+		name = "BLOCKED"
+		text = "RULE_OPTION_BLOCKED"
+		desc = "RULE_ALLOW_TAKE_OVER_FACTION_BLOCKED_DESC"
+	}
+}
+
+ ##   ##  #   # ### ###  ###      ##   ##  ### ###  ##  #  #  ## 
+#  # #  # #   # #   #  #  #      #  # #  #  #   #  #  # ## # #   
+#    #  #  # #  ##  ###   #      #### #     #   #  #  # # ##  #  
+#  # #  #  # #  #   #  #  #      #  # #  #  #   #  #  # #  #   # 
+ ##   ##    #   ### #  #  #      #  #  ##   #  ###  ##  #  # ##  
+
+allow_coups = {
+	name = "RULE_ALLOW_COUPS"
+	group = "RULE_GROUP_COVERT_ACTIONS"
+	option = {
+		name = FREE
+		text = "RULE_OPTION_FREE"
+		desc = "RULE_ALLOW_COUPS_FREE_DESC"
+	}
+	option = {
+		name = AI_ONLY
+		text = "RULE_OPTION_AI_ONLY"
+		desc = "RULE_ALLOW_COUPS_AI_ONLY_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = BLOCKED
+		text = "RULE_OPTION_BLOCKED"
+		desc = "RULE_ALLOW_COUPS_BLOCKED_DESC"
+	}
+}
+
+allow_party_boosting = {
+	name = "RULE_ALLOW_PARTY_BOOSTING"
+	group = "RULE_GROUP_COVERT_ACTIONS"
+	option = {
+		name = FREE
+		text = "RULE_OPTION_FREE"
+		desc = "RULE_ALLOW_PARTY_BOOSTING_FREE_DESC"
+	}
+	option = {
+		name = AI_ONLY
+		text = "RULE_OPTION_AI_ONLY"
+		desc = "RULE_ALLOW_PARTY_BOOSTING_AI_ONLY_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = PLAYER_ONLY
+		text = "RULE_OPTION_PLAYER_ONLY"
+		desc = "RULE_ALLOW_PARTY_BOOSTING_PLAYER_ONLY_DESC"
+	}
+	option = {
+		name = BLOCKED
+		text = "RULE_OPTION_BLOCKED"
+		desc = "RULE_ALLOW_PARTY_BOOSTING_BLOCKED_DESC"
+	}
+}
+
+###  ### #   # ###  ## ###  ##  #  #     ### ### #   # ###  #    ##  ### ###  ## 
+#  #  #  #   #  #  #    #  #  # ## #      #  #   ## ## #  # #   #  #  #  #   #   
+#  #  #   # #   #   #   #  #  # # ##      #  ##  # # # ###  #   ####  #  ##   #  
+#  #  #   # #   #    #  #  #  # #  #      #  #   #   # #    #   #  #  #  #     # 
+###  ###   #   ### ##  ###  ##  #  #      #  ### #   # #    ### #  #  #  ### ##  
+
+
+allow_paratroopers = {
+	name = "RULE_ALLOW_PARATROOPERS"
+	group = "RULE_GROUP_GAMEPLAY"
+	option = {
+		name = yes
+		text = "RULE_OPTION_ALLOWED"
+		desc = "RULE_ALLOW_PARATROOPERS_ALLOWED_DESC"
+	}
+	option = {
+		name = no
+		text = "RULE_OPTION_BLOCKED"
+		desc = "RULE_ALLOW_PARATROOPERS_BLOCKED_DESC"
+	}
+}
+
+#minimum_division_width = {
+#	name = "RULE_MINIMUM_WIDTH"
+#	group = "RULE_GROUP_DIVISION_TEMPLATES"
+#	option = {
+#		name = none
+#		text = "RULE_OPTION_NONE"
+#		desc = "RULE_MINIMUM_WIDTH_NONE_DESC"
+#	}
+#	option = {
+#		name = WIDTH_10
+#		text = "RULE_OPTION_10"
+#		desc = "RULE_MINIMUM_WIDTH_10_DESC"
+#	}
+#	option = {
+#		name = WIDTH_20
+#		text = "RULE_OPTION_20"
+#		desc = "RULE_MINIMUM_WIDTH_20_DESC"
+#	}
+#}
+#
+#maximum_division_width = {
+#	name = "RULE_MAXIMUM_WIDTH"
+#	group = "RULE_GROUP_DIVISION_TEMPLATES"
+#	option = {
+#		name = none
+#		text = "RULE_OPTION_NONE"
+#		desc = "RULE_MAXIMUM_WIDTH_NONE_DESC"
+#	}
+#	option = {
+#		name = WIDTH_20
+#		text = "RULE_OPTION_20"
+#		desc = "RULE_MAXIMUM_WIDTH_20_DESC"
+#	}
+#	option = {
+#		name = WIDTH_30
+#		text = "RULE_OPTION_30"
+#		desc = "RULE_MAXIMUM_WIDTH_30_DESC"
+#	}
+#	option = {
+#		name = WIDTH_40
+#		text = "RULE_OPTION_40"
+#		desc = "RULE_MAXIMUM_WIDTH_40_DESC"
+#	}
+#}
+
+ ##   ##  #  #  ## ### ###  #  #  ##  ### ###  ##  #  # 
+#  # #  # ## # #    #  #  # #  # #  #  #   #  #  # ## # 
+#    #  # # ##  #   #  ###  #  # #     #   #  #  # # ## 
+#  # #  # #  #   #  #  #  # #  # #  #  #   #  #  # #  # 
+ ##   ##  #  # ##   #  #  #  ##   ##   #  ###  ##  #  # 
+
+maximum_fort_level = {
+	name = "RULE_MAXIMUM_FORT_LEVEL"
+	group = "RULE_GROUP_GAMEPLAY"
+	option = {
+		name = normal
+		text = "RULE_OPTION_NORMAL"
+		desc = "RULE_MAXIMUM_FORT_LEVEL_NORMAL_DESC"
+	}
+	option = {
+		name = level_1
+		text = "RULE_OPTION_1"
+		desc = "RULE_MAXIMUM_FORT_LEVEL_DESC"
+	}
+	option = {
+		name = level_2
+		text = "RULE_OPTION_2"
+		desc = "RULE_MAXIMUM_FORT_LEVEL_DESC"
+	}
+	option = {
+		name = level_3
+		text = "RULE_OPTION_3"
+		desc = "RULE_MAXIMUM_FORT_LEVEL_DESC"
+	}
+	option = {
+		name = level_4
+		text = "RULE_OPTION_4"
+		desc = "RULE_MAXIMUM_FORT_LEVEL_DESC"
+	}
+	option = {
+		name = level_5
+		text = "RULE_OPTION_5"
+		desc = "RULE_MAXIMUM_FORT_LEVEL_DESC"
+	}
+	option = {
+		name = level_6
+		text = "RULE_OPTION_6"
+		desc = "RULE_MAXIMUM_FORT_LEVEL_DESC"
+	}
+	option = {
+		name = level_7
+		text = "RULE_OPTION_7"
+		desc = "RULE_MAXIMUM_FORT_LEVEL_DESC"
+	}
+	option = {
+		name = level_8
+		text = "RULE_OPTION_8"
+		desc = "RULE_MAXIMUM_FORT_LEVEL_DESC"
+	}
+	option = {
+		name = level_9
+		text = "RULE_OPTION_9"
+		desc = "RULE_MAXIMUM_FORT_LEVEL_DESC"
+	}
+}
+
+###  ###  ## ###  ##  ###   ##  #  # 
+#  # #   #   #   #  # #  # #  # #  # 
+###  ##   #  ##  #### ###  #    #### 
+#  # #     # #   #  # #  # #  # #  # 
+#  # ### ##  ### #  # #  #  ##  #  # 
+
+#research_ahead_of_time = {
+#	name = "RULE_RESEARCH_AOT"
+#	group = "RULE_GROUP_RESEARCH"
+#	default = {
+#		name = FREE
+#		text = "RULE_OPTION_FREE"
+#		desc = "RULE_RESEARCH_AOT_FREE_DESC"
+#	}
+#	option = {
+#		name = THREE_YEARS
+#		text = "RULE_OPTION_THREE_YEARS"
+#		desc = "RULE_RESEARCH_AOT_THREE_YEARS_DESC"
+#	}
+#	option = {
+#		name = TWO_YEARS
+#		text = "RULE_OPTION_TWO_YEARS"
+#		desc = "RULE_RESEARCH_AOT_TWO_YEARS_DESC"
+#	}
+#	option = {
+#		name = ONE_YEARS
+#		text = "RULE_OPTION_ONE_YEARS"
+#		desc = "RULE_RESEARCH_AOT_ONE_YEARS_DESC"
+#	}
+#	option = {
+#		name = BLOCKED
+#		text = "RULE_OPTION_BLOCKED"
+#		desc = "RULE_RESEARCH_AOT_BLOCKED_DESC"
+#	}
+#}
+
+ ##   ##  #  # #  # ### ###  #   #      ## ###  ###  ##  ### ### ###  ##      ###  #  # #   ###  ## 
+#  # #  # #  # ## #  #  #  #  # #      #   #  # #   #  #  #  #    #  #  #     #  # #  # #   #   #   
+#    #  # #  # # ##  #  ###    #        #  ###  ##  #     #  ##   #  #        ###  #  # #   ##   #  
+#  # #  # #  # #  #  #  #  #   #         # #    #   #  #  #  #    #  #  #     #  # #  # #   #     # 
+ ##   ##   ##  #  #  #  #  #   #       ##  #    ###  ##  ### #   ###  ##      #  #  ##  ### ### ##  
+
+
+
+#GER_faction_soviets = {
+#	name = "RULE_GER_FACTION_SOVIETS"
+#	group = "RULE_GROUP_COUNTRY_SPECIFIC"
+#	default = {
+#		name = yes
+#		text = "RULE_OPTION_ALLOWED"
+#		desc = "RULE_GER_FACTION_SOVIETS_YES_DESC"
+#	}
+#	option = {
+#		name = no
+#		text = "RULE_OPTION_BLOCKED"
+#		desc = "RULE_GER_FACTION_SOVIETS_NO_DESC"
+#	}
+#}
+#
+#allow_ideology_change_USA = {
+#	name = "RULE_ALLOW_IDEOLOGY_CHANGE_USA"
+#	required_dlc = "Man the Guns"
+#	group = "RULE_GROUP_COUNTRY_SPECIFIC"
+#	default = {
+#		name = FREE
+#		text = "RULE_OPTION_FREE"
+#		desc = "RULE_ALLOW_IDEOLOGY_CHANGE_USA_FREE_DESC"
+#	}
+#	option = {
+#		name = COMMUNIST_ONLY
+#		text = "RULE_OPTION_COMMUNIST_ONLY"
+#		desc = "RULE_ALLOW_IDEOLOGY_CHANGE_USA_COMMUNIST_ONLY_DESC"
+#	}
+#	option = {
+#		name = FASCIST_ONLY
+#		text = "RULE_OPTION_FASCIST_ONLY"
+#		desc = "RULE_ALLOW_IDEOLOGY_CHANGE_USA_FASCIST_ONLY_DESC"
+#	}
+#	option = {
+#		name = BLOCKED
+#		text = "RULE_OPTION_BLOCKED"
+#		desc = "RULE_ALLOW_IDEOLOGY_CHANGE_USA_BLOCKED_DESC"
+#	}
+#}

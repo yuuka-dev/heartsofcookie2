@@ -1,0 +1,350 @@
+leader_traits = {
+	
+	AI_buki1 = {#武器　サンセベリア
+		random = no
+		army_attack_factor = 0.35
+		air_cas_present_factor = 0.15
+		army_bonus_air_superiority_factor = 0.05
+		
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_buki2 = {#バレーボール
+		random = no
+		army_attack_factor = 0.50
+		naval_strike_attack_factor = 0.05
+		air_interception_attack_factor = 0.05
+		air_air_superiority_attack_factor = 0.05
+		air_close_air_support_attack_factor = 0.05
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_buki3 = {#アイスティー
+		random = no
+		army_attack_factor = 0.55
+		special_forces_attack_factor = 0.25
+		special_forces_defence_factor = 0.25
+		army_morale_factor = 0.1
+		
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_buki4 = {#マキタチェーンソー
+		random = no
+		army_attack_factor = 0.60
+		army_infantry_attack_factor = 0.25
+		army_infantry_defence_factor = 0.25
+		army_morale_factor = 0.1
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_buki5 = {#トマホーク
+		random = no
+		army_attack_factor = 0.65
+		army_artillery_attack_factor = 0.25
+		army_artillery_defence_factor = 0.25
+		army_morale_factor = 0.1
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_buki6 = {#トヨタセンチュリー
+		random = no
+		army_attack_factor = 0.70
+		motorized_attack_factor = 0.25
+		motorized_defence_factor = 0.25
+		army_morale_factor = 0.1
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_buki7 = {#ブラウニソード
+		random = no
+		army_attack_factor = 0.75
+		army_armor_attack_factor = 0.25
+		army_armor_defence_factor = 0.25
+		army_morale_factor = 0.1
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	AI_buki8 = {#魔槍・シモキタゲイボルグ
+		random = no
+		army_attack_factor = 0.80
+		army_speed_factor = 0.10
+		army_org = 10
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_buki9 = {#DEATH NOTE
+		random = no
+		army_attack_factor = 1
+		army_org = -10
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_buki10 = {#伸縮性のあるボクサー型の武器
+		random = no
+		army_attack_factor = 0.85
+		army_org = 15
+		navy_capital_ship_attack_factor = 0.25
+		navy_submarine_attack_factor = 0.4
+		navy_screen_attack_factor = 0.20
+		navy_carrier_air_attack_factor = 0.10
+		convoy_escort_efficiency = 0.25
+		naval_retreat_chance = 0.2
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	AI_buki11 = {#ビーストセイバー
+		random = no
+		army_attack_factor = 0.80
+		army_org = 15
+		air_ace_generation_chance_factor = 0.25
+		enemy_army_bonus_air_superiority_factor = -0.20
+		army_bonus_air_superiority_factor = 0.15
+		air_accidents_factor = -0.15
+		
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	AI_buki12 = {#編集者の手帳
+		random = no
+		army_attack_factor = 0.75
+		army_org = 25
+		land_reinforce_rate = 0.10
+		amphibious_invasion = 0.50
+		invasion_preparation = -0.3
+		
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_buki13 = {#粛清の証
+		random = no
+		army_attack_factor = 0.75
+		army_org = 25
+		land_reinforce_rate = 0.10
+		max_planning = 0.50
+		planning_speed = 0.80
+		
+		
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_buki14 = {#はかぶさの剣
+		random = no
+		army_attack_factor = 1.25
+		army_org = 25
+		land_reinforce_rate = 0.10
+		army_core_attack_factor = 0.75
+		army_core_defence_factor = 0.75
+		
+		
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_buki15 = {#死相の鎌
+		random = no
+		army_attack_factor = 0.75
+		army_org = 25
+		land_reinforce_rate = 0.10
+		#enemy_#partisan_effect = -0.70
+		#partisan_effect = 1
+		
+		
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	AI_buki_pol = {#破壊の剣
+		random = no
+		army_attack_factor = 3
+		army_org = 1
+		land_reinforce_rate = 0.10
+		army_core_attack_factor = 2
+		army_core_defence_factor = 2
+		
+		
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+#########防具###################
+
+
+
+	AI_bougu1 = {#ナイトアーマー
+		random = no
+		army_defence_factor = 0.50
+		
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_bougu2 = {#パナキ
+		random = no
+		army_defence_factor = 0.50
+		army_morale_factor = 0.15
+		industrial_capacity_factory = 0.25
+		consumer_goods_factor = -0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_bougu3 = {#ケツの鎧
+		random = no
+		army_defence_factor = 0.65
+		army_morale_factor = 0.15
+		army_core_defence_factor = 0.20
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	AI_bougu4 = {#魔法の帽子
+		random = no
+		army_defence_factor = 0.65
+		army_morale_factor = 0.15
+		training_time_army_factor = -0.1
+		army_org_Factor = 0.20
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_bougu5 = {#巫女服
+		random = no
+		army_defence_factor = 0.65
+		army_morale_factor = 0.15
+		land_reinforce_rate = 0.3
+		attrition = -0.25
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_bougu6 = {#拘束縄
+		random = no
+		army_defence_factor = 0.65
+		army_morale_factor = 0.15
+		production_factory_max_efficiency_factor = 0.20
+		line_change_production_efficiency_factor = 0.2
+		production_speed_buildings_factor = 0.25
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_bougu7 = {#魔装・ダーク♂アーマー
+		random = no
+		army_defence_factor = 1
+		army_morale_factor = 0.50
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	AI_bougu8 = {#神鎧・真夏の夜
+		random = no
+		army_defence_factor = 1.25
+		army_morale_factor = 0.30
+		army_attack_factor = 0.25
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	AI_bougu_por = {#神鎧・真夏の夜
+		random = no
+		army_defence_factor = 3
+		army_morale_factor = 1
+		army_attack_factor = 0.25
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	
+	
+	
+}

@@ -1,0 +1,5093 @@
+focus_tree = {
+	id = hoc_chi_prc_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 100
+			tag = PRC
+		}
+		modifier = {
+			add = 100
+			tag = CHI
+		}
+	}
+	
+	default = no
+
+
+	focus = {
+		id = chi_prc_kougyou1
+		icon = GFX_goal_continuous_research
+		available = {
+		}
+		bypass = {
+		}
+		x = 3
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 300
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+				}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou2
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = chi_prc_kougyou1 }
+		available = {
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou3
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = chi_prc_kougyou1 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			random_owned_controlled_state = { add_resource = { type = oil amount = 55 }}
+			random_owned_controlled_state = { add_resource = { type = rubber amount = 20 }}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou4
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = chi_prc_kougyou2 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou5
+		icon = GFX_focus_research
+		text = extra_tech_slot_mob
+		prerequisite = { focus = chi_prc_kougyou4 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = chi_prc_kougyou6
+		icon = GFX_goal_vvan_1
+		prerequisite = { focus = chi_prc_kougyou5 }
+		mutually_exclusive = { focus = chi_prc_kougyou7 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou5
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_kougyou6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou7
+		icon = GFX_goal_jnpi_1
+		prerequisite = { focus = chi_prc_kougyou5 }
+		mutually_exclusive = { focus = chi_prc_kougyou6 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou5
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_kougyou7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou8
+		icon = GFX_goal_generic_scientific_exchange
+		text = extra_tech_slot_mob
+		prerequisite = { focus = chi_prc_kougyou6 focus = chi_prc_kougyou7 }
+		#mutually_exclusive = { focus = chi_prc_kougyou6 }
+		available = {
+			OR = {
+				is_in_faction_with = CHI
+				is_in_faction_with = PRC
+				has_global_flag = jyunko_flag2
+				}
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou6
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou9
+		icon = GFX_goal_continuous_non_factory_construct
+		text = ENG_old12
+		prerequisite = { focus = chi_prc_kougyou8 }
+		#mutually_exclusive = { focus = }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou8
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou10
+		icon = GFX_goal_generic_construct_military
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_kougyou3 focus = chi_prc_sentou2 }
+		#mutually_exclusive = { focus = }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			if = { limit = { tag = PRC }
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = MEN
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}
+			if = { limit = { tag = CHI }
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = JAP
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = MEN
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}	
+		}
+	}
+
+
+
+
+
+
+	focus = {
+		id = chi_prc_kougyou11
+		icon = GFX_goal_generic_propaganda
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_kougyou10 focus = chi_prc_sentou3}
+		#mutually_exclusive = { focus = }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_kougyou11
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou12
+		icon = GFX_goal_vvan_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_kougyou11 }
+		mutually_exclusive = { focus = chi_prc_kougyou13 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou11
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_kougyou12
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou13
+		icon = GFX_goal_jnpi_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_kougyou11 }
+		mutually_exclusive = { focus = chi_prc_kougyou12 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou11
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_kougyou13
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou14
+		icon = GFX_goal_generic_positive_trade_relations
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_kougyou12 }
+		#mutually_exclusive = { focus = chi_prc_kougyou12 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou12
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_kougyou14
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_kougyou15
+		icon = GFX_goal_generic_consumer_goods
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_kougyou13 }
+		#mutually_exclusive = { focus = chi_prc_kougyou12 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_kougyou13
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_kougyou15
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	
+#################################################
+
+
+	focus = {
+		id = chi_prc_sentou1
+		icon = GFX_goal_generic_axis_build_infantry
+		#text = ENG_old12
+		#prerequisite = { focus = chi_prc_kougyou13 }
+		#mutually_exclusive = { focus = chi_prc_kougyou12 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 7
+		y = 0
+		cost = 10
+		#relative_position_id = chi_prc_kougyou13
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_sentou2
+		icon = GFX_goal_generic_army_doctrines
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou1 }
+		#mutually_exclusive = { focus = chi_prc_kougyou12 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_sentou1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			army_experience = 50
+			add_tech_bonus = {
+				name = land_doc_bonus
+				bonus = 0.50
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_sentou3
+		icon = GFX_goal_generic_army_tanks
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou2 }
+		#mutually_exclusive = { focus = chi_prc_kougyou12 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_sentou2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 0.50
+				uses = 1
+				category = armor
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_sentou4
+		icon = GFX_goal_generic_allies_build_infantry
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou1 focus = chi_prc_sentou5 }
+		#mutually_exclusive = { focus = chi_prc_kougyou12 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 5
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_sentou1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				ahead_reduction = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+				}
+			add_tech_bonus = {
+				name = land_doc_bonus
+				bonus = 1
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_sentou5
+		icon = GFX_goal_continuous_armor_production
+		#text = ENG_old12
+		#prerequisite = { focus = chi_prc_sentou1 }
+		#mutually_exclusive = { focus = chi_prc_kougyou12 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 15
+		y = 0
+		cost = 10
+		#relative_position_id = chi_prc_sentou1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_sentou6
+		icon = GFX_goal_vvan_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou4 }
+		mutually_exclusive = { focus = chi_prc_sentou7 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_sentou4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_sentou6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_sentou7
+		icon = GFX_goal_jnpi_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou4 }
+		mutually_exclusive = { focus = chi_prc_sentou6 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_sentou4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_sentou7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_sentou8
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou6 }
+		#mutually_exclusive = { focus = chi_prc_sentou6 }
+		available = {
+			NOT = { has_war_with = SOV }
+			country_exists = SOV
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_sentou6
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			SOV = { country_event = { id = h_chi.5 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_sentou9
+		icon = GFX_focus_chi_mission_to_the_us
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou6 }
+		#mutually_exclusive = { focus = chi_prc_sentou6 }
+		available = {
+			NOT = { has_war_with = USA }
+			country_exists = USA
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_sentou6
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			USA = { country_event = { id = h_chi.5 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_sentou10
+		icon = GFX_focus_generic_license_production
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou8 }
+		#mutually_exclusive = { focus = chi_prc_sentou6 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_sentou8
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_sentou10
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_sentou11
+		icon = GFX_focus_generic_little_entente
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou9 }
+		#mutually_exclusive = { focus = chi_prc_sentou6 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_sentou9
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_sentou11
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_sentou12
+		icon = GFX_focus_generic_manpower
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou10 }
+		mutually_exclusive = { focus = chi_prc_sentou13 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_sentou10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_sentou12
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_sentou13
+		icon = GFX_focus_generic_military_mission
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou11 }
+		mutually_exclusive = { focus = chi_prc_sentou12 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_sentou11
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_sentou13
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_sentou14
+		icon = GFX_focus_chi_mission_to_germany
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou7 }
+		#mutually_exclusive = { focus = chi_prc_sentou6 }
+		available = {
+			NOT = { has_war_with = GER }
+			country_exists = GER
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_sentou7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			GER = { country_event = { id = h_chi.5 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_sentou15
+		icon = GFX_focus_chi_british_cooperation
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou7 }
+		#mutually_exclusive = { focus = chi_prc_sentou6 }
+		available = {
+			NOT = { has_war_with = ENG }
+			country_exists = ENG
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_sentou7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			ENG = { country_event = { id = h_chi.5 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_sentou16
+		icon = GFX_focus_ger_oppose_hitler
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou14 }
+		#mutually_exclusive = { focus = chi_prc_sentou6 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_sentou14
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_sentou16
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_sentou17
+		icon = GFX_focus_chi_flying_tigers
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou15 }
+		#mutually_exclusive = { focus = chi_prc_sentou6 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_sentou15
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_sentou17
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_sentou18
+		icon = GFX_focus_eng_expose_the_belly_of_the_bear
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou16 }
+		mutually_exclusive = { focus = chi_prc_sentou19 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_sentou16
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_sentou18
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_sentou19
+		icon = GFX_focus_generic_military_academy
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou17 }
+		mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_sentou17
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_sentou19
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_sentou20
+		icon = GFX_focus_generic_japanese_imperial_glory
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_sentou12 focus = chi_prc_sentou13 focus = chi_prc_sentou18 focus = chi_prc_sentou19 }
+		#mutually_exclusive = { focus = chi_prc_sentou6 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_sentou13
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_sentou20
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_air1
+		icon = GFX_goal_generic_air_fighter
+		#text = ENG_old12
+		#prerequisite = { focus = chi_prc_sentou17 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 21
+		y = 0
+		cost = 10
+		#relative_position_id = chi_prc_sentou17
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_air2
+		icon = GFX_goal_generic_air_fighter2
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_air1 }
+		prerequisite = { focus = chi_prc_sentou5 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_air1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = cas_bomber
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_air3
+		icon = GFX_goal_generic_air_production
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_air1 }
+		#prerequisite = { focus = chi_prc_sentou5 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_air1
+		ai_will_do = {
+			factor = 10			
+		}	
+		complete_tooltip = {
+			air_experience = 25
+			if = { limit = { has_country_flag = aviation_effort_2_AB }
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+		completion_reward = {
+			air_experience = 25
+			if = {
+				limit = {
+					capital_scope = {
+						OR = {
+							NOT = { is_controlled_by = ROOT }
+							NOT = {
+								free_building_slots = {
+									building = air_base
+									size > 1
+								}
+							}
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
+			if = {
+				limit = {
+					capital_scope = {
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+				}
+				capital_scope = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}				
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_air4
+		icon = GFX_goal_generic_air_naval_bomber
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_air1 }
+		prerequisite = { focus = chi_prc_navel1 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_air1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = nav_bomber_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = naval_bomber
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_air5
+		icon = GFX_goal_generic_air_bomber
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_air2 }
+		#prerequisite = { focus = chi_prc_sentou5 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_air2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_air6
+		icon = GFX_goal_continuous_air_production
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_air2 }
+		#prerequisite = { focus = chi_prc_sentou5 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_air2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = jet_rocket_bonus
+				ahead_reduction = 0.5
+				uses = 2
+				category = rocketry
+				category = jet_technology
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_air7
+		icon = GFX_goal_continuous_boost_freedom
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_air5 }
+		prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_air5
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_air7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_air8
+		icon = GFX_goal_continuous_suppression
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_air7 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_air7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			hidden_effect = {
+				set_rule = { can_use_kamikaze_pilots = yes }
+			}
+			custom_effect_tooltip = kamikaze_focus_tooltip
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_air9
+		icon = GFX_goal_generic_air_doctrine
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_air3 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_air3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_air10
+		icon = GFX_goal_continuous_restrict_freedom
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_air9 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_air9
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_air10
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_air11
+		icon = GFX_goal_generic_position_armies
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_air9 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_air9
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_air11
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_air12
+		icon = GFX_goal_tfv_generic_tech_sharing
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_air4 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_air4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_air12
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_navel1
+		icon = GFX_goal_generic_amphibious_assault
+		#text = ENG_old12
+		#prerequisite = { focus = chi_prc_air12 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+			any_state = {
+				is_coastal = yes
+				is_controlled_by = ROOT
+			}
+		}
+		bypass = {
+		}
+		x = 26
+		y = 0
+		cost = 10
+		#relative_position_id = chi_prc_air12
+		ai_will_do = {
+			factor = 10			
+		}	
+		complete_tooltip = {
+			navy_experience = 25
+			add_extra_state_shared_building_slots = 3
+			add_building_construction = {
+				type = dockyard
+				level = 3
+				instant_build = yes
+			}
+		}
+		
+		completion_reward = {
+			navy_experience = 25
+			if = {
+				limit = {
+					NOT = {
+						any_owned_state = {
+							dockyard > 0
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+					any_owned_state = {
+						is_coastal = yes
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						is_coastal = yes
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+				set_country_flag = naval_effort_built
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = naval_effort_built }
+					any_owned_state = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+				set_country_flag = naval_effort_built
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = naval_effort_built }
+					NOT = {
+						any_owned_state = {
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+				}
+				random_state = {
+					limit = {
+						controller = { tag = ROOT }
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+			}			
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_navel2
+		icon = GFX_goal_generic_construct_naval_dockyard
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_navel1 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_navel1
+		ai_will_do = {
+			factor = 10			
+		}	
+		bypass = {
+			custom_trigger_tooltip =  {
+				tooltip = naval_effort_tt
+				NOT = {
+					any_owned_state = {
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
+						}
+					}
+				}
+			}
+		}
+
+		complete_tooltip = {
+			every_state = {
+				limit = {	has_state_flag = GER_naval_rearmament_2dockyards }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			every_state = {
+				limit = {	has_state_flag = GER_naval_rearmament_1dockyard }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					dockyard > 0
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_naval_rearmament_2dockyards
+			}
+			random_owned_controlled_state = {
+				limit = {
+					dockyard > 0
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = GER_naval_rearmament_1dockyard
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_navel3
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_navel2 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_navel2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}		
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_navel4
+		icon = GFX_goal_generic_navy_cruiser
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_navel3 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_sentou18 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_navel3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = dd_tech
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_navel5
+		icon = GFX_goal_vvan_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_navel4 }
+		#prerequisite = { focus = chi_prc_air6 }
+		mutually_exclusive = { focus = chi_prc_navel6 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_navel4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_navel5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_navel6
+		icon = GFX_goal_jnpi_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_navel4 }
+		#prerequisite = { focus = chi_prc_air6 }
+		mutually_exclusive = { focus = chi_prc_navel5 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_navel4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_navel6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_navel7
+		icon = GFX_goal_generic_navy_battleship
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_navel1 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_navel5 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_navel1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_navel8
+		icon = GFX_goal_generic_navy_carrier
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_navel7 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_navel5 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_navel7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+				category = cv_tech
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_navel9
+		icon = GFX_goal_generic_navy_anti_submarine
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_navel8 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_navel5 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_navel8
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = ss_tech
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan1
+		icon = GFX_goal_vvan_1
+		#text = ENG_old12
+		#prerequisite = { focus = chi_prc_navel4 }
+		#prerequisite = { focus = chi_prc_air6 }
+		mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 35
+		y = 0
+		cost = 10
+		#relative_position_id = chi_prc_navel4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 300
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan2
+		icon = GFX_goal_generic_soviet_construction
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan1 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvan2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan3
+		icon = GFX_goal_generic_propaganda
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan1 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvan3
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan4
+		icon = GFX_goal_generic_construction2
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan2 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvan4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan5
+		icon = GFX_goal_continuous_repairments
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan2 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvan5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_vvan6
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan4 }
+		#prerequisite = { focus = chi_prc_air6 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvan6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan7
+		icon = GFX_focus_eng_imperial_federation
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan4 }
+		prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}	
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan8
+		icon = GFX_focus_generic_commonwealth_build_infantry
+		#text = ENG_old12
+		#prerequisite = { focus = chi_prc_vvan4 }
+		prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan5
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_manpower = 750000
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan9
+		icon = GFX_focus_hol_abandon_the_gold_standard
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan6 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan6
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvan9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_vvan10
+		icon = GFX_focus_hol_united_netherlands
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan6 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan6
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvan10
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_vvan11
+		icon = GFX_focus_hol_the_foundations_of_defense
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan8 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan8
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = kenkyuu days = 90}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan12
+		icon = GFX_focus_jap_cast_the_die
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan8 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan8
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_god days = 90}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan13
+		icon = GFX_focus_mex_privatisation
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan7 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 1500
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan14
+		icon = GFX_focus_research2
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan13 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan13
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan15
+		icon = GFX_focus_wonderweapons
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan14 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan14
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 1
+				category = nuclear
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvan16
+		icon = GFX_goal_continuous_increase_nu
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvan14 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_vvan14
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvan16
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_jnpi1
+		icon = GFX_goal_jnpi_1
+		#text = ENG_old12
+		#prerequisite = { focus = chi_prc_navel4 }
+		#prerequisite = { focus = chi_prc_air6 }
+		mutually_exclusive = { focus = chi_prc_vvan1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 45
+		y = 0
+		cost = 10
+		#relative_position_id = chi_prc_navel4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 300
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_jnpi2
+		icon = GFX_goal_demand_sudetenland
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi1 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_jnpi2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_jnpi3
+		icon = GFX_goal_generic_intelligence_exchange
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi1 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = -300
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_jnpi4
+		icon = GFX_goal_generic_small_arms
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi3 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_jnpi4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_jnpi5
+		icon = GFX_goal_generic_political_pressure
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi3 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_jnpi5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_jnpi6
+		icon = GFX_goal_jnpi_kuso1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi3 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = chi_prc_jnpi3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_jnpi6
+			add_political_power = -150
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_jnpi7
+		icon = GFX_goal_jnpi_kuso2
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi6 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi6
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_jnpi7
+			add_political_power = -150
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_jnpi8
+		icon = GFX_goal_jnpi_kuso3
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi7 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_jnpi8
+			add_political_power = -150
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_jnpi9
+		icon = GFX_goal_jnpi_kuso4
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi8 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi8
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_jnpi9
+			add_political_power = -150
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_jnpi10
+		icon = GFX_goal_jnpi_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi9 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi9
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_jnpi10
+			add_political_power = -150
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_jnpi11
+		icon = GFX_goal_generic_propaganda
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi4 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_jnpi12
+		icon = GFX_goal_generic_war_with_comintern
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi4 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_manpower = 750000
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_jnpi13
+		icon = GFX_goal_generic_scientific_exchange
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi5 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi5
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = kenkyuu days = 60}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_jnpi14
+		icon = GFX_goal_generic_more_territorial_claims
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_jnpi5 }
+		#prerequisite = { focus = chi_prc_vvan5 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi5
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_god days = 90}
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_vvjn1
+		icon = GFX_goal_generic_major_alliance
+		#text = ENG_old12
+		#prerequisite = { focus = chi_prc_jnpi1 }
+		prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_jnpi2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvjn1
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_vvjn2
+		icon = GFX_goal_continuous_repairments
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvjn1 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			OR = {
+				is_in_faction_with = CHI
+				is_in_faction_with = PRC
+				}
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_vvjn1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvjn2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_vvjn3
+		icon = GFX_goal_continuous_reduce_training_time
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvjn2 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			OR = {
+				is_in_faction_with = CHI
+				is_in_faction_with = PRC
+				}
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_vvjn2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvjn3
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_vvjn4
+		icon = GFX_focus_usa_guarantee_the_american_dream
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvjn3 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			OR = {
+				is_in_faction_with = CHI
+				is_in_faction_with = PRC
+				}
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_vvjn3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = -500
+			add_timed_idea = {idea = hard_work_god2 days = 90}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_vvjn5
+		icon = GFX_focus_generic_support_the_left_right
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_vvjn3 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			OR = {
+				is_in_faction_with = CHI
+				is_in_faction_with = PRC
+				}
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_vvjn3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_vvjn5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_main1
+		icon = GFX_focus_generic_concessions
+		#text = ENG_old12
+		#prerequisite = { focus = chi_prc_jnpi1 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 65
+		y = 0
+		cost = 10
+		#relative_position_id = chi_prc_jnpi2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main2
+		icon = GFX_goal_generic_demand_territory
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main1 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			NOT = { has_country_flag = okutama_hae_flag }
+		}
+		bypass = {
+			OR = {
+				has_global_flag = jyunko_flag
+				has_global_flag = jyunko_flag2
+				has_country_flag = china_war_1
+			}
+		}
+		x = -8
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			if = { limit = { tag = PRC }
+				declare_war_on = {type = annex_everything target = CHI}
+				}
+			else = {
+				declare_war_on = {type = annex_everything target = PRC}
+				}
+			PRC = { set_country_flag = china_war_1 }
+			CHI = { set_country_flag = china_war_1 }
+			hidden_effect = {
+				news_event = { hours = 1 id = news2.90 }
+				add_threat = 10
+				}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main3
+		icon = GFX_goal_generic_construct_civilian
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main1 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+		}
+		bypass = {
+			has_completed_focus = chi_prc_main6
+		}
+		x = 8
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CHI
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 2
+						}
+					}
+				}
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = PRC
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 2
+						}
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main4
+		icon = GFX_goal_generic_forceful_treaty
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main1 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			OR = {
+				threat > 0.25
+				has_war_with = JAP
+				}
+		}
+		bypass = {
+			OR = {
+				has_global_flag = jyunko_flag
+				has_global_flag = jyunko_flag2
+			}
+		}
+		x = 0
+		y = 2
+		cost = 5
+		relative_position_id = chi_prc_main1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = prc_chi_debuff
+				add_idea = prc_chi_debuff_2
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main5
+		icon = GFX_goal_continuous_repairments
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main4 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+		}
+		bypass = {
+		}
+		x = -5
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = chi_prc_main5 days = 90}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main6
+		icon = GFX_goal_continuous_def_against_influence
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main4 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 5
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CHI
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = PRC
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main7
+		icon = GFX_goal_generic_forceful_treaty
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main4 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			OR = {
+				threat > 0.50
+				date > 1937.2.1
+				has_war_with = JAP
+				}
+		}
+		bypass = {
+			OR = {
+				has_global_flag = jyunko_flag
+				has_global_flag = jyunko_flag2
+			}
+		}
+		x = 0
+		y = 2
+		cost = 5
+		relative_position_id = chi_prc_main4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = prc_chi_debuff_2
+				add_idea = prc_chi_debuff_3
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main8
+		icon = GFX_goal_vvan_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main7 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		mutually_exclusive = { focus = chi_prc_main9 }
+		available = {
+			tag = PRC
+			country_exists = RAJ
+			country_exists = CHI
+			has_war = no
+			NOT = { has_global_flag = jyunko_flag }
+			NOT = { has_global_flag = jyunko_flag2 }
+			NOT = { has_country_flag = okutama_hae_flag }
+		}
+		bypass = {
+		}
+		x = -5
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_main7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			if = { limit = { tag = PRC }
+				declare_war_on = {type = annex_everything target = CHI}
+				}
+			else = {
+				declare_war_on = {type = annex_everything target = PRC}
+				}
+			PRC = { set_country_flag = china_war_2 }
+			CHI = { set_country_flag = china_war_2 }
+			hidden_effect = {
+				news_event = { hours = 1 id = news2.91 }
+				add_threat = 7
+				}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main9
+		icon = GFX_goal_jnpi_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main7 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		mutually_exclusive = { focus = chi_prc_main8 }
+		available = {
+			tag = CHI
+			country_exists = JAP
+			country_exists = PRC
+			has_war = no
+			NOT = { has_global_flag = jyunko_flag }
+			NOT = { has_global_flag = jyunko_flag2 }
+			NOT = { has_country_flag = okutama_hae_flag }
+		}
+		bypass = {
+		}
+		x = 5
+		y = 1
+		cost = 5
+		relative_position_id = chi_prc_main7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			if = { limit = { tag = PRC }
+				declare_war_on = {type = annex_everything target = CHI}
+				}
+			else = {
+				declare_war_on = {type = annex_everything target = PRC}
+				}
+			PRC = { set_country_flag = china_war_3 }
+			CHI = { set_country_flag = china_war_3 }
+			hidden_effect = {
+				news_event = { hours = 1 id = news2.92 }
+				add_threat = 5
+				}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main10
+		icon = GFX_focus_chi_army_reform
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main7 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			OR = {
+				threat > 0.75
+				date > 1937.8.1
+				has_war_with = JAP
+				}
+		}
+		bypass = {
+			OR = {
+				has_global_flag = jyunko_flag
+				has_global_flag = jyunko_flag2
+			}
+		}
+		x = 0
+		y = 2
+		cost = 5
+		relative_position_id = chi_prc_main7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = prc_chi_debuff_3
+				add_idea = prc_chi_debuff_4
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main11
+		icon = GFX_goal_generic_production2
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main2 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main11
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main12
+		icon = GFX_goal_continuous_boost_freedom
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main2 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main12
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main13
+		icon = GFX_goal_continuous_repairments
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main3 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			set_equipment_fraction = 1.15
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main14
+		icon = GFX_goal_continuous_research
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main3 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main14
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main15
+		icon = GFX_goal_continuous_restrict_freedom
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main5 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main5
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_stability = 0.50
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main16
+		icon = GFX_goal_continuous_suppression
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main6 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main6
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_war_support = 0.50
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan1
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main10 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		mutually_exclusive = { focus = chi_prc_main_vvan_jnpi1 focus = chi_prc_main_jnpi1 }
+		available = {
+			tag = PRC
+			threat > 0.99
+			NOT = { has_war_with = SOV }
+			SOV = { exists = yes }
+			SOV = { has_government = communism }
+			has_government = communism
+			is_in_faction = no
+		}
+		bypass = {
+		}
+		x = -8
+		y = 1
+		cost = 0.20
+		relative_position_id = chi_prc_main10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			SOV = { country_event = { id = h_chi.6 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi1
+		icon = GFX_focus_prc_social_democracy
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main10 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		mutually_exclusive = { focus = chi_prc_main_vvan1 focus = chi_prc_main_jnpi1 }
+		available = {
+			is_in_faction = no
+			OR = {
+				PRC = { NOT = { has_war_with = CHI } }
+				CHI = { NOT = { has_war_with = PRC } }
+				}
+			#threat > 0.99
+				NOT = { has_global_flag = jyunko_flag }
+				NOT = { has_global_flag = jyunko_flag2 }
+				OR = {
+					JAP = { has_completed_focus = JAP_intervene_in_china_yaju }
+					has_war_with = JAP
+					}
+		}
+		bypass = {
+			has_country_flag = okutama_hae_flag
+		}
+		x = 0
+		y = 1
+		cost = 0.20
+		relative_position_id = chi_prc_main10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			CHI = { country_event = { id = h_chi.1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi2
+		icon = GFX_goal_generic_dangerous_deal
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi1 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan1 focus = chi_prc_main_jnpi1 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 1
+		relative_position_id = chi_prc_main_vvan_jnpi1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = sisyu_sp days = 90}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi3
+		icon = GFX_goal_vvan_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi2 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		mutually_exclusive = { focus = chi_prc_main_vvan_jnpi4 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 3
+		relative_position_id = chi_prc_main_vvan_jnpi2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 350
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi4
+		icon = GFX_goal_jnpi_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi2 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		mutually_exclusive = { focus = chi_prc_main_vvan_jnpi3 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 3
+		relative_position_id = chi_prc_main_vvan_jnpi2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 350
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi5
+		icon = GFX_goal_generic_axis_build_infantry
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi3 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan1 focus = chi_prc_main_jnpi1 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan_jnpi3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan_jnpi5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi6
+		icon = GFX_focus_prc_infiltration
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi5 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan1 focus = chi_prc_main_jnpi1 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan_jnpi5
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = chi_prc_main_vvan_jnpi5
+				add_idea = chi_prc_main_vvan_jnpi6
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi7
+		icon = GFX_focus_generic_little_entente
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi6 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan1 focus = chi_prc_main_jnpi1 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan_jnpi6
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = chi_prc_main_vvan_jnpi6
+				add_idea = chi_prc_main_vvan_jnpi7
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi8
+		icon = GFX_focus_RAJ_indian_gurkhas
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi4 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan1 focus = chi_prc_main_jnpi1 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan_jnpi4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan_jnpi8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi9
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi8 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan1 focus = chi_prc_main_jnpi1 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan_jnpi8
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = chi_prc_main_vvan_jnpi8
+				add_idea = chi_prc_main_vvan_jnpi9
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi10
+		icon = GFX_goal_generic_small_arms
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi9 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan1 focus = chi_prc_main_jnpi1 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan_jnpi9
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = chi_prc_main_vvan_jnpi9
+				add_idea = chi_prc_main_vvan_jnpi10
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi11
+		icon = GFX_goal_generic_special_forces
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi7 focus = chi_prc_main_vvan_jnpi10 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan1 focus = chi_prc_main_jnpi1 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan_jnpi7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			if = { limit = { tag = PRC }
+				add_ideas = vvan_power
+				}
+			else = {
+				add_ideas = jnpi_power
+				}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi12
+		icon = GFX_goal_vvan_war_jap
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi11 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan1 focus = chi_prc_main_jnpi1 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+			NOT = { has_war_with = JAP }
+			has_war = no
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan_jnpi11
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = JAP}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan_jnpi13
+		icon = GFX_goal_vvan_war_soviet
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi11 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan1 focus = chi_prc_main_jnpi1 }
+		available = {
+			is_in_faction = yes
+			OR = {
+				is_in_faction_with = PRC
+				is_in_faction_with = CHI
+				}
+			has_country_flag = okutama_hae_flag
+			has_war = no
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan_jnpi11
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SOV}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan2
+		icon = GFX_goal_vvan_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi1 focus = chi_prc_main_vvan1 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan3 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -6
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan_jnpi1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = vvan_ou
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan3
+		icon = GFX_focus_attack_china
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan1 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -6
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan4
+		icon = GFX_focus_generic_license_production
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan3 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = SOV_highpower
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan5
+		icon = GFX_focus_fra_loyalty_stalin
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan3 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan6
+		icon = GFX_focus_generic_strike_at_democracy1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan4 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			set_technology = {
+				sov_infantry = 1
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan7
+		icon = GFX_focus_spr_class_war
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan5 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan5
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan8
+		icon = GFX_goal_vvan_2
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan3 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan9
+		icon = GFX_focus_por_workers_of_iberia
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan8 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan8
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan9
+			every_country = {
+				if = { limit = { has_government = communism }
+					add_ideas = chi_prc_main_vvan9_2
+					}
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan10
+		icon = GFX_focus_chi_proclaim_rival_government
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan9 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan9
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = chi_prc_main_vvan10 days = 365}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan11
+		icon = GFX_focus_generic_army_tanks2
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan9 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan9
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan11
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+
+	
+	
+	focus = {
+		id = chi_prc_main_vvan14
+		icon = GFX_focus_generic_industry_3
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan9 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan9
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan15
+		icon = GFX_goal_vvan_war_chi
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan14 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan14
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = CHI}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan16
+		icon = GFX_goal_vvan_war_eng
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan14 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan14
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = ENG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan17
+		icon = GFX_focus_generic_join_comintern
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan2 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			remove_country_leader_trait = vvan
+			add_country_leader_trait = vvan_oku
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan18
+		icon = GFX_focus_generic_diplomatic_treaty
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan2 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan18
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan19
+		icon = GFX_focus_generic_soviet_politics
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan17 }
+		prerequisite = { focus = chi_prc_main_vvan18 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan17
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan19
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan20
+		icon = GFX_focus_generic_tank_production
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan19 }
+		#prerequisite = { focus = chi_prc_main_vvan18 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan19
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan20
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan21
+		icon = GFX_focus_chi_army_reform
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan19 }
+		#prerequisite = { focus = chi_prc_main_vvan18 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan19
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan21
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan22
+		icon = GFX_focus_generic_combined_arms
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan20 }
+		#prerequisite = { focus = chi_prc_main_vvan18 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan20
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			remove_ideas = chi_prc_main_vvan20
+			add_ideas = chi_prc_main_vvan22
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_vvan23
+		icon = GFX_focus_generic_coastal_fort
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan21 }
+		#prerequisite = { focus = chi_prc_main_vvan18 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan21
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			remove_ideas = chi_prc_main_vvan21
+			add_ideas = chi_prc_main_vvan23
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_vvan24
+		icon = GFX_goal_continuous_reduce_training_time
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan22 focus = chi_prc_main_vvan23 }
+		#prerequisite = { focus = chi_prc_main_vvan18 }
+		#mutually_exclusive = { focus = chi_prc_main_vvan2 }
+		available = {
+			tag = PRC
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan23
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan24
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi1
+		icon = GFX_focus_chi_british_cooperation
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main10 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		mutually_exclusive = { focus = chi_prc_main_vvan_jnpi1 focus = chi_prc_main_vvan1 }
+		available = {
+			tag = CHI
+			threat > 0.99
+			NOT = { has_war_with = ENG }
+			ENG = { exists = yes }
+			ENG = { has_government = democratic }
+			#has_government = communism
+			is_in_faction = no
+		}
+		bypass = {
+		}
+		x = 8
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			ENG = { country_event = { id = h_chi.9 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi2
+		icon = GFX_goal_jnpi_1
+		#text = ENG_old12
+		prerequisite = { focus = chi_prc_main_vvan_jnpi1 focus = chi_prc_main_jnpi1 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 6
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_vvan_jnpi1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			remove_country_leader_trait = junpei
+			add_country_leader_trait = junpei2
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi3
+		icon = GFX_focus_attack_soviet
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi1 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 6
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi1
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi4
+		icon = GFX_focus_generic_home_defense
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi3 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_jnpi4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi5
+		icon = GFX_goal_generic_oil_refinery
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi3 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 3
+		y = 1
+		cost = 3
+		relative_position_id = chi_prc_main_jnpi3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			random_owned_state = { add_resource = { type = oil amount = 25 }}
+			random_owned_state = { add_resource = { type = aluminium amount = 10 }}
+			random_owned_state = { add_resource = { type = steel amount = 10 }}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi7
+		icon = GFX_goal_generic_scientific_exchange
+		text = extra_tech_slot_mob
+		prerequisite = {focus = chi_prc_main_jnpi4 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi4
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi9
+		icon = GFX_goal_generic_consumer_goods
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi5 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi5
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_jnpi9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi10
+		icon = GFX_goal_generic_air_production
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi3 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.70
+				uses = 5
+				category = industry
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi11
+		icon = GFX_goal_continuous_air_production
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi10 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_jnpi11
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi12
+		icon = GFX_goal_continuous_armor_production
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi10 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_jnpi12
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi14
+		icon = GFX_focus_wonderweapons
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi11 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi11
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 1
+				category = nuclear
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi16
+		icon = GFX_focus_prc_infiltration
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi12 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi12
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_jnpi16
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi17
+		icon = GFX_focus_generic_anti_fascist_diplomacy
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi10 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = chi_prc_main_jnpi17 days = 365}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi18
+		icon = GFX_focus_attack_soviet
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi17 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi17
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = PRC}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi19
+		icon = GFX_focus_attack_soviet
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi17 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi17
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SOV}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi20
+		icon = GFX_focus_generic_commonwealth_build_infantry
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi2 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_jnpi20
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi21
+		icon = GFX_focus_generic_coastal_fort
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi2 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi2
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_jnpi21
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi22
+		icon = GFX_focus_generic_industry_3
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi20 focus = chi_prc_main_jnpi21 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi20
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi23
+		icon = GFX_focus_generic_military_mission
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi22 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi22
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_jnpi23
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi24
+		icon = GFX_focus_generic_strike_at_democracy1
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi23 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi23
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_jnpi24
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi25
+		icon = GFX_focus_generic_tank_production
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi23 }
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi23
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan20
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = chi_prc_main_jnpi26
+		icon = GFX_focus_RAJ_indian_gurkhas
+		#text = ENG_old12
+		prerequisite = {focus = chi_prc_main_jnpi24 focus = chi_prc_main_jnpi25}
+		#prerequisite = { focus = chi_prc_vvan3 focus = chi_prc_jnpi2 }
+		#mutually_exclusive = { focus = chi_prc_jnpi1 }
+		available = {
+			tag = CHI
+		}
+		bypass = {
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = chi_prc_main_jnpi24
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = chi_prc_main_vvan21
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}

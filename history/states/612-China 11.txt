@@ -1,0 +1,26 @@
+
+state={
+	id=612
+	name="STATE_612" # Chahar
+	manpower = 10166000
+	
+	state_category = megalopolis2
+
+	history={
+		owner = MEN
+		add_core_of = MEN
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 9
+			air_base = 15
+			arms_factory = 12
+			industrial_complex = 8
+		}
+	}
+
+	provinces={
+		1551 1608 1796 1811 1871 4222 4555 7578 7648 10363 10372 12348 12448 12554 
+	}
+	local_supplies=0.0
+}

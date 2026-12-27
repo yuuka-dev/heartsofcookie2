@@ -1,0 +1,1557 @@
+hoc_biim = {
+	tan_noenemy = {#ソ連とモンゴル宣戦布告
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		allowed = {
+			always = no
+			#added through on_action
+		}
+
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				has_completed_focus = tan_biim_rta
+				has_global_flag = hukanou
+		}
+		
+		fire_only_once = yes
+		is_good = yes
+		days_mission_timeout = 360
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+			declare_war_on = {type = annex_everything target = SOV}
+			declare_war_on = {type = annex_everything target = MON}
+			if = { limit = { is_puppet = no is_in_faction = no } 
+			hidden_effect = {
+				every_country = { play_song = "WARNING Attack of the Hyakki Yako" }
+				country_event = { id = HoC_super.21}
+			}
+			
+			activate_mission = tan_enemy1
+			set_country_flag = tan_enemy1_cp
+			clr_country_flag = tan_noenemy_cp
+			
+			create_wargoal = {type = annex_everything target = SIK}
+			create_wargoal = {type = annex_everything target = CHI}
+			create_wargoal = {type = annex_everything target = PRC}
+			SIK = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			CHI = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			PRC = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = SOV}
+			declare_war_on = {type = annex_everything target = MON}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			hidden_effect = {
+				every_country = { play_song = "WARNING Attack of the Hyakki Yako" }
+				country_event = { id = HoC_super.21}
+			}
+			
+			activate_mission = tan_enemy1
+			set_country_flag = tan_enemy1_cp
+			clr_country_flag = tan_noenemy_cp
+			
+			create_wargoal = {type = annex_everything target = SIK}
+			create_wargoal = {type = annex_everything target = CHI}
+			create_wargoal = {type = annex_everything target = PRC}
+			SIK = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			CHI = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			PRC = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	tan_noenemy_cp = {#ソ連とモンゴル宣戦布告、準備完了
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		
+
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				#has_war = no
+				has_country_flag = tan_noenemy_cp
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = TAN
+			#has_war = no
+			has_country_flag = tan_noenemy_cp
+		}
+		
+		fire_only_once = yes
+		#is_good = yes
+		#days_mission_timeout = 360
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = SOV}
+			declare_war_on = {type = annex_everything target = MON}
+			
+			remove_mission = tan_noenemy
+			set_country_flag = tan_enemy1_cp
+			
+			if = { limit = { is_puppet = no is_in_faction = no }
+			hidden_effect = {
+				every_country = { play_song = "WARNING Attack of the Hyakki Yako" }
+				country_event = { id = HoC_super.21}
+			}
+			activate_mission = tan_enemy1
+			create_wargoal = {type = annex_everything target = SIK}
+			create_wargoal = {type = annex_everything target = CHI}
+			create_wargoal = {type = annex_everything target = PRC}
+			SIK = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			CHI = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			PRC = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+}
+
+
+
+hoc_biim_chiprc = {
+	tan_enemy1 = {#新疆、中国に宣戦布告
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		allowed = {
+			always = no
+			#added through on_action
+		}
+
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				has_completed_focus = tan_biim_rta
+				has_global_flag = hukanou
+		}
+		
+		fire_only_once = yes
+		is_good = yes
+		days_mission_timeout = 90
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+			declare_war_on = {type = annex_everything target = CHI}
+			declare_war_on = {type = annex_everything target = PRC}
+			declare_war_on = {type = annex_everything target = SIK}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+			activate_mission = tan_enemy2
+			set_country_flag = tan_enemy2_cp
+			clr_country_flag = tan_enemy1_cp
+			
+			create_wargoal = {type = annex_everything target = RAJ}
+			create_wargoal = {type = annex_everything target = JAP}
+			RAJ = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			JAP = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = CHI}
+			declare_war_on = {type = annex_everything target = PRC}
+			declare_war_on = {type = annex_everything target = SIK}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+			if = { limit = { is_ai = yes }
+				load_oob = TAN_RTA
+			}
+			
+			activate_mission = tan_enemy2
+			set_country_flag = tan_enemy2_cp
+			clr_country_flag = tan_enemy1_cp
+			
+			create_wargoal = {type = annex_everything target = RAJ}
+			create_wargoal = {type = annex_everything target = JAP}
+			RAJ = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			JAP = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	tan_enemy1_cp = {#新疆、中国に宣戦布告、準備完了
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		#allowed = {
+		#	always = no
+		#	#added through on_action
+		#}
+
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				#has_war = no
+				has_country_flag = tan_enemy1_cp
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = TAN
+			#has_war = no
+			has_country_flag = tan_enemy1_cp
+		}
+		
+		fire_only_once = yes
+		#is_good = yes
+		#days_mission_timeout = 90
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = CHI}
+			declare_war_on = {type = annex_everything target = PRC}
+			declare_war_on = {type = annex_everything target = SIK}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+			if = { limit = { is_ai = yes }
+				load_oob = TAN_RTA
+			}
+			
+			activate_mission = tan_enemy2
+			remove_mission = tan_enemy1
+			set_country_flag = tan_enemy2_cp
+			
+			create_wargoal = {type = annex_everything target = RAJ}
+			create_wargoal = {type = annex_everything target = JAP}
+			RAJ = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			JAP = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+}
+
+
+
+hoc_biim_rajjap = {
+	tan_enemy2 = {#日本、ヤミンに宣戦布告
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		allowed = {
+			always = no
+			#added through on_action
+		}
+
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				has_completed_focus = tan_biim_rta
+				has_global_flag = hukanou
+		}
+		
+		fire_only_once = yes
+		is_good = yes
+		days_mission_timeout = 100
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+			declare_war_on = {type = annex_everything target = RAJ}
+			declare_war_on = {type = annex_everything target = JAP}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+				activate_mission = tan_enemy3
+				set_country_flag = tan_enemy3_cp
+				clr_country_flag = tan_enemy2_cp
+				
+				create_wargoal = {type = annex_everything target = BNK}
+				BNK = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = RAJ}
+			declare_war_on = {type = annex_everything target = JAP}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+				activate_mission = tan_enemy3
+				set_country_flag = tan_enemy3_cp
+				clr_country_flag = tan_enemy2_cp
+				
+				create_wargoal = {type = annex_everything target = BNK}
+				BNK = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	tan_enemy2_cp = {#日本、ヤミンに宣戦布告、準備完了
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				#has_war = no
+				has_country_flag = tan_enemy2_cp
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = TAN
+			#has_war = no
+			has_country_flag = tan_enemy2_cp
+		}
+		
+		fire_only_once = yes
+		#is_good = yes
+		#days_mission_timeout = 100
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+
+		}
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = RAJ}
+			declare_war_on = {type = annex_everything target = JAP}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+				activate_mission = tan_enemy3
+				set_country_flag = tan_enemy3_cp
+				clr_country_flag = tan_enemy2_cp
+				remove_mission = tan_enemy2
+				
+				create_wargoal = {type = annex_everything target = BNK}
+				BNK = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+}
+
+
+
+hoc_biim_nknb = {
+	tan_enemy3 = {#ネコナベに宣戦布告
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		allowed = {
+			always = no
+			#added through on_action
+		}
+
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				has_completed_focus = tan_biim_rta
+				has_global_flag = hukanou
+		}
+		
+		fire_only_once = yes
+		is_good = yes
+		days_mission_timeout = 125
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+			declare_war_on = {type = annex_everything target = BNK}
+			#declare_war_on = {type = annex_everything target = JAP}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+				activate_mission = tan_enemy4
+				set_country_flag = tan_enemy4_cp
+				clr_country_flag = tan_enemy3_cp
+				
+			create_wargoal = {type = annex_everything target = ISR}
+			create_wargoal = {type = annex_everything target = TUR}
+			ISR = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			TUR = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = BNK}
+			#declare_war_on = {type = annex_everything target = JAP}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+			activate_mission = tan_enemy4
+			set_country_flag = tan_enemy4_cp
+			clr_country_flag = tan_enemy3_cp
+			
+			create_wargoal = {type = annex_everything target = ISR}
+			create_wargoal = {type = annex_everything target = TUR}
+			ISR = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			TUR = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	tan_enemy3_cp = {#ネコナベに宣戦布告、準備完了
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				#has_war = no
+				has_country_flag = tan_enemy3_cp
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = TAN
+			#has_war = no
+			has_country_flag = tan_enemy3_cp
+		}
+		
+		fire_only_once = yes
+		#is_good = yes
+		#days_mission_timeout = 125
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+		}
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = BNK}
+			#declare_war_on = {type = annex_everything target = JAP}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+			activate_mission = tan_enemy4
+			set_country_flag = tan_enemy4_cp
+			clr_country_flag = tan_enemy3_cp
+			remove_mission = tan_enemy3
+			
+			create_wargoal = {type = annex_everything target = ISR}
+			create_wargoal = {type = annex_everything target = TUR}
+			ISR = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			TUR = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+}
+
+
+
+
+hoc_biim_turisr = {
+	tan_enemy4 = {#トルコ・イスラエルに宣戦布告
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		allowed = {
+			always = no
+			#added through on_action
+		}
+
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				has_completed_focus = tan_biim_rta
+				has_global_flag = hukanou
+		}
+		
+		fire_only_once = yes
+		is_good = yes
+		days_mission_timeout = 125
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+			declare_war_on = {type = annex_everything target = TUR}
+			declare_war_on = {type = annex_everything target = ISR}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+			activate_mission = tan_enemy5
+			set_country_flag = tan_enemy5_cp
+			clr_country_flag = tan_enemy4_cp
+			
+			create_wargoal = {type = annex_everything target = GER}
+			create_wargoal = {type = annex_everything target = ITA}
+			GER = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			ITA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = TUR}
+			declare_war_on = {type = annex_everything target = ISR}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+			activate_mission = tan_enemy5
+			set_country_flag = tan_enemy5_cp
+			clr_country_flag = tan_enemy4_cp
+			
+			create_wargoal = {type = annex_everything target = GER}
+			create_wargoal = {type = annex_everything target = ITA}
+			GER = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			ITA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	tan_enemy4_cp = {#トルコ・イスラエルに宣戦布告、準備完了
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				#has_war = no
+				has_country_flag = tan_enemy4_cp
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = TAN
+			#has_war = no
+			has_country_flag = tan_enemy4_cp
+		}
+		
+		fire_only_once = yes
+		#is_good = yes
+		#days_mission_timeout = 125
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+		}
+		
+		
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = TUR}
+			declare_war_on = {type = annex_everything target = ISR}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			
+			activate_mission = tan_enemy5
+			set_country_flag = tan_enemy5_cp
+			clr_country_flag = tan_enemy4_cp
+			remove_mission = tan_enemy4
+			
+			create_wargoal = {type = annex_everything target = GER}
+			create_wargoal = {type = annex_everything target = ITA}
+			GER = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			ITA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}
+
+
+
+hoc_biim_gerita = {
+	tan_enemy5 = {#ドイツ・イタリア・SZに宣戦布告
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		allowed = {
+			always = no
+			#added through on_action
+		}
+
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				has_completed_focus = tan_biim_rta
+				has_global_flag = hukanou
+		}
+		
+		fire_only_once = yes
+		is_good = yes
+		days_mission_timeout = 90
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+			declare_war_on = {type = annex_everything target = GER}
+			declare_war_on = {type = annex_everything target = ITA}
+			declare_war_on = {type = annex_everything target = ROM}
+
+			if = { limit = { is_puppet = no is_in_faction = no }
+			create_wargoal = {type = annex_everything target = ENG}
+			
+			activate_mission = tan_enemy6
+			set_country_flag = tan_enemy6_cp
+			clr_country_flag = tan_enemy5_cp
+			#remove_mission = tan_enemy5
+			
+			ENG = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			FRA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = GER}
+			declare_war_on = {type = annex_everything target = ITA}
+			declare_war_on = {type = annex_everything target = ROM}
+			
+			if = { limit = { is_puppet = no is_in_faction = no }
+			create_wargoal = {type = annex_everything target = ENG}
+			
+			activate_mission = tan_enemy6
+			set_country_flag = tan_enemy6_cp
+			clr_country_flag = tan_enemy5_cp
+			#remove_mission = tan_enemy5
+			
+			ENG = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			FRA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	tan_enemy5_cp = {#ドイツ・イタリア・SZに宣戦布告、準備完了
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				#has_war = no
+				has_country_flag = tan_enemy5_cp
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = TAN
+			#has_war = no
+			has_country_flag = tan_enemy5_cp
+		}
+		
+		fire_only_once = yes
+		#is_good = yes
+		#days_mission_timeout = 90
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+		}
+		
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = GER}
+			declare_war_on = {type = annex_everything target = ITA}
+			declare_war_on = {type = annex_everything target = ROM}
+			
+			if = { limit = { is_puppet = no is_in_faction = no }
+			create_wargoal = {type = annex_everything target = ENG}
+			
+			activate_mission = tan_enemy6
+			set_country_flag = tan_enemy6_cp
+			clr_country_flag = tan_enemy5_cp
+			remove_mission = tan_enemy5
+			
+			
+			ENG = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			FRA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+}
+
+
+hoc_biim_eng = {
+	tan_enemy6 = {#イギリスに宣戦布告
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		allowed = {
+			always = no
+			#added through on_action
+		}
+
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				has_completed_focus = tan_biim_rta
+				has_global_flag = hukanou
+		}
+		
+		fire_only_once = yes
+		is_good = yes
+		days_mission_timeout = 90
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+			declare_war_on = {type = annex_everything target = ENG}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			create_wargoal = {type = annex_everything target = USA}
+			create_wargoal = {type = annex_everything target = BRA}
+			
+			activate_mission = tan_enemy7
+			set_country_flag = tan_enemy7_cp
+			clr_country_flag = tan_enemy6_cp
+			#remove_mission = tan_enemy6
+			
+			USA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			BRA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = ENG}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			create_wargoal = {type = annex_everything target = USA}
+			create_wargoal = {type = annex_everything target = BRA}
+			
+			activate_mission = tan_enemy7
+			set_country_flag = tan_enemy7_cp
+			clr_country_flag = tan_enemy6_cp
+			#remove_mission = tan_enemy6
+			
+			USA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			BRA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	tan_enemy6_cp = {#イギリスに宣戦布告、準備完了
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				#has_war = no
+				has_country_flag = tan_enemy6_cp
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = TAN
+			#has_war = no
+			has_country_flag = tan_enemy6_cp
+		}
+		
+		fire_only_once = yes
+		#is_good = yes
+		#days_mission_timeout = 90
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+		
+		}
+		
+		
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = ENG}
+			if = { limit = { is_puppet = no is_in_faction = no }
+			create_wargoal = {type = annex_everything target = USA}
+			create_wargoal = {type = annex_everything target = BRA}
+			
+			activate_mission = tan_enemy7
+			set_country_flag = tan_enemy7_cp
+			clr_country_flag = tan_enemy6_cp
+			remove_mission = tan_enemy6
+			
+			USA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			BRA = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+}
+
+
+hoc_biim_usabra = {
+	tan_enemy7 = {#アメリカ・ブラジルに宣戦布告
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		allowed = {
+			always = no
+			#added through on_action
+		}
+
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				has_completed_focus = tan_biim_rta
+				has_global_flag = hukanou
+		}
+		
+		fire_only_once = yes
+		is_good = yes
+		days_mission_timeout = 100
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+			declare_war_on = {type = annex_everything target = USA}
+			declare_war_on = {type = annex_everything target = BRA}
+			set_country_flag = tan_end
+			clr_country_flag = tan_enemy7_cp
+		}
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = USA}
+			declare_war_on = {type = annex_everything target = BRA}
+			set_country_flag = tan_end
+			clr_country_flag = tan_enemy7_cp
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	tan_enemy7_cp = {#アメリカ・ブラジルに宣戦布告、準備完了
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				#has_war = no
+				has_country_flag = tan_enemy7_cp
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = TAN
+			#has_war = no
+			has_country_flag = tan_enemy7_cp
+		}
+		
+		fire_only_once = yes
+		#is_good = yes
+		#days_mission_timeout = 100
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+			
+		}
+		
+		timeout_effect = {
+			declare_war_on = {type = annex_everything target = USA}
+			declare_war_on = {type = annex_everything target = BRA}
+			set_country_flag = tan_end
+			remove_mission = tan_enemy7
+			clr_country_flag = tan_enemy7_cp
+		}
+		complete_effect = {
+			declare_war_on = {type = annex_everything target = USA}
+			declare_war_on = {type = annex_everything target = BRA}
+			set_country_flag = tan_end
+			remove_mission = tan_enemy7
+			clr_country_flag = tan_enemy7_cp
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+}
+
+
+
+hoc_biim_end = {
+	tan_end = {#終わり
+	
+	
+	
+	
+		icon = generic_prepare_civil_war
+		
+		#allowed = {
+		#	always = no
+		#	#added through on_action
+		#}
+
+		available = {#ディシジョンが見える条件
+				tag = TAN
+				has_war = no
+				has_country_flag = tan_end
+				is_puppet = no
+		}
+		
+		visible = {#ディシジョンが見える条件
+			tag = TAN
+			#has_war = no
+			has_country_flag = tan_end
+			is_puppet = no
+		}
+		
+		fire_only_once = yes
+		#is_good = yes
+		#days_mission_timeout = 125
+		
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+		
+		
+		}
+		complete_effect = {
+			country_event = { id = h_tan.6 }
+			set_global_flag = biim_result
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+}

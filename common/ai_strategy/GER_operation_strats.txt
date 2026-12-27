@@ -1,0 +1,164 @@
+
+GER_collaboration_on_ENG = {
+	allowed = {
+		tag = GER
+	}
+	
+	enable = {
+		tag = GER
+		ENG = {
+			exists = yes
+			has_capitulated = no
+			NOT = { is_ally_with = GER }
+		}
+		# only try before end of 1941 (and continue if already doing)
+		OR = {
+			date < 1941.7.7
+			is_preparing_operation = {
+				operation = operation_collaboration_government
+				target = ENG
+			}
+			is_running_operation = {
+				operation = operation_collaboration_government
+				target = ENG
+			}
+		}
+		# do at most once or twice depending on date
+		OR = {
+			num_finished_operations = {
+				operation = operation_collaboration_government
+				target = ENG
+				value < 1
+			}
+			AND = {
+				date > 1940.1.1
+				num_finished_operations = {
+					operation = operation_collaboration_government
+					target = ENG
+					value < 2
+				}
+			}
+		}
+	}
+	
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = operative_operation
+		operation = operation_collaboration_government
+		value = 1200
+		operation_target = ENG
+	}
+	
+	ai_strategy = {
+		type = operative_mission
+		mission = build_intel_network
+		value = 1000
+		mission_target = ENG
+	}
+}
+
+
+
+
+GER_collaboration_on_FRA = {
+	allowed = {
+		tag = GER
+	}
+	
+	enable = {
+		tag = GER
+		FRA = {
+			exists = yes
+			has_capitulated = no
+			NOT = { is_ally_with = GER }
+		}
+		date < 1939.12.31
+	}
+	
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = operative_operation
+		operation = operation_collaboration_government
+		value = 1200
+		operation_target = FRA
+	}
+	
+	ai_strategy = {
+		type = operative_mission
+		mission = build_intel_network
+		value = 1000
+		mission_target = FRA
+	}
+}
+
+
+
+GER_collaboration_on_SOV = {
+	allowed = {
+		tag = GER
+	}
+	
+	enable = {
+		tag = GER
+		SOV = {
+			exists = yes
+			has_capitulated = no
+			NOT = { is_ally_with = GER }
+		}
+		has_global_flag = niconico_del
+		date > 1937.10.31
+	}
+	
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = operative_operation
+		operation = operation_collaboration_government
+		value = 1200
+		operation_target = SOV
+	}
+	
+	ai_strategy = {
+		type = operative_mission
+		mission = build_intel_network
+		value = 1000
+		mission_target = SOV
+	}
+}
+
+
+GER_collaboration_on_JNK = {
+	allowed = {
+		tag = GER
+	}
+	
+	enable = {
+		tag = GER
+		CHI = {
+			exists = yes
+			has_capitulated = no
+			NOT = { is_ally_with = GER }
+		}
+		#has_global_flag = niconico_del
+		has_global_flag = jyunko_flag
+		date > 1937.3.31
+	}
+	
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = operative_operation
+		operation = operation_collaboration_government
+		value = 1200
+		operation_target = CHI
+	}
+	
+	ai_strategy = {
+		type = operative_mission
+		mission = build_intel_network
+		value = 1000
+		mission_target = CHI
+	}
+}

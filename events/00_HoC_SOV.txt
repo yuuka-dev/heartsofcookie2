@@ -1,0 +1,1330 @@
+﻿add_namespace = h_sov
+
+
+##############BNKとの和平############
+country_event = {
+	id = h_sov.1
+	title = h_sov.1.t
+	desc = h_sov.1.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # BNKを取り込む
+		name = h_sov.1.a
+		ai_chance = { factor = 99 }
+		BNK = { country_event = { id = h_sov.2 days = 1 } }
+			}
+	
+	}
+	
+	
+	
+##############BNKを取り込む　BNK側############
+country_event = {
+	id = h_sov.2
+	title = h_sov.2.t
+	desc = h_sov.2.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.2.a
+		ai_chance = { factor = 99 }
+		SOV = { country_event = { id = h_sov.3 days = 4 } }
+			}
+		
+	option = { # 拒否
+		name = h_sov.2.b
+		ai_chance = { factor = 1 }
+		SOV = { country_event = { id = h_sov.4 days = 4 } }
+		}
+	}
+	
+	
+	
+	
+	
+##############答え取り込みYES############
+country_event = {
+	id = h_sov.3
+	title = h_sov.3.t
+	desc = h_sov.3.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.3.a
+		ai_chance = { factor = 99 }
+		
+		SOV = { transfer_state = 580
+				transfer_state = 579
+				transfer_state = 576
+				transfer_state = 577
+				transfer_state = 578
+				transfer_state = 516
+				transfer_state = 575
+				transfer_state = 644
+				transfer_state = 574
+				transfer_state = 562
+				transfer_state = 637
+				add_state_core = 580
+				add_state_core = 579
+				add_state_core = 579
+				add_state_core = 577
+				add_state_core = 578
+				add_state_core = 516
+				add_state_core = 575
+				add_state_core = 644
+				add_state_core = 574
+				add_state_core = 562
+				add_state_core = 637
+			}
+		BNK = {every_unit_leader = {set_nationality = SOV}}
+
+	}
+}	
+	
+##############答え拒否############
+country_event = {
+	id = h_sov.4
+	title = h_sov.4.t
+	desc = h_sov.4.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { #
+		name = h_sov.4.a
+		ai_chance = { factor = 99 }
+		create_wargoal = {
+		type = annex_everything
+		target = BNK
+		}
+}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+##############モンゴルを取り込む　モンゴル側############
+country_event = {
+	id = h_sov.5
+	title = h_sov.5.t
+	desc = h_sov.5.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.5.a
+		ai_chance = { factor = 99 }
+		
+		SOV = { add_to_faction = MON }
+				
+				
+				
+				
+				MON = { 
+				set_popularities = {
+					fascism = 100
+						}
+					set_politics = {
+					ruling_party = fascism
+								}	
+								
+			}
+		
+		SOV = { country_event = { id = h_sov.6 days = 4 } }
+			}
+		
+	option = { # 拒否
+		name = h_sov.5.b
+		ai_chance = { factor = 1 }
+		SOV = { country_event = { id = h_sov.7 days = 4 } }
+		}
+	}
+	
+	
+	
+	
+	
+##############答え取り込みYES############
+country_event = {
+	id = h_sov.6
+	title = h_sov.6.t
+	desc = h_sov.6.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.1.a
+		ai_chance = { factor = 99 }
+		hidden_effect = {
+			set_global_flag = hoc_sovflag1
+							}
+	}
+}	
+	
+##############答え拒否############
+country_event = {
+	id = h_sov.7
+	title = h_sov.7.t
+	desc = h_sov.7.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { #
+		name = h_sov.4.a
+		ai_chance = { factor = 99 }
+		create_wargoal = {
+		type = annex_everything
+		target = MON
+		}
+		hidden_effect = {
+			set_global_flag = hoc_sovflag1
+							}
+}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+##############タンヌを取り込む############
+country_event = {
+	id = h_sov.8
+	title = h_sov.5.t
+	desc = h_sov.5.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+
+	
+	
+	option = { # 承諾
+		name = h_sov.5.a
+		ai_chance = { factor = 99 }
+		
+		SOV = { add_to_faction = TAN }
+				
+				
+				
+				
+				TAN = {
+				set_popularities = {
+					fascism = 100
+						}
+					set_politics = {
+						ruling_party = fascism
+								}	
+								
+			}
+		
+		SOV = { country_event = { id = h_sov.9 days = 4 } }
+			}
+		
+	option = { # 拒否
+		name = h_sov.5.b
+		ai_chance = { factor = 1 }
+		SOV = { country_event = { id = h_sov.10 days = 4 } }
+		}
+	}
+	
+	
+	
+	
+	
+##############答え取り込みYES############
+country_event = {
+	id = h_sov.9
+	title = h_sov.9.t
+	desc = h_sov.9.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.1.a
+		ai_chance = { factor = 99 }
+		hidden_effect = {
+			set_global_flag = hoc_sovflag2
+							}
+	}
+}	
+	
+##############答え拒否############
+country_event = {
+	id = h_sov.10
+	title = h_sov.10.t
+	desc = h_sov.10.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { #
+		name = h_sov.4.a
+		ai_chance = { factor = 99 }
+		create_wargoal = {
+		type = annex_everything
+		target = TAN
+		}
+		hidden_effect = {
+			set_global_flag = hoc_sovflag1
+							}
+}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+##############ドイツとの共同研究############
+country_event = {
+	id = h_sov.11
+	title = h_sov.11.t
+	desc = h_sov.11.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.11.a
+		ai_chance = { factor = 99 }
+		army_experience = 150
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		add_research_slot = 1
+		SOV = { country_event = { id = h_sov.12 days = 2 } }
+	}
+	
+	
+	option = { # 拒否
+		name = h_sov.11.b
+		ai_chance = { factor = 1 }
+		SOV = { country_event = { id = h_sov.13 days = 2 } }
+	}
+	
+	
+}	
+
+
+
+
+##############ドイツとの共同研究承諾############
+country_event = {
+	id = h_sov.12
+	title = h_sov.12.t
+	desc = h_sov.12.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.1.a
+		ai_chance = { factor = 99 }
+		army_experience = 150
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		add_research_slot = 1
+	}		
+}	
+
+
+
+##############ドイツとの共同研究拒否############
+country_event = {
+	id = h_sov.13
+	title = h_sov.13.t
+	desc = h_sov.13.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.4.a
+	}		
+}	
+
+
+
+
+
+
+
+##############HSI姉貴がほのぼの神社に加入？############
+country_event = {
+	id = h_sov.14
+	title = h_sov.14.t
+	desc = h_sov.14.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.14.a
+		ai_chance = { factor = 99 }
+		FRA = { country_event = { id = h_sov.15 days = 2 } }
+			}
+		
+	option = { # 拒否
+		name = h_sov.14.b
+		ai_chance = { factor = 1 }
+		FRA = { country_event = { id = h_sov.16 days = 2 } }
+		}
+	}
+	
+	
+##############HSI姉貴かにゅう############
+country_event = {
+	id = h_sov.15
+	title = h_sov.15.t
+	desc = h_sov.15.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.15.a
+		SOV = { add_to_faction = FRA }
+			}
+
+	
+}
+
+
+
+
+
+	
+##############HSI姉拒否############
+country_event = {
+	id = h_sov.16
+	title = h_sov.16.t
+	desc = h_sov.16.d
+	picture = GFX_event_test
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.16.a
+			}
+
+	
+}
+
+
+
+
+##############大粛清############
+country_event = {
+	id = h_sov.17
+	title = h_sov.17.t
+	desc = h_sov.17.d
+	picture = GFX_report_event_dead_soldiers
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.17.a
+		remove_unit_leader = 1604
+		remove_unit_leader = 1605
+		remove_unit_leader = 1606
+		remove_unit_leader = 1607
+		remove_unit_leader = 1608
+		remove_unit_leader = 1609
+		remove_unit_leader = 1610
+		remove_unit_leader = 1611
+		remove_unit_leader = 1612
+		remove_unit_leader = 1613
+		remove_unit_leader = 1614
+		#add_ideas = officers_purged
+		if = { limit = { SOV = { is_ai = yes } }
+		}
+		else = { 
+			play_song = "「こちら、幸福安心委員会です。」歌ってみた"
+		}
+		hidden_effect = {
+		country_event = { id = h_sov.18 days = 120 }
+		#news_event = { hours = 1 id = news2.53 }
+		country_event = { id = HoC_super.20}
+		set_country_flag = knn_purge_FLAG
+		}
+	}
+}
+
+
+
+
+##############大粛清############
+country_event = {
+	id = h_sov.18
+	title = h_sov.18.t
+	desc = h_sov.18.d
+	picture = GFX_report_event_dead_soldiers
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.18.a
+		remove_unit_leader = 1615
+		remove_unit_leader = 1616
+		remove_unit_leader = 1617
+		remove_unit_leader = 1618
+		remove_unit_leader = 1619
+		remove_unit_leader = 1620
+		remove_unit_leader = 1621
+		remove_unit_leader = 1622
+		hidden_effect = {
+		country_event = { id = h_sov.19 days = 140 }
+		}
+	}		
+}
+
+
+
+##############大粛清############
+country_event = {
+	id = h_sov.19
+	title = h_sov.19.t
+	desc = h_sov.19.d
+	picture = GFX_report_event_dead_soldiers
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.19.a
+		remove_unit_leader = 1623
+		remove_unit_leader = 1624
+		remove_unit_leader = 1625
+		remove_unit_leader = 1626
+		remove_unit_leader = 1627
+		remove_unit_leader = 1628
+		complete_national_focus = SOV_knn2
+		complete_national_focus = SOV_knn3
+		complete_national_focus = SOV_knn4
+		hidden_effect = {
+		remove_ideas = SOV_understaffed_bureaucracy
+		remove_unit_leader = 1600
+		remove_ideas = knn_def
+		set_country_flag = knn_purge_FLAG
+		
+				
+		create_country_leader = {
+			name = "SOV_knn_name2"
+			desc = "POLITICS_KNN_PURGE_DESC"
+			picture = "knn3.dds"
+			expire = "1953.3.1"
+			ideology = stalinism
+			traits = {
+				knn2 knn_huurinnkazan knn_purge
+				}
+			}		
+				
+		create_field_marshal = {
+			name = "SOV_knn_name3"
+			portrait_path = GFX_portrait_SOV_knn3
+			traits = { offensive_doctrine brilliant_strategist career_officer infantry_officer trait_reckless }
+			skill = 94
+			attack_skill = 98
+			defense_skill = 102
+			planning_skill = 91
+			logistics_skill = 90
+		}
+		#country_event = { id = h_sov.43 days = 30 }
+		#add_research_slot = 1		
+		if = { limit = { is_ai = yes }
+			set_equipment_fraction = 1.75
+		}
+				
+				
+				
+				
+				
+				
+				
+				
+			}
+	}		
+}
+
+
+
+
+
+
+
+##############AI用大粛清############
+country_event = {
+	id = h_sov.20
+	title = h_sov.18.t
+	desc = h_sov.18.d
+	picture = GFX_report_event_dead_soldiers
+	
+	fire_only_once = yes
+	#hidden = yes
+	trigger = {
+		tag = SOV
+		SOV = { is_ai = yes }
+		#has_global_flag = niconico_del
+		date < 1936.1.10
+		OR = {
+		has_country_flag = SOV_PURGE
+		has_game_rule = {
+			rule = SOV_ai_behavior
+			option = SOV_PURGE
+						}
+			}
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	
+	option = { # 承諾
+		name = h_sov.18.a
+		ai_chance = { factor = 100 }
+		country_event = { id = h_sov.17 }
+	}	
+
+
+	option = { # 承諾
+		name = h_sov.18.a
+		ai_chance = { factor = 0 }
+	}	
+}
+
+
+
+##############モンゴル、タンヌ支援############
+country_event = {
+	id = h_sov.21
+	title = h_sov.21.t
+	desc = h_sov.21.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.21.a
+		add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+		add_timed_idea = {idea = hard_work_sp3 days = 90}
+		add_manpower = 400000
+	}		
+}
+
+
+
+##############BNKとの不可侵############
+country_event = {
+	id = h_sov.22
+	title = h_sov.22.t
+	desc = h_sov.22.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.22.a
+		ai_chance = { factor = 80 }
+		BNK = { diplomatic_relation = {
+				country = SOV
+				relation = non_aggression_pact
+							}
+				
+					}
+		SOV = { country_event = { id = h_sov.23 days = 1 } }			
+	}	
+
+	option = { # kyohi
+		name = h_sov.22.b
+		ai_chance = { factor = 20 }
+		SOV = { country_event = { id = h_sov.24 days = 1 } }
+	}	
+
+	
+}
+
+
+##############BNK不可侵おｋ############
+country_event = {
+	id = h_sov.23
+	title = h_sov.23.t
+	desc = h_sov.23.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.23.a
+		SOV = { diplomatic_relation = {
+				country = BNK
+				relation = non_aggression_pact
+							}
+				}		
+			}
+		}
+
+
+
+##############BNK不可侵NO############
+country_event = {
+	id = h_sov.24
+	title = h_sov.24.t
+	desc = h_sov.24.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.24.a
+		declare_war_on = {type = annex_everything target = BNK}	
+	}		
+}
+
+
+
+
+
+
+##############GERとの不可侵############
+country_event = {
+	id = h_sov.25
+	title = h_sov.25.t
+	desc = h_sov.25.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.25.a
+		ai_chance = { factor = 100 }
+		GER = { diplomatic_relation = {
+				country = SOV
+				relation = non_aggression_pact
+							}
+				
+					}
+		SOV = { country_event = { id = h_sov.26 days = 1 } }			
+	}	
+
+	option = { # kyohi
+		name = h_sov.25.b
+		ai_chance = { factor = 0 }
+		SOV = { country_event = { id = h_sov.27 days = 1 } }
+	}	
+
+	
+}
+
+
+##############GER不可侵おｋ############
+country_event = {
+	id = h_sov.26
+	title = h_sov.26.t
+	desc = h_sov.26.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.26.a
+		SOV = { diplomatic_relation = {
+				country = GER
+				relation = non_aggression_pact
+							}
+				}		
+			}
+		}
+
+
+
+##############GER不可侵NO############
+country_event = {
+	id = h_sov.27
+	title = h_sov.27.t
+	desc = h_sov.27.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.27.a
+		declare_war_on = {type = annex_everything target = GER}	
+	}		
+}
+	
+
+
+
+
+##############JAPとの不可侵############
+country_event = {
+	id = h_sov.28
+	title = h_sov.28.t
+	desc = h_sov.28.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.28.a
+		ai_chance = { factor = 100 }
+		JAP = { diplomatic_relation = {
+				country = SOV
+				relation = non_aggression_pact
+							}
+				
+					}
+		SOV = { country_event = { id = h_sov.29 days = 1 } }			
+	}	
+
+	option = { # kyohi
+		name = h_sov.28.b
+		ai_chance = { factor = 0 }
+		SOV = { country_event = { id = h_sov.30 days = 1 } }
+	}	
+
+	
+}
+
+
+##############BNK不可侵おｋ############
+country_event = {
+	id = h_sov.29
+	title = h_sov.29.t
+	desc = h_sov.29.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.29.a
+		SOV = { diplomatic_relation = {
+				country = JAP
+				relation = non_aggression_pact
+							}
+				}		
+			}
+		}
+
+
+
+##############GER不可侵NO############
+country_event = {
+	id = h_sov.30
+	title = h_sov.30.t
+	desc = h_sov.30.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.30.a
+		declare_war_on = {type = annex_everything target = JAP}	
+	}		
+}
+
+
+
+
+##############ENGとの不可侵############
+country_event = {
+	id = h_sov.31
+	title = h_sov.31.t
+	desc = h_sov.31.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.31.a
+		ai_chance = { factor = 75 }
+		ENG = { diplomatic_relation = {
+				country = SOV
+				relation = non_aggression_pact
+							}
+				
+					}
+		SOV = { country_event = { id = h_sov.32 days = 1 } }			
+	}	
+
+	option = { # kyohi
+		name = h_sov.31.b
+		ai_chance = { factor = 25 }
+		SOV = { country_event = { id = h_sov.33 days = 1 } }
+	}	
+
+	
+}
+
+
+##############ENG不可侵おｋ############
+country_event = {
+	id = h_sov.32
+	title = h_sov.32.t
+	desc = h_sov.32.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.32.a
+		SOV = { diplomatic_relation = {
+				country = ENG
+				relation = non_aggression_pact
+							}
+				}		
+			}
+		}
+
+
+
+##############ENG不可侵NO############
+country_event = {
+	id = h_sov.33
+	title = h_sov.33.t
+	desc = h_sov.33.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.33.a
+		declare_war_on = {type = annex_everything target = ENG}	
+	}		
+}
+
+
+
+##############れうさんの選択############
+country_event = {
+	id = h_sov.34
+	title = h_sov.34.t
+	desc = h_sov.34.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.34.a
+		ai_chance = { factor = 75 }
+		create_wargoal = {
+				type = annex_everything
+				target = BNK
+			}			
+	}	
+
+	option = { # kyohi
+		name = h_sov.34.b
+		ai_chance = { factor = 25 }
+		BNK = { country_event = { id = h_sov.22 days = 1 } }
+	}	
+
+	
+}
+
+
+
+##############れうさんの選択陣営問題(GER)############
+country_event = {
+	id = h_sov.35
+	title = h_sov.35.t
+	desc = h_sov.35.d
+	picture = GFX_event_kouken5
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_global_flag = niconico_del
+		tag = SOV
+		has_war = no
+		has_government = democratic
+		has_completed_focus = SOV_ru2
+		is_faction_leader = yes
+		num_faction_members < 2
+		GER = { has_government = fascism }
+		GER = { is_faction_leader = yes }
+		GER = { has_war = no }
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = {
+		name = h_sov.35.a
+		ai_chance = { factor = 85 }
+		GER = { country_event = { id = h_sov.36 days = 1 } }
+	}	
+	
+	option = {
+		name = h_sov.35.b
+		ai_chance = { factor = 85 }
+	}	
+
+}
+
+country_event = {
+	id = h_sov.36
+	title = h_sov.36.t
+	desc = h_sov.36.d
+	picture = GFX_event_kouken5
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.36.a
+		ai_chance = { factor = 100 }
+		SOV = { country_event = { id = h_sov.37 days = 1 } }		
+	}	
+
+	option = { # kyohi
+		name = h_sov.36.b
+		ai_chance = { factor = 0 }
+		SOV = { country_event = { id = h_sov.38 days = 1 } }
+	}	
+
+	
+}
+
+
+
+country_event = {
+	id = h_sov.37
+	title = h_sov.37.t
+	desc = h_sov.37.d
+	picture = GFX_event_kouken5
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.37.a
+		ai_chance = { factor = 100 }
+		SOV = { dismantle_faction = yes }
+		GER = { add_to_faction = SOV }
+		hidden_effect = {
+			ITA = { add_opinion_modifier = { target = SOV modifier = jera } }
+			}
+	}	
+	
+}
+
+
+
+country_event = {
+	id = h_sov.38
+	title = h_sov.38.t
+	desc = h_sov.38.d
+	picture = GFX_event_kouken5
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.38.a
+	}	
+	
+}	
+
+
+
+
+##############れうさんの選択陣営問題(ENG)############
+country_event = {
+	id = h_sov.39
+	title = h_sov.39.t
+	desc = h_sov.39.d
+	picture = GFX_event_kouken10
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_global_flag = niconico_del
+		tag = SOV
+		has_war = no
+		has_government = democratic
+		has_completed_focus = SOV_ru3
+		is_faction_leader = yes
+		num_faction_members < 2
+		ENG = { is_faction_leader = yes }
+		ENG = { has_war = no }
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = {
+		name = h_sov.39.a
+		ai_chance = { factor = 85 }
+		ENG = { country_event = { id = h_sov.40 days = 1 } }
+	}	
+	
+	option = {
+		name = h_sov.39.b
+		ai_chance = { factor = 85 }
+	}	
+
+}
+
+country_event = {
+	id = h_sov.40
+	title = h_sov.40.t
+	desc = h_sov.40.d
+	picture = GFX_event_kouken10
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.40.a
+		ai_chance = { factor = 100 }
+		SOV = { country_event = { id = h_sov.41 days = 1 } }		
+	}	
+
+	option = { # kyohi
+		name = h_sov.40.b
+		ai_chance = { factor = 0 }
+		SOV = { country_event = { id = h_sov.42 days = 1 } }
+	}	
+
+	
+}
+
+
+
+country_event = {
+	id = h_sov.41
+	title = h_sov.41.t
+	desc = h_sov.41.d
+	picture = GFX_event_kouken10
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.41.a
+		ai_chance = { factor = 100 }
+		SOV = { dismantle_faction = yes }
+		ENG = { add_to_faction = SOV }
+	}	
+	
+}
+
+
+
+country_event = {
+	id = h_sov.42
+	title = h_sov.42.t
+	desc = h_sov.42.d
+	picture = GFX_event_kouken10
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.42.a
+	}	
+	
+}
+
+
+country_event = {
+	id = h_sov.43
+	title = h_sov.43.t
+	desc = h_sov.43.d
+	picture = GFX_report_event_polish_tanks_01
+	
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.43.a
+			#add_state_claim = 146
+			add_state_claim = 189
+			add_state_claim = 11
+			add_state_claim = 12
+			add_state_claim = 190
+			add_state_claim = 191
+			add_state_claim = 13
+			add_state_claim = 188
+			create_wargoal = {type = annex_everything target = LIT}
+			create_wargoal = {type = annex_everything target = EST}
+			create_wargoal = {type = annex_everything target = LAT}
+			#create_wargoal = {type = annex_everything target = FIN}
+			}	
+	
+}	
+
+
+
+#フィンランドから講話
+country_event = {
+	id = h_sov.44
+	title = h_sov.44.t
+	desc = h_sov.44.d
+	picture = GFX_report_event_polish_tanks_01
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = FIN
+		has_war = yes
+		has_war_with = SOV
+		surrender_progress > 0.20
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	
+	option = { # 承諾
+		name = h_sov.44.a
+		ai_chance = { factor = 0 }
+			SOV = { country_event = { id = h_sov.45 days = 1 } }
+			}	
+			
+	option = { # 承諾
+		name = h_sov.44.b
+		ai_chance = { factor = 100 }
+
+			}
+	
+}
+
+
+
+
+#フィンランドから講話-ソ連ガワ
+country_event = {
+	id = h_sov.45
+	title = h_sov.45.t
+	desc = h_sov.45.d
+	picture = GFX_report_event_polish_tanks_01
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.45.a
+		ai_chance = { factor = 100 }
+			white_peace = FIN
+			hidden_effect = {
+				FIN = { leave_faction = yes }
+				}
+			transfer_state = 146
+			FIN = { add_timed_idea = {idea = kodoku2 days = 365} }
+			add_ai_strategy = {
+						type = ignore
+						id = FIN
+						value = 200
+						}
+		}	
+			
+	option = { # 承諾
+		name = h_sov.45.b
+		ai_chance = { factor = 0 }
+			FIN = { country_event = { id = h_sov.46 days = 1 } }
+
+			}
+	
+}	
+
+
+
+
+#フィンランドから講話-ソ連拒否！
+country_event = {
+	id = h_sov.46
+	title = h_sov.46.t
+	desc = h_sov.46.d
+	picture = GFX_report_event_polish_tanks_01
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	
+	option = { # 承諾
+		name = h_sov.46.a
+		}
+}

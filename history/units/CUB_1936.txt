@@ -1,0 +1,247 @@
+﻿division_template = {
+	name = "ダークナイト"
+	
+	regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 0 y = 4 }
+					
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 1 y = 3 }
+					infantry = { x = 1 y = 4 }
+				}
+		support = {
+		artillery = { x = 0 y = 0 }  # US Hvy Field Arty consisted of 2 Bns, 155mm howitzers
+		engineer = { x = 0 y = 1 }   # US Eng Rgt consisted of 2 Bns
+	}
+				
+				
+	}
+division_template = {
+	name = "ホワイトディビション"  
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 0 y = 4 }
+					
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					
+					artillery_brigade = { x = 2 y = 0 }
+					artillery_brigade = { x = 2 y = 1 }
+	}
+	
+	support = {
+		artillery = { x = 0 y = 0 }  # US Hvy Field Arty consisted of 2 Bns, 155mm howitzers
+		engineer = { x = 0 y = 1 }   # US Eng Rgt consisted of 2 Bns
+	}
+}
+
+
+division_template = {
+				name = "ジョーカー" 
+
+				regiments = {
+					marine = { x = 0 y = 0 }
+					marine = { x = 0 y = 1 }
+					marine = { x = 0 y = 2 }
+					marine = { x = 0 y = 3 }
+					marine = { x = 0 y = 4 }
+					
+					marine = { x = 1 y = 0 }
+					marine = { x = 1 y = 1 }
+					marine = { x = 1 y = 2 }
+					marine = { x = 1 y = 3 }
+					marine = { x = 1 y = 4 }
+					
+					marine = { x = 2 y = 0 }
+					marine = { x = 2 y = 1 }
+					marine = { x = 2 y = 2 }
+					marine = { x = 2 y = 3 }
+					marine = { x = 2 y = 4 }
+					
+					marine = { x = 3 y = 0 }
+					marine = { x = 3 y = 1 }
+					marine = { x = 3 y = 2 }
+					marine = { x = 3 y = 3 }
+					marine = { x = 3 y = 4 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+
+units = {
+	##### Ejército de Cuba #####
+	division= {	
+		name = "ダークナイト"
+		location = 7622 # Havana
+		division_template = "ダークナイト"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ホワイトディビション"
+		location = 7622 # Havana
+		division_template = "ホワイトディビション" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+
+	
+	
+	division= {	
+		name = "ダークナイト"
+		location = 12304 # Havana
+		division_template = "ダークナイト"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ホワイトディビション"
+		location = 12304 # Havana
+		division_template = "ホワイトディビション" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ダークナイト"
+		location = 7622 # Havana
+		division_template = "ダークナイト"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ホワイトディビション"
+		location = 7622 # Havana
+		division_template = "ホワイトディビション" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}division= {	
+		name = "ダークナイト"
+		location = 7622 # Havana
+		division_template = "ダークナイト"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ホワイトディビション"
+		location = 7622 # Havana
+		division_template = "ホワイトディビション" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}division= {	
+		name = "ダークナイト"
+		location = 4598 # Havana
+		division_template = "ダークナイト"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ホワイトディビション"
+		location = 4598 # Havana
+		division_template = "ホワイトディビション" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ダークナイト"
+		location = 7622 # Havana
+		division_template = "ダークナイト"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ホワイトディビション"
+		location = 7622 # Havana
+		division_template = "ホワイトディビション" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+
+	
+	
+	division= {	
+		name = "ダークナイト"
+		location = 12304 # Havana
+		division_template = "ダークナイト"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ホワイトディビション"
+		location = 12304 # Havana
+		division_template = "ホワイトディビション" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ダークナイト"
+		location = 7622 # Havana
+		division_template = "ダークナイト"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ホワイトディビション"
+		location = 7622 # Havana
+		division_template = "ホワイトディビション" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}division= {	
+		name = "ダークナイト"
+		location = 7622 # Havana
+		division_template = "ダークナイト"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ジョーカー"
+		location = 7622 # Havana
+		division_template = "ジョーカー" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}division= {	
+		name = "ジョーカー"
+		location = 4598 # Havana
+		division_template = "ジョーカー"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "ジョーカー"
+		location = 4598 # Havana
+		division_template = "ジョーカー" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+}

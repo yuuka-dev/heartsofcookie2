@@ -1,0 +1,3217 @@
+focus_tree = {
+	id = newspain_focus
+
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = SPR
+		}
+	}
+	
+	default = no
+
+	focus = {
+		id = spr1#国内の亀裂
+		icon = GFX_goal_generic_alliance
+		mutually_exclusive = {focus = spr2}
+		available = {
+			
+		}
+		bypass = {
+		}
+		#relative_position_id = ITA_ICG10
+		x = 20
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = spr1_1#スペイン内戦
+		icon = GFX_goal_generic_attack_allies
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = spr1
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			country_event = { id = spain.1 days = 0 }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = spr1_2#平野派
+		icon = GFX_goal_hrn
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_1 }
+		available = {
+			has_government = democratic
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_1
+		x = -8
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 200
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+
+
+	focus = {
+		id = spr1_2_1#きかないなぁなでこちゃん
+		icon = GFX_goal_ndk
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2 }
+		available = {
+			has_government = democratic
+			POR = { exists = yes }
+		}
+		bypass = {
+			POR = { exists = no }
+		}
+		relative_position_id = spr1_2
+		x = -2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 13		
+		}	
+		completion_reward = {
+					every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = POR
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 2
+						}
+					}
+				}
+		}
+	}
+
+	focus = {
+		id = spr1_2_2#きかないなぁなでこちゃん
+		icon = GFX_goal_ndk2
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_1 }
+		available = {
+			has_government = democratic
+			POR = { exists = yes }
+		}
+		bypass = {
+			POR = { exists = no }
+		}
+		relative_position_id = spr1_2_1
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 50	
+		}	
+		completion_reward = {
+					every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = POR
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+				add_timed_idea = {idea = spr1_2_2 days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr1_2_3#
+		icon = GFX_goal_generic_forceful_treaty
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2 }
+		available = {
+			has_government = democratic
+			ENG = { has_government = democratic }
+			USA = { has_government = democratic }
+		}
+		bypass = {
+		OR = {
+			NOT = { ENG = { has_government = democratic }
+					USA = { has_government = democratic }
+					}
+			}		
+		}
+		relative_position_id = spr1_2
+		x = 0
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_2_3
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = spr1_2_4#
+		icon = GFX_goal_generic_intelligence_exchange
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_3 }
+		available = {
+			has_government = democratic
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_2_3
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			ENG = { country_event = { id = spain.2 days = 2 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	focus = {
+		id = spr1_2_5#
+		icon = GFX_goal_generic_propaganda
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_4 }
+		available = {
+			has_government = democratic
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_2_4
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_manpower = 750000
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_2_6#
+		icon = GFX_focus_generic_steel
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_4 }
+		available = {
+			has_government = democratic
+			owns_state = 41
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_2_4
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			41 = { add_resource = { type = chromium amount = 145 }}
+			41 = { add_resource = { type = steel amount = 65 }}
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_2_7#
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_4 }
+		available = {
+			has_government = democratic
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_2_4
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	focus = {
+		id = spr1_2_8#
+		icon = GFX_goal_anschluss
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_5 focus = spr1_2_6 focus = spr1_2_7 }
+		available = {
+			has_government = democratic
+			ENG = { has_government = democratic }
+			date > 1938.1.1
+			ENG = { is_faction_leader = yes }
+		}
+		bypass = {
+			ENG = { is_faction_leader = no }
+			 is_in_faction_with = ENG
+		}
+		relative_position_id = spr1_2_6
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 99
+		}	
+		completion_reward = {
+			ENG = { country_event = { id = spain.5 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = spr1_2_9#
+		icon = GFX_goal_hrn
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_8 }
+		available = {
+			has_government = democratic
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_2_8
+		x = -4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_2_9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr1_2_10#
+		icon = GFX_goal_hrn
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_9 }
+		available = {
+			has_government = democratic
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_2_9
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_2_10
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr1_2_11#
+		icon = GFX_goal_generic_dangerous_deal
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_8 }
+		available = {
+			has_government = democratic
+			is_in_faction_with = ENG
+		}
+		bypass = {
+			NOT = { is_in_faction_with = ENG }
+		}
+		relative_position_id = spr1_2_8
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = tis
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = spr1_2_12#
+		icon = GFX_goal_generic_alliance
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_11 }
+		available = {
+			has_government = democratic
+			ENG = { has_war_with = GER }
+			ENG = { is_faction_leader = yes }
+			is_in_faction_with = ENG
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_2_11
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = gyokusai_sp days = 60}
+			add_timed_idea = {idea = sisyu_sp days = 60}
+			if = { limit = { NOT = { has_war_with = GER } }
+				create_wargoal = {
+				type = puppet_wargoal_focus
+				target = GER
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}	
+	
+	focus = {
+		id = spr1_2_13#
+		text = political_correctness_mob
+		icon = GFX_goal_generic_dangerous_deal
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_8 }
+		available = {
+			has_government = democratic
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_2_8
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			if = {
+				limit = { has_idea = neutrality_idea }
+				remove_ideas = neutrality_idea
+			}		
+			add_political_power = 200
+			add_ideas = idea_political_correctness
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr1_2_14#
+		icon = GFX_goal_generic_attack_allies
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2_13 }
+		available = {
+			has_government = democratic
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_2_13
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = SOV
+				}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+####################################################	
+	focus = {
+		id = spr1_4#平野派
+		icon = GFX_goal_generic_allies_build_infantry
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_2 }
+		available = {
+			has_government = democratic
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_2
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			army_experience = 5
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_4_1#平野派
+		icon = GFX_goal_generic_air_production
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_4 }
+		available = {
+			has_government = democratic
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_4
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = spr1_4_2#平野派
+		icon = GFX_goal_generic_air_production
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_4_1 }
+		available = {
+			has_government = democratic
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_4_1
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	
+##################################	
+	focus = {
+		id = spr1_3#拓哉派
+		icon = GFX_goal_kbtit
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_1 }
+		available = {
+		has_government = communism
+			
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_1
+		x = 8
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 350
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = spr1_3_1#ありがとナース
+		icon = GFX_goal_kbtit2
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3
+		x = 2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 20		
+		}	
+		completion_reward = {
+			add_ideas = spr1_3_1
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = spr1_3_2#ありがとナース
+		icon = GFX_goal_ndk2
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_1 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_1
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 99	
+		}	
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = POR
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 2
+						}
+					}
+				}
+				add_timed_idea = {idea = spr1_3_2 days = 90}
+				
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr1_3_3#ありがとナース
+		icon = GFX_goal_generic_construct_infrastructure
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3
+		x = 0
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+
+			}
+		}
+	}
+	
+	focus = {
+		id = spr1_3_4#ありがとナース
+		icon = GFX_goal_generic_consumer_goods
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_3 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_3
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_3_4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr1_3_5#ありがとナース
+		icon = GFX_goal_generic_demand_territory
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_4 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_4
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			41 = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = industrial_complex
+					level = 10
+					instant_build = yes
+				}
+			}
+			
+			41 = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_3_6#ありがとナース
+		icon = GFX_goal_generic_production2
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_4 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_4
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		add_timed_idea = {idea = hard_work_sp days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = spr1_3_7#ありがとナース
+		icon = GFX_goal_generic_more_territorial_claims
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_4 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_4
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	
+	focus = {
+		id = spr1_3_8#ありがとナース
+		icon = GFX_focus_generic_soviet_politics
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_5 }
+		available = {
+			has_government = communism
+			SOV = { has_government = communism }
+			NOT = { has_war_with = SOV }
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_5
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			SOV = { country_event = { id = spain.7 days = 2 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	focus = {
+		id = spr1_3_9#ありがとナース
+		text = ideological_fanaticism_mob
+		icon = GFX_goal_generic_demand_territory
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_6 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_6
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ideological_fanaticism_focus
+			set_rule = {
+				can_create_factions = yes
+			}
+			hidden_effect = {
+				set_rule = { can_use_kamikaze_pilots = yes }
+			}
+			custom_effect_tooltip = kamikaze_focus_tooltip
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr1_3_10#ありがとナース
+		icon = GFX_focus_generic_socialist_science
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_7 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_7
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sov_revo2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr1_3_11#ありがとナース
+		icon = GFX_goal_generic_support_communism
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_8 focus = spr1_3_9 focus = spr1_3_10 }
+		available = {
+			has_government = communism
+			SOV = { has_government = communism }
+			date > 1938.1.1
+			SOV = { is_faction_leader = yes }
+		}
+		bypass = {
+			SOV = { is_faction_leader = no }
+			is_in_faction_with = SOV
+		}
+		relative_position_id = spr1_3_9
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			SOV = { country_event = { id = spain.10 days = 2 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	focus = {
+		id = spr1_3_12#ありがとナース
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_11 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_11
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	focus = {
+		id = spr1_3_13#ありがとナース
+		icon = GFX_goal_kbtit
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_11 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_11
+		x = 4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_3_13
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = spr1_3_14#ありがとナース
+		icon = GFX_goal_kbtit
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_13 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_13
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_3_14
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = spr1_3_15#ありがとナース
+		icon = GFX_goal_generic_war_with_comintern
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_11 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_11
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = GER
+				}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = JAP
+				}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = spr1_3_16#ありがとナース
+		icon = GFX_focus_generic_support_the_left_right
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3_15 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3_15
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_3_16
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = spr1_5#ありがとナース
+		icon = GFX_goal_continuous_reduce_training_time
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_3 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_3
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			set_equipment_fraction = 1.25
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_5_1#ありがとナース
+		icon = GFX_goal_continuous_armor_production
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_5 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_5
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	
+	focus = {
+		id = spr1_5_2#ありがとナース
+		icon = GFX_goal_continuous_repairments
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_5_1 }
+		available = {
+			has_government = communism
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_5_1
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+###########################################
+
+	focus = {
+		id = spr1_6#中央
+		icon = GFX_goal_demand_sudetenland
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_1 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+			has_civil_war = no
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_1
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_sp2 days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+	focus = {
+		id = spr1_6_1#中央
+		icon = GFX_goal_continuous_repairments
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = spr1_6_2#中央
+		icon = GFX_goal_generic_allies_build_infantry
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 0.20
+				uses = 1
+				category = infantry_weapons
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_6_3#中央
+		icon = GFX_goal_generic_construct_civ_factory
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_1 focus = spr1_6_2 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_1
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = spr1_6_4#中央
+		icon = GFX_goal_continuous_reduce_training_time
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_1 focus = spr1_6_2 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_1
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = spr1_6_5#中央
+		icon = GFX_goal_generic_army_artillery
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_1 focus = spr1_6_2 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_2
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1.50
+				uses = 2
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	focus = {
+		id = spr1_6_6#中央
+		icon = GFX_goal_generic_air_fighter
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_3 focus = spr1_6_4 focus = spr1_6_5 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_4
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_6_7#中央
+		icon = GFX_goal_generic_amphibious_assault
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_3 focus = spr1_6_4 focus = spr1_6_5 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_4
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			navy_experience = 25
+			if = {
+				limit = {
+					NOT = {
+						any_owned_state = {
+							dockyard > 0
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+					any_owned_state = {
+						is_coastal = yes
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						is_coastal = yes
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+				set_country_flag = naval_effort_built
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = naval_effort_built }
+					any_owned_state = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+				set_country_flag = naval_effort_built
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = naval_effort_built }
+					NOT = {
+						any_owned_state = {
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+				}
+				random_state = {
+					limit = {
+						controller = { tag = ROOT }
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+			}			
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_6_8#中央
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_6 focus = spr1_6_7 focus = spr1_4_2}
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_6
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_6_9#中央
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_6 focus = spr1_6_7 }
+		#prerequisite = { focus = spr1_6_4 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_6
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	focus = {
+		id = spr1_6_10#中央
+		text = ENG_eikou5
+		icon = GFX_idea_generic_local_self_management
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_6 focus = spr1_6_7 focus = spr1_5_2}
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_7
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_6_11#中央
+		icon = GFX_goal_generic_construct_military
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_8 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_8
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = FRA
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_6_12#中央
+		icon = GFX_goal_generic_construction2
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_10 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_10
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = ENG
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+	}
+	
+	focus = {
+		id = spr1_6_13#中央
+		icon = GFX_goal_generic_forceful_treaty
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_11 focus = spr1_6_12}
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+			has_civil_war = no
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_11
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+		add_political_power = 500
+		add_timed_idea = {idea = kenkyuu days = 35}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr1_6_14#中央
+		icon = GFX_focus_generic_army_tanks2
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_13 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_13
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 0.85
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = spr1_6_15#中央
+		icon = GFX_focus_generic_little_entente
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_13 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_13
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_6_15
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr1_6_16#中央
+		icon = GFX_focus_generic_strike_at_democracy1
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_14 focus = spr1_6_15 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_14
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_6_16
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = spr1_6_17#中央
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_14 focus = spr1_6_15 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_14
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	focus = {
+		id = spr1_6_18#中央
+		icon = GFX_focus_generic_strike_at_democracy1
+		#mutually_exclusive = {focus = spr1}
+		prerequisite = { focus = spr1_6_14 focus = spr1_6_15 }
+		available = {
+			OR = {
+				has_government = communism
+				has_government = democratic
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = spr1_6_15
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_6_18
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+###########################################	
+	focus = {
+		id = spr2#調教師協調
+		icon = GFX_goal_generic_alliance
+		mutually_exclusive = {focus = spr1}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		#relative_position_id = ITA_ICG10
+		x = 40
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+
+	
+	
+	focus = {
+		id = spr2_1#調教師協調
+		icon = GFX_focus_generic_join_comintern
+		prerequisite = {focus = spr2}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = kbtit_1
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr2_2#調教師協調
+		icon = GFX_focus_generic_japanese_imperial_glory
+		prerequisite = {focus = spr2}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = hrn_1
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr2_3#調教師協調
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = {focus = spr2_1 focus = spr2_2}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_1
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_country_leader = {
+			name = "SPR_HIRANO_KBTIT"
+			desc = "POLITICS_PLAEK_PHIBUNSONGKHRAM_DESC"
+			picture = "hrn_kbtit.dds"
+			expire = "1965.1.1"
+			ideology = oligarchism
+			traits = {
+				tyoukyousi gatibinta
+				}
+			}
+			
+			
+			create_field_marshal = {
+			name = "平野源五郎"
+			portrait_path = GFX_portrait_SPR_hrn
+			traits = { trickster offensive_doctrine fast_planner }
+			skill = 77
+			attack_skill = 84
+			defense_skill = 71
+			planning_skill = 77
+			logistics_skill = 79
+				}
+				
+			create_field_marshal = {
+			name = "KBTIT"
+			portrait_path = GFX_portrait_SPR_kbtit
+			traits = { trickster defensive_doctrine thorough_planner }
+			skill = 77
+			attack_skill = 75
+			defense_skill = 77
+			planning_skill = 80
+			logistics_skill = 84
+				}
+				
+			create_corps_commander = {
+	name = "筆使いのさとし"
+	portrait_path = GFX_portrait_SPR_satoshi
+	traits = { armor_officer }
+	skill = 75
+	attack_skill = 70
+	defense_skill = 71
+	planning_skill = 65
+	logistics_skill = 70
+}
+			
+			
+		}
+	}
+	
+	focus = {
+		id = spr2_4#調教師協調
+		icon = GFX_goal_generic_military_deal
+		prerequisite = {focus = spr2_3 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_3
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = POR
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+				add_timed_idea = {idea = spr1_2_2 days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = spr2_5#調教師協調
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = {focus = spr2_4 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_4
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = spr2_6#調教師協調
+		text = nuclear_effort_mob
+		icon = GFX_focus_wonderweapons
+		prerequisite = {focus = spr2_4 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_4
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 0.5
+				category = nuclear
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = spr2_7#調教師協調
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = {focus = spr2_5 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_5
+		x = -4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = spr2_8#調教師協調
+		icon = GFX_goal_continuous_repairments
+		prerequisite = {focus = spr2_5 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_5
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = spr2_9#調教師協調
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = {focus = spr2_7 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_7
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_manpower = 1500000
+		}
+	}
+	
+	focus = {
+		id = spr2_10#調教師協調
+		icon = GFX_focus_generic_steel
+		prerequisite = {focus = spr2_8 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_8
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			41 = { add_resource = { type = steel amount = 110 }}
+			41 = { add_resource = { type = oil amount = 135 }}
+			41 = { add_resource = { type = rubber amount = 50 }}
+			41 = { add_resource = { type = tungsten amount = 88 }}
+		}
+	}
+	
+	focus = {
+		id = spr2_11#調教師協調
+		icon = GFX_goal_generic_air_production
+		prerequisite = {focus = spr2_9 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_9
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = spr2_12#調教師協調
+		icon = GFX_goal_generic_radar
+		prerequisite = {focus = spr2_10 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_10
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			air_experience = 25
+			add_tech_bonus = {
+				name = radar_focus
+				bonus = 1
+				uses = 3
+				category = radar_tech
+			}
+		}
+	}
+	
+#####################################	
+	focus = {
+		id = spr2_13#調教師協調
+		icon = GFX_goal_continuous_naval_production
+		prerequisite = {focus = spr2_6 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_6
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = fleet_in_being_bonus
+				bonus = 1
+				uses = 2
+				category = fleet_in_being_tree
+			}
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+		}
+	}
+	
+	focus = {
+		id = spr2_14#調教師協調
+		icon = GFX_goal_generic_amphibious_assault
+		prerequisite = {focus = spr2_6 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_6
+		x = 4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 1
+				category = dd_tech
+			}
+			navy_experience = 25
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+				category = cv_tech
+			}
+		}
+	}
+	
+	focus = {
+		id = spr2_15#調教師協調
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = {focus = spr2_13 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_13
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = spr2_16#調教師協調
+		icon = GFX_goal_continuous_boost_freedom
+		prerequisite = {focus = spr2_14 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_14
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = spr2_17#調教師協調
+		icon = GFX_goal_continuous_armor_production
+		prerequisite = {focus = spr2_15 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_15
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	
+	focus = {
+		id = spr2_18#調教師協調
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = {focus = spr2_16 }
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_16
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			army_experience = 50
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = spr2_19#調教師協調
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = {focus = spr2_11}
+		prerequisite = {focus = spr2_12}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_11
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = spr2_20#調教師協調
+		text = ENG_eikou5
+		icon = GFX_idea_generic_local_self_management
+		prerequisite = {focus = spr2_17}
+		prerequisite = {focus = spr2_18}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_17
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			} 
+		}
+	}
+	
+	
+	
+	focus = {
+		id = spr2_21#調教師協調
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = {}
+		available = {
+			has_government = neutrality
+			OR = {
+			has_completed_focus = spr2_19
+			has_completed_focus = spr2_20
+			}
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_5
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = spr2_22#調教師協調
+		icon = GFX_goal_continuous_suppression
+		prerequisite = {focus = spr2_21}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_21
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			hidden_effect = {
+				set_rule = { can_use_kamikaze_pilots = yes }
+			}
+			custom_effect_tooltip = kamikaze_focus_tooltip
+			add_ideas = militarism_focus
+			army_experience = 20
+			set_rule = { can_send_volunteers = yes }
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr2_23#調教師協調
+		icon = GFX_goal_generic_major_alliance
+		prerequisite = {focus = spr2_22}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+			is_in_faction = yes
+		}
+		relative_position_id = spr2_22
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			set_rule = { can_create_factions = yes }
+				create_faction = spr_faction
+		}
+	}
+	
+	focus = {
+		id = spr2_24#調教師協調
+		icon = GFX_focus_generic_anti_fascist_diplomacy
+		prerequisite = {focus = spr2_23}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_23
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+			add_stability = 0.50
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = spr2_25#調教師協調
+		icon = GFX_focus_RAJ_clamp_down_on_corruption
+		prerequisite = {focus = spr2_23}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_23
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+			add_war_support = 0.50
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = spr2_26#調教師協調
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = {focus = spr2_24}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_24
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr2_26
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr2_27#調教師協調
+		icon = GFX_goal_generic_major_war
+		prerequisite = {focus = spr2_26}
+		available = {
+			has_government = neutrality
+			GER = { exists = yes }
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_26
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = GER
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = spr2_28#調教師協調
+		icon = GFX_goal_hrn
+		prerequisite = {focus = spr2_26}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_26
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_2_9
+			add_ideas = spr1_2_10
+			add_ideas = spr2_28
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = spr2_29#調教師協調
+		icon = GFX_focus_generic_self_management
+		prerequisite = {focus = spr2_25}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_25
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = FRA
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 7
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 7
+						}
+					}
+				}
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = ENG
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 7
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 7
+						}
+					}
+				}
+		}
+	}
+	
+	focus = {
+		id = spr2_30#調教師協調
+		icon = GFX_goal_generic_major_war
+		prerequisite = {focus = spr2_29}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_29
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = ENG
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FRA
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = spr2_31#調教師協調
+		icon = GFX_goal_kbtit
+		prerequisite = {focus = spr2_29}
+		available = {
+			has_government = neutrality
+		}
+		bypass = {
+		}
+		relative_position_id = spr2_29
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = spr1_3_1
+			add_ideas = spr1_3_13
+			add_ideas = spr1_3_14
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}

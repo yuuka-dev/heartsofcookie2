@@ -1,0 +1,53 @@
+infantry_ESK = {
+
+	available_for = {
+		ESK
+	}
+
+	roles = {
+		infantry
+	}
+	
+	upgrade_prio = {
+		factor = 50
+	}
+
+	match_to_count = 0.50
+	
+	infantry_default_ESK = {
+	
+		upgrade_prio = {
+			factor = 20
+
+			modifier = {
+				factor = 20
+			}
+		}
+		
+		target_width = 40.0
+		width_weight = 5.0
+		column_swap_factor = 0.5
+		
+		
+		target_template = {
+			weight = 0.9
+			match_value = 3000.0
+			
+			support = {
+				recon = 1
+				artillery = 1
+			}
+			
+			regiments = {
+				prc_inf2 = 20
+				
+			}
+		}
+		
+		allowed_types = {
+			artillery
+			prc_inf2
+			recon
+		}
+	}
+}

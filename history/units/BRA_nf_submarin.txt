@@ -1,0 +1,38 @@
+﻿##### No Notable Naval Forces #####
+	
+	
+fleet = { 
+		name = "WOLF Ship" # Dipartimento Militare Marittimo 'Alto Tirreno' / II Squadra
+		naval_base = 10980
+		task_force = {
+		location = 10980 # La Spezia, Italy
+		
+		ship = { name = "WOLF submarine1" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } } 
+		ship = { name = "WOLF submarine2" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		ship = { name = "WOLF submarine3" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		ship = { name = "WOLF submarine4" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }	
+		ship = { name = "WOLF submarine5" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }			
+		ship = { name = "WOLF submarine6" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }	
+		ship = { name = "WOLF submarine7" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		ship = { name = "WOLF submarine8" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		ship = { name = "WOLF submarine9" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } } 
+		ship = { name = "WOLF submarine10" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		ship = { name = "WOLF submarine11" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		ship = { name = "WOLF submarine12" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }	
+		ship = { name = "WOLF submarine13" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }			
+		ship = { name = "WOLF submarine14" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }	
+		ship = { name = "WOLF submarine15" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		ship = { name = "WOLF submarine16" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		ship = { name = "WOLF submarine17" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } } 
+		ship = { name = "WOLF submarine18" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		ship = { name = "WOLF submarine19" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		ship = { name = "WOLF submarine20" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }	
+		ship = { name = "WOLF submarine21" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }			
+		ship = { name = "WOLF submarine22" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }	
+		ship = { name = "WOLF submarine23" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		ship = { name = "WOLF submarine24" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = BRA version_name = "Delfim Class" } } }		
+		}
+	}
+	
+
+	

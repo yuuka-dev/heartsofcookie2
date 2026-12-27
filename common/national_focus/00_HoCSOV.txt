@@ -1,0 +1,4284 @@
+focus_tree = {
+		id = soviet_focus
+
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = SOV
+		}
+	}
+	
+	default = no
+
+	focus = {
+		id = SOV_finish_five_year_plan_knn
+		#text = SOV_finish_five_year_plan
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 1
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = yes
+
+		bypass = {
+			custom_trigger_tooltip =  {
+				tooltip = construction_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = industrial_complex
+						size < 2
+						include_locked = yes
+					}
+				}
+			}
+		}
+
+		complete_tooltip = {
+			every_state = {
+				limit = { has_state_flag = SOV_finish_five_year_plan_2IC }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					industrial_complex > 0
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = SOV_finish_five_year_plan_2IC
+			}
+			random_owned_controlled_state = {
+				limit = {
+					industrial_complex > 0
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = SOV_finish_five_year_plan_2IC
+			}
+		}
+	}
+
+	focus = {
+		id = SOV_move_industry_to_urals_knn
+		text = SOV_move_industry_to_urals
+		icon = GFX_goal_generic_construct_civilian
+		prerequisite = { focus = SOV_finish_five_year_plan_knn }
+		x = -1
+		y = 1
+		relative_position_id = SOV_finish_five_year_plan_knn
+		cost = 10
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				NOT = { has_war_with = GER }
+			}
+		}
+
+		available = {
+			has_war = yes
+			573 = {
+				is_owned_and_controlled_by = SOV
+			}
+			582 = {
+				is_owned_and_controlled_by = SOV
+			} 
+		}
+
+		bypass = {
+			NOT = { 219 = { is_owned_and_controlled_by = ROOT } }
+			NOT = { 195 = { is_owned_and_controlled_by = ROOT } }
+			NOT = { 242 = { is_owned_and_controlled_by = ROOT } }
+		}
+
+		completion_reward = {
+			#unlock_decision_tooltip = SOV_relocate_industry_from_moscow
+			#unlock_decision_tooltip = SOV_relocate_industry_from_leningrad
+			#unlock_decision_tooltip = SOV_relocate_industry_from_smolensk			
+		}
+	}
+
+	focus = {
+		id = SOV_defense_of_moscow_knn
+		text = SOV_defense_of_moscow
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = SOV_move_industry_to_urals_knn }
+		available = {
+			#any_owned_state = {
+			#	any_neighbor_state = { state = 219 } # Moscow
+			#	NOT = { is_controlled_by = ROOT }
+			#}
+			219 = {
+				is_controlled_by = ROOT
+				
+				OR = {
+					any_neighbor_state = {
+						NOT = { is_controlled_by = ROOT }
+					}
+
+					SOV = { surrender_progress > 0.1 }
+				}
+			}
+		}
+		x = 0
+		y = 1
+		relative_position_id = SOV_move_industry_to_urals_knn
+		cost = 5
+		ai_will_do = {
+			factor = 100
+		}	
+		completion_reward = {
+			army_experience = 5
+			219 = {
+				custom_effect_tooltip = SOV_defense_of_moscow_forts
+				hidden_effect = {
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 3391
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 6414
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 9348
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 301
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 9378
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 6283
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 3259
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 11282
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 4
+						province = 6380
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = SOV_production_effort_knn
+		text = SOV_production_effort
+		text = production_effort
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = SOV_finish_five_year_plan_knn }
+		x = 1
+		y = 1
+		relative_position_id = SOV_finish_five_year_plan_knn
+		cost = 10
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = yes
+
+		bypass = {
+			custom_trigger_tooltip =  {
+				tooltip = production_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = arms_factory
+						size < 2
+						include_locked = yes
+					}
+				}
+			}
+		}
+
+		complete_tooltip = {
+			every_state = {
+				limit = { has_state_flag = SOV_production_effort_2AF }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+
+		completion_reward = {
+			army_experience = 10
+			if = {
+				limit = {
+					653 = {
+						OR = {
+							NOT = { is_controlled_by = SOV }
+							AND = {
+								is_controlled_by = SOV
+								free_building_slots = {
+									building = arms_factory
+									size < 2
+									include_locked = yes
+								}
+							}
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { 
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}	
+					set_state_flag = SOV_production_effort_2AF
+				}
+			}
+			653 = {
+				if = {
+					limit = { 
+						is_controlled_by = SOV
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+					set_state_flag = SOV_production_effort_2AF
+				}
+			}
+			if = {
+				limit = {
+					572 = {
+						OR = {
+							NOT = { is_controlled_by = SOV }
+							AND = {
+								is_controlled_by = SOV
+								free_building_slots = {
+									building = arms_factory
+									size < 2
+									include_locked = yes
+								}
+							}
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { 
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}							
+					set_state_flag = SOV_production_effort_2AF
+				}
+			}
+			572 = {
+				if = {
+					limit = { 
+						is_controlled_by = SOV
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+					set_state_flag = SOV_production_effort_2AF
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = SOV_extra_tech_slot_early_knn
+		text = SOV_extra_tech_slot_early
+		icon = GFX_focus_research
+		text = extra_tech_slot
+		prerequisite = { focus = SOV_production_effort_knn }
+		prerequisite = { focus = SOV_collectivist_propaganda_knn }
+		x = 0
+		y = 1
+		relative_position_id = SOV_production_effort_knn
+		cost = 10
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	focus = {
+		id = SOV_infrastructure_effort_knn
+		text = SOV_infrastructure_effort
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = SOV_extra_tech_slot_early_knn}
+		x = 0
+		y = 1
+		relative_position_id = SOV_extra_tech_slot_early_knn
+		cost = 10
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = yes
+
+		bypass = {
+			custom_trigger_tooltip =  {
+				tooltip = infrastructure_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = infrastructure
+						size < 3
+					}
+				}
+			}
+		}
+
+		complete_tooltip = {
+			every_state = {
+				limit = { has_state_flag = SOV_infrastructure_effort_3Inf }
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					all_owned_state = {
+						NOT = { infrastructure < 5 }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = infrastructure
+							size > 2
+						}
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 3
+						instant_build = yes						
+					}
+					set_state_flag = SOV_infrastructure_effort_3Inf
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = infrastructure
+							size > 2
+						}
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 3
+						instant_build = yes
+					}
+					set_state_flag = SOV_infrastructure_effort_3Inf
+				}				
+			}
+			random_owned_controlled_state = {
+				limit = {
+					infrastructure < 5
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+				set_state_flag = SOV_infrastructure_effort_3Inf	
+			}
+			random_owned_controlled_state = {
+				limit = {
+					infrastructure < 5
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+				set_state_flag = SOV_infrastructure_effort_3Inf	
+			}
+			random_owned_controlled_state = {
+				limit = {
+					infrastructure < 5
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+				set_state_flag = SOV_infrastructure_effort_3Inf	
+			}
+			random_owned_controlled_state = {
+				limit = {
+					infrastructure < 5
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+				set_state_flag = SOV_infrastructure_effort_3Inf	
+			}
+		}
+	}
+
+	focus = {
+		id = SOV_tranformation_of_nature_knn
+		text = SOV_tranformation_of_nature
+		icon = GFX_goal_generic_soviet_construction
+		prerequisite = { focus = SOV_infrastructure_effort_knn }
+		x = 0
+		y = 1
+		relative_position_id = SOV_infrastructure_effort_knn
+		cost = 10
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+			controls_state = 404
+		}
+
+		completion_reward = {
+			add_political_power = 120
+			add_resource = {
+				type = rubber
+				amount = 100
+				state = 404
+			}
+			add_resource = {
+				type = steel
+				amount = 250
+				state = 404
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+
+	focus = {
+		id = SOV_stalin_constitution_knn
+		text = SOV_stalin_constitution
+		icon = GFX_goal_support_communism
+		x = 6
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 160
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+
+	focus = {
+		id = SOV_collectivist_propaganda_knn
+		text = SOV_collectivist_propaganda
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = SOV_stalin_constitution_knn }
+		#mutually_exclusive = { focus = SOV_positive_heroism_knn }
+		x = -2
+		y = 1
+		relative_position_id = SOV_stalin_constitution_knn
+		cost = 10
+		ai_will_do = {
+			factor = 0.25
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 120
+			add_ideas = SOV_collectivist_propaganda_ns
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+	focus = {
+		id = SOV_militarized_schools_knn
+		text = SOV_militarized_schools
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = SOV_collectivist_propaganda_knn }
+		x = 0
+		y = 1
+		relative_position_id = SOV_collectivist_propaganda_knn
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_manpower = 500000
+			add_political_power = 350
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+	focus = {
+		id = SOV_workers_culture_knn
+		text = SOV_workers_culture
+		icon = GFX_goal_generic_construction
+		prerequisite = { focus = SOV_militarized_schools_knn }
+		x = 0
+		y = 1
+		relative_position_id = SOV_militarized_schools_knn
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = { days = 180 idea = hard_work_sp3 }
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+	focus = {
+		id = SOV_women_pilots_knn
+		text = SOV_women_pilots
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = SOV_workers_culture_knn }
+		x = 0
+		y = 1
+		relative_position_id = SOV_workers_culture_knn
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			air_experience = 25
+			set_rule = {
+				can_generate_female_aces = yes
+			}
+			if = {
+				limit = {
+					SOV = { has_full_control_of_state = 219 }
+				}
+				custom_effect_tooltip = SOV_night_witches_tt
+				hidden_effect = {
+					load_oob = "SOV_night_witches"
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = SOV_positive_heroism_knn
+		text = SOV_positive_heroism
+		icon = GFX_goal_generic_cavalry
+		prerequisite = { focus = SOV_stalin_constitution_knn }
+		#mutually_exclusive = { focus = SOV_collectivist_propaganda_knn }
+		x = 0
+		y = 1
+		relative_position_id = SOV_stalin_constitution_knn
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			custom_effect_tooltip = available_military_high_command
+			show_ideas_tooltip = konstantin_rokossovsky 
+			custom_effect_tooltip = available_theorist
+			show_ideas_tooltip = georgy_zhukov
+			# REVISIT Might want to add more
+		}
+	}
+
+	focus = {
+		id = SOV_progress_cult_knn
+		text = SOV_progress_cult
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = SOV_positive_heroism_knn }
+		x = 0
+		y = 1
+		relative_position_id = SOV_positive_heroism_knn
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = { days = 180 idea = kenkyuu }
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+
+	focus = {
+		id = SOV_extra_tech_slot_knn
+		icon = GFX_focus_research
+		text = extra_tech_slot
+		prerequisite = { focus = SOV_progress_cult_knn }
+		x = 0
+		y = 1
+		relative_position_id = SOV_progress_cult_knn
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+
+	focus = {
+		id = SOV_aviation_cult_knn
+		text = SOV_aviation_cult
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = SOV_positive_heroism_knn }
+		x = 2
+		y = 2
+		relative_position_id = SOV_positive_heroism_knn
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes	
+
+		completion_reward = {
+			air_experience = 25
+
+			add_tech_bonus = {
+				name = air_bonus
+				bonus = 1
+				uses = 1
+				category = light_air
+				category = medium_air
+				category = heavy_air
+				category = naval_air
+			}
+		}
+	}
+
+	
+	focus = {
+		id = SOV_new_soviet_man_knn
+		text = SOV_new_soviet_man
+		icon = GFX_goal_support_communism
+		prerequisite = { focus = SOV_aviation_cult_knn focus = SOV_srmy7}
+		x = 0
+		y = 1
+		relative_position_id = SOV_aviation_cult_knn
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			hidden_effect = {
+				set_rule = {
+					can_use_kamikaze_pilots = yes
+				}
+			}
+			custom_effect_tooltip = kamikaze_focus_tooltip
+		}
+	}
+
+
+	
+	
+	
+#########################################################################
+
+	focus = {
+		id = SOV_srmy1#シロミヤ・プロジェクト
+		icon = GFX_goal_srmy
+		#prerequisite = { focus = GER_jyunbi2 }
+		x = 20
+		y = 0
+		cost = 10
+		#relative_position_id = GER_jyunbi2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = SOV_srmy2
+		icon = GFX_goal_snnn
+		prerequisite = { focus = SOV_srmy1 }
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	
+	
+	
+	focus = {
+		id = SOV_srmy3
+		icon = GFX_goal_ru
+		prerequisite = { focus = SOV_srmy1 }
+		x = 9
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+
+
+	
+	focus = {
+		id = SOV_srmy4
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = SOV_srmy2 }
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy5
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = SOV_srmy2 }
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = air_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy6
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = SOV_srmy2 }
+		x = 6
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = naval_doctrine
+			}	
+		}
+	}
+	
+
+	
+	focus = {
+		id = SOV_srmy7
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = SOV_srmy4 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_manpower = 500000
+			add_political_power = 250
+			add_ideas = SOV_srmy7
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy8
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = { focus = SOV_srmy4 }
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = SOV_srmy4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy8
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 2
+				category = artillery
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy9
+		icon = GFX_goal_generic_build_airforce
+		prerequisite = { focus = SOV_srmy4 }
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy10
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = SOV_srmy8 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1.5
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy11
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = { focus = SOV_srmy8 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.5
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy12
+		icon = GFX_focus_prc_infiltration
+		prerequisite = { focus = SOV_srmy10 }
+		prerequisite = { focus = SOV_srmy11 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy12
+			
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy13
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = SOV_srmy10 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_kodoku2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy14
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = SOV_srmy11 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy14
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+
+	
+	
+	focus = {
+		id = SOV_srmy16
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = SOV_srmy13 }
+		prerequisite = { focus = SOV_srmy12 }
+		prerequisite = { focus = SOV_srmy14 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy16
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy18
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = SOV_srmy16 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy16
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy18
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}	
+	
+	focus = {
+		id = SOV_srmy21
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = SOV_srmy5 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1.5
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy22
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = { focus = SOV_srmy5 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy22
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy23
+		icon = GFX_goal_generic_air_production
+		prerequisite = { focus = SOV_srmy22 }
+		prerequisite = { focus = SOV_srmy9 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy9
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy23
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy24
+		icon = GFX_goal_continuous_boost_freedom
+		prerequisite = { focus = SOV_srmy23 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy23
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy24
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy25
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = { focus = SOV_srmy21 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1.5
+				uses = 3
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_srmy26
+		icon = GFX_goal_generic_air_naval_bomber
+		prerequisite = { focus = SOV_srmy25 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy25
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy26
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+	
+	focus = {
+		id = SOV_srmy29
+		icon = GFX_goal_continuous_naval_production
+		prerequisite = { focus = SOV_srmy6 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy29
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy30
+		icon = GFX_goal_generic_navy_carrier
+		prerequisite = { focus = SOV_srmy29 }
+		prerequisite = { focus = SOV_srmy21 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy29
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1
+				#ahead_reduction = 2
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+				category = cv_tech
+			}
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				#ahead_reduction = 2
+				uses = 1
+				category = dd_tech
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy31
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = SOV_srmy29 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy29
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1
+				#ahead_reduction = 1
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+				category = cv_tech
+			}
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				#ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy32
+		icon = GFX_goal_generic_navy_cruiser
+		prerequisite = { focus = SOV_srmy30 }
+		prerequisite = { focus = SOV_srmy31 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy30
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy32
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy33
+		icon = GFX_goal_generic_navy_anti_submarine
+		prerequisite = { focus = SOV_srmy32 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy32
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy33
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+####################################################
+	
+	focus = {
+		id = SOV_srmy35
+		icon = GFX_goal_generic_construction
+		prerequisite = { focus = SOV_srmy3 }
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1.5
+				uses = 2
+				category = industry
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy36
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = SOV_srmy3 }
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 250
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+				hidden_effect = {
+					remove_ideas = hard_work_sp2
+					remove_ideas = hard_work_sp
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy37
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = SOV_srmy35 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy35
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = arms_factory
+					level = 6
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy38
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = SOV_srmy35 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy35
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = industrial_complex
+					level = 6
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy39
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = SOV_srmy37 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy37
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	focus = {
+		id = SOV_srmy40
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = SOV_srmy39 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy39
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy41
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = SOV_srmy38 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy38
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy42
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = SOV_srmy41 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy41
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy43
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = SOV_srmy40 focus = SOV_srmy42}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy40
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy45
+		icon = GFX_goal_continuous_restrict_freedom
+		prerequisite = { focus = SOV_srmy43 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy43
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+		TAN = { is_in_faction_with = SOV }
+		MON = { is_in_faction_with = SOV }
+		}
+		
+		completion_reward = {
+			TAN = { country_event = { id = h_sov.21 days = 2 } }
+			MON = { country_event = { id = h_sov.21 days = 2 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy51
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = SOV_srmy36 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy36
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mz6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy52
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = SOV_srmy36 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy36
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = GER
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = POL
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy53
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = SOV_srmy51 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy51
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_srmy54
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = SOV_srmy51 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy51
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy54
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_srmy55
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = SOV_srmy53 focus = SOV_srmy54}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy53
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_srmy56
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = SOV_srmy52 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy52
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_srmy56
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_srmy58
+		text = secret_weapons_mob
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = SOV_srmy56 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_srmy56
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+		}
+	}
+	
+	
+##################################################################################
+
+
+
+	focus = {
+		id = SOV_main
+		icon = GFX_focus_generic_strike_at_democracy1
+		#prerequisite = { focus = SOV_srmy56 }
+		x = 56
+		y = 0
+		cost = 10
+		#relative_position_id = SOV_srmy56
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 350
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+##################################################################################	
+	
+	focus = {
+		id = SOV_snnn
+		icon = GFX_goal_snnn
+		prerequisite = { focus = SOV_main }
+		mutually_exclusive = { focus = SOV_knn focus = SOV_ru }
+		x = -14
+		y = 1
+		cost = 10
+		relative_position_id = SOV_main
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			set_politics = {
+					ruling_party = fascism
+					}
+				set_popularities = {
+					fascism = 100
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn2
+		text = militarism_mob
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = SOV_snnn }
+		#mutually_exclusive = { focus = SOV_knn focus = SOV_ru }
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			if = {
+				limit = { has_idea = neutrality_idea }
+				remove_ideas = neutrality_idea
+			}			
+			add_ideas = militarism_focus
+			army_experience = 20
+			set_rule = { can_send_volunteers = yes }
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn3
+		#text = militarism_mob
+		icon = GFX_focus_generic_support_the_left_right
+		prerequisite = { focus = SOV_snnn }
+		#mutually_exclusive = { focus = SOV_knn focus = SOV_ru }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_snnn3
+			remove_ideas = knn_def
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = SOV_snnn5
+		#text = militarism_mob
+		icon = GFX_focus_usa_tank_destroyer_doctrine
+		prerequisite = { focus = SOV_snnn2 }
+		#mutually_exclusive = { focus = SOV_knn focus = SOV_ru }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_snnn5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn6
+		#text = militarism_mob
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = { focus = SOV_snnn2 }
+		#mutually_exclusive = { focus = SOV_knn focus = SOV_ru }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_snnn6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn7
+		#text = militarism_mob
+		icon = GFX_goal_generic_neutrality_focus
+		prerequisite = { focus = SOV_snnn3 }
+		#mutually_exclusive = { focus = SOV_knn focus = SOV_ru }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_stability = 0.35
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn8
+		#text = militarism_mob
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = SOV_snnn }
+		#mutually_exclusive = { focus = SOV_knn focus = SOV_ru }
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_snnn8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn9
+		#text = militarism_mob
+		icon = GFX_focus_generic_military_academy
+		prerequisite = { focus = SOV_snnn }
+		#mutually_exclusive = { focus = SOV_knn focus = SOV_ru }
+		x = 5
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_snnn9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn10
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = SOV_snnn8}
+		prerequisite = { focus = SOV_snnn9}
+		#mutually_exclusive = { focus = SOV_knn focus = SOV_ru }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn11
+		#text = militarism_mob
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = SOV_snnn7 }
+		mutually_exclusive = { focus = SOV_snnn12 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			BNK = { country_event = { id = h_sov.22 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn12
+		#text = militarism_mob
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = SOV_snnn7 }
+		mutually_exclusive = { focus = SOV_snnn11 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = BNK}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn13
+		#text = militarism_mob
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		prerequisite = { focus = SOV_snnn5 }
+		#mutually_exclusive = { focus = SOV_snnn11 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_snnn13
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn14
+		#text = militarism_mob
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = SOV_snnn6 }
+		#mutually_exclusive = { focus = SOV_snnn11 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_snnn14
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn15
+		#text = militarism_mob
+		icon = GFX_goal_snnn
+		prerequisite = { focus = SOV_snnn13 }
+		prerequisite = { focus = SOV_snnn14 }
+		#mutually_exclusive = { focus = SOV_snnn11 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		hidden_effect = {
+			add_ideas = SOV_snnn15
+			}
+			custom_effect_tooltip = SOV_snnn15_tt
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn16
+		#text = militarism_mob
+		icon = GFX_goal_generic_more_territorial_claims
+		prerequisite = { focus = SOV_snnn11 focus = SOV_snnn12 }
+		#mutually_exclusive = { focus = SOV_snnn11 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			set_cosmetic_tag = SNN
+			add_political_power = 200
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn17
+		#text = militarism_mob
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = SOV_snnn11 focus = SOV_snnn12 }
+		#mutually_exclusive = { focus = SOV_snnn11 }
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			TUR = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = TUR modifier = daikirai }
+			ISR = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = ISR modifier = daikirai }
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn18
+		#text = militarism_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = SOV_snnn17 }
+		#mutually_exclusive = { focus = SOV_snnn11 }
+		available = { 
+			country_exists = TUR
+			TUR = { is_puppet = no }
+			has_war = no
+			NOT = { has_war_with = TUR }
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = TUR}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn19
+		#text = militarism_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = SOV_snnn17 }
+		#mutually_exclusive = { focus = SOV_snnn11 }
+		available = { 
+			country_exists = ISR
+			ISR = { is_puppet = no }
+			has_war = no
+			NOT = { has_war_with = ISR }
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = ISR}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_snnn22
+		#text = militarism_mob
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = SOV_snnn16 }
+		#mutually_exclusive = { focus = SOV_snnn11 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn16
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+			add_country_leader_trait = teiou
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn23
+		#text = militarism_mob
+		icon = GFX_focus_chi_mission_to_germany
+		prerequisite = { focus = SOV_snnn22 }
+		mutually_exclusive = { focus = SOV_snnn24 }
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			GER = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = GER modifier = nakayoshi }
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn24
+		#text = militarism_mob
+		icon = GFX_focus_chi_collaboration_with_the_japanese
+		prerequisite = { focus = SOV_snnn22 }
+		mutually_exclusive = { focus = SOV_snnn23 }
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			JAP = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = JAP modifier = nakayoshi }
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn25
+		#text = militarism_mob
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = SOV_snnn23 }
+		#mutually_exclusive = { focus = SOV_snnn23 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn23
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			GER = { country_event = { id = h_sov.25 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	focus = {
+		id = SOV_snnn26
+		#text = militarism_mob
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = SOV_snnn25 }
+		mutually_exclusive = { focus = SOV_snnn27 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn25
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = ENG}
+			
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn27
+		#text = militarism_mob
+		icon = GFX_focus_attack_japan
+		prerequisite = { focus = SOV_snnn25 }
+		mutually_exclusive = { focus = SOV_snnn26 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn25
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = JAP}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_snnn28
+		#text = militarism_mob
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = SOV_snnn24 }
+		#mutually_exclusive = { focus = SOV_snnn23 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn24
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			JAP = { country_event = { id = h_sov.28 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = SOV_snnn29
+		#text = militarism_mob
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = SOV_snnn28 }
+		mutually_exclusive = { focus = SOV_snnn30 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn28
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = ENG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_snnn30
+		#text = militarism_mob
+		icon = GFX_focus_attack_germany
+		prerequisite = { focus = SOV_snnn28 }
+		mutually_exclusive = { focus = SOV_snnn29 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_snnn28
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = GER}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+###################################################################################	
+	focus = {
+		id = SOV_knn
+		icon = GFX_goal_knn
+		prerequisite = { focus = SOV_main }
+		mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_main
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 350
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_knn2
+		icon = GFX_focus_generic_soviet_politics
+		prerequisite = { focus = SOV_knn }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1.5
+				uses = 3
+				category = industry
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn3
+		icon = GFX_focus_generic_join_comintern
+		prerequisite = { focus = SOV_knn }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn4
+		icon = GFX_goal_sovknn
+		prerequisite = { focus = SOV_knn2 }
+		prerequisite = { focus = SOV_knn3 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		available = {
+		threat > 0.99
+			}
+		x = 1
+		y = 1
+		cost = 1
+		relative_position_id = SOV_knn2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			remove_ideas = knn_def
+		hidden_effect = {
+			add_political_power = 300
+			country_event = { id = h_sov.43 days = 3 }
+			}
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = SOV_knn5
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = SOV_knn2 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = electronics
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn6
+		icon = GFX_focus_secret_rearmament
+		prerequisite = { focus = SOV_knn3 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_knn6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_knn7
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = SOV_knn5 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn8
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = SOV_knn5 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn9
+		icon = GFX_goal_generic_construct_civilian
+		prerequisite = { focus = SOV_knn5 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn10
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = SOV_knn6 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	focus = {
+		id = SOV_knn11
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = SOV_knn6 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	
+	focus = {
+		id = SOV_knn12
+		icon = GFX_goal_generic_wolf_pack
+		prerequisite = { focus = SOV_knn6 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn13
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = SOV_knn7 }
+		prerequisite = { focus = SOV_knn8 }
+		prerequisite = { focus = SOV_knn9 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = SOV_knn14
+		icon = GFX_focus_mex_privatisation
+		prerequisite = { focus = SOV_knn7 }
+		prerequisite = { focus = SOV_knn8 }
+		prerequisite = { focus = SOV_knn9 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 650
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	focus = {
+		id = SOV_knn15
+		icon = GFX_goal_knn
+		prerequisite = { focus = SOV_knn13 }
+		prerequisite = { focus = SOV_knn14 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn16
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = { focus = SOV_knn10 }
+		prerequisite = { focus = SOV_knn11 }
+		prerequisite = { focus = SOV_knn12 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		available = {
+		OR = {
+		has_tech = superior_firepower
+		has_tech = mass_assault
+			}
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				set_technology = {
+					superior_firepower = 1
+					mass_assault = 1
+				}
+				
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn17
+		icon = GFX_focus_generic_license_production
+		prerequisite = { focus = SOV_knn10 }
+		prerequisite = { focus = SOV_knn11 }
+		prerequisite = { focus = SOV_knn12 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_highpower
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_knn18
+		icon = GFX_goal_knn
+		prerequisite = { focus = SOV_knn16 }
+		prerequisite = { focus = SOV_knn17 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn16
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = new_knn2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_knn19
+		icon = GFX_goal_generic_support_communism
+		prerequisite = { focus = SOV_knn4 }
+		#mutually_exclusive = { focus = SOV_snnn focus = SOV_ru }
+		x = 0
+		y = 1
+		cost = 5
+		relative_position_id = SOV_knn4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			if = {
+					limit = {
+					SOV = {controls_state = 219}
+					}
+					custom_effect_tooltip = knn_tt
+					hidden_effect = {
+					SOV = { load_oob = itten_sov219 } }
+					}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn20
+		icon = GFX_goal_snnn
+		prerequisite = { focus = SOV_knn19 }
+		mutually_exclusive = { focus = SOV_knn21 }
+		x = -1
+		y = 1
+		cost = 5
+		relative_position_id = SOV_knn19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn21
+		icon = GFX_goal_ru
+		prerequisite = { focus = SOV_knn19 }
+		mutually_exclusive = { focus = SOV_knn20 }
+		x = 1
+		y = 1
+		cost = 5
+		relative_position_id = SOV_knn19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		add_timed_idea = {idea = hard_work_sp3 days = 125}
+		add_manpower = 400000
+		add_political_power = 500
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_knn22
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = SOV_knn20 focus = SOV_knn21}
+		#mutually_exclusive = { focus = SOV_knn20 }
+		available = {
+		threat > 0.25
+		has_war = NO
+		has_government = communism
+		}
+		
+		bypass = {
+			OR = {
+				has_war_with = BNK
+				NOT = { country_exists = BNK }
+				#BNK = { has_completed_focus = bnk_com_9 }
+				BNK = { is_in_faction_with = SOV } 
+				has_non_aggression_pact_with = BNK
+			}
+		}
+		x = 1
+		y = 1
+		cost = 3
+		relative_position_id = SOV_knn20
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = BNK}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_knn23
+		icon = GFX_focus_generic_anti_fascist_diplomacy
+		prerequisite = { focus = SOV_knn22 }
+		mutually_exclusive = { focus = SOV_knn24 }
+		x = -5
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			GER = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+			JAP = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+			TUR = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+			ITA = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+		}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_knn24
+		icon = GFX_focus_generic_strike_at_democracy2
+		prerequisite = { focus = SOV_knn22 }
+		mutually_exclusive = { focus = SOV_knn23 }
+		x = 5
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			USA = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+			ENG = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+			FRA = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+		}
+	}
+	
+	
+	
+	focus = {
+		id = SOV_knn25
+		icon = GFX_focus_attack_germany
+		prerequisite = { focus = SOV_knn23 }
+		#mutually_exclusive = { focus = SOV_knn20 }
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn23
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = GER
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = SOV_knn26
+		icon = GFX_focus_chi_mission_to_the_us
+		prerequisite = { focus = SOV_knn23 }
+		#mutually_exclusive = { focus = SOV_knn20 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn23
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			USA = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = USA modifier = nakayoshi }
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn27
+		icon = GFX_focus_chi_british_cooperation
+		prerequisite = { focus = SOV_knn23 }
+		#mutually_exclusive = { focus = SOV_knn20 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn23
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			ENG = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = ENG modifier = nakayoshi }
+		}
+	}
+	
+	focus = {
+		id = SOV_knn28
+		icon = GFX_goal_tfv_burn_the_royal_portraits
+		prerequisite = { focus = SOV_knn27 focus = SOV_knn26}
+		#mutually_exclusive = { focus = SOV_knn20 }
+		bypass = {
+			FIN = { exists = no }
+			has_war_with = FIN
+			}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn26
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_state_claim = 146
+			add_state_claim = 150
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn29
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = SOV_knn28 }
+		#mutually_exclusive = { focus = SOV_knn20 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn28
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = RAJ
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = SOV_knn30
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = SOV_knn28 }
+		#mutually_exclusive = { focus = SOV_knn20 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn28
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = JAP
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = SOV_knn31
+		icon = GFX_focus_chi_collaboration_with_the_japanese
+		prerequisite = { focus = SOV_knn24 }
+		#mutually_exclusive = { focus = SOV_knn20 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn24
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			JAP = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = JAP modifier = nakayoshi }
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn32
+		icon = GFX_focus_chi_mission_to_germany
+		prerequisite = { focus = SOV_knn24 }
+		#mutually_exclusive = { focus = SOV_knn20 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn24
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			GER = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = GER modifier = nakayoshi }
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn33
+		icon = GFX_goal_tfv_burn_the_royal_portraits
+		prerequisite = { focus = SOV_knn31 focus = SOV_knn32}
+		#mutually_exclusive = { focus = SOV_knn20 }
+		bypass = {
+			FIN = { exists = no }
+			has_war_with = FIN
+			}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn31
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_state_claim = 146
+			add_state_claim = 150
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_knn34
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = SOV_knn33 }
+		#mutually_exclusive = { focus = SOV_knn20 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn33
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = ENG
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	focus = {
+		id = SOV_knn35
+		icon = GFX_focus_generic_strike_at_democracy3
+		prerequisite = { focus = SOV_knn33 }
+		#mutually_exclusive = { focus = SOV_knn20 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_knn33
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = USA
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+###################################################################################	
+	focus = {
+		id = SOV_ru
+		icon = GFX_goal_ru
+		prerequisite = { focus = SOV_main }
+		mutually_exclusive = { focus = SOV_knn focus = SOV_snnn }
+		x = 14
+		y = 1
+		cost = 10
+		relative_position_id = SOV_main
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			set_politics = {
+					ruling_party = democratic
+					}
+				set_popularities = {
+					democratic = 100
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_ru2
+		icon = GFX_goal_udk
+		prerequisite = { focus = SOV_ru }
+		mutually_exclusive = { focus = SOV_ru3 }
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			remove_ideas = knn_def
+			GER = { country_event = { id = h_sov.25 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru3
+		icon = GFX_goal_engtis
+		prerequisite = { focus = SOV_ru }
+		mutually_exclusive = { focus = SOV_ru2 }
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			remove_ideas = knn_def
+			ENG = { country_event = { id = h_sov.31 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru4
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = SOV_ru2 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_ru4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru5
+		icon = GFX_focus_generic_license_production
+		prerequisite = { focus = SOV_ru2 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 1
+		y = 1
+		cost = 10
+		available = {
+		OR = {
+		has_tech = mass_assault 
+		has_tech = mobile_warfare
+			}
+		}
+		relative_position_id = SOV_ru2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			set_technology = {
+					mass_assault  = 1
+					mobile_warfare = 1
+				}
+				
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_ru6
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = SOV_ru4 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_ru6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru7
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = SOV_ru4 }
+		prerequisite = { focus = SOV_ru5 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_ru7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru8
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = SOV_ru5 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.5
+				uses = 4
+				category = armor
+			}
+		}
+	}
+	
+	focus = {
+		id = SOV_ru9
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = { focus = SOV_ru6 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_ru9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru10
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = SOV_ru7 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = SOV_ru11
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = SOV_ru8 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_ru11
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		
+	}
+	
+	
+	focus = {
+		id = SOV_ru12
+		icon = GFX_goal_generic_amphibious_assault
+		prerequisite = { focus = SOV_ru3 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = nav_bomber_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = naval_bomber
+			}
+			add_tech_bonus = {
+				name = sub_op_bonus
+				bonus = 1
+				uses = 2
+				technology = convoy_interdiction_ti
+				technology = unrestricted_submarine_warfare
+				technology = wolfpacks
+				technology = advanced_submarine_warfare
+				technology = combined_operations_raiding
+			}
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				technology = early_submarine
+				technology = basic_submarine
+				technology = improved_submarine
+				technology = advanced_submarine
+			}
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				technology = improved_light_cruiser
+				technology = advanced_light_cruiser
+				technology = improved_heavy_cruiser
+				technology = advanced_heavy_cruiser
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_ru13
+		icon = GFX_goal_continuous_boost_freedom
+		prerequisite = { focus = SOV_ru3 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				uses = 2
+				category = cas_bomber
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = SOV_ru14
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = SOV_ru12 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_ru14
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru15
+		icon = GFX_focus_chi_flying_tigers
+		prerequisite = { focus = SOV_ru12 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_tis9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru16
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = { focus = SOV_ru13 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_ru16
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru17
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = SOV_ru13 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_ru17
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru18
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = SOV_ru15 focus = SOV_ru16}
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru15
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = SOV_ru19
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = SOV_ru9 focus = SOV_ru10 focus = SOV_ru11 focus = SOV_ru18}
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru20
+		icon = GFX_goal_generic_defence
+		prerequisite = { focus = SOV_ru19 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		bypass = {
+			OR = {
+				has_war_with = BNK
+				NOT = { country_exists = BNK }
+				#BNK = { has_completed_focus = bnk_com_9 }
+				BNK = { is_in_faction_with = SOV } 
+			}
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			country_event = { id = h_sov.34 days = 1 }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	focus = {
+		id = SOV_ru21
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = SOV_ru19 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = LIT
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = LAT
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = EST
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = SOV_ru22
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = SOV_ru20 }
+		prerequisite = { focus = SOV_ru9 }
+		prerequisite = { focus = SOV_ru10 }
+		prerequisite = { focus = SOV_ru11 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru20
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_ru22
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru23
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = SOV_ru22 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = ENG
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = SOV_ru24
+		icon = GFX_focus_attack_japan
+		prerequisite = { focus = SOV_ru22 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = JAP
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = SOV_ru25
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = SOV_ru21 }
+		prerequisite = { focus = SOV_ru18 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_ru22
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru26
+		icon = GFX_focus_attack_germany
+		prerequisite = { focus = SOV_ru25 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru25
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = GER
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = SOV_ru27
+		icon = GFX_focus_attack_japan
+		prerequisite = { focus = SOV_ru25 }
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru25
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = JAP
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = SOV_ru28
+		icon = GFX_goal_ru
+		prerequisite = { focus = SOV_ru20 focus = SOV_ru21}
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru20
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_ru28
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = SOV_ru29
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		prerequisite = { focus = SOV_ru28}
+		#mutually_exclusive = { focus = SOV_ru2 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SOV_ru28
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_country_leader_trait = ru2
+		}
+	}
+
+
+
+
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+	
+###################################################################################
+	
+}
+
+	
+
+
+
+	

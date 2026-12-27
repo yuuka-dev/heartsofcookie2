@@ -1,0 +1,1419 @@
+
+# MAIN THEME
+music = {
+	name = "maintheme"
+	file = "maintheme.ogg"
+	volume = 0.80
+}
+# 平時:
+music = {
+	name = "砲撃神社"
+	file = "hougeki.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "ルネシティ神社"
+	file = "runecity.ogg"
+	volume = 0.45
+}
+
+music = {
+	name = "ほのぼのショップ-Undertale"
+	file = "honobonoshop.ogg"
+	volume = 0.40
+}
+
+
+music = {
+	name = "ピアノハウス神社"
+	file = "pianohouse.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "ケルティック神社"
+	file = "celtic.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "サッキヤルバンポルッカ神社"
+	file = "sakkiarvan.ogg"
+	volume = 0.65
+}
+
+
+music = {
+	name = "英国風神社"
+	file = "eikoku.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ギャングスタ神社"
+	file = "Gangster.ogg"
+	volume = 0.20
+}
+
+
+music = {
+	name = "ロシアン神社"
+	file = "russian.ogg"
+	volume = 0.65
+}
+
+
+music = {
+	name = "無双です！神社"
+	file = "rival.ogg"
+	volume = 0.65
+}
+
+
+
+music = {
+	name = "ジャバループ神社"
+	file = "JABBERLOOP.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "2ループごとに国が変わる神社"
+	file = "2worldmusicjinja.ogg"
+	volume = 0.4
+}
+
+music = {
+	name = "石畳の遊歩道神社"
+	file = "promenadejinja.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ヴァイキング神社"
+	file = "Vikingjinja.ogg"
+	volume = 0.4
+}
+
+music = {
+	name = "スウィングサイコレズ戦神社"
+	file = "jgn.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "50sアメリカン神社"
+	file = "50sAmericanjinja.ogg"
+	volume = 0.30
+}
+
+
+music = {
+	name = "ほのぼのイタリアンマーチ"
+	file = "honobonoitaly.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "amber simoyuki Remix"
+	file = "amber simoyuki Remix.ogg"
+	volume = 0.50
+}
+music = {
+	name = "屋根裏の神社"
+	file = "yaneura.ogg"
+	volume = 0.45
+}
+music = {
+	name = "RPG神社"
+	file = "rpgjinja.ogg"
+	volume = 1.5
+}
+music = {
+	name = "新約雪原神社"
+	file = "shinyakusetsugen.ogg"
+	volume = 0.65
+}
+music = {
+	name = "異郷神社"
+	file = "ikyou.ogg"
+	volume = 0.45
+}
+music = {
+	name = "威風堂々神社"
+	file = "elgar.ogg"
+	volume = 0.65
+}
+music = {
+	name = "革命神社"
+	file = "sstkvc.ogg"
+	volume = 0.65
+}
+music = {
+	name = "ディスコファンク神社"
+	file = "discofanc.ogg"
+	volume = 0.40
+}
+music = {
+	name = "40's深夜のパリのバイオリンジャズ神社"
+	file = "40_s_Butterfly_Swing.ogg"
+	volume = 0.65
+}
+music = {
+	name = "201ばんどうろ神社"
+	file = "201ban.ogg"
+	volume = 0.30
+}
+music = {
+	name = "ほのボサ神社"
+	file = "Honobossa Jinja.ogg"
+	volume = 0.65
+}
+music = {
+	name = "カチューシャ神社"
+	file = "GuP.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "順平ハネムーン"
+	file = "jyunpei1.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "ぼっきまぐれハマンティック"
+	file = "bokki.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "邪教の神社"
+	file = "jyakyou.ogg"
+	volume = 1
+}
+
+music = {
+	name = "カナリアスキップ"
+	file = "kanaria.ogg"
+	volume = 0.20
+}
+
+music = {
+	name = "神社が恋した幻想郷"
+	file = "jinjagakoi.ogg"
+	volume = 0.45
+}
+
+music = {
+	name = "ケルティックダンス神社"
+	file = "kerdance.ogg"
+	volume = 0.45
+}
+
+music = {
+	name = "ほのぼの神Jazz"
+	file = "honobonojinjyajaz.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "街角神社"
+	file = "matikado.ogg"
+	volume = 0.75
+}
+
+music = {
+	name = "3時のおやつ神社"
+	file = "sanjino.ogg"
+	volume = 0.75
+}
+
+music = {
+	name = "釣りバカ神社"
+	file = "turibaka.ogg"
+	volume = 0.40
+}
+
+
+# 戦時:
+music = {
+	name = "その動画は、きっと無限の神社で出来ていた。"
+	file = "mugen.ogg"
+	volume = 0.65
+}
+music = {
+	name = "クレイジーサイコレズ戦神社"
+	file = "aliceboss.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "戦いの中で強くなるドラムンベース神社"
+	file = "Drumandbass.ogg"
+	volume = 0.20
+}
+
+music = {
+	name = "全ての元凶神社"
+	file = "genkyou.ogg"
+	volume = 0.45
+}
+
+
+music = {
+	name = "徹底抗戦神社"
+	file = "tettei.ogg"
+	volume = 0.25
+}
+music = {
+	name = "東方神社"
+	file = "touhou.ogg"
+	volume = 0.30
+}
+
+
+music = {
+	name = "高速戦闘神社"
+	file = "hispeedbattle.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "M3GAL6V4NIA"
+	file = "M3GAL6V4NIA.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "神社忍法帖"
+	file = "ninpoutyou.ogg"
+	volume = 0.25
+}
+
+music = {
+	name = "ラスボス神社"
+	file = "lastboss.ogg"
+	volume = 0.30
+}
+
+music = {
+	name = "EpicaTheLastCrusade"
+	file = "EpicaTheLastCrusade.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "CrAzypsychoLesbian神社"
+	file = "CrAzypsychoLesbian.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "bighsi"
+	file = "bighsi.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "bigyajue"
+	file = "bigyajue.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "狂気の瞳～InvisibleFullMoon～"
+	file = "kyoukinohitomi.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "柴又☆"
+	file = "shibamata.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "クッキー☆ギア神社"
+	file = "cookiegear.ogg"
+	volume = 0.30
+}
+
+music = {
+	name = "こんなものこんなダブステップなんて"
+	file = "konnamono-konna.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "Hopes and YouTubeDreams"
+	file = "Hopes and YouTubeDreams.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Sandstorm"
+	file = "Sandstorm.ogg"
+	volume = 0.95
+}
+#
+music = {
+	name = "CR北斗の拳ボーナスBGM"
+	file = "crhokuto.ogg"
+	volume = 0.35
+	}
+#
+music = {
+	name = "CR北斗の拳5トキバトル10連"
+	file = "crhokutotoki1.ogg"
+	volume = 1
+	}
+
+#music = {
+#	name = "Tomorrow is Mine"
+#	file = "Tomorrow is Mine.ogg"
+#	volume = 0.65
+#	}
+	
+#music = {
+#	name = "S.S.H - Shanghai Teahouse"
+#	file = "S.S.H - Shanghai Teahouse.ogg"
+#	volume = 0.65
+#	}
+
+#music = {
+#	name = "7th Dragon 2020「戦場 - ライバルアライバル」"
+#	file = "7th Dragon 2020senjyou.ogg"
+#	volume = 0.65
+#	}
+	
+#music = {
+#	name = "希望の風"
+#	file = "Wing of Hope.ogg"
+#	volume = 0.65
+#	}
+	
+#music = {
+#	name = "Zero no Kiseki - Inevitable Struggle"
+#	file = "Zero no Kiseki - Inevitable Struggle.ogg"
+#	volume = 0.65
+#	}
+
+#music = {
+#	name = "Maihana Ao Makyou- The Lost Visitors"
+#	file = "Maihana Ao Makyou- The Lost Visitors.ogg"
+#	volume = 1
+#	}
+	
+#music = {
+#	name = "SSH-Reverse Ideology"
+#	file = "SSH-Reverse Ideology.ogg"
+#	volume = 0.65
+#	}
+	
+music = {
+	name = "Splendid_and_Honorable"
+	file = "Splendid_and_Honorable.ogg"
+	volume = 0.65
+	}
+music = {
+	name = "夕立戦神社"
+	file = "AZUR_LANE.ogg"
+	volume = 0.65
+}
+music = {
+	name = "通常海域ボス戦神社2"
+	file = "2.AZUR_LANE.ogg"
+	volume = 0.65
+}
+music = {
+	name = "ソビエトマーチ_MGR"
+	file = "redalert_mgr.ogg"
+	volume = 0.70
+}
+#music = {
+#	name = "アナザーゴッドハーデス-オケアノスステージ"
+#	file = "AnotherGODHades-Okeanos.ogg"
+#	volume = 0.85
+#}
+#music = {
+#	name = "Angel'sLastParty"
+#	file = "Angel'sLastParty.ogg"
+#	volume = 1.50
+#}
+music = {
+	name = "星の器神社"
+	file = "hoshinoutsuwa.ogg"
+	volume = 0.40
+}
+music = {
+	name = "B4UDK"
+	file = "B4UDK.ogg"
+	volume = 0.40
+}
+#music = {
+#	name = "Red Zone more"
+#	file = "Metal Max 2 Relorded- Red zone_more.ogg"
+#	volume = 0.85
+#}
+#music = {
+#	name = "お尋ね者との戦い"
+#	file = "Metal Max 2_ ReLoaded WANTED!!.ogg"
+#	volume = 0.70
+#}
+music = {
+	name = "故郷の星が映る海"
+	file = "kokyounohoshi.ogg"
+	volume = 0.60
+}
+music = {
+	name = "ピュアフゥーレズ～心の此↑処↓"
+	file = "jyunko_boss.ogg"
+	volume = 0.70
+}
+music = {
+	name = "星条旗のピエロ神社"
+	file = "McDonald.ogg"
+	volume = 0.50
+}
+music = {
+	name = "パンデモニックプラネット~淫夢mixアレンジ~"
+	file = "hent.ogg"
+	volume = 0.30
+}
+
+music = {
+	name = "閃光神社"
+	file = "senkou.ogg"
+	volume = 0.45
+}
+
+music = {
+	name = "THE WHORLD REVOLVING☆"
+	file = "THE WHORLD REVOLVING.ogg"
+	volume = 0.55
+}
+
+music = {
+	name = "狂気を継ぐ者～The Trigger of Inferno"
+	file = "The Trigger of Inferno.ogg"
+	volume = 0.55
+}
+
+music = {
+	name = "シリアルキラー戦神社"
+	file = "killerjinja.ogg"
+	volume = 0.55
+}
+
+music = {
+	name = "幻覚神社"
+	file = "genkaku.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "神社の法則、壊れる"
+	file = "ff5jinja.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "神社の法則、壊れる2"
+	file = "ff5jinja2.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "激突、店主VS巫女"
+	file = "tensyuvsmiko.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "ラインの守り神社"
+	file = "Die Wacht am Rheinjinja.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "メフテル神社"
+	file = "Mehterjinja.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "Every_Day_Is_Night神社"
+	file = "Every_Day_Is_Nightjina.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "ネクロファンタジア"
+	file = "necro_fantasia.ogg"
+	volume = 0.55
+}
+
+music = {
+	name = "SpitfireブレンドSver"
+	file = "Spitfire-blend-s.ogg"
+	volume = 0.55
+}
+
+
+music = {
+	name = "天地を喰らうⅡ戦闘曲メドレー"
+	file = "tentiwokurau2battle.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "ほのぼの神社の星条旗よ永遠なれ"
+	file = "The_Stars_and_Stripes_Forever.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "兄くらげ"
+	file = "anikurage.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "Aqadal azma"
+	file = "isis.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Hebbit_kerrih"
+	file = "Hebbit_kerrih.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Suika☆"
+	file = "Suika.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "遥かなる旅路"
+	file = "harukanarutabiji.ogg"
+	volume = 0.65
+}
+
+
+music = {
+	name = "果てしなき世界"
+	file = "hateshinakitabi.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "メタルマックス1~2戦闘曲メドレー"
+	file = "metalmax1-2.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "ウヅキ"
+	file = "uduki.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "Ksife Party - Give Me Egg☆"
+	file = "Ksife Party - Give Me Egg.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "Alphys Takes Action"
+	file = "Alphys Takes Action.ogg"
+	volume = 0．50
+}
+
+music = {
+	name = "Spider Dance"
+	file = "Spider Dance.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "ジェリーストーン神社"
+	file = "jerrystone_jinja.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "YMN姉貴が歌うLOVE TOGETHER☆"
+	file = "YMN-LOVE TOGETHER☆.ogg"
+	volume = 1.10
+}
+
+music = {
+	name = "Flowers Blowing within Life and Death"
+	file = "Flowers Blowing within Life and Death.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "魔王魂～淫夢MADRemix～"
+	file = "maoudamashii_Vahren_originalremix.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "MEGALOVANIA"
+	file = "MEGALOVANIA.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "the Nightmare Diary"
+	file = "the Nightmare Diary.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "ラストオカルティズム～ 現し世の秘術師"
+	file = "ラストオカルティズム～ 現し世の秘術師.ogg"
+	volume = 0．45
+}
+
+music = {
+	name = "見た事も無い悪夢の世界"
+	file = "見た事も無い悪夢の世界.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "遥か38万キロのボヤージュ"
+	file = "遥か38万キロのボヤージュ.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "The Concealed Four Seasons & Hidden Star in All Seasons Remix"
+	file = "The Concealed Four Seasons & Hidden Star in All Seasons Remix.ogg"
+	volume = 1
+}
+
+music = {
+	name = "決戦！サルーイン  Parn Battle With SGI All Stars"
+	file = "決戦！サルーイン  Parn Battle With SGI All Stars.ogg"
+	volume = 0.35
+}
+
+music = {
+	name = "M2U - A Bella!"
+	file = "M2U - A Bella!.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "Big Brother☆"
+	file = "Big Brother☆.ogg"
+	volume = 0.35
+}
+
+music = {
+	name = "Russian  Apple!!"
+	file = "Russian  Apple!!.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "Beelzebub - Shin Megami Tensei_ Nocturne"
+	file = "Beelzebub - Shin Megami Tensei_ Nocturne.ogg"
+	volume = 0.80
+}
+
+music = {
+	name = "Fierce Battle - Shin Megami Tensei_ Nocturne Music Extended"
+	file = "Fierce Battle - Shin Megami Tensei_ Nocturne Music Extended.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "Radiant Radiant Symphony"
+	file = "Radiant Radiant Symphony.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "xi-on-Nuclear Fusion"
+	file = "xi-on-Nuclear Fusion.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "うるさい熱血高校ドッジボール部ソ連ロシア戦"
+	file = "うるさい熱血高校ドッジボール部ソ連ロシア戦.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "Super Psycho Love"
+	file = "Super Psycho Love.ogg"
+	volume = 0.80
+}
+
+music = {
+	name = "怨魔の契り 閻魔の誓い"
+	file = "enma.ogg"
+	volume = 0.45
+}
+
+music = {
+	name = "S.S.H - Shanghai Teahouse"
+	file = "S.S.H - Shanghai Teahouse.ogg"
+	volume = 0.40
+}
+
+
+music = {
+	name = "FF14 EDEN4"
+	file = "ff14_eden.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "デビルマンのうた"
+	file = "devilman.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "空と君のあいだに"
+	file = "akunidemonaru.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "Karakuri Spirits (MEIKAI ARRANGE)"
+	file = "Karakuri Spirits (MEIKAI ARRANGE).ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "YO-KAI Disco"
+	file = "YO-KAI Disco.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "三七七七七七七七七七"
+	file = "3777777.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "黒白来航"
+	file = "黒白来航.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Fall Out Boy - THE PHOENIX"
+	file = "Fall Out Boy - THE PHOENIX.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "隠しボス神社"
+	file = "kakushiboss.ogg"
+	volume = 0.30
+}
+
+music = {
+	name = "Re_Birth II ラストバトル (ロマンシング サガ3)"
+	file = "Re_Birth II ラストバトル (ロマンシング サガ3).ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "LAB=01☆"
+	file = "LAB01.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "R.I.P"
+	file = "R.I.P.ogg"
+	volume = 0.45
+}
+
+music = {
+	name = "PerituneMaterial_Puppeteer"
+	file = "PerituneMaterial_Puppeteer.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "健啖の悪魔"
+	file = "kentan.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "Genocide Route  ICGAneki Boss Fight"
+	file = "Genocide Route  ICGAneki Boss Fight.ogg"
+	volume = 0.25
+}
+
+music = {
+	name = "ルマ(ンコ)☆"
+	file = "rumanco.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "銀の龍の背に乗って"
+	file = "ginnoryuu.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Iwana Mystery"
+	file = "Iwana Mystery.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Those Chosen by the Planet"
+	file = "Those Chosen by the Planet.ogg"
+	volume = 0.60
+}
+
+#########
+
+music = {
+	name = "The Night Out☆.madeon remix"
+	file = "TheNightOutremix.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Cookie_Ascension"
+	file = "Cookie_Ascension.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "DJ Beast Got Ass Fallin' In Love☆"
+	file = "DJ Beast Got Ass Fallin' In Love☆.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Never あっMind☆"
+	file = "NeverMind.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Watch He.vanvox"
+	file = "Watch He.vanvox.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "CollaborationNew Years Dreams 2018 YARIMASUNE"
+	file = "CollaborationNew Years Dreams 2018 YARIMASUNE.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "CollaborationNew Years Dreams 2019 Homo Disco"
+	file = "CollaborationNew Years Dreams 2019 Homo Disco.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "crimson"
+	file = "crimson.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Fireball☆"
+	file = "Fireballs.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "HALLOWEEN PARTY"
+	file = "HALLOWEEN PARTY.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "PlasticookieAdventure"
+	file = "PlasticookieAdventure.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "INM Hardstyle"
+	file = "INM Hardstyle.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Kubotite Umainer"
+	file = "Kubotite_Umainer.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "Pump inm Up"
+	file = "Pump inm Up.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "クッキー10周年クッキー10thメドレー音MAD"
+	file = "cookie10th.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Minm ControlZunboy"
+	file = "Minm ControlZunboy.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "恋愛レボリューション21☆"
+	file = "renai21.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "マリアリ的接吻生活"
+	file = "mariariseppun.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "RUマ淫 乱 テディベア"
+	file = "ruma2.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "ダーティダンス淫 乱 テディベア"
+	file = "dance.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "星空(宇月幸成)"
+	file = "hoshizora.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Highcharge Divolt☆"
+	file = "Highcharge Divolt.ogg"
+	volume = 0.75
+}
+
+music = {
+	name = "招かれざる強敵を迎撃する神社"
+	file = "招かれざる強敵を迎撃する神社.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "鋼鉄雄心神社"
+	file = "钢铁雄心神社.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Evan様"
+	file = "Evan.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "ボッキーマウスマーチ"
+	file = "bokki_mouse.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "クッキーマウスマーチ"
+	file = "cookie_mouse.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "クッキーマウスマーチVSボッキーマウスマーチ"
+	file = "bokki_mouse2.ogg"
+	volume = 0.30
+}
+
+music = {
+	name = "Firewatch Palace - Loan Digger"
+	file = "Firewatch Palace - Loan Digger.ogg"
+	volume = 1
+}
+
+music = {
+	name = "はたたんダンス"
+	file = "hatatan.ogg"
+	volume = 0.30
+}
+
+music = {
+	name = "勇者の挑戦"
+	file = "zoma.ogg"
+	volume = 0.80
+}
+
+music = {
+	name = "MHRise 大社跡 戦闘"
+	file = "MHRise 大社跡 戦闘.ogg"
+	volume = 0.95
+}
+
+music = {
+	name = "悪逆無道"
+	file = "悪逆無道.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "Receive_and_Bite_You"
+	file = "Receive_and_Bite_You.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Hard_Mode_Disbelief_Themes"
+	file = "Hard_Mode_Disbelief_Themes.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "決着京浜同盟"
+	file = "kettyaku_keihin.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "めざせモスクワ"
+	file = "mezase_moscow.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "soviet_march_remix"
+	file = "soviet_march_remix.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "イスラム抵抗運動ハマス"
+	file = "nknb_sp.ogg"
+	volume = 0.80
+}
+
+music = {
+	name = "I WAS DEAD"
+	file = "i_was_dead.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "WARNING Attack of the Hyakki Yako"
+	file = "WARNING.ogg"
+	volume = 0.25
+}
+
+music = {
+	name = "Aquarius 4V8"
+	file = "Aquarius_4V8.ogg"
+	volume = 0.25
+}
+
+music = {
+	name = "Entrance piano extended"
+	file = "Entrance_piano_extended.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "Life Will Change"
+	file = "Life_Will_Change.ogg"
+	volume = 0.95
+}
+
+music = {
+	name = "Otherworld"
+	file = "Otherworld.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "さぁ、ほのぼのみなぎる、おれが神社"
+	file = "mysticark_jinja.ogg"
+	volume = 0.45
+}
+
+music = {
+	name = "さぁ、ちからみなぎる、おれが相手だ!"
+	file = "mysticark.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "Megalo Strike Back"
+	file = "Megalo_Strike_Back.ogg"
+	volume = 0.80
+}
+
+music = {
+	name = "Devil Trigger"
+	file = "Devil_Trigger.ogg"
+	volume = 0.80
+}
+
+music = {
+	name = "シオカラ節"
+	file = "shiokara.ogg"
+	volume = 0.80
+}
+
+music = {
+	name = "スマブラX　終点"
+	file = "syuuten.ogg"
+	volume = 0.80
+}
+
+music = {
+	name = "OCTOPATH TRAVELERボスバトル"
+	file = "OCTOPATH_TRAVELER_boss_battle.ogg"
+	volume = 0.80
+}
+
+music = {
+	name = "Take Over"
+	file = "Take_Over.ogg"
+	volume = 0.90
+}
+
+music = {
+	name = "SEKIRO 破戒僧　BGM"
+	file = "sekiro_hakaisou.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "ポケモン剣盾ジムリーダー戦"
+	file = "pokemon_SS.ogg"
+	volume = 1
+}
+
+music = {
+	name = "Rivers In the Desert"
+	file = "Rivers_In_the_Desert.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "Super Street Fighter 4 Vega Theme"
+	file = "Super Street Fighter 4 Vega Theme.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "The Magic StrawHat Jizo"
+	file = "The Magic StrawHat Jizo.ogg"
+	volume = 0.25
+}
+
+music = {
+	name = "ベリーダンスしながらあたまわるわる"
+	file = "dancewaruwaru.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "We Love Burning Town"
+	file = "We Love Burning Town.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "ビルマ"
+	file = "biruma.ogg"
+	volume = 0.80
+}
+
+music = {
+	name = "マッタクニテイナイザー"
+	file = "mattakunitenaiza.ogg"
+	volume = 0.80
+}
+
+music = {
+	name = "ウリっぽいな"
+	file = "urippoina.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "「こちら、幸福安心委員会です。」歌ってみた"
+	file = "kouhukuanshin.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "タマミツネ 戦闘曲"
+	file = "tamamitsune.ogg"
+	volume = 0.75
+}
+
+music = {
+	name = "ガムート　戦闘曲"
+	file = "Gamuto.ogg"
+	volume = 0.75
+}
+
+music = {
+	name = "Pepper Steak All Levels At Once Remix"
+	file = "Pepper Steak All Levels At Once Remix.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "論理空軍"
+	file = "ronrikuugun.ogg"
+	volume = 0.40
+}
+
+music = {
+	name = "パレード☆"
+	file = "parede.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "BEAT NEW WORLD"
+	file = "BEATNEWWORLD.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "マイドアリンダンス"
+	file = "maidoarindance.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "Teminite-Spider"
+	file = "Teminite  Spider.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "USAO Chariot"
+	file = "USAO_Chariot.ogg"
+	volume = 0.30
+}
+
+music = {
+	name = "Bella Ciao☆"
+	file = "Bella Ciao.ogg"
+	volume = 0.30
+}
+
+music = {
+	name = "KBTICK-TACK"
+	file = "KBTICK-TACK.ogg"
+	volume = 0.50
+}
+
+music = {
+	name = "SHIT-FUCK"
+	file = "SHIT-FUCK.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "スシトレイン"
+	file = "スシトレインフル.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "東方光耀夜  風祝之儀"
+	file = "东方光耀夜  风祝之阵.ogg"
+	volume = 0.45
+}
+
+music = {
+	name = "Deltarune BIG SHOT"
+	file = "Deltarune BIG SHOT.ogg"
+	volume = 0.60
+}
+
+music = {
+	name = "Mass Destruction"
+	file = "Mass Destruction.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Its Going Down Now"
+	file = "Its Going Down Now.ogg"
+	volume = 0.90
+}
+
+music = {
+	name = "壮麗纏いし銀盤の貴人"
+	file = "壮麗纏いし銀盤の貴人.ogg"
+	volume = 1.20
+}
+
+music = {
+	name = "Erika"
+	file = "Erika.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "Unser Panzerdivision"
+	file = "Unser Panzerdivision.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "朱に染むる夜宴"
+	file = "朱に染むる夜宴.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "オクトラ２戦闘BGM組曲"
+	file = "okutora2.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "アイドル  Hitler AI Cover"
+	file = "アイドル  Hitler AI Cover.ogg"
+	volume = 0.70
+}
+
+music = {
+	name = "Theme of phoebus"
+	file = "Theme of phoebus.ogg"
+	volume = 0.70
+}

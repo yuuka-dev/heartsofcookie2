@@ -1,0 +1,825 @@
+﻿division_template = {
+	name = "アフガン・フィーバー"		# Infantry Division
+	# Note: each regiment could also mobilize a 3rd battalion if called up
+		regiments = {
+					bnk_inf = { x = 0 y = 0 }
+					bnk_inf = { x = 0 y = 1 }
+					bnk_inf = { x = 0 y = 2 }
+					bnk_inf = { x = 0 y = 3 }
+					bnk_inf = { x = 0 y = 4 }
+					
+					bnk_inf = { x = 1 y = 0 }
+					bnk_inf = { x = 1 y = 1 }
+					bnk_inf = { x = 1 y = 2 }
+					bnk_inf = { x = 1 y = 3 }
+					bnk_inf = { x = 1 y = 4 }
+					
+					bnk_inf = { x = 2 y = 0 }
+					bnk_inf = { x = 2 y = 1 }
+					bnk_inf = { x = 2 y = 2 }
+					bnk_inf = { x = 2 y = 3 }
+					bnk_inf = { x = 2 y = 4 }
+					
+					anti_tank_brigade = { x = 3 y = 0 }
+					anti_tank_brigade = { x = 3 y = 1 }
+					anti_tank_brigade = { x = 3 y = 2 }
+					anti_tank_brigade = { x = 3 y = 3 }
+					anti_tank_brigade = { x = 3 y = 4 }
+					
+					anti_tank_brigade = { x = 4 y = 0 }
+					bnk_inf = { x = 4 y = 1 }
+					bnk_inf = { x = 4 y = 2 }
+					bnk_inf = { x = 4 y = 3 }
+				}
+	support = {
+		artillery = { x = 0 y = 0 }  # Full howitzer regiment
+		engineer = { x = 0 y = 1 }   
+	}
+}
+
+units = {
+	###### Exército Portugues #####
+	# Governo Militar Portugues #
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+	
+	
+	division = {
+		name = "アフガン・フィーバー"
+		location = 10737
+		division_template = "アフガン・フィーバー"
+		start_experience_factor = 5
+		start_equipment_factor = 5
+
+	}
+
+	
+	
+}

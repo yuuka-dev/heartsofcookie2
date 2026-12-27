@@ -1,0 +1,625 @@
+﻿add_namespace = h_jap
+
+
+
+##########################knn側の選択###########################
+
+country_event = {
+	id = h_jap.2
+	title = h_jap.2.t
+	desc = h_jap.2.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.2.a
+		ai_chance = { factor = 95 }
+				JAP = { country_event = { id = h_jap.3 days = 1 } }
+		}
+		
+	option = { # OptionA
+		name = h_jap.2.b
+		ai_chance = { factor = 15 }
+		JAP = { country_event = { id = h_jap.4 days = 1 } }
+		}
+	}
+	
+	
+	
+	
+	
+##########################答え、承諾###########################
+
+country_event = {
+	id = h_jap.3
+	title = h_jap.3.t
+	desc = h_jap.3.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.3.a
+				SOV = { add_to_faction = JAP }
+		}
+
+	}
+	
+	
+	
+	
+##########################答え、拒否###########################
+
+country_event = {
+	id = h_jap.4
+	title = h_jap.4.t
+	desc = h_jap.4.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.4.a
+		}
+
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+##########################usa側の選択###########################
+
+country_event = {
+	id = h_jap.5
+	title = h_jap.5.t
+	desc = h_jap.5.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.5.a
+		ai_chance = { factor = 95 }
+				JAP = { country_event = { id = h_jap.6 days = 1 } }
+				
+				USA = { 
+				set_popularities = {
+					fascism = 100
+					}
+					set_politics = {
+						ruling_party = fascism
+								}	
+								
+								
+								
+				create_country_leader = {
+	name = "ビリー・ヘリントン"
+	desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+	picture = "aniki.dds"
+	expire = "1999.1.1"
+	ideology = fascism_ideology
+	traits = {
+		aniki
+	}
+}
+								
+								
+								
+								
+			}
+		}
+		
+	option = { # OptionA
+		name = h_jap.5.b
+		ai_chance = { factor = 5 }
+		JAP = { country_event = { id = h_jap.7 days = 1 } }
+		}
+	}
+	
+	
+	
+	
+	
+##########################答え、承諾###########################
+
+country_event = {
+	id = h_jap.6
+	title = h_jap.6.t
+	desc = h_jap.6.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.6.a
+				set_rule = { can_create_factions = yes }
+				USA = { dismantle_faction = yes }
+				create_faction = レ淫棒同盟
+				JAP = { add_to_faction = USA }
+				news_event = { hours = 1 id = news2.27 }
+		}
+
+	}
+	
+	
+	
+	
+##########################答え、拒否###########################
+
+country_event = {
+	id = h_jap.7
+	title = h_jap.7.t
+	desc = h_jap.7.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.7.a
+		}
+
+	}
+	
+	
+	
+	
+	
+	
+#日本陣営に加入
+
+country_event = {
+	id = h_jap.8
+	title = h_jap.8.t
+	desc = h_jap.8.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.8.a"
+	ai_chance = { factor = 75 }
+			JAP = { country_event = { id = h_jap.9 days = 1 } }
+			SOV = { country_event = { id = h_jap.9 days = 1 } }
+	
+			}
+
+	option = {
+	name = "h_jap.8.b"
+	ai_chance = { factor = 25 }
+			JAP = { country_event = { id = h_jap.10 days = 1 } }
+			}
+
+			
+		
+}
+
+
+
+
+country_event = {
+	id = h_jap.9
+	title = h_jap.9.t
+	desc = h_jap.9.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.9.a
+		SOV = { add_to_faction = VIN }
+		}
+
+	}
+
+	
+country_event = {
+	id = h_jap.10
+	title = h_jap.10.t
+	desc = h_jap.10.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.10.a
+		create_wargoal = {
+				type = puppet_wargoal_focus
+				target = VIN
+		}
+	}
+}	
+	
+	
+	
+	
+	
+	
+#日本陣営に加入
+
+country_event = {
+	id = h_jap.11
+	title = h_jap.11.t
+	desc = h_jap.11.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.11.a"
+	ai_chance = { factor = 75 }
+			JAP = { country_event = { id = h_jap.12 days = 1 } }
+			SOV = { country_event = { id = h_jap.12 days = 1 } }
+	
+			}
+
+	option = {
+	name = "h_jap.11.b"
+	ai_chance = { factor = 25 }
+			JAP = { country_event = { id = h_jap.13 days = 1 } }
+			}
+
+			
+		
+}
+
+
+
+
+country_event = {
+	id = h_jap.12
+	title = h_jap.12.t
+	desc = h_jap.12.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.12.a
+		SOV = { add_to_faction = PRC }
+		}
+
+	}
+
+	
+country_event = {
+	id = h_jap.13
+	title = h_jap.13.t
+	desc = h_jap.13.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.13.a
+		create_wargoal = {
+				type = puppet_wargoal_focus
+				target = PRC
+		}
+	}
+}
+
+
+
+
+#日本陣営に加入
+
+country_event = {
+	id = h_jap.14
+	title = h_jap.14.t
+	desc = h_jap.14.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.11.a"
+	ai_chance = { factor = 99 }
+			JAP = { country_event = { id = h_jap.15 days = 1 } }
+			add_ai_strategy = {
+				type = alliance
+				id = "JAP"			
+				value = 500
+						}	
+			add_ai_strategy = {
+				type = befriend
+				id = "JAP"			
+				value = 500
+						}
+						
+						
+			}
+
+	option = {
+	name = "h_jap.11.b"
+	ai_chance = { factor = 1 }
+			JAP = { country_event = { id = h_jap.16 days = 1 } }
+			}
+
+			
+		
+}
+
+
+
+
+country_event = {
+	id = h_jap.15
+	title = h_jap.15.t
+	desc = h_jap.15.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.15.a
+		JAP = { add_to_faction = RAJ }
+		}
+
+	}
+
+	
+country_event = {
+	id = h_jap.16
+	title = h_jap.16.t
+	desc = h_jap.16.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.13.a
+		create_wargoal = {
+				type = puppet_wargoal_focus
+				target = RAJ
+		}
+	}
+}	
+
+
+#アメリカ共同開発
+country_event = {
+	id = h_jap.17
+	title = h_jap.17.t
+	desc = h_jap.17.d
+	picture = GFX_event_noimage
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_jap.17.a
+		USA = { add_research_slot = 1 }
+		USA = { remove_ideas = great_depression }
+		USA = { add_timed_idea = {
+			idea = kenkyuu
+			days = 180 } }
+	}
+}	
+
+
+
+
+
+#イギリス陣営に加入
+
+country_event = {
+	id = h_jap.18
+	title = h_jap.18.t
+	desc = h_jap.18.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.18.a"
+	ai_chance = { factor = 95 }
+			ENG = { add_to_faction = JAP }
+			news_event = { hours = 1 id = news2.39 }
+	
+			}
+
+	option = {
+	name = "h_jap.18.b"
+	ai_chance = { factor = 5 }
+			JAP = { country_event = { id = h_jap.19 days = 1 } }
+			}
+
+			
+		
+}	
+
+
+country_event = {
+	id = h_jap.19
+	title = h_jap.19.t
+	desc = h_jap.19.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.19.a"
+			}
+}	
+
+
+
+#アメリカ陣営に加盟
+
+country_event = {
+	id = h_jap.20
+	title = h_jap.20.t
+	desc = h_jap.20.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.20.a"
+	ai_chance = { factor = 90 }
+			USA = { add_to_faction = JAP }
+			news_event = { hours = 1 id = news2.40 }
+	
+			}
+
+	option = {
+	name = "h_jap.20.b"
+	ai_chance = { factor = 5 }
+			JAP = { country_event = { id = h_jap.21 days = 1 } }
+			}
+
+			
+		
+}	
+
+
+country_event = {
+	id = h_jap.21
+	title = h_jap.21.t
+	desc = h_jap.21.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.21.a"
+			}
+}
+
+#ノルウェー岡山県学
+country_event = {
+	id = h_jap.22
+	title = h_jap.22.t
+	desc = h_jap.22.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.22.a"
+		hidden_effect = {
+		NOR = { country_event = { id = h_jap.23 days = 1 } }
+			}
+		}
+}	
+
+
+country_event = {
+	id = h_jap.23
+	title = h_jap.23.t
+	desc = h_jap.23.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.23.a"
+		add_political_power = 500
+		add_stability = 0.5
+		add_war_support = 0.5
+			}
+}
+
+
+
+
+#ノルウェー保護・独立
+country_event = {
+	id = h_jap.24
+	title = h_jap.24.t
+	desc = h_jap.24.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.24.a"
+	ai_chance = { factor = 98 }
+		end_puppet = POL
+		
+		set_popularities = {
+				democratic = 5
+				fascism = 85
+				communism = 10
+						}
+				set_politics = {
+					ruling_party = fascism
+								}
+		
+		hidden_effect = {
+		JAP = { country_event = { id = h_jap.25 days = 1 } }
+		POL = { country_event = { id = h_jap.26 days = 1 } }
+			}
+		}
+		
+	option = {
+	name = "h_jap.24.a"
+	ai_chance = { factor = 2 }
+		hidden_effect = {
+		JAP = { country_event = { id = h_jap.27 days = 1 } }
+			}
+		}
+}	
+
+
+country_event = {
+	id = h_jap.25
+	title = h_jap.25.t
+	desc = h_jap.25.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.25.a"
+		give_guarantee = NOR
+			}
+}	
+
+country_event = {
+	id = h_jap.26
+	title = h_jap.26.t
+	desc = h_jap.26.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.26.a"
+			}
+}
+
+country_event = {
+	id = h_jap.27
+	title = h_jap.27.t
+	desc = h_jap.27.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only	= yes
+
+	option = {
+	name = "h_jap.27.a"
+			}
+}								

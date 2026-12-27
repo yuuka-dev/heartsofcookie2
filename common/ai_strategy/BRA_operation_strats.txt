@@ -1,0 +1,95 @@
+
+BRA_collaboration_on_USA = {
+	allowed = {
+		tag = BRA
+	}
+	
+	enable = {
+		tag = BRA
+		BRA = {
+			exists = yes
+			has_capitulated = no
+			NOT = { is_ally_with = USA }
+		}
+		# only try before end of 1941 (and continue if already doing)
+		OR = {
+			date < 1941.7.7
+			is_preparing_operation = {
+				operation = operation_collaboration_government
+				target = USA
+			}
+			is_running_operation = {
+				operation = operation_collaboration_government
+				target = USA
+			}
+		}
+		# do at most once or twice depending on date
+		OR = {
+			num_finished_operations = {
+				operation = operation_collaboration_government
+				target = USA
+				value < 1
+			}
+			AND = {
+				date > 1940.1.1
+				num_finished_operations = {
+					operation = operation_collaboration_government
+					target = USA
+					value < 2
+				}
+			}
+		}
+	}
+	
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = operative_operation
+		operation = operation_collaboration_government
+		value = 1200
+		operation_target = USA
+	}
+	
+	ai_strategy = {
+		type = operative_mission
+		mission = build_intel_network
+		value = 1000
+		mission_target = USA
+	}
+}
+
+
+
+BRA_collaboration_on_JNK = {
+	allowed = {
+		tag = BRA
+	}
+	
+	enable = {
+		tag = BRA
+		CHI = {
+			exists = yes
+			has_capitulated = no
+			NOT = { is_ally_with = BRA }
+		}
+		#has_global_flag = niconico_del
+		has_global_flag = jyunko_flag
+		date > 1937.3.31
+	}
+	
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = operative_operation
+		operation = operation_collaboration_government
+		value = 1200
+		operation_target = CHI
+	}
+	
+	ai_strategy = {
+		type = operative_mission
+		mission = build_intel_network
+		value = 1000
+		mission_target = CHI
+	}
+}

@@ -1,0 +1,25 @@
+﻿add_namespace = h_gatya_effect
+
+##############ルーデル効果############
+country_event = {
+	id = h_gatya_effect.1
+	title = h_gatya_effect.1.t
+	desc = h_gatya_effect.1.d
+	picture = GFX_event_rudel
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_gatya_effect.1.a
+		effect_tooltip = {
+		add_timed_idea = {idea = rudel_bomb days = 45}
+		}
+	}
+	
+	
+
+
+}
+
+

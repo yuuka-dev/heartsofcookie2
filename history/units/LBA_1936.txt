@@ -1,0 +1,393 @@
+﻿division_template = {
+	name = "Piyade Tümeni"  			# Infantry Division
+
+
+	regiments = {
+		hohei_inf2 = { x = 0 y = 0 }
+		hohei_inf2 = { x = 0 y = 1 }
+		hohei_inf2 = { x = 0 y = 2 }
+		hohei_inf2 = { x = 1 y = 0 }
+		hohei_inf2 = { x = 1 y = 1 }
+		hohei_inf2 = { x = 1 y = 2 }
+		hohei_inf2 = { x = 2 y = 0 }
+		hohei_inf2 = { x = 2 y = 1 }
+		hohei_inf2 = { x = 2 y = 2 }
+	}
+}
+division_template = {
+	name = "Rakuda Division" 				# Cavalry Division
+
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 0 y = 3 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 1 y = 2 }
+		cavalry = { x = 1 y = 3 }
+	}
+}
+
+units = {
+	######## LAND UNITS ########
+	##### Türk Ordusu #####
+	division = {
+		#name = "14. Süvari Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 14
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	## VI. Kolordu ##
+	division = {
+		#name = "7. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 7
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor =1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "17. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 17
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "20. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 20
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+
+	### Birinci Ordu ###
+	division = {
+		#name = "11. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 11
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "2. Süvari Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 2
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	## III. Kolordu ##
+	division = {
+		#name = "1. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 1
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "23. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 23
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "24. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 24
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	## IV. Kolordu ##
+	division = {
+		#name = "8. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 8
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "22. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 22
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "1. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 1
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+
+	### Ikinci Ordu Ordu ###
+	division = {
+		#name = "39. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 39
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	## I. Kolordu ##
+	division = {
+		#name = "6. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 6
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "16. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 16
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "Çanakkale Bogazi Tugay"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 14
+		}
+		location = 1149
+		division_template = "Piyade Tümeni"
+		force_equipment_variants = { infantry_equipment_0 = { owner = "TUR" } }
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	## II.  Kolordu ##
+	division = {
+		#name = "4. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 4
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "18. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 18
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	## V. Kolordu ##
+	division = {
+		#name = "5. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 5
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "25. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 25
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+
+	### Üçüncüsü Ordu ###
+	## VII. Kolordu ##
+	division = {
+		#name = "2. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 2
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "10. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 10
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	## VIII. Kolordu ##
+	division = {
+		#name = "12. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 12
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "15. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 15
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	## IX. Kolordu ##
+	division = {
+		#name = "3. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "9. Piyade Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 9
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		#name = "1. Süvari Tümeni"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 1
+		}
+		location = 1149
+		division_template = "Piyade Tümeni" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+
+}
+
+
+
+### Starting Production ###
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "LBA"
+		}
+		requested_factories = 1
+		progress = 0.43
+		efficiency = 100
+	}
+
+}

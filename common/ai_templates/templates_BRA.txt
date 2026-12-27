@@ -1,0 +1,58 @@
+infantry_BRA = {
+
+	available_for = {
+		BRA
+	}
+
+	roles = {
+		infantry
+	}
+	
+	upgrade_prio = {
+		factor = 20
+	}
+
+	match_to_count = 0.50
+	
+	infantry_default_BRA = {
+	
+		upgrade_prio = {
+			factor = 20
+
+		}
+		
+		target_width = 20.0
+		width_weight = 5.0
+		column_swap_factor = 0.5
+		
+		
+		target_template = {
+			weight = 0.9
+			match_value = 10000.0
+			
+			support = {
+				engineer = 1
+				recon = 1
+				artillery = 1
+			}
+			
+			regiments = {
+				bra_inf = 10
+				bra_inf2 = 5
+				amazon_inf = 5
+			}
+		}
+		
+		allowed_types = {
+			bra_inf		
+			engineer
+			recon
+			bra_inf2
+			amazon_inf
+			artillery
+		}
+		
+	}
+	
+
+}

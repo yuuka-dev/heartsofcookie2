@@ -1,0 +1,110 @@
+difficulty_settings = {
+	difficulty_setting = {
+		key = "marinas_strong"
+		modifier = diff_strong_ai_generic
+		countries = { GER ITA ROM POR }
+		multiplier = 10.0
+	}
+	difficulty_setting = {
+		key = "voicedrama_strong"
+		modifier = diff_strong_ai_generic
+		countries = { ENG FRA CAN AST MAL HOL BEL LUX }
+		multiplier = 10.0
+	}
+	difficulty_setting = {
+		key = "honobono_strong"
+		modifier = diff_strong_ai_generic
+		countries = { SOV TAN MON }
+		multiplier = 10.0
+	}
+	difficulty_setting = {
+		key = "daitoua_strong"
+		modifier = diff_strong_ai_generic
+		countries = { JAP RAJ MAN MEN }
+		multiplier = 10.0
+	}
+	difficulty_setting = {
+		key = "nigun_strong"
+		modifier = diff_strong_ai_generic
+		countries = { BRA ARG PRU VEN IRE }
+		multiplier = 10.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_ger"
+		modifier = diff_strong_ai_generic
+		countries = { GER }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_ita"
+		modifier = diff_strong_ai_generic
+		countries = { ITA }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_sov"
+		modifier = diff_strong_ai_generic
+		countries = { SOV }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_fra"
+		modifier = diff_strong_ai_generic
+		countries = { FRA }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_eng"
+		modifier = diff_strong_ai_generic
+		countries = { ENG }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_usa"
+		modifier = diff_strong_ai_generic
+		countries = { USA }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_jap"
+		modifier = diff_strong_ai_generic
+		countries = { JAP MEN MAN }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_bnk"
+		modifier = diff_strong_ai_generic
+		countries = { BNK }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_bra"
+		modifier = diff_strong_ai_generic
+		countries = { BRA }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_raj"
+		modifier = diff_strong_ai_generic
+		countries = { RAJ }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_tan"
+		modifier = diff_strong_ai_generic
+		countries = { TAN }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_chi"
+		modifier = diff_strong_ai_generic
+		countries = { CHI PRC }
+		multiplier = 5.0
+	}
+	difficulty_setting = {
+		key = "custom_diff_strong_rom"
+		modifier = diff_strong_ai_generic
+		countries = { ROM }
+		multiplier = 5.0
+	}
+}

@@ -1,0 +1,385 @@
+﻿add_namespace = kouken
+
+
+
+
+#総スコア3287は「any_war_score > 1111」らしい。……？ 1=3 ? スコア数が少ないほど3以下になり1000を目安に3以上の数字になるっぽい…？　230＝スコア350程　500＝スコア1500程
+
+##############戦争貢献(一度きり) 1 ############
+country_event = {
+	id = kouken.1
+	title = kouken.1.t
+	desc = kouken.1.d
+	picture = GFX_event_kouken1
+	
+	
+	#hidden = yes
+	#major = yes
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = no
+		any_war_score > 2000		#約2000程度
+		any_war_score < 2500
+		has_war = yes
+		is_faction_leader = no
+		is_in_faction = yes
+		NOT = { has_idea = kouken1 }
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = kouken.1.a
+		add_ideas = kouken1
+	}
+	
+	
+
+
+}
+
+
+
+##############戦争貢献(一度きり) 2 ############
+country_event = {
+	id = kouken.2
+	title = kouken.2.t
+	desc = kouken.2.d
+	picture = GFX_event_kouken2
+	
+	
+	#hidden = yes
+	#major = yes
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = no
+		any_war_score > 4500		#約5000程度
+		any_war_score < 5500
+		has_war = yes
+		is_faction_leader = no
+		is_in_faction = yes
+		NOT = { has_idea = kouken2 }
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = kouken.2.a
+		add_ideas = kouken2
+	}
+	
+	
+
+
+}
+
+
+
+
+##############戦争貢献(一度きり) 3 ############
+country_event = {
+	id = kouken.3
+	title = kouken.3.t
+	desc = kouken.3.d
+	picture = GFX_event_kouken3
+	
+	
+	#hidden = yes
+	#major = yes
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = no
+		any_war_score > 9000		#約10000程度
+		any_war_score < 11000
+		has_war = yes
+		is_faction_leader = no
+		is_in_faction = yes
+		NOT = { has_idea = kouken3 }
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = kouken.3.a
+		add_ideas = kouken3
+	}
+	
+	
+
+
+}
+
+
+
+
+
+##############戦争貢献(一度きり) 4 ############
+country_event = {
+	id = kouken.4
+	title = kouken.4.t
+	desc = kouken.4.d
+	picture = GFX_event_kouken4
+	
+	
+	#hidden = yes
+	#major = yes
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = no
+		any_war_score > 18500		#約20000程度
+		any_war_score < 20000
+		has_war = yes
+		is_faction_leader = no
+		is_in_faction = yes
+		NOT = { has_idea = kouken4 }
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = kouken.4.a
+		add_ideas = kouken4
+	}
+	
+	
+
+
+}
+
+
+
+##############戦争貢献(一度きり) 5 ############
+country_event = {
+	id = kouken.5
+	title = kouken.5.t
+	desc = kouken.5.d
+	picture = GFX_event_kouken5
+	
+	
+	#hidden = yes
+	#major = yes
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = no
+		any_war_score > 33333		#約40000程度
+		has_war = yes
+		is_faction_leader = no
+		is_in_faction = yes
+		NOT = { has_idea = kouken5 }
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = kouken.5.a
+		add_ideas = kouken5
+	}
+	
+	
+
+
+}
+
+
+
+
+##############戦争貢献(一度きり)盟主1 ############
+country_event = {
+	id = kouken.6
+	title = kouken.6.t
+	desc = kouken.6.d
+	picture = GFX_event_kouken6
+	
+	
+	#hidden = yes
+	#major = yes
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = no
+		any_war_score > 2000		#約2000程度
+		any_war_score < 2500
+		has_war = yes
+		is_faction_leader = yes
+		is_in_faction = yes
+		NOT = { has_idea = kouken6 }
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = kouken.6.a
+		add_ideas = kouken6
+	}
+	
+	
+
+
+}
+
+
+
+##############戦争貢献(一度きり)盟主 2 ############
+country_event = {
+	id = kouken.7
+	title = kouken.7.t
+	desc = kouken.7.d
+	picture = GFX_event_kouken7
+	
+	
+	#hidden = yes
+	#major = yes
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = no
+		any_war_score > 4500		#約5000程度
+		any_war_score < 5500
+		has_war = yes
+		is_faction_leader = yes
+		is_in_faction = yes
+		NOT = { has_idea = kouken7 }
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = kouken.7.a
+		add_ideas = kouken7
+	}
+	
+	
+
+
+}
+
+
+
+
+##############戦争貢献(一度きり)盟主 3 ############
+country_event = {
+	id = kouken.8
+	title = kouken.8.t
+	desc = kouken.8.d
+	picture = GFX_event_kouken8
+	
+	
+	#hidden = yes
+	#major = yes
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = no
+		any_war_score > 9000		#約10000程度
+		any_war_score < 11000
+		has_war = yes
+		is_faction_leader = yes
+		is_in_faction = yes
+		NOT = { has_idea = kouken8 }
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = kouken.8.a
+		add_ideas = kouken8
+	}
+	
+	
+
+
+}
+
+
+##############戦争貢献(一度きり)盟主 4 ############
+country_event = {
+	id = kouken.9
+	title = kouken.9.t
+	desc = kouken.9.d
+	picture = GFX_event_kouken9
+	
+	
+	#hidden = yes
+	#major = yes
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = no
+		any_war_score > 18500		#約20000程度
+		any_war_score < 20000
+		has_war = yes
+		is_faction_leader = yes
+		is_in_faction = yes
+		NOT = { has_idea = kouken9 }
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = kouken.9.a
+		add_ideas = kouken9
+	}
+	
+	
+
+
+}
+
+
+##############戦争貢献(一度きり)盟主 5 ############
+country_event = {
+	id = kouken.10
+	title = kouken.10.t
+	desc = kouken.10.d
+	picture = GFX_event_kouken10
+	
+	
+	#hidden = yes
+	#major = yes
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = no
+		any_war_score > 33333		#約40000程度
+		has_war = yes
+		is_faction_leader = yes
+		is_in_faction = yes
+		NOT = { has_idea = kouken10 }
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = kouken.10.a
+		add_ideas = kouken10
+	}
+	
+	
+
+
+}

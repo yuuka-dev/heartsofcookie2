@@ -1,0 +1,358 @@
+
+category = 
+{
+ name = "Voices"
+ soundeffects = {
+	HOL_infantry_idle
+	HOL_infantry_neutral_combat
+	HOL_infantry_positive_combat
+	HOL_infantry_retreat
+	HOL_infantry_move_out
+ }
+}
+
+############# SOUNDEFFECTS
+
+########## HOL
+
+soundeffect = 
+{
+    name = "HOL_infantry_idle"
+    sounds = {
+		sound = hol_idle_001
+		sound = hol_idle_002
+		sound = hol_idle_003
+		sound = hol_idle_004
+		sound = hol_idle_005
+		sound = hol_idle_006
+		sound = hol_idle_007
+		sound = hol_idle_008
+		sound = hol_idle_009
+		sound = hol_idle_010
+		sound = hol_idle_011
+		sound = hol_idle_012
+		sound = hol_idle_013
+		sound = hol_idle_014
+		sound = hol_idle_015
+		sound = hol_idle_016
+		sound = hol_idle_017
+		sound = hol_idle_018
+		sound = hol_idle_019
+		sound = hol_idle_020
+		sound = hol_idle_021
+		sound = hol_idle_022
+		sound = hol_idle_023
+		sound = hol_idle_024
+		sound = hol_idle_025
+		sound = hol_idle_026
+		sound = hol_idle_027
+		sound = hol_idle_028
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.80
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+soundeffect = 
+{
+    name = "HOL_infantry_neutral_combat"
+    sounds = {
+		sound = hol_idle_001
+		sound = hol_idle_002
+		sound = hol_idle_003
+		sound = hol_idle_004
+		sound = hol_idle_005
+		sound = hol_idle_006
+		sound = hol_idle_007
+		sound = hol_idle_008
+		sound = hol_idle_009
+		sound = hol_idle_010
+		sound = hol_idle_011
+		sound = hol_idle_012
+		sound = hol_idle_013
+		sound = hol_idle_014
+		sound = hol_idle_015
+		sound = hol_idle_016
+		sound = hol_idle_017
+		sound = hol_idle_018
+		sound = hol_idle_019
+		sound = hol_idle_020
+		sound = hol_idle_021
+		sound = hol_idle_022
+		sound = hol_idle_023
+		sound = hol_idle_024
+		sound = hol_idle_025
+		sound = hol_idle_026
+		sound = hol_idle_027
+		sound = hol_idle_028
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.80
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+soundeffect = 
+{
+    name = "HOL_infantry_positive_combat"
+    sounds = {
+		sound = hol_idle_001
+		sound = hol_idle_002
+		sound = hol_idle_003
+		sound = hol_idle_004
+		sound = hol_idle_005
+		sound = hol_idle_006
+		sound = hol_idle_007
+		sound = hol_idle_008
+		sound = hol_idle_009
+		sound = hol_idle_010
+		sound = hol_idle_011
+		sound = hol_idle_012
+		sound = hol_idle_013
+		sound = hol_idle_014
+		sound = hol_idle_015
+		sound = hol_idle_016
+		sound = hol_idle_017
+		sound = hol_idle_018
+		sound = hol_idle_019
+		sound = hol_idle_020
+		sound = hol_idle_021
+		sound = hol_idle_022
+		sound = hol_idle_023
+		sound = hol_idle_024
+		sound = hol_idle_025
+		sound = hol_idle_026
+		sound = hol_idle_027
+		sound = hol_idle_028
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.80
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+soundeffect = 
+{
+    name = "HOL_infantry_retreat"
+    sounds = {
+		sound = hol_idle_001
+		sound = hol_idle_002
+		sound = hol_idle_003
+		sound = hol_idle_004
+		sound = hol_idle_005
+		sound = hol_idle_006
+		sound = hol_idle_007
+		sound = hol_idle_008
+		sound = hol_idle_009
+		sound = hol_idle_010
+		sound = hol_idle_011
+		sound = hol_idle_012
+		sound = hol_idle_013
+		sound = hol_idle_014
+		sound = hol_idle_015
+		sound = hol_idle_016
+		sound = hol_idle_017
+		sound = hol_idle_018
+		sound = hol_idle_019
+		sound = hol_idle_020
+		sound = hol_idle_021
+		sound = hol_idle_022
+		sound = hol_idle_023
+		sound = hol_idle_024
+		sound = hol_idle_025
+		sound = hol_idle_026
+		sound = hol_idle_027
+		sound = hol_idle_028
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.80
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "HOL_infantry_move_out"
+    sounds = {
+		sound = hol_idle_001
+		sound = hol_idle_002
+		sound = hol_idle_003
+		sound = hol_idle_004
+		sound = hol_idle_005
+		sound = hol_idle_006
+		sound = hol_idle_007
+		sound = hol_idle_008
+		sound = hol_idle_009
+		sound = hol_idle_010
+		sound = hol_idle_011
+		sound = hol_idle_012
+		sound = hol_idle_013
+		sound = hol_idle_014
+		sound = hol_idle_015
+		sound = hol_idle_016
+		sound = hol_idle_017
+		sound = hol_idle_018
+		sound = hol_idle_019
+		sound = hol_idle_020
+		sound = hol_idle_021
+		sound = hol_idle_022
+		sound = hol_idle_023
+		sound = hol_idle_024
+		sound = hol_idle_025
+		sound = hol_idle_026
+		sound = hol_idle_027
+		sound = hol_idle_028
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.80
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15}
+}
+
+############## AUDIO ASSETS
+
+
+######## NEL
+sound = 
+{
+	name = "hol_idle_001"
+	file = "hol/hol_idle_001.wav"
+}
+sound = 
+{
+	name = "hol_idle_002"
+	file = "hol/hol_idle_002.wav"
+}
+sound = 
+{
+	name = "hol_idle_003"
+	file = "hol/hol_idle_003.wav"
+}
+sound = 
+{
+	name = "hol_idle_004"
+	file = "hol/hol_idle_004.wav"
+}
+sound = 
+{
+	name = "hol_idle_005"
+	file = "hol/hol_idle_005.wav"
+}
+sound = 
+{
+	name = "hol_idle_006"
+	file = "hol/hol_idle_006.wav"
+}
+sound = 
+{
+	name = "hol_idle_007"
+	file = "hol/hol_idle_007.wav"
+}
+sound = 
+{
+	name = "hol_idle_008"
+	file = "hol/hol_idle_008.wav"
+}
+sound = 
+{
+	name = "hol_idle_009"
+	file = "hol/hol_idle_009.wav"
+}
+sound = 
+{
+	name = "hol_idle_010"
+	file = "hol/hol_idle_010.wav"
+}
+sound = 
+{
+	name = "hol_idle_011"
+	file = "hol/hol_idle_011.wav"
+}
+sound = 
+{
+	name = "hol_idle_012"
+	file = "hol/hol_idle_012.wav"
+}
+sound = 
+{
+	name = "hol_idle_013"
+	file = "hol/hol_idle_013.wav"
+}
+sound = 
+{
+	name = "hol_idle_014"
+	file = "hol/hol_idle_014.wav"
+}
+sound = 
+{
+	name = "hol_idle_015"
+	file = "hol/hol_idle_015.wav"
+}
+sound = 
+{
+	name = "hol_idle_016"
+	file = "hol/hol_idle_016.wav"
+}
+sound = 
+{
+	name = "hol_idle_017"
+	file = "hol/hol_idle_017.wav"
+}
+sound = 
+{
+	name = "hol_idle_018"
+	file = "hol/hol_idle_018.wav"
+}
+sound = 
+{
+	name = "hol_idle_019"
+	file = "hol/hol_idle_019.wav"
+}
+sound = 
+{
+	name = "hol_idle_020"
+	file = "hol/hol_idle_020.wav"
+}
+sound = 
+{
+	name = "hol_idle_021"
+	file = "hol/hol_idle_021.wav"
+}
+sound = 
+{
+	name = "hol_idle_022"
+	file = "hol/hol_idle_022.wav"
+}
+sound = 
+{
+	name = "hol_idle_023"
+	file = "hol/hol_idle_023.wav"
+}
+sound = 
+{
+	name = "hol_idle_024"
+	file = "hol/hol_idle_024.wav"
+}
+sound = 
+{
+	name = "hol_idle_025"
+	file = "hol/hol_idle_025.wav"
+}
+sound = 
+{
+	name = "hol_idle_026"
+	file = "hol/hol_idle_026.wav"
+}
+sound = 
+{
+	name = "hol_idle_027"
+	file = "hol/hol_idle_027.wav"
+}
+sound = 
+{
+	name = "hol_idle_028"
+	file = "hol/hol_idle_028.wav"
+}

@@ -1,0 +1,70 @@
+#formable_nations = {
+#
+#	icon = generic_formable_nations
+#
+#	allowed = {
+#		has_dlc = "Waking the Tiger"
+#	}
+#}
+
+form_tisland_category = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_tisland
+	priority = 0
+
+
+}
+
+
+form_itamariari_category = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_itamariari
+	priority = 0
+
+
+}
+
+
+form_go_swk_category = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_go_swk
+	priority = 0
+
+
+}
+
+form_sz_category = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_sz2
+	priority = 0
+
+
+}
+
+form_vvan_category = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_vvan
+	priority = 0
+
+
+}
+
+form_ndk_category = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_ndk
+	priority = 0
+
+
+}

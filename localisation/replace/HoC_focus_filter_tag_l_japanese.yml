@@ -1,0 +1,13 @@
+﻿l_japanese:
+ FOCUS_FILTER_POLITICAL:0 "政治力系"
+ FOCUS_FILTER_RESEARCH:0 "研究枠の追加"
+ FOCUS_FILTER_INDUSTRY:0 "国民精神"
+ FOCUS_FILTER_STABILITY:0 "イベント"
+ FOCUS_FILTER_ANNEXATION:0 "戦争"
+ ### search_filters = {FOCUS_FILTER_POLITICAL}
+ ### search_filters = {FOCUS_FILTER_RESEARCH}
+ ### search_filters = {FOCUS_FILTER_INDUSTRY}
+ ### search_filters = {FOCUS_FILTER_STABILITY}
+ ### search_filters = {FOCUS_FILTER_WAR_SUPPORT}
+ ### search_filters = {FOCUS_FILTER_MANPOWER}
+ ### search_filters = {FOCUS_FILTER_ANNEXATION}

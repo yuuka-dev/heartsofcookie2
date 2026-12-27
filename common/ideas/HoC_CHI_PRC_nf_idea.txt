@@ -1,0 +1,2064 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		
+		prc_chi_debuff = {#
+			picture = por_colonial_assimilation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = -0.75
+				conscription = -0.075
+				training_time_factor = 0.50
+			}
+			
+		}
+		
+		
+		prc_chi_debuff_2 = {#
+			picture = por_colonial_assimilation
+			name = prc_chi_debuff
+			#desc = prc_chi_debuff
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = -0.60
+				conscription = -0.050
+				training_time_factor = 0.35
+			}
+			
+		}
+		
+		
+		prc_chi_debuff_3 = {#
+			picture = por_colonial_assimilation
+			name = prc_chi_debuff
+			#desc = prc_chi_debuff
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = -0.40
+				conscription = -0.050
+				training_time_factor = 0.20
+			}
+			
+		}
+		
+		
+		prc_chi_debuff_4 = {#
+			picture = por_colonial_assimilation
+			name = prc_chi_debuff
+			#desc = prc_chi_debuff
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = -0.25
+				conscription = -0.025
+				training_time_factor = 0.10
+			}
+			
+		}
+		
+		
+		prc_chi_debuff_5 = {#
+			picture = por_colonial_assimilation
+			name = prc_chi_debuff
+			#desc = prc_chi_debuff
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = -0.10
+				training_time_factor = 0.05
+				conscription = -0.010
+			}
+			
+		}
+		
+		
+		
+		
+		chi_prc_kougyou11 = {#
+			picture = spr_masters_of_our_own_fate
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.5
+				defensive_war_stability_factor = 0.5
+			}
+			
+		}
+		
+		
+		chi_prc_kougyou6 = {#
+			picture = por_colonial_assimilation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_arms_factory_factor = 0.33
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_start_efficiency_factor = 0.15
+			}
+			
+		}
+		
+		
+		chi_prc_kougyou7 = {#
+			picture = por_colonial_assimilation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_industrial_complex_factor = 0.33
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_start_efficiency_factor = 0.15
+			}
+			
+		}
+		
+		
+		chi_prc_kougyou12 = {#
+			picture = prc_permit_opium_trade
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = 0.35
+				production_speed_buildings_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+			}
+			
+		}
+		
+		
+		chi_prc_kougyou13 = {#
+			picture = prc_permit_opium_trade
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				global_building_slots_factor = 0.15
+				consumer_goods_factor = -0.05
+				line_change_production_efficiency_factor = 0.25
+			}
+			
+		}
+		
+		
+		chi_prc_kougyou14 = {#
+			picture = jap_supremacy_of_technology
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				min_export = -0.10
+			}
+			
+		}
+		
+		
+		chi_prc_kougyou15 = {#
+			picture = jap_supremacy_of_technology
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				local_resources_factor = 0.25
+			}
+			
+		}
+		
+		
+		chi_prc_sentou6 = {#
+			picture = generic_wall_line
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				max_dig_in = 2
+				planning_speed = 0.25
+			}
+			
+		}
+		
+		
+		
+		chi_prc_sentou7 = {#
+			picture = generic_wall_line
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				max_dig_in = 2
+				max_planning = 0.25
+			}
+			
+		}
+		
+		
+		
+		chi_prc_hojo = {#
+			picture = chi_army_corruption
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				training_time_factor = -0.1
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				land_reinforce_rate = 0.02
+			}
+			
+		}
+		
+		
+		
+		chi_prc_sentou10 = {#
+			picture = generic_acquire_tanks
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.10
+				army_armor_defence_factor = 0.20
+			}
+			
+		}
+		
+		
+		chi_prc_sentou11 = {#
+			picture = chi_army_corruption
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				training_time_factor = -0.1
+				army_infantry_attack_factor = 0.25
+				army_infantry_defence_factor = 0.25
+				land_reinforce_rate = 0.03
+			}
+			
+		}
+		
+		
+		
+		chi_prc_sentou12 = {#
+			picture = generic_communist_army
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.20
+				army_defence_factor = 0.25
+				army_morale_factor = 0.15
+			}
+			
+		}
+		
+		
+		chi_prc_sentou13 = {#
+			picture = generic_communist_army
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_org_Factor = 0.25
+				army_speed_factor = 0.05
+				attrition = -0.15
+				
+			}
+			
+		}
+		
+		
+		chi_prc_sentou16 = {#
+			picture = generic_acquire_tanks
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_speed_factor = 0.05
+				army_armor_attack_factor = 0.25
+				army_armor_defence_factor = 0.10
+			}
+			
+		}
+		
+		
+		chi_prc_sentou17 = {#
+			picture = eng_guided_by_britain
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.1
+				navy_capital_ship_attack_factor = 0.05
+				navy_capital_ship_defence_factor = 0.05
+			}
+			
+		}
+		
+		
+		
+		chi_prc_sentou18 = {#
+			picture = generic_purge
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.20
+				army_defence_factor = 0.25
+				army_morale_factor = 0.15
+			}
+			
+		}
+		
+		
+		
+		chi_prc_sentou19 = {#
+			picture = usa_magic
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.25
+				political_power_gain = 0.5
+			}
+			
+		}
+		
+		
+		
+		chi_prc_sentou20 = {#
+			picture = spr_collectivized_society
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+				infantry_equipment = {
+					soft_attack = 0.25
+					defense = 0.20
+					hard_attack = 1
+					maximum_speed = 0.20
+				}
+			}
+			modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				army_morale_factor = 0.15
+			}
+			
+		}
+		
+		
+		chi_prc_air7 = {#
+			picture = strategic_bombing_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_interception_attack_factor = 0.02
+				air_interception_defence_factor = 0.02
+				air_air_superiority_attack_factor = 0.02
+				air_air_superiority_defence_factor = 0.02
+			}
+			
+		}
+		
+		
+		
+		chi_prc_air10 = {#
+			picture = the_war_to_end_all_wars
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_cas_present_factor = 0.1
+				enemy_army_bonus_air_superiority_factor = -0.05
+			}
+			
+		}
+		
+		
+		chi_prc_air11 = {#
+			picture = jap_intervene_in_china
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_ace_generation_chance_factor = 0.15
+				army_bonus_air_superiority_factor = 0.10
+				air_night_penalty = -0.1
+				air_weather_penalty = -0.1
+			}
+			
+		}
+		
+		
+		chi_prc_air12 = {#
+			picture = jap_duplicate_research
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_strategic_bomber_attack_factor = 0.01
+				air_strategic_bomber_bombing_factor = 0.15
+				air_air_superiority_agility_factor = 0.06
+			}
+			
+		}
+		
+		
+		chi_prc_navel5 = {#
+			picture = generic_sea_focused_navy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				navy_max_range_factor = 0.20
+				navy_anti_air_attack_factor = 0.1
+				sortie_efficiency = 0.1
+			}
+			
+		}
+		
+		
+		
+		chi_prc_navel6 = {#
+			picture = generic_sea_focused_navy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				navy_submarine_detection_factor = 0.15
+				naval_retreat_chance = 0.2
+				convoy_escort_efficiency = 0.25
+			}
+			
+		}
+		
+		
+		chi_prc_vvan2 = {#
+			picture = eng_imperial_conscription
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = 0.15
+				production_speed_buildings_factor = 0.15
+				political_power_gain = 0.1
+			}
+			
+		}
+		
+		
+		chi_prc_vvan3 = {#
+			picture = generic_pp_unity_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				global_building_slots_factor = 0.10
+				political_power_gain = 0.1
+			}
+			
+		}
+		
+		
+		chi_prc_vvan4 = {#
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				dig_in_speed_factor = 0.25
+				max_dig_in = 1
+				army_infantry_defence_factor = 0.1
+				political_power_gain = 0.1
+			}
+			
+		}
+		
+		
+		chi_prc_vvan5 = {#
+			picture = generic_build_infrastructure
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conversion_cost_civ_to_mil_factor = -0.50
+				equipment_conversion_speed = 0.35
+				political_power_gain = 0.1
+			}
+			
+		}
+		
+		
+		chi_prc_vvan6 = {#
+			picture = generic_local_self_management
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				intel_network_gain = 0.15
+				operative_slot = 1
+				political_power_gain = 0.1
+			}
+			
+		}
+		
+		
+		chi_prc_vvan9 = {#
+			picture = generic_neutrality_drift_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.02
+				industrial_capacity_factory = 0.40
+				industrial_capacity_dockyard = 0.2
+				production_speed_buildings_factor = 0.15
+				production_factory_max_efficiency_factor = 0.1
+				political_power_gain = 0.1
+			}
+			
+		}
+		
+		
+		chi_prc_vvan10 = {#
+			picture = prc_low_popular_support2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.1
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					soft_attack = 0.25
+					defense = 0.20
+					hard_attack = 1
+					maximum_speed = 0.20
+				}
+			}
+			
+		}
+		
+		
+		chi_prc_vvan16 = {#
+			picture = spr_crush_the_revolution
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				industry_air_damage_factor = -0.1
+				political_power_gain = 0.25
+				industry_repair_factor = 0.15
+				min_export = -0.05
+			}
+			
+		}
+		
+		
+		chi_prc_jnpi2 = {#
+			picture = mex_politicised_army
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.25
+				cavalry_attack_factor = 0.15
+				cavalry_defence_factor = 0.05
+			}
+			
+		}
+		
+		
+		chi_prc_jnpi4 = {#
+			picture = mex_revolutionary_army
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.25
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.1
+			}
+			
+		}
+		
+		
+		chi_prc_jnpi5 = {#
+			picture = mex_politicised_army_2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.25
+				conscription_factor = 0.10
+			}
+			
+		}
+		
+		
+		chi_prc_jnpi6 = {#
+			picture = eng_for_the_good_of_the_revolution
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.25
+				army_morale_factor = 0.35
+				recon_factor = 0.05
+			}
+			
+		}
+		
+		
+		chi_prc_jnpi7 = {#
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.25
+				army_core_attack_factor = 0.25
+				army_core_defence_factor = 0.30
+			}
+			
+		}
+		
+		
+		chi_prc_jnpi8 = {#
+			picture = generic_flexible_foreign_policy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.25
+				army_defence_factor = 0.35
+				army_speed_factor = 0.05
+			}
+			
+		}
+		
+		
+		chi_prc_jnpi9 = {#
+			picture = generic_flexible_foreign_policy2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.25
+				dig_in_speed_factor = 0.25
+				supply_consumption_factor = -0.20
+				experience_gain_army = 0.50
+			}
+			
+		}
+		
+		
+		chi_prc_jnpi10 = {#
+			picture = generic_monarchist_uprising
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.25
+				political_power_factor = 0.50
+				conscription = 0.05
+				land_reinforce_rate = 0.15
+			}
+			
+		}
+		
+		
+		chi_prc_vvjn2 = {#
+			picture = generic_motorized_equipment_manufacturer_1
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = 0.35
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_start_efficiency_factor = 0.15
+			}
+			
+		}
+		
+		
+		
+		chi_prc_vvjn3 = {#
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.35
+				army_defence_factor = 0.15
+				attrition = -0.1
+			}
+			
+		}
+		
+		
+		chi_prc_vvjn5 = {#
+			picture = generic_deal_with_the_devil
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_artillery_attack_factor = 0.50
+				army_artillery_defence_factor = 0.35
+				army_infantry_attack_factor = 0.25
+				army_infantry_defence_factor = 0.25
+				cavalry_attack_factor = 0.25
+				cavalry_defence_factor = 0.20
+				production_speed_arms_factory_factor = 0.50
+			}
+			
+		}
+		
+		
+		chi_prc_main5 = {#
+			picture = spr_masters_of_our_own_fate
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_arms_factory_factor = 0.85
+				production_speed_industrial_complex_factor = -0.50
+				research_speed_factor = -0.10
+				production_speed_buildings_factor = 0.25
+				consumer_goods_factor = -0.02
+			}
+			
+		}
+		
+		
+		chi_prc_main11 = {#
+			picture = usa_desegregation_1
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+			
+			}
+			
+			equipment_bonus = {
+				infantry_equipment = {
+					soft_attack = 0.25
+					build_cost_ic = -0.10 instant = yes
+				}
+			}
+			
+		}
+		
+		
+		chi_prc_main12 = {#
+			picture = ilyushin_design_bureau
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+			
+			}
+			
+			equipment_bonus = {
+				fighter = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			
+		}
+		
+		
+		chi_prc_main14 = {#
+			picture = generic_neutrality_drift_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.05
+			}
+			
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		
+		chi_prc_main_vvan_jnpi5 = {#
+			picture = chi_war_of_resistance
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.25
+				army_infantry_defence_factor = 0.25
+			}
+			
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		chi_prc_main_vvan_jnpi6 = {#
+			picture = chi_war_of_resistance2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.50
+				army_infantry_defence_factor = 0.50
+			}
+			
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		chi_prc_main_vvan_jnpi7 = {#
+			picture = chi_war_of_resistance3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.75
+				army_infantry_defence_factor = 0.75
+			}
+			
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		chi_prc_main_vvan_jnpi8 = {#
+			picture = chi_war_of_resistance
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				army_speed_factor = 0.02
+			}
+			
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		chi_prc_main_vvan_jnpi9 = {#
+			picture = chi_war_of_resistance2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.30
+				army_defence_factor = 0.30
+				army_speed_factor = 0.04
+			}
+			
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		chi_prc_main_vvan_jnpi10 = {#
+			picture = chi_war_of_resistance3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.45
+				army_defence_factor = 0.45
+				army_speed_factor = 0.06
+			}
+			
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		
+		vvan_power = {#
+			picture = chi_army_corruption3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					soft_attack = 0.50
+					defense = 0.50
+					hard_attack = 3
+				}
+			}
+			
+		}
+		
+		
+		
+		jnpi_power = {#
+			picture = chi_army_corruption3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					soft_attack = 0.50
+					defense = 0.50
+					hard_attack = 3
+				}
+				
+			}
+			
+		}
+		
+		
+		
+		vvan_ou = {#
+			picture = spr_torchbearers_of_tomorrow
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.25
+			}
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		
+		chi_prc_main_vvan5 = {#
+			picture = spr_torchbearers_of_tomorrow
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_core_attack_factor = 0.25
+				army_core_defence_factor = 0.25
+				planning_speed = 0.33
+				max_planning = 0.35
+			}
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		chi_prc_main_vvan7 = {#
+			picture = spr_torchbearers_of_tomorrow
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				intel_network_gain = 0.30
+				operative_slot = 2
+			}
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		chi_prc_main_vvan8 = {#
+			picture = prc_vvan
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription = 0.025
+				non_core_manpower = 0.10
+			}
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		chi_prc_main_vvan9 = {#
+			picture = generic_communist_army
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_org = 15
+				army_morale_factor = 0.15
+				communism_drift = 0.10
+			}
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		chi_prc_main_vvan9_2 = {#
+			picture = generic_communist_army
+			name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_org = 15
+				army_morale_factor = 0.15
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+			}
+			equipment_bonus = {
+			
+			}
+			
+		}
+		
+		
+		
+		chi_prc_main_vvan10 = {#
+			picture = generic_communist_army
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+			
+			}
+			equipment_bonus = {
+			
+			}
+			
+			targeted_modifier = { tag = CHI attack_bonus_against = 0.75 }
+			targeted_modifier = { tag = CHI defense_bonus_against  = 0.75 }
+			targeted_modifier = { tag = ENG attack_bonus_against = 0.75 }
+			targeted_modifier = { tag = ENG defense_bonus_against  = 0.75 }
+			targeted_modifier = { tag = JAP attack_bonus_against = 0.75 }
+			targeted_modifier = { tag = JAP defense_bonus_against  = 0.75 }
+			
+		}
+		
+		
+		chi_prc_main_vvan11 = {#
+			picture = generic_acquire_tanks
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.15
+				army_armor_defence_factor = 0.50
+				army_armor_speed_factor = -0.05
+			}
+			equipment_bonus = {
+			
+			}
+			
+			
+		}
+		
+		
+		
+		chi_prc_main_vvan18 = {#
+			picture = por_iberian_workers_united
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.15
+				air_cas_present_factor = 0.1
+			}
+			equipment_bonus = {
+			
+			}
+			
+			
+		}
+		
+		
+		
+		chi_prc_main_vvan19 = {#
+			picture = imperial_glory_idea
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_weekly = 0.05
+				war_support_weekly = 0.05
+				stability_factor = 0.45
+				war_support_factor = 0.45
+				command_power_gain = 150
+			}
+			equipment_bonus = {
+			
+			}
+			
+			
+		}
+		
+		
+		chi_prc_main_vvan20 = {#
+			picture = man_five_year_plan_tank
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = -0.05
+				army_armor_defence_factor = -0.10
+			}
+			equipment_bonus = {
+				light_tank_chassis = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			
+			
+		}
+		
+		
+		
+		chi_prc_main_vvan21 = {#
+			picture = generic_intel_bonus
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				attrition = -0.15
+				land_reinforce_rate = 0.1
+				army_org = 15
+				army_infantry_attack_factor = -0.05
+				army_infantry_defence_factor = -0.05
+			}
+			equipment_bonus = {
+			
+			}
+			
+			
+		}
+		
+		
+		
+		chi_prc_main_vvan22 = {#
+			picture = man_five_year_plan_tank
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.15
+				army_armor_defence_factor = 0.10
+			}
+			equipment_bonus = {
+				light_tank_chassis = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			
+			
+		}
+		
+		
+		
+		chi_prc_main_vvan23 = {#
+			picture = generic_intel_bonus
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				attrition = -0.15
+				land_reinforce_rate = 0.1
+				army_org = 25
+				army_infantry_attack_factor = 0.10
+				army_infantry_defence_factor = 0.15
+			}
+			equipment_bonus = {
+			
+			}
+			
+			
+		}
+		
+		
+		chi_prc_main_vvan24 = {#
+			picture = generic_production_bonus
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				equipment_conversion_speed = 0.75
+				industrial_capacity_factory = 0.75
+			}
+			equipment_bonus = {
+			
+			}
+			
+			
+		}
+		
+		
+		
+		chi_prc_main_jnpi4 = {#
+			picture = fra_market_dynamism
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.25
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.2
+				conscription = 0.01
+			}
+			equipment_bonus = {
+			
+			}
+			
+			
+		}
+		
+		
+		chi_prc_main_jnpi9 = {#
+			picture = civilian_economy
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_factory_efficiency_gain_factor = 0.10
+				production_factory_start_efficiency_factor = 0.10
+			}
+			equipment_bonus = {
+			
+			}
+			
+			
+		}
+		
+		
+		
+		chi_prc_main_jnpi11 = {#
+			picture = generic_fighter_production_diverted
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_close_air_support_attack_factor = 0.02
+				air_close_air_support_defence_factor = 0.02
+				air_air_superiority_attack_factor = 0.02
+			}
+			equipment_bonus = {
+				CAS = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				fighter = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			
+			
+		}
+		
+		
+		
+		chi_prc_main_jnpi12 = {#
+			picture = man_five_year_plan_tank
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.15
+				army_armor_defence_factor = 0.10
+			}
+			equipment_bonus = {
+				light_tank_chassis = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			
+			
+		}
+		
+		
+		
+		chi_prc_main_jnpi16 = {#
+			picture = generic_foreign_capital
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.75
+				army_defence_factor = -0.25
+				planning_speed = 0.25
+			}
+			
+			
+		}
+		
+		
+		
+		
+		chi_prc_main_jnpi17 = {#
+			picture = ger_bulwark_against_bolshevism
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+			
+			}
+			equipment_bonus = {
+			
+			}
+			
+			targeted_modifier = { tag = PRC attack_bonus_against = 0.75 }
+			targeted_modifier = { tag = PRC defense_bonus_against  = 0.75 }
+			targeted_modifier = { tag = SOV attack_bonus_against = 0.75 }
+			targeted_modifier = { tag = SOV defense_bonus_against  = 0.75 }
+			targeted_modifier = { tag = JAP attack_bonus_against = 0.75 }
+			targeted_modifier = { tag = JAP defense_bonus_against  = 0.75 }
+			
+		}
+		
+		
+		chi_prc_main_jnpi20 = {#
+			picture = prc_low_popular_support2
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.20
+				army_infantry_defence_factor = 0.15
+			}
+			
+			
+		}
+		
+		
+		chi_prc_main_jnpi21 = {#
+			picture = prc_low_popular_support3
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				cavalry_attack_factor = 0.35
+				cavalry_defence_factor = 0.50
+				attrition = -0.1
+			}
+
+		}
+		
+		
+		chi_prc_main_jnpi23 = {#
+			picture = chi_incompetent_officers
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				operative_slot = 2
+				resistance_target = -0.1
+				intel_network_gain_factor = 0.5
+			}
+
+		}
+		
+		
+		chi_prc_main_jnpi24 = {#
+			picture = hae
+			#name = chi_prc_main_vvan9
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_bonus_air_superiority_factor = 0.20
+				political_power_gain = 3
+				army_core_attack_factor = 0.50
+				army_core_defence_factor = 0.50
+				conscription = 0.15
+				non_core_manpower = 0.50
+			}
+
+		}
+		
+		
+		
+		chi_prc_buff= {#
+			picture = FRA_scw_intervention_republicans_focus
+			#name = FRA_scw_intervention_republicans_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.55
+				industrial_capacity_factory = 0.75
+				industrial_capacity_dockyard = 0.75
+				consumer_goods_factor = -0.15
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_start_efficiency_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+				line_change_production_efficiency_factor = 0.25
+				local_resources_factor = 1
+				min_export = -0.25
+				industry_repair_factor = 0.25
+				
+			}
+
+		}
+		
+		
+		
+		
+		chi_prc_buff2= {#
+			picture = great_depression
+			#name = FRA_scw_intervention_republicans_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = -0.25
+				industrial_capacity_factory = -0.30
+				industrial_capacity_dockyard = -0.30
+				consumer_goods_factor = 0.10
+				production_factory_efficiency_gain_factor = -0.25
+				production_factory_start_efficiency_factor = -0.25
+				production_factory_max_efficiency_factor = -0.25
+				line_change_production_efficiency_factor = -0.25
+				local_resources_factor = -0.30
+				min_export = 0.10
+				industry_repair_factor = -0.20
+				
+			}
+
+		}
+		
+		
+		
+		
+		chi_prc_vvjn1= {#
+			picture = chi_wargaming_division
+			#name = FRA_scw_intervention_republicans_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				non_core_manpower = 0.20
+				army_core_attack_factor = 0.20
+				army_core_defence_factor = 0.25
+				training_time_factor = -0.1
+				training_time_army_factor = -0.1
+				recon_factor = 0.15
+				resistance_damage_to_garrison = -0.15
+				
+			}
+
+		}
+		
+		
+		
+		
+		
+		
+	}
+	
+	hidden_ideas = {
+	
+		
+	}
+}
+		

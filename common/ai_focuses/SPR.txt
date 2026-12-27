@@ -1,0 +1,8 @@
+ai_historical_focus_list_SPR = {
+	ai_national_focuses = {
+		spr1
+		spr1_1
+		spr1_2
+		spr1_3
+	}
+}

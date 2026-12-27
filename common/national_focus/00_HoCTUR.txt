@@ -1,0 +1,2793 @@
+focus_tree = {
+	id = newturkey_focus
+
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = TUR
+		}
+	}
+	
+	default = no
+
+	focus = {
+		id = gilty_1#制裁1
+		icon = GFX_goal_generic_major_war
+		available = {
+			NOT = { PER = { is_puppet_of = TUR } }
+			is_puppet = no
+		}
+		bypass = {
+			OR = {
+				has_war_with = PER
+				NOT = { country_exists = PER }
+			}
+		}
+		will_lead_to_war_with = PER
+		x = 1
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					any_other_country = {
+						has_war_with = ROOT
+						is_major = yes
+					}
+				}
+			}			
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = PER}
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	
+	focus = {
+		id = gilty_2#制裁2
+		icon = GFX_focus_chi_army_reform
+		#prerequisite = { focus = gilty_1 }
+		available = {
+			
+		}
+		bypass = {
+
+		}
+		will_lead_to_war_with = IRQ
+		x = 5
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					any_other_country = {
+						has_war_with = ROOT
+						is_major = yes
+					}
+				}
+			}			
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = swk_1#守谷信者の祭り
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = gilty_1 }
+
+
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = gilty_1
+		ai_will_do = {
+			factor = 10	
+		}	
+		completion_reward = {
+			add_ideas = moriya
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = swk_2# 信者達を鍛える
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = gilty_1 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = gilty_1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+		add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 2
+				category = infantry_weapons
+				category = artillery
+			}
+			
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			
+			add_war_support = 0.3
+		}
+	}
+	
+	
+	
+	focus = {
+		id = swk_3# 地域密着
+		icon = GFX_idea_civilian_economy
+		prerequisite = { focus = swk_2 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+		add_stability = 0.3
+	}
+}
+	
+	
+	focus = {
+		id = doctrine_effort_swk#守谷流ドクトリン研究
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = swk_2 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 100
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = special_forces_swk#幹部会議
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = doctrine_effort_swk }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = doctrine_effort_swk
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1
+				uses = 1
+				technology = paratroopers
+				technology = paratroopers2
+				technology = marines
+				technology = marines2
+				technology = tech_mountaineers
+				technology = tech_mountaineers2
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = swk_left1#守谷流ドクトリン研究
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = swk_1 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = swk_left2#守谷流ドクトリン研究
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = { focus = swk_left1 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_left1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1.50
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.50
+				uses = 1
+				category = armor
+			}
+		}
+	}
+	
+	focus = {
+		id = swk_left3#守谷流ドクトリン研究
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = swk_left2 focus = special_forces_swk }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = swk_left2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+################################################################################################
+
+	
+	
+	
+##############################################################################################	
+
+###############右側############################################################################
+	
+	
+	
+	focus = {
+		id = production_effort_swk
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = gilty_2 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = gilty_2
+
+		available_if_capitulated = yes
+
+
+		ai_will_do = {
+			factor = 2			
+		}
+
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = production_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = arms_factory
+						size < 2
+						include_locked = yes
+					}
+				}
+			}
+		}
+
+		complete_tooltip = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = construction_effort_swk
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = production_effort_swk }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = production_effort_swk
+
+		available_if_capitulated = yes
+
+
+		
+		ai_will_do = {
+			factor = 2
+		}
+
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = construction_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = industrial_complex
+						size < 2
+						include_locked = yes
+					}					
+				}
+			}
+		}
+
+		complete_tooltip = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}			
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = infrastructure_effort_swk
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = gilty_2 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = gilty_2
+
+		available_if_capitulated = yes
+
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = infrastructure_effort_tt
+				all_owned_state = {			
+					free_building_slots = {
+						building = infrastructure
+						size < 1
+					}
+				}
+			}
+		}
+
+		complete_tooltip = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+
+		completion_reward = {
+			every_owned_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 3
+				instant_build = yes
+			}
+		}
+	}
+}
+
+
+
+		focus = {
+		id = swk_light1#守谷流ドクトリン研究
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = { focus = construction_effort_swk }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = construction_effort_swk
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tur_nyousogun
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = swk_light2#守谷流ドクトリン研究
+		icon = GFX_goal_continuous_repairments
+		prerequisite = { focus = infrastructure_effort_swk }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = infrastructure_effort_swk
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = karaage_kigyou
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = swk_light3#守谷流ドクトリン研究
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = swk_light2 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_light2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = ISR
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_light4#守谷流ドクトリン研究
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = swk_light3 focus = swk_light1 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = swk_light1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = swk_down1#守谷流ドクトリン研究
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = swk_light4 focus = swk_left3 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_light4
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_down2#守谷流ドクトリン研究
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = swk_down1 }
+		mutually_exclusive = { focus = swk_down3 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_down1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			remove_ideas = tur_kuzu
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = swk_down3#守谷流ドクトリン研究
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = swk_down1 }
+		mutually_exclusive = { focus = swk_down2 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_down1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			remove_ideas = tur_kami
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+
+
+#####################################################################
+
+
+
+	focus = {
+		id = swk_god1#守谷流ドクトリン研究
+		icon = GFX_goal_generic_demand_territory
+		#prerequisite = { focus = swk_light2 }
+		available = {
+		has_completed_focus = gilty_1
+		}
+		x = 20
+		y = 0
+		cost = 10
+		#relative_position_id = swk_light2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.1
+			add_war_support = 0.1
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = swk_god2#守谷流ドクトリン研究
+		icon = GFX_goal_swk1
+		prerequisite = { focus = swk_god1 }
+		mutually_exclusive = { focus = swk_god3 }
+		x = -10
+		y = 1
+		cost = 10
+		relative_position_id = swk_god1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 450
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+
+	focus = {
+		id = swk_god2_1#守谷流ドクトリン研究
+		icon = GFX_focus_secret_rearmament
+		prerequisite = { focus = swk_god2 }
+		#mutually_exclusive = { focus = swk_god3 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tur_sinjya1
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = swk_god2_2#守谷流ドクトリン研究
+		icon = GFX_goal_rhineland
+		prerequisite = { focus = swk_god2_1 }
+		mutually_exclusive = { focus = swk_god2_4 focus = swk_god2_3 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 50
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1
+				uses = 3
+				category = infantry_weapons
+				category = artillery
+			}
+			
+		}
+	}
+	
+	
+	focus = {
+		id = swk_god2_3#守谷流ドクトリン研究
+		icon = GFX_goal_generic_amphibious_assault
+		prerequisite = { focus = swk_god2_1 }
+		mutually_exclusive = { focus = swk_god2_2 focus = swk_god2_4 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = ss_tech
+			}
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+			navy_experience = 25
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+				category = cv_tech
+			}
+		}
+	}
+	
+	focus = {
+		id = swk_god2_4#守谷流ドクトリン研究
+		icon = GFX_goal_continuous_boost_freedom
+		prerequisite = { focus = swk_god2_1 }
+		mutually_exclusive = { focus = swk_god2_2 focus = swk_god2_3}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = cas_bomber
+			}
+			add_tech_bonus = {
+				name = nav_bomber_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = naval_bomber
+			}
+		}
+	}
+	
+	focus = {
+		id = swk_god2_5#守谷流ドクトリン研究
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = swk_god2_2 focus = swk_god2_3 focus = swk_god2_4 }
+		mutually_exclusive = { focus = swk_god2_6 focus = swk_god2_7}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_3
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_god2_6#守谷流ドクトリン研究
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = swk_god2_2 focus = swk_god2_3 focus = swk_god2_4 }
+		mutually_exclusive = { focus = swk_god2_5 focus = swk_god2_7}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_3
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+		}
+	}
+
+	focus = {
+		id = swk_god2_7#守谷流ドクトリン研究
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = swk_god2_2 focus = swk_god2_3 focus = swk_god2_4 }
+		mutually_exclusive = { focus = swk_god2_6 focus = swk_god2_5}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_3
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 200
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 4
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 4
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 4
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = swk_god2_8#守谷流ドクトリン研究
+		icon = GFX_focus_prc_infiltration
+		prerequisite = { focus = swk_god2_5 focus = swk_god2_6 focus = swk_god2_7 }
+		mutually_exclusive = { focus = swk_god2_9 focus = swk_god2_10}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_6
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			custom_effect_tooltip = swk_god2_8_tt
+		}
+	}
+	
+	focus = {
+		id = swk_god2_9#守谷流ドクトリン研究
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = swk_god2_5 focus = swk_god2_6 focus = swk_god2_7 }
+		mutually_exclusive = { focus = swk_god2_8 focus = swk_god2_10}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_6
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 0.80
+				category = nuclear
+			}
+		}
+	}
+	
+	focus = {
+		id = swk_god2_10#守谷流ドクトリン研究
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = swk_god2_5 focus = swk_god2_6 focus = swk_god2_7 }
+		mutually_exclusive = { focus = swk_god2_9 focus = swk_god2_8}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_6
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = isr_kaihatu13
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = swk_god2_11#守谷流ドクトリン研究
+		icon = GFX_focus_jap_spiritual_mobilization
+		prerequisite = { focus = swk_god2_8 focus = swk_god2_9 focus = swk_god2_10 }
+		#mutually_exclusive = { focus = swk_god2_9 focus = swk_god2_8}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_9
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tur_sinjya2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = swk_god2_12#守谷流ドクトリン研究
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = swk_god2_11 }
+		mutually_exclusive = { focus = swk_god2_13 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_11
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tur_sinjya3
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = swk_god2_13#守谷流ドクトリン研究
+		icon = GFX_goal_generic_neutrality_focus
+		prerequisite = { focus = swk_god2_11 }
+		mutually_exclusive = { focus = swk_god2_12 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_11
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tur_sinjya4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = swk_god2_14#守谷流ドクトリン研究
+		text = militarism_mob
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = swk_god2_13 focus = swk_god2_12 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_12
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			if = {
+				limit = { has_idea = neutrality_idea }
+				remove_ideas = neutrality_idea
+			}			
+			add_ideas = militarism_focus
+			army_experience = 20
+			set_rule = { can_send_volunteers = yes }
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = swk_god2_15#守谷流ドクトリン研究
+		icon = GFX_goal_ghard
+		prerequisite = { focus = swk_god2_14 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god2_14
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_equipment_fraction = 1.25
+			add_stability = 0.15
+			add_war_support = 0.15
+		}
+	}
+	
+	
+	
+#############################################################
+
+
+
+
+
+	
+	focus = {
+		id = swk_god3#守谷流ドクトリン研究
+		icon = GFX_focus_ger_reichskommisariats
+		prerequisite = { focus = swk_god1 }
+		mutually_exclusive = { focus = swk_god2 }
+		x = 10
+		y = 1
+		cost = 10
+		relative_position_id = swk_god1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+
+	focus = {
+		id = swk_god3_1#守谷流ドクトリン研究
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = { focus = swk_god3 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = GER_kodoku2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+
+	focus = {
+		id = swk_god3_2#守谷流ドクトリン研究
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = swk_god3_1 }
+		mutually_exclusive = { focus = swk_god3_4 focus = swk_god3_3}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_god3_3#守谷流ドクトリン研究
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = swk_god3_1 }
+		mutually_exclusive = { focus = swk_god3_4 focus = swk_god3_2}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	focus = {
+		id = swk_god3_4#守谷流ドクトリン研究
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = swk_god3_1 }
+		mutually_exclusive = { focus = swk_god3_3 focus = swk_god3_2}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_god3_5#守谷流ドクトリン研究
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = swk_god3_2 focus = swk_god3_3 focus = swk_god3_4}
+		mutually_exclusive = { focus = swk_god3_6 focus = swk_god3_7}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_3
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 3
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_god3_6#守谷流ドクトリン研究
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = swk_god3_2 focus = swk_god3_3 focus = swk_god3_4}
+		mutually_exclusive = { focus = swk_god3_5 focus = swk_god3_7}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_3
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = cas_bomber
+			}
+			add_tech_bonus = {
+				name = nav_bomber_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = naval_bomber
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_god3_7#守谷流ドクトリン研究
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = swk_god3_2 focus = swk_god3_3 focus = swk_god3_4}
+		mutually_exclusive = { focus = swk_god3_6 focus = swk_god3_5}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_3
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = ss_tech
+			}
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+			navy_experience = 25
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+				category = cv_tech
+			}
+		}
+	}
+
+	
+	focus = {
+		id = swk_god3_8#守谷流ドクトリン研究
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = { focus = swk_god3_5 focus = swk_god3_6 focus = swk_god3_7}
+		mutually_exclusive = { focus = swk_god3_9 focus = swk_god3_10}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_6
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tur_dengeki
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = swk_god3_9#守谷流ドクトリン研究
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = { focus = swk_god3_5 focus = swk_god3_6 focus = swk_god3_7}
+		mutually_exclusive = { focus = swk_god3_8 focus = swk_god3_10}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_6
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tur_baransu
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = swk_god3_10#守谷流ドクトリン研究
+		icon = GFX_focus_generic_army_tanks2
+		prerequisite = { focus = swk_god3_5 focus = swk_god3_6 focus = swk_god3_7}
+		mutually_exclusive = { focus = swk_god3_9 focus = swk_god3_8}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_6
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tur_karyoku
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = swk_god3_11#守谷流ドクトリン研究
+		icon = GFX_focus_jap_spiritual_mobilization
+		prerequisite = { focus = swk_god3_8 focus = swk_god3_9 focus = swk_god3_10}
+		#mutually_exclusive = { focus = swk_god3_9 focus = swk_god3_8}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_9
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tur_sinjya2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = swk_god3_12#守谷流ドクトリン研究
+		icon = GFX_focus_ger_reichskommisariats
+		prerequisite = { focus = swk_god3_11 }
+		mutually_exclusive = { focus = swk_god3_13 }
+		available = {
+		NOT = { has_war_with = GER }
+		GER = { is_faction_leader = yes }
+		}
+		bypass = {
+				JAP = { is_faction_leader = no }
+				GER = { is_faction_leader = no }
+			}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_11
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			TUR = { dismantle_faction = yes }
+			GER = { add_to_faction = TUR }
+		}
+	}
+	
+	
+	focus = {
+		id = swk_god3_13#守谷流ドクトリン研究
+		icon = GFX_focus_jap_showa_restoration
+		prerequisite = { focus = swk_god3_11 }
+		mutually_exclusive = { focus = swk_god3_12 }
+		available = {
+		NOT = { has_war_with = JAP }
+		JAP = { is_faction_leader = yes }
+		}
+		bypass = {
+				JAP = { is_faction_leader = no }
+				GER = { is_faction_leader = no }
+			}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_11
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			TUR = { dismantle_faction = yes }
+			JAP = { add_to_faction = TUR }
+		}
+	}
+	
+	
+	focus = {
+		id = swk_god3_14#守谷流ドクトリン研究
+		text = ideological_fanaticism_mob
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = swk_god3_13 focus = swk_god3_12 }
+		mutually_exclusive = {}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_12
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = ideological_fanaticism_focus
+			set_rule = {
+				can_create_factions = yes
+			}
+			hidden_effect = {
+				set_rule = { can_use_kamikaze_pilots = yes }
+			}
+			custom_effect_tooltip = kamikaze_focus_tooltip
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = swk_god3_15#守谷流ドクトリン研究
+		icon = GFX_goal_ghard
+		prerequisite = { focus = swk_god3_14}
+		mutually_exclusive = {}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_god3_14
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_equipment_fraction = 1.25
+			add_stability = 0.15
+			add_war_support = 0.15
+		}
+	}
+#############################################################
+
+
+	focus = {
+		id = swk_ghard1#守谷流ドクトリン研究
+		icon = GFX_goal_ghard
+		#prerequisite = { focus = swk_light2 }
+		available = {
+		OR = {
+			has_completed_focus = swk_god3_15
+			has_completed_focus = swk_god2_15
+			}
+			is_puppet = no
+		}
+		bypass = {
+			OR = {
+				has_war_with = ISR
+				ISR = { exists = no }
+				ISR = {is_puppet_of = TUR}
+				}
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = swk_god1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = ISR}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = swk_ghard2#守谷流ドクトリン研究
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = swk_ghard1 }
+		available = {
+			has_government = fascism
+			has_war = no
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			hidden_effect = {
+				remove_country_leader_trait = swkgod
+				add_country_leader_trait = swkgod2
+				}
+			custom_effect_tooltip = swk_ghard2_tt
+		}
+	}
+	
+	focus = {
+		id = swk_ghard3#守谷流ドクトリン研究
+		icon = GFX_focus_generic_treaty
+		prerequisite = { focus = swk_ghard1 }
+		available = {
+			ISR = { exists = no }
+			has_war = no
+		}
+		bypass = {
+				ISR = {is_puppet_of = TUR}
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			ISR = {every_unit_leader = {set_nationality = TUR}}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_ghard4#守谷流ドクトリン研究
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = swk_ghard2 }
+		available = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = swk_ghard5#守谷流ドクトリン研究
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = swk_ghard3 }
+		available = {
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard3
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {idea = kenkyuu days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = swk_ghard6#守谷流ドクトリン研究
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = swk_ghard4 }
+		available = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard4
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}
+			random_owned_state = { add_resource = { type = steel amount = 80 }}
+			random_owned_state = { add_resource = { type = oil amount = 80 }}
+			random_owned_state = { add_resource = { type = rubber amount = 80 }}
+			random_owned_state = { add_resource = { type = tungsten amount = 80 }}
+			random_owned_state = { add_resource = { type = aluminium amount = 80 }}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_ghard7#守谷流ドクトリン研究
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = swk_ghard5 }
+		available = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+					type = infrastructure
+					level = 7
+					instant_build = yes
+				}
+
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_ghard8#守谷流ドクトリン研究
+		icon = GFX_focus_rocketry
+		prerequisite = { focus = swk_ghard6 }
+		available = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard6
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = jet_rocket_bonus
+				ahead_reduction = 0.5
+				uses = 2
+				category = rocketry
+				category = jet_technology
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_ghard9#守谷流ドクトリン研究
+		icon = GFX_focus_wonderweapons
+		text = secret_weapons_mob
+		prerequisite = { focus = swk_ghard8 }
+		available = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard8
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_ghard10#守谷流ドクトリン研究
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = swk_ghard9 }
+		available = {
+			SOV = { exists = yes }
+			is_puppet = no
+		}
+		bypass = {
+			OR = {
+				SOV = {is_puppet_of = TUR}
+				SOV = { exists = no }
+				}
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard9
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = SOV}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = swk_ghard11#守谷流ドクトリン研究
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = swk_ghard7 }
+		available = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard7
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tur_bougyo
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = swk_ghard12#守谷流ドクトリン研究
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = swk_ghard11 }
+		available = {
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard11
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_owned_state = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = swk_ghard13#守谷流ドクトリン研究
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = swk_ghard12 }
+		available = {
+			ENG = { exists = yes }
+			is_puppet = no
+		}
+		bypass = {
+			OR = {
+				ENG = {is_puppet_of = TUR}
+				ENG = { exists = no }
+				}
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard12
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = ENG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = swk_ghard14#守谷流ドクトリン研究
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = swk_ghard10 focus = swk_ghard13 }
+		available = {
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = swk_ghard10
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+
+
+##################################################################
+	
+	
+	focus = {
+		id = aviation_effort_tur
+		text = aviation_effort_mob
+		icon = GFX_goal_generic_build_airforce
+		x = 40
+		y = 0
+		cost = 10
+
+		available_if_capitulated = yes
+
+
+		complete_tooltip = {
+			air_experience = 25
+			if = { limit = { has_country_flag = aviation_effort_AB }
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}			
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}		
+		}
+
+		completion_reward = {
+			air_experience = 25
+
+			if = {
+				limit = {
+					capital_scope = {
+						NOT = {
+							free_building_slots = {
+								building = air_base
+								size > 1
+							}
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_AB }
+				}
+			}
+			if = {
+				limit = {
+					capital_scope = {
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+				}
+				capital_scope = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_AB }
+				}
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+
+
+
+	focus = {
+		id = fighter_focus_tur
+		text = fighter_focus_mob
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = aviation_effort_tur }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = aviation_effort_tur
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bomber_focus_tur
+		text = bomber_focus
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = { focus = fighter_focus_tur }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = fighter_focus_tur
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = aviation_effort_2_tur
+		text = aviation_effort_2_mob
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = bomber_focus_tur }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = bomber_focus_tur
+
+		available_if_capitulated = yes
+
+
+		complete_tooltip = {
+			air_experience = 25
+			if = { limit = { has_country_flag = aviation_effort_2_AB }
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+		completion_reward = {
+			air_experience = 25
+			if = {
+				limit = {
+					capital_scope = {
+						OR = {
+							NOT = { is_controlled_by = ROOT }
+							NOT = {
+								free_building_slots = {
+									building = air_base
+									size > 1
+								}
+							}
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
+			if = {
+				limit = {
+					capital_scope = {
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+				}
+				capital_scope = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}				
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = CAS_effort_tur
+		text = CAS_effort_mob
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = aviation_effort_2_tur }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = aviation_effort_2_tur
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = cas_bomber
+			}
+		}
+	}
+
+
+
+
+	focus = {
+		id = NAV_effort_tur
+		text = NAV_effort
+		icon = GFX_goal_generic_air_naval_bomber
+		x = 42
+		y = 1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = nav_bomber_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = naval_bomber
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = naval_effort_tur
+		text = naval_effort_mob
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = NAV_effort_tur }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = NAV_effort_tur
+
+		available_if_capitulated = yes
+
+
+		available = {
+			any_state = {
+				is_coastal = yes
+				is_controlled_by = ROOT
+			}
+		}
+
+		complete_tooltip = {
+			navy_experience = 25
+			add_extra_state_shared_building_slots = 3
+			add_building_construction = {
+				type = dockyard
+				level = 3
+				instant_build = yes
+			}
+		}
+		
+		completion_reward = {
+			navy_experience = 25
+			if = {
+				limit = {
+					NOT = {
+						any_owned_state = {
+							dockyard > 0
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+					any_owned_state = {
+						is_coastal = yes
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						is_coastal = yes
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+				set_country_flag = naval_effort_built
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = naval_effort_built }
+					any_owned_state = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+				set_country_flag = naval_effort_built
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = naval_effort_built }
+					NOT = {
+						any_owned_state = {
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+				}
+				random_state = {
+					limit = {
+						controller = { tag = ROOT }
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+			}			
+		}
+	}
+	
+	
+	
+	focus = {
+		id = flexible_navy_tur
+		text = flexible_navy_mob
+		icon = GFX_goal_generic_build_navy
+		prerequisite = { focus = naval_effort_tur }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = naval_effort_tur
+
+		available_if_capitulated = yes
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				all_owned_state = {
+					OR = {
+						is_coastal = no
+						dockyard < 1
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = sub_op_bonus
+				bonus = 1
+				uses = 2
+				technology = convoy_interdiction_ti
+				technology = unrestricted_submarine_warfare
+				technology = wolfpacks
+				technology = advanced_submarine_warfare
+				technology = combined_operations_raiding
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = large_navy_tur
+		text = large_navy_mob
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = flexible_navy_tur }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = flexible_navy_tur
+
+		available_if_capitulated = yes
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				all_owned_state = {
+					OR = {
+						is_coastal = no
+						dockyard < 1
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = fleet_in_being_bonus
+				bonus = 1
+				uses = 2
+				category = fleet_in_being_tree
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = capital_ships_effort_tur
+		text = capital_ships_effort_mob
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = large_navy_tur }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = large_navy_tur
+
+		available_if_capitulated = yes
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				all_owned_state = {
+					OR = {
+						is_coastal = no
+						dockyard < 1
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			navy_experience = 25
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+				category = cv_tech
+			}
+		}
+	}
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+}

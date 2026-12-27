@@ -1,0 +1,1156 @@
+﻿add_namespace = finalattack
+
+
+		
+#######ドイツ一転攻勢######################
+country_event = {
+	id = finalattack.1
+	title = finalattack.1.t
+	desc = finalattack.1.d
+	picture = GFX_news_event_ittenger
+	
+
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		GER = { has_war = yes }
+		OR = {
+			AND = {
+				GER = { surrender_progress> 0.45 }
+				FRA = { is_ai = yes }
+				}
+				GER = { surrender_progress> 0.50 }
+				}
+		OR = {#ここから
+			AND = {#通常通りの仕様:AIのみ許可
+				GER = { is_ai = yes }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES
+					}
+			}
+			AND = {#プレイヤーのみ許可
+				GER = { is_ai = no }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES3
+					}
+			}
+			has_game_rule = {#AIもプレイヤーも許可
+				rule = FINALATTACK_FLAG
+				option = YES2
+			}
+		}#ここまで
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.1.a
+			GER = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = GER }}
+			GER = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 100000 producer = GER }}
+			GER = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 30000 producer = GER }}
+			GER = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 50000 producer = GER }}
+			GER = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = GER }}
+			GER = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = GER }}
+			#GER = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = GER }}
+			#GER = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = GER }}
+			#GER = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = GER }}
+			GER = { add_equipment_to_stockpile = {type = convoy_1 amount = 750 producer = GER }}
+			GER = { add_manpower = 4000000 }
+			GER = { add_political_power = 1000 }
+			#GER = { army_experience = -500 }
+			GER = {add_timed_idea = {
+			idea = ittenudk
+			days = 365 }
+			GER = {
+				set_technology = {
+					ger_infantry = 1
+					}
+				}
+					}
+					if = {
+					limit = {
+					GER = {controls_state = 64}
+					}
+					GER = { load_oob = itten_udk64_b }
+					}
+					if = {
+					limit = {
+					GER = {controls_state = 52}
+					}
+					GER = { load_oob = itten_udk52_b }
+					}
+					if = {
+					limit = {
+					GER = {controls_state = 55}
+					}
+					GER = { load_oob = itten_udk55_b }
+					}
+			#news_event = { hours = 1 id = news2.6 }
+				random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.7}
+				}
+				
+			
+		}
+		
+			}
+			
+#######イタリア一転攻勢######################
+country_event = {
+	id = finalattack.2
+	title = finalattack.2.t
+	desc = finalattack.2.d
+	picture = GFX_news_event_ittenita
+	
+
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		OR = {
+			AND = {
+				ITA = { surrender_progress> 0.05 }
+				GER = { has_capitulated = yes }
+			}
+			ITA = { surrender_progress> 0.40 }
+		}	
+		#NOT = { tag = ITA }
+		OR = {#ここから
+			AND = {#通常通りの仕様:AIのみ許可
+				ITA = { is_ai = yes }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES
+					}
+			}
+			AND = {#プレイヤーのみ許可
+				ITA = { is_ai = no }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES3
+					}
+			}
+			has_game_rule = {#AIもプレイヤーも許可
+				rule = FINALATTACK_FLAG
+				option = YES2
+			}
+		}#ここまで
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.2.a
+			ITA = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = ITA }}
+			ITA = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 50000 producer = ITA }}
+			ITA = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 50000 producer = ITA }}
+			ITA = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 60000 producer = ITA }}
+			ITA = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = ITA }}
+			ITA = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = ITA }}
+			#ITA = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 40000 producer = ITA }}
+			#ITA = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 40000 producer = ITA }}
+			#ITA = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 40000 producer = ITA }}
+			ITA = { add_equipment_to_stockpile = {type = convoy_1 amount = 1000 producer = ITA }}
+			ITA = { add_manpower = 2000000 }
+			ITA = { add_political_power = 1000 }
+			#ITA = { army_experience = -500 }
+			ITA = {add_timed_idea = {
+			idea = ittenalc
+			days = 365 }
+				}
+			ITA = {
+				set_technology = {
+					alcpene2_infantry = 1
+					}
+				}
+					if = {
+					limit = {
+					ITA = {controls_state = 2}
+					}
+					ITA = { load_oob = itten_ita2_b }
+					}
+					if = {
+					limit = {
+					ITA = {controls_state = 115}
+					}
+					ITA = { load_oob = itten_ita115_b }
+					}
+					if = {
+					limit = {
+					ITA = {controls_state = 117}
+					}
+					ITA = { load_oob = itten_ita117_b }
+					}
+			
+				#news_event = { hours = 1 id = news2.6 }
+				random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.8 hours = 0}
+					
+						#if = { limit = { OR = { has_war_with = ITA tag = ITA } }
+						#	set_global_flag = cutin_ITTEN_ITA_true
+						#	hidden_effect = {
+						#		sound_effect = "spell_card"
+						#	}
+						#	country_event = { id = hoc_cutin.21 }#　一転攻勢文字列発動(先にキャラクターのカットインを表示させないと文字列が後ろに隠れるのでこのイベントで順番をずらす)
+						#	country_event = { id = hoc_cutin.1 hours = 6 }
+						#}
+				}
+			}
+		}
+					
+#######日本一転攻勢######################
+country_event = {
+	id = finalattack.3
+	title = finalattack.3.t
+	desc = finalattack.3.d
+	picture = GFX_news_event_ittenjap
+	
+
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		JAP = { has_war = yes }
+	OR = {
+		AND = {
+			MAN = { surrender_progress> 0.5 } #日本は満州国滅亡の危機でも覚醒おｋ
+			MAN = {is_in_faction_with = JAP }
+			}
+		JAP = { surrender_progress> 0.4 }
+		
+		AND = {
+			RAJ = { surrender_progress> 0.3 }
+			RAJ = {is_in_faction_with = JAP }
+			}
+		}	
+		OR = {#ここから
+			AND = {#通常通りの仕様:AIのみ許可
+				JAP = { is_ai = yes }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES
+					}
+			}
+			AND = {#プレイヤーのみ許可
+				JAP = { is_ai = no }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES3
+					}
+			}
+			has_game_rule = {#AIもプレイヤーも許可
+				rule = FINALATTACK_FLAG
+				option = YES2
+			}
+		}#ここまで
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.3.a
+			JAP = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = JAP }}
+			JAP = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 50000 producer = JAP }}
+			JAP = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 50000 producer = JAP }}
+			JAP = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 50000 producer = JAP }}
+			JAP = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = JAP }}
+			JAP = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = JAP }}
+			#JAP = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = JAP }}
+			#JAP = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = JAP }}
+			#JAP = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = JAP }}
+			JAP = { add_equipment_to_stockpile = {type = convoy_1 amount = 750 producer = JAP }}
+			JAP = { add_manpower = 4000000 }
+			JAP = { add_political_power = 1000 }
+			#JAP = { army_experience = -500 }
+			JAP = {add_timed_idea = {
+			idea = ittenjpn
+			days = 365 }
+				}
+			JAP = {
+				set_technology = {
+					jap_infantry2 = 1
+					}
+				}
+				if = {
+					limit = {
+					JAP = {controls_state = 282}
+					}
+					JAP = { load_oob = itten_jap282_b }
+					}
+					if = {
+					limit = {
+					JAP = {controls_state = 532}
+					}
+					JAP = { load_oob = itten_jap532_b }
+					}
+					if = {
+					limit = {
+					JAP = {controls_state = 531}
+					}
+					JAP = { load_oob = itten_jap531_b }
+					}
+				
+				
+				random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.12}
+				}
+				
+			
+		}
+	}
+		
+							
+#######ソ連一転攻勢######################
+country_event = {
+	id = finalattack.4
+	title = finalattack.4.t
+	desc = finalattack.4.d
+	picture = GFX_news_event_ittensov
+	
+
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		SOV = { has_war = yes }
+		SOV = { surrender_progress> 0.3 }	
+		OR = {#ここから
+			AND = {#通常通りの仕様:AIのみ許可
+				SOV = { is_ai = yes }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES
+					}
+			}
+			AND = {#プレイヤーのみ許可
+				SOV = { is_ai = no }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES3
+					}
+			}
+			has_game_rule = {#AIもプレイヤーも許可
+				rule = FINALATTACK_FLAG
+				option = YES2
+			}
+		}#ここまで
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.4.a
+			SOV = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = SOV }}
+			SOV = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 800000 producer = SOV }}
+			SOV = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 80000 producer = SOV }}
+			SOV = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 50000 producer = SOV }}
+			SOV = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = SOV }}
+			SOV = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = SOV }}
+			#SOV = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = SOV }}
+			#SOV = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = SOV }}
+			#SOV = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = SOV }}
+			SOV = { add_equipment_to_stockpile = {type = convoy_1 amount = 1000 producer = SOV }}
+			SOV = { add_manpower = 800000 }
+			SOV = { add_political_power = 1000 }
+			SOV = { army_experience = -500 }
+			SOV = {add_timed_idea = {
+			idea = ittensov
+			days = 365 }
+		}
+			SOV = {
+				set_technology = {
+					sov_infantry2 = 1
+					}
+				}
+				if = {
+					limit = {
+					SOV = {controls_state = 219}
+					}
+					SOV = { load_oob = itten_sov219_b }
+					SOV = { load_oob = itten_sov219_b }
+					}
+					if = {
+					limit = {
+					SOV = {controls_state = 195}
+					}
+					SOV = { load_oob = itten_sov195_b }
+					SOV = { load_oob = itten_sov195_b }
+					}
+					if = {
+					limit = {
+					SOV = {controls_state = 217}
+					}
+					SOV = { load_oob = itten_sov217_b }
+					SOV = { load_oob = itten_sov217_b }
+					}
+					if = {
+					limit = {
+					SOV = {controls_state = 137}
+					}
+					SOV = { load_oob = itten_sov137_b }
+					SOV = { load_oob = itten_sov137_b }
+					}
+				
+				
+				random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.11}
+				}
+				
+			
+			}
+			
+		}
+
+									
+#######イギリス一転攻勢######################
+country_event = {
+	id = finalattack.5
+	title = finalattack.5.t
+	desc = finalattack.5.d
+	picture = GFX_news_event_itteneng
+
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		ENG = { has_war = yes }
+		OR = { 
+			ENG = { surrender_progress> 0.3 }
+			AND = {
+				FRA = { is_in_faction_with = ENG }
+				FRA = { surrender_progress> 0.40 }
+				BEL = { is_in_faction_with = ENG }
+				BEL = { has_capitulated = yes }
+				HOL = { is_in_faction_with = ENG }
+				HOL = { has_capitulated = yes }
+				}
+			}
+		OR = {#ここから
+			AND = {#通常通りの仕様:AIのみ許可
+				ENG = { is_ai = yes }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES
+					}
+			}
+			AND = {#プレイヤーのみ許可
+				ENG = { is_ai = no }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES3
+					}
+			}
+			has_game_rule = {#AIもプレイヤーも許可
+				rule = FINALATTACK_FLAG
+				option = YES2
+			}
+		}#ここまで
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.5.a
+			ENG = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = ENG }}
+			ENG = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 80000 producer = ENG }}
+			ENG = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 80000 producer = ENG }}
+			ENG = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 50000 producer = ENG }}
+			ENG = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = ENG }}
+			ENG = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = ENG }}
+			#ENG = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = ENG }}
+			#ENG = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = ENG }}
+			#ENG = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = ENG }}
+			ENG = { add_equipment_to_stockpile = {type = convoy_1 amount = 1000 producer = ENG }}
+			ENG = { add_manpower = 3500000 }
+			ENG = { add_political_power = 1000 }
+			ENG = {add_timed_idea = {
+			idea = itteneng
+			days = 365 }
+		}
+			ENG = {
+				set_technology = {
+					eng_infantry = 1
+					}
+				}
+		
+					if = {
+					limit = {
+					ENG = {controls_state = 126}
+					}
+					ENG = { load_oob = itten_eng126_b }
+					}
+					if = {
+					limit = {
+					ENG = {controls_state = 128}
+					}
+					ENG = { load_oob = itten_eng128_b }
+					}
+					if = {
+					limit = {
+					ENG = {controls_state = 132}
+					}
+					ENG = { load_oob = itten_eng132_b }
+					}
+		
+		
+		
+		
+		random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.10}
+				}
+				
+			
+		}
+	}							
+#######アメリカ一転攻勢######################
+country_event = {
+	id = finalattack.6
+	title = finalattack.6.t
+	desc = finalattack.6.d
+	picture = GFX_news_event_ittenusa
+	
+
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		USA = { has_war = yes }
+		OR = {
+			USA = { surrender_progress> 0.3 }
+			AND = {
+				PHI = { is_in_faction_with = USA }
+				PHI = { has_capitulated = yes }
+				}
+			}	
+		OR = {#ここから
+			AND = {#通常通りの仕様:AIのみ許可
+				USA = { is_ai = yes }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES
+					}
+			}
+			AND = {#プレイヤーのみ許可
+				USA = { is_ai = no }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES3
+					}
+			}
+			has_game_rule = {#AIもプレイヤーも許可
+				rule = FINALATTACK_FLAG
+				option = YES2
+			}
+		}#ここまで
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.6.a
+			USA = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 500000 producer = USA }}
+			USA = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 50000 producer = USA }}
+			USA = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 50000 producer = USA }}
+			USA = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 80000 producer = USA }}
+			USA = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = USA }}
+			USA = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = USA }}
+			#USA = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = USA }}
+			#USA = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = USA }}
+			#USA = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = USA }}
+			USA = { add_equipment_to_stockpile = {type = convoy_1 amount = 1500 producer = USA }}
+			USA = { add_manpower = 7000000 }
+			USA = { add_political_power = 2500 }
+			USA = {add_timed_idea = {
+			idea = ittenusa
+			days = 365 }
+		}
+		set_technology = {atomic_research = 1}
+		set_technology = {nuclear_reactor = 1}
+		set_technology = {nukes = 1}
+		
+		USA = {
+				set_technology = {
+					usa_infantry4 = 1
+					usa_infantry5 = 1
+					}
+				}
+		
+		
+					if = {
+					limit = {
+					USA = {controls_state = 361}
+					}
+					USA = { load_oob = itten_usa361_b }
+					}
+					if = {
+					limit = {
+					USA = {controls_state = 363}
+					}
+					USA = { load_oob = itten_usa363_b }
+					}
+					if = {
+					limit = {
+					USA = {controls_state = 358}
+					}
+					USA = { load_oob = itten_usa358_b }
+					}
+					if = {
+					limit = {
+					USA = {controls_state = 378}
+					}
+					USA = { load_oob = itten_usa378_b }
+					}
+		
+			random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.13}
+				}
+				
+			
+		}
+			}
+		
+		
+		
+#######フランス一転攻勢######################
+country_event = {
+	id = finalattack.7
+	title = finalattack.7.t
+	desc = finalattack.7.d
+	picture = GFX_news_event_ittenfra
+
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		FRA = { has_war = yes }
+		OR = {
+			FRA = { surrender_progress> 0.25 }
+			AND = {
+				BEL = { is_in_faction_with = FRA }
+				BEL = { has_capitulated = yes }
+				HOL = { is_in_faction_with = FRA }
+				HOL = { has_capitulated = yes }
+				}
+			}
+		OR = {#ここから
+			AND = {#通常通りの仕様:AIのみ許可
+				FRA = { is_ai = yes }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES
+					}
+			}
+			AND = {#プレイヤーのみ許可
+				FRA = { is_ai = no }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES3
+					}
+			}
+			has_game_rule = {#AIもプレイヤーも許可
+				rule = FINALATTACK_FLAG
+				option = YES2
+			}
+		}#ここまで
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.5.a
+			FRA = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = FRA }}
+			FRA = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 80000 producer = FRA }}
+			FRA = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 80000 producer = FRA }}
+			FRA = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 50000 producer = FRA }}
+			FRA = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = FRA }}
+			FRA = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = FRA }}
+			#FRA = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = FRA }}
+			#FRA = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = FRA }}
+			#FRA = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = FRA }}
+			FRA = { add_equipment_to_stockpile = {type = convoy_1 amount = 500 producer = FRA }}
+			FRA = { add_manpower = 3500000 }
+			FRA = { add_political_power = 1000 }
+			FRA = {add_timed_idea = {
+			idea = ittenfra
+			days = 365 }
+		}
+			FRA = {
+				set_technology = {
+					fra_infantry3 = 1
+					}
+				}
+		
+					if = {
+					limit = {
+					FRA = {controls_state = 19}#9737
+					}
+					FRA = { load_oob = itten_fra19_b }
+					}
+					if = {
+					limit = {
+					FRA = {controls_state = 14}#3552
+					}
+					FRA = { load_oob = itten_fra14_b }
+					}
+					if = {
+					limit = {
+					FRA = {controls_state = 16}#11506
+					}
+					FRA = { load_oob = itten_fra16_b }
+					}
+		
+		
+		
+		
+		random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.9}
+				}
+				
+			
+		}
+	}
+
+
+
+
+
+
+#######ブラジル一転攻勢######################
+country_event = {
+	id = finalattack.8
+	title = finalattack.8.t
+	desc = finalattack.8.d
+	picture = GFX_news_event_ittenbra
+
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		BRA = { has_war = yes }
+			BRA = { surrender_progress> 0.04 }
+		OR = {#ここから
+			AND = {#通常通りの仕様:AIのみ許可
+				BRA = { is_ai = yes }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES
+					}
+			}
+			AND = {#プレイヤーのみ許可
+				BRA = { is_ai = no }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES3
+					}
+			}
+			has_game_rule = {#AIもプレイヤーも許可
+				rule = FINALATTACK_FLAG
+				option = YES2
+			}
+		}#ここまで
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.5.a
+			BRA = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = BRA }}
+			BRA = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 80000 producer = BRA }}
+			BRA = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 80000 producer = BRA }}
+			BRA = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 50000 producer = BRA }}
+			BRA = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = BRA }}
+			BRA = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = BRA }}
+			#BRA = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = BRA }}
+			#BRA = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = BRA }}
+			#BRA = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = BRA }}
+			BRA = { add_equipment_to_stockpile = {type = convoy_1 amount = 600 producer = BRA }}
+			BRA = { add_manpower = 3500000 }
+			BRA = { add_political_power = 1000 }
+			BRA = {add_timed_idea = {
+			idea = ittenbra
+			days = 365 }
+		}
+		
+					if = {
+					limit = {
+					BRA = {controls_state = 500}#10980
+					}
+					BRA = { load_oob = itten_bra500 }
+					}
+					if = {
+					limit = {
+					BRA = {controls_state = 280}#2204
+					}
+					BRA = { load_oob = itten_bra280 }
+					}
+					if = {
+					limit = {
+					BRA = {controls_state = 496}#12923
+					}
+					BRA = { load_oob = itten_bra496 }
+					}
+		
+		
+		
+		
+		random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.6}
+				}
+				
+			
+		}
+	}
+
+
+#######中華民国一転攻勢######################
+country_event = {
+	id = finalattack.9
+	title = finalattack.9.t
+	desc = finalattack.9.d
+	picture = GFX_news_event_ittenbra
+
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		CHI = { has_war = yes }
+		#CHI = { is_ai = yes }
+		OR = {
+			CHI = { surrender_progress> 0.40 }
+			AND = {
+				PRC = { is_in_faction_with = CHI }
+				PRC = { surrender_progress> 0.40 }
+				}
+			}
+		has_game_rule = {
+			rule = FINALATTACK_FLAG
+			option = YES
+						}
+		CHI = { NOT = { has_war_with = PRC } }
+		NOT = { has_global_flag = jyunko_flag2 }
+		NOT = { has_global_flag = jyunko_flag }
+		NOT = { has_global_flag = jnk_shidou }
+		OR = {#ここから
+			AND = {#通常通りの仕様:AIのみ許可
+				CHI = { is_ai = yes }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES
+					}
+			}
+			AND = {#プレイヤーのみ許可
+				CHI = { is_ai = no }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES3
+					}
+			}
+			has_game_rule = {#AIもプレイヤーも許可
+				rule = FINALATTACK_FLAG
+				option = YES2
+			}
+		}#ここまで
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.5.a
+			CHI = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 80000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 80000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 50000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = CHI }}
+			#CHI = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = CHI }}
+			#CHI = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = CHI }}
+			#CHI = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = convoy_1 amount = 600 producer = CHI }}
+			CHI = { add_manpower = 3500000 }
+			CHI = { add_political_power = 500 }
+			CHI = { army_experience = -500 }
+			CHI = {add_timed_idea = {
+			idea = ittenchi
+			days = 200 }
+		}
+		
+		
+				CHI = {
+				set_technology = {
+					chi_infantry3 = 1
+					}
+				}
+		
+					if = {
+					limit = {
+					CHI = {controls_state = 613}#11913
+					}
+					CHI = { load_oob = itten_chi613 }
+					CHI = { load_oob = itten_chi613 }
+					}
+					if = {
+					limit = {
+					CHI = {controls_state = 605}#6999
+					}
+					CHI = { load_oob = itten_chi605 }
+					}
+					if = {
+					limit = {
+					CHI = {controls_state = 607}#6932
+					}
+					CHI = { load_oob = itten_chi607 }
+					CHI = { load_oob = itten_chi607 }
+					}
+		
+		
+		
+		
+		random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.29}
+				}
+				
+			
+		}
+	}		
+	
+	
+	
+	
+#######中国共産党一転攻勢######################
+country_event = {
+	id = finalattack.10
+	title = finalattack.10.t
+	desc = finalattack.10.d
+	picture = GFX_news_event_ittenbra
+
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		PRC = { has_war = yes }
+		#PRC = { is_ai = yes }
+		OR = {
+			PRC = { surrender_progress> 0.40 }
+			AND = {
+				CHI = { is_in_faction_with = PRC }
+				CHI = { surrender_progress> 0.40 }
+				}
+			}
+		has_game_rule = {
+			rule = FINALATTACK_FLAG
+			option = YES
+						}
+		PRC = { NOT = { has_war_with = CHI } }
+		NOT = { has_global_flag = jyunko_flag2 }
+		NOT = { has_global_flag = jyunko_flag }
+		NOT = { has_global_flag = jnk_shidou }
+		OR = {#ここから
+			AND = {#通常通りの仕様:AIのみ許可
+				PRC = { is_ai = yes }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES
+					}
+			}
+			AND = {#プレイヤーのみ許可
+				PRC = { is_ai = no }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES3
+					}
+			}
+			has_game_rule = {#AIもプレイヤーも許可
+				rule = FINALATTACK_FLAG
+				option = YES2
+			}
+		}#ここまで
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.5.a
+			PRC = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = PRC }}
+			PRC = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 80000 producer = PRC }}
+			PRC = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 80000 producer = PRC }}
+			PRC = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 50000 producer = PRC }}
+			PRC = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = PRC }}
+			PRC = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = PRC }}
+			#PRC = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = PRC }}
+			#PRC = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = PRC }}
+			#PRC = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = PRC }}
+			PRC = { add_equipment_to_stockpile = {type = convoy_1 amount = 600 producer = PRC }}
+			PRC = { add_manpower = 3500000 }
+			PRC = { add_political_power = 500 }
+			PRC = { army_experience = -500 }
+			PRC = {add_timed_idea = {
+			idea = ittenchi
+			days = 220 }
+		}
+		
+		
+			PRC = {
+				set_technology = {
+					chi_infantry3 = 1
+					}
+				}
+		
+					if = {
+					limit = {
+					PRC = {controls_state = 672}#8049
+					}
+					PRC = { load_oob = itten_prc672 }
+					}
+					if = {
+					limit = {
+					PRC = {controls_state = 604}#7940
+					}
+					PRC = { load_oob = itten_prc604 }
+					PRC = { load_oob = itten_prc604 }
+					}
+					if = {
+					limit = {
+					PRC = {controls_state = 616}#12327
+					}
+					PRC = { load_oob = itten_prc616 }
+					}
+		
+		
+		
+		
+		random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.30}
+				}
+				
+			
+		}
+	}	
+
+
+
+
+
+#######ネコナベ一転攻勢######################
+country_event = {
+	id = finalattack.11
+	title = finalattack.11.t
+	desc = finalattack.11.d
+	picture = GFX_news_event_ittenbra
+
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		BNK = { has_war = yes }
+		BNK = { surrender_progress> 0.40 }
+		OR = {#ここから
+			AND = {#通常通りの仕様:AIのみ許可
+				BNK = { is_ai = yes }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES
+					}
+			}
+			AND = {#プレイヤーのみ許可
+				BNK = { is_ai = no }
+				has_game_rule = {
+					rule = FINALATTACK_FLAG
+					option = YES3
+					}
+			}
+			has_game_rule = {#AIもプレイヤーも許可
+				rule = FINALATTACK_FLAG
+				option = YES2
+			}
+		}#ここまで
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.5.a
+			BNK = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = BNK }}
+			BNK = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 80000 producer = BNK }}
+			BNK = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 80000 producer = BNK }}
+			BNK = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 50000 producer = BNK }}
+			BNK = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = BNK }}
+			BNK = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = BNK }}
+			#BNK = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = BNK }}
+			#BNK = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = BNK }}
+			#BNK = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = BNK }}
+			BNK = { add_equipment_to_stockpile = {type = convoy_1 amount = 600 producer = BNK }}
+			BNK = { add_manpower = 3500000 }
+			BNK = { add_political_power = 1000 }
+			#BNK = { army_experience = -5000 }
+			BNK = {add_timed_idea = {
+			idea = ittenbnk
+			days = 125 }
+		}
+		
+		
+			BNK = {
+				set_technology = {
+					bnk_infantry4 = 1
+					}
+				}
+		
+					if = {
+					limit = {
+					BNK = {controls_state = 267}#10737
+					}
+					BNK = { load_oob = itten_bnk267 }
+					}
+					if = {
+					limit = {
+					BNK = {controls_state = 412}#12832
+					}
+					BNK = { load_oob = itten_bnk412 }
+					}
+					if = {
+					limit = {
+					BNK = {controls_state = 414}#12852
+					}
+					BNK = { load_oob = itten_bnk414 }
+					}
+		
+		
+		
+		
+		random_country = { limit = { is_ai = no }
+					country_event = { id = HoC_super.5}
+				}
+				
+			
+		}
+	}	

@@ -1,0 +1,463 @@
+hoc_mission = {
+	
+	
+	
+	
+######	ITA
+	
+	alc_marina_defend = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = ITA
+		}
+		
+		
+		available = {#使用するための条件	
+			GER = { surrender_progress> 0.40 }
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_war = yes
+			has_war_with = ENG
+			ITA = { is_ai = no }
+			GER = { has_war_with = ENG }
+			GER = { is_faction_leader = yes }
+			ENG = { has_idea = itteneng }
+			ITA = { is_in_faction_with = GER }
+		}
+		activation = {#ミッションカウント有効条件
+            has_war = yes
+			has_war_with = ENG
+			GER = { has_war_with = ENG }
+			GER = { is_faction_leader = yes }
+			ENG = { has_idea = itteneng }
+			ITA = { is_in_faction_with = GER }
+        }
+		
+		
+		fire_only_once = yes
+		is_good = yes
+		days_mission_timeout = 90
+		#days_remove = 90
+		
+		
+		
+		timeout_effect = {
+			set_technology = {
+				atomic_research = 1
+				nuclear_reactor = 1
+				nukes = 1
+			}
+		}
+		
+		
+		
+		modifier = {
+		}
+		
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	alc_navy_pride = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+			OR = {
+			original_tag = ITA
+			original_tag = JAP
+			original_tag = FRA
+			original_tag = USA
+			}
+		}
+		
+		
+		available = {#使用するための条件	
+				naval_strength_ratio = {
+					tag = ENG
+					ratio > 2
+					}
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_war = yes
+			has_war_with = ENG
+		}
+		
+		
+		fire_only_once = yes
+		days_remove = 90
+		
+		
+		
+		timeout_effect = {
+		}
+		
+		
+		
+		modifier = {
+			research_speed_factor = 0.10
+			industrial_capacity_factory = 0.35
+			industrial_capacity_dockyard = 0.75
+			consumer_goods_factor = -0.05
+			local_resources_factor = 1
+		}
+		
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	
+	
+#####	ENG	
+
+
+	tis_navy_pride = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+			OR = {
+			original_tag = ENG
+			original_tag = FRA
+			}
+		}
+		
+		
+		available = {#使用するための条件	
+				naval_strength_ratio = {
+					tag = ITA
+					ratio > 2.5
+					}
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_war = yes
+			has_war_with = ITA
+		}
+		
+		
+		fire_only_once = yes
+		days_remove = 90
+		
+		
+		
+		timeout_effect = {
+		}
+		
+		
+		
+		modifier = {
+			research_speed_factor = 0.10
+			industrial_capacity_factory = 0.35
+			industrial_capacity_dockyard = 0.75
+			consumer_goods_factor = -0.05
+			local_resources_factor = 1
+		}
+		
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	
+	
+	tis_navy_pride2 = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+			OR = {
+				original_tag = ENG
+				original_tag = JAP
+				original_tag = FRA
+				}
+		}
+		
+		
+		available = {#使用するための条件	
+				naval_strength_ratio = {
+					tag = USA
+					ratio > 2.5
+					}
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_war = yes
+			has_war_with = USA
+		}
+		
+		
+		fire_only_once = yes
+		days_remove = 90
+		
+		
+		
+		timeout_effect = {
+		}
+		
+		
+		
+		modifier = {
+			research_speed_factor = 0.10
+			industrial_capacity_factory = 0.35
+			industrial_capacity_dockyard = 0.75
+			consumer_goods_factor = -0.05
+			local_resources_factor = 1
+		}
+		
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	
+	tis_navy_pride3 = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+			OR = {
+			original_tag = ENG
+			original_tag = USA
+			original_tag = FRA
+			}
+		}
+		
+		
+		available = {#使用するための条件	
+				naval_strength_ratio = {
+					tag = JAP
+					ratio > 2.5
+					}
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_war = yes
+			has_war_with = JAP
+		}
+		
+		
+		fire_only_once = yes
+		days_remove = 90
+		
+		
+		
+		timeout_effect = {
+		}
+		
+		
+		
+		modifier = {
+			research_speed_factor = 0.10
+			industrial_capacity_factory = 0.35
+			industrial_capacity_dockyard = 0.75
+			consumer_goods_factor = -0.05
+			local_resources_factor = 1
+		}
+		
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+
+######	BRA
+	
+	bra_defend_mex = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+		}
+		
+		
+		available = {#使用するための条件	
+			OR = {
+			MEX = { surrender_progress> 0.80 }
+			MEX = { is_puppet = yes }
+			MEX = { exists = no }
+			MEX = { NOT = { has_war_with = USA } }
+			}
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_war = yes
+			has_war_with = USA
+			BRA = { is_ai = no }
+			MEX = { has_war_with = USA }
+			MEX = { is_faction_leader = yes }
+			MEX = { has_government = communism }
+			BRA = { has_government = fascism }
+			CUB = { is_in_faction_with = MEX }
+			BRA = { is_faction_leader = yes }
+		}
+		activation = {#ミッションカウント有効条件
+            has_war = yes
+			has_war_with = USA
+			BRA = { is_ai = no }
+			MEX = { has_war_with = USA }
+			MEX = { is_faction_leader = yes }
+			MEX = { has_government = communism }
+			BRA = { has_government = fascism }
+			CUB = { is_in_faction_with = MEX }
+			BRA = { is_faction_leader = yes }
+        }
+		
+		
+		fire_only_once = yes
+		is_good = yes
+		days_mission_timeout = 90
+		#days_remove = 90
+		
+		
+		
+		timeout_effect = {
+		if = { limit = { has_tech = last_battle }
+			set_technology = {
+				magic_power = 1
+				}
+			}
+		else = { 
+			set_technology = {
+				last_battle = 1
+				}
+			}
+			MEX = { country_event = { id = new_bra.32 } }
+		}
+		
+		
+		
+		modifier = {
+		}
+		
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+
+
+	
+	
+	
+	bra_defend_mex2 = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+			original_tag = BRA
+		}
+		
+		
+		available = {#使用するための条件
+			OR = {
+			MEX = { surrender_progress> 0.80 }
+			MEX = { is_puppet = yes }
+			MEX = { exists = no }
+			MEX = { NOT = { has_war_with = USA } }
+			}
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_war = yes
+			has_war_with = USA
+			BRA = { is_ai = yes }
+			MEX = { has_war_with = USA }
+			MEX = { is_faction_leader = yes }
+			MEX = { has_government = communism }
+			BRA = { has_government = fascism }
+			CUB = { is_in_faction_with = MEX }
+			BRA = { is_faction_leader = yes }
+		}
+		activation = {#ミッションカウント有効条件
+            has_war = yes
+			has_war_with = USA
+			BRA = { is_ai = yes }
+			MEX = { has_war_with = USA }
+			MEX = { is_faction_leader = yes }
+			MEX = { has_government = communism }
+			BRA = { has_government = fascism }
+			CUB = { is_in_faction_with = MEX }
+			BRA = { is_faction_leader = yes }
+        }
+		
+		
+		fire_only_once = yes
+		is_good = yes
+		days_mission_timeout = 75
+		#days_remove = 90
+		
+		
+		
+		timeout_effect = {
+		if = { limit = { has_tech = last_battle }
+			set_technology = {
+				magic_power = 1
+				}
+			}
+		else = { 
+			set_technology = {
+				last_battle = 1
+				}
+			}
+			MEX = { country_event = { id = new_bra.32 } }
+		}
+		
+		
+		
+		modifier = {
+		}
+		
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	
+}

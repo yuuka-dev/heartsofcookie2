@@ -1,0 +1,79 @@
+syuukyou_katsudou_res = {
+	icon = 9
+	sound_effect = "Martial_Law_Interface_Harsh_Quotas_Occupation"
+	
+	visible = {
+		OR = {
+			original_tag = ISR
+			original_tag = TUR
+			original_tag = IKD
+			}
+	}
+	
+	state_modifier = {
+		resistance_target 				= -0.75
+		required_garrison_factor 		= -0.50	
+		resistance_damage_to_garrison 	= -0.50	
+		compliance_gain 				= 0.25
+		local_factories 				= 0.25
+		local_resources 				= 0.25
+	}
+	
+	ai_will_do = {
+		# enabled if has damaged factories
+		# gets higher score if more are damaged
+		base = 1500
+	}
+}
+
+
+
+ALC_damare = {
+	icon = 9
+	sound_effect = "Martial_Law_Interface_Harsh_Quotas_Occupation"
+	
+	visible = {
+		original_tag = ITA
+	}
+	
+	state_modifier = {
+		resistance_target 				= -0.95
+		required_garrison_factor 		= -0.50	
+		resistance_damage_to_garrison 	= -0.50	
+		compliance_gain 				= -0.50
+		#local_factories 				= 0.25
+		#local_resources 				= 0.25
+	}
+	
+	ai_will_do = {
+		# enabled if has damaged factories
+		# gets higher score if more are damaged
+		base = 1500
+	}
+}
+
+
+
+TIS_kikaku = {
+	icon = 9
+	sound_effect = "Martial_Law_Interface_Harsh_Quotas_Occupation"
+	
+	visible = {
+		original_tag = ENG
+	}
+	
+	state_modifier = {
+		resistance_target 				= -0.50
+		required_garrison_factor 		= -0.75	
+		resistance_damage_to_garrison 	= -0.75	
+		compliance_gain 				= 0.85
+		#local_factories 				= 0.25
+		#local_resources 				= 0.25
+	}
+	
+	ai_will_do = {
+		# enabled if has damaged factories
+		# gets higher score if more are damaged
+		base = 1500
+	}
+}

@@ -1,0 +1,5235 @@
+focus_tree = {
+	id = newgerman_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = GER
+		}
+	}
+	
+	default = no
+
+	
+	#continuous_focus_position = { x = 40 y = 1200 }
+	
+	
+	
+	focus = {
+		id = GER_jyunbi2# MZ流再軍備計画１
+		icon = GFX_goal_mz
+		#prerequisite = { focus = GER_jyunbi }
+		x = 1
+		y = 0
+		cost = 10
+		#relative_position_id = GER_jyunbi
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			if = { limit = { 61 = { is_owned_and_controlled_by = GER } }
+				61 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 2
+						instant_build = yes
+					}
+				}
+				61 = {
+					add_building_construction = {
+						type = naval_base
+						level = 3
+						province = 321
+						instant_build = yes
+					}
+				}
+			}
+
+			if = { limit = { 59 = { is_owned_and_controlled_by = GER } }
+				59 = {
+						add_building_construction = {
+							type = infrastructure
+							level = 3
+							instant_build = yes
+						}
+				}
+      	59 = {
+					add_building_construction = {
+						type = naval_base
+						level = 4
+						province = 6325
+						instant_build = yes
+					}
+				}
+			}
+			
+			add_ideas = GERmz
+		}
+	search_filters = {FOCUS_FILTER_INDUSTRY}
+
+	}
+	
+	
+	focus = {
+		id = GER_mz1
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = GER_jyunbi2 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_jyunbi2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+				
+		}
+	}
+		
+		
+		
+	focus = {
+		id = GER_mz2
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = GER_jyunbi2 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_jyunbi2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+			}
+				
+		}
+
+
+
+	focus = {
+		id = GER_mz3
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = GER_mz1 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+			if = { limit = { 53 = { is_owned_and_controlled_by = GER } }
+				53 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 6
+						instant_build = yes
+					}
+				}
+			}
+			if = { limit = { 54 = { is_owned_and_controlled_by = GER } }
+				54 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 6
+						instant_build = yes
+					}
+				}
+			}
+			if = { limit = { 55 = { is_owned_and_controlled_by = GER } }
+				55 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 6
+						instant_build = yes
+					}
+				}
+			}
+				}
+				
+		}
+
+
+	focus = {
+		id = GER_mz4
+		icon = GFX_goal_generic_construction
+		prerequisite = { focus = GER_mz3 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			64 = { add_resource = { type = oil amount = 55 }}
+			64 = { add_resource = { type = rubber amount = 20 }}
+				}
+				
+		}
+
+
+	focus = {
+		id = GER_mz5
+		icon = GFX_goal_generic_position_armies
+		prerequisite = { focus = GER_mz4 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 2
+				uses = 2
+				category = electronics
+			}
+				}
+				
+		}
+		
+	focus = {
+		id = GER_mz6
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = GER_mz5 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mz6
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+	focus = {
+		id = GER_mz7
+		text = nuclear_effort_mob
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = GER_mz6 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 0.95
+				uses = 2
+				category = nuclear
+			}
+				}
+				
+		}
+		
+	focus = {
+		id = GER_mz8
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = GER_mz2 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = HOL
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = BEL
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}	
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = FRA
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}	
+				
+				
+				
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_mz9
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		prerequisite = { focus = GER_mz8 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_zaisan
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+	focus = {
+		id = GER_mz10
+		icon = GFX_goal_generic_production2
+		prerequisite = { focus = GER_mz9 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz9
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mz10
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+	focus = {
+		id = GER_mz11
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = GER_mz10 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mz11
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+	focus = {
+		id = GER_mz12
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = GER_mz11 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			remove_ideas = GER_mz10
+			add_ideas = GER_kaihatu2
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+	focus = {
+		id = GER_mz13
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = GER_mz4 focus = GER_mz9 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+				}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+				
+		}
+		
+		
+	focus = {
+		id = GER_mz14
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = GER_mz13 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+				}
+				
+		}
+		
+	focus = {
+		id = GER_mz15
+		icon = GFX_goal_mz
+		prerequisite = { focus = GER_mz14 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = mz_power
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+	
+
+######################################################################################
+
+	
+	focus = {
+		id = GER_jyunbi3# AZS流再軍備計画1
+		icon = GFX_goal_azs
+		#prerequisite = { focus = GER_jyunbi }
+		x = 8
+		y = 0
+		cost = 10
+		#relative_position_id = GER_jyunbi
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			add_ideas = GERazs
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+}	
+
+
+
+
+	focus = {
+		id = GER_azs1
+		icon = GFX_goal_generic_axis_build_infantry
+		prerequisite = { focus = GER_jyunbi3 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_jyunbi3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 2
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs2
+		icon = GFX_goal_generic_build_tank
+		prerequisite = { focus = GER_jyunbi3 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_jyunbi3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_azs2
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs3
+		icon = GFX_goal_generic_build_tank
+		prerequisite = { focus = GER_azs1 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_azs3
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs4
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = GER_azs1 focus = GER_azs2}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mikan
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs5
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = GER_jyunbi3 }
+		prerequisite = { focus = GER_umi1}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = GER_jyunbi3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_azs5
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs6
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = GER_azs3 focus = GER_azs4}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1.5
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs7
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = GER_azs3 focus = GER_azs4}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.5
+				uses = 2
+				category = armor
+			}
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs8
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = GER_azs7 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			army_experience = 100
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs9
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = GER_azs7 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs10
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = GER_azs8 focus = GER_azs9 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_kikou
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+		
+	focus = {
+		id = GER_azs11
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = { focus = GER_azs10 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_azs11
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+		
+		
+	focus = {
+		id = GER_azs12
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = GER_azs6 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			air_experience = 100
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs13
+		icon = GFX_goal_generic_wolf_pack
+		prerequisite = { focus = GER_azs5 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = sub_op_bonus
+				bonus = 1.5
+				uses = 2
+				technology = convoy_interdiction_ti
+				technology = unrestricted_submarine_warfare
+				technology = wolfpacks
+				technology = advanced_submarine_warfare
+				technology = combined_operations_raiding
+			}
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs14
+		icon = GFX_goal_generic_air_naval_bomber
+		prerequisite = { focus = GER_azs5 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = the_long_lance
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+#####################################################################################################################
+
+
+	focus = {
+		id = GER_azs_mz1
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = { focus = GER_azs3 }
+		prerequisite = { focus = GER_mz8 }
+		x = 2
+		y = 1
+		cost =5
+		relative_position_id = GER_mz8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = GER_itary8_tt
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs_mz2
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = GER_azs_mz1 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs_mz1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_azs_mz2
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs_mz3
+		icon = GFX_focus_eng_expose_the_belly_of_the_bear
+		prerequisite = { focus = GER_azs12 }
+		prerequisite = { focus = GER_azs_mz2 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs_mz2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_azs_mz3
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+		
+	focus = {
+		id = GER_azs_mz4
+		icon = GFX_focus_usa_build_the_pentagon
+		prerequisite = { focus = GER_azs_mz3 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs_mz3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = GER_azs_mz4_tt
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_azs_mz5
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = GER_azs_mz3 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs_mz3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_azs_mz5
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+
+
+
+
+
+	
+######################################################################################################################	
+	focus = {
+		id = GER_umi1
+		icon = GFX_goal_mgryuh
+		x = 14
+		y = 0
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+
+		available_if_capitulated = yes
+
+		bypass = {
+			custom_trigger_tooltip =  {
+				tooltip = naval_effort_tt
+				NOT = {
+					any_owned_state = {
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
+						}
+					}
+				}
+			}
+		}
+
+		complete_tooltip = {
+			every_state = {
+				limit = {	has_state_flag = GER_naval_rearmament_2dockyards }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			every_state = {
+				limit = {	has_state_flag = GER_naval_rearmament_1dockyard }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					dockyard > 0
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = GER_naval_rearmament_2dockyards
+			}
+			random_owned_controlled_state = {
+				limit = {
+					dockyard > 0
+					free_building_slots = {
+						building = dockyard
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = GER_naval_rearmament_1dockyard
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = GER_mgryuh1
+		icon = GFX_goal_generic_navy_carrier
+		prerequisite = { focus = GER_umi1 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_umi1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			navy_experience = 100
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 1
+				category = cv_tech
+			}
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_mgryuh2
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = GER_mgryuh1 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mgryuh1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = dd_tech
+			}
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_mgryuh3
+		icon = GFX_goal_generic_navy_submarine
+		prerequisite = { focus = GER_mgryuh1 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mgryuh1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 1
+				category = ss_tech
+			}
+				}
+				
+		}
+		
+		
+		
+	focus = {
+		id = GER_mgryuh4
+		icon = GFX_goal_demand_sudetenland
+		prerequisite = { focus = GER_mgryuh2 }
+		prerequisite = { focus = GER_azs14 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_azs14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mgryuh4
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+		
+	focus = {
+		id = GER_mgryuh5
+		icon = GFX_goal_continuous_naval_production
+		prerequisite = { focus = GER_mgryuh2 focus = GER_mgryuh3 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mgryuh2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mgryuh5
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+	focus = {
+		id = GER_mgryuh6
+		icon = GFX_focus_generic_navy_battleship2
+		prerequisite = { focus = GER_mgryuh5 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mgryuh5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+				}
+				
+		}
+		
+		
+	focus = {
+		id = GER_mgryuh7
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = GER_mgryuh6 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mgryuh6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mgryuh7
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+	
+	
+#################################################################################################	
+	
+	
+	focus = {
+		id = GER_udk#UDK姉妹再計画
+		icon = GFX_goal_udk
+		mutually_exclusive = { focus = GER_marina }
+		x = 40
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = GER_jyunbi5# 魔法使いの本格的導入
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = GER_udk }
+		mutually_exclusive = { focus = GER_udk4 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_jyunbi5
+			custom_effect_tooltip = GER_jyunbi5_tt
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+			
+	focus = {#
+		id = GER_udk5#マリアリルート
+		icon = GFX_goal_gmariari
+		prerequisite = { focus = GER_jyunbi5 }
+		mutually_exclusive = { focus = GER_udk6 focus = GER_udk_ru1 focus = GER_udk_ru2 }
+		available = {
+			is_in_faction = no
+		}
+		x = -6
+		y = 1
+		cost = 10
+		relative_position_id = GER_jyunbi5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+				add_political_power = 300
+			ITA = { country_event = { id = hoc_ger.11 days = 1 } }
+			set_rule = { can_create_factions = yes }
+				create_faction = Axis
+				ITA = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = ITA modifier = nakayoshi }			
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+	
+
+
+	
+			
+	focus = {#
+		id = GER_mariari1#マリアリルート
+		icon = GFX_goal_nfalc1
+		prerequisite = { focus = GER_udk5 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		available = {
+			is_in_faction_with = ITA
+		}
+		x = 6
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 150
+		army_experience = 100
+		navy_experience = 100
+		air_experience = 100
+		add_timed_idea = {idea = kenkyuu days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari2#マリアリルート
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = GER_udk5 focus = GER_udk_ru2 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_stability = 0.25
+			add_war_support = 0.50
+		}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari3#マリアリルート
+		icon = GFX_goal_continuous_air_production
+		prerequisite = { focus = GER_mariari1 }
+		mutually_exclusive = { focus = GER_mariari4 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari1
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = cas_bomber
+			}
+			hidden_effect = {
+				set_rule = { can_use_kamikaze_pilots = yes }
+			}
+			custom_effect_tooltip = kamikaze_focus_tooltip
+		}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari4#マリアリルート
+		icon = GFX_focus_prc_infiltration
+		prerequisite = { focus = GER_mariari1 }
+		mutually_exclusive = { focus = GER_mariari3 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari1
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = GER_mariari_idea
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#
+		id = GER_mariari5#マリアリルート
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = GER_mariari3 focus = GER_mariari4}
+		mutually_exclusive = {}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_research_slot = 1	
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari6#マリアリルート
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = GER_mariari2 }
+		mutually_exclusive = {}
+		available = {
+			AUS = { exists = yes 
+					is_in_faction = no }
+			has_war = no
+			
+		}	
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari2
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_threat = 6
+				AUS = { country_event = { id = hoc_ger.14 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari7#マリアリルート
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = GER_mariari2 }
+		mutually_exclusive = {}
+		available = {
+			CZE = { exists = yes }
+			has_war = no			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari2
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_threat = 10
+				CZE = { country_event = { id = hoc_ger.17 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari8#マリアリルート
+		icon = GFX_goal_generic_more_territorial_claims
+		prerequisite = { focus = GER_udk5 }
+		mutually_exclusive = {}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_sp days = 90}	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari9#マリアリルート
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = GER_mariari8 }
+		mutually_exclusive = {}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari8
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = POL
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 7
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 7
+						}
+					}
+				}
+				
+		}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari10#マリアリルート
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = GER_mariari6 focus = GER_mariari7 focus = GER_mariari9}
+		mutually_exclusive = {}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari9
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_political_power = 350
+			set_stability = 1
+			set_war_support = 1		
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari11#マリアリルート
+		icon = GFX_focus_attack_france
+		prerequisite = { focus = GER_mariari10 focus = GER_udk_ru6 }
+		mutually_exclusive = {}
+		available = { is_puppet = no }
+		bypass = {
+			OR = {
+				has_war_with = FRA
+				NOT = { country_exists = FRA }
+				GER = { is_in_faction_with = FRA }
+				FRA = { is_in_faction_with = GER }
+			}
+		}
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				declare_war_on = {type = annex_everything target = FRA}	
+					hidden_effect = {
+					add_threat = 55 
+					country_event = { id = HoC_super.1}
+					}
+				if = { limit = { ITA = { is_in_faction_with = GER } }
+					ITA = { country_event = { id = h_ita.158 days = 3 } }
+				}
+				if = { limit = { ROM = { is_in_faction_with = GER } }
+					ROM = { country_event = { id = h_ita.158 days = 7 } }
+				}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari12#マリアリルート
+		icon = GFX_focus_hol_abandon_the_gold_standard
+		prerequisite = { focus = GER_mariari10 }
+		mutually_exclusive = {}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_political_power = 350
+				army_experience = 250	
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari13#マリアリルート
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = GER_mariari11 }
+		mutually_exclusive = {}
+		available = { is_puppet = no }
+		x = 0
+		y = 1
+		cost = 0.5
+		relative_position_id = GER_mariari11
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				declare_war_on = {type = annex_everything target = BEL}
+			declare_war_on = {type = annex_everything target = HOL}
+			declare_war_on = {type = annex_everything target = LUX}
+			hidden_effect = { add_threat = 100 }
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari14#マリアリルート
+		icon = GFX_focus_ger_reichskommisariats
+		prerequisite = { focus = GER_mariari13 }
+		mutually_exclusive = {}
+		x = -1
+		y = 1
+		cost = 3
+		relative_position_id = GER_mariari13
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_timed_idea = {idea = ger_mission3_sp days = 80}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari15#マリアリルート
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = { focus = GER_mariari13 }
+		mutually_exclusive = {}
+		x = 1
+		y = 1
+		cost = 3
+		relative_position_id = GER_mariari13
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				load_oob = itten_udk64
+				}
+			custom_effect_tooltip = GER_mariari15_tt
+		}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari16#マリアリルート
+		icon = GFX_goal_generic_forceful_treaty
+		prerequisite = { focus = GER_mariari13 }
+		mutually_exclusive = {}
+		available = {
+			has_government = fascism
+		}
+		x = 2
+		y = 3
+		cost = 10
+		relative_position_id = GER_mariari13
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_country_leader_trait = udk2
+		}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari17#マリアリルート
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = GER_mariari16 focus = GER_udk_ru25}
+		mutually_exclusive = {focus = GER_mariari18}
+		available = {
+			BRA = { has_government = fascism }
+		}
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari16
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				BRA = { country_event = { id = hoc_ger.20 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari18#マリアリルート
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = GER_mariari16 }
+		mutually_exclusive = {focus = GER_mariari17}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari16
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari19#マリアリルート
+		icon = GFX_goal_generic_amphibious_assault
+		prerequisite = { focus = GER_mariari17 }
+		mutually_exclusive = {}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari17
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_kyousyuu	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari20#マリアリルート
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = GER_mariari17 }
+		mutually_exclusive = {}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari17
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = gyokusai_sp days = 60}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#
+		id = GER_mariari21#マリアリルート
+		icon = GFX_focus_generic_strike_at_democracy3
+		prerequisite = { focus = GER_mariari19 focus = GER_mariari20}
+		mutually_exclusive = {}
+		available = {
+			is_puppet = no 
+			country_exists = USA
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari19
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				declare_war_on = {type = annex_everything target = USA}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari23#マリアリルート
+		icon = GFX_goal_nfalc2
+		prerequisite = { focus = GER_mariari18 }
+		mutually_exclusive = {}
+		available = {
+			ITA = { is_in_faction_with = GER }
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari18
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				BRA = { country_event = { id = hoc_ger.23 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+			
+			
+	focus = {#
+		id = GER_mariari24#マリアリルート
+		icon = GFX_goal_gmariari
+		prerequisite = { focus = GER_mariari23}
+		mutually_exclusive = {}
+		available = {
+			BRA = { exists = yes }
+			is_puppet = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari23
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				declare_war_on = {type = annex_everything target = BRA}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+	focus = {#
+		id = GER_mariari25#マリアリルート
+		icon = GFX_focus_RAJ_all_india_forward_bloc
+		prerequisite = { focus = GER_mariari12}
+		mutually_exclusive = { focus = GER_mariari26}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari12
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_threat = 5
+				add_political_power = 200
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+	focus = {#
+		id = GER_mariari26#マリアリルート
+		icon = GFX_focus_eng_move_to_secure_the_dominions
+		prerequisite = { focus = GER_mariari12}
+		prerequisite = { focus = GER_mariari5}
+		mutually_exclusive = { focus = GER_mariari25}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari12
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				RAJ = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = RAJ modifier = nakayoshi }
+				army_experience = 75
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			
+			add_ai_strategy = {
+				type = alliance
+				id = RAJ
+				value = 200
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = RAJ
+				value = 200
+				}
+		}
+			}
+			
+
+			
+	focus = {#
+		id = GER_mariari29#マリアリルート
+		icon = GFX_goal_ghard
+		prerequisite = { focus = GER_mariari25 focus = GER_mariari26}
+		mutually_exclusive = {}
+		available = { is_puppet = no }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari25
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = TUR}
+			declare_war_on = {type = annex_everything target = ISR}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+	focus = {#
+		id = GER_mariari30#マリアリルート
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = GER_mariari29}
+		mutually_exclusive = {}
+		available = {
+		has_completed_focus = GER_mariari25
+		RAJ = { exists = yes }
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari29
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = RAJ}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+	focus = {#
+		id = GER_mariari31#マリアリルート
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = GER_mariari29}
+		mutually_exclusive = {}
+		available = {
+		BNK = { exists = yes }
+		is_puppet = no
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mariari29
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = BNK}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+##########################################################################################################			
+		focus = {#まーずたいさルート
+		id = GER_udk6#
+		icon = GFX_goal_mz
+		prerequisite = { focus = GER_jyunbi5 }
+		mutually_exclusive = { focus = GER_udk5 focus = GER_udk_ru1 focus = GER_udk_ru2 }
+		x = 6
+		y = 1
+		cost = 10
+		relative_position_id = GER_jyunbi5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		hidden_effect = {
+			set_politics = {
+				ruling_party = democratic
+			}
+			set_popularities = {
+					democratic = 95
+					fascism = 5
+					}
+			add_stability = -0.25
+			add_war_support = -0.25
+			
+			
+			}
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = no
+				}
+				ENG = { country_event = { id = new_ENG.9 days = 2 } }
+			
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+			
+	focus = {#
+		id = GER_mz_tis1#まーずたいさルート
+		icon = GFX_focus_chi_reach_out_to_france
+		prerequisite = { focus = GER_udk6}
+		mutually_exclusive = {}
+		available = { FRA = { exists = yes has_government = democratic } }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk6
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				FRA = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = FRA modifier = nakayoshi }
+				
+			add_ai_strategy = {
+				type = alliance
+				id = FRA
+				value = 200
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = FRA
+				value = 200
+				}
+			FRA = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+		}
+			}
+			
+	focus = {#
+		id = GER_mz_tis2#まーずたいさルート
+		icon = GFX_focus_chi_british_cooperation
+		prerequisite = { focus = GER_udk6}
+		mutually_exclusive = {}
+		available = { ENG = { exists = yes has_government = democratic } }
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk6
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				ENG = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = ENG modifier = nakayoshi }
+				
+			add_ai_strategy = {
+				type = alliance
+				id = ENG
+				value = 200
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = ENG
+				value = 200
+				}
+			ENG = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+		}
+			}
+			
+	focus = {#
+		id = GER_mz_tis3#まーずたいさルート
+		icon = GFX_focus_generic_army_tanks2
+		prerequisite = { focus = GER_mz_tis1}
+		mutually_exclusive = {}
+		available = { is_in_faction_with = FRA }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis1
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = GER_mz_tis3
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#
+		id = GER_mz_tis4#まーずたいさルート
+		icon = GFX_focus_generic_military_academy
+		prerequisite = { focus = GER_mz_tis1}
+		mutually_exclusive = {}
+		available = { is_in_faction_with = FRA }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis1
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mz_tis4	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+			
+	focus = {#
+		id = GER_mz_tis5#まーずたいさルート
+		icon = GFX_focus_chi_flying_tigers
+		prerequisite = { focus = GER_mz_tis2}
+		mutually_exclusive = {}
+		available = { is_in_faction_with = ENG }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis2
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = ENG_tis9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+			
+	focus = {#
+		id = GER_mz_tis6#まーずたいさルート
+		icon = GFX_focus_eng_unite_the_anglosphere
+		prerequisite = { focus = GER_mz_tis2}
+		mutually_exclusive = {}
+		available = { is_in_faction_with = ENG }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis2
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = GER_tis_idea
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#
+		id = GER_mz_tis7#まーずたいさルート
+		icon = GFX_focus_generic_anti_fascist_diplomacy
+		prerequisite = { focus = GER_udk6}
+		mutually_exclusive = {}
+		x = 0
+		y = 3
+		cost = 10
+		relative_position_id = GER_udk6
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = GER_mz_tis7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#
+		id = GER_mz_tis8#まーずたいさルート
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = GER_mz_tis7}
+		mutually_exclusive = {}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis7
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_research_slot = 1	
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+			}
+			
+	focus = {#
+		id = GER_mz_tis9#まーずたいさルート
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = GER_mz_tis7}
+		mutually_exclusive = {}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis7
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_stability = 0.50
+				add_war_support = 0.50
+				add_political_power = 100
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+	#focus = {#
+	#	id = GER_mz_tis10#まーずたいさルート
+	#	icon = GFX_focus_usa_guarantee_the_american_dream
+	#	prerequisite = { focus = GER_mz_tis8}
+	#	mutually_exclusive = {}
+	#	x = -1
+	#	y = 1
+	#	cost = 10
+	#	relative_position_id = GER_mz_tis8
+	#	ai_will_do = {
+	#		factor = 20
+	#	}
+	#	
+	#	completion_reward = {
+	#			
+	#	}
+	#		}
+	#		
+	#focus = {#
+	#	id = GER_mz_tis11#まーずたいさルート
+	#	icon = GFX_goal_generic_trade
+	#	prerequisite = { focus = GER_mz_tis8}
+	#	mutually_exclusive = {}
+	#	x = 1
+	#	y = 1
+	#	cost = 10
+	#	relative_position_id = GER_mz_tis8
+	#	ai_will_do = {
+	#		factor = 20
+	#	}
+	#	
+	#	completion_reward = {
+	#			
+	#	}
+	#		}
+			
+	focus = {#
+		id = GER_mz_tis12#まーずたいさルート
+		icon = GFX_goal_nfalc1
+		prerequisite = { focus = GER_mz_tis9}
+		mutually_exclusive = {focus = GER_mz_tis13}
+		available = { ITA = { exists = yes } }
+		bypass = { ITA = { exists = no } }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis9
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				ITA = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = ITA modifier = nakayoshi }
+				
+			add_ai_strategy = {
+				type = alliance
+				id = ITA
+				value = 200
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = ITA
+				value = 200
+				}
+			ITA = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 75
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 50
+						}
+				}
+		}
+			}
+			
+	focus = {#
+		id = GER_mz_tis13#まーずたいさルート
+		icon = GFX_goal_nfalc2
+		prerequisite = { focus = GER_mz_tis9}
+		mutually_exclusive = {focus = GER_mz_tis12}
+		available = { ITA = { exists = yes } }
+		bypass = { ITA = { exists = no } }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis9
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				ITA = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = ITA modifier = daikirai }
+				
+			add_ai_strategy = {
+				type = antagonize
+				id = ITA
+				value = 200
+				}
+			ITA = { add_ai_strategy = {
+						type = antagonize
+						id = GER
+						value = 500
+						}
+				}
+		}
+			}
+			
+			
+	focus = {#
+		id = GER_mz_tis14#まーずたいさルート
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = GER_mz_tis12}
+		#mutually_exclusive = {focus = GER_mz_tis12}
+		available = { GER = { is_in_faction_with = ENG } ITA = { is_in_faction = no } }
+		bypass = { OR = { ITA = { exists = no } ITA = { is_in_faction = yes } } }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis12
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			ITA = { country_event = { id = hoc_ger.24 days = 1 } }	
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+			
+	focus = {#
+		id = GER_mz_tis15#まーずたいさルート
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = GER_mz_tis13}
+		#mutually_exclusive = {focus = GER_mz_tis13}
+		available = { NOT = { is_in_faction_with = GER } ITA = { exists = yes } }
+		bypass = { ITA = { exists = no } }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis13
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = ITA}	
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+	focus = {#
+		id = GER_mz_tis16#まーずたいさルート
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = GER_mz_tis14}
+		#mutually_exclusive = {focus = GER_mz_tis14}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis14
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SWI}	
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+			
+	focus = {#
+		id = GER_mz_tis17#まーずたいさルート
+		icon = GFX_goal_generic_neutrality_focus
+		prerequisite = { focus = GER_mz_tis14 focus = GER_mz_tis15}
+		#mutually_exclusive = {focus = GER_mz_tis14}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis14
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_political_power = 300 
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+			
+	focus = {#
+		id = GER_mz_tis18#まーずたいさルート
+		icon = GFX_focus_chi_mission_to_the_us
+		prerequisite = { focus = GER_mz_tis17 }
+		available = { USA = { exists = yes } }
+		mutually_exclusive = {focus = GER_mz_tis19}
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis17
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				USA = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = USA modifier = nakayoshi }
+				
+			add_ai_strategy = {
+				type = alliance
+				id = USA
+				value = 200
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = USA
+				value = 200
+				}
+			USA = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 75
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 50
+						}
+				}
+		}
+			}
+			
+	focus = {#
+		id = GER_mz_tis19#まーずたいさルート
+		icon = GFX_focus_generic_strike_at_democracy3
+		prerequisite = { focus = GER_mz_tis17 }
+		mutually_exclusive = {focus = GER_mz_tis18}
+		available = { USA = { exists = yes } }
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis17
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				USA = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = USA modifier = daikirai }
+				
+			add_ai_strategy = {
+				type = antagonize
+				id = USA
+				value = 200
+				}
+			USA = { add_ai_strategy = {
+						type = antagonize
+						id = GER
+						value = 500
+						}
+				}
+		}
+			}
+			
+			
+	focus = {#
+		id = GER_mz_tis20#まーずたいさルート
+		icon = GFX_goal_generic_oil_refinery
+		prerequisite = { focus = GER_mz_tis18 }
+		#mutually_exclusive = {focus = GER_mz_tis18}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis18
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			random_owned_state = { add_resource = { type = steel amount = 40 }}
+		random_owned_state = { add_resource = { type = oil amount = 40 }}
+		random_owned_state = { add_resource = { type = rubber amount = 40 }}
+		random_owned_state = { add_resource = { type = tungsten amount = 40 }}
+		random_owned_state = { add_resource = { type = aluminium amount = 40 }}	
+		}
+			}
+			
+	focus = {#
+		id = GER_mz_tis21#まーずたいさルート
+		icon = GFX_goal_generic_production2
+		prerequisite = { focus = GER_mz_tis18 }
+		#mutually_exclusive = {focus = GER_mz_tis18}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis18
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = kenkyuu days = 90}	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+			
+	focus = {#
+		id = GER_mz_tis22#まーずたいさルート
+		text = secret_weapons_mob
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = GER_mz_tis18 }
+		#mutually_exclusive = {focus = GER_mz_tis18}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis18
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+		}
+			}
+			
+	focus = {#
+		id = GER_mz_tis23#まーずたいさルート
+		icon = GFX_focus_attack_japan
+		prerequisite = { focus = GER_mz_tis20  focus = GER_mz_tis21 focus = GER_mz_tis22}
+		#mutually_exclusive = {focus = GER_mz_tis20}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis21
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = JAP}	
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+			
+	focus = {#
+		id = GER_mz_tis24#まーずたいさルート
+		icon = GFX_focus_hol_war_on_pacifism
+		prerequisite = { focus = GER_mz_tis19 }
+		#mutually_exclusive = {focus = GER_mz_tis20}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis19
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mz_tis24	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#
+		id = GER_mz_tis25#まーずたいさルート
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = GER_mz_tis24 }
+		#mutually_exclusive = {focus = GER_mz_tis20}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis24
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mz_tis25	
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#
+		id = GER_mz_tis26#まーずたいさルート
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = GER_mz_tis25 }
+		#mutually_exclusive = {focus = GER_mz_tis20}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_mz_tis25
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = USA}		
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+
+			
+##################################################################################################	
+	focus = {#防共協定
+		id = GER_udk4#
+		icon = GFX_focus_eng_crush_the_dream
+		prerequisite = { focus = GER_udk }
+		mutually_exclusive = { focus = GER_jyunbi5 }
+		available = { has_global_flag = niconico_del }
+		x = -16
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_political_power = 200
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+		
+		
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru1#
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		prerequisite = { focus = GER_udk4 }
+		mutually_exclusive = { focus = GER_udk6 focus = GER_udk5 focus = GER_udk_ru2 }
+		available = { SOV = { exists = yes } }
+		x = -5
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk4
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_political_power = 200
+			hidden_effect = {
+				if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 51000
+			}
+			else = {
+				remove_unit_leader = 1000
+				}
+				if = {
+					limit = {
+					difficulty > 3
+					is_ai = yes 
+					}
+					
+					}
+				else_if = {
+					limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+				}
+					else = {
+				
+				
+				
+				create_field_marshal = {
+					name = "GER_UDK3"
+					portrait_path = GFX_portrait_GER_udk4
+					traits = { defensive_doctrine offensive_doctrine }
+					skill = 86
+					attack_skill = 92
+					defense_skill = 67
+					planning_skill = 100
+					logistics_skill = 69
+					}
+				country_event = { id = h_weapon.1 }
+				create_country_leader = {
+					name = "GER_UDK2"
+					desc = "POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC"
+					picture = "udk4.dds"
+					expire = "1965.1.1"
+					ideology = nazism
+					traits = {
+						udk1
+						}
+				
+					}
+					
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+
+			
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru11#
+		icon = GFX_focus_ger_great_red_menace
+		prerequisite = { focus = GER_udk_ru1 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru1
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				SOV = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = SOV modifier = nakayoshi }
+				
+			add_ai_strategy = {
+				type = alliance
+				id = SOV
+				value = 200
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = SOV
+				value = 200
+				}
+			SOV = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 75
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 50
+						}
+				}
+		}
+}
+			
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru12#
+		icon = GFX_focus_generic_join_comintern
+		prerequisite = { focus = GER_udk_ru11 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru11
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = sov_revo
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru13#
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = GER_udk_ru11 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru11
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				army_experience = 150
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru14#
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		prerequisite = { focus = GER_udk_ru12  focus = GER_udk_ru13}
+		available = { GER = { is_in_faction = no } SOV = { is_in_faction = yes exists = yes } }
+		#mutually_exclusive = { focus = GER_udk6 }
+		bypass = { is_in_faction_with = SOV }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru12
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			SOV = { country_event = { id = hoc_ger.28 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+			
+			
+	focus = {#
+		id = GER_udk_ru_new1#マリアリルート
+		text = GER_mariari6
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = GER_udk_ru14 }
+		mutually_exclusive = {}
+		available = {
+			AUS = { exists = yes 
+					is_in_faction = no }
+			has_war = no
+			
+		}	
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru14
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_threat = 5
+				AUS = { country_event = { id = hoc_ger.14 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+			
+			
+	focus = {#
+		id = GER_udk_ru_new2#マリアリルート
+		text = GER_mariari7
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = GER_udk_ru_new1 }
+		mutually_exclusive = {}
+		available = {
+			CZE = { exists = yes }
+			has_war = no			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru_new1
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_threat = 10
+				CZE = { country_event = { id = hoc_ger.17 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru15#
+		icon = GFX_focus_attack_france
+		prerequisite = { focus = GER_udk_ru14 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		available = { is_puppet = no }
+		bypass = {
+			OR = {
+				has_war_with = FRA
+				NOT = { country_exists = FRA }
+				GER = { is_in_faction_with = FRA }
+				FRA = { is_in_faction_with = GER }
+			}
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru14
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				declare_war_on = {type = annex_everything target = FRA}	
+					hidden_effect = {
+					add_threat = 50
+					country_event = { id = HoC_super.1}
+					}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		search_filters = {FOCUS_FILTER_STABILITY}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru16#
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = GER_udk_ru14 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		available = { SOV = { is_in_faction_with = GER } }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru14
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+					type = infrastructure
+					level = 5
+					instant_build = yes
+				}
+
+			}
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+		}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru17#
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = GER_udk_ru15 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		available = { is_puppet = no }
+		x = 0
+		y = 1
+		cost = 1
+		relative_position_id = GER_udk_ru15
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				declare_war_on = {type = annex_everything target = BEL}
+			declare_war_on = {type = annex_everything target = HOL}
+			declare_war_on = {type = annex_everything target = LUX}
+			hidden_effect = { add_threat = 25 }
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru18#
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = GER_udk_ru16 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru16
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru19#
+		icon = GFX_focus_RAJ_seek_help_from_soviet
+		prerequisite = { focus = GER_udk_ru18 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru18
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = RAJ}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru20#
+		icon = GFX_goal_generic_soviet_construction
+		prerequisite = { focus = GER_udk_ru18 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru18
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru21#
+		icon = GFX_focus_attack_japan
+		prerequisite = { focus = GER_udk_ru19 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru19
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = JAP}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru22#
+		icon = GFX_goal_continuous_increase_nu
+		prerequisite = { focus = GER_udk_ru20 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru20
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_political_power = 750
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru23#
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = GER_udk_ru22 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru22
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = TUR}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru24#
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = GER_udk_ru22 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru22
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = ROM}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+			
+	focus = {#ウヅキ=レウ
+		id = GER_udk_ru25#
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		prerequisite = { focus = GER_udk_ru22 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru22
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = SOV_highpower
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+########################################################################################################			
+	focus = {#独ソ戦
+		id = GER_udk_ru2#
+		icon = GFX_goal_anti_comintern_pact
+		prerequisite = { focus = GER_udk4 }
+		mutually_exclusive = { focus = GER_udk6 focus = GER_udk5 focus = GER_udk_ru1 }
+		x = 5
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk4
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_political_power = 300
+			ITA = { country_event = { id = hoc_ger.11 days = 1 } }
+			set_rule = { can_create_factions = yes }
+				create_faction = Axis
+				ITA = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = ITA modifier = nakayoshi }
+				hidden_effect = {
+				
+					if = {
+					limit = {
+					difficulty > 3
+					is_ai = yes 
+					}
+					
+					}
+				else_if = {
+					limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+				}
+					else = {
+			create_country_leader = {
+					name = "GER_UDK4"
+					desc = "POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC"
+					picture = "udk2.dds"
+					expire = "1965.1.1"
+					ideology = nazism
+					traits = {
+						udk1
+						}
+				
+					}
+				if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 51000
+			}
+			else = {
+				remove_unit_leader = 1000
+				}
+				create_field_marshal = {
+					name = "GER_UDK5"
+					portrait_path = GFX_portrait_GER_udk2
+					traits = { defensive_doctrine offensive_doctrine }
+					skill = 86
+					attack_skill = 92
+					defense_skill = 67
+					planning_skill = 100
+					logistics_skill = 69
+					}
+				country_event = { id = h_weapon.1 }
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+			
+	focus = {#独ソ戦
+		id = GER_udk_ru3#
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = GER_udk_ru2 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru2
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			SOV = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = SOV modifier = daikirai }
+				
+			add_ai_strategy = {
+				type = antagonize
+				id = SOV
+				value = 200
+				}
+			SOV = { add_ai_strategy = {
+						type = antagonize
+						id = GER
+						value = 500
+						}
+				}
+		}
+			}
+			
+			
+	focus = {#独ソ戦
+		id = GER_udk_ru4#
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = GER_udk_ru3 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = SOV
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+			}
+			
+	focus = {#独ソ戦
+		id = GER_udk_ru5#
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = GER_udk_ru3 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_udk_ru5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#独ソ戦
+		id = GER_udk_ru6#
+		icon = GFX_focus_attack_soviet
+		prerequisite = { focus = GER_udk_ru4 focus = GER_udk_ru5}
+		#mutually_exclusive = { focus = GER_udk6 }
+		bypass = { has_war_with = SOV }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru4
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = SOV}
+			add_ai_strategy = {
+				type = antagonize
+				id = SOV
+				value = 200
+				}
+			add_ai_strategy = {
+		type = declare_war
+		id = "SOV"
+		value = 500
+	}
+		}
+	search_filters = {FOCUS_FILTER_ANNEXATION}
+			}
+			
+			
+	focus = {#独ソ戦
+		id = GER_udk_ru7#
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = GER_udk_ru6 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = -1
+		y = 1
+		cost = 1
+		relative_position_id = GER_udk_ru6
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = sisyu_sp days = 60}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#独ソ戦
+		id = GER_udk_ru8#
+		icon = GFX_focus_eng_imperial_federation
+		prerequisite = { focus = GER_udk_ru7 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = 0
+		y = 1
+		cost = 1
+		relative_position_id = GER_udk_ru7
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = gyokusai_sp days = 60} 
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#独ソ戦
+		id = GER_udk_ru9#
+		icon = GFX_focus_ger_reichskommisariats
+		prerequisite = { focus = GER_udk_ru8 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = -1
+		y = 1
+		cost = 3
+		relative_position_id = GER_udk_ru8
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = ger_mission3_sp days = 120}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+	focus = {#独ソ戦
+		id = GER_udk_ru10#
+		icon = GFX_focus_ger_revive_kaiserreich
+		prerequisite = { focus = GER_udk_ru8 }
+		#mutually_exclusive = { focus = GER_udk6 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_udk_ru8
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = last_ger_attack days = 365}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+	
+##################################################################################################	
+	
+	
+	
+	focus = {
+		id = GER_marina#マリナ復活
+		icon = GFX_focus_ger_return_of_the_kaiser
+		mutually_exclusive = { focus = GER_udk }
+		x = 65
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_political_power = 350
+			add_stability = -0.45
+			add_war_support = -0.45
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = GER_marina2#マリナ復活
+		icon = GFX_focus_eng_move_to_secure_the_dominions
+		prerequisite = { focus = GER_marina }
+		#mutually_exclusive = { focus = GER_udk }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_marina
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = maina_dubaff
+				create_country_leader = {
+					name = "GER_MARINA"
+					desc = "POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC"
+					picture = "mrn.dds"
+					expire = "1965.1.1"
+					ideology = oligarchism
+					traits = {
+						udk1
+						}
+					}
+				set_politics = {
+					ruling_party = neutrality
+					}
+				set_popularities = {
+					neutrality = 100
+				}
+			hidden_effect = {
+				remove_ideas = joseph_goebbels
+				news_event = { hours = 1 id = news2.85 }
+				}	
+					}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_STABILITY}
+					
+}
+
+
+	focus = {
+		id = GER_newmarina1
+		icon = GFX_goal_nfalc1
+		prerequisite = { focus = GER_marina2 }
+		mutually_exclusive = { focus = GER_newmarina2 }
+		available = {
+			ITA = { exists = yes }
+			NOT = { ITA = { has_war_with = GER } }
+			ITA = { has_government = fascism }
+			ITA = { is_in_faction = no }
+			is_in_faction = no
+			}
+		bypass = {
+			OR = {
+				ITA = { exists = no }
+				ITA = { is_in_faction = yes }
+				ITA = { has_war_with = GER }
+				}
+			}
+		x = -5
+		y = 1
+		cost = 10
+		relative_position_id = GER_marina2
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			ITA = { country_event = { id = hoc_ger.32 days = 0 } }
+			ITA = {
+					add_ai_strategy = {
+						type = antagonize
+						id = GER
+						value = 5
+						}
+				}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina2
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = GER_marina2 }
+		mutually_exclusive = { focus = GER_newmarina1 }
+		available = {
+			NOT = { has_war_with = HOL
+					has_war_with = BEL
+					has_war_with = LUX
+					}
+			country_exists = HOL
+			country_exists = BEL
+			country_exists = LUX
+		}
+		bypass = {
+			OR = {
+				has_war_with = HOL
+				has_war_with = BEL
+				has_war_with = LUX
+				NOT = { 
+					country_exists = HOL
+					country_exists = BEL
+					country_exists = LUX
+					}				
+				}
+		}
+		x = 5
+		y = 1
+		cost = 10
+		relative_position_id = GER_marina2
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			HOL = { country_event = { id = hoc_ger.35 days = 1 } }
+			BEL = { country_event = { id = hoc_ger.35 days = 1 } }
+			LUX = { country_event = { id = hoc_ger.35 days = 1 } }
+			
+			HOL = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+				
+			BEL = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+				
+			LUX = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+				
+			GER = { add_ai_strategy = {
+						type = alliance
+						id = HOL
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = HOL
+						value = 200
+						}
+				}
+				
+			GER = { add_ai_strategy = {
+						type = alliance
+						id = BEL
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = BEL
+						value = 200
+						}
+				}
+				
+			GER = { add_ai_strategy = {
+						type = alliance
+						id = LUX
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = LUX
+						value = 200
+						}
+				}
+				
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = GER_newmarina3
+		icon = GFX_focus_generic_japanese_imperial_glory
+		prerequisite = { focus = GER_newmarina1 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		available = {
+			ITA = { exists = yes }
+			ITA = { is_in_faction_with = GER }
+			is_faction_leader = yes
+			}
+		bypass = {
+			OR = {
+				ITA = { exists = no }
+				#NOT = { ITA = { is_in_faction_with = GER } }
+				ITA = { has_war_with = GER }
+				}
+			}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = marina_alice_kunren
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina4
+		icon = GFX_focus_generic_italy_first
+		prerequisite = { focus = GER_newmarina1 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		available = {
+			ITA = { exists = yes }
+			ITA = { is_in_faction_with = GER }
+			is_faction_leader = yes
+			}
+		bypass = {
+			OR = {
+				ITA = { exists = no }
+				#NOT = { ITA = { is_in_faction_with = GER } }
+				ITA = { has_war_with = GER }
+				}
+			}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_political_power = 300
+			ITA = { country_event = { id = hoc_ger.11 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina5
+		icon = GFX_goal_nfalc2
+		prerequisite = { focus = GER_newmarina3 focus = GER_newmarina4 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		available = {
+			ITA = { exists = yes }
+			ITA = { is_in_faction_with = GER }
+			is_faction_leader = yes
+			}
+		bypass = {
+			OR = {
+				ITA = { exists = no }
+				#NOT = { ITA = { is_in_faction_with = GER } }
+				ITA = { has_war_with = GER }
+				}
+			}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina3
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = mariari_power
+			ITA = { country_event = { id = hoc_ger.36 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina6
+		icon = GFX_goal_yaju
+		prerequisite = { focus = GER_newmarina5 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		available = {
+			country_exists = JAP
+			NOT = { has_war_with = JAP }
+			}
+		bypass = { 
+			JAP = { exists = no }
+			has_war_with = JAP
+			}
+		x = -2
+		y = 2
+		relative_position_id = GER_newmarina5
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			JAP = { country_event = { id = hoc_ger.37 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina7
+		icon = GFX_goal_por_ndk
+		prerequisite = { focus = GER_newmarina5 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		available = {
+			country_exists = POR
+			NOT = { has_war_with = POR }
+			}
+		bypass = { 
+			POR = { exists = no }
+			has_war_with = POR
+			}
+		x = 0
+		y = 2
+		relative_position_id = GER_newmarina5
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			POR = { country_event = { id = hoc_ger.39 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina8
+		icon = GFX_goal_joker1
+		prerequisite = { focus = GER_newmarina5 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		available = {
+			country_exists = BRA
+			NOT = { has_war_with = BRA }
+			}
+		bypass = { 
+			BRA = { exists = no }
+			has_war_with = BRA
+			}
+		x = 2
+		y = 2
+		relative_position_id = GER_newmarina5
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			BRA = { country_event = { id = hoc_ger.41 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina9
+		icon = GFX_goal_continuous_increase_nu
+		prerequisite = { focus = GER_newmarina6 focus = GER_newmarina7 focus = GER_newmarina8 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		x = 0
+		y = 1
+		relative_position_id = GER_newmarina7
+		cost = 5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = GER_newmarina10
+		icon = GFX_goal_hsi
+		prerequisite = { focus = GER_newmarina2 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		available = {
+			country_exists = FRA
+			NOT = { has_war_with = FRA }
+			}
+		bypass = { 
+			FRA = { exists = no }
+			has_war_with = FRA
+			}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina2
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			FRA = { country_event = { id = hoc_ger.43 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina11
+		icon = GFX_goal_engtis
+		prerequisite = { focus = GER_newmarina2 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		available = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+			}
+		bypass = { 
+			ENG = { exists = no }
+			has_war_with = ENG
+			}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina2
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			ENG = { country_event = { id = hoc_ger.45 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina12
+		icon = GFX_goal_aniki
+		prerequisite = { focus = GER_newmarina10 focus = GER_newmarina11 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		available = {
+			country_exists = USA
+			NOT = { has_war_with = USA }
+			}
+		bypass = { 
+			USA = { exists = no }
+			has_war_with = USA
+			}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina10
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			USA = { country_event = { id = hoc_ger.47 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina13
+		icon = GFX_focus_generic_navy_battleship2
+		prerequisite = { focus = GER_newmarina12 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		x = -2
+		y = 2
+		cost = 10
+		relative_position_id = GER_newmarina12
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina13
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina14
+		icon = GFX_focus_chi_flying_tigers
+		prerequisite = { focus = GER_newmarina12 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		x = 2
+		y = 2
+		cost = 10
+		relative_position_id = GER_newmarina12
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_tis9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina15
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		prerequisite = { focus = GER_newmarina12 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina12
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina15
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina16
+		icon = GFX_focus_generic_industry_3
+		prerequisite = { focus = GER_newmarina15 }
+		#mutually_exclusive = { focus = GER_newmarina1 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina15
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina16
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina17
+		icon = GFX_focus_generic_anti_fascist_diplomacy
+		#prerequisite = { focus = GER_newmarina2 }
+		prerequisite = { focus = GER_newmarina12 focus = GER_newmarina5 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = 1
+		y = 4
+		cost = 10
+		relative_position_id = GER_marina2
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			army_experience = 250
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+			add_political_power = 450
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina18
+		icon = GFX_goal_generic_alliance
+		prerequisite = { focus = GER_newmarina17 }
+		#mutually_exclusive = { focus = GER_newmarina19 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina17
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+
+			remove_ideas = maina_dubaff
+			add_timed_idea = {idea = hard_work_sp3 days = 150}
+			add_timed_idea = {idea = kenkyuu days = 90}
+			hidden_effect = { GER = { load_oob = itten_udk64 } GER = { load_oob = itten_udk64 } }
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+#	focus = {
+#		id = GER_newmarina20
+#		text = secret_weapons_mob
+#		icon = GFX_goal_generic_secret_weapon
+#		prerequisite = { focus = GER_newmarina18 }
+#		#mutually_exclusive = { focus = GER_newmarina18 }
+#		x = 0
+#		y = 3
+#		cost = 10
+#		relative_position_id = GER_newmarina18
+#		cost = 10
+#		ai_will_do = {
+#			factor = 20
+#		}
+#		
+#		completion_reward = {
+#			add_tech_bonus = {
+#				name = secret_bonus
+#				bonus = 1
+#				uses = 4
+#				category = electronics
+#				category = nuclear
+#				category = rocketry
+#			}
+#		}
+#	}
+	
+	
+	
+	focus = {
+		id = GER_newmarina21
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = GER_newmarina18 }
+		prerequisite = { focus = GER_newmarina16 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina18
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	
+	focus = {
+		id = GER_newmarina23
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = GER_newmarina18 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = -1
+		y = 1
+		cost = 1
+		relative_position_id = GER_newmarina18
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_god days = 150}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = GER_newmarina24
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = GER_newmarina23 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina23
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina24
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina25
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = GER_newmarina23 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina23
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina25
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina26
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = GER_newmarina24 }
+		prerequisite = { focus = GER_newmarina25 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina24
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina26
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina27
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_ger_reichskommisariats
+		prerequisite = { focus = GER_newmarina18 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		available = {
+			has_civil_war = no
+		}
+		x = 1
+		y = 4
+		cost = 10
+		relative_position_id = GER_newmarina18
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			set_cosmetic_tag = IWN
+			add_political_power = 2000
+			news_event = { hours = 1 id = news2.86 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina28
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_self_management
+		prerequisite = { focus = GER_newmarina21 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina21
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_political_power = 500
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina29
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_rubber
+		prerequisite = { focus = GER_newmarina28 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina28
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			random_owned_state = { add_resource = { type = rubber amount = 150 }}
+		}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina30
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = { focus = GER_newmarina21 }
+		#prerequisite = { focus = GER_newmarina16 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = GER_newmarina16
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina30
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = GER_newmarina31
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_army_tanks2
+		prerequisite = { focus = GER_newmarina30 }
+		#prerequisite = { focus = GER_newmarina16 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = GER_newmarina30
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina31
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina32
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_navy_submarine
+		prerequisite = { focus = GER_newmarina14 }
+		#prerequisite = { focus = GER_newmarina16 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = GER_newmarina14
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina32
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina33
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = GER_newmarina32 }
+		prerequisite = { focus = GER_newmarina30 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina30
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina34
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_ger_revive_kaiserreich
+		prerequisite = { focus = GER_newmarina23 }
+		prerequisite = { focus = GER_newmarina9 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina23
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina34
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina35
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = GER_newmarina34 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina34
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			set_technology = {
+				ger_infantry2 = 1
+			}
+			division_template = {
+				name = "美大黙示録" 
+
+				regiments = {
+					ger_inf2 = { x = 0 y = 0 }
+					ger_inf2 = { x = 0 y = 1 }
+					ger_inf2 = { x = 0 y = 2 }
+					ger_inf2 = { x = 0 y = 3 }
+					ger_inf2 = { x = 0 y = 4 }
+					
+					ger_inf2 = { x = 1 y = 0 }
+					ger_inf2 = { x = 1 y = 1 }
+					ger_inf2 = { x = 1 y = 2 }
+					ger_inf2 = { x = 1 y = 3 }
+					ger_inf2 = { x = 1 y = 4 }
+				}
+				support = {		
+							}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina36
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = GER_newmarina34 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina34
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina36
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = GER_newmarina37
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_anti_comintern_pact
+		#prerequisite = { focus = GER_newmarina34 }
+		mutually_exclusive = { focus = GER_newmarina39 }
+		available = {
+			has_completed_focus = GER_newmarina17
+			country_exists = SOV
+			has_global_flag = niconico_del
+			}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina35
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina38
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = GER_newmarina37 }
+		#mutually_exclusive = { focus = GER_newmarina18 }
+		available = {
+			country_exists = SOV
+			OR = {
+				SOV = {
+					has_government = democratic
+					has_government = communism
+					}
+				}
+			}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina37
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SOV}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina39
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		#prerequisite = { focus = GER_newmarina37 }
+		mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			has_completed_focus = GER_newmarina17
+			NOT = { has_war_with = SOV }
+			has_global_flag = niconico_del
+			}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina36
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = GER_newmarina39_TT
+			SOV = { add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 200
+						}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina40
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_soviet_politics
+		prerequisite = { focus = GER_newmarina39 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			NOT = { has_war_with = SOV }
+			}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina39
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			SOV = { country_event = { id = hoc_ger.49 days = 0 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina41
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_air_production
+		prerequisite = { focus = GER_newmarina38 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina38
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina41
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	
+	focus = {
+		id = GER_newmarina43
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = GER_newmarina40 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina40
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina44
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = GER_newmarina40 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina40
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina45
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = GER_newmarina27 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = GER_newmarina27
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina45
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina46
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = GER_newmarina45 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			has_completed_focus = GER_newmarina1
+			}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina45
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = BEL}
+			declare_war_on = {type = annex_everything target = HOL}
+			declare_war_on = {type = annex_everything target = LUX}
+			declare_war_on = {type = annex_everything target = FRA}
+			#declare_war_on = {type = annex_everything target = ENG}
+			hidden_effect = { add_threat = 25 }
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina47
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_nfalc2
+		prerequisite = { focus = GER_newmarina45 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			has_completed_focus = GER_newmarina2
+			}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina45
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = ITA}
+			hidden_effect = { add_threat = 25 }
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina48
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = GER_newmarina27 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			}
+		x = 6
+		y = 2
+		cost = 10
+		relative_position_id = GER_newmarina27
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_threat = 10
+			AUS = { country_event = { id = hoc_ger.14 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina49
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = GER_newmarina48 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina48
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = ROM}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina50
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = GER_newmarina48 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina48
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = TUR}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina51
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = GER_newmarina48 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina48
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = CZE}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina52
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = GER_newmarina27 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina27
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = SWI}
+			hidden_effect = { add_threat = 25 }
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina53
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_ger_return_of_the_kaiser
+		prerequisite = { focus = GER_newmarina52 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			OR = { 
+				NOT = { has_war_with = SWI }
+				has_war = no
+				SWI = { has_capitulated = yes }
+				}
+			}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina52
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			add_ideas = GER_newmarina53
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = GER_newmarina54
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_ger_strike_at_the_source
+		prerequisite = { focus = GER_newmarina52 }
+		#mutually_exclusive = { focus = GER_newmarina37 }
+		available = {
+			OR = { 
+				NOT = { has_war_with = SWI }
+				has_war = no
+				SWI = { has_capitulated = yes }
+				}
+			}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = GER_newmarina52
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			remove_unit_leader = 1010
+			create_field_marshal = {
+					name = "GER_MARINA2"
+					portrait_path = GFX_portrait_GER_mrn3
+					traits = { defensive_doctrine offensive_doctrine }
+					skill = 99
+					#id = 1010
+					attack_skill = 100
+					defense_skill = 89
+					planning_skill = 100
+					logistics_skill = 81
+					}
+			create_country_leader = {
+					name = "GER_MARINA3"
+					desc = "POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC"
+					picture = "mrn3.dds"
+					expire = "1965.1.1"
+					ideology = oligarchism
+					traits = {
+						udk1 udk2
+						}
+					}
+			hidden_effect = {
+				create_country_leader = {
+					name = "GER_MARINA4"
+					desc = "POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC"
+					picture = "mrn3.dds"
+					expire = "1965.1.1"
+					ideology = conservatism
+					traits = {
+						udk1 udk2
+						}
+					}
+				create_country_leader = {
+					name = "GER_MARINA5"
+					desc = "POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC"
+					picture = "mrn3.dds"
+					expire = "1965.1.1"
+					ideology = marxism
+					traits = {
+						udk1 udk2
+						}
+					}
+					
+				create_country_leader = {
+					name = "GER_MARINA6"
+					desc = "POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC"
+					picture = "mrn3.dds"
+					expire = "1965.1.1"
+					ideology = fascism_ideology
+					traits = {
+						udk1 udk2
+						}
+					}
+				}
+		}
+	}
+
+
+
+	
+	
+	
+	
+	
+	
+	
+}

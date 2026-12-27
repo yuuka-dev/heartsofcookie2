@@ -1,0 +1,4752 @@
+focus_tree = {
+	id = newtan_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = TAN
+		}
+	}
+	
+	default = no
+	
+	
+	
+	focus = {
+		id = tan_kaihatsu#
+		icon = GFX_goal_trnk
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 0
+		cost = 10
+
+		#relative_position_id = GER_jyunbi2
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 150
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+					}
+			create_corps_commander = {
+			name = "TAN_TRNK"
+			portrait_path = GFX_portrait_TAN_trnk
+			traits = { old_guard logistics_wizard panzer_leader }
+			skill = 61
+			attack_skill = 71
+			defense_skill = 73
+			planning_skill = 79
+			logistics_skill = 81
+					}
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+	focus = {
+		id = tan_kaihatsu2#
+		icon = GFX_focus_usa_guarantee_the_american_dream
+		prerequisite = { focus = tan_kaihatsu }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+			has_political_power > 600
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 1
+
+		relative_position_id = tan_kaihatsu
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = -600
+			add_ideas = tan_nene
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = tan_kaihatsu3#
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		prerequisite = { focus = tan_kaihatsu2 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 14
+
+		relative_position_id = tan_kaihatsu2
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 1000
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+	focus = {
+		id = tan_kaihatsu4#
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = tan_kaihatsu2 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_kaihatsu2
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+					}
+				}
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = tan_kaihatsu5#
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = tan_kaihatsu4  focus = tan_kaihatsu2 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_kaihatsu4
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+			}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+	focus = {
+		id = tan_kaihatsu6#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_manya
+		prerequisite = { focus = tan_kaihatsu4 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_kaihatsu4
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 100
+			create_corps_commander = {
+				name = "TAN_MANYA"
+				portrait_path = GFX_portrait_TAN_manya
+				traits = { logistics_wizard}
+				skill = 75
+				attack_skill = 91
+				defense_skill = 35
+				planning_skill = 75
+				logistics_skill = 78
+				}
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		
+	focus = {
+		id = tan_kaihatsu7#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_pisaro
+		prerequisite = { focus = tan_kaihatsu3 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 15
+
+		relative_position_id = tan_kaihatsu3
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = -200
+			add_ideas = tan_desu
+			create_corps_commander = {
+				name = "TAN_DSPSR"
+				portrait_path = GFX_portrait_TAN_dspsr
+				traits = { old_guard fortress_buster }
+				skill = 99
+				attack_skill = 89
+				defense_skill = 88
+				planning_skill = 1
+				logistics_skill = 95
+				}
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_kaihatsu8#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = tan_kaihatsu5 focus = tan_kaihatsu7 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_kaihatsu5
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = SOV
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 6
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 6
+						}
+					}
+				}
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = MON
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 6
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 6
+						}
+					}
+				}
+		
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_kaihatsu9#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_sd
+		prerequisite = { focus = tan_kaihatsu6 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 15
+
+		relative_position_id = tan_kaihatsu6
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = -200
+			add_ideas = tan_sd
+			create_corps_commander = {
+				name = "TAN_SD"
+				portrait_path = GFX_portrait_TAN_sd
+				traits = { old_guard offensive_doctrine logistics_wizard}
+				skill = 95
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 1
+				logistics_skill = 50
+					}
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = tan_kaihatsu10#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_rhineland
+		prerequisite = { focus = tan_kaihatsu8 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_kaihatsu8
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 150
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_kaihatsu12#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_zoma
+		prerequisite = { focus = tan_kaihatsu10 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_kaihatsu10
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = -200
+			add_ideas = tan_zoma
+			create_field_marshal = {
+				name = "TAN_ZM"
+				portrait_path = GFX_portrait_TAN_zm
+				traits = { old_guard fortress_buster inspirational_leader }
+				skill = 94
+				attack_skill = 92
+				defense_skill = 92
+				planning_skill = 98
+				logistics_skill = 93
+				}
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_kaihatsu13#
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = tan_kaihatsu8 focus = tan_kaihatsu9}
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_kaihatsu8
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+			}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+		focus = {
+		id = tan_kaihatsu14#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_rian
+		prerequisite = { focus = tan_kaihatsu8 focus = tan_kaihatsu9}
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 5
+
+		relative_position_id = tan_kaihatsu9
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 50
+			add_ideas = tan_rian
+			create_corps_commander = {
+				name = "TAN_RIAN"
+				portrait_path = GFX_portrait_TAN_rian
+				traits = { old_guard commando thorough_planner }
+				skill = 81
+				attack_skill = 95
+				defense_skill = 99
+				planning_skill = 40
+				logistics_skill = 35
+				}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+########################################################################################		
+		
+	focus = {
+		id = tan_nougyou#
+		icon = GFX_goal_biim
+		#prerequisite = { focus = tan_kaihatsu11 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 15
+		y = 0
+		cost = 10
+
+		#relative_position_id = GER_jyunbi2
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 300
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		focus = {
+		id = tan_nougyou2#
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = tan_nougyou }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -4
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou
+		available_if_capitulated = yes
+
+		completion_reward = {
+		random_owned_controlled_state = {
+			add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+		add_ideas = nougyou_1
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = tan_nougyou3#
+		icon = GFX_focus_generic_industry_1
+		prerequisite = { focus = tan_nougyou2 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+			num_of_controlled_states > 5
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 1
+
+		relative_position_id = tan_nougyou2
+		available_if_capitulated = yes
+
+		completion_reward = {
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = tan_nougyou4#
+		icon = GFX_focus_generic_industry_2
+		prerequisite = { focus = tan_nougyou2 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+			num_of_controlled_states > 15
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 1
+
+		relative_position_id = tan_nougyou2
+		available_if_capitulated = yes
+
+		completion_reward = {
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+
+
+	focus = {
+		id = tan_nougyou5#
+		icon = GFX_focus_generic_industry_3
+		prerequisite = { focus = tan_nougyou3 }
+		prerequisite = { focus = tan_nougyou4 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+			num_of_controlled_states > 25
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 1
+
+		relative_position_id = tan_nougyou4
+		available_if_capitulated = yes
+
+		completion_reward = {
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+					}
+				}
+			remove_ideas = nougyou_1
+			add_ideas = nougyou_2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = tan_nougyou6#
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = tan_nougyou5 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -3
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou5
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_nougyou6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = tan_nougyou7#
+		icon = GFX_goal_biim
+		prerequisite = { focus = tan_nougyou5 }
+		prerequisite = { focus = tan_nougyou13 }
+		mutually_exclusive = { focus = tan_szk5 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou5
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 50
+			air_experience = 50
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = tan_nougyou8#
+		icon = GFX_goal_generic_neutrality_focus
+		prerequisite = { focus = tan_nougyou6 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou6
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_nougyou8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = tan_nougyou9#
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = tan_nougyou6 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou6
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_nougyou9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = tan_nougyou10#
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = tan_nougyou }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 300
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = tan_nougyou11#
+		icon = GFX_focus_eng_move_to_secure_the_dominions
+		prerequisite = { focus = tan_nougyou10 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou10
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = chart_daiji
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+
+	
+	focus = {
+		id = tan_nougyou12#
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = { focus = tan_nougyou10 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou10
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_manpower = 1000000
+			add_timed_idea = {idea = hard_work_sp2 days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = tan_nougyou13#
+		icon = GFX_focus_hol_the_foundations_of_defense
+		prerequisite = { focus = tan_nougyou11 focus = tan_nougyou12 }
+		#prerequisite = { focus = tan_nougyou12 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou11
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_nougyou13
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = tan_nougyou14#
+		icon = GFX_focus_generic_license_production
+		prerequisite = { focus = tan_nougyou7 }
+		#prerequisite = { focus = tan_nougyou12 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou7
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = SOV_highpower
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = tan_nougyou15#
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = tan_nougyou7 }
+		#prerequisite = { focus = tan_nougyou12 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou7
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_nougyou15
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+
+
+
+
+	
+#####################################################################		
+		focus = {
+		id = tan_szk#
+		icon = GFX_goal_szk
+		prerequisite = { focus = tan_nougyou }
+		#prerequisite = { focus = tan_tam }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_nougyou
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 300
+			create_corps_commander = {
+				name = "TAN_SZK"
+				portrait_path = GFX_portrait_TAN_szk
+				traits = { logistics_wizard defensive_doctrine }
+				skill = 68
+				attack_skill = 69
+				defense_skill = 66
+				planning_skill = 68
+				logistics_skill = 60
+					}
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		focus = {
+		id = tan_szk2#
+		icon = GFX_focus_generic_commonwealth_build_infantry
+		prerequisite = { focus = tan_szk }
+		#prerequisite = { focus = tan_tam }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_szk
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_szk2
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_szk3#
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = tan_szk }
+		#prerequisite = { focus = tan_tam }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_szk
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_szk3
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_szk4#
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = { focus = tan_szk2 focus = tan_szk3 }
+		#prerequisite = { focus = tan_szk3 }
+		#prerequisite = { focus = tan_tam }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_szk2
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 1
+				category = armor
+			}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_szk5#
+		icon = GFX_goal_szk2
+		prerequisite = { focus = tan_nougyou13 focus = tan_szk4 }
+		prerequisite = { }
+		#prerequisite = { focus = tan_tam }
+		mutually_exclusive = { focus = tan_nougyou7 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_szk4
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 300
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		focus = {
+		id = tan_szk6#
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = tan_szk4 }
+		prerequisite = { }
+		#prerequisite = { focus = tan_tam }
+		#mutually_exclusive = { focus = tan_nougyou7 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_szk4
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			}
+		}
+		
+		
+		
+	focus = {
+		id = tan_szk7#
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = { focus = tan_szk6 }
+		prerequisite = { }
+		#prerequisite = { focus = tan_tam }
+		#mutually_exclusive = { focus = tan_nougyou7 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_szk6
+		available_if_capitulated = yes
+
+		completion_reward = {
+				add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_szk8#
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = tan_szk6 }
+		prerequisite = { }
+		#prerequisite = { focus = tan_tam }
+		#mutually_exclusive = { focus = tan_nougyou7 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_szk6
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+				}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_szk9
+		text = tan_nougyou15
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = tan_szk5 }
+		#prerequisite = { focus = tan_nougyou12 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_szk5
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_nougyou15
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+		
+		
+########################################################################################		
+	focus = {
+		id = tan_tam#
+		icon = GFX_goal_tam
+		#prerequisite = { focus = tan_szk5 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 28
+		y = 0
+		cost = 10
+
+		#relative_position_id = GER_jyunbi2
+		available_if_capitulated = yes
+
+		completion_reward = {
+			navy_experience = 100
+			create_navy_leader = {
+				name = "TAN_TM"
+				portrait_path = GFX_portrait_TAN_tm
+				traits = { old_guard_navy superior_tactician }
+				id = 10201
+				skill = 81
+				attack_skill = 68
+				defense_skill = 77
+				maneuvering_skill = 80
+				coordination_skill = 75
+				}
+			create_corps_commander = {
+				name = "TAN_OREGI"
+				portrait_path = GFX_portrait_TAN_oregi
+				traits = { old_guard fortress_buster }
+				id = 10200
+				skill = 77
+				attack_skill = 85
+				defense_skill = 74
+				planning_skill = 71
+				logistics_skill = 77
+				}
+				add_ideas = tam_idea
+				add_ideas = oregi_idea
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_tam2
+		icon = GFX_focus_generic_destroyer
+		prerequisite = { focus = tan_tam }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_tam
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = dd_tech
+			}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_tam3
+		icon = GFX_focus_generic_cruiser2
+		prerequisite = { focus = tan_tam }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_tam
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+			}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_tam4
+		icon = GFX_focus_generic_cryptologic_bomb
+		prerequisite = { focus = tan_tam }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_tam
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = ss_tech
+			}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_tam5
+		icon = GFX_focus_generic_navy_battleship2
+		prerequisite = { focus = tan_tam2 focus = tan_tam3 focus = tan_tam4 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_tam4
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				technology = basic_battlecruiser
+				technology = basic_battleship
+				technology = improved_battleship
+				technology = advanced_battleship
+				technology = heavy_battleship
+				technology = heavy_battleship2
+				technology = early_carrier
+				technology = basic_carrier
+				technology = improved_carrier
+				technology = advanced_carrier
+			}
+			}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_tam6
+		icon = GFX_goal_oregi
+		prerequisite = { focus = tan_tam5 }
+		mutually_exclusive = { focus = tan_tam7 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_tam5
+		available_if_capitulated = yes
+
+		completion_reward = {
+			remove_unit_leader = 10200
+			remove_ideas = oregi_idea
+			remove_ideas = tam_idea
+			add_ideas = tam_idea2
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_tam7
+		icon = GFX_goal_tam2
+		prerequisite = { focus = tan_tam5 }
+		mutually_exclusive = { focus = tan_tam6 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_tam5
+		available_if_capitulated = yes
+
+		completion_reward = {
+			remove_unit_leader = 10201
+			remove_ideas = oregi_idea
+			remove_ideas = tam_idea
+			add_ideas = oregi_idea2
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_tam8
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = tan_tam7 }
+		#mutually_exclusive = { focus = tan_tam6 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_tam7
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				ahead_reduction = 2
+				uses = 2
+				category = armor
+				}
+			}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_tam9
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = tan_tam7 }
+		#mutually_exclusive = { focus = tan_tam6 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 1
+
+		relative_position_id = tan_tam7
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_sp3 days = 100}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_tam10
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		prerequisite = { focus = tan_tam6 }
+		#mutually_exclusive = { focus = tan_tam6 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 1
+
+		relative_position_id = tan_tam6
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 2000
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		focus = {
+		id = tan_tam11
+		icon = GFX_goal_continuous_def_against_influence
+		prerequisite = { focus = tan_tam6 }
+		#mutually_exclusive = { focus = tan_tam6 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_tam6
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tam_navy
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+
+
+
+
+
+###################################################################################
+
+
+
+		focus = {
+		id = tan_biim
+		icon = GFX_goal_biim
+		#prerequisite = { focus = tan_tam5 }
+		mutually_exclusive = { focus = tan_biim_rta }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 43
+		y = 0
+		cost = 10
+
+		#relative_position_id = tan_tam5
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 250
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_biim2
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = tan_biim }
+		mutually_exclusive = { focus = tan_biim3 }
+		available = {
+			is_in_faction_with = SOV
+			MON = { is_in_faction_with = SOV }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -4
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 250
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 2
+				uses = 2
+				category = infantry_weapons
+				category = artillery
+				}
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			MON = { country_event = { id = h_tan.1 days = 1 } }
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		focus = {
+		id = tan_biim3
+		icon = GFX_focus_hol_united_netherlands
+		prerequisite = { focus = tan_biim }
+		mutually_exclusive = { focus = tan_biim2 }
+		available = {
+			has_army_manpower = {
+						size > 100000
+						}
+			is_in_faction_with = SOV
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim
+		available_if_capitulated = yes
+
+		completion_reward = {
+			MON = { country_event = { id = h_tan.2 days = 1 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim4
+		icon = GFX_focus_prc_agrarian_socialism
+		prerequisite = { focus = tan_biim2 focus = tan_biim3}
+		#prerequisite = { focus = tan_biim3 }
+		#mutually_exclusive = { focus = tan_biim2 }
+		available = {
+			is_in_faction_with = SOV
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 2
+		cost = 10
+
+		relative_position_id = tan_biim2
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 200
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				ahead_reduction = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+				}
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+				}
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+				}
+			MON = { country_event = { id = h_tan.5 days = 1 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		focus = {
+		id = tan_biim5
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = tan_biim4 }
+		mutually_exclusive = { focus = tan_biim6 }
+		available = {
+			is_in_faction_with = SOV
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim4
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim5
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = tan_biim6
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		prerequisite = { focus = tan_biim4 }
+		mutually_exclusive = { focus = tan_biim5 }
+		available = {
+			is_in_faction_with = SOV
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim4
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim6
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+
+		
+		focus = {
+		id = tan_biim10
+		icon = GFX_focus_generic_self_management
+		prerequisite = { focus = tan_biim }
+		#mutually_exclusive = { focus = tan_biim5 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 3
+		y = 2
+		cost = 10
+
+		relative_position_id = tan_biim
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_stability = 0.5
+			add_war_support = -0.1
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim11
+		icon = GFX_goal_generic_neutrality_focus
+		prerequisite = { focus = tan_biim10 }
+		mutually_exclusive = { focus = tan_biim12 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim10
+		available_if_capitulated = yes
+
+		completion_reward = {
+			remove_ideas = megaton_coin
+			add_ideas = megaton_coin2
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = tan_biim12
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = tan_biim10 }
+		mutually_exclusive = { focus = tan_biim11 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim10
+		available_if_capitulated = yes
+
+		completion_reward = {
+			remove_ideas = megaton_coin
+			add_political_power = 1500
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim13
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = tan_biim11 focus = tan_biim12 }
+		#prerequisite = { focus = tan_biim12 }
+		#mutually_exclusive = { focus = tan_biim11 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim11
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+			}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim14
+		icon = GFX_goal_dq2
+		prerequisite = { focus = tan_biim }
+		mutually_exclusive = { focus = tan_biim15 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 6
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim
+		available_if_capitulated = yes
+
+		completion_reward = {
+				create_corps_commander = {
+	name = "TAN_RRSA"
+	portrait_path = GFX_portrait_TAN_rrsa
+	traits = { old_guard offensive_doctrine winter_specialist }
+	skill = 85
+	attack_skill = 100
+	defense_skill = 100
+	planning_skill = 54
+	logistics_skill = 38
+}
+
+
+create_corps_commander = {
+	name = "TAN_SMRTRA"
+	portrait_path = GFX_portrait_TAN_smrtra
+	traits = { old_guard logistics_wizard trickster trait_engineer fortress_buster }
+	skill = 65
+	attack_skill = 54
+	defense_skill = 38
+	planning_skill = 95
+	logistics_skill = 90
+}
+
+
+create_corps_commander = {
+	name = "TAN_MNBRK"
+	portrait_path = GFX_portrait_TAN_mnbrk
+	traits = { old_guard organisational_leader defensive_doctrine winter_specialist}
+	skill = 71
+	attack_skill = 68
+	defense_skill = 38
+	planning_skill = 85
+	logistics_skill = 75
+}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim15
+		icon = GFX_goal_mm2
+		prerequisite = { focus = tan_biim }
+		mutually_exclusive = { focus = tan_biim14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 8
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_corps_commander = {
+				name = "TAN_MMTRU"
+				portrait_path = GFX_portrait_TAN_mmtru
+				traits = { old_guard organisational_leader defensive_doctrine winter_specialist}
+				skill = 85
+				attack_skill = 81
+				defense_skill = 77
+				planning_skill = 85
+				logistics_skill = 75
+				}
+			create_corps_commander = {
+				name = "TAN_JUBE"
+				portrait_path = GFX_portrait_TAN_jube
+				traits = { old_guard organisational_leader defensive_doctrine winter_specialist}
+				skill = 85
+				attack_skill = 77
+				defense_skill = 81
+				planning_skill = 85
+				logistics_skill = 79
+				}
+			create_corps_commander = {
+				name = "TAN_TAN"
+				portrait_path = GFX_portrait_TAN_tan
+				traits = { old_guard organisational_leader defensive_doctrine winter_specialist}
+				skill = 80
+				attack_skill = 80
+				defense_skill = 82
+				planning_skill = 80
+				logistics_skill = 80
+				}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim16
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = tan_biim14 }
+		#mutually_exclusive = { focus = tan_biim14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 2
+		cost = 10
+
+		relative_position_id = tan_biim14
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim16
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = tan_biim17
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = tan_biim15 }
+		#mutually_exclusive = { focus = tan_biim14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 2
+		cost = 10
+
+		relative_position_id = tan_biim15
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim17
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = tan_biim18
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = tan_biim16 }
+		#mutually_exclusive = { focus = tan_biim14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim16
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 2
+				category = infantry_weapons
+				category = artillery
+			}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim19
+		icon = GFX_goal_continuous_armor_production
+		prerequisite = { focus = tan_biim17 }
+		#mutually_exclusive = { focus = tan_biim14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim17
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+				}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 2
+				category = infantry_weapons
+				category = artillery
+				}
+			}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_biim20
+		icon = GFX_goal_anschluss
+		prerequisite = { focus = tan_biim5 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -3
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim5
+		available_if_capitulated = yes
+
+		completion_reward = {
+				leave_faction = yes
+				set_rule = { can_create_factions = yes }
+				create_faction = "tan_faction"
+				hidden_effect = { 
+					news_event = { hours = 1 id = news2.68 }
+					}
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		focus = {
+		id = tan_biim21
+		icon = GFX_goal_generic_support_communism
+		prerequisite = { focus = tan_biim6 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim6
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 150
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+				}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim22
+		icon = GFX_goal_continuous_increase_nu
+		prerequisite = { focus = tan_biim13 }
+		prerequisite = { focus = tan_biim18 focus = tan_biim19 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 3
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim13
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim22
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim23
+		text = tan_biim3
+		icon = GFX_focus_hol_united_netherlands
+		prerequisite = { focus = tan_biim20 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim14 }
+		available = {
+			MON = { exists = yes }
+			is_faction_leader = yes
+		}
+		bypass = {
+			OR = {
+			MON = { exists = no }
+			has_completed_focus = tan_biim3
+			}
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -6
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim20
+		available_if_capitulated = yes
+
+		completion_reward = {
+			MON = { country_event = { id = h_tan.2 days = 1 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim24
+		#text = tan_biim3
+		icon = GFX_focus_jap_spiritual_mobilization
+		prerequisite = { focus = tan_biim20 focus = tan_biim21 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim14 }
+		available = {
+			is_faction_leader = yes
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 3
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim20
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim24
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = tan_biim25
+		#text = tan_biim3
+		icon = GFX_focus_generic_provoke_border_clashes
+		prerequisite = { focus = tan_biim23 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim14 }
+		available = {
+			is_faction_leader = yes
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -4
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim23
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 350
+			
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim26
+		#text = tan_biim3
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		prerequisite = { focus = tan_biim25 }
+		#prerequisite = { focus = tan_biim13 }
+		mutually_exclusive = { focus = tan_biim27 }
+		available = {
+			is_faction_leader = yes
+			PRC = { exists = yes }
+			PRC = { has_government = communism }
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim25
+		available_if_capitulated = yes
+
+		completion_reward = {
+			PRC = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = PRC modifier = nakayoshi }
+				
+				
+				
+			add_ai_strategy = {
+				type = alliance
+				id = PRC
+				value = 200
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = PRC
+				value = 200
+				}
+			PRC = {
+				add_ai_strategy = {
+				type = alliance
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = befriend
+				id = TAN
+				value = 500
+				}
+			}
+			
+		}
+	}
+		
+		
+		focus = {
+		id = tan_biim27
+		#text = tan_biim3
+		icon = GFX_focus_chi_collaboration_with_the_japanese
+		prerequisite = { focus = tan_biim25 }
+		#prerequisite = { focus = tan_biim13 }
+		mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_faction_leader = yes
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim25
+		available_if_capitulated = yes
+
+		completion_reward = {
+		
+			JAP = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = JAP modifier = nakayoshi }
+				
+				
+				
+			add_ai_strategy = {
+				type = alliance
+				id = JAP
+				value = 200
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = JAP
+				value = 200
+				}
+			JAP = {
+				add_ai_strategy = {
+				type = alliance
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = befriend
+				id = TAN
+				value = 500
+				}	
+			}
+		}
+	}
+		
+		
+		focus = {
+		id = tan_biim28
+		#text = tan_biim3
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = tan_biim26 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_faction_leader = yes
+			PRC = { has_war_with = JAP }
+			has_war = no
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim26
+		available_if_capitulated = yes
+
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = JAP}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim29
+		#text = tan_biim3
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = tan_biim27 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_faction_leader = yes
+			JAP = { has_war_with = PRC }
+			has_war = no
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim27
+		available_if_capitulated = yes
+
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = PRC}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		focus = {
+		id = tan_biim30
+		#text = tan_biim3
+		icon = GFX_focus_eng_global_defense
+		prerequisite = { focus = tan_biim23 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_faction_leader = yes
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim23
+		available_if_capitulated = yes
+
+		completion_reward = {
+				add_timed_idea = {idea = kenkyuu days = 90}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = tan_biim31
+		#text = tan_biim3
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = tan_biim30 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_faction_leader = yes
+			SIK = { is_in_faction = no }
+			SIK = { exists = yes }
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -3
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim30
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SIK}
+			hidden_effect = { 
+			619 = { add_claim_by = TAN }
+			287 = { add_claim_by = TAN }
+			759 = { add_claim_by = TAN }
+			760 = { add_claim_by = TAN }
+			618 = { add_claim_by = TAN }
+			617 = { add_claim_by = TAN }
+				}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_biim32
+		#text = tan_biim3
+		icon = GFX_focus_attack_soviet
+		prerequisite = { focus = tan_biim30 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_faction_leader = yes
+			SOV = { exists = yes }
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim30
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SOV}
+			declare_war_on = {type = annex_everything target = SOV}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim33
+		#text = tan_biim3
+		icon = GFX_focus_attack_germany
+		prerequisite = { focus = tan_biim32 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_faction_leader = yes
+			has_war = no
+			GER = { exists = yes }
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim32
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = GER}
+			declare_war_on = {type = annex_everything target = GER}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim34
+		#text = tan_biim3
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = tan_biim32 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_faction_leader = yes
+			has_war = no
+			ENG = { exists = yes }
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim32
+		available_if_capitulated = yes
+
+		completion_reward = {
+				create_wargoal = {type = annex_everything target = ENG}
+			declare_war_on = {type = annex_everything target = ENG}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		focus = {
+		id = tan_biim35
+		#text = tan_biim3
+		icon = GFX_focus_ger_great_red_menace
+		prerequisite = { focus = tan_biim24 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim24
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim35
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim36
+		text = secret_weapons_mob
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = tan_biim24 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim24
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim37
+		text = rocket_effort_mob
+		icon = GFX_focus_rocketry
+		prerequisite = { focus = tan_biim36 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim36
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = jet_rocket_bonus
+				ahead_reduction = 0.5
+				uses = 2
+				category = rocketry
+				category = jet_technology
+				}
+			}
+		}
+		
+		focus = {
+		id = tan_biim38
+		#text = tan_biim3
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = tan_biim36 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			OR = {
+		has_tech = mobile_warfare
+		has_tech = mass_assault
+			}
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim36
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_technology = {
+					mobile_warfare = 1
+					mass_assault = 1
+				}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim40
+		#text = tan_biim3
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = tan_biim21 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_in_faction_with = SOV
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 3
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim21
+		available_if_capitulated = yes
+
+		complete_tooltip = {
+			air_experience = 200
+			army_experience = 200
+			if = { limit = { has_country_flag = aviation_effort_2_AB }
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+		completion_reward = {
+			air_experience = 200
+			army_experience = 200
+			add_political_power = 300
+			if = {
+				limit = {
+					capital_scope = {
+						OR = {
+							NOT = { is_controlled_by = ROOT }
+							NOT = {
+								free_building_slots = {
+									building = air_base
+									size > 1
+								}
+							}
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
+			if = {
+				limit = {
+					capital_scope = {
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+				}
+				capital_scope = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}				
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+		
+		
+		
+		focus = {
+		id = tan_biim41
+		#text = tan_biim3
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = tan_biim40 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_in_faction_with = SOV
+			SIK = { exists = yes }
+			
+		}
+		bypass = {
+			OR = {
+				SIK = { is_in_faction_with = SOV }
+				SIK = { exists = no }
+			}
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim40
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SIK}
+			hidden_effect = { 
+			619 = { add_claim_by = TAN }
+			287 = { add_claim_by = TAN }
+			759 = { add_claim_by = TAN }
+			760 = { add_claim_by = TAN }
+			618 = { add_claim_by = TAN }
+			617 = { add_claim_by = TAN }
+				}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim42
+		#text = tan_biim3
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = tan_biim40 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_in_faction_with = SOV
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim40
+		available_if_capitulated = yes
+
+		completion_reward = {
+				add_ideas = sov_revo
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim43
+		#text = tan_biim3
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = tan_biim41 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_in_faction_with = SOV
+			RAJ = { exists = yes }
+		}
+		bypass = {
+			OR = {
+			RAJ = { exists = no }
+			RAJ = { is_in_faction_with = TAN }
+			}
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim41
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = RAJ}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		focus = {
+		id = tan_biim44
+		#text = tan_biim3
+		icon = GFX_focus_attack_china
+		prerequisite = { focus = tan_biim43 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_in_faction_with = SOV
+			CHI = { exists = yes }
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim43
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = CHI}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim45
+		#text = tan_biim3
+		icon = GFX_focus_attack_france
+		prerequisite = { focus = tan_biim43 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_in_faction_with = SOV
+			OR = {
+				FRA = { exists = yes }
+				ENG = { exists = yes }
+				}
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim43
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = FRA}
+			create_wargoal = {type = annex_everything target = ENG}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim46
+		#text = tan_biim3
+		icon = GFX_focus_generic_army_tanks2
+		prerequisite = { focus = tan_biim42 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_in_faction_with = SOV
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim42
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_kihei
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 1
+				category = armor
+				}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = tan_biim47
+		#text = tan_biim3
+		icon = GFX_focus_generic_commonwealth_build_infantry
+		prerequisite = { focus = tan_biim42 }
+		#prerequisite = { focus = tan_biim13 }
+		#mutually_exclusive = { focus = tan_biim26 }
+		available = {
+			is_in_faction_with = SOV
+		}
+		bypass = {
+		}
+				
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+
+		relative_position_id = tan_biim42
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_kihei2
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+################################################################################		
+		focus = {
+		id = tan_biim_rta
+		icon = GFX_goal_biim2
+		#prerequisite = { focus = tan_tam5 }
+		mutually_exclusive = { focus = tan_biim }
+		available = {
+			date < 1936.1.10
+			NOT = { has_global_flag = jyunko_flag }
+			has_global_flag = niconico_del
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 58
+		y = 0
+		cost = 1
+
+		#relative_position_id = tan_tam5
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 450
+			add_research_slot = 1
+			activate_mission = tan_noenemy
+			set_country_flag = tan_noenemy_cp
+			leave_faction = yes
+			add_ideas = tan_no_join
+			create_wargoal = {type = annex_everything target = SOV}
+			hidden_effect = { 
+				create_country_leader = {
+					name = "TAN_BIIM2"
+					desc = "POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC"
+					picture = "biim.dds"
+					expire = "1965.1.1"
+					ideology = stalinism
+					traits = {
+						biim
+						}
+					}
+				}
+				SOV = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+				MON = {
+				add_ai_strategy = {
+				type = antagonize
+				id = TAN
+				value = 500
+				}
+				add_ai_strategy = {
+				type = invade
+				id = TAN
+				value = 500
+					}
+				}
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_biim_rta2
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -4
+		y = 2
+		cost = 6
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+			}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		focus = {
+		id = tan_biim_rta3
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 2
+		cost = 8
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+			}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta4
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 2
+		cost = 13
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+			}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta5
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 2
+		cost = 8
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+					}
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta6
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 2
+		cost = 12
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+					}
+				}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim_rta7
+		text = production_effort_mob
+		icon = GFX_goal_generic_construct_mil_factory
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 6
+		y = 2
+		cost = 4
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim_rta8
+		text = production_effort_mob
+		icon = GFX_goal_generic_construct_mil_factory
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 8
+		y = 2
+		cost = 4
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim_rta9
+		text = construction_effort_mob
+		icon = GFX_goal_generic_construct_civ_factory
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 10
+		y = 2
+		cost = 4
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+				}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim_rta10
+		text = construction_effort_mob
+		icon = GFX_goal_generic_construct_civ_factory
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 12
+		y = 2
+		cost = 4
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta11
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 12
+		y = 3
+		cost = 4
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 300
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta12
+		text = tan_biim_rta11
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 12
+		y = 4
+		cost = 4
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 300
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		focus = {
+		id = tan_biim_rta13
+		text = industrial_effort_mob
+		icon = GFX_goal_generic_production
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 10
+		y = 5
+		cost = 4
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 1
+				category = industry
+				}
+			}
+		}
+
+		
+		
+		focus = {
+		id = tan_biim_rta14
+		text = industrial_effort_mob
+		icon = GFX_goal_generic_production
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 8
+		y = 5
+		cost = 6
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta15
+		text = nuclear_effort_mob
+		icon = GFX_focus_wonderweapons
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 6
+		y = 4
+		cost = 8
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 0.5
+				category = nuclear
+				}
+			}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_biim_rta16
+		text = nuclear_effort_mob
+		icon = GFX_focus_wonderweapons
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 6
+		y = 5
+		cost = 13
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 1
+				category = nuclear
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta17
+		text = secret_weapons_mob
+		icon = GFX_goal_generic_secret_weapon
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 6
+		y = 6
+		cost = 5
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+				}
+			}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_biim_rta18
+		icon = GFX_goal_generic_production
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 7
+		cost = 8
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+				add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+				add_timed_idea = {idea = hard_work_sp3 days = 90}
+				add_manpower = 400000
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta19
+		icon = GFX_goal_tfv_generic_tech_sharing
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 3
+		y = 8
+		cost = 10
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+				add_timed_idea = {idea = kenkyuu days = 90}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = tan_biim_rta20
+		icon = GFX_goal_generic_demand_territory
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 8
+		cost = 10
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+				add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+				add_timed_idea = {idea = hard_work_sp3 days = 90}
+				add_manpower = 400000
+				add_timed_idea = {idea = kenkyuu days = 90}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_biim_rta21
+		text = tan_biim22
+		icon = GFX_goal_continuous_increase_nu
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 10
+		cost = 10
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim22
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_biim_rta22
+		text = army_effort_mob
+		icon = GFX_goal_generic_allies_build_infantry
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -4
+		y = 11
+		cost = 6
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 75
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			}
+		}
+		
+		
+		
+		
+		focus = {
+		id = tan_biim_rta23
+		text = equipment_effort_mob
+		icon = GFX_goal_generic_small_arms
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 11
+		cost = 4
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 2
+				category = infantry_weapons
+				category = artillery
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta24
+		text = armor_effort_mob
+		icon = GFX_goal_generic_army_tanks
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 11
+		cost = 6
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta25
+		text = tan_biim16
+		icon = GFX_goal_generic_military_sphere
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 11
+		cost = 9
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim16
+			create_corps_commander = {
+	name = "TAN_RRSA"
+	portrait_path = GFX_portrait_TAN_rrsa
+	traits = { old_guard offensive_doctrine winter_specialist }
+	skill = 85
+	attack_skill = 100
+	defense_skill = 100
+	planning_skill = 54
+	logistics_skill = 38
+}
+
+
+create_corps_commander = {
+	name = "TAN_SMRTRA"
+	portrait_path = GFX_portrait_TAN_smrtra
+	traits = { old_guard logistics_wizard trickster trait_engineer fortress_buster }
+	skill = 65
+	attack_skill = 54
+	defense_skill = 38
+	planning_skill = 95
+	logistics_skill = 90
+}
+
+
+create_corps_commander = {
+	name = "TAN_MNBRK"
+	portrait_path = GFX_portrait_TAN_mnbrk
+	traits = { old_guard organisational_leader defensive_doctrine winter_specialist}
+	skill = 71
+	attack_skill = 68
+	defense_skill = 38
+	planning_skill = 85
+	logistics_skill = 75
+}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta26
+		text = tan_biim38
+		icon = GFX_focus_generic_strike_at_democracy1
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+			OR = {
+				has_tech = mobile_warfare
+				has_tech = mass_assault
+			}
+		}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 11
+		cost = 16
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_technology = {
+					mobile_warfare = 1
+					mass_assault = 1
+				}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim_rta27
+		text = tan_biim17
+		icon = GFX_goal_generic_military_sphere
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 6
+		y = 11
+		cost = 8
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim17
+			create_corps_commander = {
+				name = "TAN_MMTRU"
+				portrait_path = GFX_portrait_TAN_mmtru
+				traits = { old_guard organisational_leader defensive_doctrine winter_specialist}
+				skill = 85
+				attack_skill = 81
+				defense_skill = 77
+				planning_skill = 85
+				logistics_skill = 75
+				}
+			create_corps_commander = {
+				name = "TAN_JUBE"
+				portrait_path = GFX_portrait_TAN_jube
+				traits = { old_guard organisational_leader defensive_doctrine winter_specialist}
+				skill = 85
+				attack_skill = 77
+				defense_skill = 81
+				planning_skill = 85
+				logistics_skill = 79
+				}
+			create_corps_commander = {
+				name = "TAN_TAN"
+				portrait_path = GFX_portrait_TAN_tan
+				traits = { old_guard organisational_leader defensive_doctrine winter_specialist}
+				skill = 80
+				attack_skill = 80
+				defense_skill = 82
+				planning_skill = 80
+				logistics_skill = 80
+				}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta28
+		text = fighter_focus_mob
+		icon = GFX_goal_generic_air_fighter
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 8
+		y = 11
+		cost = 4
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta29
+		text = bomber_focus_mob
+		icon = GFX_goal_generic_air_bomber
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 10
+		y = 11
+		cost = 4
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta30
+		text = CAS_effort_mob
+		icon = GFX_goal_generic_CAS
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 12
+		y = 11
+		cost = 5
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 2
+				category = cas_bomber
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta31
+		text = tan_biim24
+		icon = GFX_focus_jap_spiritual_mobilization
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 12
+		cost = 10
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim24
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta32
+		text = NAV_effort_mob
+		icon = GFX_goal_generic_air_naval_bomber
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 13
+		cost = 2
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = nav_bomber_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = naval_bomber
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta33
+		text = cruiser_effort_mob
+		icon = GFX_goal_generic_navy_cruiser
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 14
+		cost = 2
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+				}
+			}
+		}
+		
+		
+		focus = {
+		id = tan_biim_rta34
+		text = capital_ships_effort_mob
+		icon = GFX_goal_generic_navy_battleship
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 15
+		cost = 6
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			navy_experience = 75
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+				category = cv_tech
+			}
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = dd_tech
+			}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta35
+		text = tan_biim3
+		icon = GFX_focus_hol_united_netherlands
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 13
+		cost = 10
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			MON = { country_event = { id = h_tan.2 days = 1 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta36
+		text = tan_biim35
+		icon = GFX_focus_ger_great_red_menace
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 14
+		cost = 10
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_biim35
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta37
+		text = tan_biim46
+		icon = GFX_focus_generic_army_tanks2
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -4
+		y = 15
+		cost = 10
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_kihei
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 1
+				category = armor
+				}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta38
+		text = tan_biim11
+		icon = GFX_goal_generic_neutrality_focus
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 8
+		y = 13
+		cost = 12
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			remove_ideas = megaton_coin
+			add_ideas = megaton_coin2
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = tan_biim_rta39
+		text = tan_biim47
+		icon = GFX_focus_generic_commonwealth_build_infantry
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 10
+		y = 14
+		cost = 10
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = tan_kihei2
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = tan_biim_rta40
+		text = militarism_mob
+		icon = GFX_goal_generic_political_pressure
+		#prerequisite = { focus = tan_tam5 }
+		#mutually_exclusive = { focus = tan_biim }
+		available = {
+			has_completed_focus = tan_biim_rta
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 12
+		y = 15
+		cost = 10
+
+		relative_position_id = tan_biim_rta
+		available_if_capitulated = yes
+
+		completion_reward = {
+			if = {
+				limit = { has_idea = neutrality_idea }
+				remove_ideas = neutrality_idea
+			}			
+			add_ideas = militarism_focus
+			army_experience = 20
+			set_rule = { can_send_volunteers = yes }
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+}

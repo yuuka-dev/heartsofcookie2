@@ -1,0 +1,61 @@
+infantry_FRA = {
+
+	available_for = {
+		FRA
+	}
+
+	roles = {
+		infantry
+	}
+	
+	upgrade_prio = {
+		factor = 20
+	}
+
+	match_to_count = 0.50
+	
+	infantry_default_FRA = {
+	
+		upgrade_prio = {
+			factor = 20
+
+			modifier = {
+			factor = 50
+			date > 1937.5.1
+			}
+		}
+		
+		target_width = 40.0
+		width_weight = 5.0
+		column_swap_factor = 0.5
+		
+		
+		target_template = {
+			weight = 0.9
+			match_value = 10000.0
+			
+			support = {
+				engineer = 1
+				recon = 1
+				artillery = 1
+			}
+			
+			regiments = {
+				fra_inf = 12
+				fra_inf2 = 4
+				fra_art = 8
+				
+			}
+		}
+		
+		allowed_types = {
+			fra_inf
+			fra_inf2
+			engineer
+			recon
+			fra_art
+			artillery
+		}
+	}
+	
+}

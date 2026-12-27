@@ -1,0 +1,87 @@
+﻿add_namespace = h_weapon
+
+
+
+##############横取り作戦############
+country_event = {
+	id = h_weapon.1
+	title = h_weapon.1.t
+	desc = h_weapon.1.d
+	picture = GFX_event_syamu_start
+	
+	hidden = yes
+	is_triggered_only	= yes
+	
+	option = { #
+		name = h_weapon.1.a
+		 #############購入済み装備を判定して再付与させるさいきょーのぷろぐらむ###############
+				if = { limit = { has_country_flag = buki1 }
+						add_country_leader_trait = buki1
+						}
+				if = { limit = { has_country_flag = buki2 }
+						add_country_leader_trait = buki2
+						}
+				if = { limit = { has_country_flag = buki3 }
+						add_country_leader_trait = buki3
+						}
+				if = { limit = { has_country_flag = buki4 }
+						add_country_leader_trait = buki4
+						}
+				if = { limit = { has_country_flag = buki5 }
+						add_country_leader_trait = buki5
+						}
+				if = { limit = { has_country_flag = buki6 }
+						add_country_leader_trait = buki6
+						}
+				if = { limit = { has_country_flag = buki7 }
+						add_country_leader_trait = buki7
+						}
+				if = { limit = { has_country_flag = buki8 }
+						add_country_leader_trait = buki8
+						}
+				if = { limit = { has_country_flag = buki9 }
+						add_country_leader_trait = buki9
+						}
+				if = { limit = { has_country_flag = buki10 }
+						add_country_leader_trait = buki10
+						}
+				if = { limit = { has_country_flag = buki11 }
+						add_country_leader_trait = buki11
+						}
+				if = { limit = { has_country_flag = buki12 }
+						add_country_leader_trait = buki12
+						}
+						
+				if = { limit = { has_country_flag = bougu1 }
+						add_country_leader_trait = bougu1
+						}
+				if = { limit = { has_country_flag = bougu2 }
+						add_country_leader_trait = bougu2
+						}
+				if = { limit = { has_country_flag = bougu3 }
+						add_country_leader_trait = bougu3
+						}
+				if = { limit = { has_country_flag = bougu4 }
+						add_country_leader_trait = bougu4
+						}
+				if = { limit = { has_country_flag = bougu5 }
+						add_country_leader_trait = bougu5
+						}
+				if = { limit = { has_country_flag = bougu6 }
+						add_country_leader_trait = bougu6
+						}
+				if = { limit = { has_country_flag = bougu7 }
+						add_country_leader_trait = bougu7
+						}
+				if = { limit = { has_country_flag = bougu8 }
+						add_country_leader_trait = bougu8
+						}
+				if = { limit = { has_country_flag = bougu9 }
+						add_country_leader_trait = bougu9
+						}
+				if = { limit = { has_country_flag = bougu10 }
+						add_country_leader_trait = bougu10
+						}
+		########################################################################
+			}
+}

@@ -1,0 +1,38 @@
+
+state={
+	id=280
+	name="STATE_280"
+	
+	state_category = megalopolis3
+
+	
+	resources={
+		rubber= 18			# ゴム
+		steel= 55			# 鋼鉄
+		tungsten= 22			# タングステン
+		oil= 29				# 石油
+		aluminium= 8				# アルミ
+	}
+	
+	
+	
+	history={
+		owner = BRA
+		buildings = {
+			infrastructure = 10
+			arms_factory = 15
+			industrial_complex = 10
+
+		}
+		add_core_of = BRA
+
+	}
+
+	provinces={
+		2142 2147 2204 8175 11010 12939 
+	}
+	manpower=8200000
+	buildings_max_level_factor=1.000
+	
+	local_supplies=0.0
+}

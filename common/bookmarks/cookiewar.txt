@@ -1,0 +1,461 @@
+bookmarks = {
+	bookmark = {
+		name = "COOKIEWAR_NAME"
+		desc = "COOKIEWAR_DESC"
+		date = 1936.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "GER"
+		default = yes
+		
+		
+		"BRA"={
+			history = "BRA_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+				daikon
+				#ideajoker
+				green_eye_monster
+				bra_hetakuso
+			}
+			focuses = {
+				bra_joker_1
+				bra_myourenji_1
+				bra_joker_73
+			}
+		}
+		
+		
+		
+		"FRA"={
+			history = "FRA_COOKIEWAR_DESC"
+			ideology = democratic
+			available = { NOT = { has_dlc = "La Resistance" } }
+			ideas = {
+				bbstar
+				hsihtr
+				gunhsi
+			}
+			focuses = {
+				hsi_kougyou_1
+				hsi_main_hsi1
+				hsi_main_ri_rrm
+			}
+		}
+		"FRA"={
+			history = "FRA_COOKIEWAR_DESC"
+			ideology = democratic
+			available = { has_dlc = "La Resistance" }
+			ideas = {
+				black_hsi
+				FRA_victors_of_wwi
+				FRA_disjointed_government
+			}
+			focuses = {
+				hsi_kougyou_1
+				hsi_main_hsi1
+				hsi_main_ri_rrm
+			}
+		}
+		"USA"={
+			history = "USA_COOKIEWAR_DESC"
+			ideology = democratic
+			ideas = {
+				shigemi
+				undisturbed_isolation
+				trade_laws_usa
+			}
+			focuses = {
+				usa_kaihatu1
+				usa_aniki1
+				usa_boueki1
+			}
+		}
+		"ENG"={
+			history = "ENG_COOKIEWAR_DESC"
+			ideology = democratic
+			ideas = {
+				stiff_upper_lip
+				ENG_the_war_to_end_all_wars
+				tis
+				ika
+			}
+			focuses = {
+				ENG_1
+				ENG_2
+				ENG_tis15
+			}
+		}
+
+		"GER"={
+			history = "GER_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+				van
+				marisa
+				GER_mahou
+			}
+			focuses = {
+				GER_udk
+				GER_marina
+				GER_mariari1
+			}
+		}
+		"ITA"={
+			history = "ITA_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+				alc_2
+				icg_king
+				nyn_okashi
+			}	
+			focuses = {
+				ITA_alc1
+				ITA_alc30
+				ITA_nynicg1
+			}		
+		}
+		"JAP"={
+			history = "JAP_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+				happy_kiss
+				akugyaku_indou
+				houkou
+			}	
+			focuses = {
+			JAP_the_zero
+			JAP_warrior_spirit
+			JAP_strike_on_the_southern_resource_area
+			}			
+		}
+		"SOV"={
+			history = "SOV_COOKIEWAR_DESC"
+			ideology = communism
+			ideas = {
+				knn_def
+				home_of_revolution
+				sov_revo
+			}
+			focuses = {
+				SOV_finish_five_year_plan_knn
+				SOV_knn4
+				SOV_knn22
+			}	
+		}
+		
+		
+		"BNK"={
+			history = "BNK_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+			sov_revo2
+			new_bnk_idea1
+			new_bnk_idea2
+			}
+			focuses = {
+			bnk_fas_1
+			bnk_newfas_4
+			bnk_nknb_1
+			}
+		}
+		
+		
+		"---"={
+			history = "OTHER_COOKIEWAR_DESC"
+		}
+
+		
+
+		"SIA"={
+			minor = yes
+			history = "SIA_COOKIEWAR_DESC"
+			ideology = neutrality
+			ideas = {
+			syamu1
+			syamu2
+			syamu3
+			}
+			focuses = {
+			sia1
+			sia2
+			sia1_8_1
+			}
+		}
+		
+		"SPR"={
+			minor = yes
+			history = "SPR_COOKIEWAR_DESC"
+			ideology = neutrality
+			ideas = {
+			}
+			focuses = {
+				spr1
+				spr2
+				spr1_2_2
+			}
+		}
+		
+		"POR"={
+			minor = yes
+			history = "POR_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+			seigyobou_1
+			ndk_nuku
+			kodoku
+			}
+			focuses = {
+			por_1
+			por_2_35
+			por_2_22
+			}
+		}
+		
+		"ISR"={
+			minor = yes
+			history = "ISR_COOKIEWAR_DESC"
+			ideology = communism
+			ideas = {
+				alison4
+				alison2
+				isr_debahu1
+			}
+			focuses = {
+				isr_ghard1
+				isr_ghard2
+				isr_ghard3
+			}
+		}
+		
+		"TUR"={
+			minor = yes
+			history = "TUR_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+			tur_revo
+			tur_kami
+			tur_kuzu
+			}
+			focuses = {
+			swk_ghard1
+			swk_god2
+			swk_ghard2
+			}
+		}
+		
+		"ROM"={
+			minor = yes
+			history = "ROM_COOKIEWAR_DESC"
+			ideology = neutrality
+			ideas = {
+			yarukinashi
+			jiyuu
+			kowaiyukuri
+			}
+			focuses = {
+				rom_1
+				rom_2
+				rom_kaihatu_13
+			}
+		}
+		
+		"TAN"={
+			minor = yes
+			history = "TAN_COOKIEWAR_DESC"
+			ideology = communism
+			ideas = {
+				biim_idea
+				megaton_coin
+				biim_ss
+			}
+			focuses = {
+				tan_biim
+				tan_biim_rta
+				tan_tam7
+			}
+		}
+		
+		"RAJ"={
+			minor = yes
+			history = "RAJ_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+			kodoku2
+			ymn1
+			ymn2
+			}
+			focuses = {
+			ymn_n13
+			ymn_n15
+			gyuukomu_1
+			}
+		}
+		
+		
+		"PRC"={
+			minor = yes
+			history = "PRC_COOKIEWAR_DESC"
+			ideology = communism
+			ideas = {
+			prc_chi_debuff
+			niku
+			mgmg
+			}
+			focuses = {
+			chi_prc_main_vvan_jnpi1
+			chi_prc_main_vvan_jnpi12
+			chi_prc_main_vvan5
+			}
+		}
+		
+		
+		"CHI"={
+			minor = yes
+			history = "CHI_COOKIEWAR_DESC"
+			ideology = neutrality
+			ideas = {
+			prc_chi_debuff
+			hae
+			hae2
+			}
+			focuses = {
+			chi_prc_main_vvan_jnpi1
+			chi_prc_main_jnpi2
+			chi_prc_jnpi8
+			}
+		}
+		
+
+		
+		"CUB"={
+			minor = yes
+			history = "CUB_COOKIEWAR_DESC"
+			ideology = communism
+			ideas = {
+			aquacrush
+			freecrush
+			kodoku
+			}
+			focuses = {
+			}
+		}
+		
+		
+		"FIN"={
+			minor = yes
+			history = "FIN_COOKIEWAR_DESC"
+			ideology = neutrality
+			ideas = {
+			strong_akys
+			white_wolf_akys
+			hakushin_kaikan_honbu
+			}
+			focuses = {
+			}
+		}
+
+		
+		"SWI"={
+			minor = yes
+			history = "SWI_COOKIEWAR_DESC"
+			ideology = communism
+			ideas = {
+			SWI_boss
+			swi_himawari2
+			}
+			focuses = {
+			}
+		}
+		
+		
+		"MEX"={
+			minor = yes
+			history = "MEX_COOKIEWAR_DESC"
+			ideology = communism
+			ideas = {
+			astk
+			}
+			focuses = {
+			}
+		}
+		
+		
+		"AST"={
+			minor = yes
+			history = "AST_COOKIEWAR_DESC"
+			ideology = democratic
+			ideas = {
+			hsi_tis
+			animal_fuck
+			voice_project
+			}
+			focuses = {
+			}
+		}
+		
+		"JKM"={
+			minor = yes
+			history = "JKM_COOKIEWAR_DESC"
+			ideology = neutrality
+			ideas = {
+				jkm_1
+				jkm_2
+				jkm_3
+			}
+			focuses = {
+			}
+		}
+		
+		"ETH"={
+			minor = yes
+			history = "ETH_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+				bed
+				yamada
+				kansai
+			}
+			focuses = {
+			}
+		}
+		
+		"LBA"={
+			minor = yes
+			history = "LBA_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+				lba_idea1
+				lba_idea2
+				state_shintoism
+			}
+			focuses = {
+			}
+		}
+		
+		"ALB"={
+			minor = yes
+			history = "ALB_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+				
+			}
+			focuses = {
+			}
+		}
+		
+		"GRE"={
+			minor = yes
+			history = "GRE_COOKIEWAR_DESC"
+			ideology = fascism
+			ideas = {
+				
+			}
+			focuses = {
+			}
+		}
+		
+		effect = {
+			randomize_weather = 187810 # <- Obligatory in every bookmark !
+		}
+	}
+}

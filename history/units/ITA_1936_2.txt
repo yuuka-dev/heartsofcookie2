@@ -1,0 +1,345 @@
+﻿####### Division Templates #######
+division_template = { 
+	name = "Divisione di Fanteria" 
+	division_names_group = ITA_INF_01 
+
+	# Represents nearly all infantry divisions
+	# In later years, CC.NN. Brigade added to INF Division (1x2 MIL/INF regiments)
+	# Also represent semi-mountain divisions (1st, 2nd, 3rd, 4th, 6th Divisions)
+	regiments = { 
+		infantry = { x = 0 y = 0 } 
+		infantry = { x = 0 y = 1 } 
+		infantry = { x = 0 y = 2 } 
+		infantry = { x = 1 y = 0 } 
+		infantry = { x = 1 y = 1 } 
+		infantry = { x = 1 y = 2 } 
+		infantry = { x = 2 y = 0 } 
+		infantry = { x = 2 y = 1 } 
+		infantry = { x = 2 y = 2 } 
+	} 
+	support = { 
+		engineer = { x = 0 y = 0 } 
+	} 
+} 
+
+division_template = { 
+	name = "Divisione Alpina" 
+	division_names_group = ITA_MNT_01 
+
+	regiments = { 
+		alcpene = { x = 0 y = 0 } 												# (elite) Alpini Regiment
+		alcpene = { x = 0 y = 1 } 
+		alcpene = { x = 0 y = 2 } 
+		alcpene = { x = 0 y = 3 } 
+		alcpene = { x = 0 y = 4 } 
+		alcpene = { x = 1 y = 0 } 
+		alcpene = { x = 1 y = 1 } 
+		alcpene = { x = 1 y = 2 }
+		alcpene = { x = 1 y = 3 }
+		alcpene = { x = 1 y = 4 }
+	} 
+	support = { 
+		engineer = { x = 0 y = 0 } 
+		artillery = { x = 0 y = 1 } 
+	} 
+
+	priority = 2 
+} 
+
+division_template = { 
+	name = "Divisione Coloniale" 
+	division_names_group = ITA_COL_01 
+
+	# Represents lesser-equipped colonial units
+	regiments = { 
+		infantry = { x = 0 y = 0 } 
+		infantry = { x = 0 y = 1 } 
+		infantry = { x = 0 y = 2 } 
+		infantry = { x = 1 y = 0 } 
+		infantry = { x = 1 y = 1 } 
+		infantry = { x = 1 y = 2 } 
+	} 
+
+	priority = 0 
+} 
+
+division_template = { 
+	name = "Divisione Celere" 
+	division_names_group = ITA_CAV_02 
+
+	regiments = { 
+		motorized = { x = 0 y = 0 } 
+		motorized = { x = 0 y = 1 } 
+		motorized = { x = 1 y = 0 } 
+		motorized = { x = 1 y = 1 } 
+		motorized = { x = 2 y = 0 }													# (elite) Bersaglieri Regiment
+		motorized = { x = 2 y = 1 } 
+		ita_antiair = { x = 3 y = 0 }
+		ita_antiair = { x = 3 y = 1 }										# L3/35 Tankette Battalion
+		ita_antiair = { x = 3 y = 2 }
+		ita_antiair = { x = 3 y = 3 }
+	} 
+
+	priority = 2 
+} 
+
+division_template = { 
+	name = "Reggimento di Cavalleria" 
+	division_names_group = ITA_CAV_01 
+
+	regiments = { 
+		cavalry = { x = 0 y = 0 } 
+		cavalry = { x = 0 y = 1 } 
+		cavalry = { x = 1 y = 0 } 
+		cavalry = { x = 1 y = 1 } 
+	} 
+} 
+
+
+####### OOB #######
+units = { 
+	##### Commando Superiore Metropolitana #####
+	### Gruppo d'Armata Ovest ###
+	## 1a Armata ##
+	# II Corpo d'Armata #
+	division = { # "4a Divisione Alpina 'Livorno'"  
+		division_name = {
+			is_name_ordered = yes
+			name_order = 4
+		} 
+		location = 11721 
+		division_template = "Divisione Alpina"	# 'Semi-Mountain' (less trained & equipped than Alpina)
+		start_experience_factor = 0.3 
+	} 
+	division = { # "4a Divisione Alpina 'Cuneense'" 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 4
+		} 
+		location = 11721 
+		division_template = "Divisione Alpina" 
+		start_experience_factor = 0.3 
+	} 
+
+	# III Corpo d'Armata #
+	division = { # "3a Divisione Alpina 'Ravenna'" 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		} 
+		location = 11891 
+		division_template = "Divisione Alpina"	# 'Semi-Mountain' (less trained & equipped than Alpina)
+		start_experience_factor = 0.3 
+	} 
+	division = { # "6a Divisione Alpina 'Cuneo'" 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 6
+		}  
+		location = 11891 
+		division_template = "Divisione Alpina"	# 'Semi-Mountain' (less trained & equipped than Alpina)
+		start_experience_factor = 0.3 
+	} 
+
+	# Subordinate to Army
+	division = { # "1° Reggimento 'Nizza Cavalleria'" 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}  
+		location = 6788 
+		division_template = "Divisione Alpina" 
+		start_experience_factor = 0.2 
+		start_equipment_factor = 0.7 
+	} 
+	
+	## 4a Armata ##
+	# Corpo d'Armata Alpina #
+	division = { # "1a Divisione Alpina 'Taurinense'" 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}  
+		location = 9738 
+		division_template = "Divisione Alpina" 
+		start_experience_factor = 0.3 
+	} 
+
+	# I Corpo d'Armata #
+	division = { # "11a Divisione Alpina 'Brennero'" 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 11
+		}  
+		location = 6780 
+		division_template = "Divisione Alpina"	# 'Semi-Mountain' (less trained & equipped than Alpina)
+		start_experience_factor = 0.3 
+	} 
+	division = { # "2a Divisione Alpina 'Tridentina'" 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 2
+		}  
+		location = 6780 
+		division_template = "Divisione Alpina" 
+		start_experience_factor = 0.3 
+	} 
+
+	# IV Corpo d'Armata #
+	division = { # 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 23
+		} #  "23a Divisione Alpina 'Ferrara'" 
+		location = 611 
+		division_template = "Divisione Alpina"	# 'Semi-Mountain' (less trained & equipped than Alpina)
+		start_experience_factor = 0.3 
+	} 
+	division = { # 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 7
+		} #  "7a Divisione Alpina 'Lupi di Toscana'" 
+		location = 611 
+		division_template = "Divisione Alpina"	
+		start_experience_factor = 0.2 
+	} 
+
+	### Gruppo d'Armata Est ###
+	## 2a Armata ##
+	# V Corpo d'Armata #
+	division = { # 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 9
+		} #  "9a Divisione Autotrasportabile 'Pasubio'" 
+		location = 11735 
+		division_template = "Divisione Alpina"	
+		start_experience_factor = 0.2 
+		start_equipment_factor = 0.7 
+	} 
+
+	# VI Corpo d'Armata #
+	division = { # 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 8
+		} #  "8a Divisione Motorizzata 'Po'" 
+		location = 628 
+		division_template = "Divisione Alpina"	
+		start_experience_factor = 0.2 
+		start_equipment_factor = 0.7 
+	} 
+	division = { # 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		} #  "3a Divisione Alpina 'Julia'" 
+		location = 628 
+		division_template = "Divisione Alpina" 
+		start_experience_factor = 0.3 
+	} 
+
+	# Subordinate to Army
+	division = { # 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 2
+		} #  "2° Reggimento 'Piemonte Cavalleria'" 
+		location = 6626 
+		division_template = "Divisione Alpina" 
+		start_experience_factor = 0.2 
+		start_equipment_factor = 0.7 
+	}
+
+	## 6a Armata ##
+	# Corpo d'Armata Celere #
+	division = { # 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		} #  "1a Divisione Celere 'Eugenio di Savoia'" 
+		location = 11584 
+		division_template = "Divisione Celere" 
+		start_experience_factor = 0.3 
+	} 
+	division = { # 
+		division_name = {
+			is_name_ordered = yes
+			name_order = 2
+		} #  "2a Divisione Celere 'Emanuele Filiberto'" 
+		location = 11584 
+		division_template = "Divisione Celere" 
+		start_experience_factor = 0.3 
+	} 
+}
+
+
+	##### NAVAL UNITS #####
+	### ITALY ###
+
+} 
+
+####### Starting Production Queue #######
+instant_effect = { 
+	if = { 
+		limit = { is_tutorial = no } 
+
+		##### Equipments #####
+		add_equipment_production = { 
+			equipment = { 
+				type = infantry_equipment_1 
+				creator = "ITA" 
+			} 
+
+			requested_factories = 15
+			progress = 0.1 
+			efficiency = 50 
+		} 
+
+		add_equipment_production = { 
+			equipment = { 
+				type = support_equipment_1 
+				creator = "ITA" 
+			} 
+
+			requested_factories = 10
+			progress = 0.3 
+			efficiency = 50 
+		} 
+		
+		add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_1
+			creator = "ITA" 
+		}
+		requested_factories = 10
+		progress = 0.3
+		efficiency = 50
+		}
+		
+		add_equipment_production = { 
+			equipment = { 
+				type = light_tank_equipment_1 
+				creator = "ITA" 
+			} 
+
+			requested_factories = 5
+			progress = 0.4 
+			efficiency = 50 
+		} 
+
+		add_equipment_production = { 
+			equipment = { 
+				type = motorized_equipment_1 
+				creator = "ITA" 
+			} 
+
+			requested_factories = 10
+			progress = 0.4 
+			efficiency = 50 
+		} 
+
+
+	}
+} 

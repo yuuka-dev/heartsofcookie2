@@ -1,0 +1,32 @@
+
+state={
+	id=151
+	name="STATE_151"
+	manpower = 85471100
+	
+	
+	state_category = megalopolis3
+	
+	resources={
+		oil= 44					# 石油
+		aluminium= 77				# アルミ
+	}
+
+	history={
+		owner = SWI
+		buildings = {
+			infrastructure = 10
+			arms_factory = 15
+			industrial_complex = 15
+		}
+		victory_points = {
+			658 1 
+		}
+		add_core_of = SWI
+	}
+
+	provinces={
+		658 661 3660 3662 11601
+	}
+	local_supplies=0.0
+}

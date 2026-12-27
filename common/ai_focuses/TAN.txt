@@ -1,0 +1,43 @@
+ai_historical_focus_list_TAN = {
+	ai_national_focuses = {
+		tan_biim
+		tan_biim3
+		tan_tam
+		tan_kaihatsu
+		tan_kaihatsu2
+		tan_kaihatsu5
+		tan_kaihatsu8
+		tan_kaihatsu13
+		tan_biim4
+		tan_biim6
+		tan_biim21
+		#tan_biim40
+		tan_nougyou
+		tan_nougyou2
+		tan_nougyou3
+		tan_nougyou4
+		tan_nougyou5
+		tan_nougyou10
+		tan_nougyou11
+		tan_nougyou12
+		tan_nougyou13
+		tan_nougyou6
+		tan_nougyou8
+		tan_nougyou9
+		tan_nougyou7
+		tan_nougyou14
+		tan_nougyou15
+		tan_biim10
+		tan_biim11
+		tan_biim13
+		tan_biim14
+		tan_biim16
+		tan_biim18
+		tan_biim22
+		tan_biim24
+		tan_biim35
+		tan_biim36
+		tan_biim38
+		#tan_biim41
+	}
+}

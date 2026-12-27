@@ -1,0 +1,21 @@
+state={
+	id=758
+	name="STATE_758"
+	provinces={
+		1961 5094 8029 10802 12784 12801 
+	}
+	local_supplies=0.0
+	manpower=10000000
+	buildings_max_level_factor=1.000
+	state_category = megalopolis2
+	history={
+		owner = TIB
+		buildings = {
+			infrastructure = 10
+			industrial_complex = 8
+			arms_factory = 8
+		}
+		add_core_of = TIB
+
+	}
+}

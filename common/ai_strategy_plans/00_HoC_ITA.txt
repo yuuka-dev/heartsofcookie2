@@ -1,0 +1,323 @@
+ALC_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = ITA
+		or = {
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = ITA_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = ITA_AI_RANDOM_FASCIST
+			has_game_rule = {
+				rule = ITA_ai_behavior
+				option = FASCIST
+			}
+		}
+	}
+	abort = {
+			GER = {
+				NOT = {
+					has_government = fascism
+				}
+			}
+	}
+
+	ai_national_focuses = {
+		ITA_ethiopian_war_logistics_alc
+		ITA_alc1
+		ITA_alc3
+		ITA_alc4
+		ITA_alc5
+		ITA_alc8
+		ITA_alc20
+		ITA_albania_war_goal_alc
+		ITA_alc7
+		ITA_alc10
+		ITA_alc11
+		ITA_alc12
+		ITA_alc13
+		ITA_alc15
+		ITA_alc17
+		ITA_icg
+		ITA_icg3
+		ITA_icg6
+		ITA_icg8
+		ITA_icg9
+		ITA_skrnbu
+		ITA_skrnbu2
+		ITA_skrnbu5
+		ITA_skrnbu6
+		ITA_skrnbu7
+		ITA_skrnbu8
+		ITA_skrnbu9
+	}
+	
+	
+	ai_strategy = {
+			type = befriend
+			id = "GER"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = protect
+			id = "GER"			
+			value = 1000
+		}
+		
+		ai_strategy = {
+			type = antagonize
+			id = "TUR"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "JAP"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "BNK"			
+			value = 1000
+		}
+		ai_strategy = {
+			type = antagonize
+			id = "BRA"			
+			value = 1000
+		}
+	
+}
+
+
+alc_minagoroshi_ai = {#アリス皆殺し
+	name = "ヤンデレALC"
+	desc = "ねえ、魔理沙。なんで私を無視するの？なんで私を心配させるの？苦しい苦しいクルシイ…ああああああああああああああああああああああ！！！！！！！！！！"
+
+	enable = {
+		original_tag = ITA
+		OR = {
+			has_country_flag = ALC_AI_MINAGOROSHI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = ITA_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = MINAGOROSHI		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		ITA_ethiopian_war_logistics_alc
+		ITA_alc1
+		ITA_alc3
+		ITA_alc4
+		ITA_alc6
+		ITA_alc9
+		ITA_alc25
+		ITA_albania_war_goal_alc2
+		ITA_alc29
+		ITA_alc30
+		ITA_alc27
+		ITA_alc28
+		ITA_icg
+		ITA_icg3
+		ITA_icg6
+		ITA_icg8
+		ITA_icg9
+		ITA_skrnbu
+		ITA_skrnbu2
+		ITA_skrnbu5
+		ITA_skrnbu6
+		ITA_skrnbu7
+		ITA_skrnbu8
+		ITA_skrnbu9
+	}
+
+	ai_strategy = {
+		type = antagonize
+		id = "GER"			
+		value = 700000
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "BRA"			
+		value = 7000000
+	}	
+	
+	ai_strategy = {
+			type = antagonize
+			id = "TUR"			
+			value = 1000
+		}
+	ai_strategy = {
+			type = antagonize
+			id = "JAP"			
+			value = 1000
+		}
+	ai_strategy = {
+			type = antagonize
+			id = "BNK"			
+			value = 1000
+		}
+		
+}
+
+
+
+nyn_ai = {#NYN革命
+	name = "NYNさんの革命"
+	desc = "革命があってもしょうがないさ*フランス・ドイツ・SZのAIに大きく影響します"
+
+	enable = {
+		original_tag = ITA
+		OR = {
+			has_country_flag = NYN_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = ITA_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = NYN		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		ITA_ethiopian_war_logistics_alc
+		ITA_nynicg1
+		ITA_nynicg3
+		ITA_nynicg8
+		ITA_nynicg9
+		ITA_nynicg12
+		ITA_nynicg13
+		ITA_nynicg16
+		ITA_nynicg17
+		ITA_nynicg19
+		ITA_nynicg20
+		ITA_nynicg21
+		ITA_nynicg25
+		ITA_nynicg11
+		ITA_nynicg14
+		ITA_icg
+		ITA_icg2
+		ITA_nyn
+		ITA_nyn3
+		ITA_nyn4
+		ITA_nyn5
+		ITA_nyn8
+		ITA_nyn10
+		ITA_icg7
+	}
+
+	focus_factors = {
+		
+	}
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "ENG"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "ENG"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "GER"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SOV"			
+		value = 70
+	}	
+
+}
+
+
+
+nyn_ai = {#ICG革命
+	name = "ICGちゃんの革命"
+	desc = "キミは…なにか勘違いしてない？本当に…ばからねぇ♪*フランス・ドイツ・SZのAIに大きく影響します"
+
+	enable = {
+		original_tag = ITA				#有効国家
+		OR = {
+			has_country_flag = ICG_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = ITA_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = ICG		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		ITA_ethiopian_war_logistics_alc
+		ITA_nynicg1
+		ITA_nynicg2
+		ITA_nynicg8
+		ITA_nynicg10
+		ITA_nynicg12
+		ITA_nynicg13
+		ITA_nynicg16
+		ITA_nynicg18
+		ITA_nynicg22
+		ITA_nynicg23
+		ITA_nynicg24
+		ITA_nynicg26
+		ITA_nynicg11
+		ITA_nynicg15
+		ITA_icg
+		ITA_icg2
+		ITA_icg3
+		ITA_icg5
+		ITA_icg6
+		ITA_icg8
+		ITA_icg9
+	}
+
+	focus_factors = {
+	}
+
+	ai_strategy = {
+		type = alliance
+		id = "SOV"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "SOV"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "GER"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ENG"			
+		value = 70
+	}	
+	
+	
+}

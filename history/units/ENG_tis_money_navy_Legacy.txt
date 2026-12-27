@@ -1,0 +1,103 @@
+﻿units= {
+
+	##### NAVAL UNITS #####
+	### Türk Donanmasi ###
+	fleet = { 
+		name = "TIS Ship" # Dipartimento Militare Marittimo 'Alto Tirreno' / II Squadra
+		naval_base = 3501
+		task_force = {
+		location = 3501 # La Spezia, Italy
+		name = "TIS Ship"
+
+		
+		# 軽巡洋艦
+		ship = { name = "TIS light navy1" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS light navy2" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ENG  } } } 
+		ship = { name = "TIS light navy3" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS light navy4" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ENG} } }
+
+		# 重巡洋艦
+		ship = { name = "TIS heavy navy1" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS heavy navy2" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS heavy navy3" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS heavy navy4" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = ENG } } } 	
+		
+		
+		#巡洋戦艦
+		ship = { name = "TIS battle navy1" definition = battle_cruiser equipment = { battle_cruiser_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battle navy2" definition = battle_cruiser equipment = { battle_cruiser_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battle navy3" definition = battle_cruiser equipment = { battle_cruiser_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battle navy4" definition = battle_cruiser equipment = { battle_cruiser_1 = { amount = 1 owner = ENG } } }
+		
+
+		# 駆逐艦
+		ship = { name = "TIS destroyer navy1" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy2" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy3" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy4" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy5" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy6" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy7" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy8" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy9" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy10" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy11" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy12" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy13" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy14" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy15" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy16" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy17" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy18" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy19" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy20" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy21" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy22" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy23" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+		ship = { name = "TIS destroyer navy24" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } } 
+
+		# くうぼん
+		ship = { name = "TIS carrier navy1" definition = carrier equipment = { carrier_1 = { amount = 1 owner = ENG } } 
+			air_wings = {
+				cv_fighter_equipment_0 =  { owner = "ENG" amount = 25 }
+				cv_nav_bomber_equipment_1 =  { owner = "ENG" amount = 25 }
+			}
+		}
+			ship = { name = "TIS carrier navy2" definition = carrier equipment = { carrier_1 = { amount = 1 owner = ENG } } 
+			air_wings = {
+				cv_fighter_equipment_0 =  { owner = "ENG" amount = 25 }
+				cv_nav_bomber_equipment_1 =  { owner = "ENG" amount = 25 }
+			}
+		}
+		ship = { name = "TIS carrier navy3" definition = carrier equipment = { carrier_1 = { amount = 1 owner = ENG } } 
+			air_wings = {
+				cv_fighter_equipment_0 =  { owner = "ENG" amount = 25 }
+				cv_nav_bomber_equipment_1 =  { owner = "ENG" amount = 25 }
+			}
+		}
+		ship = { name = "TIS carrier navy4" definition = carrier equipment = { carrier_1 = { amount = 1 owner = ENG } } 
+			air_wings = {
+				cv_fighter_equipment_0 =  { owner = "ENG" amount = 25 }
+				cv_nav_bomber_equipment_1 =  { owner = "ENG" amount = 25 }
+			}
+		}
+		
+		#senkan
+		
+		ship = { name = "TIS battleship navy1" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battleship navy2" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battleship navy3" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battleship navy4" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battleship navy5" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battleship navy6" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battleship navy7" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battleship navy8" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battleship navy9" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ENG } } }
+		ship = { name = "TIS battleship navy10" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ENG } } }
+		
+		
+		
+		
+		}
+	}
+}

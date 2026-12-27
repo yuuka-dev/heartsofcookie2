@@ -1,0 +1,23 @@
+state={
+	id=662
+	name="STATE_662"
+	manpower = 995000
+	
+	state_category = megalopolis2
+	
+	
+	history={
+		owner = LBA
+		buildings = {
+			infrastructure = 10
+			arms_factory = 8
+			industrial_complex = 10
+		}
+		add_core_of = LBA
+	}
+	
+	provinces={
+		4200 7076 7136 8069 13073 
+	}
+	local_supplies=0.0
+}

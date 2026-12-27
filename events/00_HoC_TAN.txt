@@ -1,0 +1,345 @@
+﻿add_namespace = h_tan
+
+
+
+##############モンゴルと協力############
+country_event = {
+	id = h_tan.1
+	title = h_tan.1.t
+	desc = h_tan.1.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+
+	
+	option = { # OptionA
+		name = h_tan.1.a
+		ai_chance = { factor = 100 }
+		add_political_power = 250
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+				}
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			}
+		
+	}
+	
+	
+	
+##############モンゴル恫喝############
+country_event = {
+	id = h_tan.2
+	title = h_tan.2.t
+	desc = h_tan.2.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+
+	
+	option = { # OptionA
+		name = h_tan.2.a
+		ai_chance = { factor = 100 }
+		custom_effect_tooltip = GAMEOVER_TT
+		TAN = { country_event = { id = h_tan.3 days = 1 } }
+			}
+			
+			
+	option = { # OptionA
+		name = h_tan.2.b
+		ai_chance = { factor = 0 }
+		TAN = { country_event = { id = h_tan.4 days = 1 } }
+			}
+		
+	}
+	
+##############モンゴル併合############
+country_event = {
+	id = h_tan.3
+	title = h_tan.3.t
+	desc = h_tan.3.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+
+	
+	option = { # OptionA
+		name = h_tan.3.a
+			annex_country = {
+				target = MON
+				transfer_troops = yes
+				}
+			330 = {
+				add_extra_state_shared_building_slots = 20
+				add_building_construction = {
+					type = industrial_complex
+					level = 20
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 20
+				add_building_construction = {
+					type = arms_factory
+					level = 20
+					instant_build = yes
+				}
+			}
+			817 = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = industrial_complex
+					level = 10
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}
+			818 = {
+				add_extra_state_shared_building_slots = 20
+				add_building_construction = {
+					type = industrial_complex
+					level = 20
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}
+			819 = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = industrial_complex
+					level = 10
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 20
+				add_building_construction = {
+					type = arms_factory
+					level = 20
+					instant_build = yes
+				}
+			}
+			820 = {
+				add_extra_state_shared_building_slots = 15
+				add_building_construction = {
+					type = industrial_complex
+					level = 15
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 15
+				add_building_construction = {
+					type = arms_factory
+					level = 15
+					instant_build = yes
+				}
+			}
+			news_event = { id = news2.82 }
+			}
+		
+	}
+	
+	
+	
+##############モンゴル併合拒否############
+country_event = {
+	id = h_tan.4
+	title = h_tan.4.t
+	desc = h_tan.4.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+
+	
+	option = { # OptionA
+		name = h_tan.4.a
+			add_political_power = 250
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+				}
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			}
+		
+	}
+	
+	
+	
+##############ソ連と協力############
+country_event = {
+	id = h_tan.5
+	title = h_tan.1.t
+	desc = h_tan.1.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+
+	
+	option = { # OptionA
+		name = h_tan.5.a
+		ai_chance = { factor = 100 }
+		add_political_power = 250
+		army_experience = 200
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+				}
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+				}
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+				}
+			}
+		
+	}
+	
+	
+	
+	
+	
+##############RTA完遂############
+country_event = {
+	id = h_tan.6
+	title = h_tan.6.t
+	desc = h_tan.6.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+
+	
+	option = { # OptionA
+		name = h_tan.6.a
+		ai_chance = { factor = 100 }
+	}
+	
+}
+
+
+
+##############ASTKが仲間に############
+country_event = {
+	id = h_tan.7
+	title = h_tan.7.t
+	desc = h_tan.7.d
+	picture = GFX_event_tan_astk
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = TAN
+		exists = yes
+		has_government = communism
+		has_global_flag = astk_tan_flag
+		MEX = { has_government = communism }
+			}
+
+	
+	option = { # OptionA
+		name = h_tan.7.a
+		ai_chance = { factor = 100 }
+		
+		create_corps_commander = {
+			name = "MEX_ASTK"
+			portrait_path = GFX_portrait_MEX_astk
+			traits = { }
+			#id = 501
+			skill = 77
+			attack_skill = 81
+			defense_skill = 70
+			planning_skill = 75
+			logistics_skill = 65
+		}
+
+		create_field_marshal = {
+			name = "MEX_ASTK2"
+			portrait_path = GFX_portrait_MEX_astk3
+			traits = { defensive_doctrine offensive_doctrine old_guard }
+			#id = 502
+			skill = 81
+			attack_skill = 75
+			defense_skill = 81
+			planning_skill = 75
+			logistics_skill = 77
+		}
+		
+		add_ideas = astk
+		hidden_effect = {
+			news_event = { hours = 6 id = news2.101 }
+		}
+		
+	}
+		
+		
+		
+}
+	
+	
+	

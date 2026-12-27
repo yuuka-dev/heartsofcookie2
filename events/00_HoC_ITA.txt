@@ -1,0 +1,5025 @@
+﻿add_namespace = h_ita
+
+
+
+
+##############ドイツとの同盟############
+country_event = {
+	id = h_ita.1
+	title = h_ita.1.t
+	desc = h_ita.1.d
+	picture = GFX_report_event_generic_army
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.1.a
+		ai_chance = { base = 75 }
+		
+			diplomatic_relation = {
+				country = ITA
+				relation = guarantee
+				active = yes
+				}
+			diplomatic_relation = {
+				country = ITA
+				relation = non_aggression_pact
+				active = yes
+				}
+			ITA = { country_event = { id = h_ita.2 days = 2 } }
+			}
+			
+	option = { # OptionA
+		name = h_ita.1.b
+		ai_chance = { base = 25 }
+		ITA = { country_event = { id = h_ita.3 days = 2 } }
+			}
+		
+
+	}
+	
+country_event = {
+	id = h_ita.2
+	title = h_ita.2.t
+	desc = h_ita.2.d
+	picture = GFX_report_event_generic_army
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+			name = h_ita.2.a
+			diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = yes
+				}
+			diplomatic_relation = {
+				country = GER
+				relation = non_aggression_pact
+				active = yes
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = GER
+				value = 200
+				}
+			}
+		
+
+}
+
+
+
+country_event = {
+	id = h_ita.3
+	title = h_ita.3.t
+	desc = h_ita.3.d
+	picture = GFX_report_event_generic_army
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+			name = h_ita.3.a
+			create_wargoal = {type = annex_everything target = GER}
+			}
+		
+
+}
+
+
+
+
+
+##############スイス新世代に加入############
+country_event = {
+	id = h_ita.4
+	title = h_ita.4.t
+	desc = h_ita.4.d
+	picture = GFX_report_event_generic_army
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = SWI
+		has_war = no
+		is_in_faction = no
+		ITA = { is_faction_leader = yes }
+		ITA = { has_completed_focus = ITA_nynicg16 }
+		ITA = { has_completed_focus = ITA_nynicg5 }
+	}
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.4.a
+		ai_chance = { base = 50 }
+			add_ai_strategy = {
+				type = befriend
+				id = ITA
+				value = 200
+				}
+			add_ai_strategy = {
+				type = alliance
+				id = "ITA"
+				value = 200
+				}
+			ITA = { country_event = { id = h_ita.5 } }
+			}
+			
+	option = { # OptionA
+		name = h_ita.4.b
+		ai_chance = { base = 50 }
+			}
+		
+
+	}
+	
+country_event = {
+	id = h_ita.5
+	title = h_ita.5.t
+	desc = h_ita.5.d
+	picture = GFX_report_event_generic_army
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+			name = h_ita.5.a
+			ITA = {add_to_faction = SWI } 
+			}
+		
+
+}
+
+
+
+
+
+##############スズ新世代に加入############
+country_event = {
+	id = h_ita.6
+	title = h_ita.4.t
+	desc = h_ita.4.d
+	picture = GFX_report_event_generic_army
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = ROM
+		has_war = no
+		is_in_faction = no
+		ITA = { is_faction_leader = yes }
+		ITA = { has_completed_focus = ITA_nynicg16 }
+		ITA = { has_completed_focus = ITA_nynicg6 }
+	}
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.4.a
+		ai_chance = { base = 75 }
+			add_ai_strategy = {
+				type = befriend
+				id = ITA
+				value = 200
+				}
+			add_ai_strategy = {
+				type = alliance
+				id = "ITA"
+				value = 200
+				}
+			ITA = { country_event = { id = h_ita.7 } }
+			}
+			
+	option = { # OptionA
+		name = h_ita.4.b
+		ai_chance = { base = 25 }
+			}
+		
+
+	}
+	
+country_event = {
+	id = h_ita.7
+	title = h_ita.7.t
+	desc = h_ita.7.d
+	picture = GFX_report_event_generic_army
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+			name = h_ita.5.a
+			ITA = {add_to_faction = ROM } 
+			}
+		
+
+}
+
+
+
+
+
+##############フランス新世代に加入############
+country_event = {
+	id = h_ita.8
+	title = h_ita.4.t
+	desc = h_ita.4.d
+	picture = GFX_report_event_generic_army
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = FRA
+		has_government = communism
+		has_war = no
+		is_in_faction = no
+		ITA = { is_faction_leader = yes }
+		ITA = { has_completed_focus = ITA_nynicg16 }
+		ITA = { has_completed_focus = ITA_nynicg7 }
+	}
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.4.a
+		ai_chance = { base = 75 }
+			add_ai_strategy = {
+				type = befriend
+				id = ITA
+				value = 200
+				}
+			add_ai_strategy = {
+				type = alliance
+				id = "ITA"
+				value = 200
+				}
+			ITA = { country_event = { id = h_ita.9 } }
+			}
+			
+	option = { # OptionA
+		name = h_ita.4.b
+		ai_chance = { base = 25 }
+			}
+		
+
+	}
+	
+country_event = {
+	id = h_ita.9
+	title = h_ita.9.t
+	desc = h_ita.9.d
+	picture = GFX_report_event_generic_army
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+			name = h_ita.5.a
+			ITA = {add_to_faction = FRA } 
+			}
+		
+
+}
+		
+
+
+##############お母さん乱入############
+country_event = {
+	id = h_ita.10
+	title = h_ita.10.t
+	desc = h_ita.10.d
+	picture = GFX_event_shinki
+	
+	fire_only_once = yes
+	#hidden = yes
+	
+	trigger = {
+		tag = ITA
+		date > 1937.2.1
+		has_government = fascism
+	}
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.10.a
+		ai_chance = { base = 100 }
+			create_field_marshal = {
+			name = "ITA_SHINKI"
+			portrait_path = GFX_portrait_ITA_Shinki
+			#desc = "SHINKI_DESC"
+			traits = {  trait_cautious career_officer defensive_doctrine inspirational_leader fortress_buster logistics_wizard trickster war_hero}
+			skill = 91
+			attack_skill = 88
+			defense_skill = 82
+			planning_skill = 91
+			logistics_skill = 90
+				}
+			set_country_flag = shinki
+			}
+	}	
+
+
+
+
+country_event = {#純狐テスト
+	id = h_ita.1000
+	title = h_ita.11.t
+	desc = h_ita.11.d
+	picture = GFX_event_alc_cooking_junko
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+			name = h_ita.11.a
+			}
+		
+
+}	
+
+
+
+
+country_event = {#肉おジャテスト
+	id = h_ita.10001
+	title = h_ita.12.t
+	desc = h_ita.12.d
+	picture = GFX_event_alc_cooking_niku
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+			name = h_ita.12.a
+			}
+		
+
+}
+
+
+
+country_event = {#食材探し
+	id = h_ita.13
+	title = h_ita.13.t
+	desc = h_ita.13.d
+	picture = GFX_event_alc_cooking_alc2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.13.a
+		if = { limit = { check_variable = { ita_food_syokuzai < 4 } }
+				add_to_variable = { var = ita_food_value value = 2 }
+				add_to_variable = { var = ita_food_syokuzai value = 1 }
+				
+				custom_effect_tooltip = H_ita_13_1_tt
+			}
+		else_if = { limit = { check_variable = { ita_food_syokuzai > 3 } check_variable = { ita_food_syokuzai < 7 } }
+				add_to_variable = { var = ita_food_value value = 3 }
+				add_to_variable = { var = ita_food_syokuzai value = 1 }
+				
+				custom_effect_tooltip = H_ita_13_2_tt
+			}
+		else_if = { limit = { check_variable = { ita_food_syokuzai > 6 } check_variable = { ita_food_syokuzai < 20 } }
+				add_to_variable = { var = ita_food_value value = 4 }
+				add_to_variable = { var = ita_food_syokuzai value = 1 }
+				
+				custom_effect_tooltip = H_ita_13_3_tt
+			}
+		else_if = { limit = { check_variable = { ita_food_syokuzai > 19 } check_variable = { ita_food_syokuzai < 40 } }
+				add_to_variable = { var = ita_food_value value = 5}
+				add_to_variable = { var = ita_food_syokuzai value = 1 }
+				
+				custom_effect_tooltip = H_ita_13_4_tt
+			}
+		else_if = { limit = { check_variable = { ita_food_syokuzai > 39 } check_variable = { ita_food_syokuzai < 80 } }
+				add_to_variable = { var = ita_food_value value = 6 }
+				add_to_variable = { var = ita_food2_value value = 1 }
+				add_to_variable = { var = ita_food_syokuzai value = 1 }
+				
+				custom_effect_tooltip = H_ita_13_5_tt
+			}
+		else_if = { limit = { check_variable = { ita_food_syokuzai > 79 } }
+				add_to_variable = { var = ita_food_value value = 8 }
+				add_to_variable = { var = ita_food2_value value = 3 }
+				add_to_variable = { var = ita_food_syokuzai value = 1 }
+				
+				custom_effect_tooltip = H_ita_13_6_tt
+			}
+	}
+		
+
+}
+
+
+
+country_event = {#食材探し
+	id = h_ita.14
+	title = h_ita.14.t
+	desc = h_ita.14.d
+	picture = GFX_event_alc_cooking_syokuzai
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.14.a
+		hidden_effect = {
+			country_event = { id = h_ita.13 days = 45 }
+		}
+		custom_effect_tooltip = h_ita.14_tt
+	}
+		
+
+}
+
+
+country_event = {#料理教室開始！
+	id = h_ita.15
+	title = h_ita.15.t
+	desc = h_ita.15.d
+	picture = GFX_event_musso
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+			name = h_ita.15.a
+			ai_chance = { base = 25 }
+			random_list = {
+				80 = { add_to_variable = { var = ita_food_value value = -1 } country_event = { id = h_ita.17 days = 1 } }#失敗
+				15 = { add_to_variable = { var = ita_food_value value = -1 } country_event = { id = h_ita.18 days = 1 } }#普通
+				5 = { add_to_variable = { var = ita_food_value value = -1 } country_event = { id = h_ita.19 days = 1 } }#成功
+				}
+			}
+	option = { # OptionA
+			name = h_ita.15.b
+			ai_chance = { base = 25 }
+				if = { limit = { check_variable = { ita_food_value > 1 } }
+					random_list = {
+						50 = { add_to_variable = { var = ita_food_value value = -2 } country_event = { id = h_ita.17 days = 1 } }#失敗
+						25 = { add_to_variable = { var = ita_food_value value = -2 } country_event = { id = h_ita.18 days = 1 } }#普通
+						25 = { add_to_variable = { var = ita_food_value value = -2 } country_event = { id = h_ita.19 days = 1 } }#成功
+					}
+				}
+				else = {
+					country_event = h_ita.16
+				}
+			}
+	option = { # OptionA
+			name = h_ita.15.c
+			ai_chance = { base = 25 }
+			if = { limit = { check_variable = { ita_food_value > 2 } }
+					random_list = {
+						5 = { add_to_variable = { var = ita_food_value value = -3 } country_event = { id = h_ita.17 days = 1 } }#失敗
+						20 = { add_to_variable = { var = ita_food_value value = -3 } country_event = { id = h_ita.18 days = 1 } }#普通
+						75 = { add_to_variable = { var = ita_food_value value = -3 } country_event = { id = h_ita.19 days = 1 } }#成功
+					}
+				}
+				else = {
+					country_event = h_ita.16
+				}
+			}
+	option = { # OptionA
+			name = h_ita.15.e
+			ai_chance = { base = 25 }
+			if = { limit = { check_variable = { ita_food2_value > 0 } }
+					random_list = {
+						70 = { add_to_variable = { var = ita_food2_value value = -1 } country_event = { id = h_ita.19 days = 1 } }#成功
+						30 = { add_to_variable = { var = ita_food2_value value = -1 } country_event = { id = h_ita.20 days = 1 } }#大成功
+					}
+				}
+				else = {
+					country_event = h_ita.16
+				}
+			}
+		
+
+}
+
+
+
+
+country_event = {#食材がないぞ！！
+	id = h_ita.16
+	title = h_ita.16.t
+	desc = h_ita.16.d
+	picture = GFX_event_alc_cooking_musso
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.16.a
+		country_event = h_ita.15
+	}
+		
+
+}
+
+
+
+
+country_event = {#教室失敗
+	id = h_ita.17
+	title = h_ita.17.t
+	desc = h_ita.17.d
+	picture = GFX_event_alc_cooking_musso2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.17.a
+		hidden_effect = {
+			random_list = {
+				33 = { add_to_variable = { var = ita_cooking_level value = 5 } }
+				34 = { add_to_variable = { var = ita_cooking_level value = 15 } }
+				33 = { add_to_variable = { var = ita_cooking_level value = 30 } }
+			}
+		}
+		custom_effect_tooltip = h_ita.17_tt
+	}
+		
+
+}
+
+
+country_event = {#教室普通
+	id = h_ita.18
+	title = h_ita.18.t
+	desc = h_ita.18.d
+	picture = GFX_event_alc_cooking_musso
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.18.a
+		hidden_effect = {
+			random_list = {
+				33 = { add_to_variable = { var = ita_cooking_level value = 20 } }
+				34 = { add_to_variable = { var = ita_cooking_level value = 40 } }
+				33 = { add_to_variable = { var = ita_cooking_level value = 60 } }
+			}
+		}
+		custom_effect_tooltip = h_ita.18_tt
+	}
+		
+
+}
+
+
+country_event = {#教室成功
+	id = h_ita.19
+	title = h_ita.19.t
+	desc = h_ita.19.d
+	picture = GFX_event_musso
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.19.a
+		hidden_effect = {
+			random_list = {
+				33 = { add_to_variable = { var = ita_cooking_level value = 30 } }
+				34 = { add_to_variable = { var = ita_cooking_level value = 60 } }
+				33 = { add_to_variable = { var = ita_cooking_level value = 90 } }
+			}
+		}
+		custom_effect_tooltip = h_ita.19_tt
+	}
+		
+
+}
+
+
+
+country_event = {#教室大成功
+	id = h_ita.20
+	title = h_ita.20.t
+	desc = h_ita.20.d
+	picture = GFX_event_alc_cooking_alc
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.20.a
+		hidden_effect = {
+			random_list = {
+				33 = { add_to_variable = { var = ita_cooking_level value = 50 } }
+				34 = { add_to_variable = { var = ita_cooking_level value = 100 } }
+				33 = { add_to_variable = { var = ita_cooking_level value = 150 } }
+			}
+		}
+		custom_effect_tooltip = h_ita.20_tt
+	}
+		
+
+}
+
+
+
+country_event = {#料理を誰に振る舞う？
+	id = h_ita.21
+	title = h_ita.21.t
+	desc = h_ita.21.d
+	picture = GFX_event_alc_cooking_alc2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # 雑魚
+		name = h_ita.21.a
+		ai_chance = { base = 25 }
+		random_list = {#対面、成功、失敗で3つのイベント
+			8 = { country_event = { id = h_ita.22 days = 1 } }#ASTK
+			7 = { country_event = { id = h_ita.25 days = 1 } }#DIYUSI
+			7 = { country_event = { id = h_ita.28 days = 1 } }#マチャミ
+			7 = { country_event = { id = h_ita.31 days = 1 } }#はたたん
+			7 = { country_event = { id = h_ita.34 days = 1 } }#YZY
+			7 = { country_event = { id = h_ita.37 days = 1 } }#健介
+			7 = { country_event = { id = h_ita.40 days = 1 } }#カーリー
+			7 = { country_event = { id = h_ita.43 days = 1 } }#Kofji
+			7 = { country_event = { id = h_ita.46 days = 1 } }#肉おじゃ
+			7 = { country_event = { id = h_ita.49 days = 1 } }#ONDISK
+			7 = { country_event = { id = h_ita.52 days = 1 } }#RI
+			7 = { country_event = { id = h_ita.55 days = 1 } }#TNT
+			7 = { country_event = { id = h_ita.58 days = 1 } }#YN
+			8 = { country_event = { id = h_ita.61 days = 1 } }#MSRMZNM
+		}
+	}
+	
+	option = { # 中堅
+		name = h_ita.21.b
+		ai_chance = { base = 50 }
+		random_list = {
+			8 = { country_event = { id = h_ita.64 days = 1 } }#AZS
+			7 = { country_event = { id = h_ita.67 days = 1 } }#FMRIM
+			7 = { country_event = { id = h_ita.70 days = 1 } }#HSI
+			7 = { country_event = { id = h_ita.73 days = 1 } }#ICG
+			7 = { country_event = { id = h_ita.76 days = 1 } }#じゅんぺい
+			7 = { country_event = { id = h_ita.79 days = 1 } }#JOKER
+			7 = { country_event = { id = h_ita.82 days = 1 } }#KMR
+			7 = { country_event = { id = h_ita.85 days = 1 } }#MUR
+			7 = { country_event = { id = h_ita.88 days = 1 } }#MZ
+			7 = { country_event = { id = h_ita.91 days = 1 } }#NYN
+			7 = { country_event = { id = h_ita.94 days = 1 } }#りゅーが
+			7 = { country_event = { id = h_ita.97 days = 1 } }#SKR
+			7 = { country_event = { id = h_ita.100 days = 1 } }#SZ
+			8 = { country_event = { id = h_ita.103 days = 1 } }#YMN
+		}
+	}
+	
+	option = { # 大物
+		name = h_ita.21.c
+		ai_chance = { base = 25 }
+		random_list = {
+			10 = { country_event = { id = h_ita.106 days = 1 } }#AKYS
+			10 = { country_event = { id = h_ita.109 days = 1 } }#ビリー
+			10 = { country_event = { id = h_ita.112 days = 1 } }#バッドマン
+			10 = { country_event = { id = h_ita.115 days = 1 } }#BNKRG
+			10 = { country_event = { id = h_ita.118 days = 1 } }#UDK
+			10 = { country_event = { id = h_ita.121 days = 1 } }#TIS
+			10 = { country_event = { id = h_ita.124 days = 1 } }#田所
+			10 = { country_event = { id = h_ita.127 days = 1 } }#KNN
+			10 = { country_event = { id = h_ita.130 days = 1 } }#SWK
+			10 = { country_event = { id = h_ita.133 days = 1 } }#八雲紫
+		}
+	}
+		
+
+}
+
+
+
+
+
+#####################################		ASTK
+
+
+country_event = {#ASTK
+	id = h_ita.22
+	title = h_ita.22.t
+	desc = h_ita.22.d
+	picture = GFX_event_alc_cooking_yowai1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a
+		if = { limit = { check_variable = { ita_cooking_level < 4 } }
+				random_list = {
+					75 = { country_event = h_ita.23 }#成功
+					25 = { country_event = h_ita.24 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 3 } check_variable = { ita_cooking_level < 7 } }
+				random_list = {
+					90 = { country_event = h_ita.23 }#成功
+					10 = { country_event = h_ita.24 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 6 } }
+				random_list = {
+					100 = { country_event = h_ita.23 }#成功
+					0 = { country_event = h_ita.24 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#ASTK　　成功
+	id = h_ita.23
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.23.d
+	picture = GFX_event_alc_cooking_yowai1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = astk days = 90}
+		add_to_variable = { var = ita_cooking_level value = 1 }
+	}
+		
+
+}
+
+
+country_event = {#ASTK　　失敗
+	id = h_ita.24
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.24.d
+	picture = GFX_event_alc_cooking_yowai1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		DIYUSI
+
+
+country_event = {#DIYUSI
+	id = h_ita.25
+	title = h_ita.25.t
+	desc = h_ita.25.d
+	picture = GFX_event_alc_cooking_yowai2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a
+		if = { limit = { check_variable = { ita_cooking_level < 4 } }
+				random_list = {
+					65 = { country_event = h_ita.26 }#成功
+					35 = { country_event = h_ita.27 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 3 } check_variable = { ita_cooking_level < 11 } }
+				random_list = {
+					85 = { country_event = h_ita.26 }#成功
+					15 = { country_event = h_ita.27 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 10 } }
+				random_list = {
+					100 = { country_event = h_ita.26 }#成功
+					0 = { country_event = h_ita.27 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#DIYUSI　　成功
+	id = h_ita.26
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.26.d
+	picture = GFX_event_alc_cooking_yowai2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = bom days = 90}
+		add_to_variable = { var = ita_cooking_level value = 1 }
+	}
+		
+
+}
+
+
+country_event = {#DIYUSI　　失敗
+	id = h_ita.27
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.27.d
+	picture = GFX_event_alc_cooking_yowai2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		マチャミ
+
+
+country_event = {#マチャミ
+	id = h_ita.28
+	title = h_ita.28.t
+	desc = h_ita.28.d
+	picture = GFX_event_alc_cooking_yowai3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 9 } }
+				random_list = {
+					65 = { country_event = h_ita.29 }#成功
+					35 = { country_event = h_ita.30 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 8 } check_variable = { ita_cooking_level < 21 } }
+				random_list = {
+					85 = { country_event = h_ita.29 }#成功
+					15 = { country_event = h_ita.30 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 20 } }
+				random_list = {
+					100 = { country_event = h_ita.29 }#成功
+					0 = { country_event = h_ita.30 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#マチャミ　　成功
+	id = h_ita.29
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.29.d
+	picture = GFX_event_alc_cooking_yowai3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = yogaframe days = 20}
+		add_to_variable = { var = ita_cooking_level value = 1 }
+	}
+		
+
+}
+
+
+country_event = {#マチャミ　　失敗
+	id = h_ita.30
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.30.d
+	picture = GFX_event_alc_cooking_yowai3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		はたたん
+
+
+country_event = {#はたたん
+	id = h_ita.31
+	title = h_ita.31.t
+	desc = h_ita.31.d
+	picture = GFX_event_alc_cooking_yowai4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 7 } }
+				random_list = {
+					65 = { country_event = h_ita.32 }#成功
+					35 = { country_event = h_ita.33 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 6 } check_variable = { ita_cooking_level < 25 } }
+				random_list = {
+					85 = { country_event = h_ita.32 }#成功
+					15 = { country_event = h_ita.33 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 24 } }
+				random_list = {
+					100 = { country_event = h_ita.32 }#成功
+					0 = { country_event = h_ita.33 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#はたたん　　成功
+	id = h_ita.32
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.32.d
+	picture = GFX_event_alc_cooking_yowai4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = hard_work_sp days = 20}
+		add_to_variable = { var = ita_cooking_level value = 2 }
+	}
+		
+
+}
+
+
+country_event = {#はたたん　　失敗
+	id = h_ita.33
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.33.d
+	picture = GFX_event_alc_cooking_yowai4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		YZY
+
+
+country_event = {#YZY
+	id = h_ita.34
+	title = h_ita.34.t
+	desc = h_ita.34.d
+	picture = GFX_event_alc_cooking_yowai5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 14 } }
+				random_list = {
+					65 = { country_event = h_ita.35 }#成功
+					35 = { country_event = h_ita.36 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 13 } check_variable = { ita_cooking_level < 30 } }
+				random_list = {
+					85 = { country_event = h_ita.35 }#成功
+					15 = { country_event = h_ita.36 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 29 } }
+				random_list = {
+					100 = { country_event = h_ita.35 }#成功
+					0 = { country_event = h_ita.36 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#YZY　　成功
+	id = h_ita.35
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.35.d
+	picture = GFX_event_alc_cooking_yowai5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = can_queen_load days = 20}
+		add_to_variable = { var = ita_cooking_level value = 2 }
+	}
+		
+
+}
+
+
+country_event = {#YZY　　失敗
+	id = h_ita.36
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.36.d
+	picture = GFX_event_alc_cooking_yowai5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		健介
+
+
+country_event = {#健介
+	id = h_ita.37
+	title = h_ita.37.t
+	desc = h_ita.37.d
+	picture = GFX_event_alc_cooking_yowai6
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 4 } }
+				random_list = {
+					75 = { country_event = h_ita.38 }#成功
+					25 = { country_event = h_ita.39 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 3 } check_variable = { ita_cooking_level < 10 } }
+				random_list = {
+					85 = { country_event = h_ita.38 }#成功
+					15 = { country_event = h_ita.39 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 9 } }
+				random_list = {
+					100 = { country_event = h_ita.38 }#成功
+					0 = { country_event = h_ita.39 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#健介　　成功
+	id = h_ita.38
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.38.d
+	picture = GFX_event_alc_cooking_yowai6
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = hard_work_sp days = 90}
+		add_to_variable = { var = ita_cooking_level value = 1 }
+	}
+		
+
+}
+
+
+country_event = {#健介　　失敗
+	id = h_ita.39
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.39.d
+	picture = GFX_event_alc_cooking_yowai6
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		カーリー
+
+
+country_event = {#カーリー
+	id = h_ita.40
+	title = h_ita.40.t
+	desc = h_ita.40.d
+	picture = GFX_event_alc_cooking_yowai7
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 25 } }
+				random_list = {
+					50 = { country_event = h_ita.41 }#成功
+					50 = { country_event = h_ita.42 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 24 } check_variable = { ita_cooking_level < 50 } }
+				random_list = {
+					80 = { country_event = h_ita.41 }#成功
+					20 = { country_event = h_ita.42 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 49 } }
+				random_list = {
+					100 = { country_event = h_ita.41 }#成功
+					0 = { country_event = h_ita.42 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#カーリー　　成功
+	id = h_ita.41
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.41.d
+	picture = GFX_event_alc_cooking_yowai7
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = bed days = 90}
+		add_to_variable = { var = ita_cooking_level value = 3 }
+	}
+		
+
+}
+
+
+country_event = {#カーリー　　失敗
+	id = h_ita.42
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.42.d
+	picture = GFX_event_alc_cooking_yowai7
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+#####################################		Kofji
+
+
+country_event = {#Kofji
+	id = h_ita.43
+	title = h_ita.43.t
+	desc = h_ita.43.d
+	picture = GFX_event_alc_cooking_yowai8
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 15 } }
+				random_list = {
+					60 = { country_event = h_ita.44 }#成功
+					40 = { country_event = h_ita.45 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 14 } check_variable = { ita_cooking_level < 30 } }
+				random_list = {
+					90 = { country_event = h_ita.44 }#成功
+					10 = { country_event = h_ita.45 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 29 } }
+				random_list = {
+					100 = { country_event = h_ita.44 }#成功
+					0 = { country_event = h_ita.45 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#Kofji　　成功
+	id = h_ita.44
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.44.d
+	picture = GFX_event_alc_cooking_yowai8
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = hsi_tis days = 20}
+		add_to_variable = { var = ita_cooking_level value = 2 }
+	}
+		
+
+}
+
+
+country_event = {#Kofji　　失敗
+	id = h_ita.45
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.45.d
+	picture = GFX_event_alc_cooking_yowai8
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		肉おじゃ
+
+
+country_event = {#肉おじゃ
+	id = h_ita.46
+	title = h_ita.46.t
+	desc = h_ita.46.d
+	picture = GFX_event_alc_cooking_yowai9
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 10 } }
+				random_list = {
+					70 = { country_event = h_ita.47 }#成功
+					30 = { country_event = h_ita.48 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 9 } check_variable = { ita_cooking_level < 25 } }
+				random_list = {
+					90 = { country_event = h_ita.47 }#成功
+					10 = { country_event = h_ita.48 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 24 } }
+				random_list = {
+					100 = { country_event = h_ita.47 }#成功
+					0 = { country_event = h_ita.48 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#肉おじゃ　　成功
+	id = h_ita.47
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.47.d
+	picture = GFX_event_alc_cooking_yowai9
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = sisu days = 40}
+		add_to_variable = { var = ita_cooking_level value = 1 }
+	}
+		
+
+}
+
+
+country_event = {#肉おじゃ　　失敗
+	id = h_ita.48
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.48.d
+	picture = GFX_event_alc_cooking_yowai9
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		ONDISK
+
+
+country_event = {#ONDISK
+	id = h_ita.49
+	title = h_ita.49.t
+	desc = h_ita.49.d
+	picture = GFX_event_alc_cooking_yowai10
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 25 } }
+				random_list = {
+					35 = { country_event = h_ita.50 }#成功
+					65 = { country_event = h_ita.51 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 24 } check_variable = { ita_cooking_level < 50 } }
+				random_list = {
+					65 = { country_event = h_ita.50 }#成功
+					35 = { country_event = h_ita.51 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 49 } }
+				random_list = {
+					100 = { country_event = h_ita.50 }#成功
+					0 = { country_event = h_ita.51 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#ONDISK　　成功
+	id = h_ita.50
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.50.d
+	picture = GFX_event_alc_cooking_yowai10
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = hard_work_sp days = 40}
+		add_to_variable = { var = ita_cooking_level value = 4 }
+	}
+		
+
+}
+
+
+country_event = {#ONDISK　　失敗
+	id = h_ita.51
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.51.d
+	picture = GFX_event_alc_cooking_yowai10
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		RI
+
+
+country_event = {#RI
+	id = h_ita.52
+	title = h_ita.52.t
+	desc = h_ita.52.d
+	picture = GFX_event_alc_cooking_yowai11
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 8 } }
+				random_list = {
+					80 = { country_event = h_ita.53 }#成功
+					20 = { country_event = h_ita.54 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 7 } check_variable = { ita_cooking_level < 15 } }
+				random_list = {
+					90 = { country_event = h_ita.53 }#成功
+					10 = { country_event = h_ita.54 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 14 } }
+				random_list = {
+					100 = { country_event = h_ita.53 }#成功
+					0 = { country_event = h_ita.54 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#RI　　成功
+	id = h_ita.53
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.53.d
+	picture = GFX_event_alc_cooking_yowai11
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = fra_ri2 days = 90}
+		add_to_variable = { var = ita_cooking_level value = 2 }
+	}
+		
+
+}
+
+
+country_event = {#RI　　失敗
+	id = h_ita.54
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.54.d
+	picture = GFX_event_alc_cooking_yowai11
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+#####################################		TNT
+
+
+country_event = {#TNT
+	id = h_ita.55
+	title = h_ita.55.t
+	desc = h_ita.55.d
+	picture = GFX_event_alc_cooking_yowai12
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 5 } }
+				random_list = {
+					80 = { country_event = h_ita.56 }#成功
+					20 = { country_event = h_ita.57 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 4 } check_variable = { ita_cooking_level < 10 } }
+				random_list = {
+					85 = { country_event = h_ita.56 }#成功
+					15 = { country_event = h_ita.57 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 9 } }
+				random_list = {
+					100 = { country_event = h_ita.56 }#成功
+					0 = { country_event = h_ita.57 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#TNT　　成功
+	id = h_ita.56
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.56.d
+	picture = GFX_event_alc_cooking_yowai12
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = hard_work_sp days = 20}
+		add_to_variable = { var = ita_cooking_level value = 1 }
+	}
+		
+
+}
+
+
+country_event = {#TNT　　失敗
+	id = h_ita.57
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.57.d
+	picture = GFX_event_alc_cooking_yowai12
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+
+#####################################		YN
+
+
+country_event = {#YN
+	id = h_ita.58
+	title = h_ita.58.t
+	desc = h_ita.58.d
+	picture = GFX_event_alc_cooking_yowai13
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 30 } }
+				random_list = {
+					40 = { country_event = h_ita.59 }#成功
+					60 = { country_event = h_ita.60 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 29 } check_variable = { ita_cooking_level < 55 } }
+				random_list = {
+					80 = { country_event = h_ita.59 }#成功
+					20 = { country_event = h_ita.60 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 54 } }
+				random_list = {
+					100 = { country_event = h_ita.59 }#成功
+					0 = { country_event = h_ita.60 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#YN　　成功
+	id = h_ita.59
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.59.d
+	picture = GFX_event_alc_cooking_yowai13
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = hard_work_sp2 days = 15}
+		add_to_variable = { var = ita_cooking_level value = 4 }
+	}
+		
+
+}
+
+
+country_event = {#YN　　失敗
+	id = h_ita.60
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.60.d
+	picture = GFX_event_alc_cooking_yowai13
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		MSRMZNM
+
+
+country_event = {#MSRMZNM
+	id = h_ita.61
+	title = h_ita.61.t
+	desc = h_ita.61.d
+	picture = GFX_event_alc_cooking_yowai14
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 30 } }
+				random_list = {
+					50 = { country_event = h_ita.62 }#成功
+					50 = { country_event = h_ita.63 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 29 } check_variable = { ita_cooking_level < 60 } }
+				random_list = {
+					70 = { country_event = h_ita.62 }#成功
+					30 = { country_event = h_ita.63 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 59 } }
+				random_list = {
+					100 = { country_event = h_ita.62 }#成功
+					0 = { country_event = h_ita.63 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#MSRMZNM　　成功
+	id = h_ita.62
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.62.d
+	picture = GFX_event_alc_cooking_yowai14
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = nabe1 days = 90}
+		add_to_variable = { var = ita_cooking_level value = 4 }
+	}
+		
+
+}
+
+
+country_event = {#MSRMZNM　　失敗
+	id = h_ita.63
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.63.d
+	picture = GFX_event_alc_cooking_yowai14
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		AZS
+
+
+country_event = {#AZS
+	id = h_ita.64
+	title = h_ita.64.t
+	desc = h_ita.64.d
+	picture = GFX_event_alc_cooking_hutuu1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 80 } }
+				random_list = {
+					0 = { country_event = h_ita.65 }#成功
+					100 = { country_event = h_ita.66 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 79 } check_variable = { ita_cooking_level < 140 } }
+				random_list = {
+					55 = { country_event = h_ita.65 }#成功
+					45 = { country_event = h_ita.66 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 139 } check_variable = { ita_cooking_level < 180 } }
+				random_list = {
+					70 = { country_event = h_ita.65 }#成功
+					30 = { country_event = h_ita.66 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 179 } }
+				random_list = {
+					100 = { country_event = h_ita.65 }#成功
+					0 = { country_event = h_ita.66 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#AZS　　成功
+	id = h_ita.65
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.65.d
+	picture = GFX_event_alc_cooking_hutuu1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = GER_mikan days = 90}
+		add_timed_idea = {idea = GER_azs_mz3 days = 90}
+		add_to_variable = { var = ita_cooking_level value = 5 }
+	}
+		
+
+}
+
+
+country_event = {#AZS　　失敗
+	id = h_ita.66
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.66.d
+	picture = GFX_event_alc_cooking_hutuu1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		FMRIM
+
+
+country_event = {#FMRIM
+	id = h_ita.67
+	title = h_ita.67.t
+	desc = h_ita.67.d
+	picture = GFX_event_alc_cooking_hutuu2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 100 } }
+				random_list = {
+					0 = { country_event = h_ita.68 }#成功
+					100 = { country_event = h_ita.69 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 99 } check_variable = { ita_cooking_level < 225 } }
+				random_list = {
+					25 = { country_event = h_ita.68 }#成功
+					75 = { country_event = h_ita.69 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 224 } check_variable = { ita_cooking_level < 320 } }
+				random_list = {
+					60 = { country_event = h_ita.68 }#成功
+					40 = { country_event = h_ita.69 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 319 } }
+				random_list = {
+					100 = { country_event = h_ita.68 }#成功
+					0 = { country_event = h_ita.69 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#FMRIM　　成功
+	id = h_ita.68
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.68.d
+	picture = GFX_event_alc_cooking_hutuu2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = jkm_2 days = 90}
+		add_to_variable = { var = ita_cooking_level value = 6 }
+	}
+		
+
+}
+
+
+country_event = {#FMRIM　　失敗
+	id = h_ita.69
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.69.d
+	picture = GFX_event_alc_cooking_hutuu2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		HSI
+
+
+country_event = {#HSI
+	id = h_ita.70
+	title = h_ita.70.t
+	desc = h_ita.70.d
+	picture = GFX_event_alc_cooking_hutuu3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 200 } }
+				random_list = {
+					0 = { country_event = h_ita.71 }#成功
+					100 = { country_event = h_ita.72 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 199 } check_variable = { ita_cooking_level < 300 } }
+				random_list = {
+					65 = { country_event = h_ita.71 }#成功
+					35 = { country_event = h_ita.72 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 299 } check_variable = { ita_cooking_level < 400 } }
+				random_list = {
+					85 = { country_event = h_ita.71 }#成功
+					15 = { country_event = h_ita.72 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 399 } }
+				random_list = {
+					100 = { country_event = h_ita.71 }#成功
+					0 = { country_event = h_ita.72 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#HSI　　成功
+	id = h_ita.71
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.71.d
+	picture = GFX_event_alc_cooking_hutuu3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = hsi_main_hsi24 days = 90}
+		add_timed_idea = {idea = FRA_disjointed_government2 days = 90}
+		add_to_variable = { var = ita_cooking_level value = 8 }
+	}
+		
+
+}
+
+
+country_event = {#HSI　　失敗
+	id = h_ita.72
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.72.d
+	picture = GFX_event_alc_cooking_hutuu3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		ICG
+
+
+country_event = {#ICG
+	id = h_ita.73
+	title = h_ita.73.t
+	desc = h_ita.73.d
+	picture = GFX_event_alc_cooking_hutuu4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 100 } }
+				random_list = {
+					0 = { country_event = h_ita.74 }#成功
+					100 = { country_event = h_ita.75 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 99 } check_variable = { ita_cooking_level < 170 } }
+				random_list = {
+					50 = { country_event = h_ita.74 }#成功
+					50 = { country_event = h_ita.75 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 169 } check_variable = { ita_cooking_level < 250 } }
+				random_list = {
+					75 = { country_event = h_ita.74 }#成功
+					25 = { country_event = h_ita.75 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 249 } }
+				random_list = {
+					100 = { country_event = h_ita.74 }#成功
+					0 = { country_event = h_ita.75 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#ICG　　成功
+	id = h_ita.74
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.74.d
+	picture = GFX_event_alc_cooking_hutuu4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ITA_nynicg19 days = 90}
+		add_to_variable = { var = ita_cooking_level value = 5 }
+	}
+		
+
+}
+
+
+country_event = {#ICG　　失敗
+	id = h_ita.75
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.75.d
+	picture = GFX_event_alc_cooking_hutuu4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		じゅんぺい
+
+
+country_event = {#じゅんぺい
+	id = h_ita.76
+	title = h_ita.76.t
+	desc = h_ita.76.d
+	picture = GFX_event_alc_cooking_hutuu5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 150 } }
+				random_list = {
+					0 = { country_event = h_ita.77 }#成功
+					100 = { country_event = h_ita.78 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 149 } check_variable = { ita_cooking_level < 300 } }
+				random_list = {
+					45 = { country_event = h_ita.77 }#成功
+					55 = { country_event = h_ita.78 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 299 } check_variable = { ita_cooking_level < 450 } }
+				random_list = {
+					70 = { country_event = h_ita.77 }#成功
+					30 = { country_event = h_ita.78 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 449 } }
+				random_list = {
+					100 = { country_event = h_ita.77 }#成功
+					0 = { country_event = h_ita.78 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#じゅんぺい　　成功
+	id = h_ita.77
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.77.d
+	picture = GFX_event_alc_cooking_hutuu5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = hae days = 90}
+		add_to_variable = { var = ita_cooking_level value = 7 }
+	}
+		
+
+}
+
+
+country_event = {#じゅんぺい　　失敗
+	id = h_ita.78
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.78.d
+	picture = GFX_event_alc_cooking_hutuu5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		JOKER
+
+
+country_event = {#JOKER
+	id = h_ita.79
+	title = h_ita.79.t
+	desc = h_ita.79.d
+	picture = GFX_event_alc_cooking_hutuu6
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 180 } }
+				random_list = {
+					0 = { country_event = h_ita.80 }#成功
+					100 = { country_event = h_ita.81 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 179 } check_variable = { ita_cooking_level < 350 } }
+				random_list = {
+					50 = { country_event = h_ita.80 }#成功
+					50 = { country_event = h_ita.81 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 349 } check_variable = { ita_cooking_level < 550 } }
+				random_list = {
+					85 = { country_event = h_ita.80 }#成功
+					15 = { country_event = h_ita.81 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 549 } }
+				random_list = {
+					100 = { country_event = h_ita.80 }#成功
+					0 = { country_event = h_ita.81 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#JOKER　　成功
+	id = h_ita.80
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.80.d
+	picture = GFX_event_alc_cooking_hutuu6
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = green_eye_monster days = 90}
+		add_to_variable = { var = ita_cooking_level value = 10 }
+	}
+		
+
+}
+
+
+country_event = {#JOKER　　失敗
+	id = h_ita.81
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.81.d
+	picture = GFX_event_alc_cooking_hutuu6
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+#####################################		KMR
+
+
+country_event = {#KMR
+	id = h_ita.82
+	title = h_ita.82.t
+	desc = h_ita.82.d
+	picture = GFX_event_alc_cooking_hutuu7
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 135 } }
+				random_list = {
+					0 = { country_event = h_ita.83 }#成功
+					100 = { country_event = h_ita.84 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 134 } check_variable = { ita_cooking_level < 220 } }
+				random_list = {
+					20 = { country_event = h_ita.83 }#成功
+					80 = { country_event = h_ita.84 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 219 } check_variable = { ita_cooking_level < 380 } }
+				random_list = {
+					65 = { country_event = h_ita.83 }#成功
+					35 = { country_event = h_ita.84 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 379 } }
+				random_list = {
+					100 = { country_event = h_ita.83 }#成功
+					0 = { country_event = h_ita.84 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#KMR　　成功
+	id = h_ita.83
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.83.d
+	picture = GFX_event_alc_cooking_hutuu7
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = jap_kmr16 days = 90}
+		add_timed_idea = {idea = state_shintoism days = 90}
+		add_to_variable = { var = ita_cooking_level value = 5 }
+	}
+		
+
+}
+
+
+country_event = {#KMR　　失敗
+	id = h_ita.84
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.84.d
+	picture = GFX_event_alc_cooking_hutuu7
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		MUR
+
+
+country_event = {#MUR
+	id = h_ita.85
+	title = h_ita.85.t
+	desc = h_ita.85.d
+	picture = GFX_event_alc_cooking_hutuu8
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 100 } }
+				random_list = {
+					0 = { country_event = h_ita.86 }#成功
+					100 = { country_event = h_ita.87 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 99 } check_variable = { ita_cooking_level < 170 } }
+				random_list = {
+					75 = { country_event = h_ita.86 }#成功
+					25 = { country_event = h_ita.87 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 169 } check_variable = { ita_cooking_level < 250 } }
+				random_list = {
+					90 = { country_event = h_ita.86 }#成功
+					10 = { country_event = h_ita.87 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 249 } }
+				random_list = {
+					100 = { country_event = h_ita.86 }#成功
+					0 = { country_event = h_ita.87 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#MUR　　成功
+	id = h_ita.86
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.86.d
+	picture = GFX_event_alc_cooking_hutuu8
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = jap_newoudou5 days = 90}
+		add_timed_idea = {idea = state_shintoism days = 90}
+		add_to_variable = { var = ita_cooking_level value = 4 }
+	}
+		
+
+}
+
+
+country_event = {#MUR　　失敗
+	id = h_ita.87
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.87.d
+	picture = GFX_event_alc_cooking_hutuu8
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+#####################################		MZ
+
+
+country_event = {#MZ
+	id = h_ita.88
+	title = h_ita.88.t
+	desc = h_ita.88.d
+	picture = GFX_event_alc_cooking_hutuu9
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 99 } }
+				random_list = {
+					0 = { country_event = h_ita.89 }#成功
+					100 = { country_event = h_ita.90 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 98 } check_variable = { ita_cooking_level < 145 } }
+				random_list = {
+					55 = { country_event = h_ita.89 }#成功
+					45 = { country_event = h_ita.90 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 144 } check_variable = { ita_cooking_level < 215 } }
+				random_list = {
+					70 = { country_event = h_ita.89 }#成功
+					30 = { country_event = h_ita.90 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 214 } }
+				random_list = {
+					100 = { country_event = h_ita.89 }#成功
+					0 = { country_event = h_ita.90 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#MZ　　成功
+	id = h_ita.89
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.89.d
+	picture = GFX_event_alc_cooking_hutuu9
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = mz_power days = 90}
+		add_timed_idea = {idea = GER_azs_mz5 days = 90}
+		add_to_variable = { var = ita_cooking_level value = 5 }
+	}
+		
+
+}
+
+
+country_event = {#MZ　　失敗
+	id = h_ita.90
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.90.d
+	picture = GFX_event_alc_cooking_hutuu9
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		NYN
+
+
+country_event = {#NYN
+	id = h_ita.91
+	title = h_ita.91.t
+	desc = h_ita.91.d
+	picture = GFX_event_alc_cooking_hutuu10
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 115 } }
+				random_list = {
+					0 = { country_event = h_ita.92 }#成功
+					100 = { country_event = h_ita.93 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 114 } check_variable = { ita_cooking_level < 300 } }
+				random_list = {
+					50 = { country_event = h_ita.92 }#成功
+					50 = { country_event = h_ita.93 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 299 } check_variable = { ita_cooking_level < 400 } }
+				random_list = {
+					70 = { country_event = h_ita.92 }#成功
+					30 = { country_event = h_ita.93 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 399 } }
+				random_list = {
+					100 = { country_event = h_ita.92 }#成功
+					0 = { country_event = h_ita.93 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#NYN　　成功
+	id = h_ita.92
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.92.d
+	picture = GFX_event_alc_cooking_hutuu10
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = hard_work_sp3 days = 90}
+		add_to_variable = { var = ita_cooking_level value = 4 }
+	}
+		
+
+}
+
+
+country_event = {#NYN　　失敗
+	id = h_ita.93
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.93.d
+	picture = GFX_event_alc_cooking_hutuu10
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		りゅーが
+
+
+country_event = {#りゅーが
+	id = h_ita.94
+	title = h_ita.94.t
+	desc = h_ita.94.d
+	picture = GFX_event_alc_cooking_hutuu11
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 160 } }
+				random_list = {
+					0 = { country_event = h_ita.95 }#成功
+					100 = { country_event = h_ita.96 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 159 } check_variable = { ita_cooking_level < 270 } }
+				random_list = {
+					15 = { country_event = h_ita.95 }#成功
+					85 = { country_event = h_ita.96 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 269 } check_variable = { ita_cooking_level < 400 } }
+				random_list = {
+					50 = { country_event = h_ita.95 }#成功
+					50 = { country_event = h_ita.96 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 399 } }
+				random_list = {
+					100 = { country_event = h_ita.95 }#成功
+					0 = { country_event = h_ita.96 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#りゅーが　　成功
+	id = h_ita.95
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.95.d
+	picture = GFX_event_alc_cooking_hutuu11
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ire_shop days = 90}
+		add_timed_idea = {idea = hard_work_sp2 days = 90}
+		add_to_variable = { var = ita_cooking_level value = 6 }
+	}
+		
+
+}
+
+
+country_event = {#りゅーが　　失敗
+	id = h_ita.96
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.96.d
+	picture = GFX_event_alc_cooking_hutuu11
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		SKR
+
+
+country_event = {#SKR
+	id = h_ita.97
+	title = h_ita.97.t
+	desc = h_ita.97.d
+	picture = GFX_event_alc_cooking_hutuu12
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 140 } }
+				random_list = {
+					0 = { country_event = h_ita.98 }#成功
+					100 = { country_event = h_ita.99 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 139 } check_variable = { ita_cooking_level < 285 } }
+				random_list = {
+					55 = { country_event = h_ita.98 }#成功
+					45 = { country_event = h_ita.99 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 284 } check_variable = { ita_cooking_level < 410 } }
+				random_list = {
+					85 = { country_event = h_ita.98 }#成功
+					15 = { country_event = h_ita.99 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 409 } }
+				random_list = {
+					100 = { country_event = h_ita.98 }#成功
+					0 = { country_event = h_ita.99 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#SKR　　成功
+	id = h_ita.98
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.98.d
+	picture = GFX_event_alc_cooking_hutuu12
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = koumakan days = 90}
+		add_timed_idea = {idea = rikkyoutorai days = 90}
+		add_to_variable = { var = ita_cooking_level value = 6 }
+	}
+		
+
+}
+
+
+country_event = {#SKR　　失敗
+	id = h_ita.99
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.99.d
+	picture = GFX_event_alc_cooking_hutuu12
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		SZ
+
+
+country_event = {#SZ
+	id = h_ita.100
+	title = h_ita.100.t
+	desc = h_ita.100.d
+	picture = GFX_event_alc_cooking_hutuu13
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 160 } }
+				random_list = {
+					0 = { country_event = h_ita.101 }#成功
+					100 = { country_event = h_ita.102 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 159 } check_variable = { ita_cooking_level < 300 } }
+				random_list = {
+					50 = { country_event = h_ita.101 }#成功
+					50 = { country_event = h_ita.102 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 299 } check_variable = { ita_cooking_level < 450 } }
+				random_list = {
+					85 = { country_event = h_ita.101 }#成功
+					15 = { country_event = h_ita.102 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 449 } }
+				random_list = {
+					100 = { country_event = h_ita.101 }#成功
+					0 = { country_event = h_ita.102 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#SZ　　成功
+	id = h_ita.101
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.101.d
+	picture = GFX_event_alc_cooking_hutuu13
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = kowaiyukuri2 days = 90}
+		add_to_variable = { var = ita_cooking_level value = 5 }
+	}
+		
+
+}
+
+
+country_event = {#SZ　　失敗
+	id = h_ita.102
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.102.d
+	picture = GFX_event_alc_cooking_hutuu13
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		YMN
+
+
+country_event = {#YMN
+	id = h_ita.103
+	title = h_ita.103.t
+	desc = h_ita.103.d
+	picture = GFX_event_alc_cooking_hutuu14
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 150 } }
+				random_list = {
+					0 = { country_event = h_ita.104 }#成功
+					100 = { country_event = h_ita.105 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 149 } check_variable = { ita_cooking_level < 250 } }
+				random_list = {
+					15 = { country_event = h_ita.104 }#成功
+					85 = { country_event = h_ita.105 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 249 } check_variable = { ita_cooking_level < 400 } }
+				random_list = {
+					50 = { country_event = h_ita.104 }#成功
+					50 = { country_event = h_ita.105 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 399 } }
+				random_list = {
+					100 = { country_event = h_ita.104 }#成功
+					0 = { country_event = h_ita.105 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#YMN　　成功
+	id = h_ita.104
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.104.d
+	picture = GFX_event_alc_cooking_hutuu14
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ymn1 days = 90}
+		add_timed_idea = {idea = warusou days = 90}
+		add_to_variable = { var = ita_cooking_level value = 7 }
+	}
+		
+
+}
+
+
+country_event = {#YMN　　失敗
+	id = h_ita.105
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.105.d
+	picture = GFX_event_alc_cooking_hutuu14
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		AKYS
+
+
+country_event = {#AKYS
+	id = h_ita.106
+	title = h_ita.106.t
+	desc = h_ita.106.d
+	picture = GFX_event_alc_cooking_tsuyoi1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 500 } }
+				random_list = {
+					0 = { country_event = h_ita.107 }#成功
+					100 = { country_event = h_ita.108 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 499 } check_variable = { ita_cooking_level < 800 } }
+				random_list = {
+					10 = { country_event = h_ita.107 }#成功
+					90 = { country_event = h_ita.108 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 799 } check_variable = { ita_cooking_level < 1250 } }
+				random_list = {
+					30 = { country_event = h_ita.107 }#成功
+					70 = { country_event = h_ita.108 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1249 } }
+				random_list = {
+					100 = { country_event = h_ita.107 }#成功
+					0 = { country_event = h_ita.108 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#AKYS　　成功
+	id = h_ita.107
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.107.d
+	picture = GFX_event_alc_cooking_tsuyoi1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_akys_cooking days = 90}
+		add_to_variable = { var = ita_cooking_level value = 15 }
+	}
+		
+
+}
+
+
+country_event = {#AKYS　　失敗
+	id = h_ita.108
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.108.d
+	picture = GFX_event_alc_cooking_tsuyoi1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+
+
+#####################################		ビリー
+
+
+country_event = {#ビリー
+	id = h_ita.109
+	title = h_ita.109.t
+	desc = h_ita.109.d
+	picture = GFX_event_alc_cooking_tsuyoi2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 600 } }
+				random_list = {
+					0 = { country_event = h_ita.110 }#成功
+					100 = { country_event = h_ita.111 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 599 } check_variable = { ita_cooking_level < 800 } }
+				random_list = {
+					25 = { country_event = h_ita.110 }#成功
+					75 = { country_event = h_ita.111 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 799 } check_variable = { ita_cooking_level < 1100 } }
+				random_list = {
+					50 = { country_event = h_ita.110 }#成功
+					50 = { country_event = h_ita.111 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1099 } }
+				random_list = {
+					100 = { country_event = h_ita.110 }#成功
+					0 = { country_event = h_ita.111 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#ビリー　　成功
+	id = h_ita.110
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.110.d
+	picture = GFX_event_alc_cooking_tsuyoi2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_usa_cooking days = 90}
+		add_to_variable = { var = ita_cooking_level value = 15 }
+	}
+		
+
+}
+
+
+country_event = {#ビリー　　失敗
+	id = h_ita.111
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.111.d
+	picture = GFX_event_alc_cooking_tsuyoi2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+#####################################		バッドマン
+
+
+country_event = {#バッドマン
+	id = h_ita.112
+	title = h_ita.112.t
+	desc = h_ita.112.d
+	picture = GFX_event_alc_cooking_tsuyoi3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 400 } }
+				random_list = {
+					0 = { country_event = h_ita.113 }#成功
+					100 = { country_event = h_ita.114 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 399 } check_variable = { ita_cooking_level < 600 } }
+				random_list = {
+					55 = { country_event = h_ita.113 }#成功
+					45 = { country_event = h_ita.114 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 599 } check_variable = { ita_cooking_level < 900 } }
+				random_list = {
+					70 = { country_event = h_ita.113 }#成功
+					30 = { country_event = h_ita.114 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 899 } }
+				random_list = {
+					100 = { country_event = h_ita.113 }#成功
+					0 = { country_event = h_ita.114 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#バッドマン　　成功
+	id = h_ita.113
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.113.d
+	picture = GFX_event_alc_cooking_tsuyoi3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_bad_cooking days = 90}
+		add_to_variable = { var = ita_cooking_level value = 12 }
+	}
+		
+
+}
+
+
+country_event = {#バッドマン　　失敗
+	id = h_ita.114
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.114.d
+	picture = GFX_event_alc_cooking_tsuyoi3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		BNKRG
+
+
+country_event = {#BNKRG
+	id = h_ita.115
+	title = h_ita.115.t
+	desc = h_ita.115.d
+	picture = GFX_event_alc_cooking_tsuyoi4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 700 } }
+				random_list = {
+					0 = { country_event = h_ita.116 }#成功
+					100 = { country_event = h_ita.117 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 699 } check_variable = { ita_cooking_level < 900 } }
+				random_list = {
+					15 = { country_event = h_ita.116 }#成功
+					85 = { country_event = h_ita.117 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 899 } check_variable = { ita_cooking_level < 1200 } }
+				random_list = {
+					30 = { country_event = h_ita.116 }#成功
+					70 = { country_event = h_ita.117 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1199 } }
+				random_list = {
+					100 = { country_event = h_ita.116 }#成功
+					0 = { country_event = h_ita.117 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#BNKRG　　成功
+	id = h_ita.116
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.116.d
+	picture = GFX_event_alc_cooking_tsuyoi4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_bnk_cooking days = 90}
+		add_to_variable = { var = ita_cooking_level value = 15 }
+	}
+		
+
+}
+
+
+country_event = {#BNKRG　　失敗
+	id = h_ita.117
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.117.d
+	picture = GFX_event_alc_cooking_tsuyoi4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		UDK
+
+
+country_event = {#UDK
+	id = h_ita.118
+	title = h_ita.118.t
+	desc = h_ita.118.d
+	picture = GFX_event_alc_cooking_tsuyoi5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 600 } }
+				random_list = {
+					0 = { country_event = h_ita.119 }#成功
+					100 = { country_event = h_ita.120 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 599 } check_variable = { ita_cooking_level < 1000 } }
+				random_list = {
+					40 = { country_event = h_ita.119 }#成功
+					60 = { country_event = h_ita.120 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 999 } check_variable = { ita_cooking_level < 1750 } }
+				random_list = {
+					70 = { country_event = h_ita.119 }#成功
+					30 = { country_event = h_ita.120 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1749 } }
+				random_list = {
+					100 = { country_event = h_ita.119 }#成功
+					0 = { country_event = h_ita.120 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#UDK　　成功
+	id = h_ita.119
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.119.d
+	picture = GFX_event_alc_cooking_tsuyoi5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_udk_cooking days = 90}
+		add_to_variable = { var = ita_cooking_level value = 15 }
+	}
+		
+
+}
+
+
+country_event = {#UDK　　失敗
+	id = h_ita.120
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.120.d
+	picture = GFX_event_alc_cooking_tsuyoi5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		TIS
+
+
+country_event = {#TIS
+	id = h_ita.121
+	title = h_ita.121.t
+	desc = h_ita.121.d
+	picture = GFX_event_alc_cooking_tsuyoi6
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 600 } }
+				random_list = {
+					0 = { country_event = h_ita.122 }#成功
+					100 = { country_event = h_ita.123 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 599 } check_variable = { ita_cooking_level < 999 } }
+				random_list = {
+					20 = { country_event = h_ita.122 }#成功
+					80 = { country_event = h_ita.123 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 998 } check_variable = { ita_cooking_level < 1300 } }
+				random_list = {
+					35 = { country_event = h_ita.122 }#成功
+					65 = { country_event = h_ita.123 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1299 } }
+				random_list = {
+					100 = { country_event = h_ita.122 }#成功
+					0 = { country_event = h_ita.123 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#TIS　　成功
+	id = h_ita.122
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.122.d
+	picture = GFX_event_alc_cooking_tsuyoi6
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_tis_cooking days = 90}
+		add_to_variable = { var = ita_cooking_level value = 15 }
+	}
+		
+
+}
+
+
+country_event = {#TIS　　失敗
+	id = h_ita.123
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.123.d
+	picture = GFX_event_alc_cooking_tsuyoi6
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		野獣
+
+
+country_event = {#野獣
+	id = h_ita.124
+	title = h_ita.124.t
+	desc = h_ita.124.d
+	picture = GFX_event_alc_cooking_tsuyoi7
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 500 } }
+				random_list = {
+					0 = { country_event = h_ita.125 }#成功
+					100 = { country_event = h_ita.126 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 499 } check_variable = { ita_cooking_level < 810 } }
+				random_list = {
+					55 = { country_event = h_ita.125 }#成功
+					45 = { country_event = h_ita.126 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 809 } check_variable = { ita_cooking_level < 1145 } }
+				random_list = {
+					70 = { country_event = h_ita.125 }#成功
+					30 = { country_event = h_ita.126 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1144 } }
+				random_list = {
+					100 = { country_event = h_ita.125 }#成功
+					0 = { country_event = h_ita.126 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#野獣　　成功
+	id = h_ita.125
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.125.d
+	picture = GFX_event_alc_cooking_tsuyoi7
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_yaju_cooking days = 90}
+		add_to_variable = { var = ita_cooking_level value = 15 }
+	}
+		
+
+}
+
+
+country_event = {#野獣　　失敗
+	id = h_ita.126
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.126.d
+	picture = GFX_event_alc_cooking_tsuyoi7
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		KNN
+
+
+country_event = {#KNN
+	id = h_ita.127
+	title = h_ita.127.t
+	desc = h_ita.127.d
+	picture = GFX_event_alc_cooking_tsuyoi8
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 700 } }
+				random_list = {
+					0 = { country_event = h_ita.128 }#成功
+					100 = { country_event = h_ita.129 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 699 } check_variable = { ita_cooking_level < 1300 } }
+				random_list = {
+					30 = { country_event = h_ita.128 }#成功
+					70 = { country_event = h_ita.129 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1299 } check_variable = { ita_cooking_level < 1500 } }
+				random_list = {
+					50 = { country_event = h_ita.128 }#成功
+					50 = { country_event = h_ita.129 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1499 } }
+				random_list = {
+					100 = { country_event = h_ita.128 }#成功
+					0 = { country_event = h_ita.129 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#KNN　　成功
+	id = h_ita.128
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.128.d
+	picture = GFX_event_alc_cooking_tsuyoi8
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_knn_cooking days = 90}
+		add_to_variable = { var = ita_cooking_level value = 20 }
+	}
+		
+
+}
+
+
+country_event = {#KNN　　失敗
+	id = h_ita.129
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.129.d
+	picture = GFX_event_alc_cooking_tsuyoi8
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		SWK
+
+
+country_event = {#SWK
+	id = h_ita.130
+	title = h_ita.130.t
+	desc = h_ita.130.d
+	picture = GFX_event_alc_cooking_tsuyoi9
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 700 } }
+				random_list = {
+					0 = { country_event = h_ita.131 }#成功
+					100 = { country_event = h_ita.132 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 699 } check_variable = { ita_cooking_level < 1000 } }
+				random_list = {
+					5 = { country_event = h_ita.131 }#成功
+					95 = { country_event = h_ita.132 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 999 } check_variable = { ita_cooking_level < 1450 } }
+				random_list = {
+					25 = { country_event = h_ita.131 }#成功
+					75 = { country_event = h_ita.132 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1449 } }
+				random_list = {
+					100 = { country_event = h_ita.131 }#成功
+					0 = { country_event = h_ita.132 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#SWK　　成功
+	id = h_ita.131
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.131.d
+	picture = GFX_event_alc_cooking_tsuyoi9
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_swk_cooking days = 90}
+		add_to_variable = { var = ita_cooking_level value = 18 }
+	}
+		
+
+}
+
+
+country_event = {#SWK　　失敗
+	id = h_ita.132
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.132.d
+	picture = GFX_event_alc_cooking_tsuyoi9
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		八雲紫
+
+
+country_event = {#八雲紫
+	id = h_ita.133
+	title = h_ita.133.t
+	desc = h_ita.133.d
+	picture = GFX_event_alc_cooking_tsuyoi10
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 450 } }
+				random_list = {
+					0 = { country_event = h_ita.134 }#成功
+					100 = { country_event = h_ita.135 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 449 } check_variable = { ita_cooking_level < 700 } }
+				random_list = {
+					25 = { country_event = h_ita.134 }#成功
+					75 = { country_event = h_ita.135 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 699 } check_variable = { ita_cooking_level < 1000 } }
+				random_list = {
+					40 = { country_event = h_ita.134 }#成功
+					60 = { country_event = h_ita.135 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 999 } }
+				random_list = {
+					100 = { country_event = h_ita.134 }#成功
+					0 = { country_event = h_ita.135 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#八雲紫　　成功
+	id = h_ita.134
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.134.d
+	picture = GFX_event_alc_cooking_tsuyoi10
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_ykr_cooking days = 90}
+		add_to_variable = { var = ita_cooking_level value = 15 }
+	}
+		
+
+}
+
+
+country_event = {#八雲紫　　失敗
+	id = h_ita.135
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.135.d
+	picture = GFX_event_alc_cooking_tsuyoi10
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+country_event = {#料理を誰に振る舞う？2
+	id = h_ita.136
+	title = h_ita.21.t
+	desc = h_ita.21.d
+	picture = GFX_event_alc_cooking_alc2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # 雑魚
+		name = h_ita.21.a
+		random_list = {#対面、成功、失敗で3つのイベント
+			8 = { country_event = { id = h_ita.22 days = 1 } }#ASTK
+			7 = { country_event = { id = h_ita.25 days = 1 } }#DIYUSI
+			7 = { country_event = { id = h_ita.28 days = 1 } }#マチャミ
+			7 = { country_event = { id = h_ita.31 days = 1 } }#はたたん
+			7 = { country_event = { id = h_ita.34 days = 1 } }#YZY
+			7 = { country_event = { id = h_ita.37 days = 1 } }#健介
+			7 = { country_event = { id = h_ita.40 days = 1 } }#カーリー
+			7 = { country_event = { id = h_ita.43 days = 1 } }#Kofji
+			7 = { country_event = { id = h_ita.46 days = 1 } }#肉おじゃ
+			7 = { country_event = { id = h_ita.49 days = 1 } }#ONDISK
+			7 = { country_event = { id = h_ita.52 days = 1 } }#RI
+			7 = { country_event = { id = h_ita.55 days = 1 } }#TNT
+			7 = { country_event = { id = h_ita.58 days = 1 } }#YN
+			8 = { country_event = { id = h_ita.61 days = 1 } }#MSRMZNM
+		}
+	}
+	
+	option = { # 中堅
+		name = h_ita.21.b
+		random_list = {
+			8 = { country_event = { id = h_ita.64 days = 1 } }#AZS
+			7 = { country_event = { id = h_ita.67 days = 1 } }#FMRIM
+			7 = { country_event = { id = h_ita.70 days = 1 } }#HSI
+			7 = { country_event = { id = h_ita.73 days = 1 } }#ICG
+			7 = { country_event = { id = h_ita.76 days = 1 } }#じゅんぺい
+			7 = { country_event = { id = h_ita.79 days = 1 } }#JOKER
+			7 = { country_event = { id = h_ita.82 days = 1 } }#KMR
+			7 = { country_event = { id = h_ita.85 days = 1 } }#MUR
+			7 = { country_event = { id = h_ita.88 days = 1 } }#MZ
+			7 = { country_event = { id = h_ita.91 days = 1 } }#NYN
+			7 = { country_event = { id = h_ita.94 days = 1 } }#りゅーが
+			7 = { country_event = { id = h_ita.97 days = 1 } }#SKR
+			7 = { country_event = { id = h_ita.100 days = 1 } }#SZ
+			8 = { country_event = { id = h_ita.103 days = 1 } }#YMN
+		}
+	}
+	
+	option = { # 大物
+		name = h_ita.21.c
+		random_list = {
+			10 = { country_event = { id = h_ita.106 days = 1 } }#AKYS
+			10 = { country_event = { id = h_ita.109 days = 1 } }#ビリー
+			10 = { country_event = { id = h_ita.112 days = 1 } }#バッドマン
+			10 = { country_event = { id = h_ita.115 days = 1 } }#BNKRG
+			10 = { country_event = { id = h_ita.118 days = 1 } }#UDK
+			10 = { country_event = { id = h_ita.121 days = 1 } }#TIS
+			10 = { country_event = { id = h_ita.124 days = 1 } }#田所
+			10 = { country_event = { id = h_ita.127 days = 1 } }#KNN
+			10 = { country_event = { id = h_ita.130 days = 1 } }#SWK
+			10 = { country_event = { id = h_ita.133 days = 1 } }#八雲紫
+		}
+	}
+	
+	
+	option = { # 伝説
+		name = h_ita.21.e
+		hidden_effect = {
+		random_list = {
+			9 = { country_event = { id = h_ita.137 days = 1 } }#GO
+			9 = { country_event = { id = h_ita.140 days = 1 } }#ヘカーティア
+			9 = { country_event = { id = h_ita.143 days = 1 } }#純狐
+			9 = { country_event = { id = h_ita.146 days = 1 } }#おきな
+			9 = { country_event = { id = h_ita.149 days = 1 } }#ピース
+			5 = { country_event = { id = h_ita.152 days = 1 } }#ムッソリーニ
+			}
+		}
+	}
+		
+
+}
+
+
+
+
+
+
+#####################################		GO
+
+
+country_event = {#GO
+	id = h_ita.137
+	title = h_ita.137.t
+	desc = h_ita.137.d
+	picture = GFX_event_alc_cooking_saikyou1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 2000 } }
+				random_list = {
+					0 = { country_event = h_ita.138 }#成功
+					100 = { country_event = h_ita.139 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1999 } check_variable = { ita_cooking_level < 2600 } }
+				random_list = {
+					15 = { country_event = h_ita.138 }#成功
+					75 = { country_event = h_ita.139 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 2599 } check_variable = { ita_cooking_level < 5000 } }
+				random_list = {
+					40 = { country_event = h_ita.138 }#成功
+					60 = { country_event = h_ita.139 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 4999 } }
+				random_list = {
+					100 = { country_event = h_ita.138 }#成功
+					0 = { country_event = h_ita.139 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#GO　　成功
+	id = h_ita.138
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.138.d
+	picture = GFX_event_alc_cooking_saikyou1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_go_cooking days = 120}
+		add_to_variable = { var = ita_cooking_level value = 150 }
+	}
+		
+
+}
+
+
+country_event = {#GO　　失敗
+	id = h_ita.139
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.139.d
+	picture = GFX_event_alc_cooking_saikyou1
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		ヘカーティア
+
+
+country_event = {#ヘカーティア
+	id = h_ita.140
+	title = h_ita.140.t
+	desc = h_ita.140.d
+	picture = GFX_event_alc_cooking_saikyou2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 2000 } }
+				random_list = {
+					0 = { country_event = h_ita.141 }#成功
+					100 = { country_event = h_ita.142 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1999 } check_variable = { ita_cooking_level < 6000 } }
+				random_list = {
+					15 = { country_event = h_ita.141 }#成功
+					85 = { country_event = h_ita.142 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 5999 } check_variable = { ita_cooking_level < 9998 } }
+				random_list = {
+					30 = { country_event = h_ita.141 }#成功
+					70 = { country_event = h_ita.142 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 9997 } }
+				random_list = {
+					100 = { country_event = h_ita.141 }#成功
+					0 = { country_event = h_ita.142 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#ヘカーティア　　成功
+	id = h_ita.141
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.141.d
+	picture = GFX_event_alc_cooking_saikyou2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_heka_cooking days = 120}
+		add_to_variable = { var = ita_cooking_level value = 150 }
+	}
+		
+
+}
+
+
+country_event = {#ヘカーティア　　失敗
+	id = h_ita.142
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.142.d
+	picture = GFX_event_alc_cooking_saikyou2
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+#####################################		純狐
+
+
+country_event = {#純狐
+	id = h_ita.143
+	title = h_ita.143.t
+	desc = h_ita.143.d
+	picture = GFX_event_alc_cooking_saikyou3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 2000 } }
+				random_list = {
+					0 = { country_event = h_ita.144 }#成功
+					100 = { country_event = h_ita.145 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1999 } check_variable = { ita_cooking_level < 6000 } }
+				random_list = {
+					15 = { country_event = h_ita.144 }#成功
+					85 = { country_event = h_ita.145 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 5999 } check_variable = { ita_cooking_level < 9998 } }
+				random_list = {
+					30 = { country_event = h_ita.144 }#成功
+					80 = { country_event = h_ita.145 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 9997 } }
+				random_list = {
+					100 = { country_event = h_ita.144 }#成功
+					0 = { country_event = h_ita.145 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#純狐　　成功
+	id = h_ita.144
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.144.d
+	picture = GFX_event_alc_cooking_saikyou3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_junko_cooking days = 120}
+		add_to_variable = { var = ita_cooking_level value = 150 }
+	}
+		
+
+}
+
+
+country_event = {#純狐　　失敗
+	id = h_ita.145
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.145.d
+	picture = GFX_event_alc_cooking_saikyou3
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+#####################################		おきな
+
+
+country_event = {#おきな
+	id = h_ita.146
+	title = h_ita.146.t
+	desc = h_ita.146.d
+	picture = GFX_event_alc_cooking_saikyou4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 2000 } }
+				random_list = {
+					0 = { country_event = h_ita.147 }#成功
+					100 = { country_event = h_ita.148 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1999 } check_variable = { ita_cooking_level < 6000 } }
+				random_list = {
+					25 = { country_event = h_ita.147 }#成功
+					75 = { country_event = h_ita.148 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 5999 } check_variable = { ita_cooking_level < 9998 } }
+				random_list = {
+					40 = { country_event = h_ita.147 }#成功
+					60 = { country_event = h_ita.148 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 9997 } }
+				random_list = {
+					100 = { country_event = h_ita.147 }#成功
+					0 = { country_event = h_ita.148 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#おきな　　成功
+	id = h_ita.147
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.147.d
+	picture = GFX_event_alc_cooking_saikyou4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_okina_cooking days = 120}
+		add_to_variable = { var = ita_cooking_level value = 150 }
+	}
+		
+
+}
+
+
+country_event = {#おきな　　失敗
+	id = h_ita.148
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.148.d
+	picture = GFX_event_alc_cooking_saikyou4
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+#####################################		ピース
+
+
+country_event = {#ピース
+	id = h_ita.149
+	title = h_ita.149.t
+	desc = h_ita.149.d
+	picture = GFX_event_alc_cooking_saikyou5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 2000 } }
+				random_list = {
+					0 = { country_event = h_ita.150 }#成功
+					100 = { country_event = h_ita.151 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1999 } check_variable = { ita_cooking_level < 5555 } }
+				random_list = {
+					25 = { country_event = h_ita.150 }#成功
+					75 = { country_event = h_ita.151 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 5554 } check_variable = { ita_cooking_level < 8000 } }
+				random_list = {
+					40 = { country_event = h_ita.150 }#成功
+					60 = { country_event = h_ita.151 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 7999 } }
+				random_list = {
+					100 = { country_event = h_ita.150 }#成功
+					0 = { country_event = h_ita.151 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#ピース　　成功
+	id = h_ita.150
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.150.d
+	picture = GFX_event_alc_cooking_saikyou5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_peace_cooking days = 120}
+		add_to_variable = { var = ita_cooking_level value = 150 }
+	}
+		
+
+}
+
+
+country_event = {#ピース　　失敗
+	id = h_ita.151
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.151.d
+	picture = GFX_event_alc_cooking_saikyou5
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+
+
+
+
+#####################################		ムッソリーニ
+
+
+country_event = {#ムッソリーニ
+	id = h_ita.152
+	title = h_ita.152.t
+	desc = h_ita.152.d
+	picture = GFX_event_musso
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.22.a#汎用
+		if = { limit = { check_variable = { ita_cooking_level < 2000 } }
+				random_list = {
+					0 = { country_event = h_ita.153 }#成功
+					100 = { country_event = h_ita.154 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 1999 } check_variable = { ita_cooking_level < 8000 } }
+				random_list = {
+					5 = { country_event = h_ita.153 }#成功
+					95 = { country_event = h_ita.154 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 7999 } check_variable = { ita_cooking_level < 9999 } }
+				random_list = {
+					40 = { country_event = h_ita.153 }#成功
+					60 = { country_event = h_ita.154 }#失敗
+				}
+			}
+		else_if = { limit = { check_variable = { ita_cooking_level > 9998 } }
+				random_list = {
+					100 = { country_event = h_ita.153 }#成功
+					0 = { country_event = h_ita.154 }#失敗
+				}
+			}
+			
+	}
+		
+
+}
+
+
+
+country_event = {#ムッソリーニ　　成功
+	id = h_ita.153
+	title = h_ita.23.t#成功汎用
+	desc = h_ita.153.d
+	picture = GFX_event_musso
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.23.a#成功汎用
+		add_timed_idea = {idea = ita_peace_cooking days = 120}
+		add_timed_idea = {idea = ita_okina_cooking days = 120}
+		add_timed_idea = {idea = ita_junko_cooking days = 120}
+		add_timed_idea = {idea = ita_go_cooking days = 120}
+		add_timed_idea = {idea = ita_heka_cooking days = 120}
+		add_to_variable = { var = ita_cooking_level value = 500 }
+	}
+		
+
+}
+
+
+country_event = {#ムッソリーニ　　失敗
+	id = h_ita.154
+	title = h_ita.24.t#失敗汎用
+	desc = h_ita.154.d
+	picture = GFX_event_alc_cooking_musso
+	
+	is_triggered_only = yes
+
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_ita.24.a#失敗汎用
+		add_political_power = 50
+	}
+		
+
+}
+
+
+#アルバニアの命運
+country_event = {
+	id = h_ita.155
+	title = h_ita.155.t
+	desc = h_ita.155.d
+	picture = GFX_report_event_generic_factory
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = h_ita.155.a
+		ai_chance = { base = 25 }
+		custom_effect_tooltip = GAME_OVER_TT
+		ITA = { country_event = { id = h_ita.156 days = 1 } }
+		
+				}
+
+	option = {
+		name = h_ita.155.b
+		ai_chance = { base = 75 }
+			ITA = { country_event = { id = h_ita.157 days = 1 } }
+		
+				}
+}
+
+
+
+
+country_event = {
+	id = h_ita.156
+	title = h_ita.156.t
+	desc = h_ita.156.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = h_ita.156.a
+		ITA = {
+			transfer_state = 44
+			transfer_state = 805
+					}
+		add_threat = 5
+		hidden_effect = {
+			news_event = { hours = 1 id = news.22 }
+		}
+				}	
+}
+
+
+country_event = {
+	id = h_ita.157
+	title = h_ita.157.t
+	desc = h_ita.157.d
+	picture = GFX_event_King_Zog
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = h_ita.157.a
+		ITA = { 
+			declare_war_on = {
+			target = ALB
+			type = take_state
+			generator = { 44 805 }	}
+		}
+				}	
+}
+##アンシュルス終わり
+
+
+#参戦するかい？
+country_event = {
+	id = h_ita.158
+	title = h_ita.158.t
+	desc = h_ita.158.d
+	picture = GFX_report_event_generic_factory
+	
+	is_triggered_only = yes
+
+	option = {
+		name = h_ita.158.a
+		ai_chance = { base = 100 }
+			declare_war_on = {type = annex_everything target = FRA}
+		}
+
+	option = {
+		name = h_ita.158.b
+		ai_chance = { base = 0 }
+
+				}
+}

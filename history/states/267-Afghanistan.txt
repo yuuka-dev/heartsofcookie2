@@ -1,0 +1,33 @@
+
+state={
+	id=267
+	name="STATE_267" # Kabul
+	manpower = 10637140
+	
+	state_category = megalopolis3
+	
+	resources={
+		tungsten=21 # was: 3
+		steel=32 # was: 40
+		aluminium=25 # was: 28
+		oil = 44
+	}
+	history={
+		owner = BNK
+		buildings = {
+			infrastructure = 8
+			arms_factory = 12
+			industrial_complex = 8
+		}
+		victory_points = {
+			10737 5 
+		}
+		add_core_of = BNK
+	}
+
+	provinces={
+		5082 7448 7519 7584 7916 7984 10476 10737 10781 10826 10852 10896 12248 12314 12653 12769 12831 12877 
+	}
+	
+	local_supplies=0.0
+}

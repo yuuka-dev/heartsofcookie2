@@ -1,0 +1,322 @@
+﻿division_template = {
+				name = "ネクロマニア" 
+				priority = 600
+				
+
+				regiments = {
+					pol_inf = { x = 0 y = 0 }
+					pol_inf = { x = 0 y = 1 }
+					pol_inf = { x = 0 y = 2 }
+					pol_inf = { x = 0 y = 3 }
+					pol_inf = { x = 0 y = 4 }
+					
+					pol_inf = { x = 1 y = 0 }
+					pol_inf = { x = 1 y = 1 }
+					pol_inf = { x = 1 y = 2 }
+					pol_inf = { x = 1 y = 3 }
+					pol_inf = { x = 1 y = 4 }
+					
+					pol_inf = { x = 2 y = 0 }
+					pol_inf = { x = 2 y = 1 }
+					pol_inf = { x = 2 y = 2 }
+					pol_inf = { x = 2 y = 3 }
+					pol_inf = { x = 2 y = 4 }
+					
+					pol_inf = { x = 3 y = 0 }
+					pol_inf = { x = 3 y = 1 }
+					pol_inf = { x = 3 y = 2 }
+					pol_inf = { x = 3 y = 3 }
+					pol_inf = { x = 3 y = 4 }
+				}
+				support = {
+						mot_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+			
+			
+division_template = {
+				name = "ミストウィルス" 
+				priority = 600
+				
+
+				regiments = {
+					pol_inf2 = { x = 0 y = 0 }
+					pol_inf2 = { x = 0 y = 1 }
+					pol_inf2 = { x = 0 y = 2 }
+					pol_inf2 = { x = 0 y = 3 }
+					pol_inf2 = { x = 0 y = 4 }
+					
+					pol_inf2 = { x = 1 y = 0 }
+					pol_inf2 = { x = 1 y = 1 }
+					pol_inf2 = { x = 1 y = 2 }
+					pol_inf2 = { x = 1 y = 3 }
+					pol_inf2 = { x = 1 y = 4 }
+					
+					pol_inf2 = { x = 2 y = 0 }
+					pol_inf2 = { x = 2 y = 1 }
+					pol_inf2 = { x = 2 y = 2 }
+					pol_inf2 = { x = 2 y = 3 }
+					pol_inf2 = { x = 2 y = 4 }
+					
+					pol_inf2 = { x = 3 y = 0 }
+					pol_inf2 = { x = 3 y = 1 }
+					pol_inf2 = { x = 3 y = 2 }
+					pol_inf2 = { x = 3 y = 3 }
+					pol_inf2 = { x = 3 y = 4 }
+				}
+				support = {
+						mot_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}			
+			
+			
+			
+division_template = {
+				name = "ジェヴォーダンの獣" 
+				priority = 600
+				
+
+				regiments = {
+					pol_inf3 = { x = 0 y = 0 }
+					pol_inf3 = { x = 0 y = 1 }
+					pol_inf3 = { x = 0 y = 2 }
+					pol_inf3 = { x = 0 y = 3 }
+					pol_inf3 = { x = 0 y = 4 }
+					
+					pol_inf3 = { x = 1 y = 0 }
+					pol_inf3 = { x = 1 y = 1 }
+					pol_inf3 = { x = 1 y = 2 }
+					pol_inf3 = { x = 1 y = 3 }
+					pol_inf3 = { x = 1 y = 4 }
+					
+					pol_inf3 = { x = 2 y = 0 }
+					pol_inf3 = { x = 2 y = 1 }
+					pol_inf3 = { x = 2 y = 2 }
+					pol_inf3 = { x = 2 y = 3 }
+					pol_inf3 = { x = 2 y = 4 }
+					
+					pol_inf3 = { x = 3 y = 0 }
+					pol_inf3 = { x = 3 y = 1 }
+					pol_inf3 = { x = 3 y = 2 }
+					pol_inf3 = { x = 3 y = 3 }
+					pol_inf3 = { x = 3 y = 4 }
+				}
+				support = {
+						mot_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						anti_tank = { x = 0 y = 2 }			
+							}
+			}
+
+			
+division_template = {
+				name = "ゴースト&ダークネス" 
+				priority = 600
+				
+
+				regiments = {
+					pol_inf = { x = 0 y = 0 }
+					pol_inf = { x = 0 y = 1 }
+					pol_inf = { x = 0 y = 2 }
+					pol_inf = { x = 0 y = 3 }
+					pol_inf = { x = 0 y = 4 }
+					
+					pol_inf = { x = 1 y = 0 }
+					pol_inf = { x = 1 y = 1 }
+					pol_inf = { x = 1 y = 2 }
+					pol_inf = { x = 1 y = 3 }
+					pol_inf = { x = 1 y = 4 }
+					
+					pol_inf2 = { x = 2 y = 0 }
+					pol_inf2 = { x = 2 y = 1 }
+					pol_inf2 = { x = 2 y = 2 }
+					pol_inf2 = { x = 2 y = 3 }
+					pol_inf2 = { x = 2 y = 4 }
+					
+					pol_inf2 = { x = 3 y = 0 }
+					pol_inf2 = { x = 3 y = 1 }
+					pol_inf2 = { x = 3 y = 2 }
+					pol_inf2 = { x = 3 y = 3 }
+					pol_inf2 = { x = 3 y = 4 }
+				}
+				support = {
+						mot_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+			
+units = {
+division = {
+		name = "ネクロマニア"
+		location = 3544
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3544
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3544
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3544
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3544
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3544
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3544
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3544
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3544
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3544
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3544
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3544
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3544
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3544
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3544
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3544
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3544
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}	
+}

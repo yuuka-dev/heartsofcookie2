@@ -1,0 +1,625 @@
+﻿add_namespace = nyn_shop
+
+
+##############buki1############
+country_event = {
+	id = nyn_shop.1
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		 add_country_leader_trait = buki1#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki1
+			 
+			 clr_country_flag = buki2
+			 clr_country_flag = buki3
+			 clr_country_flag = buki4
+			 clr_country_flag = buki5
+			 clr_country_flag = buki6
+			 clr_country_flag = buki7
+			 clr_country_flag = buki8
+			 clr_country_flag = buki9
+			 clr_country_flag = buki10
+			 clr_country_flag = buki11
+			 clr_country_flag = buki12
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki2#変更箇所
+			 remove_country_leader_trait = buki3#変更箇所
+			 remove_country_leader_trait = buki4#変更箇所
+			 remove_country_leader_trait = buki5#変更箇所
+			 remove_country_leader_trait = buki6#変更箇所
+			 remove_country_leader_trait = buki7#変更箇所
+			 remove_country_leader_trait = buki8#変更箇所
+			 remove_country_leader_trait = buki9#変更箇所
+			 remove_country_leader_trait = buki10#変更箇所
+			 remove_country_leader_trait = buki11#変更箇所
+			 remove_country_leader_trait = buki12#変更箇所
+			 sound_effect = nyn2
+			 }
+		}
+}
+
+
+##############buki2############
+country_event = {
+	id = nyn_shop.2
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		  add_country_leader_trait = buki2#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki2
+			 
+			 clr_country_flag = buki1
+			 clr_country_flag = buki3
+			 clr_country_flag = buki4
+			 clr_country_flag = buki5
+			 clr_country_flag = buki6
+			 clr_country_flag = buki7
+			 clr_country_flag = buki8
+			 clr_country_flag = buki9
+			 clr_country_flag = buki10
+			 clr_country_flag = buki11
+			 clr_country_flag = buki12
+			 
+			 
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki1#変更箇所
+			 
+			 remove_country_leader_trait = buki3#変更箇所
+			 remove_country_leader_trait = buki4#変更箇所
+			 remove_country_leader_trait = buki5#変更箇所
+			 remove_country_leader_trait = buki6#変更箇所
+			 remove_country_leader_trait = buki7#変更箇所
+			 remove_country_leader_trait = buki8#変更箇所
+			 remove_country_leader_trait = buki9#変更箇所
+			 remove_country_leader_trait = buki10#変更箇所
+			 remove_country_leader_trait = buki11#変更箇所
+			 remove_country_leader_trait = buki12#変更箇所
+			 sound_effect = nyn2
+				}
+		}
+}
+
+
+##############buki3############
+country_event = {
+	id = nyn_shop.3
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		  add_country_leader_trait = buki3#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki3
+			 
+			 clr_country_flag = buki1
+			 clr_country_flag = buki2
+			 clr_country_flag = buki4
+			 clr_country_flag = buki5
+			 clr_country_flag = buki6
+			 clr_country_flag = buki7
+			 clr_country_flag = buki8
+			 clr_country_flag = buki9
+			 clr_country_flag = buki10
+			 clr_country_flag = buki11
+			 clr_country_flag = buki12
+			 
+			 
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki1#変更箇所
+			 
+			 remove_country_leader_trait = buki2#変更箇所
+			 remove_country_leader_trait = buki4#変更箇所
+			 remove_country_leader_trait = buki5#変更箇所
+			 remove_country_leader_trait = buki6#変更箇所
+			 remove_country_leader_trait = buki7#変更箇所
+			 remove_country_leader_trait = buki8#変更箇所
+			 remove_country_leader_trait = buki9#変更箇所
+			 remove_country_leader_trait = buki10#変更箇所
+			 remove_country_leader_trait = buki11#変更箇所
+			 remove_country_leader_trait = buki12#変更箇所
+			 sound_effect = nyn2
+				}
+		}
+}
+
+
+##############buki4############
+country_event = {
+	id = nyn_shop.4
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		  add_country_leader_trait = buki4#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki4
+			 
+			 clr_country_flag = buki1
+			 clr_country_flag = buki2
+			 clr_country_flag = buki3
+			 clr_country_flag = buki5
+			 clr_country_flag = buki6
+			 clr_country_flag = buki7
+			 clr_country_flag = buki8
+			 clr_country_flag = buki9
+			 clr_country_flag = buki10
+			 clr_country_flag = buki11
+			 clr_country_flag = buki12
+			 
+			 
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki1#変更箇所
+			 remove_country_leader_trait = buki2#変更箇所
+			 remove_country_leader_trait = buki3#変更箇所
+			 remove_country_leader_trait = buki5#変更箇所
+			 remove_country_leader_trait = buki6#変更箇所
+			 remove_country_leader_trait = buki7#変更箇所
+			 remove_country_leader_trait = buki8#変更箇所
+			 remove_country_leader_trait = buki9#変更箇所
+			 remove_country_leader_trait = buki10#変更箇所
+			 remove_country_leader_trait = buki11#変更箇所
+			 remove_country_leader_trait = buki12#変更箇所
+			 sound_effect = nyn2
+				}
+		}
+}
+
+
+
+##############buki5############
+country_event = {
+	id = nyn_shop.5
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		  add_country_leader_trait = buki5#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki5
+			 
+			 clr_country_flag = buki1
+			 clr_country_flag = buki2
+			 clr_country_flag = buki3
+			 clr_country_flag = buki4
+			 clr_country_flag = buki6
+			 clr_country_flag = buki7
+			 clr_country_flag = buki8
+			 clr_country_flag = buki9
+			 clr_country_flag = buki10
+			 clr_country_flag = buki11
+			 clr_country_flag = buki12
+			 
+			 
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki1#変更箇所
+			 remove_country_leader_trait = buki2#変更箇所
+			 remove_country_leader_trait = buki3#変更箇所
+			 remove_country_leader_trait = buki4#変更箇所
+			 
+			 remove_country_leader_trait = buki6#変更箇所
+			 remove_country_leader_trait = buki7#変更箇所
+			 remove_country_leader_trait = buki8#変更箇所
+			 remove_country_leader_trait = buki9#変更箇所
+			 remove_country_leader_trait = buki10#変更箇所
+			 remove_country_leader_trait = buki11#変更箇所
+			 remove_country_leader_trait = buki12#変更箇所
+			 sound_effect = nyn2
+				}
+		}
+}
+
+
+
+##############buki6############
+country_event = {
+	id = nyn_shop.6
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		   add_country_leader_trait = buki6#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki6
+			 
+			 clr_country_flag = buki1
+			 clr_country_flag = buki2
+			 clr_country_flag = buki3
+			 clr_country_flag = buki4
+			 clr_country_flag = buki5
+			 clr_country_flag = buki7
+			 clr_country_flag = buki8
+			 clr_country_flag = buki9
+			 clr_country_flag = buki10
+			 clr_country_flag = buki11
+			 clr_country_flag = buki12
+			 
+			 
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki1#変更箇所
+			 remove_country_leader_trait = buki2#変更箇所
+			 remove_country_leader_trait = buki3#変更箇所
+			 remove_country_leader_trait = buki4#変更箇所
+			 remove_country_leader_trait = buki5#変更箇所
+			 
+			 remove_country_leader_trait = buki7#変更箇所
+			 remove_country_leader_trait = buki8#変更箇所
+			 remove_country_leader_trait = buki9#変更箇所
+			 remove_country_leader_trait = buki10#変更箇所
+			 remove_country_leader_trait = buki11#変更箇所
+			 remove_country_leader_trait = buki12#変更箇所
+			 sound_effect = nyn2
+				}
+		}
+}
+
+
+
+##############buki9############
+country_event = {
+	id = nyn_shop.9
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		   add_country_leader_trait = buki9#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki9
+			 
+			 clr_country_flag = buki1
+			 clr_country_flag = buki2
+			 clr_country_flag = buki3
+			 clr_country_flag = buki4
+			 clr_country_flag = buki5
+			 clr_country_flag = buki6
+			 clr_country_flag = buki7
+			 clr_country_flag = buki8
+			 #clr_country_flag = buki9
+			 clr_country_flag = buki10
+			 clr_country_flag = buki11
+			 clr_country_flag = buki12
+			 
+			 
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki1#変更箇所
+			 remove_country_leader_trait = buki2#変更箇所
+			 remove_country_leader_trait = buki3#変更箇所
+			 remove_country_leader_trait = buki4#変更箇所
+			 remove_country_leader_trait = buki5#変更箇所
+			 remove_country_leader_trait = buki6#変更箇所
+			 remove_country_leader_trait = buki7#変更箇所
+			 remove_country_leader_trait = buki8#変更箇所
+			 #remove_country_leader_trait = buki9#変更箇所
+			 remove_country_leader_trait = buki10#変更箇所
+			 remove_country_leader_trait = buki11#変更箇所
+			 remove_country_leader_trait = buki12#変更箇所
+			 
+			 sound_effect = nyn2
+				}
+		}
+}
+
+
+##############buki10############
+country_event = {
+	id = nyn_shop.10
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		  add_country_leader_trait = buki10#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki10
+			 
+			 clr_country_flag = buki1
+			 clr_country_flag = buki2
+			 clr_country_flag = buki3
+			 clr_country_flag = buki4
+			 clr_country_flag = buki5
+			 clr_country_flag = buki6
+			 clr_country_flag = buki7
+			 clr_country_flag = buki8
+			 clr_country_flag = buki9
+			 #clr_country_flag = buki10
+			 clr_country_flag = buki11
+			 clr_country_flag = buki12
+			 
+			 
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki1#変更箇所
+			 remove_country_leader_trait = buki2#変更箇所
+			 remove_country_leader_trait = buki3#変更箇所
+			 remove_country_leader_trait = buki4#変更箇所
+			 remove_country_leader_trait = buki5#変更箇所
+			 remove_country_leader_trait = buki6#変更箇所
+			 remove_country_leader_trait = buki7#変更箇所
+			 remove_country_leader_trait = buki8#変更箇所
+			 remove_country_leader_trait = buki9#変更箇所
+			 #remove_country_leader_trait = buki10#変更箇所
+			 remove_country_leader_trait = buki11#変更箇所
+			 remove_country_leader_trait = buki12#変更箇所
+			 
+			 sound_effect = nyn2
+				}
+		}
+}
+
+
+##############buki11############
+country_event = {
+	id = nyn_shop.11
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		  add_country_leader_trait = buki11#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki11
+			 
+			 clr_country_flag = buki1
+			 clr_country_flag = buki2
+			 clr_country_flag = buki3
+			 clr_country_flag = buki4
+			 clr_country_flag = buki5
+			 clr_country_flag = buki6
+			 clr_country_flag = buki7
+			 clr_country_flag = buki8
+			 clr_country_flag = buki9
+			 clr_country_flag = buki10
+			 #clr_country_flag = buki11
+			 clr_country_flag = buki12
+			 
+			 
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki1#変更箇所
+			 remove_country_leader_trait = buki2#変更箇所
+			 remove_country_leader_trait = buki3#変更箇所
+			 remove_country_leader_trait = buki4#変更箇所
+			 remove_country_leader_trait = buki5#変更箇所
+			 remove_country_leader_trait = buki6#変更箇所
+			 remove_country_leader_trait = buki7#変更箇所
+			 remove_country_leader_trait = buki8#変更箇所
+			 remove_country_leader_trait = buki9#変更箇所
+			 remove_country_leader_trait = buki10#変更箇所
+			 #remove_country_leader_trait = buki11#変更箇所
+			 remove_country_leader_trait = buki12#変更箇所
+			 
+			 sound_effect = nyn2
+				}
+		}
+}
+
+
+
+
+##############buki12############
+country_event = {
+	id = nyn_shop.12
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		   add_country_leader_trait = buki12#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki12
+			 
+			 clr_country_flag = buki1
+			 clr_country_flag = buki2
+			 clr_country_flag = buki3
+			 clr_country_flag = buki4
+			 clr_country_flag = buki5
+			 clr_country_flag = buki6
+			 clr_country_flag = buki7
+			 clr_country_flag = buki8
+			 clr_country_flag = buki9
+			 clr_country_flag = buki10
+			 clr_country_flag = buki11
+			 #clr_country_flag = buki12
+			 
+			 
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki1#変更箇所
+			 remove_country_leader_trait = buki2#変更箇所
+			 remove_country_leader_trait = buki3#変更箇所
+			 remove_country_leader_trait = buki4#変更箇所
+			 remove_country_leader_trait = buki5#変更箇所
+			 remove_country_leader_trait = buki6#変更箇所
+			 remove_country_leader_trait = buki7#変更箇所
+			 remove_country_leader_trait = buki8#変更箇所
+			 remove_country_leader_trait = buki9#変更箇所
+			 remove_country_leader_trait = buki10#変更箇所
+			 remove_country_leader_trait = buki11#変更箇所
+			# remove_country_leader_trait = buki12#変更箇所
+			 
+			 sound_effect = nyn2
+				}
+		}
+}
+
+
+
+##############buki7############
+country_event = {
+	id = nyn_shop.7
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		   add_country_leader_trait = buki7#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki7
+			 
+			 clr_country_flag = buki1
+			 clr_country_flag = buki2
+			 clr_country_flag = buki3
+			 clr_country_flag = buki4
+			 clr_country_flag = buki5
+			 clr_country_flag = buki6
+			 clr_country_flag = buki8
+			 clr_country_flag = buki9
+			 clr_country_flag = buki10
+			 clr_country_flag = buki11
+			 clr_country_flag = buki12
+			 
+			 
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki1#変更箇所
+			 remove_country_leader_trait = buki2#変更箇所
+			 remove_country_leader_trait = buki3#変更箇所
+			 remove_country_leader_trait = buki4#変更箇所
+			 remove_country_leader_trait = buki5#変更箇所
+			 remove_country_leader_trait = buki6#変更箇所
+			 
+			 remove_country_leader_trait = buki8#変更箇所
+			 remove_country_leader_trait = buki9#変更箇所
+			 remove_country_leader_trait = buki10#変更箇所
+			 remove_country_leader_trait = buki11#変更箇所
+			 remove_country_leader_trait = buki12#変更箇所
+			 sound_effect = nyn2
+				}
+		}
+}
+
+
+
+##############buki8############
+country_event = {
+	id = nyn_shop.8
+	title = nyn_shop.2.t
+	desc = nyn_shop.2.d
+	picture = GFX_nyn_event
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = nyn_shop.2.a
+		   add_country_leader_trait = buki8#変更箇所
+			 
+			 
+			 hidden_effect = {
+			 #国家元首が覚醒した時用にどの装備を買ったかフラグを付けておく
+			 set_country_flag = buki8
+			 
+			 clr_country_flag = buki1
+			 clr_country_flag = buki2
+			 clr_country_flag = buki3
+			 clr_country_flag = buki4
+			 clr_country_flag = buki5
+			 clr_country_flag = buki6
+			 clr_country_flag = buki7
+			 clr_country_flag = buki9
+			 clr_country_flag = buki10
+			 clr_country_flag = buki11
+			 clr_country_flag = buki12
+			 
+			 
+			 #装備を外すのじゃ
+			 remove_country_leader_trait = buki1#変更箇所
+			 remove_country_leader_trait = buki2#変更箇所
+			 remove_country_leader_trait = buki3#変更箇所
+			 remove_country_leader_trait = buki4#変更箇所
+			 remove_country_leader_trait = buki5#変更箇所
+			 remove_country_leader_trait = buki6#変更箇所
+			 remove_country_leader_trait = buki7#変更箇所
+			 
+			 remove_country_leader_trait = buki9#変更箇所
+			 remove_country_leader_trait = buki10#変更箇所
+			 remove_country_leader_trait = buki11#変更箇所
+			 remove_country_leader_trait = buki12#変更箇所
+			 
+			 sound_effect = nyn2
+				}
+		}
+}

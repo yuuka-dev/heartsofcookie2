@@ -1,0 +1,185 @@
+hoc_dicision = {
+	
+	
+	
+	
+	mal_change = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = MAL
+				OR = {
+					has_government = democratic
+					has_government = fascism
+				}
+				NOT = { has_country_flag = diyusi_change }
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = MAL
+				OR = {
+					has_government = democratic
+					has_government = fascism
+				}
+				NOT = { has_country_flag = diyusi_change }
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		days_remove = 5
+		days_re_enable = 10
+		
+		modifier = {	
+		}
+		
+		complete_effect = {
+			set_portraits = {
+				character = MAL_DIYUSI
+				army = {
+				large = "gfx/leaders/MAL/siyudi.dds"
+				small="gfx/interface/ideas/portrait_siyudi.dds"
+				}
+				civilian = {
+				large = "gfx/leaders/MAL/siyudi.dds"
+				}
+			}
+			set_character_name = {
+					character = MAL_DIYUSI # optional, use if not in a character scope
+					name = MAL_SIYUDI # either loc key or direct name
+			}
+			every_unit_leader = {
+				limit = { has_id = 424 } 
+					add_attack = 10
+					add_defense = 10
+					add_planning = -10
+					add_logistics = -10
+			}
+			add_trait = {
+				 character = MAL_DIYUSI
+				 ideology = conservatism
+				 trait = siyudi
+			}
+			remove_trait = {
+				 character = MAL_DIYUSI
+				 ideology = conservatism
+				 trait = diyusi
+			}
+			hidden_effect = {
+				add_trait = {
+					 character = MAL_DIYUSI
+					 ideology = fascism_ideology
+					 trait = siyudi
+				}
+				remove_trait = {
+					 character = MAL_DIYUSI
+					 ideology = fascism_ideology
+					 trait = diyusi
+				}
+			}
+			set_country_flag = diyusi_change
+		}
+		
+		ai_will_do = {
+			factor = 0
+			modifier = {
+				factor = 20
+				has_war = yes
+			}
+		}
+	}
+	
+	
+	
+	mal_change_2 = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = MAL
+				OR = {
+					has_government = democratic
+					has_government = fascism
+				}
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = MAL
+				OR = {
+					has_government = democratic
+					has_government = fascism
+				}
+				has_country_flag = diyusi_change
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		days_remove = 5
+		days_re_enable = 10
+		
+		modifier = {	
+		}
+		
+		complete_effect = {
+			set_portraits = {
+				character = MAL_DIYUSI
+				army = {
+				large = "gfx/leaders/MAL/diyusi.dds"
+				small="gfx/interface/ideas/portrait_diyusi.dds"
+				}
+				civilian = {
+				large = "gfx/leaders/MAL/diyusi.dds"
+				}
+			}
+			set_character_name = {
+					character = MAL_DIYUSI # optional, use if not in a character scope
+					name = MAL_DIYUSI # either loc key or direct name
+			}
+			every_unit_leader = {
+				limit = { has_id = 424 } 
+					add_attack = -10
+					add_defense = -10
+					add_planning = 10
+					add_logistics = 10
+				}
+			add_trait = {
+				 character = MAL_DIYUSI
+				 ideology = conservatism
+				 trait = diyusi
+			}
+			remove_trait = {
+				 character = MAL_DIYUSI
+				 ideology = conservatism
+				 trait = siyudi
+			}
+			hidden_effect = {
+				add_trait = {
+					 character = MAL_DIYUSI
+					 ideology = fascism_ideology
+					 trait = diyusi
+				}
+				remove_trait = {
+					 character = MAL_DIYUSI
+					 ideology = fascism_ideology
+					 trait = siyudi
+				}
+			}
+			clr_country_flag = diyusi_change
+		}
+		
+		ai_will_do = {
+			factor = 0
+			modifier = {
+				factor = 20
+				has_war = no
+			}
+		}
+	}
+	
+}	

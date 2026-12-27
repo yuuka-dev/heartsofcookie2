@@ -1,0 +1,492 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		jap_kmr4 = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				min_export = -0.10
+				equipment_conversion_speed = 0.15
+			}
+			
+		}
+		
+		
+		jap_kmr5 = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_max_efficiency_factor = 0.15
+				line_change_production_efficiency_factor = 0.2
+				industrial_capacity_factory = 0.1
+				production_factory_efficiency_gain_factor = 0.10
+				production_factory_start_efficiency_factor = 0.10
+			}
+			
+		}
+		
+		
+		jap_kmr9 = {
+			picture = generic_king_handled
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				#terrain_penalty_reduction  = 0.5
+				land_reinforce_rate = 0.05
+				army_morale_factor = 0.1
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+			}
+			
+		}
+		
+		
+		jap_kmr11 = {
+			picture = jap_militarism_showa
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.55
+				army_defence_factor = -0.15
+				training_time_factor = -0.1
+			}
+			
+		}
+		
+		jap_kmr12 = {
+			picture = jap_supremacy_of_technology
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				research_speed_factor = 0.05
+			}
+			
+		}
+		
+		jap_kmr13 = {
+			picture = jap_supremacy_of_will
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				political_power_factor = 0.10
+			}
+			
+		}
+		
+		jap_kmr14 = {
+			picture = general_staff
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				supply_consumption_factor = -0.20
+			}
+			
+		}
+		
+		jap_kmr16 = {
+			picture = general_staff
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				experience_gain_army = 0.05
+				attrition = -0.25
+				#partisan_effect = 0.35
+				army_morale_factor = 0.25
+				army_org = 10
+			}
+			
+		}
+		
+		
+		jap_kmrleft3 = {
+			picture = man_five_year_plan_industry
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				consumer_goods_factor = -0.05
+				local_resources_factor = 0.20
+				min_export = -0.10
+			}
+			
+		}
+		
+		jap_kmrright1 = {
+			picture = chi_war_of_resistance3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				industrial_capacity_factory = 0.1
+				political_power_factor = 0.10
+			}
+			
+		}
+		
+		
+		jap_kmr24 = {
+			picture = the_war_to_end_all_wars
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				nuclear_production_factor = 0.50
+				research_speed_factor = 0.05
+				conscription = 0.35
+			}
+			
+		}
+		
+		
+		hard_work_sp_jap = {#第一次強制労働
+		
+			picture = generic_army_war_college
+			
+			modifier = {
+				political_power_factor = 0.15
+				consumer_goods_factor = -0.05
+				industrial_capacity_factory = 0.25
+				industry_repair_factor = 0.25
+				local_resources_factor = 0.25
+				production_speed_buildings_factor = 0.20
+				research_speed_factor = 0.05
+			}
+		}
+		
+		jap_kenkyuusp = {
+			picture = jap_supremacy_of_technology
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				research_speed_factor = 0.10
+			}
+			
+		}
+		
+		
+		jap_newoudou4 = {
+			picture = jap_zaibatsu_ally
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				planning_speed = 0.25
+				max_planning = 0.25
+			}
+			
+		}
+		
+		
+		jap_newoudou5 = {
+			picture = generic_reserve_divisions
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				army_core_defence_factor = 0.50
+				army_defence_factor = 0.25
+			}
+			
+		}
+		
+		
+		jap_newoudou11 = {
+			picture = jap_hirohito
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				conscription = 0.10
+				#partisan_effect = 3
+				land_reinforce_rate = 0.2
+				out_of_supply_factor = -0.5
+				consumer_goods_factor = -0.10
+			}
+			
+		}
+		
+		
+		
+		jap_newoudou21 = {
+			picture = portrait_mur
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				mobilization_speed = 2
+				political_power_gain = 0.5
+				fascism_drift = 0.10
+			}
+			
+		}
+		
+		
+		jap_newoudou22 = {
+			picture = portrait_kmr
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				non_core_manpower = 0.25
+				political_power_gain = 0.5
+				fascism_drift = 0.10
+			}
+			
+		}
+		
+		jap_newoudou23 = {
+			picture = kill_master
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+				modifier = {
+				army_org = 40
+				political_power_gain = 0.5
+				fascism_drift = 0.10
+			}
+			
+		}
+		
+		
+		
+	}
+
+
+hidden_ideas = {
+	
+	jap_unit_idea = {
+		
+			picture = army_ordnance_department
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+				infantry_equipment = {
+					soft_attack = 0.05
+					defense = 0.05
+					hard_attack = 0.10
+					max_strength = 5
+					max_organisation = 5
+					breakthrough = 0.02
+					ap_attack = 0.02
+				}
+			}
+			
+			
+			
+		}
+		
+		
+		
+		jap_unit_idea_2 = {
+		name = jap_unit_idea
+		
+			picture = army_ordnance_department
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+				infantry_equipment = {
+					soft_attack = 0.10
+					defense = 0.10
+					hard_attack = 0.20
+					max_strength = 10
+					max_organisation = 10
+					breakthrough = 0.04
+					ap_attack = 0.04
+				}
+				
+			}
+			
+			
+			
+		}
+		
+		
+		jap_unit_idea_3 = {
+		name = jap_unit_idea
+		
+			picture = army_ordnance_department
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+				infantry_equipment = {
+					soft_attack = 0.15
+					defense = 0.15
+					hard_attack = 0.30
+					max_strength = 15
+					max_organisation = 15
+					breakthrough = 0.06
+					ap_attack = 0.06
+				}
+
+			}
+			
+			
+			
+		}
+	
+	
+	
+	
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+}
+		

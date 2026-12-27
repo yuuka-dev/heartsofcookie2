@@ -1,0 +1,93 @@
+characters = {
+	LBA_TANAKA = {
+		name = LBA_TANAKA
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LBA/tnk.dds"
+			}
+			army = {
+				large = "gfx/leaders/LBA/tnk.dds"
+				small="gfx/interface/ideas/portrait_tanaka.dds"
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			traits = { tanaka }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		navy_leader={
+			traits = { ground_pounder big_guns_expert bold}
+			skill = 85
+			attack_skill = 81
+			defense_skill = 77
+			maneuvering_skill = 81
+			coordination_skill = 79
+		}
+	}
+	LBA_KOBURA = {
+		name = LBA_KOBURA
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LBA/kobura.dds"
+			}
+			army = {
+				large = "gfx/leaders/LBA/kobura.dds"
+				small="gfx/interface/ideas/portrait_kobura.dds"
+			}
+		}
+		
+		field_marshal={
+			traits = { offensive_doctrine JAP_samurai_lineage }
+			skill = 55
+			attack_skill = 82
+			defense_skill = 65
+			planning_skill = 69
+			logistics_skill = 70
+		}
+	}
+	LBA_SKM = {
+		name = LBA_SKM
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LBA/skm.dds"
+			}
+			army = {
+				large = "gfx/leaders/LBA/skm.dds"
+				small="gfx/interface/ideas/portrait_skm.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { career_officer  }
+			skill = 65
+			attack_skill = 60
+			defense_skill = 60
+			planning_skill = 60
+			logistics_skill = 44
+		}
+	}
+	LBA_NNK = {
+		name = LBA_NNK
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LBA/nnk.dds"
+			}
+			army = {
+				large = "gfx/leaders/LBA/nnk.dds"
+				small="gfx/interface/ideas/portrait_nnk.dds"
+			}
+		}
+		
+		navy_leader={
+			traits = { ground_pounder big_guns_expert }
+			skill = 80
+			attack_skill = 71
+			defense_skill = 74
+			maneuvering_skill = 73
+			coordination_skill = 72
+		}
+	}
+}
+	

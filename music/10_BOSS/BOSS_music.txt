@@ -1,0 +1,220 @@
+music_station = "BOSSsong"
+
+
+music = {
+	song = "Genocide Route  ICGAneki Boss Fight"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "隠しボス神社"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "EpicaTheLastCrusade"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "健啖の悪魔"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "R.I.P"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "激突、店主VS巫女"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "FF14 EDEN4"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+		}
+	}	
+}		
+
+music = {
+	song = "CR北斗の拳5トキバトル10連"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "神社の法則、壊れる"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "神社の法則、壊れる2"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Those Chosen by the Planet"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Iwana Mystery"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "ピュアフゥーレズ～心の此↑処↓"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "星条旗のピエロ神社"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "パンデモニックプラネット~淫夢mixアレンジ~"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "故郷の星が映る海"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = no
+		}	
+	}	
+}
+
+music = {
+	song = "見た事も無い悪夢の世界"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = no
+		}	
+	}	
+}
+
+music = {
+	song = "遥か38万キロのボヤージュ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = no
+		}	
+	}	
+}

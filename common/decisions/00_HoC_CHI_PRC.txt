@@ -1,0 +1,998 @@
+hoc_bilibili = {
+
+	bilibili_douga = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		
+		cost = bilibili_cost
+		days_remove = bilibili_ic
+		#days_re_enable = 120
+		
+		modifier = {
+			#political_power_factor = 0.10
+		}
+		
+		complete_effect = {
+			every_country = {
+				add_to_variable = { var = bilibili_cost value = 5 }
+				add_to_variable = { var = bilibili_ic value = 1 }
+				}
+				
+			hidden_effect = {
+				random_list = {
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 100 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 200 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 500 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 700 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 1000 } }
+						}
+					}
+				}
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	bilibili_douga_political = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_ic > 4
+			}
+		}
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		
+		cost = 0
+		days_remove = bilibili_ic
+		days_re_enable = 10
+		
+		modifier = {
+			political_power_factor = 0.15
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+				random_list = {
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 100 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 200 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 500 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 700 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 1000 } }
+						}
+					}
+				}
+		}
+		
+		ai_will_do = {
+			factor = 25
+		}
+	}
+	
+	
+	
+	bilibili_douga_political2 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_ic > 15
+			}
+			check_variable = {
+				bilibili_ic < 30
+			}
+		}
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		
+		cost = 0
+		days_remove = bilibili_ic
+		#days_re_enable = 40
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 60
+			
+			hidden_effect = {
+				random_list = {
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 200 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 400 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 1000 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 1500 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 2000 } }
+						}
+					}
+				}
+			
+		}
+		
+		ai_will_do = {
+			factor = 25
+		}
+	}
+	
+	
+	
+	bilibili_douga_political3 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_ic > 29
+			}
+		}
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		
+		cost = 0
+		days_remove = bilibili_ic
+		#days_re_enable = 40
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 150
+			
+			hidden_effect = {
+				random_list = {
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 300 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 600 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 1500 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 2000 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 3000 } }
+						}
+					}
+				}
+			
+		}
+		
+		ai_will_do = {
+			factor = 25
+		}
+	}
+	
+	
+	
+	
+	bilibili_douga_political4 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_ic > 34
+			}
+		}
+		
+		#fire_only_once = yes
+		fixed_random_seed = no
+		
+		cost = 0
+		days_remove = bilibili_ic
+		days_re_enable = 50
+		
+		modifier = {
+			intel_network_gain_factor = 0.5
+			intelligence_agency_defense = 0.5
+			intel_from_operatives_factor = 0.2
+			own_operative_detection_chance_factor = -0.35
+		}
+		
+		complete_effect = {
+			#add_political_power = 150
+			
+			hidden_effect = {
+				random_list = {
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 500 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 1000 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 5000 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 7000 } }
+						}
+					20 = { 
+						every_country = { add_to_variable = { var = bilibili_manpower value = 10000 } }
+						}
+					}
+				}
+			
+		}
+		
+		ai_will_do = {
+			factor = 25
+		}
+	}
+	
+	
+	
+	bilibili_douga_azul_lane = {
+
+	
+		icon = GFX_bilibili_icon2
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_ic > 14
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 200
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_ideas = bilibili1
+			
+			every_country = { add_to_variable = { var = bilibili_manpower value = 20000 } }
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	bilibili_douga_inmu = {
+
+	
+		icon = GFX_bilibili_icon3
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_ic > 29
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 200
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_ideas = bilibili2
+			
+			every_country = { add_to_variable = { var = bilibili_manpower value = 40000 } }
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	
+	bilibili_douga_adult = {
+
+	
+		icon = GFX_bilibili_icon4
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_ic > 49
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 333
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_ideas = bilibili3
+			
+			every_country = { add_to_variable = { var = bilibili_manpower value = 60000 } }
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	
+	bilibili_douga_purty1 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_manpower > 9999
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 500
+			set_equipment_fraction = 1.10
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	
+	
+	bilibili_douga_purty2 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_manpower > 24999
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 500
+			set_equipment_fraction = 1.10
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	
+	bilibili_douga_purty3 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_manpower > 49999
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 500
+			set_equipment_fraction = 1.20
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	bilibili_douga_purty4 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_manpower > 99999
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 500
+			set_equipment_fraction = 1.20
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	
+	bilibili_douga_purty5 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_manpower > 249999
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 750
+			set_equipment_fraction = 1.25
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	bilibili_douga_purty6 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_manpower > 499999
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 750
+			set_equipment_fraction = 1.25
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	bilibili_douga_purty7 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_manpower > 749999
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 750
+			set_equipment_fraction = 1.25
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	
+	bilibili_douga_purty8 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_manpower > 999999
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 1500
+			set_equipment_fraction = 1.50
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	bilibili_douga_purty9 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_manpower > 4999999
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 5000
+			set_equipment_fraction = 1.50
+			
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	
+	
+	bilibili_douga_purty10 = {
+
+	
+		icon = GFX_bilibili_icon1
+		
+		available = {#使用するための条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				owns_state = 613
+				tag = PRC
+				}
+			check_variable = {
+				bilibili_manpower > 9999999
+			}
+		}
+		
+		fire_only_once = yes
+		#fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		#days_re_enable = 120
+		
+		modifier = {
+			
+		}
+		
+		complete_effect = {
+			add_political_power = 9999		
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+}
+
+hoc_dicision = {
+	chi_prc_jap_kill = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				OR = {
+				tag = CHI
+				tag = PRC
+				}
+				has_war = yes
+				has_war_with = JAP
+		}
+
+		visible = {#ディシジョンが見える条件
+				OR = {
+				tag = CHI
+				tag = PRC
+				}
+				has_war = yes
+				has_war_with = JAP
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		days_remove = 150
+		#days_re_enable = 120
+		
+		modifier = {
+			army_attack_factor = -0.33
+			army_defence_factor = 0.75
+			training_time_army_factor = -0.25
+			army_morale_factor = 0.25	
+			industrial_capacity_factory = 0.50
+			consumer_goods_factor = -0.10
+		}
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+}

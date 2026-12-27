@@ -1,0 +1,3841 @@
+focus_tree = {
+	id = newsiam_focus
+
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = SIA
+		}
+	}
+	
+	default = no
+
+	focus = {
+		id = sia1#youtuberProject
+		icon = GFX_goal_sia1
+		mutually_exclusive = { focus = sia2 }
+		available = {
+		}
+		bypass = {
+		}
+		x = 15
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+		add_political_power = 150
+		custom_effect_tooltip = sia1_tt
+		add_to_variable = { var = youtuber_point value = 10 }
+		
+			create_country_leader = {
+		name = "SIA_SYAMU"
+		desc = "POLITICS_PLAEK_PHIBUNSONGKHRAM_DESC"
+		picture = "gfx/leaders/SIA/syamu2.dds"
+		expire = "1965.1.1"
+		ideology = despotism
+		traits = {
+			syamu_game
+		}
+					}
+					
+		hidden_effect = {
+			remove_unit_leader = 2000
+			
+			create_field_marshal = {
+			name = "SIA_SYAMU2"
+			portrait_path = GFX_portrait_SIA_syamu2
+			traits = { }
+			skill = 71
+			attack_skill = 72
+			defense_skill = 42
+			planning_skill = 13
+			logistics_skill = 65
+			}
+		}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = sia1_1#オリジナルメニューへ着手
+		icon = GFX_focus_generic_military_academy
+		prerequisite = { focus = sia1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1
+		x = 0
+		y = 5
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+		add_political_power = 150
+		#custom_effect_tooltip = 
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	
+	focus = {
+		id = sia1_yp1_1# AZS流再軍備計画2
+		icon = GFX_goal_sia_yp10
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 10 }
+		}
+		relative_position_id = sia1
+		x = -1
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 25
+		add_to_variable = { var = youtuber_point value = -10 }
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		
+		
+		
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+			
+	focus = {
+		id = sia1_yp1_2# 軍需工場の開発
+		icon = GFX_goal_sia_yp10
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 10 }
+		}
+		relative_position_id = sia1
+		x = -3
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 25
+		add_to_variable = { var = youtuber_point value = -10 }
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		
+		
+		
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+			
+		focus = {
+		id = sia1_yp1_3# 造船所の開発
+		icon = GFX_goal_sia_yp10
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 10 }
+		}
+		relative_position_id = sia1
+		x = -5
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 25
+		add_to_variable = { var = youtuber_point value = -10 }
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		
+		
+		
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+	
+	
+		focus = {
+		id = sia1_yp1_4# 安定度
+		icon = GFX_goal_sia_yp10
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 10 }
+		}
+		relative_position_id = sia1
+		x = 1
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 25
+		add_stability = 0.3
+		add_to_variable = { var = youtuber_point value = -10 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+	
+	
+		
+		focus = {
+		id = sia1_yp1_5# 戦争協力
+		icon = GFX_goal_sia_yp10
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 10 }
+		}
+		relative_position_id = sia1
+		x = 3
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 25
+		add_war_support = 0.3
+		add_to_variable = { var = youtuber_point value = -10 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		
+			}
+		
+		
+		
+		
+		focus = {
+		id = sia1_yp1_6# ファンを集める1
+		icon = GFX_goal_sia_yp10
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 10 }
+		}
+		relative_position_id = sia1
+		x = 5
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 25
+		add_manpower = 250000
+		add_to_variable = { var = youtuber_point value = -10 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+		
+	
+	
+	
+	
+	
+		focus = {
+		id = sia1_yp2_1# 資源の獲得1
+		icon = GFX_goal_sia_yp30
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 30 }
+		}
+		relative_position_id = sia1
+		x = -3
+		y = 2
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 50
+		random_owned_state = { add_resource = { type = steel amount = 65 }}
+		random_owned_state = { add_resource = { type = oil amount = 65 }}
+		add_to_variable = { var = youtuber_point value = -30 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+		focus = {
+		id = sia1_yp2_2# 生産ラインの見直し
+		icon = GFX_goal_sia_yp30
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 30 }
+		}
+		relative_position_id = sia1
+		x = -1
+		y = 2
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 50
+		set_equipment_fraction = 1.25
+		add_to_variable = { var = youtuber_point value = -30 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+			
+		focus = {
+		id = sia1_yp2_3# 演習
+		icon = GFX_goal_sia_yp30
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 30 }
+		}
+		relative_position_id = sia1
+		x = 1
+		y = 2
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 50
+		army_experience = 50
+		navy_experience = 50
+		air_experience = 50
+		add_to_variable = { var = youtuber_point value = -30 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+		focus = {
+		id = sia1_yp2_4# 資源の獲得2
+		icon = GFX_goal_sia_yp30
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 30 }
+		}
+		relative_position_id = sia1
+		x = 3
+		y = 2
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 50
+		random_owned_state = { add_resource = { type = rubber amount = 65 }}
+		random_owned_state = { add_resource = { type = tungsten amount = 65 }}
+		random_owned_state = { add_resource = { type = aluminium amount = 65 }}
+		add_to_variable = { var = youtuber_point value = -30 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+			
+			
+		focus = {
+		id = sia1_yp3_1# 強制労働けい
+		icon = GFX_goal_sia_yp50
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 50 }
+		}
+		relative_position_id = sia1
+		x = -7
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 75
+		add_timed_idea = {idea = hard_work_sp days = 90}
+		add_to_variable = { var = youtuber_point value = -50 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+			
+			
+		focus = {
+		id = sia1_yp3_2# 歩兵装備の開発
+		icon = GFX_goal_sia_yp100
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 100 }
+		}
+		relative_position_id = sia1
+		x = -7
+		y = 2
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -100 }
+		add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1.50
+				uses = 4
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+	
+	
+	focus = {
+		id = sia1_yp3_3# 進歩崇拝
+		icon = GFX_goal_sia_yp50
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 50 }
+		}
+		relative_position_id = sia1
+		x = 7
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 75
+		add_to_variable = { var = youtuber_point value = -50 }
+		add_ideas = progress_cult_focus
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+			
+			
+			
+		focus = {
+		id = sia1_yp3_4# 陸軍ドクトリンの向上
+		icon = GFX_goal_sia_yp100
+		#prerequisite = { focus = GER_jyunbi }
+		available = {
+		check_variable = { var = youtuber_point value > 100 }
+		}
+		relative_position_id = sia1
+		x = 7
+		y = 2
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -100 }
+		add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+	
+	
+	
+		focus = {
+		id = sia1_yp4_1# ファイナルオーダー
+		icon = GFX_goal_sia_yp250
+		prerequisite = { focus = sia1_yp2_1 }
+		prerequisite = { focus = sia1_yp3_2 }
+		prerequisite = { focus = sia1_yp1_3 }
+		available = {
+		check_variable = { var = youtuber_point value > 250 }
+		}
+		relative_position_id = sia1
+		x = -5
+		y = 3
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 150
+		add_to_variable = { var = youtuber_point value = -250 }
+		every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+		focus = {
+		id = sia1_yp4_2# 民需工場の飛躍的発展
+		icon = GFX_goal_sia_yp250
+		prerequisite = { focus = sia1_yp2_4 }
+		prerequisite = { focus = sia1_yp3_4 }
+		prerequisite = { focus = sia1_yp1_6 }
+		available = {
+		check_variable = { var = youtuber_point value > 250 }
+		}
+		relative_position_id = sia1
+		x = 5
+		y = 3
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 150
+		add_to_variable = { var = youtuber_point value = -250 }
+		every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}
+	
+	
+	
+	focus = {
+		id = sia1_yp5_1#syamu人気
+		icon = GFX_goal_sia_yp50
+		available = {
+		check_variable = { var = youtuber_point value > 50 }
+		}
+		relative_position_id = sia1
+		x = -7
+		y = 4
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 75
+		add_to_variable = { var = youtuber_point value = -50 }
+		add_ideas = SIA_fan
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}
+		
+
+		
+	focus = {
+		id = sia1_yp5_2#生産向上術
+		icon = GFX_goal_sia_yp100
+		available = {
+		check_variable = { var = youtuber_point value > 100 }
+		}
+		relative_position_id = sia1
+		x = -5
+		y = 4
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -100 }
+		add_ideas = SIA_kensetsu
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}		
+			
+			
+	focus = {
+		id = sia1_yp5_3#ファンを集める2
+		icon = GFX_goal_sia_yp125
+		available = {
+		check_variable = { var = youtuber_point value > 125 }
+		}
+		relative_position_id = sia1
+		x = -3
+		y = 4
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -125 }
+		add_manpower = 500000
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}				
+			
+			
+	focus = {
+		id = sia1_yp5_4#
+		icon = GFX_goal_sia_yp150
+		available = {
+		check_variable = { var = youtuber_point value > 150 }
+		}
+		relative_position_id = sia1
+		x = -1
+		y = 4
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -150 }
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}			
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			}			
+			
+	focus = {
+		id = sia1_yp5_5#スーパーゼログリッド
+		icon = GFX_goal_sia_yp175
+		available = {
+		check_variable = { var = youtuber_point value > 175 }
+		}
+		relative_position_id = sia1
+		x = -7
+		y = 5
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 125
+		add_to_variable = { var = youtuber_point value = -175 }
+		add_ideas = SIA_super_zero_grid
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			}			
+			
+			
+			
+	focus = {
+		id = sia1_yp5_6#追加の研究枠
+		icon = GFX_goal_sia_yp300
+		available = {
+		check_variable = { var = youtuber_point value > 300 }
+		}
+		relative_position_id = sia1
+		x = -5
+		y = 5
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 200
+		add_research_slot = 1
+		add_to_variable = { var = youtuber_point value = -300 }
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+			}			
+			
+			
+	focus = {
+		id = sia1_yp6_1#社交性の向上
+		icon = GFX_goal_sia_yp50
+		available = {
+		check_variable = { var = youtuber_point value > 50 }
+		}
+		relative_position_id = sia1
+		x = 7
+		y = 4
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 75
+		remove_ideas = syamu1
+		add_to_variable = { var = youtuber_point value = -50 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = sia1_yp6_2#
+		icon = GFX_goal_sia_yp100
+		available = {
+		check_variable = { var = youtuber_point value > 100 }
+		}
+		relative_position_id = sia1
+		x = 5
+		y = 4
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -100 }
+		add_ideas = SIA_syamu
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	
+	}
+	
+	focus = {
+		id = sia1_yp6_3#
+		icon = GFX_goal_sia_yp125
+		available = {
+		check_variable = { var = youtuber_point value > 125 }
+		}
+		relative_position_id = sia1
+		x = 3
+		y = 4
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -125 }
+		random_owned_state = { add_resource = { type = steel amount = 80 }}
+		random_owned_state = { add_resource = { type = oil amount = 80 }}
+		random_owned_state = { add_resource = { type = rubber amount = 80 }}
+		random_owned_state = { add_resource = { type = tungsten amount = 80 }}
+		random_owned_state = { add_resource = { type = aluminium amount = 80 }}
+		
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	
+	}
+	
+	
+	focus = {
+		id = sia1_yp6_4#
+		icon = GFX_goal_sia_yp150
+		available = {
+		check_variable = { var = youtuber_point value > 150 }
+		}
+		relative_position_id = sia1
+		x = 1
+		y = 4
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -150 }
+		remove_ideas = syamu2
+		remove_ideas = syamu3
+		add_ideas = SIA_offence
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		
+	
+	}
+	
+	
+	focus = {
+		id = sia1_yp6_5#
+		icon = GFX_goal_sia_yp175
+		available = {
+		check_variable = { var = youtuber_point value > 175 }
+		}
+		relative_position_id = sia1
+		x = 7
+		y = 5
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 125
+		add_to_variable = { var = youtuber_point value = -175 }
+		add_timed_idea = {idea = hard_work_sp2 days = 100}
+		add_timed_idea = {idea = kenkyuu days = 100}
+		
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	
+	}
+	
+	
+	focus = {
+		id = sia1_yp6_6#
+		icon = GFX_goal_sia_yp300
+		available = {
+		check_variable = { var = youtuber_point value > 300 }
+		}
+		relative_position_id = sia1
+		x = 5
+		y = 5
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 200
+		add_research_slot = 1
+		add_to_variable = { var = youtuber_point value = -300 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	
+	}
+	
+##################################################################	
+	focus = {
+		id = sia1_yarikomi1#
+		icon = GFX_goal_sia_yp100
+		available = {
+		check_variable = { var = youtuber_point value > 100 }
+		}
+		#relative_position_id = sia1
+		x = 2
+		y = 0
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -100 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	
+	}
+	
+	focus = {
+		id = sia1_yarikomi2#
+		icon = GFX_goal_sia_yp300
+		prerequisite = { focus = sia1_yarikomi1 }
+		available = {
+		check_variable = { var = youtuber_point value > 300 }
+		}
+		relative_position_id = sia1_yarikomi1
+		x = -2
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -300 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	
+	}
+	
+	
+	focus = {
+		id = sia1_yarikomi3#
+		icon = GFX_goal_sia_yp300
+		prerequisite = { focus = sia1_yarikomi1 }
+		available = {
+		check_variable = { var = youtuber_point value > 300 }
+		}
+		relative_position_id = sia1_yarikomi1
+		x = 0
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -300 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	
+	}
+	
+	focus = {
+		id = sia1_yarikomi4#
+		icon = GFX_goal_sia_yp300
+		prerequisite = { focus = sia1_yarikomi1 }
+		available = {
+		check_variable = { var = youtuber_point value > 300 }
+		}
+		relative_position_id = sia1_yarikomi1
+		x = 2
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -300 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	
+	}
+	
+	focus = {
+		id = sia1_yarikomi5#
+		icon = GFX_goal_sia_yp500
+		prerequisite = { focus = sia1_yarikomi3 }
+		prerequisite = { focus = sia1_yarikomi2 }
+		prerequisite = { focus = sia1_yarikomi4 }
+		available = {
+		check_variable = { var = youtuber_point value > 500 }
+		}
+		relative_position_id = sia1_yarikomi1
+		x = 0
+		y = 2
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 300
+		add_to_variable = { var = youtuber_point value = -500 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	
+	}
+	
+	focus = {
+		id = sia1_yarikomi6#
+		icon = GFX_goal_sia_yp750
+		prerequisite = { focus = sia1_yarikomi5 }
+		available = {
+		check_variable = { var = youtuber_point value > 750 }
+		}
+		relative_position_id = sia1_yarikomi1
+		x = -2
+		y = 3
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 450
+		add_to_variable = { var = youtuber_point value = -750 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	
+	}
+	
+	focus = {
+		id = sia1_yarikomi7#
+		icon = GFX_goal_sia_yp750
+		prerequisite = { focus = sia1_yarikomi5 }
+		available = {
+		check_variable = { var = youtuber_point value > 750 }
+		}
+		relative_position_id = sia1_yarikomi1
+		x = 0
+		y = 3
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 450
+		add_to_variable = { var = youtuber_point value = -750 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	
+	}
+	
+	focus = {
+		id = sia1_yarikomi8#
+		icon = GFX_goal_sia_yp750
+		prerequisite = { focus = sia1_yarikomi5 }
+		available = {
+		check_variable = { var = youtuber_point value > 750 }
+		}
+		relative_position_id = sia1_yarikomi1
+		x = 2
+		y = 3
+		cost = 3
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 450
+		add_to_variable = { var = youtuber_point value = -750 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	
+	}
+	
+	
+	focus = {
+		id = sia1_yarikomi9#
+		icon = GFX_goal_sia_yp1000
+		prerequisite = { focus = sia1_yarikomi6 }
+		prerequisite = { focus = sia1_yarikomi7 }
+		prerequisite = { focus = sia1_yarikomi8 }
+		available = {
+		check_variable = { var = youtuber_point value > 1000 }
+		}
+		relative_position_id = sia1_yarikomi1
+		x = 0
+		y = 4
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+		add_political_power = 2000
+		add_to_variable = { var = youtuber_point value = -1000 }
+		country_event = { id = h_sia.14 days = 1 } 
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	
+	}
+##################################################################	
+	
+	
+	
+	
+	
+	
+	focus = {
+		id = sia1_2#没落
+		icon = GFX_goal_sia_yp50
+		prerequisite = { focus = sia1_1 }
+		mutually_exclusive = { focus = sia1_3 focus = sia1_4 }
+		available = {
+		check_variable = { var = youtuber_point value > 50 }
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_1
+		x = -6
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 1		
+		}	
+		completion_reward = {
+		add_political_power = 75
+		add_to_variable = { var = youtuber_point value = -50 }		
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+		
+	
+	focus = {
+		id = sia1_2_1#陸軍改革
+		icon = GFX_goal_rhineland
+		prerequisite = { focus = sia1_2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_2
+		x = -1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 1		
+		}	
+		completion_reward = {
+		add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}	
+		}
+	}
+	
+	
+	focus = {
+		id = sia1_2_3#政治力の増強
+		icon = GFX_focus_generic_self_management
+		prerequisite = { focus = sia1_2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_2
+		x = 1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 1		
+		}	
+		completion_reward = {
+		add_political_power = 250
+		
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = sia1_2_2#軍需工場の建設
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = sia1_2_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_2_1
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 1		
+		}	
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = sia1_2_4#syamu航空開発
+		icon = GFX_focus_generic_license_production
+		prerequisite = { focus = sia1_2_3 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_2_3
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 1		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+##################################################################	
+	focus = {
+		id = sia1_3#協調
+		icon = GFX_goal_sia_yp100
+		prerequisite = { focus = sia1_1 }
+		mutually_exclusive = { focus = sia1_4 focus = sia1_2 }
+		available = {
+		check_variable = { var = youtuber_point value > 100 }
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_1
+		x = 0
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 100
+			add_to_variable = { var = youtuber_point value = -100 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = sia1_3_1#syamuオーダー
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = { focus = sia1_3 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_3
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+	
+	
+	
+	
+	
+	focus = {
+		id = sia1_3_2#陸軍革命
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = { focus = sia1_3_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_3_1
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+				add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1
+				uses = 1
+				technology = paratroopers
+				technology = paratroopers2
+				technology = marines
+				technology = marines2
+				technology = tech_mountaineers
+				technology = tech_mountaineers2
+			}
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+########################################################	
+	
+	
+	
+	
+	
+	
+	
+	focus = {
+		id = sia1_4#栄光
+		icon = GFX_goal_sia_yp150
+		prerequisite = { focus = sia1_1 }
+		mutually_exclusive = { focus = sia1_3 focus = sia1_2 }
+		available = {
+		check_variable = { var = youtuber_point value > 150 }
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_1
+		x = 6
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 125
+			add_to_variable = { var = youtuber_point value = -150 }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = sia1_4_1#極・研究枠の追加
+		icon = GFX_focus_research
+		prerequisite = { focus = sia1_4 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_4
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 300
+			add_research_slot = 2
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = sia1_4_2#アルティメットオーダー
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = sia1_4_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_4_1
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		}
+	}
+	
+	
+	focus = {
+		id = JAP_bicycle_battalions_sia
+		#text = JAP_bicycle_battalions
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = sia1_4_1 }
+		x = 2
+		y = 1
+		relative_position_id = sia1_4_1
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		complete_tooltip = {
+
+		}
+
+		completion_reward = {
+				add_ideas = SIA_seina3
+				add_timed_idea = {idea = kenkyuu days = 90}
+				
+				
+					
+			create_corps_commander = {
+			name = "SIA_MISA"
+			portrait_path = GFX_portrait_SIA_z_misa
+			traits = { trait_cautious trickster }
+			skill = 70
+			attack_skill = 74
+			defense_skill = 77
+			planning_skill = 65
+			logistics_skill = 66
+			}
+			
+			
+			create_corps_commander = {
+			name = "SIA_ALICE"
+			portrait_path = GFX_portrait_SIA_z_alice
+			traits = { trait_engineer infantry_officer trait_cautious }
+			skill = 70
+			attack_skill = 71
+			defense_skill = 69
+			planning_skill = 80
+			logistics_skill = 77
+			}
+			
+			create_navy_leader = {
+			name = "SIA_DENE"
+			portrait_path = GFX_portrait_SIA_z_dene
+			traits = { seawolf }
+			skill = 50
+			attack_skill = 45
+			defense_skill = 48
+			maneuvering_skill = 55
+			coordination_skill = 56
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+#######################################################
+
+
+
+	focus = {
+		id = sia1_5_1#栄光
+		text = secret_weapons_mob
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = sia1_4_2 focus = sia1_2_4 focus = sia1_2_2 focus = sia1_3_2 focus = JAP_bicycle_battalions_sia }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_3
+		x = 0
+		y = 3
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+			
+		
+	
+		}
+	}
+
+##########################################################
+
+
+
+
+	focus = {
+		id = sia1_6_1#日本ルート
+		icon = GFX_focus_chi_collaboration_with_the_japanese
+		prerequisite = { focus = sia1_5_1}
+		mutually_exclusive = { focus = sia1_7_1 focus = sia1_8_1}
+		available = {
+		country_exists = JAP
+		JAP = { is_puppet = no }
+		SIA = { is_puppet = no }
+		NOT = { has_war_with = JAP }
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_5_1
+		x = -6
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			JAP = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = JAP modifier = nakayoshi }
+		}
+	}
+
+
+	focus = {
+		id = sia1_6_2#日本ルート
+		icon = GFX_goal_anschluss
+		prerequisite = { focus = sia1_6_1}
+		available = {
+		country_exists = JAP
+		is_in_faction = no
+		JAP = { is_puppet = no }
+		SIA = { is_puppet = no }
+		NOT = { has_war_with = JAP }
+		JAP = { is_faction_leader = yes }
+		}
+		bypass = {
+		is_in_faction_with = JAP
+		}
+		relative_position_id = sia1_6_1
+		x = -1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			JAP = { country_event = { id = h_sia.1 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = sia1_6_3#日本ルート
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = sia1_6_2}
+		available = {
+			country_exists = JAP
+			country_exists = CHI
+			JAP = { has_war_with = CHI }
+			SIA = { is_in_faction_with = JAP }
+			is_puppet = no
+		}
+		bypass = {
+		OR = {
+			CHI = { is_puppet_of = JAP }
+			CHI = { exists = no }
+			}
+			has_war_with = CHI
+		}
+		relative_position_id = sia1_6_2
+		x = -1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = CHI}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = sia1_6_4#日本ルート
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = sia1_6_2}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_6_2
+		x = 2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+					every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CHI
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+						every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = RAJ
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = sia1_6_5#日本ルート
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = sia1_6_1}
+		available = {
+		}
+		bypass = {
+		has_idea = closed_economy
+		}
+		relative_position_id = sia1_6_1
+		x = 1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = closed_economy
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = sia1_6_6#日本ルート
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = sia1_6_3}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_6_3
+		x = -1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_research_slot = 1
+			JAP = { country_event = { id = h_sia.4 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = sia1_6_7#日本ルート
+		icon = GFX_goal_generic_navy_cruiser
+		prerequisite = { focus = sia1_6_3}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_6_3
+		x = 1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = the_long_lance
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+####################################	
+	
+	
+	focus = {
+		id = sia1_7_1#中華ルート
+		icon = GFX_focus_chi_cooperation_with_the_nationalists
+		prerequisite = { focus = sia1_5_1}
+		mutually_exclusive = { focus = sia1_8_1 focus = sia1_6_1}
+		available = {
+			country_exists = CHI
+			CHI = { is_puppet = no }
+			SIA = { is_puppet = no }
+			NOT = { has_war_with = CHI }
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_5_1
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			CHI = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = CHI modifier = nakayoshi }
+		}
+	}
+	
+	focus = {
+		id = sia1_7_2#中華ルート
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = sia1_7_1}
+		available = {
+		country_exists = CHI
+		CHI = { is_puppet = no }
+		NOT = { has_war_with = CHI }
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_7_1
+		x = -2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			CHI = { country_event = { id = h_sia.5 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	focus = {
+		id = sia1_7_3#中華ルート
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = { focus = sia1_7_1}
+		available = {
+		country_exists = CHI
+		CHI = { is_puppet = no }
+		NOT = { has_war_with = CHI }
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_7_1
+		x = 2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			army_experience = 50
+			CHI = { country_event = { id = h_sia.8 days = 1 } }
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	focus = {
+		id = sia1_7_4#中華ルート
+		icon = GFX_focus_generic_treaty
+		prerequisite = { focus = sia1_7_2 focus = sia1_7_3}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_7_1
+		x = 0
+		y = 2
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			custom_effect_tooltip = sia1_7_4_tt
+			add_to_variable = { var = youtuber_point value = 200 }
+		}
+	}
+	
+	focus = {
+		id = sia1_7_5#中華ルート
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = sia1_7_4 }
+		available = {
+		CHI = { has_war_with = RAJ }
+		NOT = { has_war_with = CHI }
+		is_puppet = no
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_7_4
+		x = -2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = RAJ}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	focus = {
+		id = sia1_7_6#中華ルート
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = sia1_7_4 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_7_4
+		x = 2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			custom_effect_tooltip = sia1_7_6_tt
+		}
+	}
+	
+	
+######################################
+
+
+
+
+	focus = {
+		id = sia1_8_1#独自陣営
+		icon = GFX_goal_anschluss
+		prerequisite = { focus = sia1_5_1}
+		mutually_exclusive = { focus = sia1_7_1 focus = sia1_6_1}
+		available = {
+		is_in_faction = no
+		is_puppet = no
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_5_1
+		x = 6
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			set_rule = { can_create_factions = yes }
+			create_faction = off_kai
+		}
+	}
+	
+	
+	focus = {
+		id = sia1_8_2#独自陣営
+		icon = GFX_goal_sia_yp50
+		prerequisite = { focus = sia1_8_1}
+		available = {
+		check_variable = { var = youtuber_point value > 50 }
+		VIN = { is_in_faction = no }
+		NOT = { has_war_with = VIN }
+		is_faction_leader = yes
+		}
+		bypass = {
+		VIN = { exists = no }
+		VIN = { is_in_faction = yes }
+		has_war_with = VIN
+		}
+		relative_position_id = sia1_8_1
+		x = -1
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+		add_political_power = 75
+		add_to_variable = { var = youtuber_point value = -50 }
+		VIN = { country_event = { id = h_sia.9 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = sia1_8_3#独自陣営
+		icon = GFX_goal_sia_yp100
+		prerequisite = { focus = sia1_8_1}
+		available = {
+		check_variable = { var = youtuber_point value > 100 }
+		RAJ = { is_in_faction = no }
+		NOT = { has_war_with = RAJ }
+		is_faction_leader = yes
+		}
+		bypass = {
+		RAJ = { exists = no }
+		RAJ = { is_in_faction = yes }
+		has_war_with = RAJ
+		}
+		relative_position_id = sia1_8_1
+		x = 1
+		y = 1
+		cost = 3
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+		add_political_power = 100
+		add_to_variable = { var = youtuber_point value = -100 }
+		RAJ = { country_event = { id = h_sia.11 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	focus = {
+		id = sia1_8_4#独自陣営
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = sia1_8_3}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_8_3
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+		add_ideas = closed_economy2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = sia1_8_5#独自陣営
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = sia1_8_3}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_8_3
+		x = 2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+				every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+					type = infrastructure
+					level = 5
+					instant_build = yes
+				}
+
+			}
+		}
+	}
+	
+	focus = {
+		id = sia1_8_6#独自陣営
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = sia1_8_2}
+		available = {
+		VIN = { is_in_faction_with = SIA }
+		is_faction_leader = yes
+		}
+		bypass = {
+		NOT = { VIN = { is_in_faction_with = SIA } }
+		}
+		relative_position_id = sia1_8_2
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			VIN = { country_event = { id = h_sia.13 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = sia1_8_7#独自陣営
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = sia1_8_4 focus = sia1_8_5 focus = sia1_8_6}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia1_8_4
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+		add_country_leader_trait = knn
+		
+		}
+	}
+	
+	
+	focus = {
+		id = sia1_8_8#独自陣営
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = sia1_8_7 }
+		mutually_exclusive = { focus = sia1_8_9 }
+		available = {
+		MAL = { exists = yes }
+		NOT = { has_war_with = MAL }
+		is_faction_leader = yes
+		}
+		bypass = {
+		MAL = { exists = no }
+		}
+		relative_position_id = sia1_8_7
+		x = -2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = MAL
+		}
+			
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = sia1_8_9#独自陣営
+		icon = GFX_focus_AST_war_japan
+		prerequisite = { focus = sia1_8_7 }
+		mutually_exclusive = { focus = sia1_8_8 }
+		available = {
+		JAP = { exists = yes }
+		NOT = { has_war_with = JAP }
+		is_faction_leader = yes
+		}
+		bypass = {
+		JAP = { exists = no }
+		}
+		relative_position_id = sia1_8_7
+		x = 2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = JAP
+		}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	focus = {
+		id = sia1_8_10#独自陣営
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = sia1_8_7 }
+		available = {
+		CHI = { exists = yes }
+		NOT = { has_war_with = CHI }
+		is_faction_leader = yes
+		}
+		bypass = {
+		CHI = { exists = no }
+		}
+		relative_position_id = sia1_8_7
+		x = 4
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = CHI
+		}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+#####################################
+
+
+	
+	focus = {
+		id = sia2#youtuberProject
+		icon = GFX_goal_sia2
+		mutually_exclusive = { focus = sia1 }
+		available = {
+		
+		}
+		bypass = {
+		}
+		will_lead_to_war_with = PER
+		x = 33
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			kill_country_leader = yes
+			add_political_power = 150
+			remove_ideas = syamu1
+			remove_ideas = syamu2
+			remove_ideas = syamu3
+			hidden_effect = {
+			remove_unit_leader = 2000
+			remove_ideas = siam_new
+			remove_unit_leader = 2001
+			remove_unit_leader = 2002
+			remove_unit_leader = 2003
+			
+		create_field_marshal = {
+		name = "SIA_SEINA2"
+		portrait_path = GFX_portrait_SIA_seina2
+		traits = { }
+		skill = 74
+		attack_skill = 77
+		defense_skill = 75
+		planning_skill = 79
+		logistics_skill = 74
+			}
+			
+			create_corps_commander = {
+	name = "SIA_SBT2"
+		portrait_path = GFX_portrait_SIA_sbt2
+	traits = { }
+	skill = 65
+	attack_skill = 80
+	defense_skill = 61
+	planning_skill = 65
+	logistics_skill = 66
+	
+}
+
+create_corps_commander = {
+	name = "SIA_NBT"
+		portrait_path = GFX_portrait_SIA_nbt
+	traits = { }
+	skill = 61
+	attack_skill = 55
+	defense_skill = 25
+	planning_skill = 54
+	logistics_skill = 65
+	
+}
+
+create_corps_commander = {
+	name = "SIA_KRMK"
+		portrait_path = GFX_portrait_SIA_krmk
+	traits = { }
+	skill = 77
+	attack_skill = 75
+	defense_skill = 80
+	planning_skill = 81
+	logistics_skill = 65
+	
+}
+
+
+
+create_country_leader = {
+		name = "SIA_NBT2"
+		desc = "POLITICS_PLAEK_PHIBUNSONGKHRAM_DESC"
+		picture = "gfx/leaders/SIA/nbt.dds"
+		expire = "1965.1.1"
+		ideology = liberalism
+		traits = {
+			#
+		}
+	}
+
+create_country_leader = {
+		name = "SIA_SBT4"
+		desc = "POLITICS_PLAEK_PHIBUNSONGKHRAM_DESC"
+		picture = "gfx/leaders/SIA/sbt2.dds"
+		expire = "1965.1.1"
+		ideology = fascism_ideology
+		traits = {
+		}
+	}			
+			 }
+			 set_politics = { ruling_party = communism }
+			 set_popularities = {
+				communism = 100
+			}
+			
+			 create_country_leader = {
+			name = "SIA_SEINA3"
+			desc = "POLITICS_PLAEK_PHIBUNSONGKHRAM_DESC"
+			picture = "gfx/leaders/SIA/seina2.dds"
+			expire = "1965.1.1"
+			ideology = marxism
+			traits = {
+				seina
+				}
+			}
+		}
+	search_filters = {FOCUS_FILTER_POLITICAL}
+	search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+#####################################################	
+	focus = {
+		id = sia2_1#独自陣営
+		icon = GFX_focus_generic_strike_at_democracy2
+		prerequisite = { focus = sia2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2
+		x = -2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_manpower = -100000
+			
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}	
+	
+	
+	
+	focus = {
+		id = sia2_1_1#独自陣営
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = sia2_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_1
+		x = -1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}	
+	
+	
+	
+	focus = {
+		id = sia2_1_2#独自陣営
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = sia2_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_1
+		x = 1
+		y = 2
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = war_economy
+			add_ideas = extensive_conscription
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}	
+	
+	
+	
+	focus = {
+		id = sia2_1_3#独自陣営
+		text = secret_weapons
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = sia2_1_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_1_1
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+		}
+	}	
+	
+	
+	
+	focus = {
+		id = sia2_1_4#独自陣営
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = sia2_1_2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_1_2
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+		add_ideas = SIA_seina1
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}	
+	
+##########################################################	
+	focus = {
+		id = sia2_3_1#中華共産
+		icon = GFX_focus_prc_proclaim_the_peoples_republic
+		prerequisite = { focus = sia2_1_4 }
+		mutually_exclusive = { focus = sia2_3_2 focus = sia2_3_4 }
+		available = {
+		PRC = { exists = yes }
+		NOT = { has_war_with = PRC }
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_1_4
+		x = -4
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			PRC = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = PRC modifier = nakayoshi }
+		}
+	}
+
+
+	focus = {
+		id = sia2_4_1#中華共産
+		icon = GFX_goal_anschluss
+		prerequisite = { focus = sia2_3_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_3_1
+		x = -2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_country_leader_trait = vvan2
+		}
+	}
+
+
+	focus = {
+		id = sia2_4_2#中華共産
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = sia2_4_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_4_1
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+
+	focus = {
+		id = sia2_4_3#中華共産
+		icon = GFX_focus_generic_license_production
+		prerequisite = { focus = sia2_3_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_3_1
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 10
+				uses = 2
+				category = infantry_weapons
+				category = artillery
+			}
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = sia2_4_4#中華共産
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = sia2_4_3 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_4_3
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = SIA_seina2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+##############################################	
+	focus = {
+		id = sia2_3_2#日本ルート
+		icon = GFX_focus_jap_showa_restoration
+		prerequisite = { focus = sia2_1_4 }
+		mutually_exclusive = { focus = sia2_3_4 focus = sia2_3_1 }
+		available = {
+		JAP = { exists = yes }
+		NOT = { has_war_with = JAP }
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_1_4
+		x = 4
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			JAP = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = JAP modifier = nakayoshi }
+		}
+	}	
+	
+	
+	focus = {
+		id = sia2_5_1#日本ルート
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = sia2_3_2 focus = sia2_3_4 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_3_2
+		x = -2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 10
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}	
+	
+	
+	focus = {
+		id = sia2_5_2#日本ルート
+		icon = GFX_goal_generic_amphibious_assault
+		prerequisite = { focus = sia2_5_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_5_1
+		x = -1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+				category = cv_tech
+			}
+		}
+	}	
+	
+	
+	focus = {
+		id = sia2_5_3#日本ルート
+		icon = GFX_goal_continuous_air_production
+		prerequisite = { focus = sia2_5_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_5_1
+		x = 1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+		}
+	}	
+	
+	
+	focus = {
+		id = sia2_5_4#日本ルート
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = sia2_5_2 focus = sia2_5_3}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_5_2
+		x = 1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}	
+#############################################################
+
+
+	
+	focus = {
+		id = sia2_3_4#ゾットルート
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = sia2_1_4 }
+		mutually_exclusive = { focus = sia2_3_2 focus = sia2_3_1 }
+		available = {
+			has_completed_focus = sia2_2_5
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_1_4
+		x = 0
+		y = 1.5
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 200
+			add_timed_idea = {idea = hard_work_sp2 days = 90}
+			set_cosmetic_tag = ZOT
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+
+	focus = {
+		id = sia2_6_1#ゾットルート
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = sia2_3_4 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_3_4
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+
+
+	focus = {
+		id = sia2_6_2#ゾットルート
+		icon = GFX_focus_secret_rearmament
+		prerequisite = { focus = sia2_3_4 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_3_4
+		x = -2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = SIA_seina3
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = sia2_6_3#ゾットルート
+		icon = GFX_focus_generic_soviet_politics
+		prerequisite = { focus = sia2_6_2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_6_2
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_manpower = 1000000
+			
+			
+			create_corps_commander = {
+			name = "SIA_MISA"
+			portrait_path = GFX_portrait_SIA_z_misa
+			traits = { trait_cautious trickster }
+			skill = 70
+			attack_skill = 74
+			defense_skill = 77
+			planning_skill = 65
+			logistics_skill = 66
+			}
+			
+			
+			create_corps_commander = {
+			name = "SIA_ALICE"
+			portrait_path = GFX_portrait_SIA_z_alice
+			traits = { trait_engineer infantry_officer trait_cautious }
+			skill = 70
+			attack_skill = 71
+			defense_skill = 69
+			planning_skill = 80
+			logistics_skill = 77
+			}
+			
+			create_navy_leader = {
+			name = "SIA_DENE"
+			portrait_path = GFX_portrait_SIA_z_dene
+			traits = { seawolf }
+			skill = 50
+			attack_skill = 45
+			defense_skill = 48
+			maneuvering_skill = 55
+			coordination_skill = 56
+			}
+			
+			
+			
+			
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = sia2_7_1#ゾットルート
+		icon = GFX_focus_prc_infiltration
+		prerequisite = { focus = sia2_6_3 focus = sia2_5_4 focus = sia2_4_4}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_6_3
+		x = 0
+		y = 2
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = SIA_seina4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = sia2_8_1#リアリズム「聖奈」主義
+		icon = GFX_focus_rom_royal_dictatorship
+		prerequisite = { focus = sia2_7_1}
+		mutually_exclusive = { focus = sia2_9_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_7_1
+		x = -3
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 400
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+
+	focus = {
+		id = sia2_8_2#リアリズム「聖奈」主義
+		icon = GFX_focus_generic_join_comintern
+		prerequisite = { focus = sia2_8_1}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_8_1
+		x = -1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			remove_ideas = SIA_seina4
+			add_ideas = SIA_seina5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+	focus = {
+		id = sia2_8_3#リアリズム「聖奈」主義
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = sia2_8_2}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_8_2
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			custom_effect_tooltip = sia2_8_3_TT
+		}
+	}
+
+	
+#############################################
+
+
+
+
+
+	
+	focus = {
+		id = sia2_9_1#ロマンティシズム「妹」主義
+		icon = GFX_focus_rom_abdicate
+		mutually_exclusive = { focus = sia2_8_1 }
+		prerequisite = { focus = sia2_7_1}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_7_1
+		x = 3
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 400
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = sia2_9_2#ロマンティシズム「妹」主義
+		icon = GFX_focus_RAJ_indian_gurkhas
+		prerequisite = { focus = sia2_9_1}
+		available = {
+			controls_state = 289
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_9_1
+		x = 1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+		custom_effect_tooltip = sia2_9_2_TT
+			hidden_effect = {
+				load_oob = imouto
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = sia2_9_3#ロマンティシズム「妹」主義
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = sia2_9_2}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_9_2
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			custom_effect_tooltip = sia2_9_3_TT
+		}
+	}
+################################################
+	
+	focus = {
+		id = sia2_10_1#ロマンティシズム「妹」主義
+		icon = GFX_goal_generic_attack_allies
+		prerequisite = { focus = sia2_9_1 focus = sia2_8_1}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_9_1
+		x = -3
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = closed_economy2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = sia2_10_2#ロマンティシズム「妹」主義
+		icon = GFX_goal_generic_attack_allies
+		prerequisite = { focus = sia2_10_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_10_1
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = SIA_seina6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = sia2_10_3#ロマンティシズム「妹」主義
+		icon = GFX_goal_generic_attack_allies
+		prerequisite = { focus = sia2_10_2 }
+		available = {
+		RAJ = { exists = yes }
+		NOT = { has_war_with = RAJ }
+		}
+		bypass = {
+		RAJ = { exists = no }
+		}
+		relative_position_id = sia2_10_2
+		x = -2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = RAJ}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+
+	
+	
+	
+	focus = {
+		id = sia2_10_5#ロマンティシズム「妹」主義
+		icon = GFX_goal_generic_attack_allies
+		prerequisite = { focus = sia2_10_2 }
+		available = {
+		VIN = { exists = yes }
+		NOT = { has_war_with = VIN }
+		}
+		bypass = {
+		VIN = { exists = no }
+		}
+		relative_position_id = sia2_10_2
+		x = 2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = VIN}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+######################################################
+	focus = {
+		id = sia2_2#ゾット帝国の復興
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = sia2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2
+		x = 2
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = RAJ
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = FRA
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = VIN
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+	}	
+	
+	
+	
+	focus = {
+		id = sia2_2_1#
+		text = production_effort_mob
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = sia2_2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_2
+		x = -1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}	
+	
+	
+	
+	
+	focus = {
+		id = sia2_2_2#
+		text = construction_effort_mob
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = sia2_2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_2
+		x = 1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}	
+	
+	
+	focus = {
+		id = sia2_2_3#
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = sia2_2_2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_2_2
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_ideas = SIA_seina7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}	
+	
+	focus = {
+		id = sia2_2_4#
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = sia2_2_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_2_1
+		x = 0
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			every_owned_state = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+	}	
+	
+
+	focus = {
+		id = sia2_2_5#
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = sia2_2_3 }
+		prerequisite = { focus = sia2_2_4 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = sia2_2_3
+		x = -1
+		y = 1
+		cost = 7
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_political_power = 200
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+}

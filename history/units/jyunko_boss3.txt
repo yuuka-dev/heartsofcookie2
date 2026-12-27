@@ -1,0 +1,138 @@
+﻿division_template = {
+				name = "嫦娥ぶっ殺し隊" 
+
+				regiments = {
+					super_heavy_armor = { x = 0 y = 0 }
+					super_heavy_armor = { x = 0 y = 1 }
+					super_heavy_armor = { x = 0 y = 2 }
+					super_heavy_armor = { x = 0 y = 3 }
+					super_heavy_armor = { x = 0 y = 4 }
+					
+					super_heavy_armor = { x = 1 y = 0 }
+					super_heavy_armor = { x = 1 y = 1 }
+					super_heavy_armor = { x = 1 y = 2 }
+					super_heavy_armor = { x = 1 y = 3 }
+					super_heavy_armor = { x = 1 y = 4 }
+					
+					super_heavy_armor = { x = 2 y = 0 }
+					super_heavy_armor = { x = 2 y = 1 }
+					super_heavy_armor = { x = 2 y = 2 }
+					super_heavy_armor = { x = 2 y = 3 }
+					super_heavy_armor = { x = 2 y = 4 }
+					
+					motorized = { x = 3 y = 0 }
+					motorized = { x = 3 y = 1 }
+					motorized = { x = 3 y = 2 }
+					motorized = { x = 3 y = 3 }
+					motorized = { x = 3 y = 4 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+			
+			
+			
+division_template = {
+				name = "最初で最後の無名の師団" 
+
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 0 y = 4 }
+					
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 1 y = 3 }
+					infantry = { x = 1 y = 4 }
+					
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					infantry = { x = 2 y = 2 }
+					infantry = { x = 2 y = 3 }
+					infantry = { x = 2 y = 4 }
+					
+					infantry = { x = 3 y = 0 }
+					infantry = { x = 3 y = 1 }
+					infantry = { x = 3 y = 2 }
+					infantry = { x = 3 y = 3 }
+					
+					super_heavy_armor = { x = 4 y = 0 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+			
+			
+			
+
+units = {
+	division = {
+		name = "嫦娥ぶっ殺し隊"
+		location = 11913
+		division_template = "嫦娥ぶっ殺し隊"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "嫦娥ぶっ殺し隊"
+		location = 11913
+		division_template = "嫦娥ぶっ殺し隊"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "嫦娥ぶっ殺し隊"
+		location = 11913
+		division_template = "嫦娥ぶっ殺し隊"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "嫦娥ぶっ殺し隊"
+		location = 11913
+		division_template = "嫦娥ぶっ殺し隊"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "嫦娥ぶっ殺し隊"
+		location = 11913
+		division_template = "嫦娥ぶっ殺し隊"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "最初で最後の無名の師団"
+		location = 11913
+		division_template = "最初で最後の無名の師団"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "最初で最後の無名の師団"
+		location = 11913
+		division_template = "最初で最後の無名の師団"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "最初で最後の無名の師団"
+		location = 11913
+		division_template = "最初で最後の無名の師団"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "最初で最後の無名の師団"
+		location = 11913
+		division_template = "最初で最後の無名の師団"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "最初で最後の無名の師団"
+		location = 11913
+		division_template = "最初で最後の無名の師団"
+		start_experience_factor = 5
+	}
+}

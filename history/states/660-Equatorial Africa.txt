@@ -1,0 +1,28 @@
+
+state={
+	id=660
+	name="STATE_660"
+	manpower = 3136921
+	
+	state_category = pastoral
+	resources={
+		aluminium=88 # was: 28
+		chromium = 62 # was: 4
+	}
+	history={
+		owner = GAB
+		add_core_of = GAB
+		victory_points = {
+			12830 1
+		}
+		buildings = {
+			infrastructure = 8
+		}
+
+	}
+
+	provinces={
+		1974 3165 5084 8078 11108 12719 12830 11012
+	}
+	local_supplies=0.0
+}

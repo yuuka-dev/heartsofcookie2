@@ -1,0 +1,32 @@
+ai_historical_focus_list_ISR = {
+	ai_national_focuses = {
+		happy_1
+		happy_3
+		happy_5
+		happy_4
+		happy_6
+		happy_8
+		happy_9
+		go_is_god
+		isr_go1
+		isr_go2
+		isr_go3
+		happy_2_1
+		happy_2_2
+		happy_2_9
+		happy_2_10
+		happy_2_11
+		happy_2_4
+		isr_ghard1
+		isr_ghard3
+		isr_ghard8
+		isr_ghard9
+		isr_ghard10
+		happy_2_6
+		happy_2_7
+		happy_2_8
+		happy_2_12
+		happy_2_14
+		happy_2_15
+	}
+}

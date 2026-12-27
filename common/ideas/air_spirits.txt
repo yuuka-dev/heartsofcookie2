@@ -1,0 +1,609 @@
+ideas = {
+	air_force_spirit = {
+		independent_air_force_spirit = {
+			ledger = air
+			#available = { has_air_academy = yes }
+			modifier = {
+				air_advisor_cost_factor = -0.75
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		industrial_destruction_spirit = {
+			ledger = air
+			visible = { has_tech = air_superiority }
+			#available = { has_air_academy = yes }
+			research_bonus = {
+				heavy_air = 0.05
+			}
+			modifier = {
+				large_plane_airframe_design_cost_factor = -0.75
+				#strat_bomber_equipment_design_cost_factor = -0.75
+				#jet_strat_bomber_equipment_design_cost_factor = -0.75
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		dive_bombing_spirit = {
+			ledger = air
+			visible = { has_tech = formation_flying }
+			#available = { has_air_academy = yes }
+			research_bonus = {
+				cas_bomber = 0.05
+			}
+			modifier = {
+				small_plane_cas_airframe_design_cost_factor = -0.75
+				cv_small_plane_cas_airframe_design_cost_factor = -0.75
+				#CAS_equipment_design_cost_factor = -0.75
+				#cv_CAS_equipment_design_cost_factor = -0.75
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		material_destruction_spirit = {
+			ledger = air
+			visible = { has_tech = force_rotation }
+			#available = { has_air_academy = yes }
+			research_bonus = {
+				tactical_bomber = 0.05
+			}
+			modifier = {
+				medium_plane_airframe_design_cost_factor = -0.75
+				#tac_bomber_equipment_design_cost_factor = -0.75
+				#jet_tac_bomber_equipment_design_cost_factor = -0.75
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		industry_liasons_spirit = {
+			ledger = air
+			#available = { has_air_academy = yes }
+			research_bonus = {
+				light_air = 0.15
+				medium_air = 0.15
+				heavy_air = 0.15
+				naval_air = 0.15
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		
+		effective_training_programs_spirit = {
+			ledger = air
+			#available = { has_air_academy = yes }
+			modifier = {
+				air_training_xp_gain_factor = 0.25
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		branch_independence_spirit = {
+			ledger = air
+			#available = { has_air_academy = yes }
+			modifier = {
+				experience_gain_air = 0.1
+				airforce_intel_to_others = -5
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		air_crew_surveys_spirit = {
+			ledger = air
+			#available = { has_air_academy = yes }
+			modifier = {
+				air_doctrine_cost_factor = -0.15
+				air_accidents_factor = -0.25
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	air_force_command_spirit = {
+	
+		ndk_st = {#NDK式戦争経済
+			picture = ndknuka
+			
+		
+			cost = 150
+			
+			modifier = {
+				#consumer_goods_factor = 0.02
+				production_speed_arms_factory_factor = 0.10
+				army_bonus_air_superiority_factor = 0.05
+				air_close_air_support_attack_factor = 0.05
+				naval_strike_attack_factor = 0.05
+				air_interception_attack_factor = 0.05
+				air_interception_defence_factor = 0.05
+				air_strategic_bomber_bombing_factor = 0.10
+				experience_gain_air_factor = 0.25
+		
+			}
+			
+			
+			equipment_bonus = {
+				
+				fighter = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				CAS = {
+					build_cost_ic = -0.10 instant = yes
+				}
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				modifier = {
+					factor = 35
+					tag = POR
+				}
+				
+				
+
+   			}
+		}
+		
+		fmrim_st = {
+			picture = jkm_2
+			
+		
+			cost = 150
+			
+			modifier = {
+				air_intercept_efficiency = 0.15
+				air_mission_efficiency = 0.15
+				air_range_factor = 0.10
+				naval_strike_attack_factor = 0.10
+				air_strategic_bomber_attack_factor = 0.04
+				air_weather_penalty = -0.10
+				air_ace_generation_chance_factor = 0.15
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				experience_gain_air_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = JKM
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		mz_st = {
+			picture = GERazs
+			
+		
+			cost = 150
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.1
+				local_resources_factor = 0.10
+				air_cas_present_factor = 0.1
+				air_close_air_support_attack_factor = 0.10
+				air_close_air_support_defence_factor = 0.08
+				air_close_air_support_agility_factor = 0.08
+				experience_gain_air_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = GER
+
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		
+		
+		yaju_st = {
+			picture = houkou
+			
+		
+			cost = 150
+			
+			modifier = {
+				air_wing_xp_loss_when_killed_factor = -0.5
+				air_weather_penalty = -0.5
+				air_ace_generation_chance_factor = 0.15
+				production_speed_arms_factory_factor = 0.1
+				production_speed_radar_station_factor = 0.1
+				army_artillery_attack_factor = 0.10
+				army_artillery_defence_factor = 0.05
+				air_air_superiority_attack_factor = 0.06
+				air_air_superiority_defence_factor = 0.06
+				experience_gain_air_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = JAP
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		hsk_st = {
+			picture = hsk
+			
+		
+			cost = 150
+			
+			modifier = {
+				air_strategic_bomber_attack_factor = 0.15
+				air_strategic_bomber_defence_factor = 0.15
+				air_strategic_bomber_bombing_factor = 0.30
+				air_night_penalty = -0.10
+				air_bombing_targetting = 0.10
+				air_accidents_factor = 0.10
+				air_ace_generation_chance_factor = -0.10
+				experience_gain_air_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = VEN
+				}
+				
+				modifier = {
+					factor = 35
+					tag = POR
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		moriya_st = {
+			picture = moriya
+			
+		
+			cost = 150
+			
+			modifier = {
+				air_agility_factor = 0.10
+				air_air_superiority_agility_factor = 0.10
+				enemy_army_bonus_air_superiority_factor = -0.10
+				air_cas_present_factor = 0.10
+				air_fuel_consumption_factor = -0.10
+				special_forces_attack_factor = 0.1
+				special_forces_defence_factor = 0.1
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = TUR
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		pnk_st = {
+			picture = pnk
+			
+		
+			cost = 150
+			
+			modifier = {
+				army_bonus_air_superiority_factor = 0.30
+				air_air_superiority_attack_factor = 0.30
+				air_air_superiority_agility_factor = 0.30
+				air_interception_attack_factor = 0.30
+				air_interception_agility_factor = 0.30
+				conscription = -0.025
+				political_power_gain = -0.5
+				army_morale_factor = -0.15
+				experience_gain_air_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = SIK
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		kofji_st = {
+			picture = kfji
+			
+		
+			cost = 150
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.10
+				production_factory_start_efficiency_factor = 0.10
+				local_resources_factor = 0.10
+				consumer_goods_factor = -0.02
+				industrial_capacity_factory = 0.1
+				production_speed_buildings_factor = 0.1
+				experience_gain_air_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = AUS
+					difficulty > 2
+				}
+				
+				modifier = {
+					factor = 35
+					tag = AST
+					difficulty > 2
+				}
+				
+				modifier = {
+					factor = 35
+					tag = ITA
+					difficulty > 2
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		ika_st = {
+			picture = ika
+			
+		
+			cost = 150
+			
+			modifier = {
+				naval_strike_attack_factor = 0.10
+				naval_strike_targetting_factor = 0.10
+				naval_strike_agility_factor = 0.10
+				enemy_army_bonus_air_superiority_factor = -0.10
+				army_bonus_air_superiority_factor = 0.10
+				special_forces_attack_factor = 0.1
+				special_forces_defence_factor = 0.1
+				experience_gain_air_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = ENG
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		yukipo_st = {
+			picture = yukipo
+			
+		
+			cost = 150
+			
+			modifier = {
+				air_ace_generation_chance_factor = 0.08
+				air_close_air_support_attack_factor = 0.08
+				air_strategic_bomber_attack_factor = 0.08
+				air_air_superiority_defence_factor = 0.08
+				air_interception_defence_factor = 0.08
+				air_fuel_consumption_factor = -0.25
+				air_intercept_efficiency = 0.15
+				air_maximum_speed_factor = 0.10
+				air_range_factor = 0.20
+				air_superiority_efficiency = 0.10
+				experience_gain_air_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = USA
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		batmn_joker2_st = {
+			picture = batmn_joker2
+			
+		
+			cost = 150
+			
+			modifier = {
+				consumer_goods_factor = 0.02
+				#political_power_factor = 0.10
+				experience_gain_army_factor = 0.25
+				experience_gain_air_factor = 0.25
+				experience_gain_navy_factor = 0.25
+				local_resources_factor = 0.10
+				air_cas_present_factor = 0.1
+				army_bonus_air_superiority_factor = 0.05
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = BRA
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		hzn_st = {
+			picture = hzn_st
+			
+		
+			cost = 150
+			
+			modifier = {
+				consumer_goods_factor = 0.02
+				political_power_factor = -0.10
+				naval_strike_attack_factor = 0.15
+				naval_strike_targetting_factor = 0.15
+				air_interception_attack_factor = 0.10
+				air_interception_defence_factor = 0.10
+				air_air_superiority_attack_factor = 0.10
+				air_air_superiority_defence_factor = 0.10
+				air_close_air_support_attack_factor = 0.10
+				air_close_air_support_defence_factor = 0.10
+				air_strategic_bomber_bombing_factor = 0.20
+				experience_gain_army_factor = -0.35
+				experience_gain_air_factor = 0.75
+				experience_gain_navy_factor = -0.35	
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 50
+					tag = ENG
+				}
+   			}
+		}
+		
+		
+		
+	}
+}

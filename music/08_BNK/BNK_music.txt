@@ -1,0 +1,164 @@
+music_station = "BNKsong"
+
+
+music = {
+	song = "We Love Burning Town"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = no
+		}	
+	}	
+}
+
+music = {
+	song = "兄くらげ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = no
+		}	
+	}	
+}
+
+
+music = {
+	song = "Aqadal azma"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "Hebbit_kerrih"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "I WAS DEAD"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "東方光耀夜  風祝之儀"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "Fierce Battle - Shin Megami Tensei_ Nocturne Music Extended"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "招かれざる強敵を迎撃する神社"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Highcharge Divolt☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Kubotite Umainer"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "クッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "クッキーマウスマーチVSボッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "イスラム抵抗運動ハマス"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}

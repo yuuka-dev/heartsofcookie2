@@ -1,0 +1,6496 @@
+﻿add_namespace = h_boss
+
+
+
+
+
+
+
+##############うんこフラグ############
+country_event = {
+	id = h_boss.1
+	title = h_boss.1.t
+	desc = h_boss.1.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	option = { # OptionA
+		name = h_boss.1.a
+		ai_chance = { factor = 0 }
+				hidden_effect = {
+			set_global_flag = jyunko_flag
+			news_event = { id = news2.44 }
+			CHI = { country_event = { id = h_boss.2 days = 45 } }
+							}
+			}
+	}
+	
+	
+##############中国飲み込み############
+country_event = {
+	id = h_boss.2
+	title = h_boss.2.t
+	desc = h_boss.2.d
+	picture = GFX_event_jyunko
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.2.a
+		ai_chance = { factor = 100 }
+				hidden_effect = {
+				clr_global_flag = jyunko_flag
+				set_global_flag = jyunko_flag2
+				remove_ideas = german_advisors
+				add_ideas = jyunko_7
+				add_ideas = jyunko_1
+				add_ideas = jyunko_2
+				add_ideas = jyunko_3
+				add_ideas = jyunko_4
+				add_ideas = closed_economy2
+				add_research_slot = 3
+				add_timed_idea = {idea = hard_work_sp3 days = 200}
+				add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+				random_owned_state = { add_resource = { type = chromium amount = 500 }}
+				random_owned_state = { add_resource = { type = aluminium amount = 500 }}
+				random_owned_state = { add_resource = { type = oil amount = 500 }}
+				random_owned_state = { add_resource = { type = steel amount = 500 }}
+				random_owned_state = { add_resource = { type = tungsten amount = 500 }}
+				random_owned_state = { add_resource = { type = rubber amount = 500 }}
+				if = { #真・純狐フラグの場合
+					limit = { 
+						has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO
+						} 
+					}
+					add_ideas = shin_junko1
+					add_ideas = shin_junko2
+				}
+				else_if = { 
+					limit = {
+						has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						} 
+					}
+					add_ideas = shin_junko1
+					add_ideas = shin_junko2
+				}
+				
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	interwar_antiair = 1
+	basic_medium_tank = 1 
+	gwtank = 1
+	basic_light_tank = 1
+	#improved_light_tank = 1  # PLACEHOLDER
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	early_fighter = 1
+	cv_early_fighter = 1
+	cv_naval_bomber1 = 1
+	naval_bomber1 = 1
+	early_bomber = 1
+	CAS1 = 1
+	early_submarine = 1
+	early_destroyer = 1
+	basic_destroyer = 1
+	early_light_cruiser = 1
+	early_heavy_cruiser = 1
+	early_battleship = 1
+	early_battlecruiser = 1
+	early_carrier = 1
+	trench_warfare = 1
+
+	transport = 1
+	fleet_in_being = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	
+	
+	mobile_warfare = 1
+delay = 1
+elastic_defence = 1
+            # Option 1 - Branch focuses on infantry, included Motorised and Mechanised.
+            mobile_infantry = 1 
+            mass_motorization = 1
+            mechanised_offensive = 1
+            # Option 2 - Branch focused on Tanks 
+            armored_spearhead = 1 
+            schwerpunk = 1
+            blitzkrieg = 1
+kampfgruppe = 1    
+            # Option 1 - Branch focused on mobile warfares
+            firebrigades = 1 
+            backhand_blow = 1
+            modern_blitzkrieg = 1
+            # Option 2 - Guerrilas
+            volkssturm = 1
+            nd_conscription = 1
+            werwolf_guerillas = 1
+			
+superior_firepower = 1
+sup_delay = 1
+mobile_defence = 1
+    	# Option 1 - This Branch is focused on boosting stuff in the support column 
+    	intergrated_support = 1 
+    	regimental_combat_teams = 1
+    	# Option 2 - Branch is focused on support units as part of the regular brigades
+    	dispersed_support = 1 
+    	overwhelming_firepower = 1
+sup_mechanized_offensive = 1
+    	# Option 1 - air land battle
+    	concentrated_fire_plans = 1
+    	combined_arms = 1
+    	tactical_control = 1
+    	air_land_battle = 1
+    	# Option 2 - shock and awe
+    	centralized_fire_control = 1
+    	forward_observers = 1
+    	advanced_firebases = 1
+    	shock_and_awe = 1
+	basic_heavy_tank = 1 #Grosstraktor
+    basic_heavy_td = 1
+    basic_heavy_art = 1
+    basic_heavy_spaa = 1
+    improved_heavy_tank = 1 #Tiger
+    improved_heavy_td = 1
+    improved_heavy_art = 1
+    improved_heavy_spaa = 1
+    advanced_heavy_tank = 1 #King Tiger
+    advanced_heavy_td = 1
+    advanced_heavy_art = 1
+    advanced_heavy_spaa = 1
+    super_heavy_tank = 1 #Maus
+    super_heavy_td = 1
+    super_heavy_art = 1
+    super_heavy_spaa = 1
+	
+	 gw_artillery = 1
+    interwar_artillery = 1
+    artillery1 = 1
+    artillery2 = 1
+    artillery3 = 1
+    artillery4 = 1
+    artillery5 = 1
+    rocket_artillery = 1
+    rocket_artillery2 = 1
+    rocket_artillery3 = 1
+    rocket_artillery4 = 1
+    interwar_antiair = 1
+    antiair1 = 1
+    antiair2 = 1
+    antiair3 = 1
+    antiair4 = 1
+    antiair5 = 1
+    interwar_antitank = 1
+    antitank1 = 1
+    antitank2 = 1
+    antitank3 = 1
+    antitank4 = 1
+    antitank5 = 1
+	
+	
+ infantry_weapons = 1
+    infantry_weapons1 = 1
+    infantry_weapons2 = 1
+    improved_infantry_weapons = 1
+    improved_infantry_weapons_2 = 1
+    infantry_at = 1
+    infantry_at2 = 1
+    advanced_infantry_weapons = 1
+    advanced_infantry_weapons2 = 1
+    paratroopers = 1
+    paratroopers2 = 1
+    paratroopers3 = 1
+    marines = 1
+    marines2 = 1
+    marines3 = 1
+    tech_mountaineers = 1
+    tech_mountaineers2 = 1
+    tech_mountaineers3 = 1
+    night_vision = 1
+    night_vision2 = 1
+    support_weapons = 1
+    support_weapons2 = 1
+    support_weapons3 = 1
+    support_weapons4 = 1
+    motorised_infantry = 1
+    motorized_rocket_unit = 1
+    mechanised_infantry = 1
+    mechanised_infantry2 = 1
+    mechanised_infantry3 = 1
+	
+	atomic_research = 1
+    nuclear_reactor = 1
+    nukes = 1
+	
+	last_battle = 1
+	last_battle_gekikou = 1
+	last_battle_lavos = 1
+	last_battle_missing = 1
+	last_battle_jyunko = 1
+	last_battle_support = 1
+	last_battle_udk = 1
+	last_battle_support2 = 1
+	last_battle_swk = 1
+	
+	construction1 = 1
+	construction2 = 1
+	construction3 = 1
+	construction4 = 1
+	construction5 = 1
+	
+	excavation1 = 1
+	excavation2 = 1
+	excavation3 = 1
+	excavation4 = 1
+	excavation5 = 1
+	
+	fuel_silos = 1
+	fuel_refining = 1
+	fuel_refining2 = 1
+	fuel_refining3 = 1
+	fuel_refining4 = 1
+	fuel_refining5 = 1
+	
+	
+}
+if = { #真・純狐フラグの場合
+	limit = { 
+		OR = {
+			has_game_rule = {
+				rule = NICONICO_DEL
+				option = SHIN_JYUNKO
+				}
+			has_game_rule = {
+				rule = NICONICO_DEL
+				option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+				}
+			has_game_rule = {
+				rule = NICONICO_DEL
+				option = SHIN_JYUNKO_HONSYA
+					}
+				}
+		}
+		set_technology = {
+			main_battle_tank = 1
+			mechanised_infantry = 1
+			mechanised_infantry2 = 1
+			mechanised_infantry3 = 1
+			super_heavy_tank = 1 #Maus
+			super_heavy_td = 1
+			super_heavy_art = 1
+			super_heavy_spaa = 1
+			early_fighter = 1
+			cv_early_fighter = 1
+			fighter1 = 1
+			cv_fighter1 = 1
+			fighter2 = 1
+			cv_fighter2 = 1
+			fighter3 = 1
+			cv_fighter3 = 1
+			jet_fighter1 = 1
+			jet_fighter2 = 1
+			CAS1 = 1
+			cv_CAS1 = 1
+			CAS2 = 1
+			cv_CAS2 = 1
+			CAS3 = 1
+			cv_CAS3 = 1
+			naval_bomber1 = 1
+			cv_naval_bomber1 = 1
+			naval_bomber2 = 1
+			cv_naval_bomber2 = 1
+			naval_bomber3 = 1
+			cv_naval_bomber3 = 1
+			early_bomber = 1
+			heavy_fighter1 = 1
+			heavy_fighter2 = 1
+			heavy_fighter3 = 1
+			tactical_bomber1 = 1
+			tactical_bomber2 = 1
+			tactical_bomber3 = 1
+			jet_tactical_bomber1 = 1
+			jet_tactical_bomber2 = 1
+			strategic_bomber1 = 1
+			strategic_bomber2 = 1
+			strategic_bomber3 = 1
+			jet_strategic_bomber1 = 1
+			suicide_craft = 1
+			
+			
+			jnk_infantry = 1
+			jnk_armord = 1
+				}
+}
+			
+				if = { #真・純狐フラグの場合
+					limit = {
+						OR = {
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO
+							}
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+							}
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA
+								}
+							}
+						}
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				}
+				else_if = { 
+					limit = {
+						OR = {
+							has_game_rule = {
+								rule = NICONICO_DEL
+								option = SHIN_JYUNKO_HONSYA
+								} 
+							has_game_rule = {
+								rule = NICONICO_DEL
+								option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+								} 
+							}
+					}
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				}
+				else = { 
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				load_oob = jyunko_boss
+				}
+				
+				
+				if = { limit = { GER = { is_ai = no } }
+				load_oob = jyunko_boss
+				}
+				if = { limit = { ITA = { is_ai = no } }
+				load_oob = jyunko_boss
+				}
+				if = { limit = { SOV = { is_ai = no } }
+				load_oob = jyunko_boss
+				}
+				if = { limit = { JAP = { is_ai = no } }
+				load_oob = jyunko_boss
+				}
+				if = { limit = { FRA = { is_ai = no } }
+				load_oob = jyunko_boss
+				}
+				if = { limit = { ENG = { is_ai = no } }
+				load_oob = jyunko_boss
+				}
+				if = { limit = { BRA = { is_ai = no } }
+				load_oob = jyunko_boss
+				}
+				if = { limit = { USA = { is_ai = no } }
+				load_oob = jyunko_boss
+				}
+				
+				add_political_power = 1000
+				add_stability = 200
+				add_war_support = 200
+				#set_convoys = 5000
+				
+				if = { limit = { difficulty < 3 } 
+				set_variable = { var = jyunko_status value = 700 }
+				}
+				if = { limit = { difficulty > 2 difficulty < 4 } 
+				set_variable = { var = jyunko_status value = 1000 }
+				}
+				if = { limit = { difficulty > 3 } 
+				set_variable = { var = jyunko_status value = 1500 }
+				}
+				#マルチ用
+				if = { limit = { GER = { is_ai = no } } 
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { ENG = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { FRA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { ITA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { SOV = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { USA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { JAP = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { BRA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { RAJ = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { POR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { SPR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { TUR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { ISR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				
+				load_focus_tree = mob_focus
+				remove_ideas = prc_chi_debuff
+				hidden_effect = {
+					remove_ideas = prc_chi_debuff_2
+					remove_ideas = prc_chi_debuff_3
+					remove_ideas = prc_chi_debuff_4
+					remove_ideas = prc_chi_debuff_5
+					}
+				PRC = {
+				remove_ideas = prc_chi_debuff
+				hidden_effect = {
+					remove_ideas = prc_chi_debuff_2
+					remove_ideas = prc_chi_debuff_3
+					remove_ideas = prc_chi_debuff_4
+					remove_ideas = prc_chi_debuff_5
+					}
+				}
+				
+				
+				
+				
+				every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = fuel_silo
+						level = 5
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = arms_factory
+						level = 15
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = industrial_complex
+						level = 15
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = dockyard
+						level = 25
+						instant_build = yes
+						}
+					}
+					
+					
+				if = { limit = { PRC = { is_ai = yes } }
+					declare_war_on = {type = annex_everything target = PRC}
+						}
+				
+				set_cosmetic_tag = JNK
+				if = { #真・純狐フラグの場合
+					limit = { 
+						OR = {
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO
+							}
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+							}
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA
+								}
+							} 
+						}
+				create_country_leader = { name = "JNK_JUNKO" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "GFX_junko" expire = "1965.1.1" ideology = socialism traits = { boss_jyunko } }
+				create_country_leader = { name = "JNK_JUNKO_B" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "GFX_junko" expire = "1965.1.1" ideology = stalinism traits = { boss_jyunko } }
+				create_country_leader = { name = "JNK_JUNKO_C" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "GFX_junko" expire = "1965.1.1" ideology = fascism_ideology traits = { boss_jyunko } }
+				create_country_leader = { name = "JNK_JUNKO_D" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "GFX_junko" expire = "1965.1.1" ideology = despotism traits = { boss_jyunko } }
+				
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = nuclear_reactor
+						level = 3
+						instant_build = yes
+						}
+					}
+				
+				
+				
+				}
+				else_if = { #真・純+ホンシャ
+					limit = { 
+						OR = {
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO
+							}
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+							}
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA
+								}
+							} 
+						}
+				create_country_leader = { name = "JNK_JUNKO" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "GFX_junko" expire = "1965.1.1" ideology = socialism traits = { boss_jyunko } }
+				create_country_leader = { name = "JNK_JUNKO_B" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "GFX_junko" expire = "1965.1.1" ideology = stalinism traits = { boss_jyunko } }
+				create_country_leader = { name = "JNK_JUNKO_C" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "GFX_junko" expire = "1965.1.1" ideology = fascism_ideology traits = { boss_jyunko } }
+				create_country_leader = { name = "JNK_JUNKO_D" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "GFX_junko" expire = "1965.1.1" ideology = despotism traits = { boss_jyunko } }
+				
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = nuclear_reactor
+						level = 3
+						instant_build = yes
+						}
+					}
+				
+				
+				
+				}
+				else = {
+				create_country_leader = { name = "JNK_JUNKO" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "junko.dds" expire = "1965.1.1" ideology = socialism traits = { boss_jyunko } }
+				create_country_leader = { name = "JNK_JUNKO_B" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "junko.dds" expire = "1965.1.1" ideology = stalinism traits = { boss_jyunko } }
+				create_country_leader = { name = "JNK_JUNKO_C" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "junko.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { boss_jyunko } }
+				create_country_leader = { name = "JNK_JUNKO_D" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "junko.dds" expire = "1965.1.1" ideology = despotism traits = { boss_jyunko } }
+				}
+				
+				
+				create_field_marshal = {
+				name = "JNK_JUNKO"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+						}
+						
+				create_field_marshal = {
+				name = "JNK_JUNKO_B"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+						}
+						
+				create_field_marshal = {
+				name = "JNK_JUNKO_C"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+						}
+						
+				create_field_marshal = {
+				name = "JNK_JUNKO_D"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+						}
+						
+				create_field_marshal = {
+				name = "JNK_JUNKO_E"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+						}
+						
+				create_field_marshal = {
+				name = "JNK_JUNKO_F"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_G"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_H"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_I"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_J"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_K"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_L"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_M"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_N"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_O"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_P"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_Q"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_R"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_S"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_T"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_U"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_V"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_W"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_X"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+				create_field_marshal = {
+				name = "JNK_JUNKO_Y"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+						}
+						
+				create_field_marshal = {
+				name = "JNK_JUNKO_Z"
+				portrait_path = GFX_portrait_CHI_junko
+				traits = { inflexible_strategist career_officer }
+				skill = 105
+				attack_skill = 105
+				defense_skill = 104
+				planning_skill = 115
+				logistics_skill = 110
+							}
+							
+				##############	navy
+				
+				
+				create_navy_leader = {
+				name = "JNK_JUNKO"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_B"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_C"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_D"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_E"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_F"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_G"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_H"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_I"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_J"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_K"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_L"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				create_navy_leader = {
+				name = "JNK_JUNKO_M"
+				portrait_path = GFX_portrait_CHI_junko3
+				traits = { old_guard_navy blockade_runner }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				maneuvering_skill = 99
+				coordination_skill = 99
+				}
+				
+				country_event = { id = HoC_super.4}
+				remove_ideas = POL_enemydown
+				remove_ideas = keiryouka_lv1
+				clr_country_flag = keiryouka_flag
+				
+				
+				FRA = { country_event = { id = h_boss.14 days = 1 } }
+				if = { limit = { has_global_flag = hekajunpeace }
+					country_event = { id = h_boss.20 days = 7 }
+					}
+				
+					
+					}
+				}
+}
+
+
+##############うどじゅん############
+country_event = {
+	id = h_boss.14
+	title = h_boss.14.t
+	desc = h_boss.14.d
+	picture = GFX_event_jyunko
+	
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.14.a
+		ai_chance = { factor = 50 }
+			CHI = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+			add_opinion_modifier = { target = CHI modifier = nakayoshi }
+			CHI = { country_event = { id = h_boss.15 days = 4 } }
+			}
+
+	option = { # OptionA
+		name = h_boss.14.b
+		ai_chance = { factor = 50 }
+		set_global_flag = not_udojun
+					}
+		
+		
+		
+}
+
+
+
+##############うどじゅん2############
+country_event = {
+	id = h_boss.15
+	title = h_boss.15.t
+	desc = h_boss.15.d
+	picture = GFX_event_jyunko
+	
+	
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.15.a
+		ai_chance = { factor = 100 }
+			ENG = { country_event = { id = h_boss.17 days = 30 } }
+			CHI = { create_faction = "遥か東からの侵略者" }
+			FRA = { leave_faction = yes }
+			FRA = { add_ideas = udojun }
+			FRA = {
+				remove_ideas = FRA_victors_of_wwi
+				remove_ideas = FRA_disjointed_government
+				remove_ideas = FRA_protected_by_the_maginot_line
+				}
+			CHI = {add_to_faction = FRA}
+			hidden_effect = {
+				load_oob = jyunko_boss_fra
+				set_global_flag = udojun_flag
+			}
+			news_event = { id = news2.65 }
+			}
+
+	option = { # OptionA
+		name = h_boss.15.b
+		ai_chance = { factor = 0 }
+		FRA = { country_event = { id = h_boss.16 days = 1 } }
+					}
+		
+		
+		
+}
+
+
+
+
+##############うどじゅん拒否############
+country_event = {
+	id = h_boss.16
+	title = h_boss.16.t
+	desc = h_boss.16.d
+	picture = GFX_event_jyunko
+	
+	
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.16.a
+		ai_chance = { factor = 100 }
+			}
+		
+		
+		
+}
+
+
+##############tis、切れる############
+country_event = {
+	id = h_boss.17
+	title = h_boss.17.t
+	desc = h_boss.17.d
+	picture = GFX_event_jyunko
+	
+	
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.17.a
+		ai_chance = { factor = 15 }
+		ENG = { declare_war_on = {
+				type = annex_everything
+				target = FRA
+					}
+				add_ai_strategy = {
+					type = declare_war
+					id = "FRA"
+					value = 5000
+					}
+				add_ai_strategy = {
+					type = antagonize
+					id = "FRA"
+					value = 5000
+					}
+				add_ai_strategy = {
+					type = invade
+					id = "FRA"
+					value = 5000
+					}
+				add_ai_strategy = {
+					type = conquer
+					id = "FRA"
+					value = 5000
+					}
+				}
+			}
+			
+	option = { # OptionA
+		name = h_boss.17.c
+		ai_chance = { factor = 15 }
+		ENG = { create_wargoal = {
+				type = annex_everything
+				target = FRA
+					}
+				add_ai_strategy = {
+					type = declare_war
+					id = "FRA"
+					value = 5000
+					}
+				add_ai_strategy = {
+					type = antagonize
+					id = "FRA"
+					value = 5000
+					}
+				add_ai_strategy = {
+					type = invade
+					id = "FRA"
+					value = 5000
+					}
+				add_ai_strategy = {
+					type = conquer
+					id = "FRA"
+					value = 5000
+					}
+				}
+			}
+			
+	option = { # OptionA
+		name = h_boss.17.b
+		ai_chance = { factor = 70 }
+			}
+		
+		
+		
+}
+
+
+
+
+
+##############うんこフラグ############
+country_event = {
+	id = h_boss.3
+	title = h_boss.3.t
+	desc = h_boss.3.d
+	picture = GFX_event_jyunko
+	
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+	tag = CHI
+	has_global_flag = jyunko_flag2
+	date > 1936.10.9
+	NOT = { is_in_faction_with = FRA }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	
+	option = { # OptionA
+		name = h_boss.3.a
+		ai_chance = { factor = 100 }
+			set_global_flag = jyunko_flag3
+			declare_war_on = {type = annex_everything target = FRA}
+			news_event = { id = news2.46 }
+			}
+
+	option = { # OptionA
+		name = h_boss.3.b
+		ai_chance = { factor = 0 }
+					}
+		
+		
+		
+}
+
+
+##############純狐バフ############
+country_event = {
+	id = h_boss.4
+	title = h_boss.4.t
+	desc = h_boss.4.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.4.a
+		ai_chance = { factor = 100 }
+		add_ideas = jyunko_5
+		#
+		clr_global_flag = JNK_cutin_true
+		clr_global_flag = JNK_cutin_true2
+		clr_global_flag = JNK_cutin_true_tenohira
+		clr_global_flag = JNK_cutin_true_kegare
+		set_global_flag = cutin_anime_true
+			}
+		
+}
+
+
+
+##############純狐バフ############
+country_event = {
+	id = h_boss.5
+	title = h_boss.5.t
+	desc = h_boss.5.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.5.a
+		ai_chance = { factor = 100 }
+		add_timed_idea = {idea = jyunko_6 days = 120} 
+		remove_ideas = jyunko_5
+		
+		hidden_effect = {
+				sound_effect = "failed"
+				}
+				
+		clr_global_flag = JNK_cutin_true
+		clr_global_flag = JNK_cutin_true2
+		clr_global_flag = JNK_cutin_true_tenohira
+		clr_global_flag = JNK_cutin_true_kegare
+		set_global_flag = cutin_anime_true
+		
+		if = { limit = { difficulty > 3 } 
+		CHI = { add_to_variable = { var = jyunko_status value = 15 }}
+			}
+			
+			
+		}
+		
+}
+
+
+
+##############純狐殺意0############
+country_event = {
+	id = h_boss.6
+	title = h_boss.6.t
+	desc = h_boss.6.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.6.a
+		remove_country_leader_trait = boss_jyunko
+		add_country_leader_trait = boss_jyunko2
+		set_global_flag = jyunko_zako
+		CHI = { country_event = { id = h_boss.7 days = 70 } }
+		sound_effect = "pityuun"
+		news_event = { id = news2.47 }
+			}
+			
+			
+}
+
+
+##############純狐殺意復活############
+country_event = {
+	id = h_boss.7
+	title = h_boss.7.t
+	desc = h_boss.7.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.7.a
+		remove_country_leader_trait = boss_jyunko2
+		add_country_leader_trait = boss_jyunko
+		clr_global_flag = jyunko_zako
+		news_event = { id = news2.48 }
+		
+				if = { limit = { difficulty < 3 } 
+				set_variable = { var = jyunko_status value = 700 }
+				}
+				if = { limit = { difficulty > 2 difficulty < 4 } 
+				set_variable = { var = jyunko_status value = 1000 }
+				}
+				if = { limit = { difficulty > 3 } 
+				set_variable = { var = jyunko_status value = 1500 }
+				}
+				#マルチ用
+				if = { limit = { GER = { is_ai = no } } 
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { ENG = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { FRA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { ITA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { SOV = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { USA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { JAP = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { BRA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { RAJ = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { POR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { SPR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { TUR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { ISR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+			}
+			
+			
+	}
+	
+	
+	
+
+
+country_event = {
+	id = h_boss.9
+	title = h_boss.9.t
+	desc = h_boss.9.d
+	picture = GFX_event_jyunko
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+
+	option = { # OptionA
+		name = h_boss.9.a
+				CHI = { set_state_controller = 30
+						set_state_controller = 23
+						set_state_controller = 33
+						#ENG
+						set_state_controller = 136
+						set_state_controller = 120
+						set_state_controller = 133
+						set_state_controller = 121
+						#TUR
+						set_state_controller = 339
+						set_state_controller = 342
+						#ISR
+						set_state_controller = 679
+						#JAP
+						set_state_controller = 533
+						#USA
+						set_state_controller = 364
+						set_state_controller = 365
+						set_state_controller = 366
+						set_state_controller = 367
+						#BRA
+						set_state_controller = 497
+						set_state_controller = 498
+						set_state_controller = 499
+						
+						load_oob = HoC_jnk_sinsyoku
+						if = { #真・純狐フラグの場合
+							limit = { 
+								OR = {
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO
+							}
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+							}
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA
+								}
+							}
+								}
+							load_oob = HoC_jnk_sinsyoku2	
+								
+							}
+						
+						
+						
+						}
+						
+						news_event = { id = news2.49 }
+						}
+		
+				}
+				
+
+#######純狐一転攻勢######################
+country_event = {
+	id = h_boss.11
+	title = h_boss.11.t
+	desc = h_boss.11.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		CHI = { has_war = yes }
+		CHI = { surrender_progress> 0.4 }
+		has_global_flag = jyunko_flag2
+		has_global_flag = jnk_shidou
+		CHI = { is_ai = yes }
+		has_game_rule = {
+			rule = FINALATTACK_FLAG
+			option = YES
+						}
+	}
+
+	mean_time_to_happen = {
+		days = 0
+	}
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = h_boss.11.a
+			CHI = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 100000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 30000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 50000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = CHI }}
+			CHI = { add_equipment_to_stockpile = {type = convoy_1 amount = 2000 producer = CHI }}
+			CHI = { add_manpower = 4000000 }
+			CHI = { army_experience = -500 }
+			CHI = {add_timed_idea = {
+			idea = ittenjnk
+			days = 365 }
+					}
+					if = {
+					limit = {
+					CHI = {controls_state = 613}
+					}
+					CHI = { load_oob = itten_jnk613 }
+					}
+					if = {
+					limit = {
+					CHI = {controls_state = 605}
+					}
+					CHI = { load_oob = itten_jnk605 }
+					}
+					if = {
+					limit = {
+					CHI = {controls_state = 750}
+					}
+					CHI = { load_oob = itten_jnk750 }
+					}
+					
+					
+					
+					if = { #真・純狐フラグの場合
+					limit = { 
+						OR = {
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO
+							}
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+							}
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA
+								}
+							} 
+						}
+				CHI = {
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+				load_oob = jyunko_boss3_ex
+					}
+				}
+				
+				
+				
+			CHI = {set_global_flag = jyunko_flag5
+					remove_country_leader_trait = boss_jyunko2
+					add_country_leader_trait = boss_jyunko
+					clr_global_flag = jyunko_zako
+					
+					
+				if = { limit = { difficulty < 3 } 
+				set_variable = { var = jyunko_status value = 700 }
+				}
+				if = { limit = { difficulty > 2 difficulty < 4 } 
+				set_variable = { var = jyunko_status value = 1000 }
+				}
+				if = { limit = { difficulty > 3 } 
+				set_variable = { var = jyunko_status value = 1500 }
+				}
+				#マルチ用
+				if = { limit = { GER = { is_ai = no } } 
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { ENG = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { FRA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { ITA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { SOV = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { USA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { JAP = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 100 }
+				}
+				if = { limit = { BRA = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { RAJ = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { POR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { SPR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { TUR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+				if = { limit = { ISR = { is_ai = no } }
+				add_to_variable = { var = jyunko_status value = 50 }
+				}
+			}	
+					
+					
+					
+					country_event = { id = h_boss.9 days = 0 }
+					news_event = { hours = 1 id = news2.51 }
+		}
+		
+			}
+			
+			
+			
+			
+#########純狐始動AI一時の平和################
+country_event = {
+	id = h_boss.12
+	title = h_boss.12.t
+	desc = h_boss.12.d
+	picture = GFX_news_event_marina_01
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # 軽量版
+		name = h_boss.12.c
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = h_boss.12.c_tt
+		hidden_effect = { 
+		
+				set_global_flag = keiryouka
+				
+				
+			
+			every_country = {
+			if = { limit = { has_war_with= CHI }
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			if = { limit = { NOT = { has_global_flag = udojun_flag } }
+			white_peace = FRA
+			}
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = SWI
+			if = { limit = { NOT = { has_global_flag = peace_flag } } 
+			white_peace = USA
+			white_peace = PHI
+			}
+			if = { limit = { NOT = { has_global_flag = hent_flag } } 
+			white_peace = GRE
+			}
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			if = { limit = { NOT = { is_in_faction_with = CHI } }
+			white_peace = BEL
+			}
+			if = { limit = { NOT = { is_in_faction_with = CHI } }
+			white_peace = HOL
+			}
+			if = { limit = { NOT = { is_in_faction_with = CHI } }
+			white_peace = LUX
+			}
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = MON
+			white_peace = TAN
+			white_peace = SIK
+			white_peace = TIB
+			white_peace = PRC
+			white_peace = AST
+			white_peace = INS
+			white_peace = CAN
+			white_peace = MAL
+			white_peace = NZL
+			white_peace = BNK
+			white_peace = ROM
+			white_peace = CUB
+				}
+			}
+			
+			
+					}
+					
+			
+				
+			}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_boss.12.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = h_boss.12.a_tt
+		hidden_effect = { 
+		
+		
+				GER = { dismantle_faction = yes	}
+				ENG = { dismantle_faction = yes }
+				SOV = { dismantle_faction = yes }
+				JAP = { dismantle_faction = yes }
+				ITA = { dismantle_faction = yes }
+				#CHI = { dismantle_faction = yes }
+				BNK = { dismantle_faction = yes }
+				if = { limit = { NOT = { has_global_flag = peace_flag } } 
+				USA = { dismantle_faction = yes }
+				}
+				BRA = { dismantle_faction = yes }
+				ISR = { dismantle_faction = yes }
+				TUR = { dismantle_faction = yes }
+				SIA = { dismantle_faction = yes }
+				SPR = { dismantle_faction = yes }
+				#every_country = { dismantle_faction = yes	}
+				
+			
+			every_country = {
+			if = { limit = { has_war_with= CHI }
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			if = { limit = { NOT = { has_global_flag = udojun_flag } }
+			white_peace = FRA
+			}
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = SWI
+			if = { limit = { NOT = { has_global_flag = peace_flag } } 
+			white_peace = USA
+			white_peace = PHI
+			}
+			if = { limit = { NOT = { has_global_flag = hent_flag } } 
+			white_peace = GRE
+			}
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			if = { limit = { NOT = { is_in_faction_with = CHI } }
+			white_peace = BEL
+			}
+			if = { limit = { NOT = { is_in_faction_with = CHI } }
+			white_peace = HOL
+			}
+			if = { limit = { NOT = { is_in_faction_with = CHI } }
+			white_peace = LUX
+			}
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = MON
+			white_peace = TAN
+			white_peace = SIK
+			white_peace = TIB
+			white_peace = PRC
+			white_peace = BNK
+			white_peace = JKM
+			
+				}
+			}
+			
+			
+			hidden_effect = {
+				#GER = { dismantle_faction = yes	}
+				#ENG = { dismantle_faction = yes }
+				#SOV = { dismantle_faction = yes }
+				#JAP = { dismantle_faction = yes }
+				#ITA = { dismantle_faction = yes }
+				#CHI = { dismantle_faction = yes }
+				#BNK = { dismantle_faction = yes }
+				#USA = { dismantle_faction = yes }
+				#BRA = { dismantle_faction = yes }
+				#SOV = { create_faction = "東方夏淫夢" }
+				
+				
+			every_country = {	
+				if = { limit = { NOT = { tag = CHI } SOV = { exists = yes } has_war_with = CHI }
+					country_event = { id = h_boss.13 hours = 1 }
+							}
+						}
+				
+				}
+			
+			
+					}
+					
+			
+				
+			}
+	
+	
+	
+	
+	
+		
+	
+	
+	
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_boss.12.b
+		ai_chance = { factor = 100 }
+
+			}
+			
+	}
+	
+
+
+
+#########ヘカーティア始動AI一時の平和################
+country_event = {
+	id = h_boss.30
+	title = h_boss.12.t
+	desc = h_boss.12.d
+	picture = GFX_news_event_marina_01
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # 軽量版
+		name = h_boss.12.c
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = h_boss.12.c_tt
+		hidden_effect = { 
+		
+				set_global_flag = keiryouka
+				
+				
+			
+			every_country = {
+			if = { limit = { has_war_with= GRE }
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			if = { limit = { NOT = { has_global_flag = udojun_flag } }
+			white_peace = FRA
+			}
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = SWI
+			if = { limit = { NOT = { has_global_flag = peace_flag } } 
+			white_peace = USA
+			white_peace = PHI
+			}
+			if = { limit = { NOT = { has_global_flag = hent_flag } } 
+			white_peace = GRE
+			}
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			if = { limit = { NOT = { is_in_faction_with = CHI } }
+			white_peace = BEL
+			}
+			if = { limit = { NOT = { is_in_faction_with = CHI } }
+			white_peace = HOL
+			}
+			if = { limit = { NOT = { is_in_faction_with = CHI } }
+			white_peace = LUX
+			}
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = MON
+			white_peace = TAN
+			white_peace = SIK
+			white_peace = TIB
+			white_peace = PRC
+			white_peace = AST
+			white_peace = INS
+			white_peace = CAN
+			white_peace = MAL
+			white_peace = NZL
+			white_peace = BNK
+			white_peace = ROM
+			white_peace = CUB
+				}
+			}
+			
+			
+					}
+					
+			
+				
+			}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_boss.12.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = h_boss.12.a_tt
+		hidden_effect = { 
+		
+		
+				GER = { dismantle_faction = yes	}
+				ENG = { dismantle_faction = yes }
+				SOV = { dismantle_faction = yes }
+				JAP = { dismantle_faction = yes }
+				ITA = { dismantle_faction = yes }
+				#CHI = { dismantle_faction = yes }
+				BNK = { dismantle_faction = yes }
+				if = { limit = { NOT = { has_global_flag = peace_flag } } 
+				USA = { dismantle_faction = yes }
+				}
+				BRA = { dismantle_faction = yes }
+				ISR = { dismantle_faction = yes }
+				TUR = { dismantle_faction = yes }
+				SIA = { dismantle_faction = yes }
+				SPR = { dismantle_faction = yes }
+				#every_country = { dismantle_faction = yes	}
+				
+			
+			every_country = {
+			if = { limit = { has_war_with= GRE }
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			if = { limit = { NOT = { has_global_flag = udojun_flag } }
+			white_peace = FRA
+			}
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = SWI
+			if = { limit = { NOT = { has_global_flag = peace_flag } } 
+			white_peace = USA
+			white_peace = PHI
+			}
+			if = { limit = { NOT = { has_global_flag = hent_flag } } 
+			white_peace = GRE
+			}
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			if = { limit = { NOT = { is_in_faction_with = GRE } }
+			white_peace = BEL
+			}
+			if = { limit = { NOT = { is_in_faction_with = GRE } }
+			white_peace = HOL
+			}
+			if = { limit = { NOT = { is_in_faction_with = GRE } }
+			white_peace = LUX
+			}
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = MON
+			white_peace = TAN
+			white_peace = SIK
+			white_peace = TIB
+			white_peace = PRC
+			white_peace = BNK
+			white_peace = JKM
+			
+				}
+			}
+			
+			
+			hidden_effect = {
+				#GER = { dismantle_faction = yes	}
+				#ENG = { dismantle_faction = yes }
+				#SOV = { dismantle_faction = yes }
+				#JAP = { dismantle_faction = yes }
+				#ITA = { dismantle_faction = yes }
+				#CHI = { dismantle_faction = yes }
+				#BNK = { dismantle_faction = yes }
+				#USA = { dismantle_faction = yes }
+				#BRA = { dismantle_faction = yes }
+				#SOV = { create_faction = "東方夏淫夢" }
+				
+				
+			every_country = {	
+				if = { limit = { NOT = { tag = GRE } SOV = { exists = yes } has_war_with = GRE }
+					country_event = { id = h_boss.13 hours = 1 }
+							}
+						}
+				
+				}
+			
+			
+					}
+					
+			
+				
+			}
+	
+	
+	
+	
+	
+		
+	
+	
+	
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_boss.12.b
+		ai_chance = { factor = 100 }
+
+			}
+			
+	}
+	
+
+#########クラウンピース始動AI一時の平和################
+country_event = {
+	id = h_boss.31
+	title = h_boss.12.t
+	desc = h_boss.12.d
+	picture = GFX_news_event_marina_01
+	
+	is_triggered_only = yes
+	
+	
+	
+	
+	option = { # 軽量版
+		name = h_boss.12.c
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = h_boss.12.c_tt
+		hidden_effect = { 
+		
+				set_global_flag = keiryouka
+				
+				
+			
+			every_country = {
+			if = { limit = { has_war_with= USA }
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			if = { limit = { NOT = { has_global_flag = udojun_flag } }
+			white_peace = FRA
+			}
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = SWI
+			if = { limit = { NOT = { has_global_flag = peace_flag } } 
+			white_peace = USA
+			white_peace = PHI
+			}
+			if = { limit = { NOT = { has_global_flag = hent_flag } } 
+			white_peace = GRE
+			}
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			if = { limit = { NOT = { is_in_faction_with = USA } }
+			white_peace = BEL
+			}
+			if = { limit = { NOT = { is_in_faction_with = USA } }
+			white_peace = HOL
+			}
+			if = { limit = { NOT = { is_in_faction_with = USA } }
+			white_peace = LUX
+			}
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = MON
+			white_peace = TAN
+			white_peace = SIK
+			white_peace = TIB
+			white_peace = PRC
+			white_peace = AST
+			white_peace = INS
+			white_peace = CAN
+			white_peace = MAL
+			white_peace = NZL
+			white_peace = BNK
+			white_peace = ROM
+			white_peace = CUB
+				}
+			}
+			
+			
+					}
+					
+			
+				
+			}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_boss.12.a
+		ai_chance = { factor = 0 }
+		custom_effect_tooltip = h_boss.12.a_tt
+		hidden_effect = { 
+		
+		
+				GER = { dismantle_faction = yes	}
+				ENG = { dismantle_faction = yes }
+				SOV = { dismantle_faction = yes }
+				JAP = { dismantle_faction = yes }
+				ITA = { dismantle_faction = yes }
+				#CHI = { dismantle_faction = yes }
+				BNK = { dismantle_faction = yes }
+				if = { limit = { NOT = { has_global_flag = peace_flag } } 
+				USA = { dismantle_faction = yes }
+				}
+				BRA = { dismantle_faction = yes }
+				ISR = { dismantle_faction = yes }
+				TUR = { dismantle_faction = yes }
+				SIA = { dismantle_faction = yes }
+				SPR = { dismantle_faction = yes }
+				#every_country = { dismantle_faction = yes	}
+				
+			
+			every_country = {
+			if = { limit = { has_war_with= USA }
+			white_peace = GER
+			white_peace = ENG
+			white_peace = SOV
+			white_peace = ITA
+			white_peace = JAP
+			if = { limit = { NOT = { has_global_flag = udojun_flag } }
+			white_peace = FRA
+			}
+			white_peace = TUR
+			white_peace = ISR
+			white_peace = RAJ
+			white_peace = SOV
+			white_peace = SWI
+			if = { limit = { NOT = { has_global_flag = peace_flag } } 
+			white_peace = USA
+			white_peace = PHI
+			}
+			if = { limit = { NOT = { has_global_flag = hent_flag } } 
+			white_peace = GRE
+			}
+			white_peace = MEX
+			white_peace = POR
+			white_peace = SWI
+			white_peace = IRE
+			white_peace = BRA
+			if = { limit = { NOT = { is_in_faction_with = USA } }
+			white_peace = BEL
+			}
+			if = { limit = { NOT = { is_in_faction_with = USA } }
+			white_peace = HOL
+			}
+			if = { limit = { NOT = { is_in_faction_with = USA } }
+			white_peace = LUX
+			}
+			white_peace = SIA
+			white_peace = SPR
+			white_peace = MON
+			white_peace = TAN
+			white_peace = SIK
+			white_peace = TIB
+			white_peace = PRC
+			white_peace = BNK
+			white_peace = JKM
+			
+				}
+			}
+			
+			
+			hidden_effect = {
+				#GER = { dismantle_faction = yes	}
+				#ENG = { dismantle_faction = yes }
+				#SOV = { dismantle_faction = yes }
+				#JAP = { dismantle_faction = yes }
+				#ITA = { dismantle_faction = yes }
+				#CHI = { dismantle_faction = yes }
+				#BNK = { dismantle_faction = yes }
+				#USA = { dismantle_faction = yes }
+				#BRA = { dismantle_faction = yes }
+				#SOV = { create_faction = "東方夏淫夢" }
+				
+				
+			every_country = {	
+				if = { limit = { NOT = { tag = USA } SOV = { exists = yes } has_war_with = USA }
+					country_event = { id = h_boss.13 hours = 1 }
+							}
+						}
+				
+				}
+			
+			
+					}
+					
+			
+				
+			}
+	
+	
+	
+	
+	
+		
+	
+	
+	
+	
+	
+	
+	
+	option = { # OptionA
+		name = h_boss.12.b
+		ai_chance = { factor = 100 }
+
+			}
+			
+	}
+	
+
+		
+	
+	
+##############対ボス陣営作成イベント############
+country_event = {
+	id = h_boss.13
+	title = h_boss.13.t
+	desc = h_boss.13.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.13.a
+		ai_chance = { factor = 100 }
+		hidden_effect = {
+		if = { limit = { SOV = { is_in_faction = no } }
+		SOV = { create_faction = "東方夏淫夢" }
+		}
+		if = { limit = { CHI = { is_in_faction = no } }
+		CHI = { create_faction = "遥か東からの侵略者" }
+		}
+		
+		}
+		SOV = {add_to_faction = ROOT }
+			}
+			
+			
+	option = { # OptionA
+		name = h_boss.13.b
+		ai_chance = { factor = 0 }
+			}
+			
+			
+}
+	
+
+
+
+
+##############お仲間招集############
+country_event = {
+	id = h_boss.20
+	title = h_boss.20.t
+	desc = h_boss.20.d
+	picture = GFX_event_jyunko
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.20.a
+		ai_chance = { factor = 100 }
+		if = { limit = { CHI = { is_in_faction = no } }
+		CHI = { create_faction = "遥か東からの侵略者" }
+		}
+		GRE = { country_event = { id = h_boss.21 days = 1 } }
+		USA = { country_event = { id = h_boss.22 days = 1 } }
+		}
+			
+			
+	option = { # OptionA
+		name = h_boss.20.b
+		ai_chance = { factor = 0 }
+			}
+			
+			
+			
+			
+			
+			
+}
+
+
+
+
+
+##############ヘンT召喚############
+country_event = {
+	id = h_boss.21
+	title = h_boss.21.t
+	desc = h_boss.21.d
+	picture = GFX_event_jyunko
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.21.a
+		ai_chance = { factor = 100 }
+		hidden_effect = {
+		add_political_power = 1000
+		add_stability = 200
+		add_war_support = 200
+		add_research_slot = 3
+				add_timed_idea = {idea = hard_work_sp3 days = 200}
+				add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+				random_owned_state = { add_resource = { type = chromium amount = 500 }}
+				random_owned_state = { add_resource = { type = aluminium amount = 500 }}
+				random_owned_state = { add_resource = { type = oil amount = 500 }}
+				random_owned_state = { add_resource = { type = steel amount = 500 }}
+				random_owned_state = { add_resource = { type = tungsten amount = 500 }}
+				random_owned_state = { add_resource = { type = rubber amount = 500 }}
+				
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	interwar_antiair = 1
+	basic_medium_tank = 1 
+	gwtank = 1
+	basic_light_tank = 1
+	#improved_light_tank = 1  # PLACEHOLDER
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	early_fighter = 1
+    cv_early_fighter = 1
+    fighter1 = 1
+    cv_fighter1 = 1
+    fighter2 = 1
+    cv_fighter2 = 1
+    fighter3 = 1
+    cv_fighter3 = 1
+    jet_fighter1 = 1
+    jet_fighter2 = 1
+    CAS1 = 1
+    cv_CAS1 = 1
+    CAS2 = 1
+    cv_CAS2 = 1
+    CAS3 = 1
+    cv_CAS3 = 1
+    naval_bomber1 = 1
+    cv_naval_bomber1 = 1
+    naval_bomber2 = 1
+    cv_naval_bomber2 = 1
+    naval_bomber3 = 1
+    cv_naval_bomber3 = 1
+    early_bomber = 1
+    heavy_fighter1 = 1
+    heavy_fighter2 = 1
+    heavy_fighter3 = 1
+    tactical_bomber1 = 1
+    tactical_bomber2 = 1
+    tactical_bomber3 = 1
+    jet_tactical_bomber1 = 1
+    jet_tactical_bomber2 = 1
+    strategic_bomber1 = 1
+    strategic_bomber2 = 1
+    strategic_bomber3 = 1
+    jet_strategic_bomber1 = 1
+    suicide_craft = 1
+	CAS1 = 1
+	early_submarine = 1
+	early_destroyer = 1
+	basic_destroyer = 1
+	early_light_cruiser = 1
+	early_heavy_cruiser = 1
+	early_battleship = 1
+	early_battlecruiser = 1
+	early_carrier = 1
+	trench_warfare = 1
+
+	transport = 1
+	fleet_in_being = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	
+	
+	mobile_warfare = 1
+delay = 1
+elastic_defence = 1
+            # Option 1 - Branch focuses on infantry, included Motorised and Mechanised.
+            mobile_infantry = 1 
+            mass_motorization = 1
+            mechanised_offensive = 1
+            # Option 2 - Branch focused on Tanks 
+            armored_spearhead = 1 
+            schwerpunk = 1
+            blitzkrieg = 1
+kampfgruppe = 1    
+            # Option 1 - Branch focused on mobile warfares
+            firebrigades = 1 
+            backhand_blow = 1
+            modern_blitzkrieg = 1
+            # Option 2 - Guerrilas
+            volkssturm = 1
+            nd_conscription = 1
+            werwolf_guerillas = 1
+			
+superior_firepower = 1
+sup_delay = 1
+mobile_defence = 1
+    	# Option 1 - This Branch is focused on boosting stuff in the support column 
+    	intergrated_support = 1 
+    	regimental_combat_teams = 1
+    	# Option 2 - Branch is focused on support units as part of the regular brigades
+    	dispersed_support = 1 
+    	overwhelming_firepower = 1
+sup_mechanized_offensive = 1
+    	# Option 1 - air land battle
+    	concentrated_fire_plans = 1
+    	combined_arms = 1
+    	tactical_control = 1
+    	air_land_battle = 1
+    	# Option 2 - shock and awe
+    	centralized_fire_control = 1
+    	forward_observers = 1
+    	advanced_firebases = 1
+    	shock_and_awe = 1
+	basic_heavy_tank = 1 #Grosstraktor
+    basic_heavy_td = 1
+    basic_heavy_art = 1
+    basic_heavy_spaa = 1
+    improved_heavy_tank = 1 #Tiger
+    improved_heavy_td = 1
+    improved_heavy_art = 1
+    improved_heavy_spaa = 1
+    advanced_heavy_tank = 1 #King Tiger
+    advanced_heavy_td = 1
+    advanced_heavy_art = 1
+    advanced_heavy_spaa = 1
+    super_heavy_tank = 1 #Maus
+    super_heavy_td = 1
+    super_heavy_art = 1
+    super_heavy_spaa = 1
+	
+	 gw_artillery = 1
+    interwar_artillery = 1
+    artillery1 = 1
+    artillery2 = 1
+    artillery3 = 1
+    artillery4 = 1
+    artillery5 = 1
+    rocket_artillery = 1
+    rocket_artillery2 = 1
+    rocket_artillery3 = 1
+    rocket_artillery4 = 1
+    interwar_antiair = 1
+    antiair1 = 1
+    antiair2 = 1
+    antiair3 = 1
+    antiair4 = 1
+    antiair5 = 1
+    interwar_antitank = 1
+    antitank1 = 1
+    antitank2 = 1
+    antitank3 = 1
+    antitank4 = 1
+    antitank5 = 1
+	
+	
+ infantry_weapons = 1
+    infantry_weapons1 = 1
+    infantry_weapons2 = 1
+    improved_infantry_weapons = 1
+    improved_infantry_weapons_2 = 1
+    infantry_at = 1
+    infantry_at2 = 1
+    advanced_infantry_weapons = 1
+    advanced_infantry_weapons2 = 1
+    paratroopers = 1
+    paratroopers2 = 1
+    paratroopers3 = 1
+    marines = 1
+    marines2 = 1
+    marines3 = 1
+    tech_mountaineers = 1
+    tech_mountaineers2 = 1
+    tech_mountaineers3 = 1
+    night_vision = 1
+    night_vision2 = 1
+    support_weapons = 1
+    support_weapons2 = 1
+    support_weapons3 = 1
+    support_weapons4 = 1
+    motorised_infantry = 1
+    motorized_rocket_unit = 1
+    mechanised_infantry = 1
+    mechanised_infantry2 = 1
+    mechanised_infantry3 = 1
+	
+	atomic_research = 1
+    nuclear_reactor = 1
+    nukes = 1
+	
+	last_battle = 1
+	last_battle_gekikou = 1
+	last_battle_lavos = 1
+	last_battle_missing = 1
+	last_battle_jyunko = 1
+	last_battle_support = 1
+	last_battle_udk = 1
+	last_battle_support2 = 1
+	last_battle_swk = 1
+	
+	hent_infantry = 1
+	hent_infantry2 = 1
+	
+	construction1 = 1
+	construction2 = 1
+	construction3 = 1
+	construction4 = 1
+	construction5 = 1
+	
+	excavation1 = 1
+	excavation2 = 1
+	excavation3 = 1
+	excavation4 = 1
+	excavation5 = 1
+	
+	fuel_silos = 1
+	fuel_refining = 1
+	fuel_refining2 = 1
+	fuel_refining3 = 1
+	fuel_refining4 = 1
+	fuel_refining5 = 1
+	
+			}
+			
+					every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = fuel_silo
+						level = 5
+						instant_build = yes
+						}
+					}
+
+			
+	every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = arms_factory
+						level = 10
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = industrial_complex
+						level = 10
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = dockyard
+						level = 10
+						instant_build = yes
+						}
+					}
+					
+				
+					
+		
+				set_cosmetic_tag = HNT
+				create_country_leader = { name = "GRE_HENT" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "hent.dds" expire = "1965.1.1" ideology = socialism traits = { boss_hent } }
+				create_country_leader = { name = "GRE_HENT_B" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "hent.dds" expire = "1965.1.1" ideology = stalinism traits = { boss_hent } }
+				create_country_leader = { name = "GRE_HENT_C" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "hent.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { boss_hent } }
+				create_country_leader = { name = "GRE_HENT_D" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "hent.dds" expire = "1965.1.1" ideology = despotism traits = { boss_hent } }
+					
+					
+				#set_politics = {
+				#	ruling_party = neutrality
+				#	}
+				#set_popularities = {
+				#	neutrality = 100
+				#}
+				CHI = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = CHI modifier = nakayoshi }
+
+						if = { limit = { ROM = { is_ai = yes } ROM = { is_in_faction = no } }
+							declare_war_on = {type = annex_everything target = ROM }
+								}
+						else_if = { limit = { TUR = { is_ai = yes } OR = { ROM = { is_ai = no } ROM = { is_in_faction = yes } } }
+							declare_war_on = {type = annex_everything target = TUR }
+								}
+						else = {
+							load_oob = hent_boss_ex
+							load_oob = hent_boss_ex
+							load_oob = hent_boss_ex
+							load_oob = hent_boss_ex
+							load_oob = hent_boss_ex
+							load_oob = hent_boss_ex
+							load_oob = hent_boss_ex
+							load_oob = hent_boss_ex
+							load_oob = hent_boss_ex
+							}
+							
+							
+				create_field_marshal = {
+				name = "GRE_HENT"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "GRE_HENT_B"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "GRE_HENT_C"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "GRE_HENT_D"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "GRE_HENT_E"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "GRE_HENT_F"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_corps_commander = {
+				name = "GRE_HENT_G"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_H"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_I"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_J"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_K"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_L"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_M"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_N"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_O"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_P"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_Q"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_R"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_S"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_T"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_U"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "GRE_HENT_V"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				load_oob = hent_boss
+				load_oob = hent_boss
+				load_oob = hent_boss
+				load_oob = hent_boss
+				load_oob = hent_boss
+				load_oob = hent_boss
+				load_oob = hent_boss
+				load_oob = hent_boss_ex
+				load_oob = hent_boss_ex
+				add_ideas = hent_boss
+				add_ideas = hent_boss2
+				remove_ideas = POL_enemydown
+				remove_ideas = keiryouka_lv1
+				clr_country_flag = keiryouka_flag
+				#set_convoys = 5000
+				add_ai_strategy = {
+					type = befriend
+					id = "CHI"
+					value = 5000
+					}
+				add_ai_strategy = {
+					type = befriend
+					id = "USA"
+					value = 5000
+					}
+				if = { limit = { FRA = { is_in_faction_with = CHI } }
+				FRA = { add_ideas = hent_boss2
+						add_ideas = hent_boss
+					}
+				}
+				CHI = { add_ideas = hent_boss2 add_ideas = hent_boss}
+				USA = { add_ideas = hent_boss2 add_ideas = hent_boss}
+				
+				set_global_flag = hent_flag
+				CHI = {add_to_faction = GRE}
+				news_event = { id = news2.67 }
+				}
+
+		}
+			
+			
+			
+			
+			
+}
+
+
+
+
+##############クラピー召喚############
+country_event = {
+	id = h_boss.22
+	title = h_boss.22.t
+	desc = h_boss.22.d
+	picture = GFX_event_jyunko
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.22.a
+		ai_chance = { factor = 100 }
+		hidden_effect = {
+		add_political_power = 1000
+		add_stability = 200
+		add_war_support = 200
+		add_research_slot = 3
+				add_timed_idea = {idea = hard_work_sp3 days = 200}
+				add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+				random_owned_state = { add_resource = { type = chromium amount = 500 }}
+				random_owned_state = { add_resource = { type = aluminium amount = 500 }}
+				random_owned_state = { add_resource = { type = oil amount = 500 }}
+				random_owned_state = { add_resource = { type = steel amount = 500 }}
+				random_owned_state = { add_resource = { type = tungsten amount = 500 }}
+				random_owned_state = { add_resource = { type = rubber amount = 500 }}
+				
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	interwar_antiair = 1
+	basic_medium_tank = 1 
+	gwtank = 1
+	basic_light_tank = 1
+	#improved_light_tank = 1  # PLACEHOLDER
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	early_fighter = 1
+    cv_early_fighter = 1
+    fighter1 = 1
+    cv_fighter1 = 1
+    fighter2 = 1
+    cv_fighter2 = 1
+    fighter3 = 1
+    cv_fighter3 = 1
+    jet_fighter1 = 1
+    jet_fighter2 = 1
+    CAS1 = 1
+    cv_CAS1 = 1
+    CAS2 = 1
+    cv_CAS2 = 1
+    CAS3 = 1
+    cv_CAS3 = 1
+    naval_bomber1 = 1
+    cv_naval_bomber1 = 1
+    naval_bomber2 = 1
+    cv_naval_bomber2 = 1
+    naval_bomber3 = 1
+    cv_naval_bomber3 = 1
+    early_bomber = 1
+    heavy_fighter1 = 1
+    heavy_fighter2 = 1
+    heavy_fighter3 = 1
+    tactical_bomber1 = 1
+    tactical_bomber2 = 1
+    tactical_bomber3 = 1
+    jet_tactical_bomber1 = 1
+    jet_tactical_bomber2 = 1
+    strategic_bomber1 = 1
+    strategic_bomber2 = 1
+    strategic_bomber3 = 1
+    jet_strategic_bomber1 = 1
+    suicide_craft = 1
+	early_submarine = 1
+	early_destroyer = 1
+	basic_destroyer = 1
+	early_light_cruiser = 1
+	early_heavy_cruiser = 1
+	early_battleship = 1
+	early_battlecruiser = 1
+	early_carrier = 1
+	trench_warfare = 1
+
+	transport = 1
+	fleet_in_being = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	
+	
+	mobile_warfare = 1
+delay = 1
+elastic_defence = 1
+            # Option 1 - Branch focuses on infantry, included Motorised and Mechanised.
+            mobile_infantry = 1 
+            mass_motorization = 1
+            mechanised_offensive = 1
+            # Option 2 - Branch focused on Tanks 
+            armored_spearhead = 1 
+            schwerpunk = 1
+            blitzkrieg = 1
+kampfgruppe = 1    
+            # Option 1 - Branch focused on mobile warfares
+            firebrigades = 1 
+            backhand_blow = 1
+            modern_blitzkrieg = 1
+            # Option 2 - Guerrilas
+            volkssturm = 1
+            nd_conscription = 1
+            werwolf_guerillas = 1
+			
+superior_firepower = 1
+sup_delay = 1
+mobile_defence = 1
+    	# Option 1 - This Branch is focused on boosting stuff in the support column 
+    	intergrated_support = 1 
+    	regimental_combat_teams = 1
+    	# Option 2 - Branch is focused on support units as part of the regular brigades
+    	dispersed_support = 1 
+    	overwhelming_firepower = 1
+sup_mechanized_offensive = 1
+    	# Option 1 - air land battle
+    	concentrated_fire_plans = 1
+    	combined_arms = 1
+    	tactical_control = 1
+    	air_land_battle = 1
+    	# Option 2 - shock and awe
+    	centralized_fire_control = 1
+    	forward_observers = 1
+    	advanced_firebases = 1
+    	shock_and_awe = 1
+	basic_heavy_tank = 1 #Grosstraktor
+    basic_heavy_td = 1
+    basic_heavy_art = 1
+    basic_heavy_spaa = 1
+    improved_heavy_tank = 1 #Tiger
+    improved_heavy_td = 1
+    improved_heavy_art = 1
+    improved_heavy_spaa = 1
+    advanced_heavy_tank = 1 #King Tiger
+    advanced_heavy_td = 1
+    advanced_heavy_art = 1
+    advanced_heavy_spaa = 1
+    super_heavy_tank = 1 #Maus
+    super_heavy_td = 1
+    super_heavy_art = 1
+    super_heavy_spaa = 1
+	
+	 gw_artillery = 1
+    interwar_artillery = 1
+    artillery1 = 1
+    artillery2 = 1
+    artillery3 = 1
+    artillery4 = 1
+    artillery5 = 1
+    rocket_artillery = 1
+    rocket_artillery2 = 1
+    rocket_artillery3 = 1
+    rocket_artillery4 = 1
+    interwar_antiair = 1
+    antiair1 = 1
+    antiair2 = 1
+    antiair3 = 1
+    antiair4 = 1
+    antiair5 = 1
+    interwar_antitank = 1
+    antitank1 = 1
+    antitank2 = 1
+    antitank3 = 1
+    antitank4 = 1
+    antitank5 = 1
+	
+	
+ infantry_weapons = 1
+    infantry_weapons1 = 1
+    infantry_weapons2 = 1
+    improved_infantry_weapons = 1
+    improved_infantry_weapons_2 = 1
+    infantry_at = 1
+    infantry_at2 = 1
+    advanced_infantry_weapons = 1
+    advanced_infantry_weapons2 = 1
+    paratroopers = 1
+    paratroopers2 = 1
+    paratroopers3 = 1
+    marines = 1
+    marines2 = 1
+    marines3 = 1
+    tech_mountaineers = 1
+    tech_mountaineers2 = 1
+    tech_mountaineers3 = 1
+    night_vision = 1
+    night_vision2 = 1
+    support_weapons = 1
+    support_weapons2 = 1
+    support_weapons3 = 1
+    support_weapons4 = 1
+    motorised_infantry = 1
+    motorized_rocket_unit = 1
+    mechanised_infantry = 1
+    mechanised_infantry2 = 1
+    mechanised_infantry3 = 1
+	
+	atomic_research = 1
+    nuclear_reactor = 1
+    nukes = 1
+	
+	last_battle = 1
+	last_battle_gekikou = 1
+	last_battle_lavos = 1
+	last_battle_missing = 1
+	last_battle_jyunko = 1
+	last_battle_support = 1
+	last_battle_udk = 1
+	last_battle_support2 = 1
+	last_battle_swk = 1
+	
+	crown_infantry = 1
+	crown_infantry2 = 1
+	
+	construction1 = 1
+	construction2 = 1
+	construction3 = 1
+	construction4 = 1
+	construction5 = 1
+	
+	excavation1 = 1
+	excavation2 = 1
+	excavation3 = 1
+	excavation4 = 1
+	excavation5 = 1
+	
+	fuel_silos = 1
+	fuel_refining = 1
+	fuel_refining2 = 1
+	fuel_refining3 = 1
+	fuel_refining4 = 1
+	fuel_refining5 = 1
+	
+			}
+
+				every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = fuel_silo
+						level = 5
+						instant_build = yes
+						}
+					}
+			
+			
+			
+	every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+						}
+					}
+					
+				every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = fuel_silo
+						level = 5
+						instant_build = yes
+						}
+					}
+					
+		
+				set_cosmetic_tag = PEC
+				create_country_leader = { name = "USA_PEACE" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "peace.dds" expire = "1965.1.1" ideology = socialism traits = { boss_peace } }
+				create_country_leader = { name = "USA_PEACE_B" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "peace.dds" expire = "1965.1.1" ideology = stalinism traits = { boss_peace } }
+				create_country_leader = { name = "USA_PEACE_C" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "peace.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { boss_peace } }
+				create_country_leader = { name = "USA_PEACE_D" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "peace.dds" expire = "1965.1.1" ideology = despotism traits = { boss_peace } }
+		
+		
+				set_politics = {
+					ruling_party = neutrality
+					}
+				set_popularities = {
+					neutrality = 100
+				}
+				CHI = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = CHI modifier = nakayoshi }
+		
+
+			#if = { limit = { MEX = { is_ai = yes } }
+			#		declare_war_on = {type = annex_everything target = MEX}
+			#			}
+						
+				create_field_marshal = {
+				name = "USA_PEACE"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "USA_PEACE_B"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "USA_PEACE_C"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "USA_PEACE_D"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "USA_PEACE_E"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "USA_PEACE_F"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_corps_commander = {
+				name = "USA_PEACE_G"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_H"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_I"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_J"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_K"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_L"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_M"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_N"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_O"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_P"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_Q"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_R"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_S"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_T"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_U"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_corps_commander = {
+				name = "USA_PEACE_V"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				load_oob = peace_boss
+				load_oob = peace_boss
+				load_oob = peace_boss
+				load_oob = peace_boss
+				load_oob = peace_boss
+				load_oob = peace_boss
+				load_oob = peace_boss
+				load_oob = peace_boss_ex
+				load_oob = peace_boss_ex
+				add_ideas = peace_boss
+				add_ideas = peace_boss2
+				remove_ideas = shigemi
+				remove_ideas = POL_enemydown
+				add_ideas = war_economy
+				add_ideas = export_focus
+				add_ai_strategy = {
+					type = befriend
+					id = "CHI"
+					value = 5000
+					}
+				add_ai_strategy = {
+					type = befriend
+					id = "GRE"
+					value = 5000
+					}
+				if = { limit = { FRA = { is_in_faction_with = CHI } }
+				FRA = { add_ideas = peace_boss2
+						add_ideas = peace_boss
+						}
+				}
+				
+				remove_ideas = keiryouka_lv1
+				clr_country_flag = keiryouka_flag
+				#set_convoys = 5000
+				
+				CHI = { add_ideas = peace_boss2 add_ideas = peace_boss}
+				GRE = { add_ideas = peace_boss2 add_ideas = peace_boss}
+				
+				set_global_flag = peace_flag
+				USA = { dismantle_faction = yes }
+				CHI = {add_to_faction = USA}
+				news_event = { id = news2.66 }
+				BRA = { country_event = { id = new_bra.100 days = 1 } }
+				}
+
+		}
+	}		
+			
+			
+	
+##############ヘカダウン############
+country_event = {
+	id = h_boss.23
+	title = h_boss.23.t
+	desc = h_boss.23.d
+	picture = GFX_event_noimage
+	
+	trigger = {
+	has_global_flag = jyunko_flag2
+	has_global_flag = hent_flag
+	GRE = { has_capitulated = yes }
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+	major = yes
+	
+	option = { # OptionA
+		name = h_boss.23.a
+		every_country = { remove_ideas = hent_boss2 remove_ideas = hent_boss }
+			}			
+}
+	
+	
+	
+	
+##############ピエロダウン############
+country_event = {
+	id = h_boss.24
+	title = h_boss.24.t
+	desc = h_boss.24.d
+	picture = GFX_event_noimage
+	
+	trigger = {
+	has_global_flag = jyunko_flag2
+	has_global_flag = peace_flag
+	USA = { has_capitulated = yes }
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+	major = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.24.a
+		every_country = { remove_ideas = peace_boss2 remove_ideas = peace_boss }
+			}			
+}
+	
+	
+	
+##############ヘカーティア装填############
+country_event = {
+	id = h_boss.25
+	title = h_boss.25.t
+	desc = h_boss.25.d
+	picture = GFX_event_noimage
+	
+	is_triggered_only = yes
+	
+	hidden = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.24.a
+			add_equipment_to_stockpile = {type = fighter_equipment_3 amount = 2000}
+			add_equipment_to_stockpile = {type = strat_bomber_equipment_3 amount = 2000}
+			}			
+}
+
+
+
+##############純狐バフ############
+country_event = {
+	id = h_boss.26
+	title = h_boss.26.t
+	desc = h_boss.26.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.26.a
+		ai_chance = { factor = 100 }
+		add_timed_idea = {
+			idea = jyunko_8
+			days = 100 }
+		#
+		clr_global_flag = JNK_cutin_true
+		clr_global_flag = JNK_cutin_true2
+		clr_global_flag = JNK_cutin_true3
+		clr_global_flag = JNK_cutin_true_tenohira
+		clr_global_flag = JNK_cutin_true_kegare
+		clr_global_flag = JNK_cutin_true_hurue
+		set_global_flag = cutin_anime_true
+			}
+		
+}
+		
+		
+		
+		
+##############へんなフラグ############
+country_event = {
+	id = h_boss.100
+	title = h_boss.100.t
+	desc = h_boss.100.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	option = { # OptionA
+		name = h_boss.100.a
+		ai_chance = { factor = 0 }
+				hidden_effect = {
+			#set_global_flag = jyunko_flag
+			set_global_flag = hent_first_flag
+			news_event = { id = news2.44 }
+			GRE = { country_event = { id = h_boss.101 days = 45 } }
+							}
+			}
+	}
+	
+	
+	
+##############ヘンT召喚(単独)############
+country_event = {
+	id = h_boss.101
+	title = h_boss.21.t
+	desc = h_boss.21.d
+	picture = GFX_event_jyunko
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.21.a
+		ai_chance = { factor = 100 }
+		hidden_effect = {
+		add_political_power = 1000
+		add_stability = 200
+		add_war_support = 200
+		add_research_slot = 3
+				add_timed_idea = {idea = hard_work_sp3 days = 200}
+				add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+				random_owned_state = { add_resource = { type = chromium amount = 500 }}
+				random_owned_state = { add_resource = { type = aluminium amount = 500 }}
+				random_owned_state = { add_resource = { type = oil amount = 500 }}
+				random_owned_state = { add_resource = { type = steel amount = 500 }}
+				random_owned_state = { add_resource = { type = tungsten amount = 500 }}
+				random_owned_state = { add_resource = { type = rubber amount = 500 }}
+				
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	interwar_antiair = 1
+	basic_medium_tank = 1 
+	gwtank = 1
+	basic_light_tank = 1
+	#improved_light_tank = 1  # PLACEHOLDER
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	early_fighter = 1
+    cv_early_fighter = 1
+    fighter1 = 1
+    cv_fighter1 = 1
+    fighter2 = 1
+    cv_fighter2 = 1
+    fighter3 = 1
+    cv_fighter3 = 1
+    jet_fighter1 = 1
+    jet_fighter2 = 1
+    CAS1 = 1
+    cv_CAS1 = 1
+    CAS2 = 1
+    cv_CAS2 = 1
+    CAS3 = 1
+    cv_CAS3 = 1
+    naval_bomber1 = 1
+    cv_naval_bomber1 = 1
+    naval_bomber2 = 1
+    cv_naval_bomber2 = 1
+    naval_bomber3 = 1
+    cv_naval_bomber3 = 1
+    early_bomber = 1
+    heavy_fighter1 = 1
+    heavy_fighter2 = 1
+    heavy_fighter3 = 1
+    tactical_bomber1 = 1
+    tactical_bomber2 = 1
+    tactical_bomber3 = 1
+    jet_tactical_bomber1 = 1
+    jet_tactical_bomber2 = 1
+    strategic_bomber1 = 1
+    strategic_bomber2 = 1
+    strategic_bomber3 = 1
+    jet_strategic_bomber1 = 1
+    suicide_craft = 1
+	CAS1 = 1
+	early_submarine = 1
+	early_destroyer = 1
+	basic_destroyer = 1
+	early_light_cruiser = 1
+	early_heavy_cruiser = 1
+	early_battleship = 1
+	early_battlecruiser = 1
+	early_carrier = 1
+	trench_warfare = 1
+
+	transport = 1
+	fleet_in_being = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	
+	
+	mobile_warfare = 1
+delay = 1
+elastic_defence = 1
+            # Option 1 - Branch focuses on infantry, included Motorised and Mechanised.
+            mobile_infantry = 1 
+            mass_motorization = 1
+            mechanised_offensive = 1
+            # Option 2 - Branch focused on Tanks 
+            armored_spearhead = 1 
+            schwerpunk = 1
+            blitzkrieg = 1
+kampfgruppe = 1    
+            # Option 1 - Branch focused on mobile warfares
+            firebrigades = 1 
+            backhand_blow = 1
+            modern_blitzkrieg = 1
+            # Option 2 - Guerrilas
+            volkssturm = 1
+            nd_conscription = 1
+            werwolf_guerillas = 1
+			
+superior_firepower = 1
+sup_delay = 1
+mobile_defence = 1
+    	# Option 1 - This Branch is focused on boosting stuff in the support column 
+    	intergrated_support = 1 
+    	regimental_combat_teams = 1
+    	# Option 2 - Branch is focused on support units as part of the regular brigades
+    	dispersed_support = 1 
+    	overwhelming_firepower = 1
+sup_mechanized_offensive = 1
+    	# Option 1 - air land battle
+    	concentrated_fire_plans = 1
+    	combined_arms = 1
+    	tactical_control = 1
+    	air_land_battle = 1
+    	# Option 2 - shock and awe
+    	centralized_fire_control = 1
+    	forward_observers = 1
+    	advanced_firebases = 1
+    	shock_and_awe = 1
+	basic_heavy_tank = 1 #Grosstraktor
+    basic_heavy_td = 1
+    basic_heavy_art = 1
+    basic_heavy_spaa = 1
+    improved_heavy_tank = 1 #Tiger
+    improved_heavy_td = 1
+    improved_heavy_art = 1
+    improved_heavy_spaa = 1
+    advanced_heavy_tank = 1 #King Tiger
+    advanced_heavy_td = 1
+    advanced_heavy_art = 1
+    advanced_heavy_spaa = 1
+    super_heavy_tank = 1 #Maus
+    super_heavy_td = 1
+    super_heavy_art = 1
+    super_heavy_spaa = 1
+	
+	 gw_artillery = 1
+    interwar_artillery = 1
+    artillery1 = 1
+    artillery2 = 1
+    artillery3 = 1
+    artillery4 = 1
+    artillery5 = 1
+    rocket_artillery = 1
+    rocket_artillery2 = 1
+    rocket_artillery3 = 1
+    rocket_artillery4 = 1
+    interwar_antiair = 1
+    antiair1 = 1
+    antiair2 = 1
+    antiair3 = 1
+    antiair4 = 1
+    antiair5 = 1
+    interwar_antitank = 1
+    antitank1 = 1
+    antitank2 = 1
+    antitank3 = 1
+    antitank4 = 1
+    antitank5 = 1
+	
+	
+ infantry_weapons = 1
+    infantry_weapons1 = 1
+    infantry_weapons2 = 1
+    improved_infantry_weapons = 1
+    improved_infantry_weapons_2 = 1
+    infantry_at = 1
+    infantry_at2 = 1
+    advanced_infantry_weapons = 1
+    advanced_infantry_weapons2 = 1
+    paratroopers = 1
+    paratroopers2 = 1
+    paratroopers3 = 1
+    marines = 1
+    marines2 = 1
+    marines3 = 1
+    tech_mountaineers = 1
+    tech_mountaineers2 = 1
+    tech_mountaineers3 = 1
+    night_vision = 1
+    night_vision2 = 1
+    support_weapons = 1
+    support_weapons2 = 1
+    support_weapons3 = 1
+    support_weapons4 = 1
+    motorised_infantry = 1
+    motorized_rocket_unit = 1
+    mechanised_infantry = 1
+    mechanised_infantry2 = 1
+    mechanised_infantry3 = 1
+	
+	atomic_research = 1
+    nuclear_reactor = 1
+    nukes = 1
+	
+	last_battle = 1
+	last_battle_gekikou = 1
+	last_battle_lavos = 1
+	last_battle_missing = 1
+	last_battle_jyunko = 1
+	last_battle_support = 1
+	last_battle_udk = 1
+	last_battle_support2 = 1
+	last_battle_swk = 1
+	
+	hent_infantry = 1
+	hent_infantry2 = 1
+	
+	construction1 = 1
+	construction2 = 1
+	construction3 = 1
+	construction4 = 1
+	construction5 = 1
+	
+	excavation1 = 1
+	excavation2 = 1
+	excavation3 = 1
+	excavation4 = 1
+	excavation5 = 1
+	
+	fuel_silos = 1
+	fuel_refining = 1
+	fuel_refining2 = 1
+	fuel_refining3 = 1
+	fuel_refining4 = 1
+	fuel_refining5 = 1
+	
+			}
+
+				every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = fuel_silo
+						level = 5
+						instant_build = yes
+						}
+					}
+			
+			
+			
+	every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = arms_factory
+						level = 10
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = industrial_complex
+						level = 10
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = dockyard
+						level = 10
+						instant_build = yes
+						}
+					}
+					
+		
+				set_cosmetic_tag = HNT
+				create_country_leader = { name = "GRE_HENT" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "hent.dds" expire = "1965.1.1" ideology = socialism traits = { boss_hent } }
+				create_country_leader = { name = "GRE_HENT_B" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "hent.dds" expire = "1965.1.1" ideology = stalinism traits = { boss_hent } }
+				create_country_leader = { name = "GRE_HENT_C" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "hent.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { boss_hent } }
+				create_country_leader = { name = "GRE_HENT_D" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "hent.dds" expire = "1965.1.1" ideology = despotism traits = { boss_hent } }
+					
+					
+				#set_politics = {
+				#	ruling_party = neutrality
+				#	}
+				#set_popularities = {
+				#	neutrality = 100
+				#}
+				CHI = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = CHI modifier = nakayoshi }
+
+						if = { limit = { ROM = { is_ai = yes } }
+							declare_war_on = {type = annex_everything target = ROM }
+								}
+						else_if = { limit = { ROM = { is_ai = no } }
+							declare_war_on = {type = annex_everything target = TUR }
+								}
+						else = {
+							declare_war_on = {type = annex_everything target = ROM }
+							declare_war_on = {type = annex_everything target = TUR }
+							}
+							
+							
+				create_field_marshal = {
+				name = "GRE_HENT"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "GRE_HENT_B"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "GRE_HENT_C"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "GRE_HENT_D"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "GRE_HENT_E"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "GRE_HENT_F"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "GRE_HENT_G"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_H"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_I"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_J"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_K"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_L"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_M"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_N"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_O"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_P"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_Q"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_R"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_S"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_T"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_U"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "GRE_HENT_V"
+				portrait_path = GFX_portrait_GRE_hent
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				load_oob = hent_boss_ex
+				load_oob = hent_boss_ex
+				load_oob = hent_boss_ex
+				load_oob = hent_boss_ex
+				load_oob = hent_boss_ex
+				load_oob = hent_boss_ex
+				load_oob = hent_boss_ex
+				load_oob = hent_boss_ex
+				load_oob = hent_boss_ex
+				add_ideas = hent_boss
+				add_ideas = hent_boss2
+				
+				set_global_flag = hent_first_flag2
+				set_global_flag = hent_flag
+				create_faction = "hent_faction"
+				
+				add_ideas = jyunko_4
+				remove_ideas = POL_enemydown
+				remove_ideas = keiryouka_lv1
+				clr_country_flag = keiryouka_flag
+				#set_convoys = 5000
+				
+				#news_event = { id = news2.67 }
+				country_event = { id = HoC_super.3}
+				}
+
+		}
+			
+			
+			
+			
+			
+}
+
+
+
+##############ピエロフラグ############
+country_event = {
+	id = h_boss.200
+	title = h_boss.200.t
+	desc = h_boss.200.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	option = { # OptionA
+		name = h_boss.100.a
+		ai_chance = { factor = 0 }
+				hidden_effect = {
+			#set_global_flag = jyunko_flag
+			set_global_flag = crown_first_flag
+			news_event = { id = news2.44 }
+			USA = { country_event = { id = h_boss.201 days = 45 } }
+							}
+			}
+	}
+	
+	
+	
+##############クラピー召喚(単独)############
+country_event = {
+	id = h_boss.201
+	title = h_boss.22.t
+	desc = h_boss.22.d
+	picture = GFX_event_jyunko
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.22.a
+		ai_chance = { factor = 100 }
+		hidden_effect = {
+		add_political_power = 1000
+		add_stability = 200
+		add_war_support = 200
+		add_research_slot = 3
+				add_timed_idea = {idea = hard_work_sp3 days = 200}
+				add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+				random_owned_state = { add_resource = { type = chromium amount = 500 }}
+				random_owned_state = { add_resource = { type = aluminium amount = 500 }}
+				random_owned_state = { add_resource = { type = oil amount = 500 }}
+				random_owned_state = { add_resource = { type = steel amount = 500 }}
+				random_owned_state = { add_resource = { type = tungsten amount = 500 }}
+				random_owned_state = { add_resource = { type = rubber amount = 500 }}
+				
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	interwar_antiair = 1
+	basic_medium_tank = 1 
+	gwtank = 1
+	basic_light_tank = 1
+	#improved_light_tank = 1  # PLACEHOLDER
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	early_fighter = 1
+    cv_early_fighter = 1
+    fighter1 = 1
+    cv_fighter1 = 1
+    fighter2 = 1
+    cv_fighter2 = 1
+    fighter3 = 1
+    cv_fighter3 = 1
+    jet_fighter1 = 1
+    jet_fighter2 = 1
+    CAS1 = 1
+    cv_CAS1 = 1
+    CAS2 = 1
+    cv_CAS2 = 1
+    CAS3 = 1
+    cv_CAS3 = 1
+    naval_bomber1 = 1
+    cv_naval_bomber1 = 1
+    naval_bomber2 = 1
+    cv_naval_bomber2 = 1
+    naval_bomber3 = 1
+    cv_naval_bomber3 = 1
+    early_bomber = 1
+    heavy_fighter1 = 1
+    heavy_fighter2 = 1
+    heavy_fighter3 = 1
+    tactical_bomber1 = 1
+    tactical_bomber2 = 1
+    tactical_bomber3 = 1
+    jet_tactical_bomber1 = 1
+    jet_tactical_bomber2 = 1
+    strategic_bomber1 = 1
+    strategic_bomber2 = 1
+    strategic_bomber3 = 1
+    jet_strategic_bomber1 = 1
+    suicide_craft = 1
+	early_submarine = 1
+	early_destroyer = 1
+	basic_destroyer = 1
+	early_light_cruiser = 1
+	early_heavy_cruiser = 1
+	early_battleship = 1
+	early_battlecruiser = 1
+	early_carrier = 1
+	trench_warfare = 1
+
+	transport = 1
+	fleet_in_being = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	
+	
+	mobile_warfare = 1
+delay = 1
+elastic_defence = 1
+            # Option 1 - Branch focuses on infantry, included Motorised and Mechanised.
+            mobile_infantry = 1 
+            mass_motorization = 1
+            mechanised_offensive = 1
+            # Option 2 - Branch focused on Tanks 
+            armored_spearhead = 1 
+            schwerpunk = 1
+            blitzkrieg = 1
+kampfgruppe = 1    
+            # Option 1 - Branch focused on mobile warfares
+            firebrigades = 1 
+            backhand_blow = 1
+            modern_blitzkrieg = 1
+            # Option 2 - Guerrilas
+            volkssturm = 1
+            nd_conscription = 1
+            werwolf_guerillas = 1
+			
+superior_firepower = 1
+sup_delay = 1
+mobile_defence = 1
+    	# Option 1 - This Branch is focused on boosting stuff in the support column 
+    	intergrated_support = 1 
+    	regimental_combat_teams = 1
+    	# Option 2 - Branch is focused on support units as part of the regular brigades
+    	dispersed_support = 1 
+    	overwhelming_firepower = 1
+sup_mechanized_offensive = 1
+    	# Option 1 - air land battle
+    	concentrated_fire_plans = 1
+    	combined_arms = 1
+    	tactical_control = 1
+    	air_land_battle = 1
+    	# Option 2 - shock and awe
+    	centralized_fire_control = 1
+    	forward_observers = 1
+    	advanced_firebases = 1
+    	shock_and_awe = 1
+	basic_heavy_tank = 1 #Grosstraktor
+    basic_heavy_td = 1
+    basic_heavy_art = 1
+    basic_heavy_spaa = 1
+    improved_heavy_tank = 1 #Tiger
+    improved_heavy_td = 1
+    improved_heavy_art = 1
+    improved_heavy_spaa = 1
+    advanced_heavy_tank = 1 #King Tiger
+    advanced_heavy_td = 1
+    advanced_heavy_art = 1
+    advanced_heavy_spaa = 1
+    super_heavy_tank = 1 #Maus
+    super_heavy_td = 1
+    super_heavy_art = 1
+    super_heavy_spaa = 1
+	
+	 gw_artillery = 1
+    interwar_artillery = 1
+    artillery1 = 1
+    artillery2 = 1
+    artillery3 = 1
+    artillery4 = 1
+    artillery5 = 1
+    rocket_artillery = 1
+    rocket_artillery2 = 1
+    rocket_artillery3 = 1
+    rocket_artillery4 = 1
+    interwar_antiair = 1
+    antiair1 = 1
+    antiair2 = 1
+    antiair3 = 1
+    antiair4 = 1
+    antiair5 = 1
+    interwar_antitank = 1
+    antitank1 = 1
+    antitank2 = 1
+    antitank3 = 1
+    antitank4 = 1
+    antitank5 = 1
+	
+	
+ infantry_weapons = 1
+    infantry_weapons1 = 1
+    infantry_weapons2 = 1
+    improved_infantry_weapons = 1
+    improved_infantry_weapons_2 = 1
+    infantry_at = 1
+    infantry_at2 = 1
+    advanced_infantry_weapons = 1
+    advanced_infantry_weapons2 = 1
+    paratroopers = 1
+    paratroopers2 = 1
+    paratroopers3 = 1
+    marines = 1
+    marines2 = 1
+    marines3 = 1
+    tech_mountaineers = 1
+    tech_mountaineers2 = 1
+    tech_mountaineers3 = 1
+    night_vision = 1
+    night_vision2 = 1
+    support_weapons = 1
+    support_weapons2 = 1
+    support_weapons3 = 1
+    support_weapons4 = 1
+    motorised_infantry = 1
+    motorized_rocket_unit = 1
+    mechanised_infantry = 1
+    mechanised_infantry2 = 1
+    mechanised_infantry3 = 1
+	
+	atomic_research = 1
+    nuclear_reactor = 1
+    nukes = 1
+	
+	last_battle = 1
+	last_battle_gekikou = 1
+	last_battle_lavos = 1
+	last_battle_missing = 1
+	last_battle_jyunko = 1
+	last_battle_support = 1
+	last_battle_udk = 1
+	last_battle_support2 = 1
+	last_battle_swk = 1
+	
+	crown_infantry = 1
+	crown_infantry2 = 1
+	
+	construction1 = 1
+	construction2 = 1
+	construction3 = 1
+	construction4 = 1
+	construction5 = 1
+	
+	excavation1 = 1
+	excavation2 = 1
+	excavation3 = 1
+	excavation4 = 1
+	excavation5 = 1
+	
+	fuel_silos = 1
+	fuel_refining = 1
+	fuel_refining2 = 1
+	fuel_refining3 = 1
+	fuel_refining4 = 1
+	fuel_refining5 = 1
+	
+			}
+			
+			
+						every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = fuel_silo
+						level = 5
+						instant_build = yes
+						}
+					}
+
+			
+	every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+						}
+					}
+					
+		
+				set_cosmetic_tag = PEC
+				create_country_leader = { name = "USA_PEACE" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "peace.dds" expire = "1965.1.1" ideology = socialism traits = { boss_peace } }
+				create_country_leader = { name = "USA_PEACE_B" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "peace.dds" expire = "1965.1.1" ideology = stalinism traits = { boss_peace } }
+				create_country_leader = { name = "USA_PEACE_C" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "peace.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { boss_peace } }
+				create_country_leader = { name = "USA_PEACE_D" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "peace.dds" expire = "1965.1.1" ideology = despotism traits = { boss_peace } }
+		
+		
+				set_politics = {
+					ruling_party = neutrality
+					}
+				set_popularities = {
+					neutrality = 100
+				}
+				CHI = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = CHI modifier = nakayoshi }
+		
+
+			#if = { limit = { MEX = { is_ai = yes } }
+			#		declare_war_on = {type = annex_everything target = MEX}
+			#			}
+						
+				create_field_marshal = {
+				name = "USA_PEACE"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "USA_PEACE_B"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "USA_PEACE_C"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "USA_PEACE_D"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "USA_PEACE_E"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "USA_PEACE_F"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "USA_PEACE_G"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_H"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_I"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_J"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_K"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_L"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_M"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_N"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_O"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_P"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_Q"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_R"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_S"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_T"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_U"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "USA_PEACE_V"
+				portrait_path = GFX_portrait_USA_peace
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				load_oob = peace_boss_ex
+				load_oob = peace_boss_ex
+				load_oob = peace_boss_ex
+				load_oob = peace_boss_ex
+				load_oob = peace_boss_ex
+				load_oob = peace_boss_ex
+				load_oob = peace_boss_ex
+				load_oob = peace_boss_ex
+				load_oob = peace_boss_ex
+				add_ideas = peace_boss
+				add_ideas = peace_boss2
+				remove_ideas = shigemi
+				add_ideas = war_economy
+				add_ideas = export_focus
+				set_global_flag = peace_flag
+				set_global_flag = peace_first_flag
+				create_faction = "crown_peace_faction"
+				
+				add_ideas = jyunko_4
+				remove_ideas = POL_enemydown
+				remove_ideas = keiryouka_lv1
+				clr_country_flag = keiryouka_flag
+				#set_convoys = 5000
+				
+				news_event = { id = news2.66 }
+				BRA = { country_event = { id = new_bra.100 days = 1 } }
+				}
+
+		}
+	}		
+
+
+
+
+##############アポロ反射鏡############
+country_event = {
+	id = h_boss.110
+	title = h_boss.110.t
+	desc = h_boss.110.d
+	picture = GFX_event_heka1
+	
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.110.a
+		add_timed_idea = {idea = hent_aporo days = 120} 
+		hidden_effect = {
+				sound_effect = "failed"
+			if = { limit = { has_global_flag = jyunko_flag2 }
+				CHI = { remove_ideas = hent_aporo }
+			}
+			if = { limit = { has_global_flag = hekajunpeace }
+				USA = { remove_ideas = hent_aporo }
+			}
+			if = { limit = { SPR = { has_civil_war = yes } }
+				SPR = { remove_ideas = hent_aporo }
+			}
+				}		
+		clr_global_flag = HEKA_cutin_true1			#スペカキャラ本体
+		clr_global_flag = HEKA_cutin_true_aporo		#スペカネーム画像
+		set_global_flag = cutin_anime_true
+		}
+		
+}
+
+
+
+
+##############異界「地獄のノンイデアル弾幕」############
+country_event = {
+	id = h_boss.111
+	title = h_boss.111.t
+	desc = h_boss.111.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	option = { # OptionA
+		name = h_boss.110.a
+			GRE = {modify_timed_idea = {
+				idea = hent_jigoku
+				days = 60
+					}
+				}
+		hidden_effect = {
+				sound_effect = "failed"
+				}		
+		clr_global_flag = HEKA_cutin_true2			#スペカキャラ本体
+		clr_global_flag = HEKA_cutin_true_jigoku		#スペカネーム画像
+		set_global_flag = cutin_anime_true
+		}
+		
+}
+
+
+
+##############月「ルナティックインパクト」############
+country_event = {
+	id = h_boss.112
+	title = h_boss.112.t
+	desc = h_boss.112.d
+	picture = GFX_event_heka2
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	option = { # OptionA
+		name = h_boss.112.a
+			add_timed_idea = {idea = hent_luna days = 60 }
+		hidden_effect = {
+				sound_effect = "failed"
+				}		
+		clr_global_flag = HEKA_cutin_true3		#スペカキャラ本体
+		clr_global_flag = HEKA_cutin_true_luna		#スペカネーム画像
+		set_global_flag = cutin_anime_true
+		}
+		
+}
+
+
+
+
+##############獄符「ヘルエクリプス」############
+country_event = {
+	id = h_boss.211
+	title = h_boss.211.t
+	desc = h_boss.211.d
+	picture = GFX_event_crown
+	
+	
+	is_triggered_only = yes
+	#hidden = yes
+	
+	option = { # OptionA
+		name = h_boss.211.a
+			add_timed_idea = {idea = crown_hell days = 180 }
+		hidden_effect = {
+				sound_effect = "failed"
+		if = { limit = { has_global_flag = jyunko_flag2 }
+			CHI = { remove_ideas = crown_hell }
+			}
+		if = { limit = { has_global_flag = hekajunpeace }
+			GRE = { remove_ideas = crown_hell }
+			}
+		if = { limit = { SPR = { has_civil_war = yes } }
+				SPR = { remove_ideas = hent_aporo }
+			}
+				}		
+		clr_global_flag = CROWN_cutin_true1			#スペカキャラ本体
+		clr_global_flag = CROWN_cutin_true_hell		#スペカネーム画像
+		set_global_flag = cutin_anime_true
+		}
+		
+}
+
+
+
+##############獄炎「補給の獄意」############
+country_event = {
+	id = h_boss.212
+	title = h_boss.212.t
+	desc = h_boss.212.d
+	picture = GFX_event_crown
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	option = { # OptionA
+		name = h_boss.212.a
+			add_timed_idea = {idea = crown_hell2 days = 60 }
+		hidden_effect = {
+				sound_effect = "failed"
+		if = { limit = { has_global_flag = jyunko_flag2 }
+			CHI = { remove_ideas = crown_hell2 }
+			}
+		if = { limit = { has_global_flag = hent_flag }
+			GRE = { remove_ideas = crown_hell2 }
+			}
+		if = { limit = { SPR = { has_civil_war = yes } }
+				SPR = { remove_ideas = hent_aporo }
+			}
+				}		
+		clr_global_flag = CROWN_cutin_true2			#スペカキャラ本体
+		clr_global_flag = CROWN_cutin_true_gokui		#スペカネーム画像
+		set_global_flag = cutin_anime_true
+		}
+		
+}
+
+
+
+
+##############ネクロフラグ############
+country_event = {
+	id = h_boss.1000
+	title = h_boss.200.t
+	desc = h_boss.200.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	option = { # OptionA
+		name = h_boss.100.a
+		ai_chance = { factor = 0 }
+				hidden_effect = {
+			#set_global_flag = jyunko_flag
+			set_global_flag = necro_first_flag
+			news_event = { id = news2.97 }
+			DEN = { country_event = { id = h_boss.1001 days = 1 } }
+							}
+			}
+	}
+	
+	
+
+
+
+
+
+##############ソロのネクロマンサー############
+country_event = {
+	id = h_boss.1001
+	title = h_boss.1001.t
+	desc = h_boss.1001.d
+	picture = GFX_event_jyunko
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.1001.a
+		ai_chance = { factor = 100 }
+		hidden_effect = {
+		add_political_power = 1000
+		add_stability = 200
+		add_war_support = 200
+		add_research_slot = 3
+				add_timed_idea = {idea = hard_work_sp3 days = 200}
+				add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+				random_owned_state = { add_resource = { type = chromium amount = 500 }}
+				random_owned_state = { add_resource = { type = aluminium amount = 500 }}
+				random_owned_state = { add_resource = { type = oil amount = 500 }}
+				random_owned_state = { add_resource = { type = steel amount = 500 }}
+				random_owned_state = { add_resource = { type = tungsten amount = 500 }}
+				random_owned_state = { add_resource = { type = rubber amount = 500 }}
+				
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	interwar_antiair = 1
+	basic_medium_tank = 1 
+	gwtank = 1
+	basic_light_tank = 1
+	#improved_light_tank = 1  # PLACEHOLDER
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	early_fighter = 1
+    cv_early_fighter = 1
+    fighter1 = 1
+    cv_fighter1 = 1
+    fighter2 = 1
+    cv_fighter2 = 1
+    fighter3 = 1
+    cv_fighter3 = 1
+    jet_fighter1 = 1
+    jet_fighter2 = 1
+    CAS1 = 1
+    cv_CAS1 = 1
+    CAS2 = 1
+    cv_CAS2 = 1
+    CAS3 = 1
+    cv_CAS3 = 1
+    naval_bomber1 = 1
+    cv_naval_bomber1 = 1
+    naval_bomber2 = 1
+    cv_naval_bomber2 = 1
+    naval_bomber3 = 1
+    cv_naval_bomber3 = 1
+    early_bomber = 1
+    heavy_fighter1 = 1
+    heavy_fighter2 = 1
+    heavy_fighter3 = 1
+    tactical_bomber1 = 1
+    tactical_bomber2 = 1
+    tactical_bomber3 = 1
+    jet_tactical_bomber1 = 1
+    jet_tactical_bomber2 = 1
+    strategic_bomber1 = 1
+    strategic_bomber2 = 1
+    strategic_bomber3 = 1
+    jet_strategic_bomber1 = 1
+    suicide_craft = 1
+	early_submarine = 1
+	early_destroyer = 1
+	basic_destroyer = 1
+	early_light_cruiser = 1
+	early_heavy_cruiser = 1
+	early_battleship = 1
+	early_battlecruiser = 1
+	early_carrier = 1
+	trench_warfare = 1
+
+	transport = 1
+	fleet_in_being = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	
+	
+	mobile_warfare = 1
+delay = 1
+elastic_defence = 1
+            # Option 1 - Branch focuses on infantry, included Motorised and Mechanised.
+            mobile_infantry = 1 
+            mass_motorization = 1
+            mechanised_offensive = 1
+            # Option 2 - Branch focused on Tanks 
+            armored_spearhead = 1 
+            schwerpunk = 1
+            blitzkrieg = 1
+kampfgruppe = 1    
+            # Option 1 - Branch focused on mobile warfares
+            firebrigades = 1 
+            backhand_blow = 1
+            modern_blitzkrieg = 1
+            # Option 2 - Guerrilas
+            volkssturm = 1
+            nd_conscription = 1
+            werwolf_guerillas = 1
+			
+superior_firepower = 1
+sup_delay = 1
+mobile_defence = 1
+    	# Option 1 - This Branch is focused on boosting stuff in the support column 
+    	intergrated_support = 1 
+    	regimental_combat_teams = 1
+    	# Option 2 - Branch is focused on support units as part of the regular brigades
+    	dispersed_support = 1 
+    	overwhelming_firepower = 1
+sup_mechanized_offensive = 1
+    	# Option 1 - air land battle
+    	concentrated_fire_plans = 1
+    	combined_arms = 1
+    	tactical_control = 1
+    	air_land_battle = 1
+    	# Option 2 - shock and awe
+    	centralized_fire_control = 1
+    	forward_observers = 1
+    	advanced_firebases = 1
+    	shock_and_awe = 1
+	basic_heavy_tank = 1 #Grosstraktor
+    basic_heavy_td = 1
+    basic_heavy_art = 1
+    basic_heavy_spaa = 1
+    improved_heavy_tank = 1 #Tiger
+    improved_heavy_td = 1
+    improved_heavy_art = 1
+    improved_heavy_spaa = 1
+    advanced_heavy_tank = 1 #King Tiger
+    advanced_heavy_td = 1
+    advanced_heavy_art = 1
+    advanced_heavy_spaa = 1
+    super_heavy_tank = 1 #Maus
+    super_heavy_td = 1
+    super_heavy_art = 1
+    super_heavy_spaa = 1
+	
+	 gw_artillery = 1
+    interwar_artillery = 1
+    artillery1 = 1
+    artillery2 = 1
+    artillery3 = 1
+    artillery4 = 1
+    artillery5 = 1
+    rocket_artillery = 1
+    rocket_artillery2 = 1
+    rocket_artillery3 = 1
+    rocket_artillery4 = 1
+    interwar_antiair = 1
+    antiair1 = 1
+    antiair2 = 1
+    antiair3 = 1
+    antiair4 = 1
+    antiair5 = 1
+    interwar_antitank = 1
+    antitank1 = 1
+    antitank2 = 1
+    antitank3 = 1
+    antitank4 = 1
+    antitank5 = 1
+	
+	
+ infantry_weapons = 1
+    infantry_weapons1 = 1
+    infantry_weapons2 = 1
+    improved_infantry_weapons = 1
+    improved_infantry_weapons_2 = 1
+    infantry_at = 1
+    infantry_at2 = 1
+    advanced_infantry_weapons = 1
+    advanced_infantry_weapons2 = 1
+    paratroopers = 1
+    paratroopers2 = 1
+    paratroopers3 = 1
+    marines = 1
+    marines2 = 1
+    marines3 = 1
+    tech_mountaineers = 1
+    tech_mountaineers2 = 1
+    tech_mountaineers3 = 1
+    night_vision = 1
+    night_vision2 = 1
+    support_weapons = 1
+    support_weapons2 = 1
+    support_weapons3 = 1
+    support_weapons4 = 1
+    motorised_infantry = 1
+    motorized_rocket_unit = 1
+    mechanised_infantry = 1
+    mechanised_infantry2 = 1
+    mechanised_infantry3 = 1
+	
+	atomic_research = 1
+    nuclear_reactor = 1
+    nukes = 1
+	
+	last_battle = 1
+	last_battle_gekikou = 1
+	last_battle_lavos = 1
+	last_battle_missing = 1
+	last_battle_jyunko = 1
+	last_battle_support = 1
+	last_battle_udk = 1
+	last_battle_support2 = 1
+	last_battle_swk = 1
+	
+	den_infantry = 1
+	
+	construction1 = 1
+	construction2 = 1
+	construction3 = 1
+	construction4 = 1
+	construction5 = 1
+	
+	excavation1 = 1
+	excavation2 = 1
+	excavation3 = 1
+	excavation4 = 1
+	excavation5 = 1
+	
+	fuel_silos = 1
+	fuel_refining = 1
+	fuel_refining2 = 1
+	fuel_refining3 = 1
+	fuel_refining4 = 1
+	fuel_refining5 = 1
+	
+			}
+			
+		if = {
+	limit = {
+		not = { has_dlc = "Man the Guns" }
+	}
+	set_technology = {
+		early_submarine = 1
+		early_destroyer = 1
+		basic_destroyer = 1
+		early_light_cruiser = 1
+		early_heavy_cruiser = 1
+		early_battleship = 1
+		early_battlecruiser = 1
+		early_carrier = 1
+		transport = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		#basic_secondary_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		#improved_secondary_battery = 1
+		basic_fire_control_system = 1
+	}
+			
+			
+						every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = fuel_silo
+						level = 5
+						instant_build = yes
+						}
+					}
+
+			
+	every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+						}
+					}
+					
+		
+				set_cosmetic_tag = NCR
+				create_country_leader = { name = "ソロのネクロマンサー" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "iwn_boss.dds" expire = "1965.1.1" ideology = socialism traits = { boss_iwn } }
+				create_country_leader = { name = "ソロのネクロマンサー" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "iwn_boss.dds" expire = "1965.1.1" ideology = stalinism traits = { boss_iwn } }
+				create_country_leader = { name = "ソロのネクロマンサー" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "iwn_boss.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { boss_iwn } }
+				create_country_leader = { name = "ソロのネクロマンサー" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "iwn_boss.dds" expire = "1965.1.1" ideology = despotism traits = { boss_iwn } }
+		
+		
+				set_politics = {
+					ruling_party = fascism
+					}
+				set_popularities = {
+					fascism = 100
+				}
+		
+
+			#if = { limit = { GER = { is_ai = yes } }
+			#		declare_war_on = {type = puppet_wargoal_focus target = GER}
+			#			}
+						
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+						}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				create_field_marshal = {
+				name = "ソロのネクロマンサー"
+				picture = "iwn_boss.dds"
+				traits = { inflexible_strategist career_officer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 98
+				planning_skill = 100
+				logistics_skill = 100
+							}
+				load_oob = DEN_BOSS
+				load_oob = DEN_BOSS
+				load_oob = DEN_BOSS
+				load_oob = DEN_BOSS
+				load_oob = DEN_BOSS
+				load_oob = DEN_BOSS
+				#add_ideas = peace_boss
+				#add_ideas = peace_boss2
+				#remove_ideas = shigemi
+				add_ideas = war_economy
+				add_ideas = export_focus
+				set_global_flag = necro_flag
+				set_global_flag = necro_first_flag
+				create_faction = "necro_faction"
+				
+				add_ideas = den_idea_1
+				remove_ideas = POL_enemydown
+				remove_ideas = keiryouka_lv1
+				clr_country_flag = keiryouka_flag
+				#set_convoys = 5000
+				
+				news_event = { id = news2.98 }
+				}
+
+		}
+	}
+}
+
+
+
+
+##############紫フラグ############
+country_event = {
+	id = h_boss.1100
+	title = h_boss.200.t
+	desc = h_boss.200.d
+	picture = GFX_event_jyunko
+	
+	
+	is_triggered_only = yes
+	hidden = yes
+	
+	option = { # OptionA
+		name = h_boss.100.a
+		ai_chance = { factor = 0 }
+				hidden_effect = {
+			#set_global_flag = jyunko_flag
+			set_global_flag = yukari_first_flag
+			set_global_flag = necro_first_flag
+			play_song = "Iwana Mystery"
+			news_event = { id = news2.97 }
+			JKM = { country_event = { id = h_boss.1101 days = 1 } }
+			DEN = { country_event = { id = h_boss.1001 days = 1 } }
+							}
+			}
+	}
+	
+	
+
+	
+	
+##############クッキー厨の八雲紫############
+country_event = {
+	id = h_boss.1101
+	title = h_boss.1101.t
+	desc = h_boss.1101.d
+	picture = GFX_event_jyunko
+	
+	is_triggered_only = yes
+	
+	
+	option = { # OptionA
+		name = h_boss.1001.a
+		ai_chance = { factor = 100 }
+		hidden_effect = {
+		add_political_power = 1000
+		add_stability = 200
+		add_war_support = 200
+		add_research_slot = 3
+				add_timed_idea = {idea = hard_work_sp3 days = 200}
+				add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+				random_owned_state = { add_resource = { type = chromium amount = 500 }}
+				random_owned_state = { add_resource = { type = aluminium amount = 500 }}
+				random_owned_state = { add_resource = { type = oil amount = 500 }}
+				random_owned_state = { add_resource = { type = steel amount = 500 }}
+				random_owned_state = { add_resource = { type = tungsten amount = 500 }}
+				random_owned_state = { add_resource = { type = rubber amount = 500 }}
+				
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	interwar_antiair = 1
+	basic_medium_tank = 1 
+	gwtank = 1
+	basic_light_tank = 1
+	#improved_light_tank = 1  # PLACEHOLDER
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	early_fighter = 1
+    cv_early_fighter = 1
+    fighter1 = 1
+    cv_fighter1 = 1
+    fighter2 = 1
+    cv_fighter2 = 1
+    fighter3 = 1
+    cv_fighter3 = 1
+    jet_fighter1 = 1
+    jet_fighter2 = 1
+    CAS1 = 1
+    cv_CAS1 = 1
+    CAS2 = 1
+    cv_CAS2 = 1
+    CAS3 = 1
+    cv_CAS3 = 1
+    naval_bomber1 = 1
+    cv_naval_bomber1 = 1
+    naval_bomber2 = 1
+    cv_naval_bomber2 = 1
+    naval_bomber3 = 1
+    cv_naval_bomber3 = 1
+    early_bomber = 1
+    heavy_fighter1 = 1
+    heavy_fighter2 = 1
+    heavy_fighter3 = 1
+    tactical_bomber1 = 1
+    tactical_bomber2 = 1
+    tactical_bomber3 = 1
+    jet_tactical_bomber1 = 1
+    jet_tactical_bomber2 = 1
+    strategic_bomber1 = 1
+    strategic_bomber2 = 1
+    strategic_bomber3 = 1
+    jet_strategic_bomber1 = 1
+    suicide_craft = 1
+	early_submarine = 1
+	early_destroyer = 1
+	basic_destroyer = 1
+	early_light_cruiser = 1
+	early_heavy_cruiser = 1
+	early_battleship = 1
+	early_battlecruiser = 1
+	early_carrier = 1
+	trench_warfare = 1
+
+	transport = 1
+	fleet_in_being = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	
+	
+	mobile_warfare = 1
+delay = 1
+elastic_defence = 1
+            # Option 1 - Branch focuses on infantry, included Motorised and Mechanised.
+            mobile_infantry = 1 
+            mass_motorization = 1
+            mechanised_offensive = 1
+            # Option 2 - Branch focused on Tanks 
+            armored_spearhead = 1 
+            schwerpunk = 1
+            blitzkrieg = 1
+kampfgruppe = 1    
+            # Option 1 - Branch focused on mobile warfares
+            firebrigades = 1 
+            backhand_blow = 1
+            modern_blitzkrieg = 1
+            # Option 2 - Guerrilas
+            volkssturm = 1
+            nd_conscription = 1
+            werwolf_guerillas = 1
+			
+superior_firepower = 1
+sup_delay = 1
+mobile_defence = 1
+    	# Option 1 - This Branch is focused on boosting stuff in the support column 
+    	intergrated_support = 1 
+    	regimental_combat_teams = 1
+    	# Option 2 - Branch is focused on support units as part of the regular brigades
+    	dispersed_support = 1 
+    	overwhelming_firepower = 1
+sup_mechanized_offensive = 1
+    	# Option 1 - air land battle
+    	concentrated_fire_plans = 1
+    	combined_arms = 1
+    	tactical_control = 1
+    	air_land_battle = 1
+    	# Option 2 - shock and awe
+    	centralized_fire_control = 1
+    	forward_observers = 1
+    	advanced_firebases = 1
+    	shock_and_awe = 1
+	basic_heavy_tank = 1 #Grosstraktor
+    basic_heavy_td = 1
+    basic_heavy_art = 1
+    basic_heavy_spaa = 1
+    improved_heavy_tank = 1 #Tiger
+    improved_heavy_td = 1
+    improved_heavy_art = 1
+    improved_heavy_spaa = 1
+    advanced_heavy_tank = 1 #King Tiger
+    advanced_heavy_td = 1
+    advanced_heavy_art = 1
+    advanced_heavy_spaa = 1
+    super_heavy_tank = 1 #Maus
+    super_heavy_td = 1
+    super_heavy_art = 1
+    super_heavy_spaa = 1
+	
+	 gw_artillery = 1
+    interwar_artillery = 1
+    artillery1 = 1
+    artillery2 = 1
+    artillery3 = 1
+    artillery4 = 1
+    artillery5 = 1
+    rocket_artillery = 1
+    rocket_artillery2 = 1
+    rocket_artillery3 = 1
+    rocket_artillery4 = 1
+    interwar_antiair = 1
+    antiair1 = 1
+    antiair2 = 1
+    antiair3 = 1
+    antiair4 = 1
+    antiair5 = 1
+    interwar_antitank = 1
+    antitank1 = 1
+    antitank2 = 1
+    antitank3 = 1
+    antitank4 = 1
+    antitank5 = 1
+	
+	
+ infantry_weapons = 1
+    infantry_weapons1 = 1
+    infantry_weapons2 = 1
+    improved_infantry_weapons = 1
+    improved_infantry_weapons_2 = 1
+    infantry_at = 1
+    infantry_at2 = 1
+    advanced_infantry_weapons = 1
+    advanced_infantry_weapons2 = 1
+    paratroopers = 1
+    paratroopers2 = 1
+    paratroopers3 = 1
+    marines = 1
+    marines2 = 1
+    marines3 = 1
+    tech_mountaineers = 1
+    tech_mountaineers2 = 1
+    tech_mountaineers3 = 1
+    night_vision = 1
+    night_vision2 = 1
+    support_weapons = 1
+    support_weapons2 = 1
+    support_weapons3 = 1
+    support_weapons4 = 1
+    motorised_infantry = 1
+    motorized_rocket_unit = 1
+    mechanised_infantry = 1
+    mechanised_infantry2 = 1
+    mechanised_infantry3 = 1
+	
+	atomic_research = 1
+    nuclear_reactor = 1
+    nukes = 1
+	
+	last_battle = 1
+	last_battle_gekikou = 1
+	last_battle_lavos = 1
+	last_battle_missing = 1
+	last_battle_jyunko = 1
+	last_battle_support = 1
+	last_battle_udk = 1
+	last_battle_support2 = 1
+	last_battle_swk = 1
+	
+	den_infantry = 1
+	
+	construction1 = 1
+	construction2 = 1
+	construction3 = 1
+	construction4 = 1
+	construction5 = 1
+	
+	excavation1 = 1
+	excavation2 = 1
+	excavation3 = 1
+	excavation4 = 1
+	excavation5 = 1
+	
+	fuel_silos = 1
+	fuel_refining = 1
+	fuel_refining2 = 1
+	fuel_refining3 = 1
+	fuel_refining4 = 1
+	fuel_refining5 = 1
+	
+			}
+			
+		if = {
+	limit = {
+		not = { has_dlc = "Man the Guns" }
+	}
+	set_technology = {
+		early_submarine = 1
+		early_destroyer = 1
+		basic_destroyer = 1
+		early_light_cruiser = 1
+		early_heavy_cruiser = 1
+		early_battleship = 1
+		early_battlecruiser = 1
+		early_carrier = 1
+		transport = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		#basic_secondary_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		#improved_secondary_battery = 1
+		basic_fire_control_system = 1
+	}
+			
+			
+						every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = fuel_silo
+						level = 5
+						instant_build = yes
+						}
+					}
+
+			
+	every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = arms_factory
+						level = 200
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = industrial_complex
+						level = 200
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = dockyard
+						level = 300
+						instant_build = yes
+						}
+					}
+					
+		
+				#set_cosmetic_tag = NCR
+				create_country_leader = { name = "クッキー☆厨の八雲紫" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "yukari.dds" expire = "1965.1.1" ideology = socialism traits = { cookie_yukari } }
+				create_country_leader = { name = "クッキー☆厨の八雲紫" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "yukari.dds" expire = "1965.1.1" ideology = stalinism traits = { cookie_yukari } }
+				create_country_leader = { name = "クッキー☆厨の八雲紫" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "yukari.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { cookie_yukari } }
+				create_country_leader = { name = "クッキー☆厨の八雲紫" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "yukari.dds" expire = "1965.1.1" ideology = despotism traits = { cookie_yukari } }
+		
+		
+				set_politics = {
+					ruling_party = democratic
+					}
+				set_popularities = {
+					democratic = 100
+				}
+		
+
+			#if = { limit = { GER = { is_ai = yes } }
+			#		declare_war_on = {type = puppet_wargoal_focus target = GER}
+			#			}
+						
+
+					create_field_marshal = {
+						name = "げるっふとーたぁ姉貴"
+						picture = "gr.dds"
+						traits = { trickster }
+						skill = 100
+						attack_skill = 120
+						defense_skill = 120
+						planning_skill = 100
+						logistics_skill = 100
+					}
+
+					create_field_marshal = {
+						name = "FMRIM"
+						picture = "fmrim.dds"
+						traits = { trickster }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 100
+						planning_skill = 120
+						logistics_skill = 120
+					}	
+
+					create_field_marshal = {
+						name = "こんにゃくゼリー桃子"
+						picture = "siriri.dds"
+						traits = { trickster }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 120
+						planning_skill = 120
+						logistics_skill = 100
+					}
+
+
+					create_corps_commander = {
+						name = "春画要求姉貴"
+						picture = "syunga.dds"
+						traits = { }
+						skill = 85
+						attack_skill = 85
+						defense_skill = 85
+						planning_skill = 85
+						logistics_skill = 85
+					}
+
+					create_corps_commander = {
+						name = "しりり最強姉貴"
+						picture = "siririsaikyou.dds"
+						traits = { }
+						skill = 85
+						attack_skill = 85
+						defense_skill = 85
+						planning_skill = 85
+						logistics_skill = 85
+					}
+
+					create_corps_commander = {
+						name = "リラン要求姉貴"
+						picture = "riranyoukyuu.dds"
+						traits = { }
+						skill = 85
+						attack_skill = 85
+						defense_skill = 85
+						planning_skill = 85
+						logistics_skill = 85
+					}
+
+					create_corps_commander = {
+						name = "クッキー☆厨の八雲紫"
+						picture = "yukari.dds"
+						traits = { }
+						skill = 100
+						attack_skill = 120
+						defense_skill = 120
+						planning_skill = 120
+						logistics_skill = 120
+					}
+
+					create_navy_leader = {
+						name = "春画要求姉貴"
+						picture = "syunga.dds"
+						traits = { superior_tactician spotter }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 100
+						maneuvering_skill = 100
+						coordination_skill = 99
+					}
+
+					create_navy_leader = {
+						name = "しりり最強姉貴"
+						picture = "siririsaikyou.dds"
+						traits = { superior_tactician }
+						skill = 100
+						attack_skill = 99
+						defense_skill = 100
+						maneuvering_skill = 100
+						coordination_skill = 100
+					}
+
+					create_navy_leader = {
+						name = "リラン要求姉貴"
+						picture = "riranyoukyuu.dds"
+						traits = { superior_tactician spotter }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 99
+						maneuvering_skill = 100
+						coordination_skill = 100
+					}
+					
+					create_field_marshal = {
+						name = "げるっふとーたぁ姉貴"
+						picture = "gr.dds"
+						traits = { trickster }
+						skill = 100
+						attack_skill = 120
+						defense_skill = 120
+						planning_skill = 100
+						logistics_skill = 100
+					}
+
+					create_field_marshal = {
+						name = "FMRIM"
+						picture = "fmrim.dds"
+						traits = { trickster }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 100
+						planning_skill = 120
+						logistics_skill = 120
+					}	
+
+					create_field_marshal = {
+						name = "こんにゃくゼリー桃子"
+						picture = "siriri.dds"
+						traits = { trickster }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 120
+						planning_skill = 120
+						logistics_skill = 100
+					}
+
+
+					create_corps_commander = {
+						name = "春画要求姉貴"
+						picture = "syunga.dds"
+						traits = { }
+						skill = 85
+						attack_skill = 85
+						defense_skill = 85
+						planning_skill = 85
+						logistics_skill = 85
+					}
+
+					create_corps_commander = {
+						name = "しりり最強姉貴"
+						picture = "siririsaikyou.dds"
+						traits = { }
+						skill = 85
+						attack_skill = 85
+						defense_skill = 85
+						planning_skill = 85
+						logistics_skill = 85
+					}
+
+					create_corps_commander = {
+						name = "リラン要求姉貴"
+						picture = "riranyoukyuu.dds"
+						traits = { }
+						skill = 85
+						attack_skill = 85
+						defense_skill = 85
+						planning_skill = 85
+						logistics_skill = 85
+					}
+
+					create_corps_commander = {
+						name = "クッキー☆厨の八雲紫"
+						picture = "yukari.dds"
+						traits = { }
+						skill = 100
+						attack_skill = 120
+						defense_skill = 120
+						planning_skill = 120
+						logistics_skill = 120
+					}
+
+					create_navy_leader = {
+						name = "春画要求姉貴"
+						picture = "syunga.dds"
+						traits = { superior_tactician spotter }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 100
+						maneuvering_skill = 100
+						coordination_skill = 99
+					}
+
+					create_navy_leader = {
+						name = "しりり最強姉貴"
+						picture = "siririsaikyou.dds"
+						traits = { superior_tactician }
+						skill = 100
+						attack_skill = 99
+						defense_skill = 100
+						maneuvering_skill = 100
+						coordination_skill = 100
+					}
+
+					create_navy_leader = {
+						name = "リラン要求姉貴"
+						picture = "riranyoukyuu.dds"
+						traits = { superior_tactician spotter }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 99
+						maneuvering_skill = 100
+						coordination_skill = 100
+					}
+					
+					create_field_marshal = {
+						name = "げるっふとーたぁ姉貴"
+						picture = "gr.dds"
+						traits = { trickster }
+						skill = 100
+						attack_skill = 120
+						defense_skill = 120
+						planning_skill = 100
+						logistics_skill = 100
+					}
+
+					create_field_marshal = {
+						name = "FMRIM"
+						picture = "fmrim.dds"
+						traits = { trickster }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 100
+						planning_skill = 120
+						logistics_skill = 120
+					}	
+
+					create_field_marshal = {
+						name = "こんにゃくゼリー桃子"
+						picture = "siriri.dds"
+						traits = { trickster }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 120
+						planning_skill = 120
+						logistics_skill = 100
+					}
+
+
+					create_corps_commander = {
+						name = "春画要求姉貴"
+						picture = "syunga.dds"
+						traits = { }
+						skill = 85
+						attack_skill = 85
+						defense_skill = 85
+						planning_skill = 85
+						logistics_skill = 85
+					}
+
+					create_corps_commander = {
+						name = "しりり最強姉貴"
+						picture = "siririsaikyou.dds"
+						traits = { }
+						skill = 85
+						attack_skill = 85
+						defense_skill = 85
+						planning_skill = 85
+						logistics_skill = 85
+					}
+
+					create_corps_commander = {
+						name = "リラン要求姉貴"
+						picture = "riranyoukyuu.dds"
+						traits = { }
+						skill = 85
+						attack_skill = 85
+						defense_skill = 85
+						planning_skill = 85
+						logistics_skill = 85
+					}
+
+					create_corps_commander = {
+						name = "クッキー☆厨の八雲紫"
+						picture = "yukari.dds"
+						traits = { }
+						skill = 100
+						attack_skill = 120
+						defense_skill = 120
+						planning_skill = 120
+						logistics_skill = 120
+					}
+
+					create_navy_leader = {
+						name = "春画要求姉貴"
+						picture = "syunga.dds"
+						traits = { superior_tactician spotter }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 100
+						maneuvering_skill = 100
+						coordination_skill = 99
+					}
+
+					create_navy_leader = {
+						name = "しりり最強姉貴"
+						picture = "siririsaikyou.dds"
+						traits = { superior_tactician }
+						skill = 100
+						attack_skill = 99
+						defense_skill = 100
+						maneuvering_skill = 100
+						coordination_skill = 100
+					}
+
+					create_navy_leader = {
+						name = "リラン要求姉貴"
+						picture = "riranyoukyuu.dds"
+						traits = { superior_tactician spotter }
+						skill = 100
+						attack_skill = 100
+						defense_skill = 99
+						maneuvering_skill = 100
+						coordination_skill = 100
+					}
+						
+						
+						
+						
+						
+				#load_oob = DEN_BOSS
+				#load_oob = DEN_BOSS
+				#load_oob = DEN_BOSS
+				#load_oob = DEN_BOSS
+				#load_oob = DEN_BOSS
+				#load_oob = DEN_BOSS
+				#load_oob = DEN_BOSS
+				#load_oob = DEN_BOSS
+				#load_oob = DEN_BOSS
+				#add_ideas = peace_boss
+				#add_ideas = peace_boss2
+				if = {
+					limit = { not = { has_dlc = "Man the Guns" } }
+						load_oob = "JKM_1936_naval_legacy"
+						load_oob = "JKM_1936_naval_legacy"
+						load_oob = "JKM_1936_naval_legacy"
+						
+				}
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+						load_oob = "JKM_1936_naval_mtg"
+						load_oob = "JKM_1936_naval_mtg"
+						load_oob = "JKM_1936_naval_mtg"
+						
+				}
+					
+				remove_ideas = jikomujyun_manpower
+				remove_ideas = jkm_2
+				add_ideas = war_economy
+				add_ideas = export_focus
+				set_global_flag = yukari_flag
+				set_global_flag = yukari_first_flag
+				create_faction = "yukari_faction"
+				
+				#add_ideas = den_idea_1
+				remove_ideas = POL_enemydown
+				remove_ideas = keiryouka_lv1
+				clr_country_flag = keiryouka_flag
+				#set_convoys = 5000
+				
+				#news_event = { id = news2.98 }
+				}
+
+		}
+	}
+
+
+
+
+}	
+	

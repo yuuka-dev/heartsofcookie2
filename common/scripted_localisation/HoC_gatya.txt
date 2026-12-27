@@ -1,0 +1,37 @@
+
+defined_text = {
+	name = gatya_selectbox
+	
+	text = {
+		trigger = {
+			check_variable = { gatya_stone_value < 5 }
+		}
+		localization_key = gatya_selectbox_text_TT_2
+	}
+	text = {
+		trigger = {
+			check_variable = { gatya_stone_value > 4 }
+		}
+		localization_key = gatya_selectbox_text_TT
+	}
+
+}
+
+
+defined_text = {
+	name = gatya_selectbox2
+	
+	text = {
+		trigger = {
+			has_political_power < 300
+		}
+		localization_key = gatya_selectbox_text2_TT_2
+	}
+	text = {
+		trigger = {
+			has_political_power > 299
+		}
+		localization_key = gatya_selectbox_text_TT
+	}
+
+}

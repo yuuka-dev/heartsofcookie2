@@ -1,0 +1,37 @@
+
+state={
+	id=540
+	name="STATE_540"
+	manpower = 3225000
+	
+	state_category = megalopolis
+	resources={
+		rubber=10
+		oil = 35
+		steel=20
+	}
+	history={
+		owner = ANG
+		buildings = {
+			infrastructure = 2
+			arms_factory = 6
+			nuclear_reactor = 1
+			8248 ={
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			8248 1
+		}
+		victory_points = {
+			10966 1
+		}
+		add_core_of = ANG
+		add_core_of = ANG
+	}
+
+	provinces={
+		5158 7548 8219 8248 12981  
+	}
+	local_supplies=0.0
+}

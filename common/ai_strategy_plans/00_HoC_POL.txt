@@ -1,0 +1,46 @@
+POL_historical = {
+	name = "デフォルト(純狐と協力、いなければ無視)"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = POL
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = POL_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = POL_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		por_junko_2
+	}
+}
+
+
+POL_JUNKOKILL_AI = {#民主
+	name = "地球の命運は俺に任せろ(純狐と敵対、いなければ無視)"
+	desc = "俺達の持つ可能性、なめてんじゃねーぞ"
+
+	enable = {
+		original_tag = POL
+		OR = {
+			has_country_flag = POL_JUNKOKILL_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = POL_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = JUNKOKILL		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		por_junko_1
+	}
+}

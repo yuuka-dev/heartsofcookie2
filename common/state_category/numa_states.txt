@@ -1,0 +1,8 @@
+state_categories={
+	numa_states = {
+		local_building_slots = 500
+	
+			color = { 0 240 240 }
+
+	}
+}

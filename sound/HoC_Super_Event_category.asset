@@ -1,0 +1,33 @@
+######################################
+category = {
+ name = "Effects"
+ soundeffects = {
+	####### NOTIFICATIONS
+	Sound_Receive_and_Bite_You
+	Sound_Hard_Mode_Disbelief_Themes
+	Sound_kettyaku_keihin
+	Sound_soviet_march_remix
+	Sound_nknb_sp
+	Sound_Aquarius_4V8
+	Sound_ginban
+	Sound_Entrance_piano_extended
+	Sound_Life_Will_Change
+	Sound_Otherworld
+	Sound_Poseidon_stage
+	Sound_ct_kiki
+	Sound_hent
+	Sound_jyunko_boss
+	Sound_Pump_inm_Up
+	Sound_Yatsumeanaru
+	Sound_jyakyou
+	Sound_Russian_Apple
+	Sound_Nuclear_Fusion
+	Sound_megalo_strike_back
+	Sound_Dance_Elegant_Flower_of_Eternity
+	Sound_Devil_Triggerl
+	Sound_kakushiboss
+	Sound_shiokara
+	Sound_OCTOPATH_TRAVELER
+ }
+ compressor = master_compressor
+}

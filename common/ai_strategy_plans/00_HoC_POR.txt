@@ -1,0 +1,133 @@
+POR_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = POR
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = POR_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = POR_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		por_2
+		por_2_1
+		por_2_24
+		por_1
+		por_1_new
+		por_1_1
+		por_2_26
+		por_2_23
+		por_2_25
+		por_2_2
+		por_2_3
+		por_2_5
+		por_2_7
+		por_2_8
+		por_2_28
+		por_2_10
+		por_2_29
+		por_2_30
+		por_2_31
+		por_2_27
+		por_2_35
+		por_2_36
+		por_2_39
+		por_2_40
+		por_2_41
+	}
+}
+
+
+POR_ANNYUI_AI = {#民主
+	name = "オニー=チャンスキー(114～514)"
+	desc = "膨張率400%！？き、金玉まで！？"
+
+	enable = {
+		original_tag = POR
+		OR = {
+			has_country_flag = POR_ANNYUI_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = POR_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = ANNYUI		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		por_3
+		por_3_4
+		por_3_2
+		por_1
+		por_1_new
+		por_1_1
+		por_3_5
+		por_3_7
+		por_3_8
+		por_3_9
+		por_3_10
+		por_3_11
+		por_3_13
+		por_3_22
+		por_3_24
+		por_3_25
+		por_3_26
+		por_3_30
+		por_3_31
+		por_3_32
+	}
+}
+
+
+
+POR_ONRU_AI = {#民主
+	name = "隠語ロイド爆誕！"
+	desc = "お”お”ぉ”っ”！？"
+
+	enable = {
+		original_tag = POR
+		OR = {
+			has_country_flag = POR_ONRU_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = POR_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = ONRU		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		por_3
+		por_3_4
+		por_3_3
+		por_1
+		por_1_new
+		por_1_1
+		por_3_5
+		por_3_7
+		por_3_8
+		por_3_9
+		por_3_10
+		por_3_11
+		por_3_13
+		por_3_22
+		por_3_24
+		por_3_25
+		por_3_26
+		por_3_30
+		por_3_31
+		por_3_32
+	}
+}

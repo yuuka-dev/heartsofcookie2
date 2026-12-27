@@ -1,0 +1,1475 @@
+﻿add_namespace = new_bra
+
+
+
+
+
+#ssrhmとの友好
+country_event = {
+	id = new_bra.1
+	title = new_bra.1.t
+	desc = new_bra.1.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.1.a
+		ai_chance = { factor = 100 }
+		add_political_power = 150
+		army_experience = 5
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		BRA = { country_event = { id = new_bra.2 days = 1 } }
+		add_ai_strategy = {
+			type = alliance
+			id = BRA
+			value = 200
+			}
+		add_ai_strategy = {
+			type = befriend
+			id = BRA
+			value = 200
+			}
+	}
+				
+				
+	option = {
+		name = new_bra.1.b
+		ai_chance = { factor = 0 }
+		add_political_power = 100
+		army_experience = 100
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		BRA = { country_event = { id = new_bra.3 days = 1 } }
+	}
+				
+}
+
+
+
+
+#ssrhm承諾
+country_event = {
+	id = new_bra.2
+	title = new_bra.2.t
+	desc = new_bra.2.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.2.a
+		army_experience = 50
+		set_country_flag = SSRHM_OK
+	}
+}
+
+
+
+#ssrhm拒否
+country_event = {
+	id = new_bra.3
+	title = new_bra.3.t
+	desc = new_bra.3.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.3.a
+		army_experience = 50
+		create_wargoal = {type = annex_everything target = PRU}	
+	}
+}
+
+
+
+#ビリーとの友好
+country_event = {
+	id = new_bra.4
+	title = new_bra.4.t
+	desc = new_bra.4.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.4.a
+		ai_chance = { factor = 25 }
+		add_political_power = 150
+		army_experience = 5
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		BRA = { country_event = { id = new_bra.5 days = 1 } }
+		add_ai_strategy = {
+			type = alliance
+			id = BRA
+			value = 50
+			}
+		add_ai_strategy = {
+			type = befriend
+			id = BRA
+			value = 50
+			}
+	}
+				
+				
+	option = {
+		name = new_bra.4.b
+		ai_chance = { factor = 75 }
+		add_political_power = 100
+		army_experience = 100
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		BRA = { country_event = { id = new_bra.6 days = 1 } }
+	}
+				
+}
+
+
+
+#ビリー承諾
+country_event = {
+	id = new_bra.5
+	title = new_bra.5.t
+	desc = new_bra.5.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.5.a
+		army_experience = 50
+		set_country_flag = RETEI_OK
+	}
+}
+
+
+
+#ssrhm拒否
+country_event = {
+	id = new_bra.6
+	title = new_bra.6.t
+	desc = new_bra.6.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.6.a
+		army_experience = 50
+		create_wargoal = {type = annex_everything target = USA}	
+	}
+}
+
+
+
+
+#ボリビアの運命
+country_event = {
+	id = new_bra.7
+	title = new_bra.7.t
+	desc = new_bra.7.d
+	picture = GFX_report_event_polish_tanks_01
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.7.a
+		ai_chance = { factor = 85 }
+		BRA = { country_event = { id = new_bra.8 days = 1 } }
+	}
+				
+				
+	option = {
+		name = new_bra.7.b
+		ai_chance = { factor = 15 }
+		BRA = { country_event = { id = new_bra.9 days = 1 } }
+	}
+				
+}
+
+
+
+
+#ボリビア屈服
+country_event = {
+	id = new_bra.8
+	title = new_bra.8.t
+	desc = new_bra.8.d
+	picture = GFX_report_event_polish_tanks_01
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.8.a
+		ai_chance = { factor = 85 }
+		BRA = { puppet = BOL }
+	}
+				
+				
+	option = {
+		name = new_bra.8.b
+		ai_chance = { factor = 15 }
+		annex_country = {
+			target = BOL
+			transfer_troops = yes
+				}
+	}
+				
+}
+
+
+
+
+#ボリビア反抗
+country_event = {
+	id = new_bra.9
+	title = new_bra.9.t
+	desc = new_bra.9.d
+	picture = GFX_report_event_polish_tanks_01
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.9.a
+		ai_chance = { factor = 100 }
+		declare_war_on = {type = annex_everything target = BOL}
+	}
+				
+}
+
+
+
+#レとの同盟
+country_event = {
+	id = new_bra.10
+	title = new_bra.10.t
+	desc = new_bra.10.d
+	picture = GFX_report_event_molotov_signing_pact
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.10.a
+		ai_chance = { factor = 100 }
+		news_event = { hours = 1 id = news2.69 }
+	}
+	
+	
+	option = {
+		name = new_bra.10.b
+		ai_chance = { factor = 0 }
+		BRA = { country_event = { id = new_bra.11 days = 1 } }
+	}
+				
+}
+
+
+
+#レとの同盟、失敗wwww
+country_event = {
+	id = new_bra.11
+	title = new_bra.11.t
+	desc = new_bra.11.d
+	picture = GFX_report_event_molotov_signing_pact
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.11.a
+		create_wargoal = {type = annex_everything target = USA}
+	}
+				
+}
+
+
+#りゅーが姉貴との協力
+country_event = {
+	id = new_bra.12
+	title = new_bra.12.t
+	desc = new_bra.12.d
+	picture = GFX_report_event_molotov_signing_pact
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.12.a
+		add_timed_idea = {idea = hard_work_sp3 days = 90}
+		add_timed_idea = {idea = sisyu_sp days = 60}
+		add_manpower = 400000
+	}
+				
+}
+
+
+
+#ベネズエラへ独立保障
+country_event = {
+	id = new_bra.13
+	title = new_bra.13.t
+	desc = new_bra.13.d
+	picture = GFX_report_event_molotov_signing_pact
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.13.a
+		add_timed_idea = {idea = hard_work_sp3 days = 90}
+			BRA = { diplomatic_relation = {
+					country = VEN
+					relation = guarantee
+					active = yes
+				}
+			}
+			add_ai_strategy = {
+			type = alliance
+			id = BRA
+			value = 500
+			}
+			add_ai_strategy = {
+			type = befriend
+			id = BRA
+			value = 500
+			}
+		}
+				
+}
+
+
+
+#ベネズエラとの協力
+country_event = {
+	id = new_bra.14
+	title = new_bra.14.t
+	desc = new_bra.14.d
+	picture = GFX_report_event_molotov_signing_pact
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.14.a
+		add_timed_idea = {idea = kenkyuu days = 90}
+		}
+				
+}
+
+
+
+#フランスギアナ要求
+country_event = {
+	id = new_bra.15
+	title = new_bra.15.t
+	desc = new_bra.15.d
+	picture = GFX_report_event_soviet_soldiers
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.15.a
+		ai_chance = { factor = 99 }
+		BRA = { country_event = { id = new_bra.16 days = 1 } }
+	}
+				
+				
+	option = {
+		name = new_bra.15.b
+		ai_chance = { factor = 1 }
+		BRA = { country_event = { id = new_bra.17 days = 1 } }
+	}
+				
+}
+
+
+#フランスギアナ承諾
+country_event = {
+	id = new_bra.16
+	title = new_bra.16.t
+	desc = new_bra.16.d
+	picture = GFX_report_event_soviet_soldiers
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.16.a
+		transfer_state = 310
+	}
+				
+			
+}
+
+
+
+#フランスギアナ拒否
+country_event = {
+	id = new_bra.17
+	title = new_bra.17.t
+	desc = new_bra.17.d
+	picture = GFX_report_event_soviet_soldiers
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.17.a
+		add_state_claim = 310
+		create_wargoal = {type = annex_everything target = FRA}
+	}
+				
+			
+}
+
+
+
+
+#イギリスガイアナ要求
+country_event = {
+	id = new_bra.18
+	title = new_bra.18.t
+	desc = new_bra.18.d
+	picture = GFX_report_event_soviet_soldiers
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.18.a
+		ai_chance = { factor = 99 }
+		BRA = { country_event = { id = new_bra.19 days = 1 } }
+	}
+				
+				
+	option = {
+		name = new_bra.18.b
+		ai_chance = { factor = 1 }
+		BRA = { country_event = { id = new_bra.20 days = 1 } }
+	}
+				
+}
+
+
+#イギリスガイアナ承諾
+country_event = {
+	id = new_bra.19
+	title = new_bra.19.t
+	desc = new_bra.19.d
+	picture = GFX_report_event_soviet_soldiers
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.16.a
+		transfer_state = 687
+	}
+				
+			
+}
+
+
+
+#イギリスガイアナ拒否
+country_event = {
+	id = new_bra.20
+	title = new_bra.20.t
+	desc = new_bra.20.d
+	picture = GFX_report_event_soviet_soldiers
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.20.a
+		add_state_claim = 687
+		create_wargoal = {type = annex_everything target = ENG}
+	}
+				
+			
+}
+
+
+
+#キューバへ技術提供
+country_event = {
+	id = new_bra.21
+	title = new_bra.21.t
+	desc = new_bra.21.d
+	picture = GFX_report_event_soviet_soldiers
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.21.a
+		add_timed_idea = {idea = bra_joker_28 days = 365}
+	}
+				
+			
+}
+
+
+#キューバとの共同研究
+country_event = {
+	id = new_bra.22
+	title = new_bra.22.t
+	desc = new_bra.22.d
+	picture = GFX_report_event_soviet_soldiers
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.22.a
+		add_research_slot = 1
+	}
+				
+			
+}
+
+
+
+
+#陣営要求
+country_event = {
+	id = new_bra.23
+	title = new_bra.23.t
+	desc = new_bra.23.d
+	picture = GFX_report_event_partition_of_india
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.23.a
+		ai_chance = { factor = 100 }
+		BRA = { add_to_faction = HOL }
+		BRA = { country_event = { id = new_bra.24 days = 1 } }
+		add_ai_strategy = {
+			type = alliance
+			id = BRA
+			value = 50000
+			}
+			add_ai_strategy = {
+			type = befriend
+			id = BRA
+			value = 50000
+			}
+	}
+				
+				
+	option = {
+		name = new_bra.23.b
+		ai_chance = { factor = 0 }
+		BRA = { country_event = { id = new_bra.25 days = 1 } }
+	}
+				
+}
+
+
+country_event = {
+	id = new_bra.35
+	title = new_bra.23.t
+	desc = new_bra.23.d
+	picture = GFX_report_event_partition_of_india
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.23.a
+		ai_chance = { factor = 100 }
+		BRA = { add_to_faction = BEL }
+		BRA = { country_event = { id = new_bra.36 days = 2 } }
+		add_ai_strategy = {
+			type = alliance
+			id = BRA
+			value = 50000
+			}
+			add_ai_strategy = {
+			type = befriend
+			id = BRA
+			value = 50000
+			}
+	}
+				
+				
+	option = {
+		name = new_bra.23.b
+		ai_chance = { factor = 0 }
+		BRA = { country_event = { id = new_bra.25 days = 1 } }
+	}
+				
+}
+
+#陣営参加
+country_event = {
+	id = new_bra.24
+	title = new_bra.24.t
+	desc = new_bra.24.d
+	picture = GFX_report_event_partition_of_india
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.24.a
+		set_technology = {
+				remi_infantry = 1
+			}
+	}
+				
+			
+}
+
+country_event = {
+	id = new_bra.36
+	title = new_bra.36.t
+	desc = new_bra.24.d
+	picture = GFX_report_event_partition_of_india
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.24.a
+			set_technology = {
+				bel_infantry = 1
+			}
+	}
+				
+			
+}
+
+
+
+#陣営参加拒否
+country_event = {
+	id = new_bra.25
+	title = new_bra.25.t
+	desc = new_bra.25.d
+	picture = GFX_report_event_partition_of_india
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.25.a
+	}
+				
+			
+}
+
+
+
+#フランス・イギリスへ技術提供
+country_event = {
+	id = new_bra.26
+	title = new_bra.26.t
+	desc = new_bra.26.d
+	picture = GFX_report_event_partition_of_india
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.26.a
+		add_timed_idea = {idea = daikon days = 270}
+		add_timed_idea = {idea = green_eye_monster days = 270}
+		add_ai_strategy = {
+			type = alliance
+			id = BRA
+			value = 75
+			}
+			add_ai_strategy = {
+			type = befriend
+			id = BRA
+			value = 75
+			}
+	}
+				
+			
+}
+
+
+
+#オランダの強化
+country_event = {
+	id = new_bra.27
+	title = new_bra.27.t
+	desc = new_bra.27.d
+	picture = GFX_report_event_partition_of_india
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.27.a
+		add_ideas = HOL_powerup1
+		add_ideas = HOL_powerup2
+		add_ideas = HOL_powerup3
+	}
+				
+			
+}
+
+
+
+#アメリカ勝ち-アメリカ側
+country_event = {
+	id = new_bra.28
+	title = new_bra.28.t
+	desc = new_bra.28.d
+	picture = GFX_report_event_partition_of_india
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.28.a
+		add_timed_idea = {idea = bra_win days = 180}
+		
+		URG = {
+			if = { limit = { exists = yes NOT = { is_in_faction_with = BRA } }
+				declare_war_on = {type = annex_everything target = BRA}
+				}
+			}
+			
+		PAR = {
+			if = { limit = { exists = yes NOT = { is_in_faction_with = BRA } }
+				declare_war_on = {type = annex_everything target = BRA}
+				}
+			}
+			
+		CHL = {
+			if = { limit = { exists = yes NOT = { is_in_faction_with = BRA } }
+				declare_war_on = {type = annex_everything target = BRA}
+				}
+			}
+			
+		BOL = {
+			if = { limit = { exists = yes NOT = { is_in_faction_with = BRA } }
+				declare_war_on = {type = annex_everything target = BRA}
+				}
+			}
+			
+		ECU = {
+			if = { limit = { exists = yes NOT = { is_in_faction_with = BRA } }
+				declare_war_on = {type = annex_everything target = BRA}
+				}
+			}
+		BRA = { country_event = { id = new_bra.29 } }
+	}
+				
+			
+}
+
+
+
+#アメリカ勝ち-ブラジル側
+country_event = {
+	id = new_bra.29
+	title = new_bra.29.t
+	desc = new_bra.29.d
+	picture = GFX_report_event_partition_of_india
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.29.a
+		add_timed_idea = {idea = bra_lose days = 180}
+		remove_ideas = bra_hetakuso
+		add_timed_idea = {idea = bra_hetakuso days = 180}
+		news_event = { id = news2.81 }
+		if = { limit = { difficulty > 3 BRA = { is_ai = yes } }
+						create_country_leader = {
+							name = "JOKER姉貴"
+							desc = ""
+							#picture = "joker_veryhard.dds"
+							picture = "GFX_joker"
+							expire = "1965.1.1"
+							ideology = fascism_ideology
+							traits = {
+								bra_veryhard joker_god
+								}
+										}
+				}
+				else = {
+				create_country_leader = {
+					name = "JOKER姉貴"
+					desc = "POLITICS_JOSIP_BROZ_TITO_DESC"
+					picture = "joker13.dds"
+					expire = "1965.1.1"
+					ideology = fascism_ideology
+					traits = {
+						joker
+						}
+					}
+				}
+	}
+				
+			
+}
+
+
+
+
+
+
+#ブラジル勝ち-ブラジル側
+country_event = {
+	id = new_bra.30
+	title = new_bra.30.t
+	desc = new_bra.30.d
+	picture = GFX_report_event_partition_of_india
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.30.a
+		add_timed_idea = {idea = bra_win days = 180}
+		remove_ideas = bra_hetakuso
+		
+		URG = {
+			if = { limit = { exists = yes NOT = { is_in_faction_with = USA } }
+				declare_war_on = {type = annex_everything target = USA}
+				}
+				add_ai_strategy = {
+					type = alliance
+					id = BRA
+					value = 500
+					}
+				add_ai_strategy = {
+					type = befriend
+					id = BRA
+					value = 500
+					}
+					BRA = { add_to_faction = URG }
+				
+			}
+			
+		PAR = {
+			if = { limit = { exists = yes NOT = { is_in_faction_with = USA } }
+				declare_war_on = {type = annex_everything target = USA}
+				}
+				add_ai_strategy = {
+					type = alliance
+					id = BRA
+					value = 500
+					}
+				add_ai_strategy = {
+					type = befriend
+					id = BRA
+					value = 500
+					}
+					BRA = { add_to_faction = PAR }
+			}
+			
+		CHL = {
+			if = { limit = { exists = yes NOT = { is_in_faction_with = USA } }
+				declare_war_on = {type = annex_everything target = USA}
+				}
+				add_ai_strategy = {
+					type = alliance
+					id = BRA
+					value = 500
+					}
+				add_ai_strategy = {
+					type = befriend
+					id = BRA
+					value = 500
+					}
+					BRA = { add_to_faction = CHL }
+			}
+			
+		BOL = {
+			if = { limit = { exists = yes NOT = { is_in_faction_with = USA } }
+				declare_war_on = {type = annex_everything target = USA}
+				}
+				add_ai_strategy = {
+					type = alliance
+					id = BRA
+					value = 500
+					}
+				add_ai_strategy = {
+					type = befriend
+					id = BRA
+					value = 500
+					}
+					BRA = { add_to_faction = BOL }
+			}
+			
+		ECU = {
+			if = { limit = { exists = yes NOT = { is_in_faction_with = USA } }
+				declare_war_on = {type = annex_everything target = USA}
+				}
+				add_ai_strategy = {
+					type = alliance
+					id = BRA
+					value = 500
+					}
+				add_ai_strategy = {
+					type = befriend
+					id = BRA
+					value = 500
+					}
+					BRA = { add_to_faction = ECU }
+			}
+			if = { limit = { difficulty > 3 BRA = { is_ai = yes } }
+						create_country_leader = {
+							name = "BRA_JOKER2"
+							desc = ""
+							#picture = "joker_veryhard.dds"
+							picture = "GFX_joker"
+							expire = "1965.1.1"
+							ideology = fascism_ideology
+							traits = {
+								bra_veryhard joker_god
+								}
+										}
+				}
+				else = {
+				create_country_leader = {
+					name = "BRA_JOKER2"
+					desc = "POLITICS_JOSIP_BROZ_TITO_DESC"
+					picture = "joker7.dds"
+					expire = "1965.1.1"
+					ideology = fascism_ideology
+					traits = {
+						joker_god
+						}
+					}
+				}
+					
+				
+				
+				
+				
+				
+					
+				hidden_effect = {
+				country_event = { id = h_weapon.1 }
+				}
+		USA = { country_event = { id = new_bra.31 } }
+	}
+				
+			
+}
+
+
+
+
+#ブラジル勝ち-アメリカ側
+country_event = {
+	id = new_bra.31
+	title = new_bra.31.t
+	desc = new_bra.31.d
+	picture = GFX_report_event_partition_of_india
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.31.a
+		add_timed_idea = {idea = bra_lose days = 180}
+		news_event = { id = news2.80 }
+	}
+				
+			
+}
+
+
+
+
+#メキシコ-加入検討
+country_event = {
+	id = new_bra.32
+	title = new_bra.32.t
+	desc = new_bra.32.d
+	picture = GFX_report_event_generic_conference
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.32.a
+		ai_chance = { factor = 100 }
+		BRA = { country_event = { id = new_bra.33 } }
+	}
+	
+	option = {
+		name = new_bra.32.b
+		ai_chance = { factor = 0 }
+	}
+				
+			
+}
+
+
+
+#ブラジル-メキシコの加入検討
+country_event = {
+	id = new_bra.33
+	title = new_bra.33.t
+	desc = new_bra.33.d
+	picture = GFX_report_event_generic_conference
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.33.a
+		ai_chance = { factor = 100 }
+		MEX = { dismantle_faction = yes}
+		BRA = { add_to_faction = MEX }
+		BRA = { add_to_faction = CUB }
+		
+		add_country_leader_trait = joker_king
+		MEX = { add_country_leader_trait = trtk2 }
+		remove_country_leader_trait = trtk
+		news_event = { hours = 1 id = news2.71 }
+		
+	}
+	
+	option = {
+		name = new_bra.33.b
+		ai_chance = { factor = 0 }
+	}
+				
+			
+}
+
+
+
+
+#アメリカへ信頼度イベントの通達
+country_event = {
+	id = new_bra.34
+	title = new_bra.34.t
+	desc = new_bra.34.d
+	picture = GFX_report_event_generic_conference
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.34.a
+	}				
+			
+}
+
+
+#バジル密売
+country_event = {
+	id = new_bra.40
+	title = new_bra.40.t
+	desc = new_bra.40.d
+	picture = GFX_event_baji
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.40.a
+		set_technology = {
+			bra_infantry3 = 1
+		}
+		 add_to_variable = { var = bra_point value = -100 }
+		 custom_effect_tooltip = bra_point_100_tt
+	}
+
+	option = {
+		name = new_bra.40.b
+	}	
+			
+}
+
+
+
+#ディシジョンイベント1
+country_event = {
+	id = new_bra.41
+	title = new_bra.41.t
+	desc = new_bra.41.d
+	picture = GFX_report_event_french_resistance_01
+	
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = new_bra.41.a
+		add_to_variable = { var = bra_point value = -33 }
+		custom_effect_tooltip = bra_point_41_tt
+		add_political_power = 150
+	}
+
+	option = {
+		name = new_bra.41.b
+		add_to_variable = { var = bra_point value = 30 }
+		add_political_power = -150
+		custom_effect_tooltip = bra_point_41_2_tt
+	}	
+			
+}
+
+
+
+#ディシジョンイベント2
+country_event = {
+	id = new_bra.42
+	title = new_bra.42.t
+	desc = new_bra.42.d
+	picture = GFX_report_event_indian_famine
+	
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = new_bra.42.a
+		add_to_variable = { var = bra_point value = 50 }
+		add_political_power = -100
+		custom_effect_tooltip = bra_point_41_2_tt
+	}
+			
+}
+
+
+#ディシジョンイベント3　-宝箱
+country_event = {
+	id = new_bra.43
+	title = new_bra.43.t
+	desc = new_bra.43.d
+	picture = GFX_event_takarabako
+	
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = new_bra.43.a
+		add_political_power = 50
+	}
+			
+}
+
+
+#ディシジョンイベント4　-宝箱
+country_event = {
+	id = new_bra.44
+	title = new_bra.43.t
+	desc = new_bra.43.d
+	picture = GFX_event_takarabako
+	
+	
+	is_triggered_only = yes
+
+	
+	option = {
+	name = new_bra.44.a
+		if = { limit = { has_tech = infantry_weapons2 }
+			set_technology = {
+				improved_infantry_weapons = 1
+			}
+		}
+		else_if = { limit = { NOT = { has_tech = infantry_weapons2 } }
+			set_technology = {
+				infantry_weapons2 = 1
+			}
+		}
+		else_if = { limit = { has_tech = improved_infantry_weapons }
+			add_political_power = 400
+		}
+	}
+			
+}
+
+
+#ディシジョンイベント5　-宝箱
+country_event = {
+	id = new_bra.45
+	title = new_bra.43.t
+	desc = new_bra.43.d
+	picture = GFX_event_takarabako
+	
+	
+	is_triggered_only = yes
+
+	
+	option = {
+	name = new_bra.45.a
+		add_political_power = 2
+	}
+			
+}
+
+
+
+#ディシジョンイベント6
+country_event = {
+	id = new_bra.46
+	title = new_bra.46.t
+	desc = new_bra.46.d
+	picture = GFX_report_event_tur_ataturk_death
+	
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = new_bra.46.a
+		add_to_variable = { var = bra_point value = 150 }
+		custom_effect_tooltip = bra_point_46_tt
+		add_political_power = 300
+	}
+
+	option = {
+		name = new_bra.46.b
+		add_research_slot = 1
+	}	
+			
+}
+
+
+
+#ディシジョンイベント7
+country_event = {
+	id = new_bra.47
+	title = new_bra.47.t
+	desc = new_bra.47.d
+	picture = GFX_report_event_tur_ataturk_death
+	
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = new_bra.47.a
+		add_to_variable = { var = bra_point value = -75 }
+		custom_effect_tooltip = bra_point_47_tt
+	}
+
+	option = {
+		name = new_bra.47.b
+		add_political_power = -300
+	}	
+			
+}
+
+
+#ディシジョンイベント8
+country_event = {
+	id = new_bra.48
+	title = new_bra.48.t
+	desc = new_bra.48.d
+	picture = GFX_report_event_spr_poum_militia
+	
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = new_bra.48.a
+		add_to_variable = { var = bra_point value = 75 }
+		custom_effect_tooltip = bra_point_48_tt
+	}
+
+	option = {
+		name = new_bra.48.b
+		add_to_variable = { var = bra_point value = -50 }
+		custom_effect_tooltip = bra_point_48_2_tt
+		add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 30000}
+		add_timed_idea = {idea = hard_work_sp2 days = 90}
+		add_manpower = 180000
+		
+		army_experience = 1000
+		navy_experience = 1000
+		air_experience = 1000
+	}	
+			
+}
+
+
+
+
+
+#ディシジョンイベント9
+country_event = {
+	id = new_bra.49
+	title = new_bra.49.t
+	desc = new_bra.49.d
+	picture = GFX_report_event_soldiers_marching
+	
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = new_bra.49.a
+		add_to_variable = { var = bra_point value = 75 }
+		custom_effect_tooltip = bra_point_48_tt
+	}
+
+	option = {
+		name = new_bra.49.b
+		army_experience = 2500
+		navy_experience = 2500
+		air_experience = 2500
+	}	
+			
+}
+
+
+#ディシジョンイベント10
+country_event = {
+	id = new_bra.50
+	title = new_bra.50.t
+	desc = new_bra.50.d
+	picture = GFX_report_event_hol_prins_bernhard
+	
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = new_bra.50.a
+		add_political_power = 150
+	}
+			
+}
+
+
+
+#クラピー放棄
+country_event = {
+	id = new_bra.100
+	title = new_bra.100.t
+	desc = new_bra.100.d
+	picture = GFX_event_crown
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_bra.100.a
+		
+		add_to_variable = { var = bra_point value = 99999 }
+		
+	}				
+			
+}

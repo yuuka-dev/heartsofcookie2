@@ -1,0 +1,5 @@
+BNK	= "countries/Bnkrg.txt"
+IKD	= "countries/Ikeda.txt"
+ESK	= "countries/Esuka.txt"
+JKM	= "countries/Jikomujun.txt"
+SPH	= "countries/SpainHirano.txt"

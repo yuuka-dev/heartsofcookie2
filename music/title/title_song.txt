@@ -1,0 +1,233 @@
+music_station = "Titlesong"
+
+
+
+music = {
+	song = "The Night Out☆.madeon remix"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Cookie_Ascension"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "DJ Beast Got Ass Fallin' In Love☆"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Never あっMind☆"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Watch He.vanvox"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "CollaborationNew Years Dreams 2018 YARIMASUNE"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "CollaborationNew Years Dreams 2019 Homo Disco"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "crimson"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Fireball☆"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "HALLOWEEN PARTY"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "PlasticookieAdventure"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "INM Hardstyle"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Kubotite Umainer"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Pump inm Up"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "クッキー10周年クッキー10thメドレー音MAD"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Minm ControlZunboy"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "恋愛レボリューション21☆"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "マリアリ的接吻生活"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "RUマ淫 乱 テディベア"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "ダーティダンス淫 乱 テディベア"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "星空(宇月幸成)"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "鋼鉄雄心神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "USAO Chariot"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}

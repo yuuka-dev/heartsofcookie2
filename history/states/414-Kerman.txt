@@ -1,0 +1,26 @@
+
+state={
+	id=414
+	name="STATE_414"
+	manpower = 2486013
+	
+	state_category = megalopolis2
+
+	history={
+		owner = BNK
+		buildings = {
+			infrastructure = 8
+			arms_factory = 10
+			industrial_complex = 12
+		}
+		victory_points = {
+			10913 1 
+		}
+		add_core_of = BNK
+	}
+
+	provinces={
+		1986 7990 10759 10890 10913 11249 12739 12809 12852 12895 
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,3447 @@
+focus_tree = {
+	id = ymn_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = RAJ
+		}
+	}
+	
+	default = no
+
+	
+	focus = {
+		id = ymn_1
+		icon = GFX_goal_generic_major_war
+		available = {
+			
+		}
+		bypass = {
+			OR = {
+			NOT = { country_exists = YUN }
+			NOT = { has_country_leader = { name = "YMN姉貴" } }
+			}
+		}
+		x = 1
+		y = 0
+		cost = 8
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = YUN}
+			325 = { add_claim_by = RAJ }
+			747 = { add_claim_by = RAJ }
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_2
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = ymn_1 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+			OR = {
+			NOT = { country_exists = GXC }
+			NOT = { has_country_leader = { name = "YMN姉貴" } }
+			}
+		}
+		relative_position_id = ymn_1
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = GXC}
+			599 = { add_claim_by = RAJ }
+			594 = { add_claim_by = RAJ }
+			592 = { add_claim_by = RAJ }
+			593 = { add_claim_by = RAJ }
+			591 = { add_claim_by = RAJ }
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = ymn_3
+		icon = GFX_focus_research
+		text = extra_tech_slot_mob
+		prerequisite = { focus = ymn_2 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_2
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = ymn_4
+		icon = GFX_goal_continuous_non_factory_construct
+		text = ENG_old12
+		prerequisite = { focus = ymn_3 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_3
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_5
+		icon = GFX_focus_generic_japanese_imperial_glory
+		#text = ENG_old12
+		prerequisite = { focus = ymn_2 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+			NOT = { has_country_leader = { name = "YMN姉貴" } }
+		}
+		relative_position_id = ymn_2
+		x = 0
+		y = 3
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ymn_5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ymn_6
+		icon = GFX_goal_generic_construct_military
+		#text = ENG_old12
+		prerequisite = { focus = ymn_2 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_2
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CHI
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = BNK
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = SIK
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = ymn_7
+		icon = GFX_goal_knn
+		#text = ENG_old12
+		prerequisite = { focus = ymn_6 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+			NOT = { has_country_leader = { name = "YMN姉貴" } }
+		}
+		relative_position_id = ymn_6
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 150
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_8
+		icon = GFX_goal_nfalc1
+		#text = ENG_old12
+		prerequisite = { focus = ymn_5 }
+		mutually_exclusive = { focus = ymn_9 }
+		available = {
+			
+		}
+		bypass = {
+			NOT = { has_country_leader = { name = "YMN姉貴" } }
+		}
+		relative_position_id = ymn_5
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			army_experience = 150
+		}
+	}
+	
+	
+	focus = {
+		id = ymn_9
+		icon = GFX_goal_yaju
+		#text = ENG_old12
+		prerequisite = { focus = ymn_5 }
+		mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+			NOT = { has_country_leader = { name = "YMN姉貴" } }
+		}
+		relative_position_id = ymn_5
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 75
+			army_experience = 50
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+
+	
+	focus = {
+		id = ymn_10
+		icon = GFX_focus_research
+		text = extra_tech_slot_mob
+		prerequisite = { focus = ymn_9 focus = ymn_8 }
+		#prerequisite = { }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_8
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	
+	
+	
+################################################
+
+
+
+	
+	focus = {
+		id = komugiko_1
+		icon = GFX_goal_komugiko
+		available = {
+		}
+		bypass = {
+		}
+		x = 10
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = komugiko_2
+		icon = GFX_goal_generic_construct_mil_factory
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = komugiko_1 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = komugiko_1
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = komugiko_3
+		icon = GFX_goal_generic_construct_civ_factory
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = komugiko_2 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = komugiko_2
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = komugiko_4
+		icon = GFX_goal_generic_consumer_goods
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = komugiko_3 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = komugiko_3
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = GER_mz6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = komugiko_5
+		icon = GFX_goal_continuous_def_against_influence
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = komugiko_3 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = komugiko_3
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = komugiko_5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = komugiko_6
+		icon = GFX_goal_generic_army_doctrines
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = komugiko_1 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = komugiko_1
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = komugiko_7
+		icon = GFX_goal_generic_army_artillery
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = komugiko_6 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = komugiko_6
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = komugiko_7
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 2
+				category = artillery
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = komugiko_8
+		icon = GFX_goal_generic_allies_build_infantry
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = komugiko_7 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = komugiko_7
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = komugiko_8
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+##########################################################################	
+	focus = {
+		id = gyuunyuu_1
+		icon = GFX_goal_gyuunyuu
+		available = {
+		}
+		bypass = {
+		}
+		x = 18
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = naval_doctrine
+			}
+		}	
+	}
+	
+	
+	
+	focus = {
+		id = gyuunyuu_2
+		icon = GFX_goal_generic_construct_naval_dockyard
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = gyuunyuu_1 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = gyuunyuu_1
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = dockyard
+					level = 12
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuunyuu_3
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = gyuunyuu_1 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = gyuunyuu_1
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = naval_doctrine
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = gyuunyuu_4
+		icon = GFX_goal_generic_wolf_pack
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = gyuunyuu_2 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = gyuunyuu_2
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = gyuunyuu_4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = gyuunyuu_5
+		icon = GFX_goal_generic_amphibious_assault
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = gyuunyuu_4 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = gyuunyuu_4
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = naval_base
+					level = 3
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = naval_base
+					level = 3
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = naval_base
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuunyuu_6
+		icon = GFX_goal_generic_navy_submarine
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = gyuunyuu_3 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = gyuunyuu_3
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = ss_tech
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuunyuu_7
+		icon = GFX_goal_generic_navy_battleship
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = gyuunyuu_6 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = gyuunyuu_6
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			navy_experience = 25
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = gyuunyuu_8
+		icon = GFX_goal_generic_navy_carrier
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = gyuunyuu_6 }
+		#prerequisite = { focus = ymn_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = gyuunyuu_6
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			navy_experience = 25
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cv_tech
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = shisou_1
+		icon = GFX_goal_shisou
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = gyuunyuu_5 focus = komugiko_8 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = komugiko_8
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			army_experience = 100
+		}
+	}
+	
+	
+	
+	focus = {
+		id = shisou_2
+		icon = GFX_goal_generic_axis_build_infantry
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_1 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_1
+		x = -4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			army_experience = 50
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = shisou_3
+		icon = GFX_goal_generic_air_doctrine
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_1 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_1
+		x = 4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = shisou_4
+		icon = GFX_goal_generic_army_tanks
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_2 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_2
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = shisou_5
+		icon = GFX_focus_generic_little_entente
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_2 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_2
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = shisou_5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = shisou_6
+		icon = GFX_goal_continuous_armor_production
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_4 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_4
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = shisou_6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = shisou_7
+		icon = GFX_focus_generic_tank_production
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_4 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_4
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = shisou_7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = shisou_8
+		icon = GFX_focus_eng_expose_the_belly_of_the_bear
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_5 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_5
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = shisou_8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = shisou_11
+		icon = GFX_goal_generic_air_fighter
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_3 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_3
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = shisou_12
+		icon = GFX_goal_generic_air_bomber
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_3 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_3
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = shisou_13
+		icon = GFX_goal_generic_air_fighter2
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_11 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_11
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = shisou_13
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = shisou_14
+		icon = GFX_goal_generic_air_naval_bomber
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_11 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_11
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = shisou_14
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = shisou_15
+		icon = GFX_goal_generic_air_production
+		#text = extra_tech_slot_mob
+		prerequisite = { focus = shisou_12 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_12
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = shisou_15
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = shisou_16
+		icon = GFX_focus_wonderweapons
+		text = nuclear_effort_mob
+		prerequisite = { focus = shisou_12 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = shisou_12
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 0.5
+				category = nuclear
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = ymn_n1
+		icon = GFX_goal_generic_demand_territory
+		#text = nuclear_effort_mob
+		#prerequisite = { focus = shisou_12 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		#relative_position_id = shisou_12
+		x = 38
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	
+	
+	focus = {
+		id = ymn_n2
+		icon = GFX_focus_generic_self_management
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n1 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = gyuukomu_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n1
+		x = -10
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 250
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	
+	focus = {
+		id = ymn_n3
+		icon = GFX_goal_ymn
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n2 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = ymn_n5 focus = ymn_n4 focus = ymn_n6}
+		available = {
+			has_completed_focus = ymn_7
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n2
+		x = -4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_country_leader = { name = "RAJ_YMN_KAI1" desc = "POLITICS_LORD_LINLITHGOW_DESC" picture = "ymnkai.dds" expire = "1965.1.1" ideology = nazism traits = { ymn ymnkai } }
+			
+			
+			
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 50600
+			}
+			else = {
+				remove_unit_leader = 600
+				}
+			create_field_marshal = {name = "RAJ_YMN_KAI2" portrait_path = GFX_portrait_RAJ_ymnkai1 traits = {offensive_doctrine} skill = 84
+			attack_skill = 81
+			defense_skill = 74
+			planning_skill = 65
+			logistics_skill = 61}		
+			hidden_effect = {
+			country_event = { id = h_weapon.1 }
+			set_country_flag = ymn_shinka
+			}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = ymn_n4
+		icon = GFX_goal_ymn2
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n2 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = ymn_n5 focus = ymn_n6 focus = ymn_n3}
+		available = {
+			has_completed_focus = ymn_8
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n2
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_country_leader = { name = "RAJ_YMN_KAI3" desc = "POLITICS_LORD_LINLITHGOW_DESC" picture = "ymnkai2.dds" expire = "1965.1.1" ideology = nazism traits = { ymnkai2 } }
+			
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 50600
+			}
+			else = {
+				remove_unit_leader = 600
+				}
+			create_field_marshal = {name = "RAJ_YMN_KAI4" portrait_path = GFX_portrait_RAJ_ymnkai2 traits = {offensive_doctrine} skill = 84
+			attack_skill = 89
+			defense_skill = 89
+			planning_skill = 76
+			logistics_skill = 75}
+			hidden_effect = {
+			country_event = { id = h_weapon.1 }
+			set_country_flag = ymn_shinka
+				}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = ymn_n5
+		icon = GFX_goal_ymn3
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n2 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = ymn_n6 focus = ymn_n4 focus = ymn_n3}
+		available = {
+			has_completed_focus = ymn_7
+			has_completed_focus = ymn_8
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n2
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_country_leader = { name = "RAJ_YMN_KAI5" desc = "POLITICS_LORD_LINLITHGOW_DESC" picture = "ymnkai3.dds" expire = "1965.1.1" ideology = nazism traits = { ymnkai3 } }
+			
+			
+			
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 50600
+			}
+			else = {
+				remove_unit_leader = 600
+				}
+			create_field_marshal = {name = "RAJ_YMN_KAI6" portrait_path = GFX_portrait_RAJ_ymnkai3 traits = {offensive_doctrine} skill = 84
+			attack_skill = 85
+			defense_skill = 84
+			planning_skill = 81
+			logistics_skill = 83}		
+			hidden_effect = {
+			country_event = { id = h_weapon.1 }
+			set_country_flag = ymn_shinka
+			}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = ymn_n6
+		icon = GFX_goal_ymn4
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n2 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = ymn_n5 focus = ymn_n4 focus = ymn_n3}
+		available = {
+			has_completed_focus = ymn_9
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n2
+		x = 4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_country_leader = { name = "RAJ_YMN_KAI7" desc = "POLITICS_LORD_LINLITHGOW_DESC" picture = "ymnkai4.dds" expire = "1965.1.1" ideology = nazism traits = { ymnkai4 } }
+			
+			
+			
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 50600
+			}
+			else = {
+				remove_unit_leader = 600
+				}
+			create_field_marshal = {name = "RAJ_YMN_KAI8" portrait_path = GFX_portrait_RAJ_ymnkai4 traits = {offensive_doctrine} skill = 84
+			attack_skill = 95
+			defense_skill = 54
+			planning_skill = 76
+			logistics_skill = 71}		
+			hidden_effect = {
+			country_event = { id = h_weapon.1 }
+			set_country_flag = ymn_shinka
+			}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = ymn_n7
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n3 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n5 focus = ymn_n4 focus = ymn_n3}
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n3
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ymn_n7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ymn_n8
+		icon = GFX_focus_RAJ_indian_gentlemen_offcers
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n4 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n5 focus = ymn_n4 focus = ymn_n3}
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n4
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ymn_n8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_n9
+		icon = GFX_focus_generic_diplomatic_treaty
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n7 focus = ymn_n8 }
+		#prerequisite = { focus = ymn_n8 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n5 focus = ymn_n4 focus = ymn_n3}
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n7
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			remove_ideas = raj_noukou
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_n10
+		icon = GFX_focus_RAJ_indian_gurkhas
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n5 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n5 focus = ymn_n4 focus = ymn_n3}
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n5
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ymn_n10
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ymn_n11
+		icon = GFX_focus_RAJ_indianisation_of_army
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n6 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n5 focus = ymn_n4 focus = ymn_n3}
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n6
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ymn_n11
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ymn_n12
+		icon = GFX_focus_RAJ_seek_help_from_germany
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n10 focus = ymn_n11 }
+		#prerequisite = { focus = ymn_n11 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n5 focus = ymn_n4 focus = ymn_n3}
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n10
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			remove_ideas = raj_noukou
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_n13
+		icon = GFX_focus_jap_showa_restoration
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n2 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n5 focus = ymn_n4 focus = ymn_n3}
+		available = {
+			JAP = { has_war_with = CHI }
+			has_war = no
+			CHI = { is_faction_leader = yes }
+		}
+		bypass = {
+			OR = {
+			CHI = { is_puppet = yes }
+			JAP = { is_puppet = yes }
+			NOT = { country_exists = CHI }
+			NOT = { country_exists = JAP }
+			OR = { 
+				has_global_flag = jyunko_flag
+				has_global_flag = jyunko_flag2
+				has_global_flag = STMI_flag
+				}
+			has_war_with = CHI
+			
+			}
+		}
+		relative_position_id = ymn_n2
+		x = 0
+		y = 2
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = CHI}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = ymn_n14
+		icon = GFX_focus_chi_collaboration_with_the_japanese
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n13 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n5 focus = ymn_n4 focus = ymn_n3}
+		available = {
+			JAP = { has_war_with = CHI }
+		}
+		bypass = {
+			OR = {
+			has_war = no
+			JAP = { has_war = no }
+			}
+		}
+		relative_position_id = ymn_n13
+		x = 0
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = gyokusai_sp days = 60} 
+			add_timed_idea = {idea = sisyu_sp days = 60} 
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ymn_n15
+		icon = GFX_goal_generic_alliance
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n14 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = ymn_n16 }
+		available = {
+			is_in_faction = no
+			is_puppet = no
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n14
+		x = -4
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_faction = "YMN_FACTION"
+			remove_ideas = kodoku2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_n17
+		icon = GFX_goal_generic_military_sphere
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n15 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n15
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ymn_n17
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ymn_n18
+		icon = GFX_goal_generic_secret_weapon
+		text = secret_weapons_mob
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n15 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n15
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = ymn_n19
+		icon = GFX_goal_generic_oil_refinery
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n18 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n18
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_state = { add_resource = { type = rubber amount = 20 }}
+			random_owned_state = { add_resource = { type = oil amount = 20 }}
+			random_owned_state = { add_resource = { type = aluminium amount = 20 }}
+		}
+	}
+	
+	focus = {
+		id = ymn_n21
+		icon = GFX_focus_chi_army_reform
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n18 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n18
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ymn_n21
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ymn_n22
+		icon = GFX_focus_generic_industry_3
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n21 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n21
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_n23
+		icon = GFX_focus_hol_united_netherlands
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n21 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n21
+		x = -5
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			army_experience = 150
+			air_experience = 150
+			navy_experience = 150
+		}
+	}
+	
+	focus = {
+		id = ymn_n24
+		icon = GFX_goal_continuous_reduce_training_time
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n23 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n23
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1
+				uses = 1
+				technology = paratroopers
+				technology = paratroopers2
+				technology = marines
+				technology = marines2
+				technology = tech_mountaineers
+				technology = tech_mountaineers2
+			}
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 2
+				uses = 3
+				category = infantry_weapons
+				category = artillery
+			}
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				ahead_reduction = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	focus = {
+		id = ymn_n25
+		icon = GFX_goal_continuous_suppression
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n23 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n23
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 350
+			add_stability = 0.50
+			add_war_support = 0.50
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = ymn_n26
+		icon = GFX_focus_generic_army_tanks2
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n21 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n21
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				ahead_reduction = 1
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = ymn_n27
+		icon = GFX_goal_generic_major_war
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n26 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+			country_exists = BNK
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n26
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = BNK}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_n28
+		icon = GFX_focus_attack_japan
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n26 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+			country_exists = JAP
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n26
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = JAP}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = ymn_n29
+		icon = GFX_focus_attack_britain
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n26 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+			country_exists = ENG
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n26
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = ENG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+###############################################################################	
+	focus = {
+		id = ymn_n16
+		icon = GFX_goal_yaju
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n14 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = ymn_n15 }
+		available = {
+			is_in_faction = no
+			is_puppet = no
+		}
+		bypass = {
+			is_in_faction_with = JAP
+		}
+		relative_position_id = ymn_n14
+		x = 4
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			JAP = { country_event = { id = new_RAJ.1 days = 1 } }
+			
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_n30
+		icon = GFX_goal_generic_major_war
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n16 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+			country_exists = SIK
+			SIK = { is_in_faction = no }
+		}
+		bypass = {
+			OR = {
+			NOT = { country_exists = SIK }
+			SIK = { is_puppet = yes }
+			}
+		}
+		relative_position_id = ymn_n16
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = SIK}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = ymn_n31
+		icon = GFX_goal_generic_neutrality_focus
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n30 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n30
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ymn_n31
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_n32
+		icon = GFX_goal_generic_production
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n30 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n30
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ymn_n32
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ymn_n33
+		icon = GFX_focus_generic_strike_at_democracy1
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n16 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n16
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			custom_effect_tooltip = ymn_n33_tt
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_n34
+		icon = GFX_focus_generic_license_production
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n33 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n33
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = SOV_highpower
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+
+	
+	
+	focus = {
+		id = ymn_n36
+		icon = GFX_focus_generic_japanese_imperial_glory
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n33 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n33
+		x = 4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ymn_n36
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		
+	}
+	
+	
+	focus = {
+		id = ymn_n37
+		icon = GFX_focus_jap_zero
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n33 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n33
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			set_rule = { can_use_kamikaze_pilots = yes }
+		}
+	}
+	
+	
+	focus = {
+		id = ymn_n38
+		icon = GFX_goal_generic_national_unity
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n37 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+			is_in_faction_with = JAP
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n37
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = cas_bomber
+			}
+			add_tech_bonus = {
+				name = jet_rocket_bonus
+				ahead_reduction = 0.5
+				uses = 2
+				category = rocketry
+				category = jet_technology
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ymn_n39
+		icon = GFX_focus_attack_britain
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n38 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+			country_exists = ENG
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n38
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = ENG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = ymn_n40
+		icon = GFX_goal_generic_military_deal
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n38 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+			country_exists = SOV
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n38
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = SOV}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+#############################################################################
+
+
+
+
+	focus = {
+		id = gyuukomu_1
+		icon = GFX_focus_generic_self_management
+		#text = nuclear_effort_mob
+		prerequisite = { focus = ymn_n1 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = ymn_n2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = ymn_n1
+		x = 10
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			country_event = { id = new_RAJ.3 days = 0 }
+			if = { limit = { has_idea = ymn_5 }
+				remove_ideas = ymn_5
+				}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = gyuukomu_2
+		icon = GFX_goal_generic_scientific_exchange
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_1 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_1
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}	
+			remove_ideas = kodoku2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_3
+		icon = GFX_goal_komugiko
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_2 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_2
+		x = -5
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 250
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_4
+		icon = GFX_goal_gyuunyuu
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_2 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_2
+		x = 5
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 250
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_5
+		icon = GFX_goal_generic_construct_mil_factory
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_3 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_3
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = gyuukomu_6
+		icon = GFX_focus_generic_license_production
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_3 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_3
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = SOV_highpower
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_7
+		icon = GFX_goal_generic_construct_civ_factory
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_5 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_5
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = industrial_complex
+					level = 7
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = industrial_complex
+					level = 7
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_8
+		icon = GFX_goal_generic_construct_civilian
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_5 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_5
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 2
+				uses = 3
+				category = industry
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = gyuukomu_9
+		icon = GFX_goal_generic_army_doctrines
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_6 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_6
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			army_experience = 150
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_10
+		icon = GFX_goal_generic_army_tanks
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_6 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_6
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 0.75
+				uses = 3
+				category = armor
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = gyuukomu_11
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_4 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_4
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_12
+		icon = GFX_goal_generic_navy_cruiser
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_4 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_4
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_13
+		icon = GFX_goal_generic_navy_carrier
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_11 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_11
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			navy_experience = 150
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cv_tech
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_14
+		icon = GFX_goal_generic_construct_naval_dockyard
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_11 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_11
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = dockyard
+					level = 7
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = dockyard
+					level = 7
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_15
+		icon = GFX_goal_generic_CAS
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_12 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_12
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				ahead_reduction = 2
+				uses = 2
+				category = cas_bomber
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_16
+		icon = GFX_goal_generic_air_doctrine
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_12 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_12
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_17
+		icon = GFX_focus_hol_the_foundations_of_defense
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_2 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = ymn_n16 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_2
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			country_event = { id = new_RAJ.4 days = 0 }
+			set_rule = {
+				can_create_factions = yes
+				}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_18
+		icon = GFX_goal_ymn
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_17 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = gyuukomu_19 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_17
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			remove_ideas = raj_noukou
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 50600
+			}
+			else = {
+				remove_unit_leader = 600
+				}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_19
+		icon = GFX_goal_generic_demand_territory
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_17 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = gyuukomu_18 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_17
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			remove_ideas = warusou
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = gyuukomu_20
+		icon = GFX_goal_generic_dangerous_deal
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_18 focus = gyuukomu_19 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_18 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_18
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = gyuukomu_20
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = gyuukomu_21
+		icon = GFX_goal_shisou
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_20 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_18 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_20
+		x = -4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_22
+		icon = GFX_goal_generic_major_alliance
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_21 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_18 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_21
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = gyuukomu_22
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_23
+		icon = GFX_goal_generic_political_pressure
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_21 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_18 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_21
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = gyuukomu_23
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = gyuukomu_24
+		icon = GFX_focus_attack_china
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_22 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_18 }
+		available = {
+			country_exists = CHI
+			has_war = no
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_22
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = CHI}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = gyuukomu_25
+		icon = GFX_focus_chi_army_reform
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_20 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_18 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_20
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = gyuukomu_25
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_26
+		icon = GFX_focus_usa_escort_fighters
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_25 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_18 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_25
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = gyuukomu_26
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_27
+		icon = GFX_focus_attack_soviet
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_26 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = gyuukomu_28 }
+		available = {
+			country_exists = SOV
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_26
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = SOV}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = gyuukomu_28
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_26 }
+		#prerequisite = { focus = komugiko_8 }
+		mutually_exclusive = { focus = gyuukomu_27 }
+		available = {
+			country_exists = BNK
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_26
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = BNK}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_29
+		icon = GFX_goal_generic_intelligence_exchange
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_20 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_27 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_20
+		x = 4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = gyuukomu_29
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_30
+		icon = GFX_goal_generic_secret_weapon
+		text = secret_weapons_mob
+		prerequisite = { focus = gyuukomu_29 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_27 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_29
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_31
+		icon = GFX_goal_generic_trade
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_29 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_27 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_29
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = gyuukomu_31
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_32
+		icon = GFX_focus_attack_britain
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_31 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_27 }
+		available = {
+			country_exists = ENG
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_31
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = ENG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = gyuukomu_33
+		icon = GFX_focus_attack_japan
+		#text = nuclear_effort_mob
+		prerequisite = { focus = gyuukomu_31 }
+		#prerequisite = { focus = komugiko_8 }
+		#mutually_exclusive = { focus = gyuukomu_27 }
+		available = {
+			country_exists = JAP
+		}
+		bypass = {
+		}
+		relative_position_id = gyuukomu_31
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = JAP}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}

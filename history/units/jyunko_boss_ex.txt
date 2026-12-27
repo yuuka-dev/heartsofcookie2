@@ -1,0 +1,106 @@
+﻿division_template = {
+				name = "虫ケラを殺す為の単純な師団" 
+
+				regiments = {
+					jnk_inf = { x = 0 y = 0 }
+					jnk_inf = { x = 0 y = 1 }
+					jnk_inf = { x = 0 y = 2 }
+					jnk_inf = { x = 0 y = 3 }
+					jnk_inf = { x = 0 y = 4 }
+					
+					jnk_inf = { x = 1 y = 0 }
+					jnk_inf = { x = 1 y = 1 }
+					jnk_inf = { x = 1 y = 2 }
+					jnk_inf = { x = 1 y = 3 }
+					jnk_inf = { x = 1 y = 4 }
+					
+					jnk_inf = { x = 2 y = 0 }
+					jnk_inf = { x = 2 y = 1 }
+					jnk_inf = { x = 2 y = 2 }
+					jnk_inf = { x = 2 y = 3 }
+					jnk_inf = { x = 2 y = 4 }
+					
+					jnk_inf = { x = 3 y = 0 }
+					jnk_inf = { x = 3 y = 1 }
+					jnk_inf = { x = 3 y = 2 }
+					
+					super_heavy_sp_anti_air_brigade = { x = 4 y = 0 }
+					super_heavy_sp_anti_air_brigade = { x = 4 y = 1 }
+					super_heavy_sp_anti_air_brigade = { x = 4 y = 2 }
+					super_heavy_sp_anti_air_brigade = { x = 4 y = 3 }
+				}
+				support = {	
+							}
+			}
+
+units = {
+	division = {
+		name = "虫ケラを殺す為の単純な師団"
+		location = 11913
+		division_template = "虫ケラを殺す為の単純な師団"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "虫ケラを殺す為の単純な師団"
+		location = 11913
+		division_template = "虫ケラを殺す為の単純な師団"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "虫ケラを殺す為の単純な師団"
+		location = 11913
+		division_template = "虫ケラを殺す為の単純な師団"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "虫ケラを殺す為の単純な師団"
+		location = 11913
+		division_template = "虫ケラを殺す為の単純な師団"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "虫ケラを殺す為の単純な師団"
+		location = 11913
+		division_template = "虫ケラを殺す為の単純な師団"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "虫ケラを殺す為の単純な師団"
+		location = 11913
+		division_template = "虫ケラを殺す為の単純な師団"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "虫ケラを殺す為の単純な師団"
+		location = 11913
+		division_template = "虫ケラを殺す為の単純な師団"
+		start_experience_factor = 1
+	}
+	division = {
+		name = "虫ケラを殺す為の単純な師団"
+		location = 11913
+		division_template = "虫ケラを殺す為の単純な師団"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "虫ケラを殺す為の単純な師団"
+		location = 11913
+		division_template = "虫ケラを殺す為の単純な師団"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "虫ケラを殺す為の単純な師団"
+		location = 11913
+		division_template = "虫ケラを殺す為の単純な師団"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+}

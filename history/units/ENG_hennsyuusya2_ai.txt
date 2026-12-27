@@ -1,0 +1,321 @@
+﻿
+division_template = {
+	name = "プロットマスター"
+
+	regiments = {
+		hensyuusya2 = { x = 0 y = 0 }
+		hensyuusya2 = { x = 0 y = 1 }
+		hensyuusya2 = { x = 0 y = 2 }
+		hensyuusya2 = { x = 0 y = 3 }
+		hensyuusya2 = { x = 0 y = 4 }
+					
+		hensyuusya2 = { x = 1 y = 0 }
+		hensyuusya2 = { x = 1 y = 1 }
+		hensyuusya2 = { x = 1 y = 2 }
+		hensyuusya2 = { x = 1 y = 3 }
+		hensyuusya2 = { x = 1 y = 4 }
+					
+		hensyuusya2 = { x = 2 y = 0 }
+		hensyuusya2 = { x = 2 y = 1 }
+		hensyuusya2 = { x = 2 y = 2 }
+		hensyuusya2 = { x = 2 y = 3 }
+		eng_art = { x = 2 y = 4 }
+					
+		eng_art = { x = 3 y = 0 }
+		eng_art = { x = 3 y = 1 }
+		eng_art = { x = 3 y = 2 }
+		
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+       	artillery = { x = 0 y = 1 }
+	}
+	priority = 2
+}
+
+units = {
+	#Aldershot Command
+	division= {	
+		name = "1st プロットマスター"
+		location = 9458
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	division= {	
+		name = "2nd プロットマスター"
+		location = 9458
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	#Scottish Command
+	division= {	
+		name = "51st 'Highland' プロットマスター"
+		location = 3273
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "52nd 'Lowland' プロットマスター"
+		location = 9392
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	#Northern Command
+	division= {	
+		name = "5th プロットマスター Brigade"
+		location = 11297
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "5th プロットマスター"
+		location = 351
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	division= {	
+		name = "50th 'Northumbrian' Motorized Division"
+		location = 9397
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "49th 'West Riding' プロットマスター"
+		location = 11218
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	#Eastern Command
+	division= {	
+		name = "4th プロットマスター"
+		location = 11253
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	division= {	
+		name = "44th 'Home Counties' プロットマスター"
+		location = 11221
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "54th 'East Anglia' プロットマスター"
+		location = 3287
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	#Western Command	
+	division= {	
+		name = "6th プロットマスター Brigade"
+		location = 407
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "42nd 'East Lancashire' プロットマスター"
+		location = 6318
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "53rd 'Welsh' プロットマスター"
+		location = 311
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "55th 'West Lancashire' プロットマスター"
+		location = 6384
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	#Southern Command
+	division= {	
+		name = "Royal プロットマスター"
+		location = 9239
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	division= {	
+		name = "3rd プロットマスター"
+		location = 13070
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	division= {	
+		name = "43rd 'Wessex' プロットマスター"
+		location = 3369
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "48th 'South Midland' プロットマスター"
+		location = 6351
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "1st プロットマスター"
+		location = 9458
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	division= {	
+		name = "2nd プロットマスター"
+		location = 9458
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	#Scottish Command
+	division= {	
+		name = "51st 'Highland' プロットマスター"
+		location = 3273
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "52nd 'Lowland' プロットマスター"
+		location = 9392
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	#Northern Command
+	division= {	
+		name = "プロットマスター"
+		location = 11297
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "5th プロットマスター"
+		location = 351
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	division= {	
+		name = "49th 'West Riding' プロットマスター"
+		location = 11218
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	#Eastern Command
+	division= {	
+		name = "4th プロットマスター"
+		location = 11253
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	division= {	
+		name = "44th 'Home Counties' プロットマスター"
+		location = 11221
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "54th 'East Anglia' プロットマスター"
+		location = 3287
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	#Western Command	
+	division= {	
+		name = "プロットマスター"
+		location = 407
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "42nd 'East Lancashire' プロットマスター"
+		location = 6318
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "53rd 'Welsh' プロットマスター"
+		location = 311
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "55th 'West Lancashire' プロットマスター"
+		location = 6384
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	#Southern Command
+	division= {	
+		name = "プロットマスター"
+		location = 9239
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	division= {	
+		name = "3rd プロットマスター"
+		location = 13070
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+	}
+	division= {	
+		name = "43rd 'Wessex' プロットマスター"
+		location = 3369
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "48th 'South Midland' プロットマスター"
+		location = 6351
+		division_template = "プロットマスター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+
+}

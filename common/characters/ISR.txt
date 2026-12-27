@@ -1,0 +1,556 @@
+characters = {
+	ISR_ALISON = {
+		name = ISR_ALISON
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ISR/alison3.dds"
+			}
+			army = {
+				large = "gfx/leaders/ISR/alison3.dds"
+				small="gfx/interface/ideas/portrait_alison.dds"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = { alison }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = ISR_ALISON
+			
+			available = {
+			}
+			
+			traits = { isr_alison_fact prince_of_terror backroom_backstabber }
+			
+			research_bonus = {
+				HoC_land_doctrine = 0.25
+			}
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = ISR_ALISON2
+			
+			available = {
+				OR = {
+					NOT = { has_completed_focus = isr_ghard2 }
+					has_global_flag = S2_FLAG
+					}
+			}
+			
+			traits = { isr_alison_trait }
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		field_marshal={
+			legacy_id=1700
+			traits = { offensive_doctrine }
+			skill = 81
+			attack_skill = 84
+			defense_skill = 82
+			planning_skill = 85
+			logistics_skill = 85
+		}
+	}
+	ISR_YTR = {
+		name = ISR_YTR
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ISR/ytr.dds"
+			}
+			army = {
+				large = "gfx/leaders/ISR/ytr.dds"
+				small="gfx/interface/ideas/portrait_ytr.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = ISR_YTR
+			
+			available = {
+				OR = {
+					NOT = { has_completed_focus = isr_ghard2 }
+					has_global_flag = S2_FLAG
+					}
+			}
+			
+			traits = { isr_ytr_trait }
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			legacy_id=1701
+			traits = { career_officer }
+			skill = 69
+			attack_skill = 70
+			defense_skill = 71
+			planning_skill = 65
+			logistics_skill = 70
+		}
+	}
+	ISR_RU = {
+		name = ISR_RU
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ISR/ru2.dds"
+			}
+			army = {
+				large = "gfx/leaders/ISR/ru2.dds"
+				small="gfx/interface/ideas/portrait_ru2.dds"
+			}
+		}
+		
+		advisor={
+			cost = 150
+			slot = army_chief
+			idea_token = ISR_army_chief
+			allowed = {
+				original_tag = ISR
+			}
+			traits = {
+				army_chief_offensive_3
+			}
+		}
+		
+		
+		corps_commander={
+			legacy_id=1703
+			traits = { }
+			skill = 75
+			attack_skill = 74
+			defense_skill = 74
+			planning_skill = 70
+			logistics_skill = 72
+		}
+	}
+	ISR_NSDR = {
+		name = ISR_NSDR
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ISR/nsdr.dds"
+			}
+			army = {
+				large = "gfx/leaders/ISR/nsdr.dds"
+				small="gfx/interface/ideas/portrait_nsdr.dds"
+			}
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = ISR_NSDR
+			
+			available = {
+				OR = {
+					NOT = { has_completed_focus = isr_ghard2 }
+					has_global_flag = S2_FLAG
+					}
+			}
+			
+			traits = { isr_nsdr_trait }
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			legacy_id=1702
+			traits = { winter_specialist trickster }
+			skill = 69
+			attack_skill = 68
+			defense_skill = 70
+			planning_skill = 71
+			logistics_skill = 68
+		}
+	}
+	
+	ISR_theorist_1={
+		name=ISR_mob_2
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = theorist
+			idea_token = ISR_theorist_1
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				grand_fleet_proponent
+			}
+		}
+	}
+	
+	ISR_theorist_2={
+		name=ISR_mob_2
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = theorist
+			idea_token = ISR_theorist_2
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				assault_avaition
+			}
+		}
+	}
+	
+	ISR_theorist_3={
+		name=ISR_mob_3
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = theorist
+			idea_token = ISR_theorist_3
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				air_warfare_theorist
+			}
+		}
+	}
+	
+	ISR_theorist_4={
+		name=ISR_mob_4
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = theorist
+			idea_token = ISR_theorist_4
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				mobile_warfare_expert
+			}
+		}
+	}
+	
+	ISR_political_advisor_1={
+		name=ISR_mob_5
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = political_advisor
+			idea_token = ISR_political_advisor_1
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				prince_of_terror
+			}
+		}
+	}
+	
+	ISR_political_advisor_2={
+		name=ISR_mob_6
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = political_advisor
+			idea_token = ISR_political_advisor_2
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				compassionate_gentleman
+			}
+		}
+	}
+	
+	ISR_political_advisor_3={
+		name=ISR_mob_7
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = political_advisor
+			idea_token = ISR_political_advisor_3
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				backroom_backstabber
+			}
+		}
+	}
+	ISR_political_advisor_4={
+		name=ISR_mob_8
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = political_advisor
+			idea_token = ISR_political_advisor_4
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				smooth_talking_charmer
+			}
+		}
+	}
+	ISR_air_chief={
+		name=ISR_mob_9
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = air_chief
+			idea_token = ISR_air_chief
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				air_chief_reform_2
+			}
+		}
+	}
+	ISR_navy_chief={
+		name=ISR_mob_10
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = navy_chief
+			idea_token = ISR_navy_chief
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				navy_chief_decisive_battle_2
+			}
+		}
+	}
+	ISR_army_chief={
+		name=ISR_mob_11
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = army_chief
+			idea_token = ISR_army_chief
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+		}
+	}
+	
+	ISR_high_command_1={
+		name=ISR_mob_12
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = high_command
+			idea_token = ISR_high_command_1
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				army_concealment_3
+			}
+		}
+	}
+	
+	ISR_high_command_2={
+		name=ISR_mob_13
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = high_command
+			idea_token = ISR_high_command_2
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				army_infantry_2
+			}
+		}
+	}
+	
+	ISR_high_command_3={
+		name=ISR_mob_14
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = high_command
+			idea_token = ISR_high_command_3
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				army_commando_2
+			}
+		}
+	}
+	
+	ISR_high_command_4={
+		name=ISR_mob_15
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = high_command
+			idea_token = ISR_high_command_4
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				navy_chief_naval_aviation_3
+			}
+		}
+	}
+	
+	ISR_high_command_5={
+		name=ISR_mob_16
+		portraits={
+			army={
+				small="GFX_portrait_ISR_mob_small"
+			}
+		}
+		advisor={
+			cost = 150
+			slot = high_command
+			idea_token = ISR_high_command_5
+			allowed = {
+				OR = {
+				original_tag = ISR
+				original_tag = IKD
+				}
+			}
+			traits = {
+				air_bomber_interception_2
+			}
+		}
+	}
+	
+	
+	
+	
+	
+}
+	

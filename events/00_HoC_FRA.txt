@@ -1,0 +1,335 @@
+﻿add_namespace = new_fra
+
+
+
+
+
+#ベネルクス救済
+country_event = {
+	id = new_fra.1
+	title = new_fra.1.t
+	desc = new_fra.1.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_fra.1.a
+		ai_chance = { factor = 100 }
+		add_political_power = 150
+		army_experience = 75
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		add_ai_strategy = {
+			type = alliance
+			id = FRA
+			value = 200
+			}
+		add_ai_strategy = {
+			type = befriend
+			id = FRA
+			value = 200
+			}
+		add_ai_strategy = {
+			type = alliance
+			id = ENG
+			value = 200
+			}
+		add_ai_strategy = {
+			type = befriend
+			id = ENG
+			value = 200
+			}
+	}	
+}
+
+
+
+
+#ベネルクス救済2
+country_event = {
+	id = new_fra.2
+	title = new_fra.2.t
+	desc = new_fra.1.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_fra.1.a
+		ai_chance = { factor = 100 }
+		add_political_power = 250
+		army_experience = 150
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		add_ai_strategy = {
+			type = alliance
+			id = FRA
+			value = 200
+			}
+		add_ai_strategy = {
+			type = befriend
+			id = FRA
+			value = 200
+			}
+		add_ai_strategy = {
+			type = alliance
+			id = ENG
+			value = 200
+			}
+		add_ai_strategy = {
+			type = befriend
+			id = ENG
+			value = 200
+			}
+	}	
+}
+
+
+
+#イギリスとの共同研究
+country_event = {
+	id = new_fra.3
+	title = new_fra.3.t
+	desc = new_fra.3.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_fra.3.a
+		ai_chance = { factor = 100 }
+		add_political_power = 350
+		add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		FRA = { country_event = { id = new_fra.4 } }
+	}	
+}
+
+
+
+#イギリスとの共同研究-FRA
+country_event = {
+	id = new_fra.4
+	title = new_fra.4.t
+	desc = new_fra.4.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_fra.4.a
+		ai_chance = { factor = 100 }
+		add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+		add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+		add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+	}	
+}
+
+
+
+
+#イギリスとの共同研究2
+country_event = {
+	id = new_fra.5
+	title = new_fra.5.t
+	desc = new_fra.5.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_fra.5.a
+		ai_chance = { factor = 100 }
+		add_political_power = 350
+		add_timed_idea = {idea = black_hsi days = 365}
+		FRA = { country_event = { id = new_fra.6 } }
+	}	
+}
+
+
+#イギリスとの共同研究2-FRA
+country_event = {
+	id = new_fra.6
+	title = new_fra.6.t
+	desc = new_fra.6.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_fra.6.a
+		ai_chance = { factor = 100 }
+		add_political_power = 350
+		add_timed_idea = {idea = ika days = 365}
+	}	
+}
+
+
+#ソ連陣営加入
+country_event = {
+	id = new_fra.7
+	title = new_fra.7.t
+	desc = new_fra.7.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_fra.7.a
+		ai_chance = { factor = 100 }
+		SOV = { add_to_faction = FRA }
+		hidden_effect = {
+				news_event = { hours = 1 id = news2.75 }
+				}
+	}	
+	
+	option = {
+		name = new_fra.7.b
+		ai_chance = { factor = 100 }
+		FRA = { country_event = { id = new_fra.8 } }
+	}	
+	
+	
+}
+
+
+#ソ連陣営加入ー拒否
+country_event = {
+	id = new_fra.8
+	title = new_fra.8.t
+	desc = new_fra.8.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_fra.8.a
+		ai_chance = { factor = 100 }
+	}	
+	
+}
+
+
+
+
+#GER陣営加入
+country_event = {
+	id = new_fra.9
+	title = new_fra.9.t
+	desc = new_fra.9.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_fra.9.a
+		ai_chance = { factor = 100 }
+		GER = { add_to_faction = FRA }
+		hidden_effect = {
+				news_event = { hours = 1 id = news2.78 }
+				}
+	}	
+	
+	option = {
+		name = new_fra.9.b
+		ai_chance = { factor = 100 }
+		FRA = { country_event = { id = new_fra.10 } }
+	}	
+	
+	
+}
+
+
+#GER陣営加入ー拒否
+country_event = {
+	id = new_fra.10
+	title = new_fra.10.t
+	desc = new_fra.10.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = {
+		name = new_fra.10.a
+		ai_chance = { factor = 100 }
+	}	
+	
+}
+
+

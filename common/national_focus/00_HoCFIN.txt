@@ -1,0 +1,3876 @@
+focus_tree = {
+	id = newfin_focus
+	
+	country = {
+		factor = 0
+		
+		#modifier = {
+		#	add = 99
+		#	tag = FIN
+		#}
+	}
+	
+	default = no
+	
+	
+	
+	
+	
+	
+	focus = {
+		id = FIN_newkaihatu_1
+		icon = GFX_focus_EST_national_pride_in_finland
+		x = 10
+		y = 0
+		cost = 10
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 500
+			add_political_power = 150
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			
+			
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_2
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = FIN_newkaihatu_1 }
+		x = -8
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				
+		}
+	}
+	
+	focus = {
+		id = FIN_newkaihatu_3
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = FIN_newkaihatu_1 }
+		x = -6
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_4
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = FIN_newkaihatu_1 }
+		x = -0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_5
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = FIN_newkaihatu_2 }
+		prerequisite = { focus = FIN_newkaihatu_3 }
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+				}
+				
+		}
+		
+		
+	focus = {
+		id = FIN_newkaihatu_6
+		icon = GFX_focus_SOV_mobilization_plan
+		prerequisite = { focus = FIN_newkaihatu_1 }
+		x = 6
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_7
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = { focus = FIN_newkaihatu_5 }
+		mutually_exclusive = { focus = FIN_newkaihatu_8 }
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	focus = {
+		id = FIN_newkaihatu_8
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = FIN_newkaihatu_5 }
+		mutually_exclusive = { focus = FIN_newkaihatu_7 }
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	focus = {
+		id = FIN_newkaihatu_9
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = FIN_newkaihatu_7 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	focus = {
+		id = FIN_newkaihatu_10
+		icon = GFX_goal_generic_major_alliance
+		prerequisite = { focus = FIN_newkaihatu_9 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_9
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	focus = {
+		id = FIN_newkaihatu_11
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = FIN_newkaihatu_8 focus = FIN_newkaihatu_15 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = FIN_newkaihatu_8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	focus = {
+		id = FIN_newkaihatu_12
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = FIN_newkaihatu_10 focus = FIN_newkaihatu_11 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_13
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = FIN_newkaihatu_4 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_14
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = FIN_newkaihatu_4 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_15
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = FIN_newkaihatu_13 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_16
+		icon = GFX_goal_generic_construction
+		prerequisite = { focus = FIN_newkaihatu_13 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 1
+		y = 2
+		cost = 10
+		relative_position_id = FIN_newkaihatu_13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_17
+		icon = GFX_goal_generic_defence
+		prerequisite = { focus = FIN_newkaihatu_15 }
+		prerequisite = { focus = FIN_newkaihatu_16 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_16
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	focus = {
+		id = FIN_newkaihatu_18
+		icon = GFX_goal_continuous_restrict_freedom
+		prerequisite = { focus = FIN_newkaihatu_11 }
+		prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_19
+		icon = GFX_goal_continuous_repairments
+		prerequisite = { focus = FIN_newkaihatu_14 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_20
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = FIN_newkaihatu_19 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	focus = {
+		id = FIN_newkaihatu_21
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = { focus = FIN_newkaihatu_19 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_22
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = FIN_newkaihatu_14 focus = FIN_newkaihatu_25 focus = FIN_newkaihatu_26}
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_23
+		icon = GFX_goal_generic_build_tank
+		prerequisite = { focus = FIN_newkaihatu_21 focus = FIN_newkaihatu_20 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_20
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_24
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = FIN_newkaihatu_23 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_23
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_25
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = FIN_newkaihatu_6 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_26
+		icon = GFX_goal_continuous_naval_production
+		prerequisite = { focus = FIN_newkaihatu_6 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_27
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		prerequisite = { focus = FIN_newkaihatu_22 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_28
+		icon = GFX_focus_TUR_ratify_the_six_arrows
+		prerequisite = { focus = FIN_newkaihatu_22 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_29
+		icon = GFX_focus_usa_guarantee_the_american_dream
+		prerequisite = { focus = FIN_newkaihatu_22 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_newkaihatu_22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_30
+		icon = GFX_goal_continuous_repairments
+		prerequisite = { focus = FIN_newkaihatu_27 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = FIN_newkaihatu_27
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_31
+		icon = GFX_focus_generic_annex_country_2
+		prerequisite = { focus = FIN_newkaihatu_28 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = FIN_newkaihatu_28
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_newkaihatu_32
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = FIN_newkaihatu_29 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = FIN_newkaihatu_29
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	
+#######################################################################################################
+
+	
+	
+	focus = {
+		id = FIN_rikugun_1
+		icon = GFX_focus_usa_honor_the_confederacy
+		prerequisite = { }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 35
+		y = 0
+		cost = 10
+		#relative_position_id = FIN_newkaihatu_29
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_2
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = FIN_rikugun_1 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -12
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_rikugun_3
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = { focus = FIN_rikugun_1 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -8
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	focus = {
+		id = FIN_rikugun_4
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = FIN_rikugun_1 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_5
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = FIN_rikugun_1 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_6
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = FIN_rikugun_1 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 8
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	focus = {
+		id = FIN_rikugun_7
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = FIN_rikugun_1 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 12
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_8
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = FIN_rikugun_2 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_9
+		icon = GFX_focus_SOV_womens_fascist_movement
+		prerequisite = { focus = FIN_rikugun_2 }
+		#prerequisite = { focus = FIN_newkaihatu_17}
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_10
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = FIN_rikugun_3 }
+		prerequisite = { focus = FIN_rikugun_4 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_11
+		icon = GFX_focus_RAJ_indian_gurkhas
+		prerequisite = { focus = FIN_rikugun_8 }
+		#prerequisite = { focus = FIN_rikugun_4 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x =-1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_12
+		icon = GFX_focus_prc_infiltration
+		prerequisite = { focus = FIN_rikugun_8 }
+		#prerequisite = { focus = FIN_rikugun_4 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_13
+		icon = GFX_focus_POL_beck_ribbentrop
+		prerequisite = { focus = FIN_rikugun_9 }
+		prerequisite = { focus = FIN_rikugun_10 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_9
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_rikugun_14
+		icon = GFX_focus_hol_war_on_pacifism
+		prerequisite = { focus = FIN_rikugun_9 }
+		#prerequisite = { focus = FIN_rikugun_10 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = FIN_rikugun_9
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_rikugun_15
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = FIN_rikugun_12 }
+		prerequisite = { focus = FIN_rikugun_14 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 1
+		y = 2
+		cost = 10
+		relative_position_id = FIN_rikugun_12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_16
+		icon = GFX_focus_generic_conspiracy
+		prerequisite = { focus = FIN_rikugun_10 }
+		#prerequisite = { focus = FIN_rikugun_14 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = FIN_rikugun_10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_17
+		icon = GFX_focus_ETH_freedom_at_gunpoint
+		prerequisite = { focus = FIN_rikugun_13 }
+		#prerequisite = { focus = FIN_rikugun_14 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_18
+		icon = GFX_focus_eng_expose_the_belly_of_the_bear
+		prerequisite = { focus = FIN_rikugun_14 }
+		prerequisite = { focus = FIN_rikugun_17 }
+		prerequisite = { focus = FIN_rikugun_16 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_19
+		icon = GFX_focus_BUL_condemn_macedonian_organizations
+		prerequisite = { focus = FIN_rikugun_11 }
+		prerequisite = { focus = FIN_rikugun_12 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_20
+		icon = GFX_focus_eng_move_to_secure_the_dominions
+		prerequisite = { focus = FIN_rikugun_15 }
+		prerequisite = { focus = FIN_rikugun_18 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_15
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_21
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = FIN_rikugun_5 }
+		prerequisite = { focus = FIN_rikugun_6 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_22
+		icon = GFX_focus_ETH_continuous_strengthen_the_black_lions
+		prerequisite = { focus = FIN_rikugun_7 }
+		prerequisite = { focus = FIN_rikugun_6 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_23
+		icon = GFX_focus_ETH_the_one_true_heir_of_solomon
+		prerequisite = { focus = FIN_rikugun_21 }
+		#prerequisite = { focus = FIN_rikugun_6 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_24
+		icon = GFX_focus_focus_fra_maquis
+		prerequisite = { focus = FIN_rikugun_21 }
+		#prerequisite = { focus = FIN_rikugun_6 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = FIN_rikugun_21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_25
+		icon = GFX_focus_generic_annex_country
+		prerequisite = { focus = FIN_rikugun_21 focus = FIN_rikugun_22 }
+		#prerequisite = { focus = FIN_rikugun_6 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_26
+		icon = GFX_focus_generic_fascist_troops
+		prerequisite = { focus = FIN_rikugun_23 }
+		#prerequisite = { focus = FIN_rikugun_6 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_23
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_27
+		icon = GFX_focus_generic_commonwealth_build_infantry
+		prerequisite = { focus = FIN_rikugun_25 }
+		#prerequisite = { focus = FIN_rikugun_6 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_25
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_28
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = { focus = FIN_rikugun_22 }
+		#prerequisite = { focus = FIN_rikugun_6 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_29
+		icon = GFX_focus_generic_coastal_fort
+		prerequisite = { focus = FIN_rikugun_28 }
+		#prerequisite = { focus = FIN_rikugun_6 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_28
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_30
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = FIN_rikugun_7 }
+		#prerequisite = { focus = FIN_rikugun_6 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_31
+		icon = GFX_focus_spr_crush_the_revolution
+		prerequisite = { focus = FIN_rikugun_22 }
+		prerequisite = { focus = FIN_rikugun_30 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_30
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_32
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = { focus = FIN_rikugun_31 }
+		#prerequisite = { focus = FIN_rikugun_30 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_31
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_33
+		icon = GFX_goal_rhineland
+		prerequisite = { focus = FIN_rikugun_27 }
+		prerequisite = { focus = FIN_rikugun_26 }
+		prerequisite = { focus = FIN_rikugun_24 }
+		prerequisite = { focus = FIN_rikugun_29 }
+		prerequisite = { focus = FIN_rikugun_32 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_27
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_34
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		prerequisite = { focus = FIN_rikugun_33 }
+		#prerequisite = { focus = FIN_rikugun_30 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_33
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_35
+		icon = GFX_focus_usa_honor_the_confederacy
+		prerequisite = { focus = FIN_rikugun_4 }
+		prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = FIN_rikugun_1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_rikugun_36
+		icon = GFX_focus_mex_triumph_over_the_cristeros
+		prerequisite = { focus = FIN_rikugun_35 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_35
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_37
+		icon = GFX_focus_ITA_bersaglieri
+		prerequisite = { focus = FIN_rikugun_35 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_35
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_38
+		icon = GFX_focus_generic_aircraft_production
+		prerequisite = { focus = FIN_rikugun_36 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_36
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_39
+		icon = GFX_focus_usa_honor_the_confederacy
+		prerequisite = { focus = FIN_rikugun_36 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_36
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_40
+		icon = GFX_focus_focus_fra_fascist_threat
+		prerequisite = { focus = FIN_rikugun_37 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_37
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_41
+		icon = GFX_focus_BUL_support_macedonian_organizations
+		prerequisite = { focus = FIN_rikugun_37 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_37
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_rikugun_42
+		icon = GFX_focus_usa_honor_the_confederacy
+		prerequisite = { focus = FIN_rikugun_16 }
+		prerequisite = { focus = FIN_rikugun_26 }
+		prerequisite = { focus = FIN_rikugun_39 }
+		prerequisite = { focus = FIN_rikugun_41 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_39
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_rikugun_43
+		icon = GFX_focus_BUL_bulgarian_administration_of_the_balkans
+		prerequisite = { focus = FIN_rikugun_18 }
+		prerequisite = { focus = FIN_rikugun_33 }
+		prerequisite = { focus = FIN_rikugun_42 }
+		#prerequisite = { focus = FIN_rikugun_41 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_42
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_rikugun_44
+		icon = GFX_focus_jap_spiritual_mobilization
+		prerequisite = { focus = FIN_rikugun_20 }
+		prerequisite = { focus = FIN_rikugun_43 }
+		prerequisite = { focus = FIN_rikugun_34 }
+		#prerequisite = { focus = FIN_rikugun_41 }
+		mutually_exclusive = { }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_rikugun_43
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+#######################################################################################################	
+	
+	
+	
+	focus = {
+		id = FIN_akys
+		icon = GFX_focus_focus_fra_fascist_threat
+		#prerequisite = { focus = FIN_rikugun_37 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { focus = FIN_niku }
+		available = {
+			
+		}
+		x = 60
+		y = 0
+		cost = 10
+		#relative_position_id = FIN_rikugun_37
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_2
+		icon = GFX_focus_generic_support_the_left_right
+		prerequisite = { focus = FIN_akys }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_3
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = FIN_akys_2 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { focus = FIN_akys_4 }
+		available = {
+			
+		}
+		x = -6
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_4
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = FIN_akys_2 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 6
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_akys_5
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = FIN_akys_3 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_akys_6
+		icon = GFX_goal_generic_build_tank
+		prerequisite = { focus = FIN_akys_3 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_akys_7
+		icon = GFX_goal_generic_axis_build_infantry
+		prerequisite = { focus = FIN_akys_3 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_akys_8
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = FIN_akys_4 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_akys_9
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = FIN_akys_4 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_10
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = FIN_akys_4 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_11
+		icon = GFX_focus_spr_masters_of_our_own_fate
+		prerequisite = { focus = FIN_akys_5 focus = FIN_akys_6 focus = FIN_akys_7 focus = FIN_akys_8 focus = FIN_akys_9 focus = FIN_akys_10 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_12
+		icon = GFX_focus_por_luso_tropicalism
+		prerequisite = { focus = FIN_akys_11 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = -8
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_13
+		icon = GFX_focus_generic_japanese_imperial_glory
+		prerequisite = { focus = FIN_akys_11 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 8
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_11
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_14
+		icon = GFX_goal_continuous_def_against_influence
+		prerequisite = { focus = FIN_akys_12 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_15
+		icon = GFX_goal_generic_defence
+		prerequisite = { focus = FIN_akys_14 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_16
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = FIN_akys_14 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_17
+		icon = GFX_goal_generic_major_alliance
+		prerequisite = { focus = FIN_akys_12 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_18
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = FIN_akys_17 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_19
+		icon = GFX_goal_generic_position_armies
+		prerequisite = { focus = FIN_akys_18 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_18
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_20
+		icon = GFX_goal_generic_production2
+		prerequisite = { focus = FIN_akys_18 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_18
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FIN_akys_21
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = FIN_akys_13 focus = FIN_akys_12 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = -8
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_22
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = FIN_akys_21 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_akys_23
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = FIN_akys_21 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys_3 }
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_21
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_24
+		icon = GFX_goal_anschluss
+		prerequisite = { focus = FIN_akys_22 }
+		prerequisite = { focus = FIN_akys_23 }
+		mutually_exclusive = { focus = FIN_akys_25 }
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_25
+		icon = GFX_focus_jap_showa_restoration
+		prerequisite = { focus = FIN_akys_13 }
+		#prerequisite = { focus = FIN_akys_23 }
+		mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = 0
+		y = 3
+		cost = 10
+		relative_position_id = FIN_akys_13
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_26
+		icon = GFX_focus_SWI_issue_war_bonds
+		prerequisite = { focus = FIN_akys_12 }
+		#prerequisite = { focus = FIN_akys_23 }
+		#mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_12
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_27
+		icon = GFX_focus_SWI_neutrality_on_the_move
+		prerequisite = { focus = FIN_akys_26 }
+		#prerequisite = { focus = FIN_akys_23 }
+		#mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_26
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FIN_akys_28
+		icon = GFX_focus_spr_the_anti_fascist_workers_revolution
+		prerequisite = { focus = FIN_akys_27 }
+		#prerequisite = { focus = FIN_akys_23 }
+		#mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_27
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_29
+		icon = GFX_focus_SOV_penal_battalions
+		prerequisite = { focus = FIN_akys_27 }
+		#prerequisite = { focus = FIN_akys_23 }
+		#mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_27
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FIN_akys_30
+		icon = GFX_goal_tfv_generic_tech_sharing
+		prerequisite = { focus = FIN_akys_24 focus = FIN_akys_25 }
+		#prerequisite = { focus = FIN_akys_23 }
+		#mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_24
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_akys_31
+		icon = GFX_goal_generic_war_with_comintern
+		prerequisite = { focus = FIN_akys_30 }
+		#prerequisite = { focus = FIN_akys_23 }
+		#mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_30
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_32
+		icon = GFX_goal_udk
+		prerequisite = { focus = FIN_akys_30 }
+		#prerequisite = { focus = FIN_akys_23 }
+		#mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_30
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FIN_akys_33
+		icon = GFX_goal_engtis
+		prerequisite = { focus = FIN_akys_30 }
+		#prerequisite = { focus = FIN_akys_23 }
+		#mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_30
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FIN_akys_34
+		icon = GFX_focus_SOV_merge_plants
+		prerequisite = { focus = FIN_akys_24 focus = FIN_akys_25 }
+		#prerequisite = { focus = FIN_akys_23 }
+		#mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = -7
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_24
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_35
+		icon = GFX_focus_SOV_merge_plants
+		prerequisite = { focus = FIN_akys_34 }
+		#prerequisite = { focus = FIN_akys_23 }
+		#mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_34
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_akys_36
+		icon = GFX_focus_SOV_merge_plants
+		prerequisite = { focus = FIN_akys_34 }
+		#prerequisite = { focus = FIN_akys_23 }
+		#mutually_exclusive = { focus = FIN_akys_24 }
+		available = {
+			
+		}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_akys_34
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+#######################################################################################################
+
+
+	
+	focus = {
+		id = FIN_niku
+		icon = GFX_goal_fin_niku
+		#prerequisite = { focus = FIN_rikugun_37 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 80
+		y = 0
+		cost = 10
+		#relative_position_id = FIN_rikugun_37
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				set_politics = {
+					ruling_party = fascism
+					}
+				set_popularities = {
+					fascism = 100
+				}
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FIN_niku_2
+		icon = GFX_goal_anti_comintern_pact
+		prerequisite = { focus = FIN_niku }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { focus = FIN_niku_3}
+		available = {
+			
+		}
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_3
+		icon = GFX_goal_anschluss
+		prerequisite = { focus = FIN_niku }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { focus = FIN_niku_2}
+		available = {
+			
+		}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_4
+		icon = GFX_focus_generic_license_production
+		prerequisite = { focus = FIN_niku_2 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_niku_5
+		icon = GFX_focus_generic_monarchy_2
+		prerequisite = { focus = FIN_niku_2 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FIN_niku_6
+		icon = GFX_focus_jap_spiritual_mobilization
+		prerequisite = { focus = FIN_niku_2 focus = FIN_niku_3}
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_7
+		icon = GFX_focus_SWI_neutrality_on_the_move
+		prerequisite = { focus = FIN_niku_3 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_8
+		icon = GFX_goal_generic_forceful_treaty
+		prerequisite = { focus = FIN_niku_3 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 5
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_3
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_9
+		icon = GFX_goal_generic_production2
+		prerequisite = { focus = FIN_niku_4 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_10
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = FIN_niku_4 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_4
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_11
+		icon = GFX_goal_continuous_air_production
+		prerequisite = { focus = FIN_niku_9 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_9
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_12
+		icon = GFX_focus_generic_tank_air_support
+		prerequisite = { focus = FIN_niku_10 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_13
+		icon = GFX_focus_generic_tankette
+		prerequisite = { focus = FIN_niku_10 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_14
+		icon = GFX_focus_generic_rubber
+		prerequisite = { focus = FIN_niku_5 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_15
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = { focus = FIN_niku_14 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_16
+		icon = GFX_focus_ger_reichskommisariats
+		prerequisite = { focus = FIN_niku_14 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_akys}
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_14
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_17
+		icon = GFX_goal_udk
+		prerequisite = { focus = FIN_niku_15 focus = FIN_niku_12 focus = FIN_niku_13 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { focus = FIN_niku_18}
+		available = {
+			
+		}
+		x = -6
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_15
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_18
+		icon = GFX_goal_yaju
+		prerequisite = { focus = FIN_niku_15 focus = FIN_niku_12 focus = FIN_niku_13 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_15
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_19
+		icon = GFX_focus_POL_beck_ribbentrop
+		prerequisite = { focus = FIN_niku_17 focus = FIN_niku_18 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_17
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_20
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = FIN_niku_19 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = -4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_21
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = FIN_niku_19 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_niku_22
+		icon = GFX_focus_fra_loyalty_stalin
+		prerequisite = { focus = FIN_niku_19 focus = FIN_niku_34 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 6
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_19
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_niku_23
+		icon = GFX_goal_engtis
+		prerequisite = { focus = FIN_niku_20 focus = FIN_niku_21 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_20
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_24
+		icon = GFX_goal_nfalc2
+		prerequisite = { focus = FIN_niku_22 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_25
+		icon = GFX_focus_attack_japan
+		prerequisite = { focus = FIN_niku_22 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_22
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_26
+		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit
+		prerequisite = { focus = FIN_niku_7 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_7
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_27
+		icon = GFX_focus_mex_caudillo_private_armies
+		prerequisite = { focus = FIN_niku_26 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_26
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	focus = {
+		id = FIN_niku_28
+		icon = GFX_focus_POL_ban_nazi_party
+		prerequisite = { focus = FIN_niku_27 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_27
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_29
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		prerequisite = { focus = FIN_niku_8 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_30
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		prerequisite = { focus = FIN_niku_8 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_31
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = FIN_niku_30 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_30
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_32
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = FIN_niku_29 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_29
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_33
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		prerequisite = { focus = FIN_niku_31 focus = FIN_niku_32 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_31
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FIN_niku_34
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		prerequisite = { focus = FIN_niku_28 focus = FIN_niku_33 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_33
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_35
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = FIN_niku_34 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_34
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_36
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = FIN_niku_34 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_34
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_37
+		icon = GFX_goal_engtis
+		prerequisite = { focus = FIN_niku_35 focus = FIN_niku_36 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_35
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_38
+		icon = GFX_goal_akane
+		prerequisite = { focus = FIN_niku_6 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FIN_niku_39
+		icon = GFX_goal_kisuke
+		prerequisite = { focus = FIN_niku_6 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_40
+		icon = GFX_goal_aobee
+		prerequisite = { focus = FIN_niku_6 }
+		#prerequisite = { focus = FIN_rikugun_5 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_6
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_41
+		icon = GFX_focus_usa_guarantee_the_american_dream
+		prerequisite = { focus = FIN_niku_38 }
+		prerequisite = { focus = FIN_niku_39 }
+		prerequisite = { focus = FIN_niku_40 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_39
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_42
+		icon = GFX_focus_secret_rearmament
+		prerequisite = { focus = FIN_niku_38 }
+		prerequisite = { focus = FIN_niku_39 }
+		prerequisite = { focus = FIN_niku_40 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_39
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_43
+		icon = GFX_goal_kazuma
+		prerequisite = { focus = FIN_niku_41 }
+		prerequisite = { focus = FIN_niku_42 }
+		#prerequisite = { focus = FIN_niku_40 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_41
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FIN_niku_44
+		icon = GFX_goal_ojaru
+		prerequisite = { focus = FIN_niku_43 focus = FIN_niku_26 }
+		#prerequisite = { focus = FIN_niku_42 }
+		#prerequisite = { focus = FIN_niku_40 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_43
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FIN_niku_45
+		icon = GFX_goal_fin_niku
+		prerequisite = { focus = FIN_niku_43}
+		#prerequisite = { focus = FIN_niku_42 }
+		#prerequisite = { focus = FIN_niku_40 }
+		#mutually_exclusive = { focus = FIN_niku_17}
+		available = {
+			
+		}
+		x =-2
+		y = 1
+		cost = 10
+		relative_position_id = FIN_niku_43
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}

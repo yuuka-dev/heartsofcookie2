@@ -1,0 +1,2697 @@
+﻿add_namespace = h_gatya_n
+
+
+
+##############ガチャ始動############
+country_event = {
+	id = h_gatya_n.1
+	title = h_gatya.1.t
+	desc = h_gatya.1.d
+	picture = GFX_event_gatya2
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_gatya.1.a
+		hidden_effect = {
+			random_list = {
+				35 = {#ハズレ
+					random_list = {
+						25 = { country_event = { id = h_gatya_n.2} }
+						25 = { country_event = { id = h_gatya_n.3} }
+						25 = { country_event = { id = h_gatya_n.4} }
+						25 = { country_event = { id = h_gatya_n.5} }
+						}
+					}
+					
+				15 = {#期間限定
+					random_list = {
+						14 = { if = { limit = { NOT = { has_country_flag = icg3_fes } }
+								set_country_flag = icg3_fes
+								sound_effect = "kamo-n"
+								country_event = { id = h_gatya.10007}
+								}
+							else = { country_event = { id = h_gatya.2} }
+						}
+							
+						15 = { if = { limit = { NOT = { has_country_flag = udk_fes } }
+								set_country_flag = udk_fes
+								sound_effect = "kamo-n"
+								country_event = { id = h_gatya.10001}
+								}
+							else = { country_event = { id = h_gatya.3} }
+						}
+						15 = { if = { limit = { NOT = { has_country_flag = tis_fes } }
+								set_country_flag = tis_fes
+								sound_effect = "kamo-n"
+								country_event = { id = h_gatya.10002}
+								}
+							else = { country_event = { id = h_gatya.4} }
+						}
+						14 = { if = { limit = { NOT = { has_country_flag = hsi_fes } }
+								set_country_flag = hsi_fes
+								sound_effect = "kamo-n"
+								country_event = { id = h_gatya.10003}
+								}
+							else = { country_event = { id = h_gatya.4} }
+						}
+						14 = { if = { limit = { NOT = { has_country_flag = joker_fes } }
+								set_country_flag = joker_fes
+								sound_effect = "kamo-n"
+								country_event = { id = h_gatya.10004}
+								}
+							else = { country_event = { id = h_gatya.3 } }
+						}
+						14 = { if = { limit = { NOT = { has_country_flag = bnkrg_fes } }
+								set_country_flag = bnkrg_fes
+								sound_effect = "kamo-n"
+								country_event = { id = h_gatya.10005}
+								}
+							else = { country_event = { id = h_gatya.2 } }
+						}
+						14 = { if = { limit = { NOT = { has_country_flag = sz_fes } }
+								set_country_flag = sz_fes
+								sound_effect = "kamo-n"
+								country_event = { id = h_gatya.10006}
+								}
+							else = { country_event = { id = h_gatya.3 } }
+						}
+					}
+				}
+				
+				35 = {#当たり
+					random_list = {
+						5 = { if = { limit = { NOT = { has_country_flag = jibaku } }
+								set_country_flag = jibaku
+								country_event = { id = h_gatya_n.6}
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = jows } }
+								set_country_flag = jows
+								country_event = { id = h_gatya_n.7} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+						
+						5 = { if = { limit = { NOT = { has_country_flag = muramoto } }
+								set_country_flag = muramoto
+								country_event = { id = h_gatya_n.8} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = muratake } }
+								set_country_flag = muratake
+								country_event = { id = h_gatya_n.9} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = toyoda } }
+								set_country_flag = toyoda
+								country_event = { id = h_gatya_n.10} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = kuki } }
+								set_country_flag = kuki
+								country_event = { id = h_gatya_n.13} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = murasa } }
+								set_country_flag = murasa
+								country_event = { id = h_gatya_n.14} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = Horthy } }
+								set_country_flag = Horthy
+								country_event = { id = h_gatya_n.15} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = magellan } }
+								set_country_flag = magellan
+								country_event = { id = h_gatya_n.16} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = columbus } }
+								set_country_flag = columbus
+								country_event = { id = h_gatya_n.17} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = john } }
+								set_country_flag = john
+								country_event = { id = h_gatya_n.18} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = teiwa } }
+								set_country_flag = teiwa
+								country_event = { id = h_gatya_n.19} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = luiji } }
+								set_country_flag = luiji
+								country_event = { id = h_gatya_n.20} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = tousyun } }
+								set_country_flag = tousyun
+								country_event = { id = h_gatya_n.21} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = huto } }
+								set_country_flag = huto
+								country_event = { id = h_gatya_n.22} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = komachi } }
+								set_country_flag = komachi
+								country_event = { id = h_gatya_n.23} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = mei } }
+								set_country_flag = mei
+								country_event = { id = h_gatya_n.24} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = yuudati } }
+								set_country_flag = yuudati
+								country_event = { id = h_gatya_n.25} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = hoppo } }
+								set_country_flag = hoppo
+								country_event = { id = h_gatya_n.26} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = wakka } }
+								set_country_flag = wakka
+								country_event = { id = h_gatya_n.27} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+		
+						}
+					}
+					
+					
+				20 = {#大当たり
+					random_list = {
+						6 = { if = { limit = { NOT = { has_country_flag = tougou } }
+								set_country_flag = tougou
+								country_event = { id = h_gatya_n.11} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = hiretu } }
+								set_country_flag = hiretu
+								country_event = { id = h_gatya_n.12} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = Horatio } }
+								set_country_flag = Horatio
+								country_event = { id = h_gatya_n.100} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = hirahu } }
+								set_country_flag = hirahu
+								country_event = { id = h_gatya_n.101} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = yoshitsune } }
+								set_country_flag = yoshitsune
+								country_event = { id = h_gatya_n.102} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = syunshin } }
+								set_country_flag = syunshin
+								country_event = { id = h_gatya_n.103} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = Francis } }
+								set_country_flag = Francis
+								country_event = { id = h_gatya_n.104} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = per } }
+								set_country_flag = per
+								country_event = { id = h_gatya_n.105} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = Vasco } }
+								set_country_flag = Vasco
+								country_event = { id = h_gatya_n.106} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = leif } }
+								set_country_flag = leif
+								country_event = { id = h_gatya_n.107} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = kisame } }
+								set_country_flag = kisame
+								country_event = { id = h_gatya_n.108} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						9 = { if = { limit = { NOT = { has_country_flag = akagi } }
+								set_country_flag = akagi
+								country_event = { id = h_gatya_n.109} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						8 = { if = { limit = { NOT = { has_country_flag = kaga } }
+								set_country_flag = kaga
+								country_event = { id = h_gatya_n.110} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						9 = { if = { limit = { NOT = { has_country_flag = kongou } }
+								set_country_flag = kongou
+								country_event = { id = h_gatya_n.111} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						8 = { if = { limit = { NOT = { has_country_flag = seiki } }
+								set_country_flag = seiki
+								country_event = { id = h_gatya_n.112} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+		
+						}
+					}
+					
+				
+				}
+				
+			}
+		
+		}
+}
+
+
+##############ガチャ始動（無料）############
+country_event = {
+	id = h_gatya_n.1002
+	title = h_gatya.1.t
+	desc = h_gatya.1.d
+	picture = GFX_event_gatya3
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_gatya.1.a
+		hidden_effect = {
+			random_list = {
+				65 = {#ハズレ
+					random_list = {
+						25 = { country_event = { id = h_gatya_n.2} }
+						25 = { country_event = { id = h_gatya_n.3} }
+						25 = { country_event = { id = h_gatya_n.4} }
+						25 = { country_event = { id = h_gatya_n.5} }
+						}
+					}
+				
+				25 = {#当たり
+					random_list = {
+						5 = { if = { limit = { NOT = { has_country_flag = jibaku } }
+								set_country_flag = jibaku
+								country_event = { id = h_gatya_n.6}
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = jows } }
+								set_country_flag = jows
+								country_event = { id = h_gatya_n.7} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+						
+						5 = { if = { limit = { NOT = { has_country_flag = muramoto } }
+								set_country_flag = muramoto
+								country_event = { id = h_gatya_n.8} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = muratake } }
+								set_country_flag = muratake
+								country_event = { id = h_gatya_n.9} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = toyoda } }
+								set_country_flag = toyoda
+								country_event = { id = h_gatya_n.10} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = kuki } }
+								set_country_flag = kuki
+								country_event = { id = h_gatya_n.13} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = murasa } }
+								set_country_flag = murasa
+								country_event = { id = h_gatya_n.14} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = Horthy } }
+								set_country_flag = Horthy
+								country_event = { id = h_gatya_n.15} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = magellan } }
+								set_country_flag = magellan
+								country_event = { id = h_gatya_n.16} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = columbus } }
+								set_country_flag = columbus
+								country_event = { id = h_gatya_n.17} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = john } }
+								set_country_flag = john
+								country_event = { id = h_gatya_n.18} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = teiwa } }
+								set_country_flag = teiwa
+								country_event = { id = h_gatya_n.19} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = luiji } }
+								set_country_flag = luiji
+								country_event = { id = h_gatya_n.20} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = tousyun } }
+								set_country_flag = tousyun
+								country_event = { id = h_gatya_n.21} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = huto } }
+								set_country_flag = huto
+								country_event = { id = h_gatya_n.22} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = komachi } }
+								set_country_flag = komachi
+								country_event = { id = h_gatya_n.23} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = mei } }
+								set_country_flag = mei
+								country_event = { id = h_gatya_n.24} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = yuudati } }
+								set_country_flag = yuudati
+								country_event = { id = h_gatya_n.25} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						5 = { if = { limit = { NOT = { has_country_flag = hoppo } }
+								set_country_flag = hoppo
+								country_event = { id = h_gatya_n.26} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+		
+						
+						5 = { if = { limit = { NOT = { has_country_flag = wakka } }
+								set_country_flag = wakka
+								country_event = { id = h_gatya_n.27} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+					}
+				}
+					
+					
+				10 = {#大当たり
+					random_list = {
+						6 = { if = { limit = { NOT = { has_country_flag = tougou } }
+								set_country_flag = tougou
+								country_event = { id = h_gatya_n.11} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = hiretu } }
+								set_country_flag = hiretu
+								country_event = { id = h_gatya_n.12} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = Horatio } }
+								set_country_flag = Horatio
+								country_event = { id = h_gatya_n.100} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = hirahu } }
+								set_country_flag = hirahu
+								country_event = { id = h_gatya_n.101} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = yoshitsune } }
+								set_country_flag = yoshitsune
+								country_event = { id = h_gatya_n.102} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = syunshin } }
+								set_country_flag = syunshin
+								country_event = { id = h_gatya_n.103} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = Francis } }
+								set_country_flag = Francis
+								country_event = { id = h_gatya_n.104} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = per } }
+								set_country_flag = per
+								country_event = { id = h_gatya_n.105} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = Vasco } }
+								set_country_flag = Vasco
+								country_event = { id = h_gatya_n.106} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = leif } }
+								set_country_flag = leif
+								country_event = { id = h_gatya_n.107} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = kisame } }
+								set_country_flag = kisame
+								country_event = { id = h_gatya_n.108} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+							
+						9 = { if = { limit = { NOT = { has_country_flag = akagi } }
+								set_country_flag = akagi
+								country_event = { id = h_gatya_n.109} 
+								}
+							else = { country_event = { id = h_gatya_n.5} }
+							}
+							
+						8 = { if = { limit = { NOT = { has_country_flag = kaga } }
+								set_country_flag = kaga
+								country_event = { id = h_gatya_n.110} 
+								}
+							else = { country_event = { id = h_gatya_n.2} }
+							}
+							
+						9 = { if = { limit = { NOT = { has_country_flag = kongou } }
+								set_country_flag = kongou
+								country_event = { id = h_gatya_n.111} 
+								}
+							else = { country_event = { id = h_gatya_n.3} }
+							}
+							
+						8 = { if = { limit = { NOT = { has_country_flag = seiki } }
+								set_country_flag = seiki
+								country_event = { id = h_gatya_n.112} 
+								}
+							else = { country_event = { id = h_gatya_n.4} }
+							}
+		
+						}
+					}
+					
+				
+				}
+				
+			}
+		
+		}
+}
+
+##############ハズレ1############
+country_event = {
+	id = h_gatya_n.2
+	title = h_gatya.2.t
+	desc = h_gatya_n.2.d
+	picture = GFX_event_inmu2
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 0 }
+			if = { limit = { has_country_flag = n_inmu_1 }
+				add_political_power = 50
+			}
+			else = {
+				create_navy_leader = {
+					name = "攻撃提督淫夢くん"
+					portrait_path = GFX_portrait_GNV_inmu1
+					traits = { trickster }
+					skill = 40
+					attack_skill = 60
+					defense_skill = 35
+					maneuvering_skill = 35
+					coordination_skill = 35
+					legacy_id=114514001
+					}
+					every_unit_leader = {
+						limit = { has_id = 114514001 } 
+							add_maneuver = 35
+							add_coordination = 35
+					}
+					hidden_effect = { 
+						set_country_flag = n_inmu_1
+						set_country_flag = n_inmu_1
+					}
+				}
+			}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 100 }
+			add_political_power = 50
+			}
+				
+}
+
+
+
+
+##############ハズレ2############
+country_event = {
+	id = h_gatya_n.3
+	title = h_gatya.2.t
+	desc = h_gatya_n.3.d
+	picture = GFX_event_inmu2
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 0 }
+			if = { limit = { has_country_flag = n_inmu_2 }
+				add_political_power = 50
+			}
+			else = {
+				create_navy_leader = {
+					name = "防御提督淫夢くん"
+					portrait_path = GFX_portrait_GNV_inmu2
+					traits = { trickster }
+					skill = 40
+					attack_skill = 35
+					defense_skill = 60
+					maneuvering_skill = 35
+					coordination_skill = 35
+					legacy_id=114514002
+					}
+					every_unit_leader = {
+						limit = { has_id = 114514002 }
+							add_maneuver = 35
+							add_coordination = 35
+					}
+					hidden_effect = {
+						set_country_flag = n_inmu_2
+						set_country_flag = n_inmu_2
+					}
+				}
+			}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 100 }
+			add_political_power = 50
+			}
+				
+}
+
+
+##############ハズレ3############
+country_event = {
+	id = h_gatya_n.4
+	title = h_gatya.2.t
+	desc = h_gatya_n.4.d
+	picture = GFX_event_inmu2
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 0 }
+			if = { limit = { has_country_flag = n_inmu_3 }
+				add_political_power = 50
+			}
+			else = {
+				create_navy_leader = {
+					name = "操縦提督淫夢くん"
+					portrait_path = GFX_portrait_GNV_inmu3
+					traits = { trickster }
+					skill = 40
+					attack_skill = 35
+					defense_skill = 35
+					maneuvering_skill = 60
+					coordination_skill = 35
+					legacy_id=114514003
+					}
+					every_unit_leader = {
+						limit = { has_id = 114514003 }
+							add_maneuver = 60
+							add_coordination = 35
+					}
+					hidden_effect = { 
+						set_country_flag = n_inmu_3
+						set_country_flag = n_inmu_3
+					}
+				}
+			}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 100 }
+			add_political_power = 50
+			}
+				
+}
+
+
+
+##############ハズレ4############
+country_event = {
+	id = h_gatya_n.5
+	title = h_gatya.2.t
+	desc = h_gatya_n.5.d
+	picture = GFX_event_inmu2
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 0 }
+			if = { limit = { has_country_flag = n_inmu_4 }
+				add_political_power = 50
+			}
+			else = {
+				create_navy_leader = {
+					name = "協調性淫夢くん"
+					portrait_path = GFX_portrait_GNV_inmu4
+					traits = { trickster }
+					skill = 40
+					attack_skill = 35
+					defense_skill = 35
+					maneuvering_skill = 35
+					coordination_skill = 60
+					legacy_id=114514004
+					}
+					every_unit_leader = {
+						limit = { has_id = 114514004 }
+							add_maneuver = 35
+							add_coordination = 60
+					}
+					hidden_effect = { 
+						set_country_flag = n_inmu_4
+						set_country_flag = n_inmu_4
+					}
+				}
+			}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 100 }
+			add_political_power = 50
+			}
+				
+}
+
+
+##############当たり1############
+country_event = {
+	id = h_gatya_n.6
+	title = h_gatya.2.t
+	desc = h_gatya_n.6.d
+	picture = GFX_event_jibaku
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "自爆ボートくん"
+				portrait_path = GFX_portrait_GNV_jibaku
+				traits = { lancer big_guns_expert}
+				skill = 75
+				attack_skill = 80
+				defense_skill = 55
+				maneuvering_skill = 75
+				coordination_skill = 35
+				legacy_id=114514005
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514005 }
+						add_maneuver = 75
+						add_coordination = 35
+				}
+			hidden_effect = { 
+			set_country_flag = jibaku
+			set_country_flag = jibaku
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = jibaku
+			}
+				
+}
+
+
+
+##############当たり2############
+country_event = {
+	id = h_gatya_n.7
+	title = h_gatya.2.t
+	desc = h_gatya_n.7.d
+	picture = GFX_event_jows
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "ジョーズ"
+				portrait_path = GFX_portrait_GNV_jows
+				traits = { torpedo_expert hunter_killer caustic_personality }
+				skill = 75
+				attack_skill = 75
+				defense_skill = 65
+				maneuvering_skill = 70
+				coordination_skill = 60
+				legacy_id=114514006
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514006 }
+						add_maneuver = 70
+						add_coordination = 60
+				}
+			hidden_effect = { 
+			set_country_flag = jows
+			set_country_flag = jows
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = jows
+			}
+				
+}
+
+
+##############当たり3############
+country_event = {
+	id = h_gatya_n.8
+	title = h_gatya.2.t
+	desc = h_gatya_n.8.d
+	picture = GFX_event_muramoto
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "村上元吉(淫夢)"
+				portrait_path = GFX_portrait_GNV_muramoto
+				traits = { bold green_water_expert ironside}
+				skill = 80
+				attack_skill = 80
+				defense_skill = 55
+				maneuvering_skill = 65
+				coordination_skill = 65
+				legacy_id=114514007
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514007 }
+						add_maneuver = 65
+						add_coordination = 65
+				}
+			hidden_effect = { 
+			set_country_flag = muramoto
+			set_country_flag = muramoto
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = muramoto
+			}
+				
+}
+
+
+##############当たり4############
+country_event = {
+	id = h_gatya_n.9
+	title = h_gatya.2.t
+	desc = h_gatya_n.9.d
+	picture = GFX_event_muratake
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "村上武吉(淫夢)"
+				portrait_path = GFX_portrait_GNV_muratake
+				traits = { bold green_water_expert ironside}
+				skill = 80
+				attack_skill = 76
+				defense_skill = 65
+				maneuvering_skill = 70
+				coordination_skill = 60
+				legacy_id=114514008
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514008 }
+						add_maneuver = 70
+						add_coordination = 60
+				}
+			hidden_effect = { 
+			set_country_flag = muratake
+			set_country_flag = muratake
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = muratake
+			}
+				
+}
+
+
+##############当たり5############
+country_event = {
+	id = h_gatya_n.10
+	title = h_gatya.2.t
+	desc = h_gatya_n.10.d
+	picture = GFX_event_toyoda
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "豊田副武(淫夢)"
+				portrait_path = GFX_portrait_GNV_toyoda
+				traits = { big_guns_expert caustic_personality}
+				skill = 75
+				attack_skill = 70
+				defense_skill = 70
+				maneuvering_skill = 85
+				coordination_skill = 50
+				legacy_id=114514009
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514009 }
+						add_maneuver = 85
+						add_coordination = 50
+				}
+			hidden_effect = { 
+			set_country_flag = toyoda
+			set_country_flag = toyoda
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = toyoda
+			}
+				
+}
+
+
+##############当たり6############
+country_event = {
+	id = h_gatya_n.13
+	title = h_gatya.2.t
+	desc = h_gatya_n.13.d
+	picture = GFX_event_kuki
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "九鬼嘉隆(淫夢)"
+				portrait_path = GFX_portrait_GNV_kuki
+				traits = { bold gunnery_expert smoke_screen_expert }
+				skill = 80
+				attack_skill = 78
+				defense_skill = 74
+				maneuvering_skill = 72
+				coordination_skill = 71
+				legacy_id=114514010
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514010 }
+						add_maneuver = 72
+						add_coordination = 71
+				}
+			hidden_effect = { 
+			set_country_flag = kuki
+			set_country_flag = kuki
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = kuki
+			}
+				
+}
+
+
+
+##############当たり7############
+country_event = {
+	id = h_gatya_n.14
+	title = h_gatya.2.t
+	desc = h_gatya_n.14.d
+	picture = GFX_event_murasa
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "村紗水蜜"
+				portrait_path = GFX_portrait_GNV_murasa
+				traits = { cruiser_captain concealment_expert navy_media_personality }
+				skill = 75
+				attack_skill = 89
+				defense_skill = 82
+				maneuvering_skill = 81
+				coordination_skill = 20
+				legacy_id=114514011
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514011 }
+						add_maneuver = 81
+						add_coordination = 20
+				}
+			hidden_effect = { 
+			set_country_flag = murasa
+			set_country_flag = murasa
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = murasa
+			}
+				
+}
+
+
+
+##############当たり8############
+country_event = {
+	id = h_gatya_n.15
+	title = h_gatya.2.t
+	desc = h_gatya_n.15.d
+	picture = GFX_event_Horthy
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "Horthy Miklós(淫夢)"
+				portrait_path = GFX_portrait_GNV_Horthy
+				traits = { navy_career_officer gentlemanly }
+				skill = 75
+				attack_skill = 89
+				defense_skill = 82
+				maneuvering_skill = 81
+				coordination_skill = 20
+				legacy_id=114514012
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514012 }
+						add_maneuver = 76
+						add_coordination = 48
+				}
+			hidden_effect = { 
+			set_country_flag = Horthy
+			set_country_flag = Horthy
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = Horthy
+			}
+				
+}
+
+
+##############当たり9############
+country_event = {
+	id = h_gatya_n.16
+	title = h_gatya.2.t
+	desc = h_gatya_n.16.d
+	picture = GFX_event_magellan
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "Ferdinand Magellan(淫夢)"
+				portrait_path = GFX_portrait_GNV_magellan
+				traits = { navy_career_officer craven }
+				skill = 70
+				attack_skill = 75
+				defense_skill = 65
+				maneuvering_skill = 80
+				coordination_skill = 78
+				legacy_id=114514013
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514013 }
+						add_maneuver = 80
+						add_coordination = 78
+				}
+			hidden_effect = { 
+			set_country_flag = magellan
+			set_country_flag = magellan
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = magellan
+			}
+				
+}
+
+
+
+
+##############当たり10############
+country_event = {
+	id = h_gatya_n.17
+	title = h_gatya.2.t
+	desc = h_gatya_n.17.d
+	picture = GFX_event_columbus
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "Christopher Columbus(淫夢)"
+				portrait_path = GFX_portrait_GNV_columbus
+				traits = { navy_media_personality silent_hunter blue_water_expert}
+				skill = 80
+				attack_skill = 60
+				defense_skill = 60
+				maneuvering_skill = 98
+				coordination_skill = 85
+				legacy_id=114514014
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514014 }
+						add_maneuver = 98
+						add_coordination = 85
+				}
+			hidden_effect = { 
+			set_country_flag = columbus
+			set_country_flag = columbus
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = columbus
+			}
+				
+}
+
+
+##############当たり11############
+country_event = {
+	id = h_gatya_n.18
+	title = h_gatya.2.t
+	desc = h_gatya_n.18.d
+	picture = GFX_event_john
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "John Arbuthnot Fisher(淫夢)"
+				portrait_path = GFX_portrait_GNV_john
+				traits = { destroyer_leader safety_first }
+				skill = 80
+				attack_skill = 70
+				defense_skill = 75
+				maneuvering_skill = 75
+				coordination_skill = 79
+				legacy_id=114514015
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514015 }
+						add_maneuver = 75
+						add_coordination = 79
+				}
+			hidden_effect = { 
+			set_country_flag = john
+			set_country_flag = john
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = john
+			}
+				
+}
+
+
+
+##############当たり12############
+country_event = {
+	id = h_gatya_n.19
+	title = h_gatya.2.t
+	desc = h_gatya_n.19.d
+	picture = GFX_event_teiwa
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "鄭和(淫夢)"
+				portrait_path = GFX_portrait_GNV_teiwa
+				traits = { lone_wolf fleet_protector ground_pounder}
+				skill = 77
+				attack_skill = 74
+				defense_skill = 73
+				maneuvering_skill = 78
+				coordination_skill = 82
+				legacy_id=114514016
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514016 }
+						add_maneuver = 78
+						add_coordination = 82
+				}
+			hidden_effect = { 
+			set_country_flag = teiwa
+			set_country_flag = teiwa
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = teiwa
+			}
+				
+}
+
+
+##############当たり13############
+country_event = {
+	id = h_gatya_n.20
+	title = h_gatya.2.t
+	desc = h_gatya_n.20.d
+	picture = GFX_event_luiji
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "Luigi Rizzo(淫夢)"
+				portrait_path = GFX_portrait_GNV_luiji
+				traits = { big_guns_expert safety_first}
+				skill = 75
+				attack_skill = 78
+				defense_skill = 80
+				maneuvering_skill = 75
+				coordination_skill = 76
+				legacy_id=114514017
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514017 }
+						add_maneuver = 75
+						add_coordination = 76
+				}
+			hidden_effect = { 
+			set_country_flag = luiji
+			set_country_flag = luiji
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = luiji
+			}
+				
+}
+
+
+
+##############当たり13############
+country_event = {
+	id = h_gatya_n.21
+	title = h_gatya.2.t
+	desc = h_gatya_n.21.d
+	picture = GFX_event_tousyun
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "陶濬(淫夢)"
+				portrait_path = GFX_portrait_GNV_tousyun
+				traits = { safety_first craven}
+				skill = 65
+				attack_skill = 65
+				defense_skill = 60
+				maneuvering_skill = 66
+				coordination_skill = 68
+				legacy_id=114514018
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514018 }
+						add_maneuver = 66
+						add_coordination = 68
+				}
+			hidden_effect = { 
+			set_country_flag = tousyun
+			set_country_flag = tousyun
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = tousyun
+			}
+				
+}
+
+
+
+
+##############当たり14############
+country_event = {
+	id = h_gatya_n.22
+	title = h_gatya.2.t
+	desc = h_gatya_n.22.d
+	picture = GFX_event_huto
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "物部布都"
+				portrait_path = GFX_portrait_GNV_huto
+				traits = { seawolf old_guard_navy}
+				skill = 75
+				attack_skill = 85
+				defense_skill = 45
+				maneuvering_skill = 80
+				coordination_skill = 75
+				legacy_id=114514019
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514019 }
+						add_maneuver = 80
+						add_coordination = 75
+				}
+			hidden_effect = { 
+			set_country_flag = huto
+			set_country_flag = huto
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = huto
+			}
+				
+}
+
+
+
+
+
+##############当たり15############
+country_event = {
+	id = h_gatya_n.23
+	title = h_gatya.2.t
+	desc = h_gatya_n.23.d
+	picture = GFX_event_komachi
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "小野塚小町"
+				portrait_path = GFX_portrait_GNV_komachi
+				traits = { old_guard_navy fly_swatter ironside cuts_corners}
+				skill = 75
+				attack_skill = 70
+				defense_skill = 80
+				maneuvering_skill = 70
+				coordination_skill = 70
+				legacy_id=114514020
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514020 }
+						add_maneuver = 70
+						add_coordination = 70
+				}
+			hidden_effect = { 
+			set_country_flag = komachi
+			set_country_flag = komachi
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = komachi
+			}
+				
+}
+
+
+
+
+
+
+##############当たり16############
+country_event = {
+	id = h_gatya_n.24
+	title = h_gatya.2.t
+	desc = h_gatya_n.24.d
+	picture = GFX_event_mei
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "メイ"
+				portrait_path = GFX_portrait_GNV_mei
+				traits = { crisis_magician big_guns_expert}
+				skill = 75
+				attack_skill = 80
+				defense_skill = 80
+				maneuvering_skill = 50
+				coordination_skill = 45
+				legacy_id=114514021
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514021 }
+						add_maneuver = 50
+						add_coordination = 45
+				}
+			hidden_effect = { 
+			set_country_flag = mei
+			set_country_flag = mei
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = mei
+			}
+				
+}
+
+
+
+
+
+##############当たり17############
+country_event = {
+	id = h_gatya_n.25
+	title = h_gatya.2.t
+	desc = h_gatya_n.25.d
+	picture = GFX_event_yuudati
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "夕立"
+				portrait_path = GFX_portrait_GNV_yuudati
+				traits = { lone_wolf inshore_fighter seawolf}
+				skill = 70
+				attack_skill = 68
+				defense_skill = 69
+				maneuvering_skill = 80
+				coordination_skill = 75
+				legacy_id=114514022
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514022 }
+						add_maneuver = 80
+						add_coordination = 75
+				}
+			hidden_effect = { 
+			set_country_flag = yuudati
+			set_country_flag = yuudati
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = yuudati
+			}
+				
+}
+
+
+
+
+##############当たり18############
+country_event = {
+	id = h_gatya_n.26
+	title = h_gatya.2.t
+	desc = h_gatya_n.26.d
+	picture = GFX_event_hoppo
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "北方棲姫"
+				portrait_path = GFX_portrait_GNV_hoppo
+				traits = { superior_tactician ironside fighter_director torpedo_bomber}
+				skill = 80
+				attack_skill = 79
+				defense_skill = 79
+				maneuvering_skill = 79
+				coordination_skill = 79
+				legacy_id=114514023
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514023 }
+						add_maneuver = 79
+						add_coordination = 79
+				}
+			hidden_effect = { 
+			set_country_flag = hoppo
+			set_country_flag = hoppo
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = hoppo
+			}
+				
+}
+
+
+
+##############当たり19############
+country_event = {
+	id = h_gatya_n.27
+	title = h_gatya.2.t
+	desc = h_gatya_n.27.d
+	picture = GFX_event_wakka
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 25 }
+			create_navy_leader = {
+				name = "ワッカ(淫夢)"
+				portrait_path = GFX_portrait_GNV_wakka
+				traits = { torpedo_bomber }
+				skill = 80
+				attack_skill = 85
+				defense_skill = 60
+				maneuvering_skill = 65
+				coordination_skill = 60
+				legacy_id=114514024
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514024 }
+						add_maneuver = 65
+						add_coordination = 60
+				}
+			hidden_effect = { 
+			set_country_flag = wakka
+			set_country_flag = wakka
+			country_event = { id = h_gatya_n.1000 days = 0 }
+				}
+			
+			
+			
+			
+			
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 75 }
+			add_political_power = 100
+			clr_country_flag = wakka
+			}
+				
+}
+
+
+
+
+##############大当たり1############
+country_event = {
+	id = h_gatya_n.11
+	title = h_gatya.2.t
+	desc = h_gatya_n.11.d
+	picture = GFX_event_tougou
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "東郷平八郎(淫夢)"
+				portrait_path = GFX_portrait_GNV_tougou
+				traits = { navy_career_officer gentlemanly crisis_magician}
+				skill = 90
+				attack_skill = 85
+				defense_skill = 90
+				maneuvering_skill = 85
+				coordination_skill = 85
+				legacy_id=114514040
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514040 }
+						add_maneuver = 85
+						add_coordination = 85
+				}
+			hidden_effect = { 
+			set_country_flag = tougou
+			set_country_flag = tougou
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = tougou
+			}
+				
+}
+
+
+##############大当たり2############
+country_event = {
+	id = h_gatya_n.12
+	title = h_gatya.2.t
+	desc = h_gatya_n.12.d
+	picture = GFX_event_hiretu
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "卑劣様"
+				portrait_path = GFX_portrait_GNV_hiretu
+				traits = { crisis_magician loading_drill_master concealment_expert silent_hunter}
+				skill = 90
+				attack_skill = 95
+				defense_skill = 75
+				maneuvering_skill = 80
+				coordination_skill = 80
+				legacy_id=114514041
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514041 }
+						add_maneuver = 80
+						add_coordination = 80
+				}
+			hidden_effect = { 
+			set_country_flag = hiretu
+			set_country_flag = hiretu
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = hiretu
+			}
+				
+}
+
+
+
+
+##############大当たり3############
+country_event = {
+	id = h_gatya_n.100
+	title = h_gatya.2.t
+	desc = h_gatya_n.100.d
+	picture = GFX_event_Horatio
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "Horatio Nelson(淫夢)"
+				portrait_path = GFX_portrait_GNV_Horatio
+				traits = { mine_sweeper mine_layer torpedo_expert flight_deck_manager}
+				skill = 93
+				attack_skill = 95
+				defense_skill = 80
+				maneuvering_skill = 90
+				coordination_skill = 92
+				legacy_id=114514042
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514042 }
+						add_maneuver = 90
+						add_coordination = 92
+				}
+			hidden_effect = { 
+			set_country_flag = Horatio
+			set_country_flag = Horatio
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = Horatio
+			}
+				
+}
+
+
+
+
+##############大当たり3############
+country_event = {
+	id = h_gatya_n.101
+	title = h_gatya.2.t
+	desc = h_gatya_n.101.d
+	picture = GFX_event_hirahu
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "阿倍比羅夫"
+				portrait_path = GFX_portrait_GNV_hirahu
+				traits = { ground_pounder big_guns_expert hunter_killer bold inshore_fighter ironside}
+				skill = 99
+				attack_skill = 100
+				defense_skill = 77
+				maneuvering_skill = 85
+				coordination_skill = 95
+				legacy_id=114514043
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514043 }
+						add_maneuver = 85
+						add_coordination = 95
+				}
+			hidden_effect = { 
+			set_country_flag = hirahu
+			set_country_flag = hirahu
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = hirahu
+			}
+				
+}
+
+
+
+
+##############大当たり4############
+country_event = {
+	id = h_gatya_n.102
+	title = h_gatya.2.t
+	desc = h_gatya_n.102.d
+	picture = GFX_event_yoshitsune
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "源義経(淫夢)"
+				portrait_path = GFX_portrait_GNV_yoshitsune
+				traits = { navy_career_officer crisis_magician torpedo_bomber ground_pounder inshore_fighter }
+				skill = 99
+				attack_skill = 100
+				defense_skill = 90
+				maneuvering_skill = 77
+				coordination_skill = 85
+				legacy_id=114514044
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514044 }
+						add_maneuver = 77
+						add_coordination = 85
+				}
+			hidden_effect = { 
+			set_country_flag = yoshitsune
+			set_country_flag = yoshitsune
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = yoshitsune
+			}
+				
+}
+
+
+
+
+##############大当たり5############
+country_event = {
+	id = h_gatya_n.103
+	title = h_gatya.2.t
+	desc = h_gatya_n.103.d
+	picture = GFX_event_syunshin
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "李舜臣(淫夢)"
+				portrait_path = GFX_portrait_GNV_syunshin
+				traits = { safety_first smoke_screen_expert crisis_magician gentlemanly ironside}
+				skill = 97
+				attack_skill = 90
+				defense_skill = 90
+				maneuvering_skill = 93
+				coordination_skill = 90
+				legacy_id=114514045
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514045 }
+						add_maneuver = 93
+						add_coordination = 90
+				}
+			hidden_effect = { 
+			set_country_flag = syunshin
+			set_country_flag = syunshin
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = syunshin
+			}
+				
+}
+
+
+##############大当たり6############
+country_event = {
+	id = h_gatya_n.104
+	title = h_gatya.2.t
+	desc = h_gatya_n.104.d
+	picture = GFX_event_Francis
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "Sir Francis Drake(淫夢)"
+				portrait_path = GFX_portrait_GNV_Francis
+				traits = { gunnery_expert navy_career_officer battleship_adherent}
+				skill = 99
+				attack_skill = 84
+				defense_skill = 85
+				maneuvering_skill = 99
+				coordination_skill = 100
+				legacy_id=114514046
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514046 }
+						add_maneuver = 99
+						add_coordination = 100
+				}
+			hidden_effect = { 
+			set_country_flag = Francis
+			set_country_flag = Francis
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = Francis
+			}
+				
+}
+
+
+
+
+##############大当たり7############
+country_event = {
+	id = h_gatya_n.105
+	title = h_gatya.2.t
+	desc = h_gatya_n.105.d
+	picture = GFX_event_per
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "Matthew Calbraith Perry(淫夢)"
+				portrait_path = GFX_portrait_GNV_per
+				traits = { naval_lineage navy_media_personality }
+				skill = 90
+				attack_skill = 82
+				defense_skill = 80
+				maneuvering_skill = 85
+				coordination_skill = 84
+				legacy_id=114514047
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514047 }
+						add_maneuver = 85
+						add_coordination = 84
+				}
+			hidden_effect = { 
+			set_country_flag = per
+			set_country_flag = per
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = per
+			}
+				
+}
+
+
+
+##############大当たり8############
+country_event = {
+	id = h_gatya_n.106
+	title = h_gatya.2.t
+	desc = h_gatya_n.106.d
+	picture = GFX_event_Vasco
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "Vasco da Gama(淫夢)"
+				portrait_path = GFX_portrait_GNV_Vasco
+				traits = { caustic_personality lancer blue_water_expert}
+				skill = 92
+				attack_skill = 75
+				defense_skill = 90
+				maneuvering_skill = 90
+				coordination_skill = 90
+				legacy_id=114514048
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514048 }
+						add_maneuver = 90
+						add_coordination = 90
+				}
+			hidden_effect = { 
+			set_country_flag = Vasco
+			set_country_flag = Vasco
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = Vasco
+			}
+				
+}
+
+
+
+
+
+##############大当たり9############
+country_event = {
+	id = h_gatya_n.107
+	title = h_gatya.2.t
+	desc = h_gatya_n.107.d
+	picture = GFX_event_leif
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "Leif Erikson(淫夢)"
+				portrait_path = GFX_portrait_GNV_leif
+				traits = { inshore_fighter fleet_protector lone_wolf blockade_runner}
+				skill = 95
+				attack_skill = 92
+				defense_skill = 100
+				maneuvering_skill = 92
+				coordination_skill = 98
+				legacy_id=114514049
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514049 }
+						add_maneuver = 92
+						add_coordination = 98
+				}
+			hidden_effect = { 
+			set_country_flag = leif
+			set_country_flag = leif
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = leif
+			}
+				
+}
+
+
+
+##############大当たり10############
+country_event = {
+	id = h_gatya_n.108
+	title = h_gatya.2.t
+	desc = h_gatya_n.108.d
+	picture = GFX_event_kisame
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "干柿 鬼鮫"
+				portrait_path = GFX_portrait_GNV_kisame
+				traits = { seawolf blue_water_expert silent_hunter lancer hunter_killer}
+				skill = 98
+				attack_skill = 99
+				defense_skill = 98
+				maneuvering_skill = 75
+				coordination_skill = 85
+				legacy_id=114514050
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514050 }
+						add_maneuver = 75
+						add_coordination = 85
+				}
+			hidden_effect = { 
+			set_country_flag = kisame
+			set_country_flag = kisame
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = kisame
+			}
+				
+}
+
+
+##############大当たり11############
+country_event = {
+	id = h_gatya_n.109
+	title = h_gatya.2.t
+	desc = h_gatya_n.109.d
+	picture = GFX_event_akagi
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "赤城"
+				portrait_path = GFX_portrait_GNV_akagi
+				traits = { ironside fighter_director torpedo_bomber bold caustic_personality}
+				skill = 95
+				attack_skill = 95
+				defense_skill = 95
+				maneuvering_skill = 90
+				coordination_skill = 90
+				legacy_id=114514051
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514051 }
+						add_maneuver = 90
+						add_coordination = 90
+				}
+			hidden_effect = { 
+			set_country_flag = akagi
+			set_country_flag = akagi
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = akagi
+			}
+				
+}
+
+
+
+##############大当たり12############
+country_event = {
+	id = h_gatya_n.110
+	title = h_gatya.2.t
+	desc = h_gatya_n.110.d
+	picture = GFX_event_kaga
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "加賀"
+				portrait_path = GFX_portrait_GNV_kaga
+				traits = { ironside fighter_director torpedo_bomber gentlemanly flight_deck_manager}
+				skill = 95
+				attack_skill = 90
+				defense_skill = 90
+				maneuvering_skill = 95
+				coordination_skill = 95
+				legacy_id=114514052
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514052 }
+						add_maneuver = 95
+						add_coordination = 95
+				}
+			hidden_effect = { 
+			set_country_flag = kaga
+			set_country_flag = kaga
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = kaga
+			}
+				
+}
+
+
+
+
+##############大当たり13############
+country_event = {
+	id = h_gatya_n.111
+	title = h_gatya.2.t
+	desc = h_gatya_n.111.d
+	picture = GFX_event_kongou
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "金剛"
+				portrait_path = GFX_portrait_GNV_kongou
+				traits = { ironside fleet_protector blue_water_expert search_pattern_expert battleship_adherent}
+				skill = 95
+				attack_skill = 94
+				defense_skill = 94
+				maneuvering_skill = 92
+				coordination_skill = 92
+				legacy_id=114514053
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514053 }
+						add_maneuver = 92
+						add_coordination = 92
+				}
+			hidden_effect = { 
+			set_country_flag = kongou
+			set_country_flag = kongou
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = kongou
+			}
+				
+}
+
+
+
+
+##############大当たり14############
+country_event = {
+	id = h_gatya_n.112
+	title = h_gatya.2.t
+	desc = h_gatya_n.112.d
+	picture = GFX_event_seiki
+	
+	
+	is_triggered_only = yes
+	timeout_days = 2
+	
+	option = { # ゲット
+		name = h_gatya.2.a
+		ai_chance = { base = 50 }
+			create_navy_leader = {
+				name = "空母棲鬼"
+				portrait_path = GFX_portrait_GNV_seiki
+				traits = { ironside fighter_director torpedo_bomber naval_lineage bold big_guns_expert fleet_protector }
+				skill = 99
+				attack_skill = 99
+				defense_skill = 98
+				maneuvering_skill = 98
+				coordination_skill = 99
+				legacy_id=114514054
+				}
+				every_unit_leader = {
+					limit = { has_id = 114514054 }
+						add_maneuver = 98
+						add_coordination = 99
+				}
+			hidden_effect = { 
+			set_country_flag = seiki
+			set_country_flag = seiki
+			country_event = { id = h_gatya_n.1001 days = 0 }
+			}
+		}
+			
+	option = { # 政治力
+		name = h_gatya.2.b
+		ai_chance = { base = 50 }
+			add_political_power = 200
+			clr_country_flag = seiki
+			}
+				
+}
+
+
+
+
+
+
+
+
+
+
+
+##コスト追加：SR
+
+country_event = {
+	id = h_gatya_n.1001
+	title = newevent.65.t
+	desc = newevent.65.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	#major = yes
+	is_triggered_only = yes
+	#fire_only_once = yes
+
+	
+	option = { # OptionA
+		name = finalattack.1.a
+			#難易度によって追加コスト変動
+			if = { limit = { difficulty < 3 }
+				add_to_variable = { var = gatya_cost_navy value = 100 }
+			}
+			else_if = { limit = { difficulty > 2 difficulty < 4 }
+				add_to_variable = { var = gatya_cost_navy value = 150 }
+			}
+			else = {
+				add_to_variable = { var = gatya_cost_navy value = 200 }
+			}
+			#######################ここまで
+				}		
+}
+
+
+##コスト追加：R
+
+country_event = {
+	id = h_gatya_n.1000
+	title = newevent.65.t
+	desc = newevent.65.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	#major = yes
+	is_triggered_only = yes
+	#fire_only_once = yes
+
+	
+	option = { # OptionA
+		name = finalattack.1.a
+			#難易度によって追加コスト変動
+			if = { limit = { difficulty < 3 }
+				add_to_variable = { var = gatya_cost_navy value = 50 }
+			}
+			else_if = { limit = { difficulty > 2 difficulty < 4 }
+				add_to_variable = { var = gatya_cost_navy value = 75 }
+			}
+			else = {
+				add_to_variable = { var = gatya_cost_navy value = 100 }
+			}
+			#######################ここまで
+				}		
+			}

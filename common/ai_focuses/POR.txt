@@ -1,0 +1,29 @@
+ai_historical_focus_list_POR = {
+	ai_national_focuses = {
+		por_2
+		por_2_1
+		por_2_24
+		por_1
+		por_1_new
+		por_1_1
+		por_2_26
+		por_2_23
+		por_2_25
+		por_2_2
+		por_2_3
+		por_2_5
+		por_2_7
+		por_2_8
+		por_2_28
+		por_2_10
+		por_2_29
+		por_2_30
+		por_2_31
+		por_2_27
+		por_2_35
+		por_2_36
+		por_2_39
+		por_2_40
+		por_2_41
+	}
+}

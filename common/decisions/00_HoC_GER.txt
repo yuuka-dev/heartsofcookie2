@@ -1,0 +1,681 @@
+hoc_dicision = {
+	hayakuti_kaijyo = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			
+		has_idea = ger_swi
+		NOT = { has_global_flag = ger_swi_flag1 }
+		ITA = { NOT = { is_in_faction_with = GER } }
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				original_tag = GER
+			}
+			has_idea = ger_swi
+			NOT = { has_global_flag = ger_swi_flag1 }
+			ITA = { NOT = { is_in_faction_with = GER } }
+		}
+		
+		fire_only_once = yes
+		
+		cost = 1000
+		
+		complete_effect = {
+			remove_ideas = ger_swi
+			
+			SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+			}
+			SWI = {  country_event = { id = h_swi.20 } }
+			
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	
+	
+	
+	
+	
+	
+	hayakuti_kaijyo2 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			
+		has_idea = ger_swi
+		has_global_flag = ger_swi_flag1
+		ITA = { NOT = { is_in_faction_with = GER } }
+		NOT = { has_global_flag = ger_swi_flag2 }
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				original_tag = GER
+			}
+			has_idea = ger_swi
+			has_global_flag = ger_swi_flag1
+			ITA = { NOT = { is_in_faction_with = GER } }
+			NOT = { has_global_flag = ger_swi_flag2 }
+		}
+		
+		fire_only_once = yes
+		
+		cost = 650
+		
+		complete_effect = {
+			remove_ideas = ger_swi
+			
+			SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+			}
+			SWI = {  country_event = { id = h_swi.20 } }
+			
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	
+	
+	hayakuti_kaijyo3 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			
+		has_idea = ger_swi
+		has_global_flag = ger_swi_flag2
+		ITA = { NOT = { is_in_faction_with = GER } }
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				original_tag = GER
+			}
+			has_idea = ger_swi
+			has_global_flag = ger_swi_flag2
+			ITA = { NOT = { is_in_faction_with = GER } }
+		}
+		
+		fire_only_once = yes
+		
+		cost = 500
+		
+		complete_effect = {
+			remove_ideas = ger_swi
+			
+			SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+			}
+			SWI = {  country_event = { id = h_swi.20 } }
+			
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}	
+	
+	
+	
+	
+hayakuti_kaijyo4 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			
+		has_idea = ger_swi
+		has_global_flag = ger_swi_flag2
+		ITA = { is_in_faction_with = GER }
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				original_tag = GER
+			}
+			has_idea = ger_swi
+			has_global_flag = ger_swi_flag2
+			ITA = { is_in_faction_with = GER }
+			
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		complete_effect = {
+			remove_ideas = ger_swi
+			
+			SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+			}
+			SWI = {  country_event = { id = h_swi.20 } }
+			
+		}
+		
+		ai_will_do = {
+			factor = 2000
+			
+			modifier = {
+					factor = 0
+					SWI = { is_ai = no }
+					SWI = { has_political_power> 150 }
+				}
+		}
+	}
+	
+	
+	
+	
+	
+	
+	hayakuti_kaijyo5 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			
+		has_idea = ger_swi
+		NOT = { SWI = { has_guaranteed = GER } }
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			OR = {
+				original_tag = GER
+			}
+			has_idea = ger_swi
+			NOT = { SWI = { has_guaranteed = GER } }
+			
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			remove_ideas = ger_swi
+			
+			SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+			}
+			SWI = {  country_event = { id = h_swi.20 } }
+			SWI = { add_political_power = -700 }
+			
+		}
+		
+		ai_will_do = {
+			factor = 2000
+			
+		}
+	}
+	
+	
+	
+	
+	
+	srmy_mgr_pact = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			
+		has_global_flag = niconico_del
+		has_war = no
+		country_exists = SOV
+		SOV = { is_puppet = no }
+		NOT = { has_war_with = SOV }
+		date > 1936.9.1
+		date < 1938.1.1
+		}
+
+		visible = {#ディシジョンが見える条件
+		has_global_flag = niconico_del
+		has_war = no
+		country_exists = SOV
+		SOV = { is_puppet = no }
+		NOT = { has_war_with = SOV }
+		date > 1936.9.1
+		date < 1938.1.1
+			
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			SOV = { country_event = { id = hoc_ger.6 days = 2} }
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		}
+		
+		ai_will_do = {
+			factor = 2000
+			
+		}
+	}
+	
+}
+
+
+
+####################################################
+
+
+
+
+hoc_ger_azs = {
+
+	shinheiki_kaihatsu = {
+
+	
+		icon = generic_civil_support
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			tag = GER
+			has_government = fascism
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = GER
+			has_government = fascism
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 150
+		days_remove = 60
+		
+		complete_effect = {
+			hidden_effect = {
+				remove_ideas = azs_kaihatsu_shippai_1
+				remove_ideas = azs_kaihatsu_shippai_2
+				remove_ideas = azs_kaihatsu_shippai_3
+				remove_ideas = azs_kaihatsu_shippai_4
+				remove_ideas = azs_kaihatsu_shippai_5
+				remove_ideas = azs_kaihatsu_seikou_1
+				remove_ideas = azs_kaihatsu_seikou_2
+				remove_ideas = azs_kaihatsu_seikou_3
+				remove_ideas = azs_kaihatsu_seikou_4
+				remove_ideas = azs_kaihatsu_daiseikou_1
+				remove_ideas = azs_kaihatsu_daiseikou_2
+			}
+			country_event = hoc_ger.100
+		}
+		
+		ai_will_do = {
+			factor = 0
+			
+			modifier = {
+				factor = 50
+				has_war = yes
+				check_variable = { ger_azs_kaihatsu > 7 }
+			
+			}
+		}
+	}
+	
+	
+	azs_kaihatsu_level = {#開発費の投入！
+
+	
+		icon = gre_paying_ifc_debt
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			tag = GER
+			has_government = fascism
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = GER
+			has_government = fascism
+			check_variable = { ger_azs_kaihatsu < 11 }
+		}
+		
+		fire_only_once = no
+		
+		cost = azs_cost
+		
+		complete_effect = {
+			add_to_variable = { var = ger_azs_kaihatsu value = 1 }
+			add_to_variable = { var = azs_cost value = 50 }
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+				factor = 20
+				has_war = yes
+			
+			}
+			
+			modifier = {
+				factor = 2
+				check_variable = { ger_azs_kaihatsu > 7 }
+			
+			}
+		}
+	}
+	
+	
+	azs_kaihatsu_down = {#開発費を戦争に回す
+
+	
+		icon = generic_military
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			tag = GER
+			has_government = fascism
+			has_war = yes
+			check_variable = { ger_azs_kaihatsu > 1 }
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = GER
+			has_government = fascism
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		
+		modifier = {
+			army_attack_factor = 0.50
+			army_defence_factor = 0.50
+			army_armor_attack_factor = 0.75
+			army_armor_defence_factor = 0.75
+			army_armor_speed_factor = 0.10
+			army_morale_factor = 0.50
+			political_power_factor = 0.25
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+		
+		complete_effect = {
+			add_to_variable = { var = ger_azs_kaihatsu value = -1 }
+			add_to_variable = { var = azs_cost value = -50 }
+			add_political_power = 50
+		}
+		
+		ai_will_do = {
+			factor = 0
+			
+			modifier = {
+				factor = 10
+				has_war = yes
+			
+			}
+			
+			modifier = {
+				factor = 0
+				check_variable = { ger_azs_kaihatsu > 8 }
+			
+			}
+		}
+	}
+	
+
+	
+
+
+
+	
+}
+
+
+
+
+
+hoc_ger_mz = {
+	shingijyutsu_kaihatsu = {
+
+	
+		icon = generic_civil_support
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			tag = GER
+			has_government = fascism
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = GER
+			has_government = fascism
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 150
+		days_remove = 60
+		
+		complete_effect = {
+			hidden_effect = {
+				remove_ideas = mz_kaihatsu_shippai_1
+				remove_ideas = mz_kaihatsu_shippai_2
+				remove_ideas = mz_kaihatsu_shippai_3
+				remove_ideas = mz_kaihatsu_shippai_4
+				remove_ideas = mz_kaihatsu_seikou_1
+				remove_ideas = mz_kaihatsu_seikou_2
+				remove_ideas = mz_kaihatsu_seikou_3
+				remove_ideas = mz_kaihatsu_seikou_4
+				remove_ideas = mz_kaihatsu_daiseikou_1
+				remove_ideas = mz_kaihatsu_daiseikou_2
+				remove_ideas = mz_kaihatsu_daiseikou_3
+			}
+			country_event = hoc_ger.120
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+				factor = 0
+				has_war = yes
+			
+			}
+			
+			modifier = {
+				factor = 50
+				check_variable = { ger_mz_kaihatsu > 8 }
+			
+			}
+		}
+	}
+	
+	
+	
+	mz_kaihatsu_level = {#開発費の投入！
+		#text = azs_kaihatsu_level
+	
+		icon = gre_paying_ifc_debt
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			tag = GER
+			has_government = fascism
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = GER
+			has_government = fascism
+			check_variable = { ger_mz_kaihatsu < 11 }
+		}
+		
+		fire_only_once = no
+		
+		cost = mz_cost
+		
+		complete_effect = {
+			add_to_variable = { var = ger_mz_kaihatsu value = 1 }
+			add_to_variable = { var = mz_cost value = 50 }
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+				factor = 50
+				check_variable = { ger_mz_kaihatsu < 8 }
+			
+			}
+		}
+	}
+	
+	
+	
+	mz_kaihatsu_down = {#開発費を戦争に回す
+
+	
+		icon = generic_military
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = GER
+		}
+		
+		
+		available = {#使用するための条件
+			tag = GER
+			has_government = fascism
+			has_war = no
+			check_variable = { ger_mz_kaihatsu > 1 }
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = GER
+			has_government = fascism
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		
+		modifier = {
+			political_power_factor = 0.50
+			production_factory_max_efficiency_factor = 0.25
+			line_change_production_efficiency_factor = 0.25
+			production_speed_buildings_factor = 0.50
+			industrial_capacity_factory = 0.50
+			industrial_capacity_dockyard = 0.40
+			production_factory_efficiency_gain_factor = 0.15
+			production_factory_start_efficiency_factor = 0.15
+			local_resources_factor = 0.50
+			consumer_goods_factor = -0.10
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+		
+		complete_effect = {
+			add_to_variable = { var = ger_mz_kaihatsu value = -1 }
+			add_to_variable = { var = mz_cost value = -50 }
+			add_political_power = 50
+		}
+		
+		ai_will_do = {
+			factor = 0
+			
+			modifier = {
+				factor = 10
+				has_war = no
+				
+			}
+			modifier = {
+				factor = 0
+				check_variable = { ger_mz_kaihatsu > 5 }
+			
+			}
+		}
+	}
+	
+
+
+
+
+	
+}
+
+

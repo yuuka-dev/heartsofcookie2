@@ -1,0 +1,323 @@
+FRA_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = FRA
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = FRA_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = FRA_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		hsi_main
+		hsi_main_hsi1
+		hsi_main_hsi3
+		hsi_main_hsi18
+		hsi_main_hsi23
+		hsi_main_hsi25
+		hsi_main_hsi24
+		hsi_main_hsi26
+		hsi_main_hsi27
+		hsi_main_hsi28
+		hsi_main_hsi17
+		hsi_main_hsi20
+		hsi_main_hsi21
+		hsi_main_hsi22
+		hsi_main_hsi36
+		hsi_main_hsi38
+		hsi_main_hsi41
+		hsi_kougyou_1
+		hsi_kougyou_3
+		hsi_kougyou_5
+		hsi_kougyou_10
+		hsi_kougyou_11
+		hsi_kougyou_4
+		hsi_ri
+		hsi_ri2
+		hsi_kougyou_9
+		hsi_kougyou_12
+		hsi_kougyou_14
+		hsi_ri6
+		hsi_ri7
+		hsi_ri8
+	}
+}
+
+
+FRA_RRM_ai = {
+	name = "お覚悟を"
+	desc = "マジノ線なんて……！作らなければよかった……！！！！"
+
+	enable = {
+		original_tag = FRA
+		OR = {
+			has_country_flag = FRA_AI_RRM	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = FRA_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = RRM		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		hsi_main
+		hsi_main_ri_rrm
+		hsi_main_rrm
+		hsi_main_rrm2
+		hsi_main_rrm6
+		hsi_main_rrm7
+		hsi_main_rrm9
+		hsi_main_rrm10
+		hsi_main_rrm3
+		hsi_main_rrm18
+		hsi_main_rrm20
+		hsi_main_rrm21
+		hsi_main_rrm12
+		hsi_main_rrm14
+		hsi_main_rrm15
+		hsi_main_rrm16
+		#
+		hsi_main_rrm4
+		#
+		hsi_main_ri_rrm2
+		hsi_main_ri_rrm3
+		hsi_main_ri_rrm4
+		hsi_main_ri_rrm5
+		hsi_main_ri_rrm6
+		hsi_main_ri_rrm7
+		hsi_main_ri_rrm8
+		hsi_main_ri_rrm9
+		hsi_main_ri_rrm10
+	}
+
+	ai_strategy = {
+		type = alliance
+		id = "SOV"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "SOV"
+		value = 100
+	}
+
+	ai_strategy = {
+		type = alliance
+		id = "ISR"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "ISR"
+		value = 100
+	}		
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ENG"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "USA"			
+		value = 70
+	}	
+	
+	
+}
+
+
+FRA_RI_ai = {
+	name = "残念我男！"
+	desc = "せかいおうたたいかい　を　ひらくために　RIくんは　がんばります"
+
+	enable = {
+		original_tag = FRA
+		OR = {
+			has_country_flag = FRA_AI_RI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = FRA_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = RI		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		hsi_main
+		hsi_main_ri_rrm
+		hsi_main_ri
+		hsi_main_ri4
+		hsi_main_ri6
+		hsi_main_ri8
+		hsi_main_ri10
+		hsi_main_ri12
+		hsi_main_ri14
+		hsi_main_ri15
+		hsi_main_ri16
+		hsi_main_ri3
+		hsi_main_ri18
+		hsi_main_ri20
+		hsi_main_ri21
+		#
+		hsi_main_ri2
+		#
+		hsi_main_ri_rrm2
+		hsi_main_ri_rrm3
+		hsi_main_ri_rrm4
+		hsi_main_ri_rrm5
+		hsi_main_ri_rrm6
+		hsi_main_ri_rrm7
+		hsi_main_ri_rrm8
+		hsi_main_ri_rrm9
+		hsi_main_ri_rrm10
+	}
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "GER"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "GER"
+		value = 100
+	}
+
+	ai_strategy = {
+		type = alliance
+		id = "ITA"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "ITA"
+		value = 100
+	}		
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ENG"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "USA"			
+		value = 70
+	}	
+	
+	
+
+}
+
+
+FRA_HSI_ai = {
+	name = "第三の選択肢"
+	desc = "HSIパラダイスの足音はすぐそこに……"
+
+	enable = {
+		original_tag = FRA
+		OR = {
+			has_country_flag = FRA_AI_HSI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = FRA_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = HSI		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		hsi_main
+		hsi_main_hsifirst
+		hsi_main_hsifirst2
+		hsi_main_hsifirst3
+		hsi_main_hsifirst4
+		hsi_main_hsifirst5
+		hsi_main_hsifirst14
+		hsi_main_hsifirst15
+		hsi_main_hsifirst16
+		hsi_main_hsifirst17
+		hsi_main_hsifirst18
+		hsi_main_hsifirst7
+		hsi_main_hsifirst11
+		hsi_main_hsifirst12
+		hsi_main_hsifirst6
+		hsi_main_hsifirst8
+		hsi_main_hsifirst9
+		hsi_main_hsifirst10
+		hsi_main_hsifirst31
+		hsi_main_hsifirst32
+		hsi_main_hsifirst33
+		hsi_main_hsifirst19
+		hsi_main_hsifirst21
+		hsi_main_hsifirst22
+		hsi_main_hsifirst23
+		hsi_main_hsifirst24
+		hsi_main_hsifirst25
+		hsi_main_hsifirst20
+		hsi_main_hsifirst26
+		hsi_main_hsifirst27
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ENG"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "USA"			
+		value = 70
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "GER"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ITA"			
+		value = 70
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "HOL"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "BEL"			
+		value = 70
+	}
+	
+	
+
+}

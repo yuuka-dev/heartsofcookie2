@@ -1,0 +1,20 @@
+﻿	##### NAVAL UNITS #####
+	### HOME COMMAND ###
+units = {
+	navy = {
+		name = "Polska Flota Niszczycieli"
+		base = 362 
+		location = 362 # Danzig
+		ship = { name = "ORP Burza" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = POL } } }	
+		ship = { name = "ORP Wicher" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = POL } } }	
+		ship = { name = "HMS Nelson" definition = battleship equipment = { battleship_1 = { amount = 1 owner = POL  } } }
+		ship = { name = "HMS Norfolk" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = POL } } }
+		ship = { name = "HMS Calcutta" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = POL } } }
+		ship = { name = "HMS Furious" definition = carrier equipment = { carrier_1 = { amount = 1 owner = POL } } 
+			air_wings = {
+				cv_fighter_equipment_0 =  { owner = "POL" amount = 25 }
+				cv_nav_bomber_equipment_1 =  { owner = "POL" amount = 25 }
+			}
+		}
+	}	
+}	

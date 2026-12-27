@@ -1,0 +1,515 @@
+music_station = "heiji"
+
+# 平時 ##################
+music = {
+	song = "砲撃神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}		
+	}	
+}
+
+music = {
+	song = "ルネシティ神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+music = {
+	song = "ほのぼのショップ-Undertale"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+music = {
+	song = "ピアノハウス神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+music = {
+	song = "ケルティック神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+
+music = {
+	song = "サッキヤルバンポルッカ神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+music = {
+	song = "英国風神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+music = {
+	song = "ギャングスタ神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "ロシアン神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "無双です！神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "ジャバループ神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "2ループごとに国が変わる神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "石畳の遊歩道神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "ヴァイキング神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "スウィングサイコレズ戦神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "50sアメリカン神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "ほのぼのイタリアンマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "amber simoyuki Remix"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "屋根裏の神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "RPG神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "新約雪原神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "異郷神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "40's深夜のパリのバイオリンジャズ神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "201ばんどうろ神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "ディスコファンク神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "ほのボサ神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "カナリアスキップ"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}	
+	}	
+}
+
+music = {
+	song = "神社が恋した幻想郷"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "ケルティックダンス神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "ほのぼの神Jazz"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "街角神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "3時のおやつ神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "釣りバカ神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Every_Day_Is_Night神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "威風堂々神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "YO-KAI Disco"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "革命神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "カチューシャ神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "邪教の神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+
+music = {
+	song = "ラインの守り神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "LAB=01☆"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "論理空軍"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "パレード☆"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "メフテル神社"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "故郷の星が映る海"
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}
+}
+
+music = {
+	song = "ほのぼの神社の星条旗よ永遠なれ"
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}
+}
+
+music = {
+	song = "兄くらげ"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+
+music = {
+	song = "遥かなる旅路"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+music = {
+	song = "果てしなき世界"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+music = {
+	song = "YMN姉貴が歌うLOVE TOGETHER☆"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+music = {
+	song = "We Love Burning Town"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Erika"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}

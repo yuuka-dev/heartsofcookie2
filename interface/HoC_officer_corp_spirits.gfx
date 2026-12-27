@@ -1,0 +1,19 @@
+
+
+
+###### Officer Corp Spirits #######
+
+
+
+spriteTypes = {
+
+
+    ### ARMY Academy Spirits ###
+
+    ## Good Spirits ##
+	spriteType = {
+		name = "GFX_idea_academy_bidaidama_spirit"
+		texturefile = "gfx/interface/officer_corp/spirits/spirit_idea_academy_bidaidama.dds"
+	}
+
+}

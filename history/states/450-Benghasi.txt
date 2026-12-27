@@ -1,0 +1,31 @@
+
+state={
+	id=450
+	name="STATE_450"
+	manpower = 2154545
+	
+	state_category = megalopolis
+
+	history={
+		owner = LBA
+		
+		victory_points = {
+			11954 3 
+		}
+		buildings = {
+			infrastructure = 7
+			arms_factory = 7
+			industrial_complex = 7
+			air_base = 1
+			11954 = {
+				naval_base = 10
+			}
+		}
+		add_core_of = LBA
+	}
+
+	provinces={
+		1127 4120 10123 11954 
+	}
+	local_supplies=0.0
+}

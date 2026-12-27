@@ -1,0 +1,31 @@
+characters = {
+	COG_IXA = {
+		name = COG_IXA
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/COG/ixa.dds"
+			}
+			army = {
+				large = "gfx/leaders/COG/ixa.dds"
+				small="gfx/interface/ideas/portrait_ixa.dds"
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			traits = { ikusabata }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+
+		
+		field_marshal={
+			traits = { career_officer  }
+			skill = 61
+			attack_skill = 66
+			defense_skill = 50
+			planning_skill = 44
+			logistics_skill = 52
+		}
+	}
+}
+	

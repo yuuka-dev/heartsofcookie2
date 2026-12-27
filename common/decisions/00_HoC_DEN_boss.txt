@@ -1,0 +1,236 @@
+hoc_dicision = {
+
+
+
+
+	den_solo_1 = {
+	
+	
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = DEN
+				has_global_flag = necro_flag
+				num_divisions < 1200
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = DEN
+				has_global_flag = necro_flag
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 10
+		days_re_enable = 0
+		
+		modifier = {
+			political_power_factor = 0.10
+		}
+		
+		complete_effect = {
+			load_oob = DEN_BOSS
+		}
+		
+		ai_will_do = {
+			factor = 9999
+		}
+	}
+	
+	
+	
+	
+	den_solo_2 = {
+	
+	
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = DEN
+				has_global_flag = necro_flag
+				date > 1936.12.31
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = DEN
+				has_global_flag = necro_flag
+		}
+		
+		fire_only_once = yes
+		fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+
+		}
+		
+		complete_effect = {
+			load_oob = DEN_BOSS
+			if = { 
+				limit = { 
+					country_exists = GER
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = GER}
+			}
+			if = { 
+				limit = { 
+					country_exists = SWE
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = SWE}
+			}
+			if = { 
+				limit = { 
+					country_exists = NOR
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = NOR}
+			}
+			if = { 
+				limit = { 
+					country_exists = FIN
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = FIN}
+			}
+			set_country_flag = necro_flag_2
+		}
+		
+		ai_will_do = {
+			factor = 9999
+		}
+	}
+	
+	
+	
+	den_solo_3 = {
+	
+	
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = DEN
+				has_global_flag = necro_flag_2
+				OR = {
+				date > 1937.3.31
+				GER = { surrender_progress> 0.70 }
+				}
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = DEN
+				has_global_flag = necro_flag
+		}
+		
+		fire_only_once = yes
+		fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+
+		}
+		
+		complete_effect = {
+			load_oob = DEN_BOSS
+			if = { 
+				limit = { 
+					country_exists = FRA
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = FRA}
+			}
+			if = { 
+				limit = { 
+					country_exists = SOV
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = SOV}
+			}
+			if = { 
+				limit = { 
+					country_exists = SWI
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = SWI}
+			}
+			set_country_flag = necro_flag_3
+		}
+		
+		ai_will_do = {
+			factor = 9999
+		}
+	}
+	
+	
+	
+	den_solo_4 = {
+	
+	
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = DEN
+				has_global_flag = necro_flag_3
+				OR = {
+				date > 1937.7.31
+				FRA = { surrender_progress> 0.70 }
+				SOV = { surrender_progress> 0.70 }
+				}
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = DEN
+				has_global_flag = necro_flag
+		}
+		
+		fire_only_once = yes
+		fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+
+		}
+		
+		complete_effect = {
+			load_oob = DEN_BOSS
+			if = { 
+				limit = { 
+					country_exists = ENG
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = ENG}
+			}
+			if = { 
+				limit = { 
+					country_exists = ITA
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = ITA}
+			}
+			if = { 
+				limit = { 
+					country_exists = TUR
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = TUR}
+			}
+			set_country_flag = necro_flag_4
+		}
+		
+		ai_will_do = {
+			factor = 9999
+		}
+	}
+	
+	
+}

@@ -1,0 +1,72 @@
+characters = {
+	VIN_MIDOCHA = {
+		name = VIN_MIDOCHA
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIN/midocha.dds"
+			}
+			army = {
+				large = "gfx/leaders/VIN/midocha.dds"
+				small="gfx/interface/ideas/portrait_midocha.dds"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { midocha }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+
+		field_marshal={
+			traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+			skill = 75
+			attack_skill = 80
+			defense_skill = 77
+			planning_skill = 51
+			logistics_skill = 74
+		}
+	}
+	VIN_ICE = {
+		name = VIN_ICE
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIN/ice.dds"
+			}
+			army = {
+				large = "gfx/leaders/VIN/ice.dds"
+				small="gfx/interface/ideas/portrait_ice.dds"
+			}
+		}
+
+		corps_commander={
+			traits = { inflexible_strategist career_officer }
+			skill = 61
+			attack_skill = 68
+			defense_skill = 62
+			planning_skill = 61
+			logistics_skill = 60
+		}
+	}
+	VIN_LM = {
+		name = VIN_LM
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIN/lm.dds"
+			}
+			army = {
+				large = "gfx/leaders/VIN/lm.dds"
+				small="gfx/interface/ideas/portrait_lm.dds"
+			}
+		}
+
+		corps_commander={
+			traits = { }
+			skill = 71
+			attack_skill = 64
+			defense_skill = 68
+			planning_skill = 65
+			logistics_skill = 66
+		}
+	}
+}
+	

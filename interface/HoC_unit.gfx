@@ -1,0 +1,2344 @@
+spriteTypes = {	
+
+######################UNIT################################################
+
+	spriteType = {
+		name = "GFX_unit_hensyuusya_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hensyuusya_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hensyuusya_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hensyuusya_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hensyuusya2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hensyuusya2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hensyuusya2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hensyuusya2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_eng_art_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_eng_art_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_eng_art_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_eng_art_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_eng_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_eng_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_eng_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_eng_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_eng_amphibious_tank_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_eng_amphibious_tank_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_eng_amphibious_tank_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_eng_amphibious_tank_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_alcpene_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_alcpene_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_alcpene_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_alcpene_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_alcpene2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_alcpene2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_alcpene2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_alcpene2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_ita_antiair_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_ita_antiair_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_ita_antiair_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_ita_antiair_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_ita_art_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_ita_art_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_ita_antiair_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_ita_antiair_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_iwana_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_iwana_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_iwana_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_iwana_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_motorized_ger_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_motorized_ger_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_motorized_ger_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_motorized_ger_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_motorized_ger2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_motorized_ger2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_motorized_ger2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_motorized_ger2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_ger_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_ger_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_ger_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_ger_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_ger_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_ger_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_ger_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_ger_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_shagohod_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_shagohod_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_shagohod_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_shagohod_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_kouhuku_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_kouhuku_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_kouhuku_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_kouhuku_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_sov_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sov_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sov_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sov_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_sov_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sov_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sov_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sov_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_sov_amphibious_tank_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sov_amphibious_tank_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sov_amphibious_tank_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sov_amphibious_tank_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+
+	spriteType = {
+		name = "GFX_unit_chi_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_chi_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_chi_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_chi_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_chi_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_chi_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_chi_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_chi_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_chi_inf3_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_chi_inf3_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_chi_inf3_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_chi_inf3_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_prc_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_prc_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_prc_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_prc_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_prc_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_prc_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_prc_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_prc_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_jap_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_jap_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_jap_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_jap_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_jap_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_jap_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_jap_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_jap_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_jap_cav_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_jap_cav_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_jap_cav_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_jap_cav_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_jap_tank_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_jap_tank_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_jap_tank_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_jap_tank_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_fra_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_fra_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_fra_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_fra_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_fra_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_fra_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_fra_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_fra_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_fra_inf3_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_fra_inf3_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_fra_inf3_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_fra_inf3_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_fra_art_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_fra_art_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_fra_art_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_fra_art_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_ymn_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_ymn_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_ymn_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_ymn_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_ymn_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_ymn_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_ymn_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_ymn_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_can_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_can_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_can_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_can_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_mal_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_mal_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_mal_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_mal_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_aus_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_aus_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_aus_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_aus_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_usa_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_usa_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_usa_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_usa_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_usa_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_usa_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_usa_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_usa_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_usa_inf3_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_usa_inf3_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+     name = "GFX_unit_usa_inf3_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_usa_inf3_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_usa_inf4_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_usa_inf4_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_usa_inf4_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_usa_inf4_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_usa_inf5_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_usa_inf5_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_usa_inf5_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_usa_inf5_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_usa_art_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_usa_art_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_usa_art_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_usa_art_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_riba_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_riba_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_riba_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_riba_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_bnk_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_bnk_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_bnk_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_bnk_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_bnk_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_bnk_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_bnk_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_bnk_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_bnk_inf3_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_bnk_inf3_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_bnk_inf3_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_bnk_inf3_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_bnk_inf4_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_bnk_inf4_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_bnk_inf4_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_bnk_inf4_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_bra_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_bra_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_bra_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_bra_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_bra_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_bra_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_bra_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_bra_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_bra_inf3_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_bra_inf3_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_bra_inf3_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_bra_inf3_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_amazon_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_amazon_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_amazon_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_amazon_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_sia_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sia_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sia_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sia_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_sia_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sia_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sia_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sia_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_rom_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_rom_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_rom_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_rom_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_rom_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_rom_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_rom_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_rom_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_jnk_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_jnk_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_jnk_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_jnk_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_jnk_arm_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_jnk_arm_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_jnk_arm_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_jnk_arm_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_por_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_por_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_por_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_por_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_tan_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_tan_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_tan_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_tan_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_karate_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_karate_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_karate_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_karate_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_karate_2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_karate_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_karate_2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_karate_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_tur_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_tur_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_tur_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_tur_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_tur_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_tur_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_tur_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_tur_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_tur_inf3_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_tur_inf3_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_tur_inf3_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_tur_inf3_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_tur_cav_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_tur_cav_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_tur_cav_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_tur_cav_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_isr_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_isr_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_isr_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_isr_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_isr_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_isr_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_isr_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_isr_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_isr_inf3_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_isr_inf3_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_isr_inf3_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_isr_inf3_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_swe_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_swe_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_swe_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_swe_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_motorized_swe_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_motorized_swe_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_motorized_swe_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_motorized_swe_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_remi_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_remi_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_remi_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_remi_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_hol_art_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hol_art_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hol_art_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hol_art_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_ven_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_ven_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_ven_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_ven_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_sky_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sky_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sky_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sky_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_bel_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_bel_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_bel_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_bel_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_cze_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_cze_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_cze_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_cze_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_mex_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_mex_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_mex_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_mex_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_mex_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_mex_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_mex_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_mex_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_pol_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_pol_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_pol_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_pol_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_pol_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_pol_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_pol_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_pol_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_pol_inf3_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_pol_inf3_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_pol_inf3_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_pol_inf3_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_hent_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hent_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hent_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hent_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_hent_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hent_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hent_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hent_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_crown_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_crown_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_crown_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_crown_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	spriteType = {
+		name = "GFX_unit_crown_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_crown_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_crown_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_crown_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_swi_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_swi_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_swi_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_swi_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_vin_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_vin_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_vin_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_vin_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_den_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_den_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_den_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_den_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_unit_azs_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_azs_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_azs_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_azs_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_azs_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_azs_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_azs_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_azs_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_lux_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sov_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_lux_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sov_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	
+	
+	
+	######		汎用兵科
+	
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf3_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf3_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf3_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf3_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf4_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf4_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf4_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf4_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf5_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf5_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf5_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf5_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf6_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf6_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf6_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf6_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf7_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf7_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf7_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf7_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf8_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf8_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf8_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf8_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf9_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf9_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf9_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf9_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf10_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf10_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf10_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf10_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf11_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf11_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf11_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf11_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_hohei_inf12_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_hohei_inf12_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_hohei_inf12_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hohei_inf12_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	################
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf3_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf3_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf3_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf3_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf4_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf4_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf4_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf4_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf5_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf5_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf5_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf5_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf6_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf6_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf6_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf6_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf7_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf7_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf7_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf7_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf8_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf8_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf8_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf8_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf9_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf9_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf9_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf9_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf10_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf10_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf10_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf10_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf11_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf11_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf11_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf11_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_sensya_inf12_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_sensya_inf12_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_sensya_inf12_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sensya_inf12_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_inm_inf_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_inm_inf_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_inm_inf_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_inm_inf_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_inm_inf2_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_inm_inf2_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_inm_inf2_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_inm_inf2_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_inm_inf3_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_inm_inf3_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_inm_inf3_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_inm_inf3_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_inm_inf4_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_inm_inf4_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_inm_inf4_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_inm_inf4_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_inm_inf5_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_inm_inf5_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_inm_inf5_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_inm_inf5_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_unit_inm_inf6_icon_medium"
+		texturefile = "gfx/interface/counters/divisions_large/unit_inm_inf6_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = { 
+     name = "GFX_unit_inm_inf6_icon_medium_white"						
+     textureFile = "gfx/interface/counters/divisions_small/onmap_unit_inm_inf6_icon.dds" 
+     noOfFrames = 2
+	}
+	
+	
+	
+	
+	##### TEXT ICON
+	
+	spriteType = {#texticon
+		name = "GFX_unit_iwana_icon_small"
+		texturefile = "gfx/texticons/unit_iwana_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_motorized_ger_icon_small"
+		texturefile = "gfx/texticons/unit_motorized_ger_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_motorized_ger2_icon_small"
+		texturefile = "gfx/texticons/unit_motorized_ger2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_alcpene_icon_small"
+		texturefile = "gfx/texticons/unit_alcpene_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_alcpene2_icon_small"
+		texturefile = "gfx/texticons/unit_alcpene2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_aus_inf_icon_small"
+		texturefile = "gfx/texticons/unit_aus_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_bel_inf_icon_small"
+		texturefile = "gfx/texticons/unit_bel_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_bnk_inf_icon_small"
+		texturefile = "gfx/texticons/unit_bnk_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_bnk_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_bnk_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_bnk_inf3_icon_small"
+		texturefile = "gfx/texticons/unit_bnk_inf3_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_bnk_inf4_icon_small"
+		texturefile = "gfx/texticons/unit_bnk_inf4_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_bra_inf_icon_small"
+		texturefile = "gfx/texticons/unit_bra_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_bra_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_bra_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_amazon_inf_icon_small"
+		texturefile = "gfx/texticons/unit_amazon_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_can_inf_icon_small"
+		texturefile = "gfx/texticons/unit_can_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_chi_inf_icon_small"
+		texturefile = "gfx/texticons/unit_chi_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_chi_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_chi_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_chi_inf3_icon_small"
+		texturefile = "gfx/texticons/unit_chi_inf3_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_crown_inf_icon_small"
+		texturefile = "gfx/texticons/unit_crown_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_crown_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_crown_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_cze_inf_icon_small"
+		texturefile = "gfx/texticons/unit_cze_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_eng_amphibious_tank_icon_small"
+		texturefile = "gfx/texticons/unit_eng_amphibious_tank_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_eng_art_icon_small"
+		texturefile = "gfx/texticons/unit_eng_art_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_eng_inf_icon_small"
+		texturefile = "gfx/texticons/unit_eng_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_fra_art_icon_small"
+		texturefile = "gfx/texticons/unit_fra_art_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_fra_inf_icon_small"
+		texturefile = "gfx/texticons/unit_fra_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_fra_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_fra_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_fra_inf3_icon_small"
+		texturefile = "gfx/texticons/unit_fra_inf3_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_ger_inf_icon_small"
+		texturefile = "gfx/texticons/unit_ger_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_den_inf_icon_small"
+		texturefile = "gfx/texticons/unit_den_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_ger_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_ger_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hensyuusya_icon_small"
+		texturefile = "gfx/texticons/unit_hensyuusya_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hensyuusya2_icon_small"
+		texturefile = "gfx/texticons/unit_hensyuusya2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hent_inf_icon_small"
+		texturefile = "gfx/texticons/unit_hent_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hent_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_hent_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf3_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf3_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf4_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf4_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf5_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf5_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf6_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf6_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf7_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf7_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf8_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf8_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf9_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf9_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf10_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf10_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf11_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf11_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hohei_inf12_icon_small"
+		texturefile = "gfx/texticons/unit_hohei_inf12_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_hol_art_icon_small"
+		texturefile = "gfx/texticons/unit_hol_art_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_inm_inf_icon_small"
+		texturefile = "gfx/texticons/unit_inm_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_inm_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_inm_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_inm_inf3_icon_small"
+		texturefile = "gfx/texticons/unit_inm_inf3_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_inm_inf4_icon_small"
+		texturefile = "gfx/texticons/unit_inm_inf4_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_inm_inf5_icon_small"
+		texturefile = "gfx/texticons/unit_inm_inf5_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_inm_inf6_icon_small"
+		texturefile = "gfx/texticons/unit_inm_inf6_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_isr_inf_icon_small"
+		texturefile = "gfx/texticons/unit_isr_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_isr_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_isr_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_isr_inf3_icon_small"
+		texturefile = "gfx/texticons/unit_isr_inf3_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_ita_antiair_icon_small"
+		texturefile = "gfx/texticons/unit_ita_antiair_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_ita_art_icon_small"
+		texturefile = "gfx/texticons/unit_ita_art_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_jap_cav_icon_small"
+		texturefile = "gfx/texticons/unit_jap_cav_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_jap_tank_icon_small"
+		texturefile = "gfx/texticons/unit_jap_tank_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_jap_inf_icon_small"
+		texturefile = "gfx/texticons/unit_jap_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_jap_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_jap_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_jnk_arm_icon_small"
+		texturefile = "gfx/texticons/unit_jnk_arm_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_jnk_inf_icon_small"
+		texturefile = "gfx/texticons/unit_jnk_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_karate_icon_small"
+		texturefile = "gfx/texticons/unit_karate_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_karate_2_icon_small"
+		texturefile = "gfx/texticons/unit_karate_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_kouhuku_icon_small"
+		texturefile = "gfx/texticons/unit_kouhuku_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_mal_inf_icon_small"
+		texturefile = "gfx/texticons/unit_mal_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_mex_inf_icon_small"
+		texturefile = "gfx/texticons/unit_mex_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_mex_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_mex_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_motorized_swe_icon_small"
+		texturefile = "gfx/texticons/unit_motorized_swe_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_pol_inf_icon_small"
+		texturefile = "gfx/texticons/unit_pol_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_pol_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_pol_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_pol_inf3_icon_small"
+		texturefile = "gfx/texticons/unit_pol_inf3_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_por_inf_icon_small"
+		texturefile = "gfx/texticons/unit_por_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_prc_inf_icon_small"
+		texturefile = "gfx/texticons/unit_prc_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_prc_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_prc_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_remi_inf_icon_small"
+		texturefile = "gfx/texticons/unit_remi_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_riba_icon_small"
+		texturefile = "gfx/texticons/unit_riba_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_rom_inf_icon_small"
+		texturefile = "gfx/texticons/unit_rom_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_rom_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_rom_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf3_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf3_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf4_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf4_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf5_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf5_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf6_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf6_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf7_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf7_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf8_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf8_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf9_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf9_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf10_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf10_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf11_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf11_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sensya_inf12_icon_small"
+		texturefile = "gfx/texticons/unit_sensya_inf12_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_shagohod_icon_small"
+		texturefile = "gfx/texticons/unit_shagohod_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sia_inf_icon_small"
+		texturefile = "gfx/texticons/unit_sia_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sia_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_sia_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sky_inf_icon_small"
+		texturefile = "gfx/texticons/unit_sky_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sov_amphibious_tank_icon_small"
+		texturefile = "gfx/texticons/unit_sov_amphibious_tank_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sov_inf_icon_small"
+		texturefile = "gfx/texticons/unit_sov_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_sov_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_sov_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_swe_inf_icon_small"
+		texturefile = "gfx/texticons/unit_swe_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_swi_inf_icon_small"
+		texturefile = "gfx/texticons/unit_swi_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_tan_inf_icon_small"
+		texturefile = "gfx/texticons/unit_tan_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_tur_cav_icon_small"
+		texturefile = "gfx/texticons/unit_tur_cav_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_tur_inf_icon_small"
+		texturefile = "gfx/texticons/unit_tur_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_tur_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_tur_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_tur_inf3_icon_small"
+		texturefile = "gfx/texticons/unit_tur_inf3_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_usa_art_icon_small"
+		texturefile = "gfx/texticons/unit_usa_art_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_usa_inf_icon_small"
+		texturefile = "gfx/texticons/unit_usa_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_usa_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_usa_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_usa_inf4_icon_small"
+		texturefile = "gfx/texticons/unit_usa_inf4_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_usa_inf5_icon_small"
+		texturefile = "gfx/texticons/unit_usa_inf5_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_usa_inf3_icon_small"
+		texturefile = "gfx/texticons/unit_usa_inf3_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_ven_inf_icon_small"
+		texturefile = "gfx/texticons/unit_ven_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_vin_inf_icon_small"
+		texturefile = "gfx/texticons/unit_vin_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_ymn_inf_icon_small"
+		texturefile = "gfx/texticons/unit_ymn_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_ymn_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_ymn_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_azs_inf_icon_small"
+		texturefile = "gfx/texticons/unit_azs_inf_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {#texticon
+		name = "GFX_unit_azs_inf2_icon_small"
+		texturefile = "gfx/texticons/unit_azs_inf2_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}

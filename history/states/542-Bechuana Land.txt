@@ -1,0 +1,29 @@
+
+state={
+	id=542
+	name="STATE_542"
+	manpower = 2284000
+	
+	state_category = wasteland
+	
+	resources={
+		chromium=150 # was: 168
+	}
+
+	history={
+		owner = MLW
+		buildings = {
+			infrastructure = 7
+		}
+		add_core_of = MLW
+		victory_points = {
+			8214 1
+		}
+
+	}
+
+	provinces={
+		1580 8214 10525 12940 12963 
+	}
+	local_supplies=0.0
+}

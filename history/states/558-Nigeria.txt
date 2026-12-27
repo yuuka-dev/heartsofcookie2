@@ -1,0 +1,33 @@
+
+state={
+	id=558
+	name="STATE_558"
+	manpower = 19757000
+	
+	state_category = megalopolis2
+	resources={
+		rubber=28 # was: 3
+		steel = 44
+	}
+	history={
+		owner = NGA
+		add_core_of = NGA
+		buildings = {
+			infrastructure = 7
+			arms_factory = 7
+			industrial_complex = 10
+			2050 = {
+				naval_base = 3
+			}
+		}
+		victory_points = {
+			2050 1
+		}
+
+	}
+
+	provinces={
+		2050 4952 12731 12817 12900 
+	}
+	local_supplies=0.0
+}

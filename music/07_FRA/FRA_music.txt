@@ -1,0 +1,163 @@
+music_station = "FRAsong"
+
+
+music = {
+	song = "bighsi"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "狂気の瞳～InvisibleFullMoon～"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "M2U - A Bella!"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "こんなものこんなダブステップなんて"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "Fierce Battle - Shin Megami Tensei_ Nocturne Music Extended"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "招かれざる強敵を迎撃する神社"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Highcharge Divolt☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Kubotite Umainer"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "クッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "クッキーマウスマーチVSボッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "マイドアリンダンス"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Entrance piano extended"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "オクトラ２戦闘BGM組曲"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}

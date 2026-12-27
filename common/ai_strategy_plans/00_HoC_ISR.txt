@@ -1,0 +1,121 @@
+ISR_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = ISR
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = ISR_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = ISR_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		happy_1
+		happy_3
+		happy_5
+		happy_4
+		happy_6
+		happy_8
+		happy_9
+		go_is_god
+		isr_go1
+		isr_go2
+		isr_go3
+		happy_2_1
+		happy_2_2
+		happy_2_9
+		happy_2_10
+		happy_2_11
+		happy_2_4
+		isr_ghard1
+		isr_ghard3
+		isr_ghard8
+		isr_ghard9
+		isr_ghard10
+		happy_2_6
+		happy_2_7
+		happy_2_8
+		happy_2_12
+		happy_2_14
+		happy_2_15
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "PRC"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = ignore
+		id = "PRC"
+		value = 2500
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SOV"			
+		value = 70
+	}
+}
+
+
+ISR_GO_ai = {#民主
+	name = "ミリオンゴッド"
+	desc = "GO様による完全無欠の支配が待っています"
+
+	enable = {
+		original_tag = ISR
+		OR = {
+			has_country_flag = ISR_GO_ai	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = ISR_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = GO		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		happy_1
+		happy_3
+		happy_5
+		happy_4
+		happy_6
+		happy_8
+		happy_9
+		go_is_god
+		isr_go1
+		isr_go2
+		isr_go3
+		happy_2_1
+		happy_2_2
+		happy_2_9
+		happy_2_10
+		happy_2_11
+		happy_2_4
+		isr_ghard1
+		isr_ghard2
+		isr_ghard4
+		isr_ghard5
+		isr_ghard6
+		isr_ghard7
+		isr_ghard13
+		isr_ghard14
+		happy_2_6
+		happy_2_7
+		happy_2_8
+		happy_2_12
+		happy_2_14
+		happy_2_15
+	}
+}

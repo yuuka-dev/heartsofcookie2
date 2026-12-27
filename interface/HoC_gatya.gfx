@@ -1,0 +1,556 @@
+spriteTypes = {	
+
+	spriteType = {
+		name = "GFX_gatya_icon"
+		texturefile = "gfx/interface/gatya_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya_select_back"
+		texturefile = "gfx/interface/gatya_select_back.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya_select_back2"
+		texturefile = "gfx/interface/gatya_select_back2.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya_button"
+		texturefile = "gfx/interface/gatya_button.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya_pickup_1"
+		texturefile = "gfx/interface/gatya_pickup_1.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya_pickup_2"
+		texturefile = "gfx/interface/gatya_pickup_2.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya_selectbox"
+		texturefile = "gfx/interface/gatya_selectbox.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya_selectbox2"
+		texturefile = "gfx/interface/gatya_selectbox2.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya_pickup_text"
+		texturefile = "gfx/interface/gatya_pickup_text.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya_next_left"
+		texturefile = "gfx/interface/gatya_next_left.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya_next_right"
+		texturefile = "gfx/interface/gatya_next_right.dds"
+	}
+	spriteType = {
+		name = "GFX_gatya_gentei_text"
+		texturefile = "gfx/interface/gatya_gentei_text.dds"
+	}
+	
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_event_gatya2"
+		texturefile = "gfx/event_pictures/event_gatya2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_gatya3"
+		texturefile = "gfx/event_pictures/event_gatya3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_gatya_god"
+		texturefile = "gfx/event_pictures/event_gatya_god.dds"
+	}
+	
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_event_inmu"
+		texturefile = "gfx/event_pictures/event_inmu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_inmu2"
+		texturefile = "gfx/event_pictures/event_inmu2.dds"
+	}
+	
+	
+	spriteType = {
+		name = "GFX_event_akasz"
+		texturefile = "gfx/event_pictures/event_akasz.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_bene"
+		texturefile = "gfx/event_pictures/event_bene.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_erika"
+		texturefile = "gfx/event_pictures/event_erika.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_heihe"
+		texturefile = "gfx/event_pictures/event_heihe.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_hunasaka"
+		texturefile = "gfx/event_pictures/event_hunasaka.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_nobunaga"
+		texturefile = "gfx/event_pictures/event_nobunaga.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_okina"
+		texturefile = "gfx/event_pictures/event_okina.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_orga"
+		texturefile = "gfx/event_pictures/event_orga.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_rudel"
+		texturefile = "gfx/event_pictures/event_rudel.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_sunsun"
+		texturefile = "gfx/event_pictures/event_sunsun.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_tajiri"
+		texturefile = "gfx/event_pictures/event_tajiri.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_tanya"
+		texturefile = "gfx/event_pictures/event_tanya.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_ted"
+		texturefile = "gfx/event_pictures/event_ted.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_tiger"
+		texturefile = "gfx/event_pictures/event_tiger.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_tiyomi"
+		texturefile = "gfx/event_pictures/event_tiyomi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_musso"
+		texturefile = "gfx/event_pictures/event_musso.dds"
+	}
+
+	spriteType = {
+		name = "GFX_event_mutaguti"
+		texturefile = "gfx/event_pictures/event_mutaguti.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_akira"
+		texturefile = "gfx/event_pictures/event_akira.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_masa"
+		texturefile = "gfx/event_pictures/event_masa.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_nasu"
+		texturefile = "gfx/event_pictures/event_nasu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_mannerheim"
+		texturefile = "gfx/event_pictures/event_mannerheim.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_barara"
+		texturefile = "gfx/event_pictures/event_barara.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_ags"
+		texturefile = "gfx/event_pictures/event_ags.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_bigboss"
+		texturefile = "gfx/event_pictures/event_bigboss.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_jkc"
+		texturefile = "gfx/event_pictures/event_jkc.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_napo"
+		texturefile = "gfx/event_pictures/event_napo.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_suiso"
+		texturefile = "gfx/event_pictures/event_suiso.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_ticg"
+		texturefile = "gfx/event_pictures/event_ticg.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_jibaku"
+		texturefile = "gfx/event_pictures/event_jibaku.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_jows"
+		texturefile = "gfx/event_pictures/event_jows.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_tougou"
+		texturefile = "gfx/event_pictures/event_tougou.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_hiretu"
+		texturefile = "gfx/event_pictures/event_hiretu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_Horthy"
+		texturefile = "gfx/event_pictures/event_Horthy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kuki"
+		texturefile = "gfx/event_pictures/event_kuki.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_muramoto"
+		texturefile = "gfx/event_pictures/event_muramoto.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_murasa"
+		texturefile = "gfx/event_pictures/event_murasa.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_muratake"
+		texturefile = "gfx/event_pictures/event_muratake.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_toyoda"
+		texturefile = "gfx/event_pictures/event_toyoda.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_columbus"
+		texturefile = "gfx/event_pictures/event_columbus.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_magellan"
+		texturefile = "gfx/event_pictures/event_magellan.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_john"
+		texturefile = "gfx/event_pictures/event_john.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_Horatio"
+		texturefile = "gfx/event_pictures/event_Horatio.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_hirahu"
+		texturefile = "gfx/event_pictures/event_hirahu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_yoshitsune"
+		texturefile = "gfx/event_pictures/event_yoshitsune.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_syunshin"
+		texturefile = "gfx/event_pictures/event_syunshin.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_Francis"
+		texturefile = "gfx/event_pictures/event_Francis.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_per"
+		texturefile = "gfx/event_pictures/event_per.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_Vasco"
+		texturefile = "gfx/event_pictures/event_Vasco.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_leif"
+		texturefile = "gfx/event_pictures/event_leif.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kisame"
+		texturefile = "gfx/event_pictures/event_kisame.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_teiwa"
+		texturefile = "gfx/event_pictures/event_teiwa.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_luiji"
+		texturefile = "gfx/event_pictures/event_luiji.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_tousyun"
+		texturefile = "gfx/event_pictures/event_tousyun.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_huto"
+		texturefile = "gfx/event_pictures/event_huto.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_komachi"
+		texturefile = "gfx/event_pictures/event_komachi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_mei"
+		texturefile = "gfx/event_pictures/event_mei.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_yuudati"
+		texturefile = "gfx/event_pictures/event_yuudati.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_hoppo"
+		texturefile = "gfx/event_pictures/event_hoppo.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_akagi"
+		texturefile = "gfx/event_pictures/event_akagi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kaga"
+		texturefile = "gfx/event_pictures/event_kaga.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kongou"
+		texturefile = "gfx/event_pictures/event_kongou.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_seiki"
+		texturefile = "gfx/event_pictures/event_seiki.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_momotarou"
+		texturefile = "gfx/event_pictures/event_momotarou.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_yuujirou"
+		texturefile = "gfx/event_pictures/event_yuujirou.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_debu"
+		texturefile = "gfx/event_pictures/event_debu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_hatman"
+		texturefile = "gfx/event_pictures/event_hatman.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_wakka"
+		texturefile = "gfx/event_pictures/event_wakka.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kimari"
+		texturefile = "gfx/event_pictures/event_kimari.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_puniki"
+		texturefile = "gfx/event_pictures/event_puniki.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_robin"
+		texturefile = "gfx/event_pictures/event_robin.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_poteti"
+		texturefile = "gfx/event_pictures/event_poteti.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_muzan"
+		texturefile = "gfx/event_pictures/event_muzan.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_rengoku"
+		texturefile = "gfx/event_pictures/event_rengoku.dds"
+	}
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_fes_udk"
+		texturefile = "gfx/event_pictures/fes_udk.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_fes_tis"
+		texturefile = "gfx/event_pictures/fes_tis.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_fes_hsi"
+		texturefile = "gfx/event_pictures/fes_hsi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_fes_joker"
+		texturefile = "gfx/event_pictures/fes_joker.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_fes_bnkrg"
+		texturefile = "gfx/event_pictures/fes_bnkrg.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_fes_sz"
+		texturefile = "gfx/event_pictures/fes_sz.dds"
+	}
+	spriteType = {
+		name = "GFX_fes_icg"
+		texturefile = "gfx/event_pictures/fes_icg.dds"
+	}
+	spriteType = {
+		name = "GFX_fes_shake"
+		texturefile = "gfx/event_pictures/fes_shake.dds"
+	}
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+
+	
+
+
+
+
+
+
+	
+
+
+	
+
+}

@@ -1,0 +1,923 @@
+﻿add_namespace = newcub
+
+
+
+############パナマへの要求##################
+
+country_event = {
+	id = newcub.1
+	title = newcub.1.t
+	desc = newcub.1.d
+	picture = GFX_report_event_saf_civil_war
+	
+
+	
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CUB
+		date > 1936.1.20
+		CUB = {has_government =communism}
+			}
+	mean_time_to_happen = {
+		days = 5
+	}
+	
+	option = { # OptionA
+		name = newcub.1.a
+		ai_chance = { factor = 99 }
+		hidden_effect = {
+			set_global_flag = newcub_flag1
+		}
+		
+		
+	}
+	
+	option = { # OptionA
+		name = newcub.1.b
+		ai_chance = { factor = 1 }
+	}
+	
+}
+
+############パナマ側イベント##################
+
+country_event = {
+	id = newcub.2
+	title = newcub.2.t
+	desc = newcub.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+		trigger = {
+		tag = USA
+		has_global_flag = newcub_flag1
+		date > 1936.1.30
+			}
+	
+	
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+
+	fire_only_once = yes
+	
+	option = { # OptionA
+		name = newcub.2.a
+		ai_chance = { factor = 98 }
+		CUB = {puppet = PAN}
+		hidden_effect = {
+				news_event = { hours = 6 id = news2.12 }
+			}
+		
+	}
+		option = { # OptionA
+		name = newcub.2.b
+		ai_chance = { factor = 2 } 
+		CUB = { country_event = newcub.3}
+		hidden_effect = {
+				diplomatic_relation = { country = PAN relation = guarantee active = no }
+			}
+		add_timed_idea = {
+		idea = freecrushusa
+		days = 200 }
+	}
+		
+}	
+
+############ダメだった結果##################
+
+country_event = {
+	id = newcub.3
+	title = newcub.3.t
+	desc = newcub.3.d
+	picture = GFX_report_event_usa_heavy_cruiser
+
+	is_triggered_only = yes
+	
+
+	
+
+	fire_only_once = yes
+	
+	option = { # OptionA
+		name = newcub.3.a
+		CUB = {declare_war_on = {target = PAN type = annex_everything} }
+		
+	}
+		
+}	
+
+
+
+
+############コロンビアベネズエラへの圧力##################
+
+country_event = {
+	id = newcub.4
+	title = newcub.4.t
+	desc = newcub.4.d
+	picture = GFX_news_event_marina_01
+	
+
+	
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CUB
+		date > 1936.5.30
+		CUB = {has_government =communism}
+		has_global_flag = spanish_civil_war
+		
+			}
+	mean_time_to_happen = {
+		days = 5
+	}
+	
+	option = { # OptionA
+		name = newcub.1.a
+		ai_chance = { factor = 99 }
+		hidden_effect = {
+			country_event = { id = newcub.5 days = 90 }}
+			custom_effect_tooltip = newcub.4.a_tt
+		
+		
+	}
+	
+	option = { # OptionA
+		name = newcub.1.b
+		ai_chance = { factor = 1 }
+	}
+	
+}
+
+############内戦##################
+
+country_event = {
+	id = newcub.5
+	title = newcub.5.t
+	desc = newcub.5.d
+	picture = GFX_report_event_polish_army
+	
+	
+	
+	is_triggered_only=yes
+	
+
+	
+
+	
+	option = { # OptionA
+		name = newcub.5.a
+		#VEN = {start_civil_war = { ideology = communism size = 0.5 } }
+		COL = {start_civil_war = { ideology = communism size = 0.5 } }
+		hidden_effect = {
+				#VEN = { add_ideas = downpower }
+				COL = { add_ideas = downpower2 }
+				USA = { diplomatic_relation = { country = VEN relation = guarantee active = no } }
+				USA = { diplomatic_relation = { country = COL relation = guarantee active = no } }
+				country_event = { id = newcub.6 days = 30 }
+				set_global_flag = newcub_flag2
+		}
+	}
+		
+}	
+
+
+
+############収束##################
+
+country_event = {
+	id = newcub.6
+	title = newcub.6.t
+	desc = newcub.6.d
+	picture = GFX_report_event_polish_army
+	
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CUB
+		CUB = {has_government =communism}
+		has_global_flag = newcub_flag2
+		#VEN = { has_war = no }
+		COL = { has_war = no }
+		#VEN = { is_ai = yes }
+		COL = { is_ai = yes }
+			}
+	
+	
+	
+	
+	mean_time_to_happen = {
+		days = 20
+	}
+	
+
+	
+	option = { # OptionA
+		name = newcub.6.a
+		#annex_country = {target = VEN}
+		annex_country = {target = COL}
+	}
+		
+}
+
+
+
+
+############加入か独立か##################
+
+country_event = {
+	id = newcub.7
+	title = newcub.7.t
+	desc = newcub.7.d
+	picture = GFX_report_event_polish_army
+	
+	
+	fire_only_once = yes
+	
+	
+	
+	trigger = {
+		date > 1936.7.30
+		tag = CUB
+		CUB = {has_government =communism}
+		CUB = { has_war = no }
+		#VEN = { exists = no }
+		#COL = { exists = no }
+			}
+	
+	
+	
+	
+	mean_time_to_happen = {
+		days = 20
+	}
+	
+
+	
+	option = { # コミンテルン加入
+		ai_chance = { factor = 3 }
+		name = newcub.7.a
+		SOV = { add_to_faction = CUB }
+		remove_ideas = kodoku
+		hidden_effect = {
+				news_event = { hours = 6 id = news2.13 }
+			}
+			custom_effect_tooltip = newcub.7.a_tt
+	}
+	
+	
+	
+	option = { # OptionA
+		name = newcub.7.b
+		ai_chance = { factor = 97 }
+		create_faction = "バットマン共産連合"
+		remove_ideas = kodoku
+		hidden_effect = {
+				news_event = { hours = 6 id = news2.14 }
+				set_global_flag = newcub_flag3
+			}
+			add_ideas = badcommunism
+			custom_effect_tooltip = newcub.7.b_tt
+	}
+	
+	
+	option = { # OptionA
+		name = newcub.7.c
+		ai_chance = { factor = 0 }
+		create_faction = "バットマンサンディカリスム"
+		remove_ideas = kodoku
+		hidden_effect = {
+				news_event = { hours = 6 id = news2.14 }
+			}
+	}
+		
+}	
+
+
+
+############メキシコ内戦##################
+
+country_event = {
+	id = newcub.8
+	title = newcub.8.t
+	desc = newcub.8.d
+	picture = GFX_report_event_polish_army
+	
+	
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CUB
+		CUB = {has_government =communism}
+		has_global_flag = newcub_flag3
+		MEX = { exists = yes }
+		CUB = { has_war = no }
+		is_in_faction = yes
+		NOT = { is_in_faction_with = SOV }
+			}
+	
+	
+	
+	
+	mean_time_to_happen = {
+		days = 40
+	}
+	
+
+	
+	option = { # OptionA
+		name = newcub.8.a
+		hidden_effect = {
+				USA = { diplomatic_relation = { country = MEX relation = guarantee active = no }
+				MEX = {country_event = { id = newcub.22 days = 0 }				} }
+		}
+	}
+		
+}	
+
+
+
+
+
+############メキシコ側の選択##################
+
+country_event = {
+	id = newcub.22
+	title = newcub.22.t
+	desc = newcub.22.d
+	picture = GFX_report_event_polish_army
+	
+	
+	
+	
+	is_triggered_only	= yes
+	
+
+	
+	option = { # メキシコでプレイ
+		name = newcub.22.a
+		ai_chance = { factor = 0 }
+		hidden_effect = {
+		MEX = {
+		start_civil_war = { ideology = communism size = 0.25 
+			#keep_unit_leaders = {
+			#	501 502
+			#	}
+			} 
+		}
+		
+		}
+		custom_effect_tooltip = newcub.22.a_tt
+		hidden_effect = {
+			#add_threat = 4
+		}
+	}
+	
+	option = { # メキシコ共産でプレイ
+		name = newcub.22.b
+		ai_chance = { factor = 200 }
+		hidden_effect = {
+			set_politics = { ruling_party = communism elections_allowed = no }
+			set_political_party = { ideology = communism popularity = 100 }
+			MEX = {start_civil_war = { ideology = neutrality size = 0.16 } }}
+			custom_effect_tooltip = newcub.22.b_tt
+			hidden_effect = {
+			#add_threat = 4
+			}
+		}
+	}
+
+
+
+############収束##################
+
+country_event = {
+	id = newcub.9
+	title = newcub.9.t
+	desc = newcub.9.d
+	picture = GFX_report_event_polish_army
+	
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CUB
+		CUB = {has_government =communism}
+		MEX = { has_war = no }
+		MEX = {has_government =communism}
+		NOT = { is_in_faction_with = SOV }
+			}
+	
+	
+	
+	
+	mean_time_to_happen = {
+		days = 20
+	}
+	
+
+	
+	option = { # OptionA
+		name = newcub.9.a
+		dismantle_faction = yes
+		MEX = { create_faction = "バットマン＝トロツキー共産同盟" }
+		hidden_effect = {
+		country_event = { id = newcub.10 days = 0 }
+		}
+		remove_ideas = badcommunism
+		custom_effect_tooltip = newcub.9.a_tt
+		set_global_flag = astk_tan_flag
+	}
+		
+}
+
+
+
+############収束2##################
+
+country_event = {
+	id = newcub.10
+	title = newcub.10.t
+	desc = newcub.10.d
+	picture = GFX_report_event_polish_army
+	
+	hidden = yes
+	
+	is_triggered_only	= yes
+
+	
+	option = { # OptionA
+		name = newcub.10.a
+		MEX = { add_to_faction = CUB }
+		remove_ideas = badcommunism
+		add_ideas = cub_revo
+		MEX = {add_ideas = cub_revo}
+		MEX = {add_ideas = freecrush}
+		MEX = {add_timed_idea = {
+			idea = cub_revo2
+			days = 200 }}
+		MEX = {country_event = { id = newcub.23 days = 0 }}
+	}
+		
+}
+			
+
+			
+			
+
+############収束メキシコサイド##################
+
+country_event = {
+	id = newcub.23
+	title = newcub.23.t
+	desc = newcub.23.d
+	picture = GFX_report_event_polish_army
+	
+	
+	is_triggered_only	= yes
+
+	
+	option = { # OptionA
+		name = newcub.23.a
+		MEX = { add_to_faction = CUB }
+	}
+		
+}
+			
+
+
+
+############アメリカとの開戦キューバ##################
+
+country_event = {
+	id = newcub.11
+	title = newcub.11.t
+	desc = newcub.11.d
+	picture = GFX_report_event_saf_civil_war
+	
+
+	
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CUB
+		MEX = { is_ai = yes }
+		USA = { exists = yes }
+		CUB = {has_government =communism}
+		USA = {has_government =democratic}
+		NOT = { JAP = {has_government =democratic} }
+		GER = {has_war_with = ENG}	
+		has_war = no
+		#JAP = {has_completed_focus = southern_expansion_focus}
+		NOT = { is_in_faction_with = SOV }
+		OR = {
+			date > 1938.5.1
+			BRA = { has_war_with = USA }
+		}
+	}
+		
+		
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = { # 日本へ提案
+		name = newcub.11.a
+		ai_chance = { factor = 0 }
+		hidden_effect = {
+			set_global_flag = newcub_flag4 }
+		}
+		
+		
+	
+	option = { # 独自に戦う
+		name = newcub.11.b
+		ai_chance = { factor = 100 }
+		create_wargoal = {
+				type = take_state_focus
+				target = USA
+				generator = { 629 } 
+			}
+	}
+	
+	
+	option = { # なにもせず
+		name = newcub.11.c
+		ai_chance = { factor = 0 }
+		
+		
+	}
+	
+}
+
+
+
+############アメリカとの開戦メキシコ##################
+
+country_event = {
+	id = newcub.24
+	title = newcub.11.t
+	desc = newcub.11.d
+	picture = GFX_report_event_saf_civil_war
+	
+
+	
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = MEX
+		MEX = { is_ai = no }
+		CUB = { is_ai = yes }
+		USA = { exists = yes }
+		CUB = {has_government =communism}
+		MEX = {has_government =communism}
+		USA = {has_government =democratic}
+		NOT = { JAP = {has_government =democratic} }
+		GER = {has_war_with = ENG}	
+		has_war = no
+		#JAP = {has_completed_focus = southern_expansion_focus}
+		NOT = { CUB = {is_in_faction_with = SOV } }
+		CUB = {is_in_faction_with = MEX }
+		date > 1937.10.1
+		}
+		
+		
+		
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = { # 日本へ提案
+		name = newcub.11.a
+		ai_chance = { factor = 0 }
+		hidden_effect = {
+			set_global_flag = newcub_flag4 }
+		}
+		
+		
+	
+	option = { # 独自に戦う
+		name = newcub.11.b
+		ai_chance = { factor = 100 }
+		create_wargoal = {
+				type = take_state_focus
+				target = USA
+				generator = { 629 } 
+			}
+	}
+	
+	
+	option = { # なにもせず
+		name = newcub.11.c
+		ai_chance = { factor = 0 }
+		
+		
+	}
+	
+}
+
+
+
+
+
+
+############jap側イベント##################
+
+country_event = {
+	id = newcub.12
+	title = newcub.12.t
+	desc = newcub.12.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+is_triggered_only	= yes
+	
+	option = { # キューバと協力
+		name = newcub.12.a
+		ai_chance = { factor = 65 }
+		hidden_effect = {
+			CUB = { country_event = { id = newcub.13 days = 10} }
+			MEX = { country_event = { id = newcub.13 days = 10} }
+		}
+		custom_effect_tooltip = newcub.12.a_tt
+	}
+	
+	
+	option = { # アメリカとの協力
+		name = newcub.12.b
+		ai_chance = { factor = 0 } 
+		hidden_effect = {
+			CUB = { country_event = { id = newcub.14 days = 10} }
+			MEX = { country_event = { id = newcub.14 days = 10} }
+		}
+		custom_effect_tooltip = newcub.12.b_tt
+	}
+	
+	option = { # どちらも拒否
+		name = newcub.12.c
+		ai_chance = { factor = 35 }
+		hidden_effect = {
+			CUB = { country_event = { id = newcub.15 days = 10} }
+			MEX = { country_event = { id = newcub.15 days = 10} }
+		}
+		custom_effect_tooltip = newcub.12.c_tt
+		
+	}
+		
+}	
+	
+
+############日本が協力##################
+
+country_event = {
+	id = newcub.13
+	title = newcub.13.t
+	desc = newcub.13.d
+	picture = GFX_report_event_polish_army
+	
+	
+	is_triggered_only	= yes
+
+	
+	option = { # OptionA
+		name = newcub.13.a
+		#MEX = { add_to_faction = JAP }
+		declare_war_on = {target = USA type = annex_everything}
+		
+		
+	}
+		
+}
+			
+	
+############日本がアメリカ協力##################
+
+country_event = {
+	id = newcub.14
+	title = newcub.14.t
+	desc = newcub.14.d
+	picture = GFX_report_event_polish_army
+	
+	
+	is_triggered_only	= yes
+
+	
+	option = { # OptionA
+		name = newcub.14.a
+		hidden_effect = {
+			#USA = { create_faction = "レ淫棒同盟" }
+			JAP = {declare_war_on = {target = CUB type = annex_everything} }
+			USA = {declare_war_on = {target = CUB type = annex_everything} }
+			#USA = { add_to_faction = JAP }
+			JAP = { white_peace = ENG }
+			JAP = { white_peace = FRA }
+		}
+		custom_effect_tooltip = newcub.14.a_tt
+		
+	}
+		
+}
+	
+
+	
+############日本が無視##################
+
+country_event = {
+	id = newcub.15
+	title = newcub.15.t
+	desc = newcub.15.d
+	picture = GFX_report_event_polish_army
+	
+	
+	is_triggered_only	= yes
+
+	
+	option = { # OptionA
+		name = newcub.15.a
+		CUB = { declare_war_on = {target = USA type = annex_everything}} 
+		MEX = { declare_war_on = {target = USA type = annex_everything}} 
+		
+	}
+		
+}
+
+
+		
+		
+
+############アメリカ側の選択##################
+
+country_event = {
+	id = newcub.16
+	title = newcub.16.t
+	desc = newcub.16.d
+	picture = GFX_report_event_saf_civil_war
+	
+
+	
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = USA
+		has_global_flag = newcub_flag4
+		ic_ratio = {tag = CUB ratio> 0.7}
+		
+	}
+	mean_time_to_happen = {
+		days = 2
+	}
+	
+	option = { # OptionA
+		name = newcub.16.a
+		ai_chance = { factor = 25 }
+		add_political_power = -300
+		random_list = {
+					25 = { JAP = { country_event = { id = newcub.12 days = 10} }
+							USA = { country_event = { id = newcub.21 days = 9} }} # キューバが日本に交渉
+					75 = { country_event = { days = 10 id = newcub.17 } } # 有利な交渉　へ
+				}
+			}
+	option = { # OptionA
+		name = newcub.16.b
+		ai_chance = { factor = 50 } 
+		add_political_power = -150
+		random_list = {
+					50 = { JAP = { country_event = { id = newcub.12 days = 10} }
+							USA = { country_event = { id = newcub.21 days = 9} }} # キューバが日本に交渉
+					50 = { country_event = { days = 10 id = newcub.17 } } # 有利な交渉　へ
+				}
+			}		
+
+	option = { # OptionA
+		name = newcub.16.c
+		ai_chance = { factor = 13 } 
+		add_political_power = -50
+		random_list = {
+					65 = { JAP = { country_event = { id = newcub.12 days = 10} }
+							USA = { country_event = { id = newcub.21 days = 9} }} # キューバが日本に交渉
+					35 = { country_event = { days = 10 id = newcub.17 } } # 有利な交渉　へ
+				}
+			}
+
+	option = { # OptionA
+		name = newcub.16.e
+		ai_chance = { factor = 12 } 
+		add_political_power = 150
+		random_list = {
+					80 = { JAP = { country_event = { id = newcub.12 days = 10} } 
+							USA = { country_event = { id = newcub.21 days = 9} }} # キューバが日本に交渉
+					20 = { country_event = { days = 10 id = newcub.17 } } # 有利な交渉　へ
+				}
+			}
+
+					
+			
+			
+			
+			
+			
+			
+}		
+
+############有利な交渉##################
+
+country_event = {
+	id = newcub.17
+	title = newcub.17.t
+	desc = newcub.17.d
+	picture = GFX_report_event_saf_civil_war
+	
+
+	
+
+	is_triggered_only	= yes
+
+	
+	option = { # OptionA
+		name = newcub.17.a
+		JAP = { declare_war_on = {target = CUB type = annex_everything}}
+		ENG = { declare_war_on = {target = CUB type = annex_everything}}
+		GER = { declare_war_on = {target = CUB type = annex_everything}}
+		SOV = { declare_war_on = {target = CUB type = annex_everything}}
+		JAP = { declare_war_on = {target = MEX type = annex_everything}}
+		ENG = { declare_war_on = {target = MEX type = annex_everything}}
+		GER = { declare_war_on = {target = MEX type = annex_everything}}
+		SOV = { declare_war_on = {target = MEX type = annex_everything}}
+		hidden_effect = {
+				news_event = { hours = 6 id = news2.15 }
+				CUB = { country_event = { hours = 5 id = newcub.20 } }
+				MEX = { country_event = { hours = 5 id = newcub.20 } }
+			}
+		
+	}
+		
+
+}
+
+
+
+############キューバへの報告##################
+
+country_event = {
+	id = newcub.20
+	title = newcub.20.t
+	desc = newcub.20.d
+	picture = GFX_report_event_saf_civil_war
+	
+
+	
+
+	is_triggered_only	= yes
+
+	
+	option = { # OptionA
+		name = newcub.20.a
+		JAP = { declare_war_on = {target = CUB type = annex_everything}}
+		ENG = { declare_war_on = {target = CUB type = annex_everything}}
+		GER = { declare_war_on = {target = CUB type = annex_everything}}
+		SOV = { declare_war_on = {target = CUB type = annex_everything}}
+		JAP = { declare_war_on = {target = MEX type = annex_everything}}
+		ENG = { declare_war_on = {target = MEX type = annex_everything}}
+		GER = { declare_war_on = {target = MEX type = annex_everything}}
+		SOV = { declare_war_on = {target = MEX type = annex_everything}}
+		
+	}
+		
+
+}
+
+
+
+############アメリカへのしっぱい報告##################
+
+country_event = {
+	id = newcub.21
+	title = newcub.21.t
+	desc = newcub.21.d
+	picture = GFX_report_event_saf_civil_war
+	
+
+	
+
+	is_triggered_only	= yes
+
+	
+	option = { # OptionA
+		name = newcub.21.a
+	}
+		
+
+}

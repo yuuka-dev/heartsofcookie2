@@ -1,0 +1,136 @@
+
+scripted_gui = {
+
+
+	gatya = {
+		context_type = player_context
+		parent_window_token = top_bar
+		window_name = "gatya_container"
+		visible = {
+			OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			is_ironman = no
+			NOT = { tag = JKM }
+		}
+
+		effects = {
+				gatya_button_click = {
+					if = { limit = { check_variable = { gatya_set > 0 } }
+						set_variable = { var = gatya_set value = 0 }
+					}
+					else = {
+						set_variable = { chance = random }
+						set_variable = { var = gatya_set value = 1 }
+					}
+				}
+			}
+		}
+	
+	
+	
+	gatya2 = {#GENTEI GATYA!!
+		context_type = player_context
+		parent_window_token = top_bar
+		window_name = "gatya_back_container"
+		visible = {
+           check_variable = { gatya_set > 0 }
+		   check_variable = { gatya_set < 2 }
+		   OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			is_ironman = no
+		}
+
+		effects = {
+            gatya_exit_button_click = {
+				set_variable = { var = gatya_set value = 0 }
+				}
+				
+			gatya_selectbox_button_click = {#gatya start!!
+				if = { limit = { check_variable = { gatya_stone_value > 4 } }
+				add_to_variable = { var = gatya_stone_value value = -5 }
+				activate_decision = hoc_gatya_slot
+				}
+				else = {
+				
+				}
+			}
+			 gatya_next_right_button_click = {
+				set_variable = { var = gatya_set value = 2 }
+				}
+			}	
+		}
+	
+	
+	
+	gatya3 = {#NORMAL GATYA
+		context_type = player_context
+		parent_window_token = top_bar
+		window_name = "gatya_back_container2"
+		visible = {
+		   check_variable = { gatya_set > 1 }
+		   OR = {
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = YES
+				}
+				has_game_rule = {
+					rule = GATYA_RULE
+					option = CPU
+				}
+			}
+			is_ironman = no
+		}
+
+		effects = {
+            gatya_exit_button2_click = {
+				set_variable = { var = gatya_set value = 0 }
+				}
+				
+			gatya_selectbox_button3_click = {#gatya start!!
+				if = { limit = { has_political_power > 299 }
+				add_political_power = -300
+				activate_decision = hoc_gatya_slot_navy
+				}
+				else = {
+				
+				}
+			}
+				
+			 gatya_next_left_button_click = {
+				set_variable = { var = gatya_set value = 1 }
+				}
+			}
+		}	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+
+
+}
+	

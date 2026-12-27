@@ -1,0 +1,228 @@
+#################################################################
+####################### cookie ##############################
+#################################################################
+soundeffect =
+{
+	name = Sound_Receive_and_Bite_You
+	sounds = {
+		sound = Sound_Receive_and_Bite_You
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Hard_Mode_Disbelief_Themes
+	sounds = {
+		sound = Sound_Hard_Mode_Disbelief_Themes
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_kettyaku_keihin
+	sounds = {
+		sound = Sound_kettyaku_keihin
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_soviet_march_remix
+	sounds = {
+		sound = Sound_soviet_march_remix
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_nknb_sp
+	sounds = {
+		sound = Sound_nknb_sp
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Aquarius_4V8
+	sounds = {
+		sound = Sound_Aquarius_4V8
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_ginban
+	sounds = {
+		sound = Sound_ginban
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Entrance_piano_extended
+	sounds = {
+		sound = Sound_Entrance_piano_extended
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Life_Will_Change
+	sounds = {
+		sound = Sound_Life_Will_Change
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Otherworld
+	sounds = {
+		sound = Sound_Otherworld
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Poseidon_stage
+	sounds = {
+		sound = Sound_Poseidon_stage
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_ct_kiki
+	sounds = {
+		sound = Sound_ct_kiki
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_hent
+	sounds = {
+		sound = Sound_hent
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_jyunko_boss
+	sounds = {
+		sound = Sound_jyunko_boss
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Pump_inm_Up
+	sounds = {
+		sound = Sound_Pump_inm_Up
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Yatsumeanaru
+	sounds = {
+		sound = Sound_Yatsumeanaru
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_jyakyou
+	sounds = {
+		sound = Sound_jyakyou
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Russian_Apple
+	sounds = {
+		sound = Sound_Russian_Apple
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Nuclear_Fusion
+	sounds = {
+		sound = Sound_Nuclear_Fusion
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_megalo_strike_back
+	sounds = {
+		sound = Sound_megalo_strike_back
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Dance_Elegant_Flower_of_Eternity
+	sounds = {
+		sound = Sound_Dance_Elegant_Flower_of_Eternity
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_Devil_Triggerl
+	sounds = {
+		sound = Sound_Devil_Triggerl
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_kakushiboss
+	sounds = {
+		sound = Sound_kakushiboss
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_shiokara
+	sounds = {
+		sound = Sound_shiokara
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = Sound_OCTOPATH_TRAVELER
+	sounds = {
+		sound = Sound_OCTOPATH_TRAVELER
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}

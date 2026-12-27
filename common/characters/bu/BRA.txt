@@ -1,0 +1,700 @@
+characters={
+
+
+	BRA_JOKER = {
+		name = BRA_JOKER
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/joker.dds"
+			}
+			army = {
+				large = "gfx/leaders/BRA/joker.dds"
+				small="gfx/interface/ideas/portrait_joker.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { joker }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = BRA_JOKER
+			
+			available = {
+			}
+			
+			traits = { silent_workhorse popular_figurehead backroom_backstabber }
+			
+			research_bonus = {
+				HoC_land_doctrine = 0.25
+			}
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		field_marshal={
+			legacy_id=50003
+			traits = { thorough_planner defensive_doctrine }
+			skill = 81
+		   attack_skill = 75
+		   defense_skill = 79
+		   planning_skill = 88
+			logistics_skill = 70
+		}
+	}
+	
+	
+	BRA_OSNI = {
+		name = BRA_OSNI
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/osni.dds"
+			}
+			army = {
+				large = "gfx/leaders/BRA/osni.dds"
+				small="gfx/interface/ideas/portrait_osni.dds"
+			}
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = BRA_OSNI
+			
+			available = {
+			}
+			
+			traits = { army_infantry_3 army_chief_offensive_3}
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			traits = { trickster trait_reckless }
+			skill = 66
+			attack_skill = 80
+			defense_skill = 61
+			planning_skill = 55
+			logistics_skill = 41
+		}
+	}
+	
+	
+	BRA_AKNM = {
+		name = BRA_AKNM
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/aknm.dds"
+			}
+			army = {
+				large = "gfx/leaders/BRA/aknm.dds"
+				small="gfx/interface/ideas/portrait_aknm.dds"
+			}
+		}
+		
+		advisor={
+			slot = army_chief
+			idea_token = BRA_AKNM
+			
+			available = {
+			}
+			
+			traits = { army_chief_drill_3 army_chief_morale_2 }
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			traits = { ranger  }
+			skill = 74
+			attack_skill = 75
+			defense_skill = 81
+			planning_skill = 71
+			logistics_skill = 71
+		}
+		
+		country_leader={
+			ideology=conservatism
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	
+	
+	BRA_JEBIL = {
+		name = BRA_JEBIL
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/jebil.dds"
+			}
+			army = {
+				large = "gfx/leaders/BRA/jebil.dds"
+				small="gfx/interface/ideas/portrait_jebil.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { trickster logistics_wizard }
+			skill = 71
+			attack_skill = 74
+			defense_skill = 75
+			planning_skill = 74
+			logistics_skill = 70
+		}
+	}
+	
+	
+	BRA_JOKER3 = {
+		name = BRA_JOKER3
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/joker3.dds"
+			}
+			army = {
+				large = "gfx/leaders/BRA/joker3.dds"
+				small="gfx/interface/ideas/portrait_joker3.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { trickster logistics_wizard }
+			skill = 90
+			attack_skill = 88
+			defense_skill = 92
+			planning_skill = 100
+			logistics_skill = 88
+		}
+	}
+	
+	
+	BRA_JOKER9 = {
+		name = BRA_JOKER9
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/joker9.dds"
+			}
+			army = {
+				large = "gfx/leaders/BRA/joker9.dds"
+				small="gfx/interface/ideas/portrait_joker9.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { trickster logistics_wizard }
+			skill = 90
+			attack_skill = 91
+			defense_skill = 92
+			planning_skill = 90
+			logistics_skill = 90
+		}
+	}
+	
+	
+	BRA_JOKER10 = {
+		name = BRA_JOKER10
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/joker10.dds"
+			}
+			army = {
+				large = "gfx/leaders/BRA/joker10.dds"
+				small="gfx/interface/ideas/portrait_joker10.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { trickster logistics_wizard }
+			skill = 90
+			attack_skill = 100
+			defense_skill = 65
+			planning_skill = 81
+			logistics_skill = 75
+		}
+	}
+	
+	
+	BRA_JOKER11 = {
+		name = BRA_JOKER11
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/joker11.dds"
+			}
+			army = {
+				large = "gfx/leaders/BRA/joker11.dds"
+				small="gfx/interface/ideas/portrait_joker11.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { trickster logistics_wizard }
+			skill = 90
+			attack_skill = 85
+			defense_skill = 87
+			planning_skill = 90
+			logistics_skill = 100
+		}
+	}
+	
+	
+	BRA_JOKER12 = {
+		name = BRA_JOKER12
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/joker12.dds"
+			}
+			army = {
+				large = "gfx/leaders/BRA/joker12.dds"
+				small="gfx/interface/ideas/portrait_joker12.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { trickster logistics_wizard }
+			skill = 90
+			attack_skill = 84
+			defense_skill = 81
+			planning_skill = 95
+			logistics_skill = 95
+		}
+	}
+	
+	
+	BRA_RUDAIKON = {
+		name = BRA_RUDAIKON
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/rudaikon.dds"
+			}
+			army = {
+				large = "gfx/leaders/BRA/rudaikon.dds"
+				small="gfx/interface/ideas/portrait_rudaikon.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { trait_cautious armor_officer }
+			skill = 62
+			attack_skill = 61
+			defense_skill = 60
+			planning_skill = 65
+			logistics_skill = 88
+		}
+	}
+	
+	
+	BRA_ZURIAYA = {
+		name = BRA_ZURIAYA
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRA/zuriaya.dds"
+			}
+			army = {
+				large = "gfx/leaders/BRA/zuriaya.dds"
+				small="gfx/interface/ideas/portrait_zuriaya.dds"
+			}
+		}
+		
+		navy_leader={
+			traits = {  }
+			skill = 55
+			attack_skill = 60
+			defense_skill = 69
+			maneuvering_skill = 71
+			coordination_skill = 70
+		}
+	}
+
+
+	BRA_armando_sales={
+		name=BRA_armando_sales
+		portraits={
+			civilian={
+				large="gfx/leaders/South America/Portrait_South_America_Generic_2.dds"
+			}
+		}
+		
+	}
+
+
+	### THEORISTS ###
+
+	BRA_newton_cavalcanti={
+		name=BRA_newton_cavalcanti
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_1"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = BRA_newton_cavalcanti
+			ledger = army
+			allowed = {
+				original_tag = BRA
+			}
+			
+			traits = {
+				military_theorist
+			}
+		}
+	}
+
+	BRA_eduardo_gomes={
+		name=BRA_eduardo_gomes
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = BRA_eduardo_gomes
+			ledger = air
+			allowed = {
+				original_tag = BRA
+			}
+			
+			traits = {
+				air_warfare_theorist
+			}
+		}		
+	}
+
+
+	### ARMY CHIEFS ###
+
+	BRA_joao_neves_da_fontoura={
+		name=BRA_joao_neves_da_fontoura
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_5"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = BRA_joao_neves_da_fontoura
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	BRA_nero_fiuza_de_castro={
+		name=BRA_nero_fiuza_de_castro
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_3"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = BRA_nero_fiuza_de_castro
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				army_chief_drill_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+
+	### NAVY CHIEFS ###
+
+	BRA_aristides_guilhem={
+		name=BRA_aristides_guilhem
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_2"
+			}
+		}
+		advisor={		
+			slot = navy_chief
+			idea_token = BRA_aristides_guilhem
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				navy_chief_naval_aviation_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	BRA_jorge_martins={
+		name=BRA_jorge_martins
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_1"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = BRA_jorge_martins
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				navy_chief_commerce_raiding_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	BRA_floriano_peixoto={
+		name=BRA_floriano_peixoto
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_3"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = BRA_floriano_peixoto
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				navy_chief_decisive_battle_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+
+	### AIR CHIEFS ###
+
+	BRA_salgado_filho={
+		name=BRA_salgado_filho
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_1"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = BRA_salgado_filho
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+	BRA_ismael_motta_paes={
+		name=BRA_ismael_motta_paes
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_2"
+			}
+		}
+		advisor={	
+			slot = air_chief
+			idea_token = BRA_ismael_motta_paes
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				air_chief_night_operations_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+
+	### MILITARY HIGH COMMAND ###
+
+	BRA_epaminondas_dos_santos={
+		name=BRA_epaminondas_dos_santos
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_1"
+			}
+		}
+		advisor={	
+			slot = high_command
+			idea_token = BRA_epaminondas_dos_santos
+			ledger = air
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				air_air_combat_training_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+	BRA_agliberto_vieira={
+		name=BRA_agliberto_vieira
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_2"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = BRA_agliberto_vieira
+			ledger = navy
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				navy_naval_air_defense_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+	
+	BRA_artur_da_costa_e_silva={
+		name=BRA_artur_da_costa_e_silva
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_4"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = BRA_artur_da_costa_e_silva
+			ledger = army
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				army_infantry_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+	BRA_moreira_lima={
+		name=BRA_moreira_lima
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_2"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = BRA_moreira_lima
+			ledger = air
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				air_air_superiority_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+
+	### POLITICAL ADVISORS ###
+
+	BRA_washington_luis_pereira={
+		name=BRA_washington_luis_pereira
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = BRA_washington_luis_pereira
+			allowed  = {
+				original_tag  = BRA
+			}
+			traits  = {
+				backroom_backstabber 
+			}
+		}		
+	}
+
+	BRA_osvaldo_aranha={
+		name=BRA_osvaldo_aranha
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_south_america_2"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = BRA_osvaldo_aranha
+			allowed  = {
+				original_tag  = BRA
+			}
+			traits  = {
+				compassionate_gentleman 
+			}
+		}		
+	}
+	
+	BRA_afranio_de_mello_franco={
+		name=BRA_afranio_de_mello_franco
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_south_america_3"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = BRA_afranio_de_mello_franco
+			allowed  = {
+				original_tag  = BRA
+			}
+			traits  = {
+				popular_figurehead 
+			}
+		}		
+	}
+}

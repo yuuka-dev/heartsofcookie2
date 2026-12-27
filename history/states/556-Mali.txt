@@ -1,0 +1,33 @@
+
+state={
+	id=556
+	name="STATE_556" # Mali (previously French West Africa)
+	manpower = 3324782
+	
+	state_category = rural
+
+	resources={
+		steel=55 # was: 40
+		aluminium=35 # was: 28
+		chromium = 11 # was: 4
+		tungsten = 25 # was: 2
+		oil = 15
+	}
+	
+	
+	history={
+		owner = LIB
+		add_core_of = LIB
+		victory_points = {
+			4927 1
+		}
+		buildings = {
+			infrastructure = 8
+		}
+	}
+
+	provinces={
+		4927 5045 8116 12794
+	}
+	local_supplies=0.0
+}

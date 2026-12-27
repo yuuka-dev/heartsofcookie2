@@ -1,0 +1,175 @@
+sound =
+{
+	name = "Sound_Receive_and_Bite_You"
+	file = "sp_event/Receive_and_Bite_You.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Hard_Mode_Disbelief_Themes"
+	file = "sp_event/Hard_Mode_Disbelief_Themes.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_kettyaku_keihin"
+	file = "sp_event/kettyaku_keihin.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_soviet_march_remix"
+	file = "sp_event/soviet_march_remix.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_nknb_sp"
+	file = "sp_event/nknb_sp.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Aquarius_4V8"
+	file = "sp_event/Aquarius_4V8.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_ginban"
+	file = "sp_event/ginban.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Entrance_piano_extended"
+	file = "sp_event/Entrance_piano_extended.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Life_Will_Change"
+	file = "sp_event/Life_Will_Change.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Otherworld"
+	file = "sp_event/Otherworld.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Poseidon_stage"
+	file = "sp_event/Poseidon_stage.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_ct_kiki"
+	file = "sp_event/ct_kiki.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_hent"
+	file = "sp_event/hent.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_jyunko_boss"
+	file = "sp_event/jyunko_boss.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Pump_inm_Up"
+	file = "sp_event/Pump_inm_Up.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Yatsumeanaru"
+	file = "sp_event/Yatsumeanaru.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_jyakyou"
+	file = "sp_event/jyakyou.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Russian_Apple"
+	file = "sp_event/Russian_Apple!!.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Nuclear_Fusion"
+	file = "sp_event/Nuclear_Fusion.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_megalo_strike_back"
+	file = "sp_event/megalo_strike_back.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Dance_Elegant_Flower_of_Eternity"
+	file = "sp_event/Dance_Elegant_Flower_of_Eternity.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_Devil_Triggerl"
+	file = "sp_event/Devil_Triggerl.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_kakushiboss"
+	file = "sp_event/kakushiboss.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_shiokara"
+	file = "sp_event/shiokara.wav"
+	always_load = yes
+	volume = 1
+}
+sound =
+{
+	name = "Sound_OCTOPATH_TRAVELER"
+	file = "sp_event/OCTOPATH_TRAVELER.wav"
+	always_load = yes
+	volume = 1
+}

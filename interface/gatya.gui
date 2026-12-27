@@ -1,0 +1,254 @@
+###these are all visual icons, text, buttons, background, etc are located in the purchase menu options############# 
+guiTypes = {
+
+
+containerWindowType = {
+		name = "gatya_container"
+		position = { x=-4 y=-1 }	
+		size = { width=100%% height=100%% }
+		
+		iconType ={
+			name ="gatya_bg"
+			spriteType = "GFX_generic_box"
+			position = { x=-10000 y=-100000 }
+		}
+		
+		
+		
+		iconType ={
+			name ="gatya_value_bg"
+			spriteType = "GFX_generic_box_smallest"
+			position = { x=1250 y=6 }
+			Orientation = "UPPER_LEFT"
+		}
+		
+		iconType = {
+			name ="gatya_icon"
+			spriteType = "GFX_gatya_icon"
+			position = { x= 1250 y = 5 }
+			pdx_tooltip = "GATYA_TOOLTIP"
+		}
+		
+		
+		
+		
+
+		instantTextBoxType = {
+			name ="gatya_power_text"
+			position = { x= 1270 y = 9 }
+			font = "hoi_18mbs"
+			text = "GATYA"
+			format = center
+			maxWidth = 40
+			maxHeight = 24
+			fixedsize = yes
+			
+			pdx_tooltip = "GATYA_TOOLTIP"
+		}
+		
+		buttonType = {
+			name = "gatya_button" 
+			position = {x=1320 y=5}	
+			spriteType = "GFX_gatya_button"
+			shortcut = "shift+g"
+			pdx_tooltip = "gatya_exit_button_TOOLTIP"
+		}
+		
+	}
+	
+	
+
+
+	
+	
+	
+containerWindowType = {
+		name = "gatya_back_container"
+		#position = {x=100 y=80}
+		size = { width=1360 height=750 }
+		Orientation = center
+		origo = center
+		#clipping = yes
+		moveable = yes
+		
+		iconType ={
+			name ="gatya_back__bg"
+			spriteType = "GFX_gatya_select_back"
+			position = { x=20 y=0 }
+		}
+		
+		iconType ={
+			name ="gatya_pickup_1_bg"
+			spriteType = "GFX_gatya_pickup_2"
+			position = { x=160 y=126}
+		}
+		
+		iconType ={
+			name ="gatya_gentei_text__bg"
+			spriteType = "GFX_gatya_gentei_text"
+			position = { x=100 y=496}
+		}
+	
+	
+		buttonType = {
+			name = "gatya_exit_button" 
+			position = {x=50 y=20}	
+			spriteType = "GFX_closebutton"
+			shortcut = "ESCAPE"
+		}
+		
+		buttonType = {
+			name = "gatya_selectbox_button" 
+			position = {x=650 y=500}	
+			spriteType = "GFX_gatya_selectbox2"
+			shortcut = ""
+			pdx_tooltip = "gatya_selectbox_button_TOOLTIP"
+		}
+		
+		instantTextBoxType = {
+			name ="gatya_selectbox_text"
+			position = { x= 710 y = 520 }
+			font = "hoi_36header"
+			text = "gatya_select_massage"
+			format = center
+			maxWidth = 200
+			maxHeight = 60
+			fixedsize = yes
+			
+			pdx_tooltip = "gatya_selectbox_button_TOOLTIP"
+		}
+		
+		
+		instantTextBoxType = {
+			name ="gatya_back_text"
+			position = { x= 950 y = 200 }
+			font = "hoi_18mbs"
+			text = "gatya_back_text_TT"
+			format = center
+			maxWidth = 250
+			maxHeight = 600
+			fixedsize = yes
+		}
+		
+		#iconType ={
+		#	name ="gatya_haisyutu__bg"
+		#	spriteType = "GFX_lobby_player_mapmode_button"
+		#	position = { x=860 y=120 }
+		#	
+		#	pdx_tooltip = "gatya_haisyutu_TOOLTIP"
+		#	
+		#}
+		
+		buttonType ={
+			name ="gatya_next_right_button"
+			spriteType = "GFX_gatya_next_right"
+			position = { x=800 y=120 }
+			
+			#pdx_tooltip = "gatya_haisyutu_TOOLTIP"
+			
+		}
+		
+
+		
+		
+	
+		
+	}
+	
+	
+containerWindowType = {
+		name = "gatya_back_container2"
+		#position = {x=100 y=80}
+		size = { width=1360 height=750 }
+		Orientation = center
+		origo = center
+		#clipping = yes
+		moveable = yes
+		
+		iconType ={
+			name ="gatya_back__bg2"
+			spriteType = "GFX_gatya_select_back2"
+			position = { x=20 y=0 }
+		}
+		
+		
+	
+	
+		buttonType = {
+			name = "gatya_exit_button2" 
+			position = {x=50 y=20}	
+			spriteType = "GFX_closebutton"
+			shortcut = "ESCAPE"
+		}
+	
+		buttonType = {
+			name = "gatya_selectbox_button3" 
+			position = {x=650 y=500}	
+			spriteType = "GFX_gatya_selectbox"
+			shortcut = ""
+			
+			pdx_tooltip = "gatya_selectbox_button2_TOOLTIP"
+		}
+		
+		instantTextBoxType = {
+			name ="gatya_selectbox_text4"
+			position = { x= 625 y = 520 }
+			font = "hoi_36header"
+			text = "gatya_select_massage_2"
+			format = center
+			maxWidth = 300
+			maxHeight = 60
+			fixedsize = yes
+			
+			pdx_tooltip = "gatya_selectbox_button2_TOOLTIP"
+		}
+		
+		instantTextBoxType = {
+			name ="gatya_back_text2"
+			position = { x= 950 y = 200 }
+			font = "hoi_18mbs"
+			text = "gatya_back_text2_TT"
+			format = center
+			maxWidth = 250
+			maxHeight = 600
+			fixedsize = yes
+		}
+		
+		#iconType ={
+		#	name ="gatya_haisyutu__bg"
+		#	spriteType = "GFX_lobby_player_mapmode_button"
+		#	position = { x=860 y=120 }
+		#	
+		#	pdx_tooltip = "gatya_haisyutu_TOOLTIP"
+		#	
+		#}
+		
+		buttonType ={
+			name ="gatya_next_left_button"
+			spriteType = "GFX_gatya_next_left"
+			position = { x=100 y=120 }
+			
+			#pdx_tooltip = "gatya_haisyutu_TOOLTIP"
+			
+		}
+		
+
+
+		
+		
+		
+	
+		
+	}
+
+	
+
+
+
+	
+
+
+
+	
+
+}

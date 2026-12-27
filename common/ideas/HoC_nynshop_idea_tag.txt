@@ -1,0 +1,2869 @@
+ideas = {
+		buki_idea_tag = {
+		law = no
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		buki5_idea = {
+			picture = buki2
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				special_forces_attack_factor = 0.30
+				army_infantry_attack_factor = 0.15
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki6_idea = {
+			picture = buki2
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				special_forces_attack_factor = 0.60
+				army_infantry_attack_factor = 0.30
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki7_idea = {
+			picture = buki2
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				special_forces_attack_factor = 0.90
+				army_infantry_attack_factor = 0.45
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 20
+					tag = ITA
+				}
+				
+   			}
+		}
+		
+		
+		
+		
+		buki8_idea = {
+			picture = buki2
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				special_forces_attack_factor = 1.20
+				army_infantry_attack_factor = 0.60
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 20
+					tag = ITA
+				}
+				
+				modifier = {
+					factor = 20
+					tag = ENG
+				}
+   			}
+		}
+		
+		
+		
+		
+		buki9_idea = {
+			picture = buki3
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				special_forces_attack_factor = 0.20
+				army_infantry_attack_factor = 0.20
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki10_idea = {
+			picture = buki3
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				special_forces_attack_factor = 0.40
+				army_infantry_attack_factor = 0.40
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki11_idea = {
+			picture = buki3
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				special_forces_attack_factor = 0.60
+				army_infantry_attack_factor = 0.60
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki12_idea = {
+			picture = buki3
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				special_forces_attack_factor = 0.80
+				army_infantry_attack_factor = 0.80
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki13_idea = {
+			picture = buki4
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				cavalry_attack_factor = 0.30
+				motorized_attack_factor = 0.15
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki14_idea = {
+			picture = buki4
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				cavalry_attack_factor = 0.60
+				motorized_attack_factor = 0.30
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki15_idea = {
+			picture = buki4
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				cavalry_attack_factor = 0.90
+				motorized_attack_factor = 0.45
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki16_idea = {
+			picture = buki4
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				cavalry_attack_factor = 1.20
+				motorized_attack_factor = 0.60
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki17_idea = {
+			picture = buki5
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_armor_attack_factor = 0.30
+				motorized_attack_factor = 0.15
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki18_idea = {
+			picture = buki5
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_armor_attack_factor = 0.60
+				motorized_attack_factor = 0.30
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki19_idea = {
+			picture = buki5
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_armor_attack_factor = 0.90
+				motorized_attack_factor = 0.45
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki20_idea = {
+			picture = buki5
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_armor_attack_factor = 1.20
+				motorized_attack_factor = 0.60
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 20
+					tag = GER
+				}
+   			}
+		}
+		
+		
+		
+		
+		buki21_idea = {
+			picture = buki6
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_armor_attack_factor = 0.20
+				motorized_attack_factor = 0.20
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki22_idea = {
+			picture = buki6
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_armor_attack_factor = 0.40
+				motorized_attack_factor = 0.40
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki23_idea = {
+			picture = buki6
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_armor_attack_factor = 0.60
+				motorized_attack_factor = 0.60
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki24_idea = {
+			picture = buki6
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_armor_attack_factor = 0.80
+				motorized_attack_factor = 0.80
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		
+		buki25_idea = {
+			picture = buki7
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_infantry_attack_factor = 0.40
+				#special_forces_attack_factor = 0.40
+				army_armor_attack_factor = -0.60
+				motorized_attack_factor = -0.60
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki26_idea = {
+			picture = buki7
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_infantry_attack_factor = 0.80
+				#special_forces_attack_factor = 0.80
+				army_armor_attack_factor = -0.45
+				motorized_attack_factor = -0.45
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki27_idea = {
+			picture = buki7
+			
+		
+			cost = 1250
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_infantry_attack_factor = 1.20
+				special_forces_attack_factor = 0.20
+				army_armor_attack_factor = -0.30
+				motorized_attack_factor = -0.30
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki28_idea = {
+			picture = buki7
+			
+		
+			cost = 1750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_infantry_attack_factor = 1.60
+				special_forces_attack_factor = 0.60
+				army_armor_attack_factor = -0.15
+				motorized_attack_factor = -0.15
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki29_idea = {
+			picture = buki8
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_infantry_attack_factor = -0.60
+				special_forces_attack_factor = -0.60
+				army_armor_attack_factor = 0.40
+				motorized_attack_factor = 0.40
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki30_idea = {
+			picture = buki8
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_infantry_attack_factor = -0.45
+				special_forces_attack_factor = -0.45
+				army_armor_attack_factor = 0.80
+				motorized_attack_factor = 0.80
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki31_idea = {
+			picture = buki8
+			
+		
+			cost = 1250
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_infantry_attack_factor = -0.30
+				special_forces_attack_factor = -0.30
+				army_armor_attack_factor = 1.20
+				motorized_attack_factor = 1.20
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki32_idea = {
+			picture = buki8
+			
+		
+			cost = 1750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_infantry_attack_factor = -0.15
+				special_forces_attack_factor = -0.15
+				army_armor_attack_factor = 1.60
+				motorized_attack_factor = 1.60
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki33_idea = {
+			picture = buki9
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			modifier = {
+				army_attack_factor = 0.20
+				planning_speed = 0.15
+				max_planning = 0.15
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki34_idea = {
+			picture = buki9
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_attack_factor = 0.40
+				planning_speed = 0.30
+				max_planning = 0.30
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki35_idea = {
+			picture = buki9
+			
+		
+			cost = 1000
+			
+		available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_attack_factor = 0.60
+				planning_speed = 0.45
+				max_planning = 0.45
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki36_idea = {
+			picture = buki9
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_attack_factor = 0.80
+				planning_speed = 0.60
+				max_planning = 0.60
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		buki37_idea = {
+			picture = buki10
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_attack_factor = 0.80
+				army_core_attack_factor = 0.20
+				surrender_limit = -0.5
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		buki38_idea = {
+			picture = buki10
+			
+		
+			cost = 2000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+		
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_attack_factor = 2
+				army_core_attack_factor = 0.40
+				surrender_limit = -0.35
+			}
+			
+			equipment_bonus = {
+			
+			}
+
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+	
+	
+	bougu_idea_tag = {
+		law = no
+		
+		
+		
+		
+		bougu1_idea = {
+			picture = bougu1
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.15
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		bougu2_idea = {
+			picture = bougu1
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.30
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		bougu3_idea = {
+			picture = bougu1
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.45
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu4_idea = {
+			picture = bougu1
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.60
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		bougu5_idea = {
+			picture = bougu2
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.05
+				army_infantry_defence_factor = 0.20
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		
+		bougu6_idea = {
+			picture = bougu2
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.10
+				army_infantry_defence_factor = 0.40
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		bougu7_idea = {
+			picture = bougu2
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.15
+				army_infantry_defence_factor = 0.60
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu8_idea = {
+			picture = bougu2
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.20
+				army_infantry_defence_factor = 0.80
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 20
+					tag = SOV
+				}
+				
+				modifier = {
+					factor = 20
+					tag = BNK
+				}
+				
+				modifier = {
+					factor = 20
+					tag = JAP
+				}
+   			}
+		}
+		
+		
+		
+		bougu9_idea = {
+			picture = bougu3
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.05
+				army_armor_defence_factor = 0.20
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu10_idea = {
+			picture = bougu3
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.10
+				army_armor_defence_factor = 0.40
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu11_idea = {
+			picture = bougu3
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.15
+				army_armor_defence_factor = 0.60
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu12_idea = {
+			picture = bougu3
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.20
+				army_armor_defence_factor = 0.80
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 20
+					tag = GER
+				}
+   			}
+		}
+		
+		
+		
+		
+		bougu13_idea = {
+			picture = bougu4
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.05
+				army_artillery_defence_factor = 0.20
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu14_idea = {
+			picture = bougu4
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.10
+				army_artillery_defence_factor = 0.40
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu15_idea = {
+			picture = bougu4
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.15
+				army_artillery_defence_factor = 0.60
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu16_idea = {
+			picture = bougu4
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.20
+				army_artillery_defence_factor = 0.80
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu17_idea = {
+			picture = bougu5
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.05
+				special_forces_defence_factor = 0.20
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu18_idea = {
+			picture = bougu5
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.10
+				special_forces_defence_factor = 0.40
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu19_idea = {
+			picture = bougu5
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.15
+				special_forces_defence_factor = 0.60
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 20
+					tag = ITA
+				}
+   			}
+		}
+		
+		
+		
+		bougu20_idea = {
+			picture = bougu5
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.20
+				special_forces_defence_factor = 0.80
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 20
+					tag = ENG
+				}
+				
+				modifier = {
+					factor = 20
+					tag = ITA
+				}
+   			}
+		}
+		
+		
+		
+		bougu21_idea = {
+			picture = bougu6
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.05
+				cavalry_defence_factor = 0.20
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu22_idea = {
+			picture = bougu6
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.10
+				cavalry_defence_factor = 0.40
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu23_idea = {
+			picture = bougu6
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.15
+				cavalry_defence_factor = 0.60
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu24_idea = {
+			picture = bougu6
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.20
+				cavalry_defence_factor = 0.80
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu25_idea = {
+			picture = bougu7
+			
+		
+			cost = 500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.05
+				motorized_defence_factor = 0.20
+				mechanized_defence_factor = 0.20
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu26_idea = {
+			picture = bougu7
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.10
+				motorized_defence_factor = 0.40
+				mechanized_defence_factor = 0.40
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu27_idea = {
+			picture = bougu7
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.15
+				motorized_defence_factor = 0.60
+				mechanized_defence_factor = 0.60
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu28_idea = {
+			picture = bougu7
+			
+		
+			cost = 1500
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.20
+				motorized_defence_factor = 0.80
+				mechanized_defence_factor = 0.80
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		bougu29_idea = {
+			picture = bougu10
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 1
+				army_morale_factor = -0.50
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		bougu30_idea = {
+			picture = bougu10
+			
+		
+			cost = 2000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 2
+				army_morale_factor = -0.40
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+
+		
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	axe_idea_tag = {
+		law = no
+		
+		axe1_idea = {
+			picture = axe1
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_attack_factor = 0.15
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		axe2_idea = {
+			picture = axe1
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_attack_factor = 0.30
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		axe3_idea = {
+			picture = axe7
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.15
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		axe4_idea = {
+			picture = axe7
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_defence_factor = 0.30
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		axe5_idea = {
+			picture = axe3
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				#partisan_effect = 0.1
+				army_org_Factor = 0.10
+				war_support_factor = 0.10
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		axe6_idea = {
+			picture = axe3
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				#partisan_effect = 0.2
+				army_org_Factor = 0.20
+				war_support_factor = 0.20
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		axe7_idea = {
+			picture = axe4
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				mobilization_speed = 0.30
+				conscription = 0.015
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		axe8_idea = {
+			picture = axe4
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				mobilization_speed = 0.60
+				conscription = 0.030
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		axe9_idea = {
+			picture = axe5
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		axe10_idea = {
+			picture = axe5
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_core_attack_factor = 0.30
+				army_core_defence_factor = 0.30
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		axe11_idea = {
+			picture = axe6
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_speed_factor = 0.025
+				attrition = -0.05
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		axe12_idea = {
+			picture = axe6
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_speed_factor = 0.05
+				attrition = -0.10
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		axe13_idea = {
+			picture = axe2
+			
+		
+			cost = 750
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_morale_factor = 0.15
+				army_org = 15
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		axe14_idea = {
+			picture = axe2
+			
+		
+			cost = 1000
+			
+			available = {#使用するための条件
+				NOT = { has_global_flag = weapon_no }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			
+			
+			modifier = {
+				army_morale_factor = 0.30
+				army_org = 30
+			}
+			
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+}

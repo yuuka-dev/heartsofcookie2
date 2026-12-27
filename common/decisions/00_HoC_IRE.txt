@@ -1,0 +1,452 @@
+hoc_dicision = {
+			
+	ire_shop1 = {#売りてよし、強制購入
+
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = IRE
+				
+				NOT = { has_war_with = BRA }
+				NOT = { has_war_with = HOL }
+				NOT = { has_war_with = BEL }
+				NOT = { has_war_with = FRA }
+				OR = {
+				country_exists = HOL
+				country_exists = BRA
+				country_exists = BEL
+				country_exists = FRA
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = IRE
+				NOT = { has_war_with = BRA }
+				NOT = { has_war_with = HOL }
+				NOT = { has_war_with = BEL }
+				NOT = { has_war_with = FRA }
+				NOT = { is_in_faction_with = GER }
+				NOT = { has_country_flag = ire_ger_friend }
+				OR = {
+				country_exists = HOL
+				country_exists = BRA
+				country_exists = BEL
+				country_exists = FRA
+				}
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 5
+		days_remove = 60
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+		if = { limit = { country_exists = BRA } 
+			BRA = { set_equipment_fraction = 1.02 }
+			}
+		if = { limit = { country_exists = HOL }
+			HOL = { set_equipment_fraction = 1.02 }
+			}
+		if = { limit = { country_exists = BEL }
+			BEL = { set_equipment_fraction = 1.02 }
+			}
+		if = { limit = { country_exists = FRA }
+			FRA = { set_equipment_fraction = 1.02 }
+			}	
+			
+			
+			
+			IRE = { add_political_power = 100 }
+			#add_to_variable = { var = IRE_shop_counter value = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	ire_shop2	= {#買い手よし、強制買い取り
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = IRE
+				
+				NOT = { has_war_with = BRA }
+				NOT = { has_war_with = HOL }
+				NOT = { has_war_with = BEL }
+				NOT = { has_war_with = FRA }
+				OR = {
+				country_exists = HOL
+				country_exists = BRA
+				country_exists = BEL
+				country_exists = FRA
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = IRE
+				NOT = { has_war_with = BRA }
+				NOT = { has_war_with = HOL }
+				NOT = { has_war_with = BEL }
+				NOT = { has_war_with = FRA }
+				NOT = { is_in_faction_with = GER }
+				NOT = { has_country_flag = ire_ger_friend }
+				OR = {
+				country_exists = HOL
+				country_exists = BRA
+				country_exists = BEL
+				country_exists = FRA
+				}
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 100
+		days_remove = 60
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			BRA = { add_political_power = 75 }
+			FRA = { add_political_power = 75 }
+			HOL = { add_political_power = 50 }
+			BEL = { add_political_power = 35 }
+			IRE = { set_equipment_fraction = 1.05 }
+			#add_to_variable = { var = IRE_shop_counter value = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ire_shop3	= {#世間よし
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = IRE
+				has_war = no
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = IRE
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 100
+		days_remove = 60
+		days_re_enable = 0
+		
+		modifier = {
+		political_power_factor = 0.25
+		research_speed_factor = 0.05
+		consumer_goods_factor = 0.05
+		production_speed_buildings_factor = 0.1
+		industrial_capacity_factory = 0.1
+		industrial_capacity_dockyard = 0.2
+		}
+		
+		complete_effect = {
+			every_country = { add_political_power = 10 }
+			#add_to_variable = { var = IRE_shop_counter value = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	ire_sos	= {#買い付け
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = IRE
+				has_war = yes
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = IRE
+				has_war = yes
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 120
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			IRE = { set_equipment_fraction = 1.10 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ire_sos2 = {#禁断の買い付け
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = IRE
+				has_war = yes
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = IRE
+				has_war = yes
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 35
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			IRE = { add_manpower = 500000 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+#	ire_shop4 = {#ダブルスタンダート
+#
+#		icon = generic_prepare_civil_war
+#		
+#		available = {#使用するための条件
+#				tag = IRE
+#				IRE = { has_war = no }
+#				GER = { is_faction_leader = yes }
+#				GER = { has_war = no }
+#		}
+#
+#		visible = {#ディシジョンが見える条件
+#				tag = IRE
+#				GER = { is_faction_leader = yes }
+#				GER = { has_war = no }
+#				IRE = { has_war = no }
+#		}
+#		
+#		fire_only_once = yes
+#		
+#		cost = 150
+#		
+#		modifier = {
+#		}
+#		
+#		complete_effect = {
+#		
+#		
+#		GER = { add_to_faction = IRE }
+#		
+#		IRE = { diplomatic_relation = {
+#				country = HOL
+#				relation = guarantee
+#				active = no } }
+#		
+#		IRE = { diplomatic_relation = {
+#				country = BEL
+#				relation = guarantee
+#				active = no } }
+#				
+#		IRE = { diplomatic_relation = {
+#				country = BRA
+#				relation = non_aggression_pact
+#				active = no } }		
+#		
+#		
+#		ENG = { diplomatic_relation = {
+#				country = IRE
+#				relation = non_aggression_pact
+#				active = no } }	
+#				
+#		hidden_effect = { set_country_flag = ire_ger_friend }		
+#				
+#		}
+#		
+#
+#		
+#		
+#		ai_will_do = {
+#			factor = 0
+#			modifier = {
+#					factor = 0
+#					GER = { is_ai = yes }
+#				}
+#		}
+#	}
+	
+	
+	
+#######################
+	
+	ire_shop_ger1 = {#売りてよし、強制購入
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = IRE
+				NOT = { has_war_with = GER }
+				country_exists = GER
+				ROOT = { is_in_faction_with = GER }
+				}
+
+		visible = {#ディシジョンが見える条件
+				tag = IRE
+				has_country_flag = ire_ger_friend
+				NOT = { has_war_with = GER }
+				country_exists = GER
+				ROOT = { is_in_faction_with = GER }
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 5
+		days_remove = 60
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			if = { limit = { is_in_faction_with = GER } 
+			every_country = { set_equipment_fraction = 1.08 }
+			}
+			IRE = { add_political_power = 150 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	ire_shop_ger2	= {#買い手よし、強制買い取り
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = IRE
+				NOT = { has_war_with = GER }
+				country_exists = GER
+				ROOT = { is_in_faction_with = GER }
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = IRE
+				has_country_flag = ire_ger_friend
+				NOT = { has_war_with = GER }
+				country_exists = GER
+				ROOT = { is_in_faction_with = GER }
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 100
+		days_remove = 60
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+		if = { limit = { is_in_faction_with = GER } 
+			every_country = { add_political_power = 75 }
+			}
+			IRE = { set_equipment_fraction = 1.05 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+########################################################	
+	
+	
+	
+	
+	
+	
+#	mugensendou = {#無限の扇動
+#
+#		icon = generic_prepare_civil_war
+#		
+#		available = {#使用するための条件
+#				has_idea = mugensendou2
+#				has_army_experience > 149
+#		}
+#
+#		visible = {#ディシジョンが見える条件
+#				has_idea = mugensendou2
+#		}
+#		
+#		#fire_only_once = yes
+#		
+#		cost = 150
+#		days_remove = 15
+#		days_re_enable = 0
+#		
+#		modifier = {
+#		}
+#		
+#		complete_effect = {
+#			army_experience = -150
+#				hidden_effect = {
+#					load_oob = IRE_sendou
+#					#IRE = { sound_effect = "alert_hostile_troops_sound" }
+#					}
+#		
+#			
+#		}
+#		
+#		ai_will_do = {
+#			factor = 99999
+#		}
+#	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+}

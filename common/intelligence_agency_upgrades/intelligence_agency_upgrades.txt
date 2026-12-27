@@ -1,0 +1,1170 @@
+# List of intelligence agency upgrades, and their effects
+# For documentation, there is a file _documentation.info in the same folder.
+
+branch_intelligence = {
+
+	upgrade_economy_civilian = {
+	
+		picture = GFX_agency_economy_department
+		frame = GFX_upgrade_frame_economy
+		sound = Spy_Agency_Intel_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				civilian_intel_factor = 0.15
+				
+				political_power_gain = 0.5
+			}
+
+		}
+		
+		level = {
+			modifier = {
+				civilian_intel_factor = 0.15
+				
+				political_power_gain = 0.5
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				civilian_intel_factor = 0.15
+				
+				political_power_gain = 0.5
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				civilian_intel_factor = 0.15
+				
+				political_power_gain = 0.5
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				civilian_intel_factor = 0.15
+				
+				political_power_gain = 0.5
+			}
+			
+		}
+		
+	}
+	
+	upgrade_army_department = {
+	
+		picture = GFX_agency_army_department
+		frame = GFX_upgrade_frame_army
+		sound = Spy_Agency_Intel_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				army_intel_factor = 0.15
+				
+				dig_in_speed_factor = 0.10
+				attrition = -0.04
+				land_reinforce_rate = 0.02
+				recon_factor = 0.02
+				planning_speed = 0.10
+				max_planning = 0.10
+				experience_gain_army_factor = 0.1
+			}
+			complete_effect = {
+				
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				army_intel_factor = 0.15
+				
+				dig_in_speed_factor = 0.10
+				attrition = -0.04
+				land_reinforce_rate = 0.02
+				recon_factor = 0.02
+				planning_speed = 0.10
+				max_planning = 0.10
+				experience_gain_army_factor = 0.1
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				army_intel_factor = 0.15
+				
+				dig_in_speed_factor = 0.10
+				attrition = -0.04
+				land_reinforce_rate = 0.02
+				recon_factor = 0.02
+				planning_speed = 0.10
+				max_planning = 0.10
+				experience_gain_army_factor = 0.1
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				army_intel_factor = 0.15
+				
+				dig_in_speed_factor = 0.10
+				attrition = -0.04
+				land_reinforce_rate = 0.02
+				recon_factor = 0.02
+				planning_speed = 0.10
+				max_planning = 0.10
+				experience_gain_army_factor = 0.1
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				army_intel_factor = 0.15
+				
+				dig_in_speed_factor = 0.10
+				attrition = -0.04
+				land_reinforce_rate = 0.02
+				recon_factor = 0.02
+				planning_speed = 0.10
+				max_planning = 0.10
+				experience_gain_army_factor = 0.1
+			}
+			
+		}
+		
+	}
+	
+	upgrade_naval_department = {
+	
+		picture = GFX_agency_naval_department
+		frame = GFX_upgrade_frame_naval
+		sound = Spy_Agency_Intel_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				navy_intel_factor = 0.15
+				
+				convoy_escort_efficiency = 0.05
+				spotting_chance = 0.02
+				ships_at_battle_start = 0.05
+				naval_retreat_speed = 0.05
+				naval_retreat_chance = 0.02
+				naval_hit_chance = 0.02
+				naval_coordination = 0.02
+				naval_speed_factor = 0.02
+				navy_submarine_detection_factor = 0.02
+				navy_max_range_factor = 0.05
+				experience_gain_navy_factor = 0.1
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				navy_intel_factor = 0.15
+				
+				convoy_escort_efficiency = 0.05
+				spotting_chance = 0.02
+				ships_at_battle_start = 0.05
+				naval_retreat_speed = 0.05
+				naval_retreat_chance = 0.02
+				naval_hit_chance = 0.02
+				naval_coordination = 0.02
+				naval_speed_factor = 0.02
+				navy_submarine_detection_factor = 0.02
+				navy_max_range_factor = 0.05
+				experience_gain_navy_factor = 0.1
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				navy_intel_factor = 0.15
+				
+				convoy_escort_efficiency = 0.05
+				spotting_chance = 0.02
+				ships_at_battle_start = 0.05
+				naval_retreat_speed = 0.05
+				naval_retreat_chance = 0.02
+				naval_hit_chance = 0.02
+				naval_coordination = 0.02
+				naval_speed_factor = 0.02
+				navy_submarine_detection_factor = 0.02
+				navy_max_range_factor = 0.05
+				experience_gain_navy_factor = 0.1
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				navy_intel_factor = 0.15
+				
+				convoy_escort_efficiency = 0.05
+				spotting_chance = 0.02
+				ships_at_battle_start = 0.05
+				naval_retreat_speed = 0.05
+				naval_retreat_chance = 0.02
+				naval_hit_chance = 0.02
+				naval_coordination = 0.02
+				naval_speed_factor = 0.02
+				navy_submarine_detection_factor = 0.02
+				navy_max_range_factor = 0.05
+				experience_gain_navy_factor = 0.1
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				navy_intel_factor = 0.15
+				
+				convoy_escort_efficiency = 0.05
+				spotting_chance = 0.02
+				ships_at_battle_start = 0.05
+				naval_retreat_speed = 0.05
+				naval_retreat_chance = 0.02
+				naval_hit_chance = 0.02
+				naval_coordination = 0.02
+				naval_speed_factor = 0.02
+				navy_submarine_detection_factor = 0.02
+				navy_max_range_factor = 0.05
+				experience_gain_navy_factor = 0.1
+			}
+			
+		}
+		
+	}
+	
+	upgrade_airforce_department = {
+	
+		picture = GFX_agency_airforce_department
+		frame = GFX_upgrade_frame_airforce
+		sound = Spy_Agency_Intel_Upgrades_Confirm
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				airforce_intel_factor = 0.15
+				
+				air_accidents_factor = -0.05
+				air_night_penalty = -0.05
+				air_weather_penalty = -0.05
+				air_range_factor = 0.05
+				experience_gain_air_factor = 0.1
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				airforce_intel_factor = 0.15
+				
+				air_accidents_factor = -0.05
+				air_night_penalty = -0.05
+				air_weather_penalty = -0.05
+				air_range_factor = 0.05
+				experience_gain_air_factor = 0.1
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				airforce_intel_factor = 0.15
+				
+				air_accidents_factor = -0.05
+				air_night_penalty = -0.05
+				air_weather_penalty = -0.05
+				air_range_factor = 0.05
+				experience_gain_air_factor = 0.1
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				airforce_intel_factor = 0.15
+				
+				air_accidents_factor = -0.05
+				air_night_penalty = -0.05
+				air_weather_penalty = -0.05
+				air_range_factor = 0.05
+				experience_gain_air_factor = 0.1
+			}
+			
+		}
+		
+		level = {
+			modifier = {
+				airforce_intel_factor = 0.15
+				
+				air_accidents_factor = -0.05
+				air_night_penalty = -0.05
+				air_weather_penalty = -0.05
+				air_range_factor = 0.05
+				experience_gain_air_factor = 0.1
+			}
+			
+		}
+		
+	}
+	
+	
+	upgrade_spy_master = {
+	
+		picture = GFX_agency_defense_department
+		frame = GFX_upgrade_frame_defense
+		sound = Spy_Agency_Defense_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 25
+		}
+		
+		available = {
+			has_done_agency_upgrade = upgrade_economy_civilian
+			has_done_agency_upgrade = upgrade_army_department
+			has_done_agency_upgrade = upgrade_naval_department
+			has_done_agency_upgrade = upgrade_airforce_department
+			#has_done_agency_upgrade = upgrade_form_department
+			#has_done_agency_upgrade = upgrade_decryption_boost
+			#has_done_agency_upgrade = upgrade_decryption_boost_2
+			#has_done_agency_upgrade = upgrade_crypto_strength
+			#has_done_agency_upgrade = upgrade_crypto_strength_2
+		}
+		
+		level = {
+			modifier = {
+				civilian_intel_factor = 0.25
+				army_intel_factor = 0.25
+				navy_intel_factor = 0.25
+				airforce_intel_factor = 0.25
+				new_operative_slot_bonus = 1
+				operative_slot = 1
+				crypto_strength = 1
+				political_power_gain = 1
+			}
+		}
+		
+	}
+
+
+	
+}
+
+branch_defense = {
+	
+	upgrade_passive_defense = {
+	
+		picture = GFX_agency_defense_department
+		frame = GFX_upgrade_frame_defense
+		sound = Spy_Agency_Defense_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				intelligence_agency_defense = 1.5
+			}
+		}
+		
+		level = {
+			modifier = {
+				intelligence_agency_defense = 1.25
+			}
+		}
+		
+		level = {
+			modifier = {
+				intelligence_agency_defense = 1
+			}
+		}
+		
+		level = {
+			modifier = {
+				intelligence_agency_defense = 1
+			}
+		}
+		
+		level = {
+			modifier = {
+				intelligence_agency_defense = 1
+			}
+		}
+		
+	}
+
+	upgrade_anti_partisan = {
+	
+		picture = GFX_agency_anti_partisan
+		sound = Spy_Agency_Defense_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				root_out_resistance_effectiveness_factor = 0.25
+			}
+		}
+		
+		level = {
+			modifier = {
+				root_out_resistance_effectiveness_factor = 0.25
+			}
+		}
+	}
+	
+	
+	
+	upgrade_network_gain = {
+	
+		picture = GFX_agency_network_gain
+		sound = Spy_Agency_Defense_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 30
+		}
+		
+		available = {
+			has_done_agency_upgrade = upgrade_form_department
+		}
+		
+		level = {
+			modifier = {
+				cookie_idea3_cost_factor = -0.15
+			}
+			
+			complete_effect = {
+				
+				custom_effect_tooltip = upgrade_network_gain_tt
+				
+				set_variable = { var = gyokusai_vv value = 7 }
+				set_variable = { var = sisyu_vv value = 7 }
+				set_variable = { var = kyouseityou_vv value = 7 }
+				set_variable = { var = spy1_s_vv value = 55 }
+				set_variable = { var = spy2_S_vv value = 55 }
+				set_variable = { var = spy3_s_vv value = 55 }
+				set_variable = { var = spy1_vv value = 55 }
+				set_variable = { var = spy2_vv value = 55 }
+				set_variable = { var = spy3_vv value = 55 }
+				set_variable = { var = spy4_vv value = 5 }
+				set_variable = { var = spy5_vv value = 15 }
+				set_variable = { var = slotplus_vv value = 25 }
+				set_variable = { var = training_army_idea_vv value = 3 }
+				set_variable = { var = training_army_idea2_vv value = 10 }
+				set_variable = { var = hard_work_vv value = 20 }
+				set_variable = { var = hard_work2_vv value = 20 }
+				set_variable = { var = hard_work3_vv value = 20 }
+				set_variable = { var = hard_work4_vv value = 30 }
+				set_variable = { var = slotplus2_vv value = 90 }
+				set_variable = { var = puppet_action1_vv value = 15 }
+				set_variable = { var = puppet_action2_vv value = 15 }
+				
+				if = { limit = { OR = { tag = ENG tag = SOV tag = BNK tag = PRC } }
+					set_variable = { var = spy1_vv value = 35 }
+					set_variable = { var = spy2_vv value = 35 }
+					set_variable = { var = spy3_vv value = 35 }
+					set_variable = { var = spy1_s_vv value = 35 }
+					set_variable = { var = spy2_S_vv value = 35 }
+					set_variable = { var = spy3_s_vv value = 35 }
+				}
+			}
+		}
+		
+		level = {
+			modifier = {
+				cookie_idea3_cost_factor = -0.10
+			}
+			
+			complete_effect = {
+				
+				custom_effect_tooltip = upgrade_network_gain_tt
+				
+				set_variable = { var = gyokusai_vv value = 5 }
+				set_variable = { var = sisyu_vv value = 5 }
+				set_variable = { var = kyouseityou_vv value = 5 }
+				set_variable = { var = spy1_s_vv value = 50 }
+				set_variable = { var = spy2_S_vv value = 50 }
+				set_variable = { var = spy3_s_vv value = 50 }
+				set_variable = { var = spy1_vv value = 50 }
+				set_variable = { var = spy2_vv value = 50 }
+				set_variable = { var = spy3_vv value = 50 }
+				set_variable = { var = spy4_vv value = 3 }
+				set_variable = { var = spy5_vv value = 10 }
+				set_variable = { var = slotplus_vv value = 20 }
+				set_variable = { var = training_army_idea_vv value = 2 }
+				set_variable = { var = training_army_idea2_vv value = 6 }
+				set_variable = { var = hard_work_vv value = 15 }
+				set_variable = { var = hard_work2_vv value = 15 }
+				set_variable = { var = hard_work3_vv value = 15 }
+				set_variable = { var = hard_work4_vv value = 25 }
+				set_variable = { var = slotplus2_vv value = 65 }
+				set_variable = { var = puppet_action1_vv value = 10 }
+				set_variable = { var = puppet_action2_vv value = 10 }
+				
+				if = { limit = { OR = { tag = ENG tag = SOV tag = BNK tag = PRC } }
+					set_variable = { var = spy1_vv value = 30 }
+					set_variable = { var = spy2_vv value = 30 }
+					set_variable = { var = spy3_vv value = 30 }
+					set_variable = { var = spy1_s_vv value = 30 }
+					set_variable = { var = spy2_S_vv value = 30 }
+					set_variable = { var = spy3_s_vv value = 30 }
+				}
+			}
+		}
+		
+		level = {
+			modifier = {
+				cookie_idea3_cost_factor = -0.05
+			}
+			
+			complete_effect = {
+				
+				custom_effect_tooltip = upgrade_network_gain_tt
+				
+				set_variable = { var = gyokusai_vv value = 3 }
+				set_variable = { var = sisyu_vv value = 3 }
+				set_variable = { var = kyouseityou_vv value = 3 }
+				set_variable = { var = spy1_s_vv value = 30 }
+				set_variable = { var = spy2_S_vv value = 30 }
+				set_variable = { var = spy3_s_vv value = 30 }
+				set_variable = { var = spy1_vv value = 40 }
+				set_variable = { var = spy2_vv value = 40 }
+				set_variable = { var = spy3_vv value = 40 }
+				set_variable = { var = spy4_vv value = 2 }
+				set_variable = { var = spy5_vv value = 7 }
+				set_variable = { var = slotplus_vv value = 15 }
+				set_variable = { var = training_army_idea_vv value = 2 }
+				set_variable = { var = training_army_idea2_vv value = 4 }
+				set_variable = { var = hard_work_vv value = 10 }
+				set_variable = { var = hard_work2_vv value = 10 }
+				set_variable = { var = hard_work3_vv value = 10 }
+				set_variable = { var = hard_work4_vv value = 20 }
+				set_variable = { var = slotplus2_vv value = 40 }
+				set_variable = { var = puppet_action1_vv value = 5 }
+				set_variable = { var = puppet_action2_vv value = 5 }
+				
+				if = { limit = { OR = { tag = ENG tag = SOV tag = BNK tag = PRC } }
+					set_variable = { var = spy1_vv value = 25 }
+					set_variable = { var = spy2_vv value = 25 }
+					set_variable = { var = spy3_vv value = 25 }
+					set_variable = { var = spy1_s_vv value = 20 }
+					set_variable = { var = spy2_S_vv value = 20 }
+					set_variable = { var = spy3_s_vv value = 20 }
+				}
+			}
+		}
+		
+	}
+	
+	
+	upgrade_weapon = {
+	
+		picture = GFX_agency_weapon
+		sound = Spy_Agency_Defense_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 30
+		}
+		
+		available = {
+			has_done_agency_upgrade = upgrade_form_department
+		}
+		
+		level = {
+			modifier = {
+				buki_idea_tag_cost_factor = -0.15
+				bougu_idea_tag_cost_factor = -0.15
+				axe_idea_tag_cost_factor = -0.15
+			}
+		}
+		
+		level = {
+			modifier = {
+				buki_idea_tag_cost_factor = -0.15
+				bougu_idea_tag_cost_factor = -0.15
+				axe_idea_tag_cost_factor = -0.15
+			}
+		}
+		
+		level = {
+			modifier = {
+				buki_idea_tag_cost_factor = -0.05
+				bougu_idea_tag_cost_factor = -0.05
+				axe_idea_tag_cost_factor = -0.05
+			}
+		}
+		
+		level = {
+			modifier = {
+				buki_idea_tag_cost_factor = -0.05
+				bougu_idea_tag_cost_factor = -0.05
+				axe_idea_tag_cost_factor = -0.05
+			}
+		}
+		
+	}
+	
+	
+	
+	upgrade_unit = {
+	
+		picture = GFX_agency_marina
+		sound = Spy_Agency_Defense_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 20
+		}
+		
+		available = {
+			has_done_agency_upgrade = upgrade_form_department
+		}
+		
+		level = {
+			modifier = {
+				hohei_idea_cost_factor = -0.15
+				sensya_idea_cost_factor = -0.15
+			}
+		}
+		
+		level = {
+			modifier = {
+				hohei_idea_cost_factor = -0.15
+				sensya_idea_cost_factor = -0.15
+			}
+		}
+		
+		level = {
+			modifier = {
+				hohei_idea_cost_factor = -0.05
+				sensya_idea_cost_factor = -0.05
+			}
+		}
+		
+		level = {
+			modifier = {
+				hohei_idea_cost_factor = -0.05
+				sensya_idea_cost_factor = -0.05
+			}
+		}
+		
+	}
+	
+}
+
+branch_operation = {
+	
+	upgrade_blueprint_stealing = {
+	
+		picture = GFX_agency_steal_blueprints
+		sound = Spy_Agency_Operations_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				operation_steal_tech_outcome = 0.25
+			}
+		}
+		
+	}
+	
+	upgrade_portable_radios = {
+	
+		picture = GFX_agency_portable_radios
+		sound = Spy_Agency_Operations_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 1
+		}
+	
+		available = {
+			has_tech = radio
+		}
+
+		modifiers_during_progress = {
+			civilian_factory_use = 8
+		}
+		
+		level = {
+			modifier = {
+				operation_coordinated_strike_outcome = 1
+			}
+		}
+		
+	}
+	
+	upgrade_invisible_ink = {
+	
+		picture = GFX_agency_invisible_ink
+		sound = Spy_Agency_Operations_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				intel_from_operatives_factor = 0.2
+				operation_steal_tech_risk = -0.25
+			}
+		}
+		
+	}
+	
+	upgrade_plastic_explosives = {
+	
+		picture = GFX_agency_plastic_explosives
+		sound = Spy_Agency_Operations_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 8
+		}
+		
+		level = {
+			modifier = {
+				target_sabotage_factor = 0.25
+				boost_resistance_factor = 0.25
+			}
+		}
+		
+	}
+	
+	upgrade_suicide_pills = {
+	
+		picture = GFX_agency_suicide_pills
+		sound = Spy_Agency_Operations_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				operative_death_on_capture_chance = 0.1
+				own_operative_detection_chance = -0.05
+			}
+		}
+		
+	}
+	
+}
+
+branch_operative = {
+	
+	upgrade_training_centers = {
+	
+		picture = GFX_agency_localized_training_center
+		Sound = Spy_Agency_Training_Facilities_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 25
+		}
+		
+		level = {
+			modifier = {
+				enemy_operative_recruitment_chance = 0.25
+				occupied_operative_recruitment_chance = 0.25
+				new_operative_slot_bonus = 1
+				operative_slot = 1
+			}
+		}
+		
+		level = {
+			modifier = {
+				enemy_operative_recruitment_chance = 0.15
+				occupied_operative_recruitment_chance = 0.15
+				new_operative_slot_bonus = 1
+				operative_slot = 1
+			}
+		}
+		
+		level = {
+			modifier = {
+				enemy_operative_recruitment_chance = 0.15
+				occupied_operative_recruitment_chance = 0.15
+				new_operative_slot_bonus = 1
+				operative_slot = 1
+			}
+		}
+		
+	}
+	
+	upgrade_commando_training = {
+	
+		picture = GFX_agency_commando_training
+		sound = Spy_Agency_Training_Facilities_Upgrades_Confirm	
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				commando_trait_chance_factor = 1 # +100%
+			}
+		}
+		
+	}
+	
+	upgrade_interrogation_techniques = {
+	
+		picture = GFX_agency_interrogation_techniques
+		sound = Spy_Agency_Training_Facilities_Upgrades_Confirm
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				enemy_operative_capture_chance_factor = 1 # +100%
+				enemy_operative_intel_extraction_rate = 0.25 # +25%
+			}
+		}
+		
+	}
+	
+	upgrade_diplo_training = {
+	
+		picture = GFX_agency_diplomatic_training
+		sound = Spy_Agency_Training_Facilities_Upgrades_Confirm
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				control_trade_mission_factor = 0.25
+				diplomatic_pressure_mission_factor = 0.25
+			}
+		}
+		
+	}
+	
+	upgrade_psycho_warfare = {
+	
+		picture = GFX_agency_psychological_warfare
+		sound = Spy_Agency_Training_Facilities_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 8
+		}
+		
+		level = {
+			modifier = {
+				propaganda_mission_factor = 0.25
+				boost_ideology_mission_factor = 0.25
+			}
+		}
+		
+	}
+	
+}
+
+branch_crypto = {
+	
+	upgrade_form_department = {
+	
+		picture = GFX_agency_form_department
+		frame = GFX_upgrade_frame_form
+		sound = Spy_Agency_Cryptology_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 8
+		}
+		
+		level = {
+			modifier = {
+				crypto_department_enabled = 1
+				crypto_strength = 1
+				decryption_power = 25
+			}
+		}
+		
+	}
+	
+	upgrade_decryption_boost = {
+	
+		picture = GFX_agency_decryption_boost_1
+		sound = Spy_Agency_Cryptology_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		available = {
+			has_done_agency_upgrade = upgrade_form_department
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				decryption_power = 25
+			}
+		}
+		
+		level = {
+			modifier = {
+				decryption_power = 10
+			}
+		}		
+	}
+
+	upgrade_decryption_boost_2 = {
+	
+		picture = GFX_agency_decryption_boost_2
+		sound = Spy_Agency_Cryptology_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_done_agency_upgrade = upgrade_decryption_boost
+			has_tech = mechanical_computing
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 10 
+		}
+		
+		level = {
+			modifier = {
+				decryption_power = 25
+			}
+		}
+		
+		level = {
+			modifier = {
+				decryption_power = 15
+			}
+		}
+		
+		level = {
+			modifier = {
+				decryption_power = 10
+			}
+		}
+		
+	}
+	
+	upgrade_crypto_strength = {
+	
+		picture = GFX_agency_cryptology_2
+		sound = Spy_Agency_Cryptology_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		available = {
+			has_done_agency_upgrade = upgrade_form_department
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 5
+		}
+		
+		level = {
+			modifier = {
+				crypto_strength = 1
+				agency_upgrade_time = -0.05
+			}
+		}
+		
+		level = {
+			modifier = {
+				crypto_strength = 1
+				agency_upgrade_time = -0.05
+			}
+		}
+	}
+	
+	upgrade_crypto_strength_2 = {
+	
+		picture = GFX_agency_cryptology_1
+		sound = Spy_Agency_Cryptology_Upgrades_Confirm
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_done_agency_upgrade = upgrade_crypto_strength
+			has_tech = mechanical_computing
+		}
+		
+		modifiers_during_progress = {
+			civilian_factory_use = 15
+		}
+		
+		level = {
+			modifier = {
+				crypto_strength = 2
+				agency_upgrade_time = -0.05
+			}
+		}
+		
+		level = {
+			modifier = {
+				crypto_strength = 2
+			}
+		}
+		
+		level = {
+			modifier = {
+				agency_upgrade_time = -0.05
+			}
+		}
+		
+		level = {
+			modifier = {
+				crypto_strength = 2
+			}
+		}
+		
+		level = {
+			modifier = {
+				agency_upgrade_time = -0.10
+			}
+		}
+		
+		level = {
+			modifier = {
+				crypto_strength = 2
+			}
+		}
+		
+		level = {
+			modifier = {
+				agency_upgrade_time = -0.10
+			}
+		}
+		
+		level = {
+			modifier = {
+				crypto_strength = 2
+				agency_upgrade_time = -0.10
+			}
+		}
+		
+	}
+	
+}
+
+

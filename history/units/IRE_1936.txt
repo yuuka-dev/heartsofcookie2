@@ -1,0 +1,194 @@
+﻿division_template = {
+	name = "Infantry Division"		
+	division_names_group = IRE_INF_01
+	# Ireland did not have full divisions until 1941, but their garrison command 
+	#	was division strength by 1939
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+}
+
+division_template = {
+				name = "レッド・アクシード・マスケッター"
+
+				regiments = {
+					hohei_inf = { x = 0 y = 0 }
+					hohei_inf = { x = 0 y = 1 }
+					hohei_inf = { x = 0 y = 2 }
+					hohei_inf = { x = 0 y = 3 }
+					hohei_inf = { x = 0 y = 4 }
+					hohei_inf = { x = 1 y = 0 }
+					hohei_inf = { x = 1 y = 1 }
+					hohei_inf = { x = 1 y = 2 }
+					hohei_inf = { x = 1 y = 3 }
+					hohei_inf = { x = 1 y = 4 }
+					}
+			}
+			
+division_template = {
+				name = "雑賀衆"
+
+				regiments = {
+					hohei_inf2 = { x = 0 y = 0 }
+					hohei_inf2 = { x = 0 y = 1 }
+					hohei_inf2 = { x = 0 y = 2 }
+					hohei_inf2 = { x = 0 y = 3 }
+					hohei_inf2 = { x = 0 y = 4 }
+					hohei_inf2 = { x = 1 y = 0 }
+					hohei_inf2 = { x = 1 y = 1 }
+					hohei_inf2 = { x = 1 y = 2 }
+					hohei_inf2 = { x = 1 y = 3 }
+					hohei_inf2 = { x = 1 y = 4 }
+					}
+			}
+			
+division_template = {
+				name = "アイアンナイト"
+
+				regiments = {
+					hohei_inf3 = { x = 0 y = 0 }
+					hohei_inf3 = { x = 0 y = 1 }
+					hohei_inf3 = { x = 0 y = 2 }
+					hohei_inf3 = { x = 0 y = 3 }
+					hohei_inf3 = { x = 0 y = 4 }
+					hohei_inf3 = { x = 1 y = 0 }
+					hohei_inf3 = { x = 1 y = 1 }
+					hohei_inf3 = { x = 1 y = 2 }
+					hohei_inf3 = { x = 1 y = 3 }
+					hohei_inf3 = { x = 1 y = 4 }
+					}
+			}
+			
+division_template = {
+				name = "重装歩兵"
+
+				regiments = {
+					hohei_inf4 = { x = 0 y = 0 }
+					hohei_inf4 = { x = 0 y = 1 }
+					hohei_inf4 = { x = 0 y = 2 }
+					hohei_inf4 = { x = 0 y = 3 }
+					hohei_inf4 = { x = 0 y = 4 }
+					hohei_inf4 = { x = 1 y = 0 }
+					hohei_inf4 = { x = 1 y = 1 }
+					hohei_inf4 = { x = 1 y = 2 }
+					hohei_inf4 = { x = 1 y = 3 }
+					hohei_inf4 = { x = 1 y = 4 }
+					}
+			}
+			
+division_template = {
+				name = "バイキング"
+
+				regiments = {
+					hohei_inf11 = { x = 0 y = 0 }
+					hohei_inf11 = { x = 0 y = 1 }
+					hohei_inf11 = { x = 0 y = 2 }
+					hohei_inf11 = { x = 0 y = 3 }
+					hohei_inf11 = { x = 0 y = 4 }
+					hohei_inf11 = { x = 1 y = 0 }
+					hohei_inf11 = { x = 1 y = 1 }
+					hohei_inf11 = { x = 1 y = 2 }
+					hohei_inf11 = { x = 1 y = 3 }
+					hohei_inf11 = { x = 1 y = 4 }
+					}
+			}
+			
+division_template = {
+				name = "土方工兵"
+
+				regiments = {
+					hohei_inf12 = { x = 0 y = 0 }
+					hohei_inf12 = { x = 0 y = 1 }
+					hohei_inf12 = { x = 0 y = 2 }
+					hohei_inf12 = { x = 0 y = 3 }
+					hohei_inf12 = { x = 0 y = 4 }
+					hohei_inf12 = { x = 1 y = 0 }
+					hohei_inf12 = { x = 1 y = 1 }
+					hohei_inf12 = { x = 1 y = 2 }
+					hohei_inf12 = { x = 1 y = 3 }
+					hohei_inf12 = { x = 1 y = 4 }
+					}
+			}
+
+
+units = {
+	### Army High Command ###
+	division = {
+		name = "Army High Command"
+		location = 11293
+		division_template = "Infantry Division"		# Represents Ireland's four regional commands 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	
+	division = {
+		name = "レッド・アクシード・マスケッター"
+		location = 11293
+		division_template = "レッド・アクシード・マスケッター"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "雑賀衆"
+		location = 11293
+		division_template = "雑賀衆"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "アイアンナイト"
+		location = 11293
+		division_template = "アイアンナイト"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "重装歩兵"
+		location = 11293
+		division_template = "重装歩兵"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "バイキング"
+		location = 11293
+		division_template = "バイキング"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "土方工兵"
+		location = 11293
+		division_template = "土方工兵"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+}
+
+## STARTING PRODUCTION ##
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "IRE"
+		}
+		requested_factories = 1
+		progress = 0.75
+		efficiency = 100
+	}
+}

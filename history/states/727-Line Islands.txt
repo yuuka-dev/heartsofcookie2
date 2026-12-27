@@ -1,0 +1,33 @@
+state={
+	id=727
+	name="STATE_727"
+	manpower=536700
+	state_category = megalopolis3
+
+	history={
+		owner = JKM
+		add_core_of = JKM
+		buildings = {
+			infrastructure = 10
+			air_base = 5
+			arms_factory = 10
+			industrial_complex = 10
+			dockyard = 10
+			13048 = {
+				naval_base = 1
+			}
+			13049 = {
+				naval_base = 1
+			}
+			13053 = {
+				naval_base = 1
+			}
+		}
+	}
+	
+	provinces={
+		13048 13049 13053 
+	}
+
+	local_supplies=0.0 
+}

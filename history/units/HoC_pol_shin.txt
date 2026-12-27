@@ -1,0 +1,1430 @@
+﻿division_template = {
+				name = "ネクロマニア" 
+				priority = 600
+				
+
+				regiments = {
+					pol_inf = { x = 0 y = 0 }
+					pol_inf = { x = 0 y = 1 }
+					pol_inf = { x = 0 y = 2 }
+					pol_inf = { x = 0 y = 3 }
+					pol_inf = { x = 0 y = 4 }
+					
+					pol_inf = { x = 1 y = 0 }
+					pol_inf = { x = 1 y = 1 }
+					pol_inf = { x = 1 y = 2 }
+					pol_inf = { x = 1 y = 3 }
+					pol_inf = { x = 1 y = 4 }
+					
+					pol_inf = { x = 2 y = 0 }
+					pol_inf = { x = 2 y = 1 }
+					pol_inf = { x = 2 y = 2 }
+					pol_inf = { x = 2 y = 3 }
+					pol_inf = { x = 2 y = 4 }
+					
+					pol_inf = { x = 3 y = 0 }
+					pol_inf = { x = 3 y = 1 }
+					pol_inf = { x = 3 y = 2 }
+					pol_inf = { x = 3 y = 3 }
+					pol_inf = { x = 3 y = 4 }
+				}
+				support = {
+						mot_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+			
+			
+division_template = {
+				name = "ミストウィルス" 
+				priority = 600
+				
+
+				regiments = {
+					pol_inf2 = { x = 0 y = 0 }
+					pol_inf2 = { x = 0 y = 1 }
+					pol_inf2 = { x = 0 y = 2 }
+					pol_inf2 = { x = 0 y = 3 }
+					pol_inf2 = { x = 0 y = 4 }
+					
+					pol_inf2 = { x = 1 y = 0 }
+					pol_inf2 = { x = 1 y = 1 }
+					pol_inf2 = { x = 1 y = 2 }
+					pol_inf2 = { x = 1 y = 3 }
+					pol_inf2 = { x = 1 y = 4 }
+					
+					pol_inf2 = { x = 2 y = 0 }
+					pol_inf2 = { x = 2 y = 1 }
+					pol_inf2 = { x = 2 y = 2 }
+					pol_inf2 = { x = 2 y = 3 }
+					pol_inf2 = { x = 2 y = 4 }
+					
+					pol_inf2 = { x = 3 y = 0 }
+					pol_inf2 = { x = 3 y = 1 }
+					pol_inf2 = { x = 3 y = 2 }
+					pol_inf2 = { x = 3 y = 3 }
+					pol_inf2 = { x = 3 y = 4 }
+				}
+				support = {
+						mot_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}			
+			
+			
+			
+division_template = {
+				name = "ジェヴォーダンの獣" 
+				priority = 600
+				
+
+				regiments = {
+					pol_inf3 = { x = 0 y = 0 }
+					pol_inf3 = { x = 0 y = 1 }
+					pol_inf3 = { x = 0 y = 2 }
+					pol_inf3 = { x = 0 y = 3 }
+					pol_inf3 = { x = 0 y = 4 }
+					
+					pol_inf3 = { x = 1 y = 0 }
+					pol_inf3 = { x = 1 y = 1 }
+					pol_inf3 = { x = 1 y = 2 }
+					pol_inf3 = { x = 1 y = 3 }
+					pol_inf3 = { x = 1 y = 4 }
+					
+					pol_inf3 = { x = 2 y = 0 }
+					pol_inf3 = { x = 2 y = 1 }
+					pol_inf3 = { x = 2 y = 2 }
+					pol_inf3 = { x = 2 y = 3 }
+					pol_inf3 = { x = 2 y = 4 }
+					
+					pol_inf3 = { x = 3 y = 0 }
+					pol_inf3 = { x = 3 y = 1 }
+					pol_inf3 = { x = 3 y = 2 }
+					pol_inf3 = { x = 3 y = 3 }
+					pol_inf3 = { x = 3 y = 4 }
+				}
+				support = {
+						mot_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						anti_tank = { x = 0 y = 2 }			
+							}
+			}
+
+			
+division_template = {
+				name = "ゴースト&ダークネス" 
+				priority = 600
+				
+
+				regiments = {
+					pol_inf = { x = 0 y = 0 }
+					pol_inf = { x = 0 y = 1 }
+					pol_inf = { x = 0 y = 2 }
+					pol_inf = { x = 0 y = 3 }
+					pol_inf = { x = 0 y = 4 }
+					
+					pol_inf = { x = 1 y = 0 }
+					pol_inf = { x = 1 y = 1 }
+					pol_inf = { x = 1 y = 2 }
+					pol_inf = { x = 1 y = 3 }
+					pol_inf = { x = 1 y = 4 }
+					
+					pol_inf2 = { x = 2 y = 0 }
+					pol_inf2 = { x = 2 y = 1 }
+					pol_inf2 = { x = 2 y = 2 }
+					pol_inf2 = { x = 2 y = 3 }
+					pol_inf2 = { x = 2 y = 4 }
+					
+					pol_inf2 = { x = 3 y = 0 }
+					pol_inf2 = { x = 3 y = 1 }
+					pol_inf2 = { x = 3 y = 2 }
+					pol_inf2 = { x = 3 y = 3 }
+					pol_inf2 = { x = 3 y = 4 }
+				}
+				support = {
+						mot_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+			
+			
+units = {
+division = {
+		name = "ネクロマニア"
+		location = 6464
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 506
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 584
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 9546
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 11558
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 9532
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3460
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 6558
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 388
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 11232
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 279
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 334
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 9263
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 362
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 389
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3324
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3295
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 6347
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 9290
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 9316
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 11329
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 11357
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 400
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3254
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 358
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 9341
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 406
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 277
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 9236
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 9304
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 11341
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3556
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 11285
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 6579
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 535
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 6520
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 11543
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 6557
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3483
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 438
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3562
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 11550
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3743
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 9425
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 6460
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 6431
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3434
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 466
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3410
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 417
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 11398
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3544
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ネクロマニア"
+		location = 3544
+		division_template = "ネクロマニア"
+		start_experience_factor = 5
+	}
+###############
+division = {
+		name = "ミストウィルス"
+		location = 6464
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 506
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 584
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 9546
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 11558
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 9532
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3460
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 6558
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 388
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 11232
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 279
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 334
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 9263
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 362
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 389
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3324
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3295
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 6347
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 9290
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 9316
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 11329
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 11357
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 400
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3254
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 358
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 9341
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 406
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 277
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 9236
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 9304
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 11341
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3556
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 11285
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 6579
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 535
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 6520
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 11543
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 6557
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3483
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 438
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3562
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 11550
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3743
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 9425
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 6460
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 6431
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3434
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 466
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3410
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 417
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 11398
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3544
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ミストウィルス"
+		location = 3544
+		division_template = "ミストウィルス"
+		start_experience_factor = 5
+	}
+###############
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 6464
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 506
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 584
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 9546
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 11558
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 9532
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3460
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 6558
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 388
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 11232
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 279
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 334
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 9263
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 362
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 389
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3324
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3295
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 6347
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 9290
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 9316
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 11329
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 11357
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 400
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3254
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 358
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 9341
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 406
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 277
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 9236
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 9304
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 11341
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3556
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 11285
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 6579
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 535
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 6520
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 11543
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 6557
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3483
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 438
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3562
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 11550
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3743
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 9425
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 6460
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 6431
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3434
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 466
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3410
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 417
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 11398
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3544
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ジェヴォーダンの獣"
+		location = 3544
+		division_template = "ジェヴォーダンの獣"
+		start_experience_factor = 5
+	}
+###############
+division = {
+		name = "ゴースト&ダークネス"
+		location = 6464
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 506
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 584
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 9546
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 11558
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 9532
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3460
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 6558
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 388
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 11232
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 279
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 334
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 9263
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 362
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 389
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3324
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3295
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 6347
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 9290
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 9316
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 11329
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 11357
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 400
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3254
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 358
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 9341
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 406
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 277
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 9236
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 9304
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 11341
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3556
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 11285
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 6579
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 535
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 6520
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 11543
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 6557
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3483
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 438
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3562
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 11550
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3743
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 9425
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 6460
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 6431
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3434
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 466
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3410
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 417
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 11398
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+division = {
+		name = "ゴースト&ダークネス"
+		location = 3544
+		division_template = "ゴースト&ダークネス"
+		start_experience_factor = 5
+	}
+}

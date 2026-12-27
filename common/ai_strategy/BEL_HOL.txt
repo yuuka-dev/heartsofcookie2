@@ -1,0 +1,85 @@
+
+
+bel_hol_ire = {
+	enable = {
+		original_tag = HOL
+		original_tag = BEL
+		OR = { 
+		IRE = { has_guaranteed = BEL }
+		IRE = { has_guaranteed = HOL }
+		}
+		
+	}
+	abort = {
+	OR = {
+	NOT = { IRE = { has_guaranteed = HOL } }
+	NOT = { IRE = { has_guaranteed = BEL } }
+	}
+
+	}
+
+	
+	#戦争させないために仲良くさせるよ！
+	ai_strategy = {
+		type = befriend
+		id = "IRE"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "BRA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "BRA"
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "IRE"
+		value = 5000
+	}
+
+}
+
+
+
+ire_protect = {
+	enable = {
+		OR = {
+			original_tag = IRE
+			original_tag = BRA
+			}
+		OR = { 
+		IRE = { has_guaranteed = BEL }
+		IRE = { has_guaranteed = HOL }
+		}
+		
+	}
+	abort = {
+	OR = {
+	NOT = { IRE = { has_guaranteed = HOL } }
+	NOT = { IRE = { has_guaranteed = BEL } }
+	}
+
+	}
+
+	
+	#戦争させないために仲良くさせるよ！
+	ai_strategy = {
+		type = protect
+		id = "HOL"
+		value = 20000
+	}
+	
+	
+	ai_strategy = {
+		type = protect
+		id = "BEL"
+		value = 20000
+	}
+}

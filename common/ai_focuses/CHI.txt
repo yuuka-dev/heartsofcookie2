@@ -1,0 +1,43 @@
+ai_historical_focus_list_CHI = {
+	ai_national_focuses = {
+		chi_prc_main_vvan_jnpi1
+		chi_prc_main_vvan_jnpi2
+		chi_prc_main10
+		chi_prc_main7
+		chi_prc_main4
+		chi_prc_main1
+		chi_prc_main3	
+		chi_prc_main11
+		chi_prc_jnpi1
+		chi_prc_jnpi3
+		chi_prc_main9	#battle
+		#
+		chi_prc_jnpi6
+		chi_prc_jnpi7
+		chi_prc_jnpi8
+		chi_prc_jnpi9
+		chi_prc_jnpi10
+		#
+		chi_prc_kougyou1
+		chi_prc_kougyou2
+		chi_prc_kougyou4
+		chi_prc_kougyou5
+		chi_prc_kougyou6
+		chi_prc_kougyou8
+		chi_prc_kougyou9
+		#
+		#chi_prc_main_vvan_jnpi2
+		chi_prc_main_vvan_jnpi4
+		chi_prc_main_vvan_jnpi8
+		chi_prc_main_vvan_jnpi9
+		chi_prc_main_vvan_jnpi10
+		chi_prc_main_jnpi2
+		chi_prc_main_jnpi20
+		chi_prc_main_jnpi21
+		chi_prc_main_jnpi22
+		chi_prc_main_jnpi23
+		chi_prc_main_jnpi24
+		chi_prc_main_jnpi25
+		chi_prc_main_jnpi26
+	}
+}

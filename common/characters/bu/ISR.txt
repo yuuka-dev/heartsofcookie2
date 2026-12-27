@@ -1,0 +1,155 @@
+characters = {
+	ISR_ALISON = {
+		name = ISR_ALISON
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ISR/alison3.dds"
+			}
+			army = {
+				large = "gfx/leaders/ISR/alison3.dds"
+				small="gfx/interface/ideas/portrait_alison.dds"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = { alison }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = ISR_ALISON
+			
+			available = {
+			}
+			
+			traits = { isr_alison_fact prince_of_terror backroom_backstabber }
+			
+			research_bonus = {
+				HoC_land_doctrine = 0.25
+			}
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		field_marshal={
+			legacy_id=1700
+			traits = { offensive_doctrine }
+			skill = 81
+			attack_skill = 84
+			defense_skill = 82
+			planning_skill = 85
+			logistics_skill = 85
+		}
+	}
+	ISR_YTR = {
+		name = ISR_YTR
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ISR/ytr.dds"
+			}
+			army = {
+				large = "gfx/leaders/ISR/ytr.dds"
+				small="gfx/interface/ideas/portrait_ytr.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = ISR_YTR
+			
+			available = {
+				OR = {
+					NOT = { has_completed_focus = isr_ghard2 }
+					has_global_flag = S2_FLAG
+					}
+			}
+			
+			traits = { army_infantry_2 army_logistics_3 army_chief_morale_3 }
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			legacy_id=1701
+			traits = { career_officer }
+			skill = 69
+			attack_skill = 70
+			defense_skill = 71
+			planning_skill = 65
+			logistics_skill = 70
+		}
+	}
+	ISR_RU = {
+		name = ISR_RU
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ISR/ru2.dds"
+			}
+			army = {
+				large = "gfx/leaders/ISR/ru2.dds"
+				small="gfx/interface/ideas/portrait_ru2.dds"
+			}
+		}
+		corps_commander={
+			legacy_id=1703
+			traits = { }
+			skill = 75
+			attack_skill = 74
+			defense_skill = 74
+			planning_skill = 70
+			logistics_skill = 72
+		}
+	}
+	ISR_NSDR = {
+		name = ISR_NSDR
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ISR/nsdr.dds"
+			}
+			army = {
+				large = "gfx/leaders/ISR/nsdr.dds"
+				small="gfx/interface/ideas/portrait_nsdr.dds"
+			}
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = ISR_NSDR
+			
+			available = {
+				OR = {
+					NOT = { has_completed_focus = isr_ghard2 }
+					has_global_flag = S2_FLAG
+					}
+			}
+			
+			traits = { army_infantry_2 army_chief_morale_2 army_regrouping_3 }
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			legacy_id=1702
+			traits = { winter_specialist trickster }
+			skill = 69
+			attack_skill = 68
+			defense_skill = 70
+			planning_skill = 71
+			logistics_skill = 68
+		}
+	}
+}
+	

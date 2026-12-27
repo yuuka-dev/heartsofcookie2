@@ -1,0 +1,195 @@
+﻿division_template = {
+				name = "アリスピーニ" 
+				priority = 600
+				
+				regiments = {
+					alcpene = { x = 0 y = 0 }
+					alcpene = { x = 0 y = 1 }
+					alcpene = { x = 0 y = 2 }
+					alcpene = { x = 0 y = 3 }
+					
+					alcpene = { x = 1 y = 0 }
+					alcpene = { x = 1 y = 1 }
+					
+					alcpene = { x = 2 y = 0 }
+					alcpene = { x = 2 y = 1 }
+					alcpene = { x = 2 y = 2 }
+					
+					artillery_brigade = { x = 3 y = 0 }
+					artillery_brigade = { x = 3 y = 1 }
+					artillery_brigade = { x = 3 y = 2 }
+					alcpene = { x = 3 y = 3 }
+					alcpene = { x = 3 y = 4 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+
+units = {
+	division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "アリスピーニ"
+		location = 819
+		division_template = "アリスピーニ"
+		start_experience_factor = 5
+	}
+
+}

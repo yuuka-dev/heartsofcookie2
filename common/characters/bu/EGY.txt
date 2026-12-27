@@ -1,0 +1,63 @@
+characters = {
+	EGY_ONDISK = {
+		name = EGY_ONDISK
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EGY/ondisk.dds"
+			}
+			army = {
+				large = "gfx/leaders/EGY/ondisk.dds"
+				small="gfx/interface/ideas/portrait_ondisk.dds"
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			traits = { ondisk }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+
+		
+		field_marshal={
+			traits = { defensive_doctrine offensive_doctrine }
+			skill = 75
+			attack_skill = 75
+			defense_skill = 78
+			planning_skill = 69
+			logistics_skill = 65
+		}
+	}
+	
+	
+	EGY_GT = {
+		name = EGY_GT
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EGY/gt.dds"
+			}
+			army = {
+				large = "gfx/leaders/EGY/gt.dds"
+				small="gfx/interface/ideas/portrait_gt.dds"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = { gt }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+
+		
+		corps_commander={
+			traits = {  }
+			skill = 65
+			attack_skill = 78
+			defense_skill = 70
+			planning_skill = 55
+			logistics_skill = 70
+		}
+	}
+	
+	
+}
+	

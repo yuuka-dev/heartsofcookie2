@@ -1,0 +1,1048 @@
+﻿add_namespace = h_swi
+
+
+
+
+##############搾取1############
+country_event = {
+	id = h_swi.1
+	title = h_swi.1.t
+	desc = h_swi.1.d
+	picture = GFX_swi_event2
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = SWI
+		GER = { has_idea = ger_swi }
+	}
+	
+	mean_time_to_happen = {
+		days = 45
+	}
+	
+	option = { # 政治力搾取
+		name = h_swi.1.a
+			ai_chance = { factor = 34 }
+				GER = { country_event = { id = h_swi.2 days = 1 } }
+				}
+				
+				
+	option = { # 装備品の搾取
+		name = h_swi.1.b
+		ai_chance = { factor = 33 }
+		GER = { country_event = { id = h_swi.3 days = 1 } }
+		}
+		
+	option = { # お花畑開発
+		name = h_swi.1.c
+		ai_chance = { factor = 33 }
+		GER = { country_event = { id = h_swi.4 days = 1 } }
+		}
+	
+	option = { # なにもせず
+		name = h_swi.1.e
+		ai_chance = { factor = 0 }
+		}
+	}
+##########################UDK側の選択：政治力搾取###########################
+
+country_event = {
+	id = h_swi.2
+	title = h_swi.2.t
+	desc = h_swi.2.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.2.a
+		ai_chance = { base = 99 }
+				GER = { add_political_power = -200 }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag1
+			SWI = { country_event = { id = h_swi.100 } }
+							}
+		}
+		
+	option = { # OptionA
+		name = h_swi.2.b
+		ai_chance = { base = 1 }
+		custom_effect_tooltip = h_swi_tt
+		GER = { remove_ideas = ger_swi }
+		SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+									}
+		SWI = { country_event = { id = h_swi.6 days = 1 } }
+		hidden_effect = {
+			set_global_flag = ger_swi_deadend
+			SWI = { add_political_power = 500 }
+							}
+		
+		}
+	}
+
+
+country_event = {
+	id = h_swi.100
+	title = h_swi.100.t
+	desc = h_swi.100.d
+	picture = GFX_swi_event2
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.100.a
+				SWI = { add_political_power = 200 }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag1
+							}
+		}
+	}
+
+
+
+
+	
+##########################UDK側の選択：装備品搾取###########################
+
+country_event = {
+	id = h_swi.3
+	title = h_swi.2.t
+	desc = h_swi.3.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.2.a
+		ai_chance = { base = 98 }
+				GER = { set_equipment_fraction = 0.75 }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag1
+			SWI = { country_event = { id = h_swi.101 } }
+							}
+		}
+		
+	option = { # OptionA
+		name = h_swi.2.b
+		ai_chance = { base = 2 }
+		custom_effect_tooltip = h_swi_tt
+		GER = { remove_ideas = ger_swi }
+		SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+									}
+		SWI = { country_event = { id = h_swi.6 days = 1 } }
+		hidden_effect = {
+			set_global_flag = ger_swi_deadend
+			SWI = { add_political_power = 500 }
+							}
+		
+		}
+	}
+
+
+country_event = {
+	id = h_swi.101
+	title = h_swi.100.t
+	desc = h_swi.100.d
+	picture = GFX_swi_event2
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.100.a
+				SWI = { set_equipment_fraction = 1.35 }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag1
+							}
+		}
+	}
+
+	
+	
+##########################UDK側の選択：非武装地帯設定###########################
+
+country_event = {
+	id = h_swi.4
+	title = h_swi.2.t
+	desc = h_swi.4.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.2.a
+		ai_chance = { base = 100 }
+				50 = { set_demilitarized_zone = yes }
+				52 = { set_demilitarized_zone = yes }
+				53 = { set_demilitarized_zone = yes }
+				54 = { set_demilitarized_zone = yes }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag1
+			set_global_flag = hibusou
+			GER = { country_event = { id = h_swi.5 days = 45 } }
+			SWI = { country_event = { id = h_swi.5 days = 45 } }
+			SWI = { country_event = { id = h_swi.102 } }
+							}
+		}
+		
+	option = { # OptionA
+		name = h_swi.2.b
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = h_swi_tt
+		GER = { remove_ideas = ger_swi }
+		SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+									}
+		SWI = { country_event = { id = h_swi.6 days = 1 } }
+		hidden_effect = {
+			set_global_flag = ger_swi_deadend
+			SWI = { add_political_power = 500 }
+							}
+							
+		}
+	}
+	
+
+country_event = {
+	id = h_swi.102
+	title = h_swi.100.t
+	desc = h_swi.100.d
+	picture = GFX_swi_event2
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.100.a
+				50 = { set_demilitarized_zone = yes }
+				52 = { set_demilitarized_zone = yes }
+				53 = { set_demilitarized_zone = yes }
+				54 = { set_demilitarized_zone = yes }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag1
+							}
+		}
+	}
+	
+##########################非武装地帯解除###########################
+
+country_event = {
+	id = h_swi.5
+	title = h_swi.5.t
+	desc = h_swi.5.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.5.a
+		ai_chance = { factor = 85 }
+				50 = { set_demilitarized_zone = no }
+				52 = { set_demilitarized_zone = no }
+				53 = { set_demilitarized_zone = no }
+				54 = { set_demilitarized_zone = no }
+
+	}
+}
+
+
+	
+##########################要求拒否###########################
+
+country_event = {
+	id = h_swi.6
+	title = h_swi.6.t
+	desc = h_swi.6.d
+	picture = GFX_swi_event3
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.6.a
+		remove_ideas = swi_himawari2
+		add_ideas = swi_himawari3
+
+	}
+}
+
+
+
+
+
+
+
+##############搾取2############
+country_event = {
+	id = h_swi.7
+	title = h_swi.1.t
+	desc = h_swi.1.d
+	picture = GFX_swi_event2
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = SWI
+		GER = { has_idea = ger_swi }
+		has_global_flag = ger_swi_flag1
+	}
+	
+	mean_time_to_happen = {
+		days = 45
+	}
+	
+	option = { # 政治力搾取
+		name = h_swi.7.a
+			ai_chance = { factor = 50 }
+				GER = { country_event = { id = h_swi.8 days = 1 } }
+				}
+				
+				
+	option = { # 新開発のひまわり
+		name = h_swi.7.b
+		ai_chance = { factor = 50 }
+		GER = { country_event = { id = h_swi.9 days = 1 } }
+		}
+		
+	option = { # 領土の要求
+		name = h_swi.7.c
+		ai_chance = { factor = 0 }
+		GER = { country_event = { id = h_swi.10 days = 1 } }
+		}
+	
+	option = { # なにもせず
+		name = h_swi.1.e
+		ai_chance = { factor = 0 }
+		}
+	}
+	
+	
+##########################UDK側の選択：政治力搾取２###########################
+
+country_event = {
+	id = h_swi.8
+	title = h_swi.2.t
+	desc = h_swi.2.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.2.a
+		ai_chance = { base = 98 }
+				GER = { add_political_power = -400 }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag2
+			SWI = { country_event = { id = h_swi.103 } }
+							}
+		}
+		
+	option = { # OptionA
+		name = h_swi.2.b
+		ai_chance = { base = 2 }
+		custom_effect_tooltip = h_swi_tt
+		GER = { remove_ideas = ger_swi }
+		SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+									}
+		SWI = { country_event = { id = h_swi.6 days = 1 } }
+		hidden_effect = {
+			set_global_flag = ger_swi_deadend
+			SWI = { add_political_power = 500 }
+							}
+		
+		}
+	}
+
+
+country_event = {
+	id = h_swi.103
+	title = h_swi.100.t
+	desc = h_swi.100.d
+	picture = GFX_swi_event2
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.100.a
+				SWI = { add_political_power = 400 }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag2
+							}
+		}
+	}
+	
+	
+	
+##########################UDK側の選択：ひまわり新開発###########################
+
+country_event = {
+	id = h_swi.9
+	title = h_swi.2.t
+	desc = h_swi.9.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.2.a
+		ai_chance = { base = 95 }
+				GER = { add_timed_idea = {
+			idea = ger_himawari
+			days = 90 } }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag2
+			SWI = { country_event = { id = h_swi.104 } }
+							}
+		}
+		
+	option = { # OptionA
+		name = h_swi.2.b
+		ai_chance = { base = 5 }
+		custom_effect_tooltip = h_swi_tt
+		GER = { remove_ideas = ger_swi }
+		SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+									}
+		SWI = { country_event = { id = h_swi.6 days = 1 } }
+		hidden_effect = {
+			set_global_flag = ger_swi_deadend
+			SWI = { add_political_power = 500 }
+							}
+		
+		}
+	}
+
+
+country_event = {
+	id = h_swi.104
+	title = h_swi.100.t
+	desc = h_swi.100.d
+	picture = GFX_swi_event2
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.100.a
+				SWI = { add_timed_idea = {
+			idea = swi_himawari
+			days = 90 } }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag2
+							}
+		}
+	}
+	
+	
+	
+##########################UDK側の選択：領土割譲###########################
+
+country_event = {
+	id = h_swi.10
+	title = h_swi.2.t
+	desc = h_swi.10.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.2.a
+		ai_chance = { base = 70 
+					modifier = {
+						factor = 100	
+						has_global_flag = hibusou
+							}
+						}
+				SWI = { transfer_state = 52 transfer_state = 50 }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag2
+			SWI = { country_event = { id = h_swi.105 } }
+							}
+		}
+		
+	option = { # OptionA
+		name = h_swi.2.b
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = h_swi_tt
+		GER = { remove_ideas = ger_swi }
+		SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+									}
+		SWI = { country_event = { id = h_swi.6 days = 1 } }
+		hidden_effect = {
+			set_global_flag = ger_swi_deadend
+			SWI = { add_political_power = 500 }
+							}
+		
+		}
+	}
+
+
+country_event = {
+	id = h_swi.105
+	title = h_swi.100.t
+	desc = h_swi.100.d
+	picture = GFX_swi_event2
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.100.a
+				SWI = { transfer_state = 52 transfer_state = 50 }
+				hidden_effect = {
+			set_global_flag = ger_swi_flag2
+							}
+		}
+	}
+	
+
+##############搾取：定期############
+country_event = {
+	id = h_swi.11
+	title = h_swi.1.t
+	desc = h_swi.1.d
+	picture = GFX_swi_event2
+	
+
+	
+	trigger = {
+		tag = SWI
+		GER = { has_idea = ger_swi }
+		has_global_flag = ger_swi_flag2
+	}
+	
+	mean_time_to_happen = {
+		days = 90
+	}
+	
+	option = { # 政治力搾取
+		name = h_swi.7.a
+			ai_chance = { factor = 15 }
+				GER = { country_event = { id = h_swi.8 days = 1 } }
+				}
+				
+				
+	option = { # 新開発のひまわり
+		name = h_swi.7.b
+		ai_chance = { factor = 15 }
+		GER = { country_event = { id = h_swi.9 days = 1 } }
+		}
+		
+	option = { # 装備の要求
+		name = h_swi.1.b
+		ai_chance = { factor = 15 }
+		GER = { country_event = { id = h_swi.3 days = 1 } }
+		}
+	
+	option = { # 次の項目
+		name = h_swi.11.e
+		ai_chance = { factor = 55 }
+		SWI = { country_event = { id = h_swi.12	} }
+		}
+	}
+country_event = {
+	id = h_swi.15
+	title = h_swi.1.t
+	desc = h_swi.1.d
+	picture = GFX_swi_event2
+	
+
+	
+	is_triggered_only = yes
+	
+	option = { # 政治力搾取
+		name = h_swi.7.a
+			ai_chance = { factor = 15 }
+				GER = { country_event = { id = h_swi.8 days = 1 } }
+				}
+				
+				
+	option = { # 新開発のひまわり
+		name = h_swi.7.b
+		ai_chance = { factor = 15 }
+		GER = { country_event = { id = h_swi.9 days = 1 } }
+		}
+		
+	option = { # 装備の要求
+		name = h_swi.1.b
+		ai_chance = { factor = 15 }
+		GER = { country_event = { id = h_swi.3 days = 1 } }
+		}
+	
+	option = { # 次の項目
+		name = h_swi.11.e
+		ai_chance = { factor = 55 }
+		SWI = { country_event = { id = h_swi.12	} }
+		}
+	}	
+##############搾取：定期2############
+country_event = {
+	id = h_swi.12
+	title = h_swi.1.t
+	desc = h_swi.1.d
+	picture = GFX_swi_event2
+	
+
+	is_triggered_only = yes
+	
+	option = { # 資源採掘
+		name = h_swi.12.a
+			ai_chance = { factor = 15 }
+				GER = { country_event = { id = h_swi.13 days = 1 } }
+				}
+				
+				
+	option = { # 軍隊経験値の搾取
+		name = h_swi.12.b
+		ai_chance = { factor = 15 }
+		GER = { country_event = { id = h_swi.14 days = 1 } }
+		}
+		
+	option = { # 最初の項目へ
+		name = h_swi.12.c
+		ai_chance = { factor = 50 }
+		SWI = { country_event = { id = h_swi.15	} }
+		}
+	
+	option = { # やめる
+		name = h_swi.12.e
+		ai_chance = { factor = 20 }
+		}
+	}
+
+
+	
+##########################UDK側の選択：領土割譲2###########################
+
+country_event = {
+	id = h_swi.13
+	title = h_swi.2.t
+	desc = h_swi.13.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.2.a
+		ai_chance = { base = 95 }
+				hidden_effect = {
+			SWI = { country_event = { id = h_swi.106 } }
+							}
+		}
+		
+	option = { # OptionA
+		name = h_swi.2.b
+		ai_chance = { base = 5 }
+		custom_effect_tooltip = h_swi_tt
+		GER = { remove_ideas = ger_swi }
+		SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+									}
+		SWI = { country_event = { id = h_swi.6 days = 1 } }
+		hidden_effect = {
+			set_global_flag = ger_swi_deadend
+			SWI = { add_political_power = 500 }
+							}
+		
+		}
+	}
+
+
+country_event = {
+	id = h_swi.106
+	title = h_swi.100.t
+	desc = h_swi.100.d
+	picture = GFX_swi_event2
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.100.a
+				random_owned_state = { add_resource = { type = steel amount = 30 }}
+				random_owned_state = { add_resource = { type = rubber amount = 30 }}
+				random_owned_state = { add_resource = { type = tungsten amount = 30 }}
+				random_owned_state = { add_resource = { type = oil amount = 30 }}
+				random_owned_state = { add_resource = { type = aluminium amount = 30 }}
+				random_owned_state = { add_resource = { type = chromium amount = 30 }}
+		}
+	}
+	
+	
+	
+	
+##########################UDK側の選択：軍隊###########################
+
+country_event = {
+	id = h_swi.14
+	title = h_swi.2.t
+	desc = h_swi.14.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.2.a
+		ai_chance = { base = 95 }
+				army_experience = -50
+				navy_experience = -50
+				air_experience = -50
+				hidden_effect = {
+			SWI = { country_event = { id = h_swi.107 } }
+							}
+		}
+		
+	option = { # OptionA
+		name = h_swi.2.b
+		ai_chance = { base = 5 }
+		custom_effect_tooltip = h_swi_tt
+		GER = { remove_ideas = ger_swi }
+		SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+									}
+		SWI = { country_event = { id = h_swi.6 days = 1 } }
+		hidden_effect = {
+			set_global_flag = ger_swi_deadend
+			SWI = { add_political_power = 500 }
+							}
+		
+		}
+	}
+
+
+country_event = {
+	id = h_swi.107
+	title = h_swi.100.t
+	desc = h_swi.100.d
+	picture = GFX_swi_event2
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.100.a
+				army_experience = 50
+				navy_experience = 50
+				air_experience = 50
+		}
+	}
+	
+##############開戦############
+country_event = {
+	id = h_swi.16
+	title = h_swi.16.t
+	desc = h_swi.16.d
+	picture = GFX_swi_event2
+	
+
+	
+	trigger = {
+		tag = SWI
+		GER = { has_idea = ger_swi }
+		GER = { has_war_with = FRA }
+		has_war = no
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	
+	fire_only_once = yes
+	
+	
+	option = { # 参戦
+		name = h_swi.16.a
+			ai_chance = { factor = 65 }
+				GER = { add_to_faction = SWI }
+				declare_war_on = {type = annex_everything target = FRA}
+				GER = { country_event = { id = h_swi.17 } }
+				remove_ideas = SWI_boss
+				}
+				
+				
+	option = { # 裏切り
+		name = h_swi.16.b
+		ai_chance = { factor = 15 }
+		SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+									}
+		declare_war_on = {type = annex_everything target = GER}
+		GER = { country_event = { id = h_swi.18 } }
+		remove_ideas = SWI_boss
+		}
+		
+	option = { # スルー
+		name = h_swi.16.c
+		ai_chance = { factor = 20 }
+		SWI = { diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no }
+									}
+		GER = { country_event = { id = h_swi.19 } }
+		}
+
+	}
+
+
+
+country_event = {
+	id = h_swi.17
+	title = h_swi.17.t
+	desc = h_swi.17.d
+	picture = GFX_swi_event2
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.17.a
+			remove_ideas = ger_swi
+		}
+	}
+
+
+country_event = {
+	id = h_swi.18
+	title = h_swi.18.t
+	desc = h_swi.18.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.18.a
+			remove_ideas = ger_swi
+		}
+	}
+
+
+country_event = {
+	id = h_swi.19
+	title = h_swi.19.t
+	desc = h_swi.19.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.19.a
+			remove_ideas = ger_swi
+			create_wargoal = {
+    type = annex_everything
+    target = SWI
+}
+		}
+	}
+
+
+country_event = {
+	id = h_swi.20
+	title = h_swi.20.t
+	desc = h_swi.20.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.20.a
+		}
+	}
+
+
+
+##############横取り作戦############
+country_event = {
+	id = h_swi.21
+	title = h_swi.21.t
+	desc = h_swi.21.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = SWI
+		POL = { has_war = yes }
+		POL = { is_puppet = no }
+		date > 1940.1.15
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = { # OptionA
+		name = h_swi.21.a
+		ai_chance = { factor = 100 }
+			SWI = { 
+			declare_war_on = {
+			target = POL
+			type = annex_everything}
+			hidden_effect = {
+			if = { limit = { has_idea = SWI_boss }
+			remove_ideas = SWI_boss
+			add_ideas = SWI_boss3
+			}
+			news_event = { hours = 1 id = news2.29 }
+			GER = { add_to_faction = SWI }
+							}
+		}
+			
+		}
+		
+	option = { # OptionA
+		name = h_swi.21.b
+		ai_chance = { factor = 0 }
+		}
+	}
+
+
+##########早口おばさんの売り込み
+
+country_event = {
+	id = h_swi.22
+	title = h_swi.22.t
+	desc = h_swi.22.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.22.a
+		ai_chance = { base = 25 }
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+		
+		hidden_effect = {
+			SWI = { country_event = { id = h_swi.23 } }
+			}
+		}
+		
+	option = { # OptionA
+		name = h_swi.22.b
+		ai_chance = { base = 25 }
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+		
+		hidden_effect = {
+			SWI = { country_event = { id = h_swi.23 } }
+			}
+							}
+	
+	option = { # OptionA
+		name = h_swi.22.c
+		ai_chance = { base = 25 }
+		
+		add_timed_idea = {
+			idea = swi_himawari
+			days = 90
+			}
+		
+		hidden_effect = {
+			SWI = { country_event = { id = h_swi.23 } }
+			}
+							}
+							
+	option = { # OptionA
+		name = h_swi.22.e
+		ai_chance = { base = 25 }
+		hidden_effect = {
+		SWI = { country_event = { id = h_swi.24 } }
+			}
+							}
+							
+							
+							
+							
+}	
+
+
+
+
+country_event = {
+	id = h_swi.23
+	title = h_swi.23.t
+	desc = h_swi.23.d
+	picture = GFX_swi_event
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.23.a
+		add_political_power = 150
+		}							
+							
+}
+
+
+country_event = {
+	id = h_swi.24
+	title = h_swi.24.t
+	desc = h_swi.24.d
+	picture = GFX_swi_event3
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_swi.24.a
+		}							
+							
+}

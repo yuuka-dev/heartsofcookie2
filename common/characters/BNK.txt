@@ -1,0 +1,1151 @@
+characters={
+
+
+	BNK_BNKRG = {
+		name = BNK_BNKRG
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BNK/bnkrg.dds"
+			}
+			army = {
+				large = "gfx/leaders/BNK/bnkrg.dds"
+				small="gfx/interface/ideas/portrait_bnkrg.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { bnkrg }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = BNK_BNKRG
+			
+			available = {
+			}
+			
+			traits = { war_industrialist itsuwari }
+			
+			research_bonus = {
+				HoC_land_doctrine = 0.25
+			}
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		field_marshal={
+			legacy_id=50001
+			traits = { offensive_doctrine brilliant_strategist career_officer infantry_officer trait_reckless }
+			skill = 86
+			attack_skill = 98
+			defense_skill = 75
+			planning_skill = 59
+			logistics_skill = 73
+		}
+	}
+	
+	
+	BNK_PSR = {
+		name = BNK_PSR
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BNK/psr.dds"
+			}
+			army = {
+				large = "gfx/leaders/BNK/psr.dds"
+				small="gfx/interface/ideas/portrait_dpsr.dds"
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = { paseri }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = army_chief
+			idea_token = BNK_PSR
+			
+			available = {
+			}
+			
+			traits = { bnk_psr_trait }
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			traits = {  armor_officer trait_cautious brilliant_strategist }
+			skill = 66
+			attack_skill = 60
+			defense_skill = 77
+			planning_skill = 64
+			logistics_skill = 63
+		}
+	}
+	
+	
+	
+	BNK_AMRA = {
+		name = BNK_AMRA
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BNK/amra.dds"
+			}
+			army = {
+				large = "gfx/leaders/BNK/amra.dds"
+				small="gfx/interface/ideas/portrait_amra.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { amra }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = BNK_AMRA
+			
+			available = {
+			}
+			
+			traits = { army_chief_offensive_3 army_armored_2 }
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			traits = { inflexible_strategist trait_cautious brilliant_strategist }
+			skill = 65
+			attack_skill = 67
+			defense_skill = 66
+			planning_skill = 63
+			logistics_skill = 68
+		}
+	}
+	
+	BNK_BNKRG_KAKUSEI = {
+		name = BNK_BNKRG_KAKUSEI
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BNK/bnkrg2.dds"
+			}
+			army = {
+				large = "gfx/leaders/BNK/bnkrg2.dds"
+				small="gfx/interface/ideas/portrait_bnkrg.dds"
+			}
+		}
+
+		field_marshal={
+			traits = { offensive_doctrine brilliant_strategist career_officer infantry_officer trait_reckless }
+			skill = 99
+			attack_skill = 100
+			defense_skill = 88
+			planning_skill = 95
+			logistics_skill = 100
+		}
+	}
+	
+	SOV_aleksandr_yegorov = {
+		name = SOV_aleksandr_yegorov
+		portraits = {
+			army = {
+				small = "GFX_idea_aleksandr_yegorov"
+				large = "GFX_portrait_SOV_aleksandr_yegorov"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = SOV_aleksandr_yegorov
+			allowed = {
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+
+		field_marshal = {
+			traits = { career_officer inflexible_strategist trait_reckless }
+			skill = 66
+			attack_skill = 41
+			defense_skill = 46
+			planning_skill = 77
+			logistics_skill = 51
+			legacy_id = 0
+		}	
+	}
+
+	SOV_vasily_blyukher = {
+		name = SOV_vasily_blyukher
+		portraits = {
+			army = {
+				small = "GFX_portrait_SOV_blyukher_small" #"gfx/interface/ideas/idea_SOV_blyukher.dds"
+				large = "GFX_portrait_SOV_blyukher"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = SOV_vasily_blyukher
+
+			traits = {
+				army_chief_maneuver_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+
+		field_marshal = {
+			traits = { old_guard career_officer infantry_officer organizer }
+			skill = 70
+			attack_skill = 33
+			defense_skill = 17
+			planning_skill = 64
+			logistics_skill = 77
+			legacy_id = 0
+		}
+	}
+
+	SOV_aleksandr_novikov = {
+		name = SOV_aleksandr_novikov
+		portraits = {
+			army = {
+				small = "GFX_idea_alexander_novikov"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = alexander_novikov
+
+			traits = {
+				air_chief_reform_3
+			}
+			cost = 200
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+
+	##### NSB #####
+
+	SOV_vitaly_primakov = {
+		name = SOV_vitaly_primakov
+
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_vasily_primakov"
+				small = "GFX_portrait_SOV_vasily_primakov_small"
+			}
+		}
+
+		corps_commander = {
+			traits = { cavalry_officer trait_reckless war_hero cavalry_leader }
+			skill = 61
+			attack_skill = 58
+			defense_skill = 62
+			planning_skill = 60
+			logistics_skill = 53
+			legacy_id = 0
+			visible = { NOT = { has_character_flag = SOV_exiled_flag } }
+		}
+	}
+
+	SOV_vasily_korzh = {
+		name = SOV_vasily_korzh
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_vasily_korzh"
+				small = "gfx/interface/ideas/idea_SOV_vasily_korzh.dds"
+			}
+		}
+
+		corps_commander = {
+			traits = { trait_cautious war_hero trickster }
+			skill = 69
+			attack_skill = 67
+			defense_skill = 22
+			planning_skill = 58
+			logistics_skill = 71
+			legacy_id = 0
+			visible = {
+				NOT = { has_character_flag = SOV_exiled_flag }
+				has_completed_focus = SOV_organization_of_the_partisans
+			}
+		}
+	}
+
+	SOV_sidor_kovpak = {
+		name = SOV_sidor_kovpak
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_sidor_kovpak"
+				small = "gfx/interface/ideas/idea_SOV_sidor_kovpak.dds"
+			}
+		}
+
+		corps_commander = {
+			traits = { trait_reckless war_hero commando }
+			skill = 60
+			attack_skill = 35
+			defense_skill = 33
+			planning_skill = 60
+			logistics_skill = 59
+			legacy_id = 0
+			visible = {
+				NOT = { has_character_flag = SOV_exiled_flag }
+				has_completed_focus = SOV_organization_of_the_partisans
+			}
+		}
+	}
+
+	SOV_lev_dovator = {
+		name = SOV_lev_dovator
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_lev_dovator"
+				small = "gfx/interface/ideas/idea_SOV_lev_dovator.dds"
+			}
+		}
+
+		corps_commander = {
+			traits = { cavalry_officer trait_reckless cavalry_leader ranger }
+			skill = 61
+			attack_skill = 68
+			defense_skill = 36
+			planning_skill = 44
+			logistics_skill = 62
+			legacy_id = 0
+			visible = {
+				NOT = { has_character_flag = SOV_exiled_flag }
+				has_completed_focus = SOV_restore_cossack_units
+			}
+		}
+	}
+
+	SOV_pavel_rybalko = {
+		name = SOV_pavel_rybalko
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_pavel_rybalko"
+				small = "gfx/interface/ideas/idea_SOV_pavel_rybalko.dds"
+			}
+		}
+
+		corps_commander = {
+			traits = { cavalry_officer armor_officer panzer_leader panzer_expert }
+			skill = 68
+			attack_skill = 76
+			defense_skill = 13
+			planning_skill = 48
+			logistics_skill = 58
+			legacy_id = 0
+			visible = {
+				NOT = { has_character_flag = SOV_exiled_flag }
+				has_completed_focus = SOV_the_glory_of_the_red_army
+			}
+		}
+	}
+
+
+	###  ##   ##  ##  ###  ## ###      ##  ###  #   # #   #         
+	#   #  # #   #  #  #  #    #      #  # #  # ## ##  # #  {~._.~} 
+	##  ####  #  #     #   #   #      #### ###  # # #   #    ( Y )  
+	#   #  #   # #  #  #    #  #      #  # #  # #   #   #   ()~*~() 
+	#   #  # ##   ##  ### ##   #      #  # #  # #   #   #   (_)-(_) 
+	SOV_anton_denikin = {
+		name = SOV_anton_denikin
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_anton_denikin"
+				small = "GFX_idea_SOV_anton_denikin"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = anton_denikin
+			allowed = {
+				original_tag = BNK
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_drill_1
+			}
+			cost = 50
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		
+		field_marshal = {
+			traits = { old_guard inflexible_strategist }
+			skill = 19
+			attack_skill = 14
+			defense_skill = 18
+			planning_skill = 13
+			logistics_skill = 11
+			visible = {
+				NOT = { has_character_flag = SOV_exiled_flag }
+				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+			}
+		}
+	}
+
+
+
+	SOV_pyotr_krasnov = {
+		name = SOV_pyotr_krasnov
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_pyotr_krasnov"
+				small = "gfx/interface/ideas/idea_SOV_pyotr_krasnov.dds"
+			}
+		}
+		field_marshal = {
+			traits = { cavalry_leader }
+			skill = 21
+			attack_skill = 19
+			defense_skill = 20
+			planning_skill = 16
+			logistics_skill = 14
+			visible = {
+				NOT = { has_character_flag = SOV_exiled_flag }
+				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+			}
+		}
+	}
+
+	SOV_konstantin_nechayev = {
+		name = SOV_konstantin_nechayev
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_konstantin_nechayev"
+				small = "gfx/interface/ideas/idea_SOV_konstantin_nechayev.dds"
+			}
+		}
+		field_marshal = {
+			traits = { infantry_officer war_hero }
+			skill = 58
+			attack_skill = 61
+			defense_skill = 33
+			planning_skill = 28
+			logistics_skill = 35
+			visible = {
+				NOT = { has_character_flag = SOV_exiled_flag }
+				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+			}
+		}
+	}
+
+	SOV_vladimir_kosmin = {
+		name = SOV_vladimir_kosmin
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_vladimir_kosmin"
+				small = "gfx/interface/ideas/idea_SOV_vladimir_kosmin.dds"
+			}
+		}
+		field_marshal = {
+			traits = { winter_expert trait_mountaineer }
+			skill = 17
+			attack_skill = 14
+			defense_skill = 15
+			planning_skill = 11
+			logistics_skill = 10
+			visible = {
+				NOT = { has_character_flag = SOV_exiled_flag }
+				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+			}
+		}
+	}
+
+	SOV_aleksandr_rodzyanko = {
+		name = SOV_aleksandr_rodzyanko
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_aleksandr_rodzyanko"
+				small = "gfx/interface/ideas/idea_SOV_aleksandr_rodzyanko.dds"
+			}
+		}
+		field_marshal = {
+			traits = { cavalry_officer }
+			skill = 26
+			attack_skill = 27
+			defense_skill = 26
+			planning_skill = 19
+			logistics_skill = 31
+			visible = {
+				NOT = { has_character_flag = SOV_exiled_flag }
+				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+			}
+		}
+	}
+
+	SOV_andrey_shkuro = {
+		name = SOV_andrey_shkuro
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_andrey_shkuro"
+				small = "gfx/interface/ideas/idea_SOV_andrey_shkuro.dds"
+			}
+		}
+		field_marshal = {
+			traits = { trait_reckless cavalry_officer }
+			skill = 39
+			attack_skill = 24
+			defense_skill = 18
+			planning_skill = 57
+			logistics_skill = 18
+			visible = {
+				NOT = { has_character_flag = SOV_exiled_flag }
+				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+			}
+		}
+	}
+	
+	SOV_grigory_kulik = {
+		name = SOV_grigory_kulik
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_grigory_kulik
+				small=GFX_portrait_SOV_grigory_kulik_small
+			}
+		}
+		corps_commander = {
+			traits = { old_guard career_officer politically_connected inflexible_strategist }
+			skill = 50
+			attack_skill = 48
+			defense_skill = 48
+			planning_skill = 55
+			logistics_skill = 60
+		}
+	}
+	
+	SOV_kirill_meretskov = {
+		name = SOV_kirill_meretskov
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_kirill_meretskov
+				small=GFX_portrait_SOV_kirill_meretskov_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless infantry_officer }
+			skill = 61
+			attack_skill = 60
+			defense_skill = 62
+			planning_skill = 65
+			logistics_skill = 60
+		}
+	}
+	
+	SOV_filipp_golikov = {
+		name = SOV_filipp_golikov
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_filipp_golikov"
+				small= "GFX_idea_SOV_filipp_golikov"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 58
+			attack_skill = 56
+			defense_skill = 60
+			planning_skill = 66
+			logistics_skill = 60
+		}
+	}
+
+	SOV_andrey_yeryomenko = {
+		name = SOV_andrey_yeryomenko
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_andrey_yeryomenko"
+				small= GFX_portrait_SOV_andrey_yeryomenko_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless cavalry_officer }
+			skill = 41
+			attack_skill = 23
+			defense_skill = 28
+			planning_skill = 33
+			logistics_skill = 40
+		}
+	}
+
+	SOV_georgy_zakharov = {
+		name = SOV_georgy_zakharov
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_georgy_zakharov
+				small=GFX_portrait_SOV_georgy_zakharov_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 15
+			attack_skill = 28
+			defense_skill = 23
+			planning_skill = 28
+			logistics_skill = 25
+		}
+	}
+
+	SOV_yakov_cherevichenko = {
+		name = SOV_yakov_cherevichenko
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_yakov_cherevichenko"
+				small= "GFX_idea_SOV_yakov_cherevichenko"
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer }
+			skill = 59
+			attack_skill = 55
+			defense_skill = 60
+			planning_skill = 58
+			logistics_skill = 55
+		}
+	}
+
+	SOV_maks_reyter = {
+		name = SOV_maks_reyter
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_maks_reyter"
+				small=GFX_portrait_SOV_maks_reyter_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 36
+			attack_skill = 38
+			defense_skill = 39
+			planning_skill = 40
+			logistics_skill = 44
+		}
+	}
+
+	SOV_nikandr_chibisov = {
+		name = SOV_nikandr_chibisov
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_nikandr_chibisov
+				small=GFX_portrait_SOV_nikandr_chibisov_small
+			}
+		}
+		corps_commander = {
+			traits = { trickster }
+			skill = 42
+			attack_skill = 44
+			defense_skill = 48
+			planning_skill = 49
+			logistics_skill = 50
+		}
+	}
+
+	SOV_vasily_kuznetsov = {
+		name = SOV_vasily_kuznetsov
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_vasily_kuznetsov"
+				small= "GFX_idea_SOV_vasily_kuznetsov"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer commando }
+			skill = 60
+			attack_skill = 61
+			defense_skill = 55
+			planning_skill = 62
+			logistics_skill = 45
+		}
+	}
+
+	SOV_andrey_vlasov = {
+		name = SOV_andrey_vlasov
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_andrey_vlasov
+				small=GFX_portrait_SOV_andrey_vlasov_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer winter_specialist }
+			skill = 69
+			attack_skill = 70
+			defense_skill = 69
+			planning_skill = 70
+			logistics_skill = 65
+		}
+	}
+
+	SOV_ivan_fedyuninsky = {
+		name = SOV_ivan_fedyuninsky
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_ivan_fedyuninsky
+				small=GFX_portrait_SOV_ivan_fedyuninsky_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 21
+			attack_skill = 51
+			defense_skill = 55
+			planning_skill = 48
+			logistics_skill = 60
+		}
+	}
+
+	SOV_maksim_purkayev = {
+		name = SOV_maksim_purkayev
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_maksim_purkayev
+				small=GFX_portrait_SOV_maksim_purkayev_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 59
+			attack_skill = 60
+			defense_skill = 58
+			planning_skill = 70
+			logistics_skill = 66
+		}
+	}
+
+	SOV_kuzma_galitsky = {
+		name = SOV_kuzma_galitsky
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_kuzma_galitsky
+				small=GFX_portrait_SOV_kuzma_galitsky_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 36
+			attack_skill = 40
+			defense_skill = 42
+			planning_skill = 44
+			logistics_skill = 42
+		}
+	}
+
+	SOV_markian_popov = {
+		name = SOV_markian_popov
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_markian_popov
+				small=GFX_portrait_SOV_markian_popov_small
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist infantry_officer winter_specialist }
+			skill = 50
+			attack_skill = 48
+			defense_skill = 52
+			planning_skill = 51
+			logistics_skill = 50
+		}
+	}
+
+
+	### THEORISTS ###
+
+	BNK_newton_cavalcanti={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_1"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = BNK_newton_cavalcanti
+			ledger = army
+			allowed = {
+				original_tag = BNK
+			}
+			
+			traits = {
+				military_theorist
+			}
+		}
+	}
+
+	BNK_eduardo_gomes={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = BNK_eduardo_gomes
+			ledger = air
+			allowed = {
+				original_tag = BNK
+			}
+			
+			traits = {
+				air_warfare_theorist
+			}
+		}		
+	}
+
+
+	### ARMY CHIEFS ###
+
+	BNK_joao_neves_da_fontoura={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_5"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = BNK_joao_neves_da_fontoura
+			allowed = {
+				original_tag = BNK
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	BNK_nero_fiuza_de_castro={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_3"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = BNK_nero_fiuza_de_castro
+			allowed = {
+				original_tag = BNK
+			}
+			traits = {
+				army_chief_drill_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+
+	### NAVY CHIEFS ###
+
+	BNK_aristides_guilhem={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_2"
+			}
+		}
+		advisor={		
+			slot = navy_chief
+			idea_token = BNK_aristides_guilhem
+			allowed = {
+				original_tag = BNK
+			}
+			traits = {
+				navy_chief_naval_aviation_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	BNK_jorge_martins={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_1"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = BNK_jorge_martins
+			allowed = {
+				original_tag = BNK
+			}
+			traits = {
+				navy_chief_commerce_raiding_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	BNK_floriano_peixoto={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_3"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = BNK_floriano_peixoto
+			allowed = {
+				original_tag = BNK
+			}
+			traits = {
+				navy_chief_decisive_battle_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+
+	### AIR CHIEFS ###
+
+	BNK_salgado_filho={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_1"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = BNK_salgado_filho
+			allowed = {
+				original_tag = BNK
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+	BNK_ismael_motta_paes={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_2"
+			}
+		}
+		advisor={	
+			slot = air_chief
+			idea_token = BNK_ismael_motta_paes
+			allowed = {
+				original_tag = BNK
+			}
+			traits = {
+				air_chief_night_operations_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+
+	### MILITARY HIGH COMMAND ###
+
+	BNK_epaminondas_dos_santos={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_1"
+			}
+		}
+		advisor={	
+			slot = high_command
+			idea_token = BNK_epaminondas_dos_santos
+			ledger = air
+			allowed = {
+				original_tag = BNK
+			}
+			traits = {
+				air_air_combat_training_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+	BNK_agliberto_vieira={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_2"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = BNK_agliberto_vieira
+			ledger = navy
+			allowed = {
+				original_tag = BNK
+			}
+			traits = {
+				navy_naval_air_defense_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+	
+	BNK_artur_da_costa_e_silva={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_4"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = BNK_artur_da_costa_e_silva
+			ledger = army
+			allowed = {
+				original_tag = BNK
+			}
+			traits = {
+				army_infantry_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+	BNK_moreira_lima={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_2"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = BNK_moreira_lima
+			ledger = air
+			allowed = {
+				original_tag = BNK
+			}
+			traits = {
+				air_air_superiority_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+
+	### POLITICAL ADVISORS ###
+
+	BNK_washington_luis_pereira={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = BNK_washington_luis_pereira
+			allowed  = {
+				original_tag  = BNK
+			}
+			traits  = {
+				backroom_backstabber 
+			}
+		}		
+	}
+
+	BNK_osvaldo_aranha={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_south_america_2"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = BNK_osvaldo_aranha
+			allowed  = {
+				original_tag  = BNK
+			}
+			traits  = {
+				compassionate_gentleman 
+			}
+		}		
+	}
+	
+	BNK_afranio_de_mello_franco={
+		name=Life_Chage
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_south_america_3"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = BNK_afranio_de_mello_franco
+			allowed  = {
+				original_tag  = BNK
+			}
+			traits  = {
+				popular_figurehead 
+			}
+		}		
+	}
+}

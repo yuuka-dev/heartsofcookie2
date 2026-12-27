@@ -1,0 +1,123 @@
+music_station = "Newsong"
+
+
+music = {
+	song = "東方光耀夜  風祝之儀"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "スシトレイン"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Deltarune BIG SHOT"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Mass Destruction"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Its Going Down Now"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "壮麗纏いし銀盤の貴人"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Erika"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Unser Panzerdivision"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "朱に染むる夜宴"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "オクトラ２戦闘BGM組曲"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "アイドル  Hitler AI Cover"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+
+music = {
+	song = "Theme of phoebus"
+	
+	chance = {
+		modifier = {
+			factor = 13
+		}
+	}	
+}
+

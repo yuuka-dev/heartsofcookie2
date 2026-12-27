@@ -1,0 +1,80 @@
+
+#ソ連ぶちのめしAI
+jnk_warset = {
+	enable = {
+		original_tag = CHI
+		has_global_flag = jyunko_flag2
+	}
+	abort = {
+		date > 1940.1.1
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "TAN"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "RAJ"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "MEN"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "SIK"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "VIN"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "JAP"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "ENG"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "SOV"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "TIB"			
+		value = 5000
+	}
+
+	ai_strategy = {
+		type = prepare_for_war
+		id = "PRC"			
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = area_priority
+		id = "asia"			
+		value = 5000
+	}
+	
+	
+	
+}

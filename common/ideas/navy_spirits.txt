@@ -1,0 +1,1259 @@
+ideas = {
+	naval_academy_spirit = {
+		instilled_aggression_spirit = {
+			ledger = navy
+			modifier = {
+				custom_modifier_tooltip = instilled_aggression_spirit_tt
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		calculated_restraint_spirit = {
+			ledger = navy
+			modifier = {
+				custom_modifier_tooltip = calculated_restraint_spirit_tt
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		signals_training_spirit = {
+			ledger = navy
+			modifier = {
+				custom_modifier_tooltip = signals_training_spirit_tt
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		fleet_in_being_academy_spirit = {
+			ledger = navy
+			visible = { has_tech = fleet_in_being }
+			modifier = {
+				custom_modifier_tooltip = fleet_in_being_academy_spirit_tt
+				trait_ironside_xp_gain_factor = 0.2
+				trait_superior_tactician_xp_gain_factor = 0.2
+			}
+			ai_will_do = {
+				factor = 1.5
+			}
+		}
+		trade_interdiction_academy_spirit = {
+			ledger = navy
+			visible = { has_tech = trade_interdiction }
+			modifier = {
+				custom_modifier_tooltip = trade_interdiction_academy_spirit_tt
+				trait_seawolf_xp_gain_factor = 0.2
+				trait_blockade_runner_xp_gain_factor = 0.2
+			}
+			ai_will_do = {
+				factor = 1.5
+			}
+		}
+		base_strike_academy_spirit = {
+			ledger = navy
+			visible = { has_tech = base_strike }
+			modifier = {
+				custom_modifier_tooltip = base_strike_academy_spirit_tt
+				trait_air_controller_xp_gain_factor = 0.2
+				trait_fleet_protector_xp_gain_factor = 0.2
+			}
+			ai_will_do = {
+				factor = 1.5
+			}
+		}
+		best_of_the_best_naval_academy_spirit = {
+			ledger = navy
+			modifier = {
+				navy_leader_start_level = 2
+				navy_intel_to_others = -5.0
+				custom_modifier_tooltip = best_of_the_best_naval_academy_spirit_tt
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		naval_academy_scholarships_spirit = {
+			ledger = navy
+			modifier = {
+				navy_leader_start_level = 1
+				navy_leader_cost_factor = -0.4
+				custom_modifier_tooltip = naval_academy_scholarships_spirit_tt
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		jeune_ecole_spirit = {
+			ledger = navy
+			research_bonus = {
+				dd_tech = 0.20
+			}
+			modifier = {
+				ship_hull_light_design_cost_factor = -0.6
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		#big_gun_club_spirit = {
+		#	modifier = {
+		#		ship_hull_heavy_design_cost_factor = -0.6
+		#	}
+		#}
+		#aviation_enthusiasts_spirit = {
+		#	modifier = {
+		#		ship_hull_carrier_design_cost_factor = -0.6
+		#	}
+		#}
+		#cruiser_warfare_spirit = {
+		#	modifier = {
+		#		ship_hull_cruiser_design_cost_factor = -0.6
+		#	}
+		#}
+		#wolfpacks_spirit = {
+		#	modifier = {
+		#		ship_hull_submarine_design_cost_factor = -0.6
+		#	}
+		#}
+		flexible_contracts_spirit = {
+			ledger = navy
+			modifier = {
+				naval_manufacturer_cost_factor = -0.8
+				ship_hull_cruiser_design_cost_factor = -0.6
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		integrated_designers_spirit = {
+			ledger = navy
+			visible = { has_dlc = "Man the Guns" }
+			research_bonus = {
+				ship_modules_tech = 0.20
+				naval_equipment = 0.20
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		naval_reform_spirit = {
+			ledger = navy
+			modifier = {
+				experience_gain_navy_factor = 0.15
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		naval_refit_yards_spirit = {
+			ledger = navy
+			modifier = {
+				refit_speed = 0.25
+				repair_speed_factor = 0.15
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		#naval_modernism_spirit = {
+		#	research_bonus = {
+		#		naval_equipment = 0.10
+		#	}
+		#}
+		fleet_in_being_navy_spirit = {
+			ledger = navy
+			visible = { has_tech = fleet_in_being }
+			research_bonus = {
+				bb_tech = 0.20
+				ca_tech = 0.20 
+			}
+			modifier = {
+				ship_hull_heavy_design_cost_factor = -0.6
+			}
+			ai_will_do = {
+				factor = 1.5
+			}
+		}
+		trade_interdiction_navy_spirit = {
+			ledger = navy
+			visible = { has_tech = trade_interdiction }
+			research_bonus = {
+				ss_tech = 0.20
+			}
+			modifier = {
+				ship_hull_submarine_design_cost_factor = -0.6
+			}
+			ai_will_do = {
+				factor = 1.5
+			}
+		}
+		base_strike_navy_spirit = {
+			ledger = navy
+			visible = { has_tech = base_strike }
+			research_bonus = {
+				cv_tech = 0.20
+			}
+			modifier = {
+				ship_hull_carrier_design_cost_factor = -0.6
+			}
+			ai_will_do = {
+				factor = 1.5
+			}
+		}
+		close_combat_navy_spirit = {
+			ledger = navy
+			modifier ={
+				navy_screen_attack_factor = 0.05
+				naval_torpedo_screen_penetration_factor = 0.05
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		night_fighting_spirit = {
+			ledger = navy
+			modifier = {
+				night_spotting_chance = 0.1
+				naval_night_attack = 0.1
+				navy_visibility = -0.05
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		surprise_attacks_spirit = { 
+			ledger = navy
+			visible = { has_tech = base_strike }
+			modifier = {
+				naval_retreat_speed_after_initial_combat = 0.1
+				naval_retreat_chance_after_initial_combat = 0.1
+			}
+			ai_will_do = {
+				factor = 1.5
+			}
+		}
+		efficient_communications_spirit = {
+			ledger = navy
+			modifier = {
+				positioning = 0.15
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		#discrete_valor_spirit = {
+		#	modifier = {
+		#		naval_retreat_chance = 0.1
+		#		naval_retreat_speed = 0.1
+		#	}
+		#}
+		surface_raiders_spirit = {
+			ledger = navy
+			visible = { has_tech = trade_interdiction }
+			modifier = {
+				screening_without_screens = 0.2
+				naval_retreat_speed = 0.1
+				naval_retreat_chance = 0.1
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		decisive_battle_spirit = {
+			ledger = navy
+			visible = { has_tech = fleet_in_being }
+			modifier = {
+				naval_retreat_chance = -0.1
+				naval_retreat_speed = -0.1
+				naval_torpedo_hit_chance_factor = 0.1
+				naval_hit_chance = 0.1
+			}
+			ai_will_do = {
+				factor = 1.5
+			}
+		}
+		inclimate_weather_experience_spirit = {
+			ledger = navy
+			modifier = {
+				navy_weather_penalty = -0.4
+			}
+			ai_will_do = {
+				factor = 1.5
+			}
+		}
+		brave_commanders_spirit = {
+			ledger = navy
+			modifier = {
+				naval_critical_score_chance_factor = 0.15
+				naval_retreat_chance = -0.05
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		} 
+		bureau_of_ordnance_spirit = {
+			ledger = navy
+			visible = { tag = USA }
+			modifier = {
+				naval_torpedo_hit_chance_factor = -0.1
+			}
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+
+	navy_spirit = {															#海軍戦術・主義
+		
+		kaigun_sprit_1 = {#特殊部隊展開
+					picture = kaigun1
+					
+			cost = 150
+			removal_cost = 0
+
+						
+			modifier = {
+				navy_capital_ship_attack_factor = 0.08
+				navy_capital_ship_defence_factor = 0.08
+				navy_submarine_attack_factor = 0.06
+				navy_submarine_defence_factor = 0.06
+				navy_screen_attack_factor = 0.05
+				navy_screen_defence_factor = 0.05
+				army_attack_factor = -0.15
+				army_defence_factor = -0.15
+			}
+			
+			
+			ai_will_do = {
+   				factor = 1
+				
+				
+			
+				
+			}
+			cancel_if_invalid = no
+		}
+	
+	kaigun_sprit_2 = {#特殊部隊展開
+					picture = kaigun2
+					
+			cost = 150
+			removal_cost = 0
+
+						
+			modifier = {
+				naval_morale_factor = 0.30
+				repair_speed_factor = 0.50
+				naval_damage_factor = -0.40
+				naval_defense_factor = 0.20
+				naval_accidents_chance = -0.15
+				naval_critical_effect_factor = -0.15
+				naval_attrition = -0.1
+			}
+			
+			
+			ai_will_do = {
+   				factor = 10
+				
+			
+				
+			}
+			cancel_if_invalid = no
+		}
+	
+	
+	
+	kaigun_sprit_3 = {#特殊部隊展開
+					picture = kaigun3
+					
+			cost = 150
+			removal_cost = 0
+
+						
+			modifier = {
+				navy_submarine_attack_factor = 0.75
+				navy_submarine_defence_factor = 0.75
+				#naval_torpedo_range_factor = 0.50
+				naval_mines_effect_reduction = 0.3
+				navy_capital_ship_attack_factor = -0.40
+				navy_capital_ship_defence_factor = -0.40
+				navy_screen_attack_factor = -0.40
+				navy_screen_defence_factor = -0.40
+				navy_carrier_air_attack_factor = -0.30
+				navy_carrier_air_targetting_factor = -0.30
+				navy_carrier_air_agility_factor = -0.30
+				
+			}
+			
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 25
+					tag = GER
+				}
+				
+
+				
+			}
+			cancel_if_invalid = no
+		}
+		
+		kaigun_sprit_4 = {#特殊部隊展開
+					picture = kaigun4
+					
+			cost = 150
+			removal_cost = 0
+
+						
+			modifier = {
+				navy_capital_ship_attack_factor = 0.25
+				navy_capital_ship_defence_factor = 0.25
+				naval_coordination = 0.25
+				sortie_efficiency = 0.1
+				ships_at_battle_start = 0.25
+				convoy_escort_efficiency = 0.25
+				experience_gain_navy_factor = -0.25
+				navy_submarine_attack_factor = -0.30
+				navy_submarine_defence_factor = -0.30
+				mines_sweeping_by_fleets_factor = -0.1
+			}
+			
+			
+			ai_will_do = {
+   				factor = 10
+				
+			
+				
+			}
+			cancel_if_invalid = no
+		}
+		
+		kaigun_sprit_5 = {#特殊部隊展開
+					picture = kaigun5
+					
+			cost = 150
+			removal_cost = 0
+
+						
+			modifier = {
+				navy_capital_ship_attack_factor = 0.20
+				navy_capital_ship_defence_factor = 0.20
+				navy_screen_attack_factor = 0.20
+				navy_screen_defence_factor = 0.20
+				navy_carrier_air_attack_factor = 0.15
+				navy_carrier_air_targetting_factor = 0.20
+				navy_carrier_air_agility_factor = 0.20
+				navy_submarine_attack_factor = 0.20
+				navy_submarine_defence_factor = 0.20
+				naval_strike_attack_factor = 0.10
+				army_attack_factor = -0.20
+				army_defence_factor = -0.20
+			}
+			
+			
+			ai_will_do = {
+   				factor = 10
+				
+				modifier = {
+					factor = 25
+					tag = ENG
+				}
+				
+			}
+			cancel_if_invalid = no
+		}
+		
+		kaigun_sprit_6 = {#特殊部隊展開
+					picture = kaigun6
+					
+			cost = 150
+			removal_cost = 0
+
+						
+			modifier = {
+				political_power_factor = 0.10
+				experience_gain_navy_factor = 0.1
+				naval_doctrine_cost_factor = -0.25
+				land_doctrine_cost_factor = 0.40
+				air_doctrine_cost_factor = 0.40
+			}
+			
+			
+			ai_will_do = {
+   				factor = 10
+				
+			
+				
+			}
+			cancel_if_invalid = no
+		}
+		
+		
+		
+		
+		kuugun_sprit_1 = {#特殊部隊展開
+					picture = kuugun1
+					
+			cost = 50
+			removal_cost = 0
+
+						
+			modifier = {
+				army_attack_factor = 0.20
+				air_cas_present_factor = 0.15
+				Experience_gain_navy_factor = -0.3
+				naval_hit_chance = -0.10
+			}
+			
+			
+			ai_will_do = {
+   				factor = 10
+				
+			
+				
+			}
+			cancel_if_invalid = no
+		}
+		
+		kuugun_sprit_2 = {#特殊部隊展開
+					picture = kuugun2
+					
+			cost = 150
+			removal_cost = 0
+
+						
+			modifier = {
+				air_strategic_bomber_attack_factor = 0.45
+				air_strategic_bomber_defence_factor = 0.45
+				air_strategic_bomber_agility_factor = 0.45
+				air_bombing_targetting = 0.5
+				air_close_air_support_attack_factor = -0.20
+				air_close_air_support_defence_factor = -0.20
+				air_close_air_support_agility_factor = -0.20
+			}
+			
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 25
+					tag = POR
+				}
+				
+				
+				modifier = {
+					factor = 25
+					tag = VEN
+				}
+				
+				
+				
+			}
+			cancel_if_invalid = no
+		}
+		
+		kuugun_sprit_3 = {#特殊部隊展開
+					picture = kuugun3
+					
+			cost = 150
+			removal_cost = 0
+
+						
+			modifier = {
+				naval_strike_attack_factor = 0.35
+				naval_strike_targetting_factor = 0.35
+				naval_strike_agility_factor = 0.35
+				air_cas_present_factor = -0.20
+				navy_carrier_air_attack_factor = 0.10
+				navy_carrier_air_targetting_factor 0.10
+				navy_carrier_air_agility_factor = 0.08
+			}
+			
+			
+			ai_will_do = {
+   				factor = 10
+				
+			
+				
+				
+			}
+			cancel_if_invalid = no
+		}
+		
+		kuugun_sprit_4 = {#特殊部隊展開
+					picture = kuugun4
+					
+			cost = 150
+			removal_cost = 0
+
+						
+			modifier = {
+				air_cas_efficiency = 0.5
+				air_cas_present_factor = 0.5
+				#air_ground_attack = 0.5
+				air_close_air_support_attack_factor = 0.15
+				air_close_air_support_defence_factor = 0.10
+				air_weather_penalty = 0.5
+				air_ace_generation_chance_factor = -0.20
+				air_accidents_factor = 0.15
+				air_night_penalty = 0.40
+				enemy_army_bonus_air_superiority_factor = -0.25
+			}
+			
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 25
+					tag = ITA
+				}
+				
+				
+				modifier = {
+					factor = 25
+					tag = ENG
+				}
+				
+				modifier = {
+					factor = 25
+					tag = USA
+				}
+				
+				
+				
+			}
+			cancel_if_invalid = no
+		}
+		
+		kuugun_sprit_5 = {#特殊部隊展開
+					picture = kuugun5
+					
+			cost = 150
+			removal_cost = 0
+
+						
+			modifier = {
+				production_speed_radar_station_factor = 1
+				air_air_superiority_attack_factor = 0.35
+				air_air_superiority_defence_factor = 0.30
+				air_air_superiority_agility_factor = 0.20
+				air_interception_attack_factor = 0.20
+				air_interception_defence_factor = 0.20
+				air_interception_agility_factor = 0.20
+				air_range_factor = -0.15
+				land_reinforce_rate = -0.10
+				enemy_army_bonus_air_superiority_factor = 0.25
+				industry_air_damage_factor = 0.45
+			}
+			
+			
+			ai_will_do = {
+   				factor = 10
+				
+			
+				
+				
+			}
+			cancel_if_invalid = no
+		}
+		
+		kuugun_sprit_6 = {#特殊部隊展開
+					picture = kuugun6
+					
+			cost = 150
+			removal_cost = 0
+
+						
+			modifier = {
+				air_escort_efficiency = 0.5
+				air_fuel_consumption_factor = 0.60
+				air_intercept_efficiency = 0.5
+				air_maximum_speed_factor = 0.5
+				air_mission_efficiency = 0.5
+				air_cas_efficiency = 0.5
+				air_bombing_targetting = 0.5
+				supply_consumption_factor = 0.50
+			}
+			
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 25
+					tag = USA
+				}
+				
+				
+				modifier = {
+					factor = 25
+					tag = SOV
+				}
+				
+				
+				
+			}
+			cancel_if_invalid = no
+		}
+		
+		
+		
+		
+	}
+
+	naval_command_spirit = {												#海軍軍拡方針
+	
+	
+		annyui_st = {
+			picture = annyui
+			
+		
+			cost = 150
+			
+			modifier = {
+				invasion_preparation = -0.10
+				naval_attrition = -0.10
+				naval_critical_score_chance_factor = 0.10
+				naval_morale_factor = 0.10
+				navy_screen_attack_factor = 0.05
+				navy_screen_defence_factor = 0.05
+				nuclear_production_factor = 0.1
+				production_speed_nuclear_reactor_factor = 0.25
+				production_speed_anti_air_building_factor = 0.3
+				experience_gain_navy_factor = 0.25
+			}
+			
+			equipment_bonus = {
+				
+				carrier = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = POR
+
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		btmn_st = {#バットマン式戦争経済
+			picture = generic_coastal_defense_ships2
+			
+
+		
+			cost = 150
+			
+			modifier = {
+				#consumer_goods_factor = 0.02
+				production_speed_dockyard_factor = 0.20
+				
+				spotting_chance = 0.10
+				navy_capital_ship_attack_factor = 0.10
+				navy_capital_ship_defence_factor = 0.10
+				navy_max_range_factor = 0.10
+				intel_network_gain_factor = 0.15
+				resistance_target = -0.10
+				operative_slot = 1
+				experience_gain_navy_factor = 0.25
+		
+			}
+			
+			
+			equipment_bonus = {
+				
+				capital_ship = {
+					build_cost_ic = -0.05 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.05 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.05 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.05 instant = yes
+				}
+			}
+			
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = CUB
+				}
+
+				
+
+   			}
+		}
+		
+		
+		mgr_st = {
+			picture = mgyu
+			
+		
+			cost = 150
+			
+			modifier = {
+				navy_submarine_attack_factor = 0.2
+				navy_submarine_defence_factor = 0.2
+				production_oil_factor = 0.1
+				min_export = -0.05
+				naval_mines_damage_factor = 0.15
+				naval_mine_hit_chance = -0.10
+				convoy_raiding_efficiency_factor = 0.1
+				naval_torpedo_hit_chance_factor = 0.1
+				naval_torpedo_cooldown_factor = -0.15
+				production_speed_arms_factory_factor = 0.15
+				experience_gain_navy_factor = 0.25
+			}
+			
+			equipment_bonus = {
+				
+				submarine = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = GER
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		
+		
+		rrm_st = {
+			picture = rrm
+			
+		
+			cost = 150
+			
+			modifier = {
+				navy_capital_ship_attack_factor = 0.30
+				navy_capital_ship_defence_factor = -0.10
+				navy_submarine_attack_factor = 0.30
+				navy_submarine_defence_factor = -0.10
+				navy_screen_attack_factor = 0.30
+				navy_screen_defence_factor = -0.10
+				naval_hit_chance = 0.10
+				naval_critical_score_chance_factor = 0.15
+				army_defence_factor = 0.1
+				army_attack_factor = 0.1
+				experience_gain_navy_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = FRA
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		
+		nyn_st = {
+			picture = nyn
+			
+		
+			cost = 150
+			
+			modifier = {
+				naval_retreat_speed = 0.10
+				naval_retreat_chance = 0.10
+				repair_speed_factor = 0.20
+				experience_gain_navy_factor = 0.25
+			}
+			
+			equipment_bonus = {
+				
+				capital_ship = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				screen_ship = {
+					build_cost_ic = -0.15 instant = yes
+				}
+				submarine = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = ITA
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		ixa_st = {
+			picture = ixabata
+			
+		
+			cost = 150
+			
+			modifier = {
+				naval_coordination = 0.10
+				navy_visibility = -0.15
+				naval_accidents_chance = -0.10
+				sortie_efficiency = 0.1
+				navy_max_range_factor = 0.10
+				spotting_chance = 0.1
+				experience_gain_navy_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+
+				
+				
+				
+
+   			}
+		}
+		
+		gyuunyuu_st = {
+			picture = gyuunyuu
+			
+		
+			cost = 150
+			
+			modifier = {
+				navy_submarine_detection_factor = 0.1
+				naval_speed_factor = 0.1
+				sortie_efficiency = 0.1
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.10
+				army_morale_factor = 0.1
+				attrition = -0.05
+				experience_gain_navy_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = RAJ
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		
+		
+		
+		
+		kmr_st = {
+			picture = kmrst
+			
+		
+			cost = 150
+			
+			modifier = {
+				#consumer_goods_factor = 0.02
+				production_speed_dockyard_factor = 0.35
+				production_speed_synthetic_refinery_factor = 0.3
+				
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.10
+				navy_capital_ship_attack_factor = 0.10
+				navy_capital_ship_defence_factor = 0.10
+				navy_max_range_factor = 0.10
+				industry_air_damage_factor = -0.1
+				buki_idea_tag_cost_factor = -0.10
+				experience_gain_navy_factor = 0.25
+				
+				
+			}
+			
+			
+			equipment_bonus = {
+				
+				infantry_equipment = {
+					build_cost_ic = -0.05 instant = yes
+				}
+				carrier = {
+					build_cost_ic = -0.10 instant = yes
+				}
+			}
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = JAP
+				}
+				
+				
+
+   			}
+		}
+		
+		
+		shigemi_st = {
+			picture = shigemi
+			
+		
+			cost = 150
+			
+			modifier = {
+				navy_submarine_attack_factor = 0.2
+				navy_submarine_defence_factor = 0.2
+				naval_strike_attack_factor = 0.20
+				naval_strike_targetting_factor = 0.20
+				naval_mine_hit_chance = -0.3
+				ships_at_battle_start = 0.3
+				army_armor_attack_factor = 0.1
+				army_armor_defence_factor = 0.05
+				experience_gain_navy_factor = 0.25
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = USA
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		
+		hae_st = {
+			picture = hae
+			
+		
+			cost = 150
+			
+			modifier = {
+				navy_carrier_air_attack_factor = 0.03
+				navy_carrier_air_targetting_factor 0.03
+				navy_carrier_air_agility_factor = 0.04
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.1
+				army_org_Factor = 0.10
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = CHI
+				}
+				
+				modifier = {
+					factor = 35
+					tag = BRA
+				}
+				
+				
+				
+
+   			}
+		}
+		
+		
+		batmn_joker_st = {
+			picture = batmn_joker
+			
+		
+			cost = 200
+			
+			modifier = {
+				consumer_goods_factor = -0.02
+				political_power_factor = -0.05
+				experience_gain_army_factor = 0.25
+				experience_gain_air_factor = 0.25
+				experience_gain_navy_factor = 0.25
+				local_resources_factor = 0.10
+				navy_capital_ship_attack_factor = 0.10
+				navy_screen_attack_factor = 0.10
+				air_cas_present_factor = 0.10
+			}
+			
+			
+			
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 10
+				
+				
+				modifier = {
+					factor = 35
+					tag = BRA
+				}
+				
+				
+				
+
+   			}
+		}
+	
+		alctis_st = {
+			picture = alctis_st
+			
+		
+			cost = 250
+			
+			modifier = {
+				consumer_goods_factor = 0.02
+				political_power_factor = -0.10
+				naval_strike_attack_factor = 0.15
+				naval_strike_targetting_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_attack_factor = 0.2
+				navy_submarine_defence_factor = 0.2
+				navy_screen_attack_factor = 0.20
+				navy_screen_defence_factor = 0.20
+				convoy_raiding_efficiency_factor = 0.25
+				naval_coordination = 0.10
+				naval_hit_chance = 0.15
+				navy_max_range_factor = 0.33
+				experience_gain_army_factor = -0.35
+				experience_gain_air_factor = -0.35
+				experience_gain_navy_factor = 0.75
+				repair_speed_factor = 0.50
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 1
+				
+				
+				modifier = {
+					factor = 50
+					tag = ENG
+				}
+   			}
+		}
+		
+		
+		
+		
+		
+		
+		
+	}
+}

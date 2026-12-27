@@ -1,0 +1,35 @@
+ai_historical_focus_list_TUR = {
+	ai_national_focuses = {
+		gilty_1
+		swk_1
+		swk_left1
+		swk_left2
+		swk_left3
+		swk_down1
+		swk_down3
+		swk_god1
+		swk_god2
+		swk_god2_1
+		swk_god2_2
+		swk_god2_5
+		swk_god2_8
+		swk_god2_11
+		swk_god2_12
+		swk_god2_14
+		swk_god2_15
+		swk_ghard1		#聖戦
+		swk_ghard2
+		swk_ghard3
+		swk_ghard4
+		swk_ghard5
+		swk_ghard6
+		swk_ghard7
+		swk_ghard8
+		swk_ghard9
+		swk_ghard10
+		swk_ghard14
+		swk_ghard11
+		swk_ghard12
+		swk_ghard13
+	}
+}

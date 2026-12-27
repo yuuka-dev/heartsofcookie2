@@ -1,0 +1,1209 @@
+hoc_dicision = {
+
+
+
+
+
+	pol1 = {#酷使夢想
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = POL
+				has_war = yes
+				#date > 1940.1.10
+				#is_faction_leader = yes
+				NOT = {
+				has_idea = pol1
+				has_idea = pol2
+				has_idea = pol3 }
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = POL
+				has_war = yes
+				#date > 1940.1.10
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = YES
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = HONSYAJUNKO
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = NIGHTMARE
+						}
+					}
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 45
+		days_re_enable = 45
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			add_timed_idea = { idea = pol1 days = 45 }
+			hidden_effect = {
+			sound_effect = "pol_aragae"
+			sound_effect = command_power_ability_offensive
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+		}
+	}
+	
+	
+	
+	
+	pol2 = {#酷使夢想
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = POL
+				has_war = yes
+				#date > 1940.1.10
+				#is_faction_leader = yes
+				NOT = {
+				has_idea = pol1
+				has_idea = pol2
+				has_idea = pol3 }
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = POL
+				has_war = yes
+				#date > 1940.1.10
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = YES
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = HONSYAJUNKO
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = NIGHTMARE
+						}
+					}
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 45
+		days_re_enable = 45
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			add_timed_idea = { idea = pol2 days = 45 }
+			hidden_effect = {
+			sound_effect = "pol_aragae"
+			sound_effect = command_power_ability_offensive
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+		}
+	}
+	
+	
+	
+	pol3 = {#酷使夢想
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = POL
+				has_war = yes
+				#date > 1940.1.10
+				#is_faction_leader = yes
+				NOT = {
+				has_idea = pol1
+				has_idea = pol2
+				has_idea = pol3 }
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = POL
+				has_war = yes
+				#date > 1940.1.10
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = YES
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = HONSYAJUNKO
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = NIGHTMARE
+						}
+					}
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 45
+		days_re_enable = 45
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			add_timed_idea = { idea = pol3 days = 45 }
+			hidden_effect = {
+			sound_effect = "pol_aragae"
+			sound_effect = command_power_ability_offensive
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+		}
+	}
+
+	
+	
+	
+	
+	
+#############################################################################################
+
+
+	shin_pol1 = {#一騎当千神話
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.1.10
+					has_global_flag = honsya_shidou
+					}
+				#is_faction_leader = yes
+				NOT = {
+				has_idea = pol1
+				has_idea = pol2
+				has_idea = pol3 }
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.1.10
+					has_global_flag = honsya_shidou
+					}
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 45
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			add_timed_idea = { idea = pol1 days = 45 }
+			add_timed_idea = { idea = pol2 days = 45 }
+			add_timed_idea = { idea = pol3 days = 45 }
+			hidden_effect = {
+			sound_effect = "pol_aragae2"
+			#sound_effect = command_power_ability_offensive
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+		}
+	}
+	
+	
+	
+	shin_pol2 = {#原子爆弾神話
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.1.25
+					has_global_flag = honsya_shidou
+					}
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.1.25
+					has_global_flag = honsya_shidou
+					}
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 30
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+				hidden_effect = {
+				country_event = { id = hpol.7 hours = 15 }
+				country_event = { id = hpol.8 hours = 3 }
+				country_event = { id = hpol.9 hours = 10 }
+				country_event = { id = hpol.10 hours = 17 }
+				country_event = { id = hpol.11 hours = 24 }
+				country_event = { id = hpol.12 hours = 31 }
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+		}
+	}
+
+
+	
+	
+#	shin_pol3 = {#増援圧殺神話
+#
+#		icon = generic_prepare_civil_war
+#		
+#		available = {#使用するための条件
+#				tag = POL
+#				has_war = yes
+#				date > 1940.1.30
+#				#is_faction_leader = yes
+#				has_idea = pol1
+#				has_idea = pol2
+#	#			has_idea = pol3
+#				has_war_with = FRA
+#				has_war_with = ENG
+#				has_war_with = USA
+#				has_war_with = JAP
+#				has_game_rule = {
+#					rule = NICONICO_DEL
+#					option = SHINHONSYA
+#						}
+#		
+#		}
+#
+#		visible = {#ディシジョンが見える条件
+#				tag = POL
+#				has_war = yes
+#				date > 1940.1.30
+#				#is_faction_leader = yes
+#				has_game_rule = {
+#					rule = NICONICO_DEL
+#					option = SHINHONSYA
+#						}
+#		}
+#		
+#		#fire_only_once = yes
+#		
+#		cost = 500
+#		days_remove = 120
+#		days_re_enable = 0
+#		
+#		#modifier = {
+#		#}
+#		
+#		complete_effect = {
+#		hidden_effect = {
+#			country_event = { id = hpol.13 hours = 3 }
+#			sound_effect = "pol_muda"
+#			#sound_effect = command_power_ability_offensive
+#			}
+#		}
+#		
+#		ai_will_do = {
+#			factor = 100
+#			
+#		}
+#	}
+	
+	
+	
+	shin_pol4 = {#潜伏破壊神話
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.2.1
+					has_global_flag = honsya_shidou
+					}
+				is_faction_leader = yes
+				#NOT = {
+				#has_idea = pol1
+				#has_idea = pol2
+				#has_idea = pol3 }
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.2.1
+					has_global_flag = honsya_shidou
+					}
+				is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 200
+		days_remove = 55
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			random_list = {
+			50 = {
+			##GER
+			if = { limit = { GER = { owns_state = 60 } has_war_with = GER }#538
+				set_state_controller = 60
+				load_oob = zz_HoC_pol_538
+			}
+			if = { limit = { GER = { owns_state = 56 } has_war_with = GER }#3234
+				set_state_controller = 56
+				load_oob = zz_HoC_pol_3234
+			}
+			if = { limit = { GER = { owns_state = 52 } has_war_with = GER }#6540
+				set_state_controller = 52
+				load_oob = zz_HoC_pol_6540
+			}
+			##SOV
+			if = { limit = { SOV = { owns_state = 248 } has_war_with = SOV }#9122
+				set_state_controller = 248
+				load_oob = zz_HoC_pol_9122
+			}
+			if = { limit = { SOV = { owns_state = 235 } has_war_with = SOV }#9707
+				set_state_controller = 235
+				load_oob = zz_HoC_pol_9707
+			}
+			if = { limit = { SOV = { owns_state = 250 } has_war_with = SOV }#11319
+				set_state_controller = 250
+				load_oob = zz_HoC_pol_11319
+			}
+			if = { limit = { SOV = { owns_state = 400 } has_war_with = SOV }#3146
+				set_state_controller = 400
+				load_oob = zz_HoC_pol_3146
+			}
+			##TUR
+			if = { limit = { TUR = { owns_state = 349 } has_war_with = TUR }#3950
+				set_state_controller = 349
+				load_oob = zz_HoC_pol_3950
+			}
+			if = { limit = { TUR = { owns_state = 352 } has_war_with = TUR }#7530
+				set_state_controller = 352
+				load_oob = zz_HoC_pol_7530
+			}
+			##FRA
+			if = { limit = { FRA = { owns_state = 677 } has_war_with = FRA }#10087
+				set_state_controller = 677
+				load_oob = zz_HoC_pol_10087
+			}
+			if = { limit = { FRA = { owns_state = 513 } has_war_with = FRA }#13074
+				set_state_controller = 513
+				load_oob = zz_HoC_pol_13074
+			}
+			if = { limit = { FRA = { owns_state = 22 } has_war_with = FRA }#760
+				set_state_controller = 22
+				load_oob = zz_HoC_pol_760
+			}
+			##ENG
+			if = { limit = { ENG = { owns_state = 551 } has_war_with = ENG }#7989
+				set_state_controller = 551
+				load_oob = zz_HoC_pol_7989
+			}
+			if = { limit = { ENG = { owns_state = 546 } has_war_with = ENG }#10988
+				set_state_controller = 546
+				load_oob = zz_HoC_pol_10988
+			}
+			if = { limit = { ENG = { owns_state = 269 } has_war_with = ENG }#12814
+				set_state_controller = 269
+				load_oob = zz_HoC_pol_12814
+			}
+			##BRA
+			if = { limit = { BRA = { owns_state = 505 } has_war_with = BRA }#5115
+				set_state_controller = 551
+				load_oob = zz_HoC_pol_5115
+			}
+			if = { limit = { BRA = { owns_state = 495 } has_war_with = BRA }#5232
+				set_state_controller = 495
+				load_oob = zz_HoC_pol_5232
+			}
+			if = { limit = { BRA = { owns_state = 497 } has_war_with = BRA }#10874
+				set_state_controller = 497
+				load_oob = zz_HoC_pol_10874
+			}
+			hidden_effect = {
+			sound_effect = "pol_kurae"
+			sound_effect = magic-worp1
+				}
+			}
+			50 = {
+			###RAJ
+			if = { limit = { RAJ = { owns_state = 436 } has_war_with = RAJ }#12854
+				set_state_controller = 436
+				load_oob = zz_HoC_pol_12854
+			}
+			if = { limit = { RAJ = { owns_state = 440 } has_war_with = RAJ }#8007
+				set_state_controller = 440
+				load_oob = zz_HoC_pol_8007
+			}
+			if = { limit = { RAJ = { owns_state = 425 } has_war_with = RAJ }#10208
+				set_state_controller = 425
+				load_oob = zz_HoC_pol_10208
+			}
+			###ITA
+			if = { limit = { ITA = { owns_state = 661 } has_war_with = ITA }#10067
+				set_state_controller = 661
+				load_oob = zz_HoC_pol_10067
+			}
+			if = { limit = { ITA = { owns_state = 114 } has_war_with = ITA }#11773
+				set_state_controller = 114
+				load_oob = zz_HoC_pol_11773
+			}
+			if = { limit = { ITA = { owns_state = 157 } has_war_with = ITA }#6926
+				set_state_controller = 157
+				load_oob = zz_HoC_pol_6926
+			}
+			###USA
+			if = { limit = { USA = { owns_state = 388 } has_war_with = USA }#11712
+				set_state_controller = 388
+				load_oob = zz_HoC_pol_11712
+			}
+			if = { limit = { USA = { owns_state = 378 } has_war_with = USA }#7667
+				set_state_controller = 378
+				load_oob = zz_HoC_pol_7667
+			}
+			if = { limit = { USA = { owns_state = 375 } has_war_with = USA }#5022
+				set_state_controller = 375
+				load_oob = zz_HoC_pol_5022
+			}
+			###BNK
+			if = { limit = { BNK = { owns_state = 412 } has_war_with = BNK }#7982
+				set_state_controller = 412
+				load_oob = zz_HoC_pol_7982
+			}
+			if = { limit = { BNK = { owns_state = 414 } has_war_with = BNK }#7990
+				set_state_controller = 414
+				load_oob = zz_HoC_pol_7990
+			}
+			if = { limit = { BNK = { owns_state = 418 } has_war_with = BNK }#8093
+				set_state_controller = 418
+				load_oob = zz_HoC_pol_8093
+			}
+			###ROM
+			if = { limit = { BNK = { owns_state = 82 } has_war_with = BNK }#646
+				set_state_controller = 82
+				load_oob = zz_HoC_pol_646
+			}
+			if = { limit = { BNK = { owns_state = 48 } has_war_with = BNK }#949
+				set_state_controller = 48
+				load_oob = zz_HoC_pol_949
+			}
+			if = { limit = { BNK = { owns_state = 211 } has_war_with = BNK }#9783
+				set_state_controller = 211
+				load_oob = zz_HoC_pol_9783
+			}
+			hidden_effect = {
+			sound_effect = "pol_kurae"
+			sound_effect = magic-worp1
+				}
+			
+			
+			
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+		}
+	}
+	
+	
+	
+	shin_pol5 = {#瞑想
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.1.10
+					has_global_flag = honsya_shidou
+					}
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.1.10
+					has_global_flag = honsya_shidou
+					}
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 0
+		days_remove = 60
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			add_political_power = 2000
+			hidden_effect = {
+				POL = { load_oob = HoC_pol_shin2 }
+				}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+		}
+	}
+	
+	
+	shin_pol6 = {#いてつくはどう
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.2.10
+					has_global_flag = honsya_shidou
+					}
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.2.10
+					has_global_flag = honsya_shidou
+					}
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		days_remove = 60
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+				hidden_effect = {
+				every_country = {
+				country_event = { id = hpol.14 hours = 0 }
+				}
+				set_country_flag = itetsuku
+				sound_effect = "itetsuku"
+				sound_effect = "pol_kurae"
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+		}
+	}
+	
+	
+	
+	shin_pol7 = {#いてつくはどう
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.3.1
+					has_global_flag = honsya_shidou
+					}
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.3.1
+					has_global_flag = honsya_shidou
+					}
+				#is_faction_leader = yes
+				has_country_flag = itetsuku
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 0
+		days_remove = 60
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+				hidden_effect = {
+				every_country = {
+				country_event = { id = hpol.15 hours = 0 }
+				}
+				sound_effect = "itetsuku"
+				sound_effect = "pol_muda"
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+		}
+	}
+	
+	
+	
+	shin_pol8 = {#背水原爆神話
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.3.1
+					has_global_flag = honsya_shidou
+					}
+				OR = {
+				has_idea = POL_boss3
+				surrender_progress > 0.65
+				}
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = POL
+				has_war = yes
+				OR = {
+					date > 1940.3.1
+					has_global_flag = honsya_shidou
+					}
+				OR = {
+				has_idea = POL_boss3
+				surrender_progress > 0.65
+				}
+				#is_faction_leader = yes
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHINHONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+				}
+		}
+		
+		#fire_only_once = yes
+		
+		cost = 0
+		days_remove = 15
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+				hidden_effect = {
+				country_event = { id = hpol.7 hours = 15 }
+				random_list = {
+				20 = {
+				country_event = { id = hpol.8 hours = 20 }
+				}
+				20 = {
+				country_event = { id = hpol.9 hours = 20 }
+				}
+				20 = {
+				country_event = { id = hpol.10 hours = 20 }
+				}
+				20 = {
+				country_event = { id = hpol.11 hours = 20 }
+				}
+				20 = {
+				country_event = { id = hpol.12 hours = 20 }
+					}
+				}
+				random_list = {
+				75 = {
+				POL = { load_oob = HoC_pol_shin2 }
+				}
+				25 = {}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+		}
+	}
+	
+	
+	
+	
+	pol_sensenhukoku = {#純狐がいる場合の宣戦布告
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = POL
+				OR = {
+					AND = {
+						date > 1938.8.10
+						has_completed_focus = por_junko_2
+						}
+					AND = {
+						OR = {
+							date > 1937.11.11
+							AND = {
+								GER = { has_war_with = FRA }
+								FRA = { is_in_faction_with = CHI }
+								}
+							}
+						NOT = { has_completed_focus = por_junko_2 }
+						}
+					}
+					
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = NIGHTMARE
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = HONSYAJUNKO
+						}
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = POL
+				OR = {
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = NIGHTMARE
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = SHIN_JYUNKO_HONSYA
+						}
+					has_game_rule = {
+						rule = NICONICO_DEL
+						option = HONSYAJUNKO
+						}
+				}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 0
+		
+		#modifier = {
+		#}
+		
+		complete_effect = {
+			hidden_effect = {
+				country_event = { id = newevent.51 days = 0 }
+				if = { limit = { has_completed_focus = por_junko_2 } #純狐と協力
+				country_event = { id = newevent.43 days = 10 }
+				set_global_flag = honsya_shidou
+				}
+				else = {
+					declare_war_on = {type = annex_everything target = CHI}#純狐と敵対
+					set_global_flag = honsya_shidou
+					news_event = { hours = 1 id = news2.87 }
+					
+					add_ai_strategy = {
+						type = alliance
+						id = GER
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = protect
+						id = GER
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = GER
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = alliance
+						id = SOV
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = SOV
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = protect
+						id = SOV
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = alliance
+						id = ENG
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = ENG
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = alliance
+						id = JAP
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = JAP
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = alliance
+						id = ITA
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = ITA
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = alliance
+						id = RAJ
+						value = 20000
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = RAJ
+						value = 20000
+						}
+					
+					diplomatic_relation = {
+						country = SOV
+						relation = military_access
+						active = yes
+					}
+					diplomatic_relation = {
+						country = GER
+						relation = military_access
+						active = yes
+					}
+					diplomatic_relation = {
+						country = ITA
+						relation = military_access
+						active = yes
+					}
+					diplomatic_relation = {
+						country = TAN
+						relation = military_access
+						active = yes
+					}
+					diplomatic_relation = {
+						country = MON
+						relation = military_access
+						active = yes
+					}
+					diplomatic_relation = {
+						country = ROM
+						relation = military_access
+						active = yes
+					}
+					diplomatic_relation = {
+						country = RAJ
+						relation = military_access
+						active = yes
+					}
+					
+					
+					
+				}
+			POL = { remove_ideas = POL_boss }
+			POL = { add_ideas = POL_boss2 }
+			every_country = { remove_ideas = POL_enemydown }
+			country_event = { id = newevent.59 days = 180 }
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+			
+		}
+	}
+
+
+	
+	
+	
+	
+}

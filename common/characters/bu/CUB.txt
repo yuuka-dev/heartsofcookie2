@@ -1,0 +1,620 @@
+characters={
+
+
+	CUB_BADMN = {
+		name = CUB_BADMN
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CUB/badmn.dds"
+			}
+			army = {
+				large = "gfx/leaders/CUB/badmn.dds"
+				small="gfx/interface/ideas/portrait_badmn.dds"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = { batman }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = CUB_BADMN
+			
+			available = {
+			}
+			
+			traits = { silent_workhorse navy_chief_decisive_battle_3 navy_chief_naval_aviation_3 }
+			
+			research_bonus = {
+				HoC_land_doctrine = 0.25
+			}
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		field_marshal={
+			traits = { }
+			skill = 86
+			attack_skill = 87
+			defense_skill = 89
+			planning_skill = 77
+			logistics_skill = 88
+		}
+	}
+	
+	
+	CUB_KNTU = {
+		name = CUB_KNTU
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CUB/kntu.dds"
+			}
+			army = {
+				large = "gfx/leaders/CUB/kntu.dds"
+				small="gfx/interface/ideas/portrait_kntu.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { kntu }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		
+		
+		navy_leader={
+			traits = { ironside superior_tactician spotter fly_swatter bold}
+			skill = 87
+			attack_skill = 82
+			defense_skill = 78
+			maneuvering_skill = 88
+			coordination_skill = 90
+		}
+	}
+	
+	CUB_KNSI = {
+		name = CUB_KNSI
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CUB/knsi.dds"
+			}
+			army = {
+				large = "gfx/leaders/CUB/knsi.dds"
+				small="gfx/interface/ideas/portrait_knsi.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { knsi }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = CUB_KNSI
+			
+			available = {
+			}
+			
+			traits = { army_commando_2 navy_chief_maneuver_3 navy_amphibious_assault_3 }
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		navy_leader={
+			traits = { ironside blockade_runner superior_tactician fly_swatter crisis_magician}
+			skill = 85
+			attack_skill = 87
+			defense_skill = 88
+			maneuvering_skill = 89
+			coordination_skill = 81
+		}
+	}
+	
+	CUB_JONY = {
+		name = CUB_JONY
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CUB/jony.dds"
+			}
+			army = {
+				large = "gfx/leaders/CUB/jony.dds"
+				small="gfx/interface/ideas/portrait_jony.dds"
+			}
+		}
+		
+		advisor={
+			slot = navy_chief
+			idea_token = CUB_JONY
+			
+			available = {
+			}
+			
+			traits = { navy_chief_maneuver_3 navy_anti_submarine_3 navy_chief_reform_3 }
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			traits = { fast_planner commando }
+			skill = 82
+			attack_skill = 80
+			defense_skill = 70
+			planning_skill = 75
+			logistics_skill = 75
+		}
+	}
+	
+	CUB_DRVS = {
+		name = CUB_DRVS
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CUB/drvs.dds"
+			}
+			army = {
+				large = "gfx/leaders/CUB/drvs.dds"
+				small="gfx/interface/ideas/portrait_drvs.dds"
+			}
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = CUB_DRVS
+			
+			available = {
+			}
+			
+			traits = { army_infantry_2 navy_chief_naval_aviation_2 }
+			
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		navy_leader={
+			traits = { ironside blockade_runner superior_tactician hunter_killer}
+			skill = 75
+			attack_skill = 71
+			defense_skill = 62
+			maneuvering_skill = 78
+			coordination_skill = 79
+		}
+	}
+	
+	CUB_NSOK = {
+		name = CUB_NSOK
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CUB/nsok.dds"
+			}
+			army = {
+				large = "gfx/leaders/CUB/nsok.dds"
+				small="gfx/interface/ideas/portrait_nsok.dds"
+			}
+		}
+		
+		
+		navy_leader={
+			traits = { ironside blockade_runner superior_tactician marksman}
+			skill = 75
+			attack_skill = 69
+			defense_skill = 69
+			maneuvering_skill = 70
+			coordination_skill = 70
+		}
+	}
+	
+	CUB_SIRO = {
+		name = CUB_SIRO
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CUB/siro.dds"
+			}
+			army = {
+				large = "gfx/leaders/CUB/siro.dds"
+				small="gfx/interface/ideas/portrait_siro.dds"
+			}
+		}
+		
+		
+		navy_leader={
+			traits = { ironside superior_tactician }
+			skill = 61
+			attack_skill = 58
+			defense_skill = 64
+			maneuvering_skill = 64
+			coordination_skill = 66
+		}
+	}
+
+	CUB_fidel_castro={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = CUB_fidel_castro
+			ledger = army
+				allowed = {
+					original_tag = CUB
+				}
+				traits = {
+					army_commando_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Fidél Castro"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_3"
+			}
+		}
+	}
+	CUB_enrique_c_rolas={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = CUB_enrique_c_rolas
+			ledger = navy
+				allowed = {
+					original_tag = CUB
+				}
+				traits = {
+					air_naval_strike_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Enrique C. Rolas"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_1"
+			}
+		}
+	}
+	CUB_palaez_menendez={
+		advisor={
+			
+			
+			slot = air_chief
+			idea_token = CUB_palaez_menendez
+			allowed = {
+					original_tag = CUB
+				}
+				traits = {
+					air_chief_ground_support_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Palaez Menendez"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_3"
+			}
+		}
+	}
+	CUB_domingo_r_del_toro={
+		advisor={
+			
+			
+			slot = air_chief
+			idea_token = CUB_domingo_r_del_toro
+			allowed = {
+					original_tag = CUB
+				}
+				traits = {
+					air_chief_night_operations_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Domingo R. del Toro"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_1"
+			}
+		}
+	}
+	CUB_eduardo_chibas={
+		advisor={
+			cost = 100
+			
+			slot = theorist
+			idea_token = CUB_eduardo_chibas
+			ledger = army
+				allowed = {
+					original_tag = CUB
+				}
+				
+				traits = {
+					military_theorist
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Eduardo Chibas"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_3"
+			}
+		}
+	}
+	CUB_juan_blas_hernandez={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = CUB_juan_blas_hernandez
+			ledger = army
+				allowed = {
+					original_tag = CUB
+				}
+				traits = {
+					army_concealment_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Juan Blas Hernandez"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_1"
+			}
+		}
+	}
+	CUB_sergio_carbo={
+		advisor={
+			cost = 100
+			
+			slot = theorist
+			idea_token = CUB_sergio_carbo
+			ledger = air
+				allowed = {
+					original_tag = CUB
+				}
+				
+				traits = {
+					air_warfare_theorist
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Sergio Carbo"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_south_america_2"
+			}
+		}
+	}
+	CUB_fulgencio_batista={
+		advisor={
+			
+			
+			slot = army_chief
+			idea_token = CUB_fulgencio_batista
+			allowed = {
+					original_tag = CUB
+				}
+				traits = {
+					army_chief_offensive_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Fulgencio Batista"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_5"
+			}
+		}
+	}
+	CUB_rodrigo_a_fuentes={
+		advisor={
+			
+			
+			slot = navy_chief
+			idea_token = CUB_rodrigo_a_fuentes
+			allowed = {
+					original_tag = CUB
+				}
+				traits = {
+					navy_chief_maneuver_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Rodrigo A. Fuentes"
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_3"
+			}
+		}
+	}
+	CUB_sandalio_junco={
+		advisor={
+			
+			
+			slot = navy_chief
+			idea_token = CUB_sandalio_junco
+			allowed = {
+					original_tag = CUB
+				}
+				traits = {
+					navy_fleet_logistics_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Sandalio Junco"
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_2"
+			}
+		}
+	}
+	CUB_salvador_castaneda_castro={
+		advisor={
+			
+			
+			slot = army_chief
+			idea_token = CUB_salvador_castaneda_castro
+			allowed = {
+					original_tag = CUB
+				}
+				traits = {
+					army_chief_defensive_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Salvador Castaneda Castro"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_south_america_4"
+			}
+		}
+	}
+	CUB_angel_gonzalez={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = CUB_angel_gonzalez
+			ledger = army
+				allowed = {
+					original_tag = CUB
+				}
+				traits = {
+					navy_amphibious_assault_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Angel Gonzalez"
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_2"
+			}
+		}
+	}
+	CUB_julio_sanguily={
+		advisor={
+			cost = 100
+			
+			slot = theorist
+			idea_token = CUB_julio_sanguily
+			ledger = navy
+				allowed = {
+					original_tag = CUB
+				}
+				
+				traits = {
+					naval_theorist
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Julio Sanguily"
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_south_america_3"
+			}
+		}
+	}
+	CUB_carlos_prio={
+		advisor={
+			slot = political_advisor
+			idea_token = CUB_carlos_prio
+			allowed  = {
+					original_tag  = CUB
+				}
+				traits  = {
+					smooth_talking_charmer 
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Carlos Prio"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+	}
+	CUB_gerardo_machado={
+		advisor={
+			slot = political_advisor
+			idea_token = CUB_gerardo_machado
+			allowed  = {
+					original_tag  = CUB
+				}
+				traits  = {
+					silent_workhorse 
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Gerardo Machado"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_south_america_3"
+			}
+		}
+	}
+	CUB_eugenio_molinet_castro={
+		advisor={
+			slot = political_advisor
+			idea_token = CUB_eugenio_molinet_castro
+			allowed  = {
+					original_tag  = CUB
+				}
+				traits  = {
+					captain_of_industry 
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Eugenio Molinet Castro"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_south_america_2"
+			}
+		}
+	}
+}

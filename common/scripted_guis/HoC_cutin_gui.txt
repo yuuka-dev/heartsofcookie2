@@ -1,0 +1,1308 @@
+scripted_gui = {
+	
+	#######################################################
+	#	ARMY CONFIG
+	#######################################################
+
+	
+#	junko_cutin2 = {#JNKカットイン背景
+#		context_type = player_context
+#
+#		window_name = "HoC_cutin_window2"
+#
+#		visible = {
+#			has_global_flag = JNK_cutin_true
+#		}
+#
+#		effects = {
+#		}
+#
+#		triggers = {
+#		}
+#	}
+
+
+
+	
+	
+
+
+	junko_cutin = {#JNKカットイン
+		context_type = player_context
+
+		window_name = "HoC_cutin_window"
+
+		visible = {
+			has_global_flag = JNK_cutin_true
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+					tag = CHI
+					has_war_with = CHI
+					is_in_faction_with = CHI
+					}
+		}
+
+		effects = {
+			JUNKO_cutin_click = {
+				clr_global_flag = JNK_cutin_true
+				clr_global_flag = JNK_cutin_true2
+				clr_global_flag = JNK_cutin_true3
+				clr_global_flag = JNK_cutin_true_tenohira
+				clr_global_flag = JNK_cutin_true_kegare
+				clr_global_flag = JNK_cutin_true_hurue
+				clr_global_flag = JNK_cutin_back
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	junko_cutin3 = {#JNKカットイン名前
+		context_type = player_context
+
+		window_name = "HoC_cutin_window3"
+
+		visible = {
+			has_global_flag = JNK_cutin_true
+			has_global_flag = JNK_cutin_true_tenohira
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = CHI
+				has_war_with = CHI
+				is_in_faction_with = CHI
+					}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	
+	
+###################################################################################
+
+
+
+	junko_cutin4 = {#JNKカットイン2
+		context_type = player_context
+
+		window_name = "HoC_cutin_window4"
+
+		visible = {
+			has_global_flag = JNK_cutin_true2
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+					tag = CHI
+					has_war_with = CHI
+					is_in_faction_with = CHI
+					}
+		}
+
+		effects = {
+			JUNKO_cutin2_click = {
+				clr_global_flag = JNK_cutin_true
+				clr_global_flag = JNK_cutin_true2
+				clr_global_flag = JNK_cutin_true3
+				clr_global_flag = JNK_cutin_true_tenohira
+				clr_global_flag = JNK_cutin_true_kegare
+				clr_global_flag = JNK_cutin_true_hurue
+				clr_global_flag = JNK_cutin_back
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	junko_cutin5 = {#JNKカットイン名前2
+		context_type = player_context
+
+		window_name = "HoC_cutin_window5"
+
+		visible = {
+			has_global_flag = JNK_cutin_true2
+			has_global_flag = JNK_cutin_true_kegare
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = CHI
+				has_war_with = CHI
+				is_in_faction_with = CHI
+					}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+###################################################################################
+
+
+
+	junko_cutin6 = {#JNKカットイン3
+		context_type = player_context
+
+		window_name = "HoC_cutin_window6"
+
+		visible = {
+			has_global_flag = JNK_cutin_true3
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+					tag = CHI
+					has_war_with = CHI
+					is_in_faction_with = CHI
+					}
+		}
+
+		effects = {
+			JUNKO_cutin3_click = {
+				clr_global_flag = JNK_cutin_true
+				clr_global_flag = JNK_cutin_true2
+				clr_global_flag = JNK_cutin_true3
+				clr_global_flag = JNK_cutin_true_tenohira
+				clr_global_flag = JNK_cutin_true_kegare
+				clr_global_flag = JNK_cutin_true_hurue
+				clr_global_flag = JNK_cutin_back
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	junko_cutin7 = {#JNKカットイン名前3
+		context_type = player_context
+
+		window_name = "HoC_cutin_window7"
+
+		visible = {
+			has_global_flag = JNK_cutin_true3
+			has_global_flag = JNK_cutin_true_hurue
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = CHI
+				has_war_with = CHI
+				is_in_faction_with = CHI
+					}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+###################################################################################
+
+
+
+	junko_cutin8 = {#JNKカットイン4
+		context_type = player_context
+
+		window_name = "HoC_cutin_window8"
+
+		visible = {
+			has_global_flag = JNK_cutin_true4
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+					tag = CHI
+					has_war_with = CHI
+					is_in_faction_with = CHI
+					}
+		}
+
+		effects = {
+			JUNKO_cutin4_click = {
+				clr_global_flag = JNK_cutin_true
+				clr_global_flag = JNK_cutin_true2
+				clr_global_flag = JNK_cutin_true3
+				clr_global_flag = JNK_cutin_true4
+				clr_global_flag = JNK_cutin_true_tenohira
+				clr_global_flag = JNK_cutin_true_kegare
+				clr_global_flag = JNK_cutin_true_hurue
+				clr_global_flag = JNK_cutin_true_gendai
+				clr_global_flag = JNK_cutin_back
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	junko_cutin9 = {#JNKカットイン名前4
+		context_type = player_context
+
+		window_name = "HoC_cutin_window9"
+
+		visible = {
+			has_global_flag = JNK_cutin_true4
+			has_global_flag = JNK_cutin_true_gendai
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = CHI
+				has_war_with = CHI
+				is_in_faction_with = CHI
+					}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+
+	
+	
+###################################################################################
+
+
+
+	heka_cutin1 = {#ヘカーティアカットイン1
+		context_type = player_context
+
+		window_name = "HoC_cutin_heka1"
+
+		visible = {
+			has_global_flag = HEKA_cutin_true1
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+					tag = GRE
+					NOT = { has_war_with = GRE }
+					is_in_faction_with = GRE
+					}
+		}
+
+		effects = {
+			HEKA_cutin1_click = {
+				clr_global_flag = HEKA_cutin_true1
+				clr_global_flag = HEKA_cutin_true_aporo
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	heka_cutin_name1 = {#ヘカーティアカットイン名前1
+		context_type = player_context
+
+		window_name = "HoC_heka_cutin_name1"
+
+		visible = {
+			has_global_flag = HEKA_cutin_true1
+			has_global_flag = HEKA_cutin_true_aporo
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = GRE
+				NOT = { has_war_with = GRE }
+				is_in_faction_with = GRE
+					}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	heka_cutin2 = {#ヘカーティアカットイン2
+		context_type = player_context
+
+		window_name = "HoC_cutin_heka2"
+
+		visible = {
+			has_global_flag = HEKA_cutin_true2
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+					tag = GRE
+					has_war_with = GRE
+					is_in_faction_with = GRE
+					}
+		}
+
+		effects = {
+			HEKA_cutin2_click = {
+				clr_global_flag = HEKA_cutin_true2
+				clr_global_flag = HEKA_cutin_true_jigoku
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	heka_cutin_name2 = {#ヘカーティアカットイン名前2
+		context_type = player_context
+
+		window_name = "HoC_heka_cutin_name2"
+
+		visible = {
+			has_global_flag = HEKA_cutin_true2
+			has_global_flag = HEKA_cutin_true_jigoku
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = GRE
+				has_war_with = GRE
+				is_in_faction_with = GRE
+					}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	
+	heka_cutin3 = {#ヘカーティアカットイン2
+		context_type = player_context
+
+		window_name = "HoC_cutin_heka3"
+
+		visible = {
+			has_global_flag = HEKA_cutin_true3
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+					tag = GRE
+					has_war_with = GRE
+					is_in_faction_with = GRE
+					}
+		}
+
+		effects = {
+			HEKA_cutin3_click = {
+				clr_global_flag = HEKA_cutin_true3
+				clr_global_flag = HEKA_cutin_true_luna
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	heka_cutin_name3 = {#ヘカーティアカットイン名前3
+		context_type = player_context
+
+		window_name = "HoC_heka_cutin_name3"
+
+		visible = {
+			has_global_flag = HEKA_cutin_true3
+			has_global_flag = HEKA_cutin_true_luna
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = GRE
+				has_war_with = GRE
+				is_in_faction_with = GRE
+					}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+
+
+
+
+###################################################################################
+
+
+
+	crown_cutin1 = {#クラウンピースカットイン1
+		context_type = player_context
+
+		window_name = "HoC_cutin_crown1"
+
+		visible = {
+			has_global_flag = CROWN_cutin_true1
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+		}
+
+		effects = {
+			CROWN_cutin1_click = {
+				clr_global_flag = CROWN_cutin_true1
+				clr_global_flag = CROWN_cutin_true_hell
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	crown_cutin_name1 = {#クラウンピースカットイン名前1
+		context_type = player_context
+
+		window_name = "HoC_crown_cutin_name1"
+
+		visible = {
+			has_global_flag = CROWN_cutin_true1
+			has_global_flag = CROWN_cutin_true_hell
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	crown_cutin2 = {#クラウンピースカットイン2
+		context_type = player_context
+
+		window_name = "HoC_cutin_crown2"
+
+		visible = {
+			has_global_flag = CROWN_cutin_true2
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+					tag = USA
+					has_war_with = USA
+					is_in_faction_with = USA
+					}
+		}
+
+		effects = {
+			CROWN_cutin2_click = {
+				clr_global_flag = CROWN_cutin_true2
+				clr_global_flag = CROWN_cutin_true_gokui
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	crown_cutin_name2 = {#クラウンピースカットイン名前2
+		context_type = player_context
+
+		window_name = "HoC_crown_cutin_name2"
+
+		visible = {
+			has_global_flag = CROWN_cutin_true2
+			has_global_flag = CROWN_cutin_true_gokui
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = USA
+				has_war_with = USA
+				is_in_faction_with = USA
+					}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	
+	crown_cutin3 = {#クラウンピースカットイン3
+		context_type = player_context
+
+		window_name = "HoC_cutin_crown3"
+
+		visible = {
+			has_global_flag = CROWN_cutin_true3
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+					tag = USA
+					has_war_with = USA
+					is_in_faction_with = USA
+					}
+		}
+
+		effects = {
+			CROWN_cutin3_click = {
+				clr_global_flag = CROWN_cutin_true3
+				clr_global_flag = CROWN_cutin_true_aporo
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	crown_cutin_name3 = {#クラウンピースカットイン名前3
+		context_type = player_context
+
+		window_name = "HoC_crown_cutin_name3"
+
+		visible = {
+			has_global_flag = CROWN_cutin_true3
+			has_global_flag = CROWN_cutin_true_aporo
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = USA
+				has_war_with = USA
+				is_in_faction_with = USA
+					}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+
+
+
+
+
+
+
+
+###################################################################################
+
+
+
+	okina_cutin1 = {#隠岐奈カットイン1
+		context_type = player_context
+
+		window_name = "HoC_cutin_okina1"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true1
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+			OKINA_cutin1_click = {
+				clr_global_flag = OKINA_cutin_true1
+				clr_global_flag = OKINA_cutin_true_reverse
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	okina_cutin_name1 = {#隠岐奈カットイン名前1
+		context_type = player_context
+
+		window_name = "HoC_okina_cutin_name1"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true1
+			has_global_flag = OKINA_cutin_true_reverse
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	
+	okina_cutin2 = {#隠岐奈カットイン2
+		context_type = player_context
+
+		window_name = "HoC_cutin_okina2"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true2
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+			OKINA_cutin2_click = {
+				clr_global_flag = OKINA_cutin_true2
+				clr_global_flag = OKINA_cutin_true_muen
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	okina_cutin_name2 = {#隠岐奈カットイン名前2
+		context_type = player_context
+
+		window_name = "HoC_okina_cutin_name2"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true2
+			has_global_flag = OKINA_cutin_true_muen
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	
+	okina_cutin3 = {#隠岐奈カットイン3
+		context_type = player_context
+
+		window_name = "HoC_cutin_okina3"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true3
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+			OKINA_cutin3_click = {
+				clr_global_flag = OKINA_cutin_true3
+				clr_global_flag = OKINA_cutin_true_uragiri
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	okina_cutin_name3 = {#隠岐奈カットイン名前3
+		context_type = player_context
+
+		window_name = "HoC_okina_cutin_name3"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true3
+			has_global_flag = OKINA_cutin_true_uragiri
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	
+	okina_cutin4 = {#隠岐奈カットイン4
+		context_type = player_context
+
+		window_name = "HoC_cutin_okina4"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true4
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+			OKINA_cutin4_click = {
+				clr_global_flag = OKINA_cutin_true4
+				clr_global_flag = OKINA_cutin_true_buro
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	okina_cutin_name4 = {#隠岐奈カットイン名前4
+		context_type = player_context
+
+		window_name = "HoC_okina_cutin_name4"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true4
+			has_global_flag = OKINA_cutin_true_buro
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	
+	okina_cutin5 = {#隠岐奈カットイン5
+		context_type = player_context
+
+		window_name = "HoC_cutin_okina5"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true5
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+			OKINA_cutin5_click = {
+				clr_global_flag = OKINA_cutin_true5
+				clr_global_flag = OKINA_cutin_true_summer
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	okina_cutin_name5 = {#隠岐奈カットイン名前5
+		context_type = player_context
+
+		window_name = "HoC_okina_cutin_name5"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true5
+			has_global_flag = OKINA_cutin_true_summer
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	
+	
+	okina_cutin6 = {#隠岐奈カットイン6
+		context_type = player_context
+
+		window_name = "HoC_cutin_okina6"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true6
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+			OKINA_cutin6_click = {
+				clr_global_flag = OKINA_cutin_true6
+				clr_global_flag = OKINA_cutin_true_aki
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	okina_cutin_name6 = {#隠岐奈カットイン名前6
+		context_type = player_context
+
+		window_name = "HoC_okina_cutin_name6"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true6
+			has_global_flag = OKINA_cutin_true_aki
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	okina_cutin7 = {#隠岐奈カットイン7
+		context_type = player_context
+
+		window_name = "HoC_cutin_okina7"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true7
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+			OKINA_cutin7_click = {
+				clr_global_flag = OKINA_cutin_true7
+				clr_global_flag = OKINA_cutin_true_huyu
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	okina_cutin_name7 = {#隠岐奈カットイン名前7
+		context_type = player_context
+
+		window_name = "HoC_okina_cutin_name7"
+
+		visible = {
+			has_global_flag = OKINA_cutin_true7
+			has_global_flag = OKINA_cutin_true_huyu
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = UKR
+				has_war_with = UKR
+				is_in_faction_with = UKR
+				}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+
+
+###################################################################################
+
+
+
+	satomai_cutin1 = {#さとまいカットイン1
+		context_type = player_context
+
+		window_name = "HoC_cutin_satomai1"
+
+		visible = {
+			has_global_flag = SATOMAI_cutin_true1
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = PRC
+				has_war_with = PRC
+				is_in_faction_with = PRC
+				}
+		}
+
+		effects = {
+			SATOMAI_cutin1_click = {
+				clr_global_flag = SATOMAI_cutin_true1
+				clr_global_flag = SATOMAI_cutin_true_hutatu
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	satomai_cutin_name1 = {#さとまいカットイン名前1
+		context_type = player_context
+
+		window_name = "HoC_satomai_cutin_name1"
+
+		visible = {
+			has_global_flag = SATOMAI_cutin_true1
+			has_global_flag = SATOMAI_cutin_true_hutatu
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = PRC
+				has_war_with = PRC
+				is_in_faction_with = PRC
+				}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	
+	satomai_cutin2 = {#さとまいカットイン2
+		context_type = player_context
+
+		window_name = "HoC_cutin_satomai2"
+
+		visible = {
+			has_global_flag = SATOMAI_cutin_true2
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = PRC
+				has_war_with = PRC
+				is_in_faction_with = PRC
+				}
+		}
+
+		effects = {
+			SATOMAI_cutin2_click = {
+				clr_global_flag = SATOMAI_cutin_true2
+				clr_global_flag = SATOMAI_cutin_true_dance
+				#
+				set_global_flag = cutin_anime_true
+			}
+		}
+
+		triggers = {
+		}
+	}
+	
+	
+	satomai_cutin_name2 = {#さとまいカットイン名前2
+		context_type = player_context
+
+		window_name = "HoC_satomai_cutin_name2"
+
+		visible = {
+			has_global_flag = SATOMAI_cutin_true2
+			has_global_flag = SATOMAI_cutin_true_dance
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = PRC
+				has_war_with = PRC
+				is_in_faction_with = PRC
+				}
+		}
+
+		effects = {
+		}
+
+		triggers = {
+		}
+	}
+
+
+
+
+
+
+
+###################################################################################
+
+	ITTEN_KOUSEI = {#一転攻勢
+		context_type = player_context
+
+		window_name = "HoC_ITTEN_KOUSEI"
+
+		visible = {
+			has_global_flag = cutin_ITTEN_KOUSEI
+			#has_global_flag = cutin_ITTEN_ITA_true
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = ITA
+				has_war_with = ITA
+				}
+		}
+
+		effects = {
+		
+		}
+
+		triggers = {
+		}
+	}
+
+	ITTEN_ITA_cutin1 = {#一転攻勢カットイン　イタリア
+		context_type = player_context
+
+		window_name = "HoC_cutin_ITTEN_ITA"
+
+		visible = {
+			#has_global_flag = cutin_ITTEN_KOUSEI
+			has_global_flag = cutin_ITTEN_ITA_true
+			has_game_rule = {
+				rule = CUTIN_MODE
+				option = YES
+						}
+			OR = {
+				tag = ITA
+				has_war_with = ITA
+				}
+		}
+
+		effects = {
+			
+		}
+
+		triggers = {
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+	
+	
+}

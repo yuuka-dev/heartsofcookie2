@@ -1,0 +1,173 @@
+BNK_historical_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = BRA
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = BRA_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = BNK_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		bra_joker_1
+		bra_joker_6
+		bra_joker_2
+		bra_joker_5
+		bra_joker_4
+		bra_joker_10
+		bra_joker_7
+		bra_joker_8
+		bra_joker_13
+		bra_joker_16
+		bra_joker_17
+		bra_joker_19
+		bra_joker_21
+		bra_joker_18
+		bra_joker_20
+		bra_joker_22
+		bra_joker_23
+		bra_ryuga_1
+		bra_ryuga_2
+		bra_ryuga_6
+		bra_ryuga_3
+		bra_ryuga_9
+		bra_joker_14#VS_USA
+		bra_joker_31
+		bra_joker_35
+		bra_joker_36
+		bra_joker_38
+		bra_joker_32
+		bra_joker_33
+		bra_kaihatu_1
+		bra_kaihatu_5
+		bra_kaihatu_6
+		bra_kaihatu_8
+		bra_kaihatu_9
+		bra_kaihatu_16
+		bra_kaihatu_17
+		bra_joker_24#VS_AUS
+		bra_joker_28
+	}
+}
+
+
+BRA_HOL_AI = {
+	name = "オランダの保護"
+	desc = "りゅーが姉貴の言うことを少しは信じてみようかしら……"
+
+	enable = {
+		original_tag = BRA
+		OR = {
+			has_country_flag = BRA_HOL_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = BRA_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = BRA_HOL		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		bra_joker_1
+		bra_joker_6
+		bra_joker_4
+		bra_joker_2
+		bra_joker_10
+		bra_joker_5
+		bra_joker_7
+		bra_joker_9
+		bra_joker_47
+		bra_joker_48
+		bra_joker_51
+		bra_joker_50
+		bra_joker_54
+		bra_joker_56
+		bra_joker_69
+		bra_joker_70
+		bra_joker_71
+		bra_joker_55
+		bra_joker_58
+		bra_joker_59
+		bra_joker_72
+		bra_joker_62
+		bra_joker_64
+		bra_joker_65
+		bra_joker_66
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "HOL"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "HOL"
+		value = 100
+	}	
+	
+	
+	
+}
+
+
+
+BRA_MYOURENJI_AI = {
+	name = "命蓮寺☆"
+	desc = "もっと誰かわからなくなる……"
+
+	enable = {
+		original_tag = BRA
+		OR = {
+			has_country_flag = BRA_MYOURENJI_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = BRA_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = BRA_MYOURENJI		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		bra_myourenji_1
+		bra_myourenji_2
+		bra_myourenji_9
+		bra_myourenji_10
+		bra_myourenji_11
+		bra_myourenji_3
+		bra_myourenji_5
+		bra_myourenji_6
+		bra_myourenji_4
+		bra_myourenji_7
+		bra_myourenji_8
+		bra_myourenji_13
+		bra_myourenji_41
+		bra_myourenji_55
+		bra_myourenji_50
+		bra_myourenji_40
+		bra_myourenji_42
+		bra_myourenji_43
+		bra_myourenji_54
+		bra_myourenji_44
+		bra_myourenji_45
+		bra_myourenji_46
+		bra_myourenji_47
+		bra_myourenji_48
+	}
+
+	
+	
+}

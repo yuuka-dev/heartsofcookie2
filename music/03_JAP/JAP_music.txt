@@ -1,0 +1,175 @@
+music_station = "JAPsong"
+
+
+music = {
+	song = "M3GAL6V4NIA"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "bigyajue"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "MHRise 大社跡 戦闘"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "悪逆無道"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "SEKIRO 破戒僧　BGM"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "タマミツネ 戦闘曲"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Sandstorm"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "ビルマ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "S.S.H - Shanghai Teahouse"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Highcharge Divolt☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Kubotite Umainer"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "クッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "クッキーマウスマーチVSボッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "決着京浜同盟"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}

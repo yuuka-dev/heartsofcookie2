@@ -1,0 +1,130 @@
+
+#ソ連ぶちのめしAI
+IKD_DIE = {
+	enable = {
+		original_tag = IKD
+		TUR = { has_war_with = ISR }
+		ISR = { has_war_with = TUR }
+	}
+	
+	abort = {
+	NOT = { country_exists = ISR }
+	NOT = { country_exists = TUR }
+	}
+	
+	ai_strategy = {
+		type = declare_war
+		id = "TUR"
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "TUR"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "TUR"			
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "TUR"
+		value = 5000
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "TUR"
+		value = 5000
+	}
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "ISR"
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ISR"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "ISR"			
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "ISR"
+		value = 5000
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "ISR"
+		value = 5000
+	}
+	
+	
+	
+	
+	
+	
+}
+
+IKD_DIE2 = {
+	enable = {
+		OR = {
+		original_tag = TUR
+		original_tag = ISR
+		}
+		OR = {
+		has_war_with = TUR
+		has_war_with = ISR
+		}
+	}
+	
+	abort = {
+	NOT = { country_exists = ISR }
+	NOT = { country_exists = TUR }
+	}
+	
+	ai_strategy = {
+		type = declare_war
+		id = "IKD"
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "IKD"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "IKD"			
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "IKD"
+		value = 5000
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "IKD"
+		value = 5000
+	}
+	
+}

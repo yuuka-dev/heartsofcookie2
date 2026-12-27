@@ -1,0 +1,26 @@
+state={
+	id=696
+	name="STATE_696"
+	manpower=3337516
+	state_category = megalopolis2
+
+	history={
+		owner = ENG
+		buildings = {
+		dockyard = 6
+		industrial_complex = 4
+			arms_factory = 2
+			infrastructure = 4
+			13010 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = ENG
+	}
+	
+	provinces={
+		13010 
+	}
+	
+	local_supplies=0.0
+}

@@ -1,0 +1,197 @@
+ROM_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = ROM
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = ROM_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = ROM_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		rom_kaihatu_1
+		rom_1
+		rom_sz_2
+		rom_sz_25
+		rom_kaihatu_1
+		rom_kaihatu_4
+		rom_kaihatu_6
+		rom_sz_27
+		rom_sz_31
+		rom_kaihatu_7
+		rom_kaihatu_8
+		rom_kaihatu_9
+		rom_kaihatu_10
+		rom_kaihatu_5
+		rom_kaihatu_21
+		rom_kaihatu_22
+		rom_kaihatu_23
+		rom_kaihatu_25
+		rom_sz_32
+		rom_sz_35
+		rom_sz_42
+		rom_sz_41
+		rom_sz_43
+		rom_sz_45
+		rom_sz_44
+	}
+}
+
+
+ROM_POR_AI = {#民主
+	name = "ホンシャと運命を共にする"
+	desc = "どうした？強いものについて弱い者をいじめるのは楽しいだろ？"
+
+	enable = {
+		original_tag = ROM
+		OR = {
+			has_country_flag = ROM_POR_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = ROM_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = ROM_POR		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		has_global_flag = niconico_del
+	}
+
+	ai_national_focuses = {
+		rom_1
+		rom_sz_1
+		rom_sz_3
+		rom_sz_4
+		rom_sz_5
+		rom_sz_6
+		rom_sz_7
+		rom_sz_8
+		rom_sz_9
+		rom_sz_11
+		rom_sz_13
+		rom_sz_14
+		rom_sz_17
+		rom_sz_12
+		rom_sz_18
+		rom_sz_19
+		rom_sz_20
+		rom_sz_10
+		rom_sz_21
+		rom_sz_23
+		rom_sz_24
+	}
+}
+
+
+ROM_BRA_AI = {#民主
+	name = "SZ×JOKER"
+	desc = "待ってくれー！私と遊んでくれー！！"
+
+	enable = {
+		original_tag = ROM
+		OR = {
+			has_country_flag = ROM_BRA_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = ROM_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = ROM_BRA		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		rom_kaihatu_1
+		rom_1
+		rom_sz_2
+		rom_sz_25
+		rom_kaihatu_1
+		rom_kaihatu_4
+		rom_kaihatu_6
+		rom_sz_29
+		rom_sz_31
+		rom_kaihatu_7
+		rom_kaihatu_8
+		rom_kaihatu_9
+		rom_kaihatu_10
+		rom_kaihatu_5
+		rom_kaihatu_21
+		rom_kaihatu_22
+		rom_kaihatu_23
+		rom_kaihatu_25
+		rom_sz_32
+		rom_sz_35
+		rom_sz_42
+		rom_sz_41
+		rom_sz_43
+		rom_sz_45
+		rom_sz_44
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "BRA"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "BRA"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "GER"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "POL"			
+		value = 70
+	}	
+	
+}
+
+
+ROM_RRN_AI = {#民主
+	name = "悪戯狐の王国復興"
+	desc = "見せてやるヨ…！華麗なる復活をな…！"
+
+	enable = {
+		original_tag = ROM
+		OR = {
+			has_country_flag = ROM_RRN_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = ROM_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = ROM_RRN		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		rom_2
+		rom_rrn_1
+		rom_rrn_2
+		rom_rrn_5
+		rom_rrn_12
+		rom_rrn_4
+		rom_rrn_6
+		rom_rrn_8
+		rom_rrn_9
+		rom_rrn_7
+		rom_rrn_10
+		rom_rrn_11
+		rom_rrn_13
+	}
+}

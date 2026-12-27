@@ -1,0 +1,334 @@
+SOV_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = SOV
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = SOV_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = SOV_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+			SOV_main
+			SOV_knn
+			SOV_knn2
+			SOV_knn3
+			SOV_knn4
+			SOV_knn19
+			SOV_knn21
+			SOV_knn22
+			SOV_knn23
+			SOV_knn26
+			SOV_knn27
+			SOV_knn28
+			SOV_knn6
+			SOV_knn10
+			SOV_knn11
+			SOV_knn12
+			SOV_knn16
+			SOV_knn17
+			SOV_knn18
+			SOV_srmy1
+			SOV_srmy2
+			SOV_srmy4
+			SOV_srmy8
+			SOV_srmy10
+			SOV_srmy11
+			SOV_srmy12
+			SOV_srmy13
+			SOV_srmy14
+			SOV_srmy16
+			SOV_srmy18
+			SOV_knn29
+			SOV_knn30
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "VIN"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ISR"			
+		value = 100
+	}
+	
+
+}
+
+	
+
+SOV_PURGE_AI = {#民主
+	name = "粛清の許可"
+	desc = "幸福なのは義務ですよ？"
+
+	enable = {
+		original_tag = SOV
+		OR = {
+			has_country_flag = SOV_PURGE	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = SOV_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = SOV_PURGE		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+			SOV_main
+			SOV_knn
+			SOV_knn2
+			SOV_knn3
+			SOV_knn4
+			SOV_knn19
+			SOV_knn21
+			SOV_knn23
+			SOV_knn26
+			SOV_knn27
+			SOV_knn28
+			SOV_knn6
+			SOV_knn10
+			SOV_knn11
+			SOV_knn12
+			SOV_knn16
+			SOV_knn17
+			SOV_knn18
+			SOV_srmy1
+			SOV_srmy2
+			SOV_srmy4
+			SOV_srmy8
+			SOV_srmy10
+			SOV_knn22
+			SOV_srmy11
+			SOV_srmy12
+			SOV_srmy13
+			SOV_srmy14
+			SOV_srmy16
+			SOV_srmy18
+			SOV_knn29
+			SOV_knn30
+	}
+	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "GER"			
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ITA"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "VIN"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ISR"			
+		value = 100
+	}
+
+}
+
+
+
+
+
+SOV_SNNN_AI = {#民主
+	name = "おねショタ推進派"
+	desc = "おねショタを世界に広めるべくSNNN姉貴は突っ走ります"
+
+	enable = {
+		original_tag = SOV
+		OR = {
+			has_country_flag = SOV_SNNN_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = SOV_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = SNNN		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+			SOV_main
+			SOV_snnn
+			SOV_snnn2
+			SOV_snnn3
+			SOV_snnn8
+			SOV_snnn9
+			SOV_snnn10
+			SOV_snnn7
+			SOV_snnn12
+			SOV_snnn16
+			SOV_snnn22
+			SOV_snnn17
+			SOV_snnn18
+			SOV_snnn19
+			SOV_snnn24
+			SOV_snnn28
+			SOV_snnn29
+			SOV_srmy1
+			SOV_srmy2
+			SOV_srmy4
+			SOV_srmy8
+			SOV_srmy10
+			SOV_srmy11
+			SOV_srmy12
+			SOV_srmy13
+			SOV_srmy14
+			SOV_srmy16
+			SOV_srmy18
+	}
+	
+	ideas = {
+		konstantin_rodzaevsky = 30
+	}
+	
+	traits = {
+		fascist_demagogue = 30
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "GER"
+		value = 200
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"
+		value = 200
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "TUR"			
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "RAJ"			
+		value = 500
+	}
+
+	ai_strategy = {
+		type = antagonize
+		id = "ENG"			
+		value = 5000
+	}	
+}
+
+
+
+
+SOV_RU_AI = {#民主
+	name = "もー女の子なのに…一応女の子なのに"
+	desc = "民主主義のRU姉貴がUDKと仲良くなりがんばります"
+
+	enable = {
+		original_tag = SOV
+		OR = {
+			has_country_flag = SOV_RU_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = SOV_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = RU		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+			SOV_main
+			SOV_ru
+			SOV_ru2
+			SOV_ru4
+			SOV_ru5
+			SOV_ru6
+			SOV_ru7
+			SOV_ru8
+			SOV_ru9
+			SOV_ru10
+			SOV_ru11
+			SOV_ru19
+			SOV_ru20
+			SOV_ru21
+			SOV_ru28
+			SOV_ru29
+			SOV_ru22
+			SOV_ru24
+			SOV_srmy1
+			SOV_srmy2
+			SOV_srmy4
+			SOV_srmy8
+			SOV_srmy10
+			SOV_srmy11
+			SOV_srmy12
+			SOV_srmy13
+			SOV_srmy14
+			SOV_srmy16
+			SOV_srmy18
+	}
+	
+	ideas = {
+		konstantin_rodzaevsky = 30
+	}
+	
+	traits = {
+		fascist_demagogue = 30
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "GER"
+		value = 200
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ENG"
+		value = 200
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "RAJ"
+		value = 200
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "BNK"			
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "TUR"			
+		value = 500
+	}
+
+}

@@ -1,0 +1,138 @@
+﻿division_template = {
+				name = "ジェントルマン" 
+
+				regiments = {
+					crown_inf2 = { x = 0 y = 0 }
+					crown_inf2 = { x = 0 y = 1 }
+					crown_inf2 = { x = 0 y = 2 }
+					crown_inf2 = { x = 0 y = 3 }
+					crown_inf2 = { x = 0 y = 4 }
+					
+					crown_inf2 = { x = 1 y = 0 }
+					crown_inf2 = { x = 1 y = 1 }
+					crown_inf2 = { x = 1 y = 2 }
+					crown_inf2 = { x = 1 y = 3 }
+					crown_inf2 = { x = 1 y = 4 }
+					
+					crown_inf2 = { x = 2 y = 0 }
+					crown_inf2 = { x = 2 y = 1 }
+					crown_inf2 = { x = 2 y = 2 }
+					crown_inf2 = { x = 2 y = 3 }
+					crown_inf2 = { x = 2 y = 4 }
+					
+					crown_inf = { x = 3 y = 0 }
+					crown_inf = { x = 3 y = 1 }
+					crown_inf = { x = 3 y = 2 }
+					crown_inf = { x = 3 y = 3 }
+					crown_inf = { x = 3 y = 4 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+			
+			
+			
+division_template = {
+				name = "ルナ・インフェルノ" 
+
+				regiments = {
+					crown_inf2 = { x = 0 y = 0 }
+					crown_inf2 = { x = 0 y = 1 }
+					crown_inf2 = { x = 0 y = 2 }
+					crown_inf2 = { x = 0 y = 3 }
+					crown_inf2 = { x = 0 y = 4 }
+					
+					crown_inf2 = { x = 1 y = 0 }
+					crown_inf2 = { x = 1 y = 1 }
+					crown_inf2 = { x = 1 y = 2 }
+					crown_inf2 = { x = 1 y = 3 }
+					crown_inf2 = { x = 1 y = 4 }
+					
+					crown_inf2 = { x = 2 y = 0 }
+					crown_inf = { x = 2 y = 1 }
+					crown_inf = { x = 2 y = 2 }
+					crown_inf = { x = 2 y = 3 }
+					crown_inf = { x = 2 y = 4 }
+					
+					crown_inf = { x = 3 y = 0 }
+					crown_inf = { x = 3 y = 1 }
+					crown_inf = { x = 3 y = 2 }
+					crown_inf = { x = 3 y = 3 }
+					
+					crown_inf = { x = 4 y = 0 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+			
+			
+			
+
+units = {
+	division = {
+		name = "ジェントルマン"
+		location = 3957
+		division_template = "ジェントルマン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "ジェントルマン"
+		location = 3957
+		division_template = "ジェントルマン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "ジェントルマン"
+		location = 3957
+		division_template = "ジェントルマン"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "ルナ・インフェルノ"
+		location = 3957
+		division_template = "ルナ・インフェルノ"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "ルナ・インフェルノ"
+		location = 3957
+		division_template = "ルナ・インフェルノ"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "ルナ・インフェルノ"
+		location = 3957
+		division_template = "ルナ・インフェルノ"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "ルナ・インフェルノ"
+		location = 3957
+		division_template = "ルナ・インフェルノ"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "ルナ・インフェルノ"
+		location = 3957
+		division_template = "ルナ・インフェルノ"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "ルナ・インフェルノ"
+		location = 3957
+		division_template = "ルナ・インフェルノ"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "ルナ・インフェルノ"
+		location = 3957
+		division_template = "ルナ・インフェルノ"
+		start_experience_factor = 5
+	}
+}

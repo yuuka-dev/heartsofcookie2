@@ -1,0 +1,1904 @@
+technologies = {
+	
+######	ENG	
+	hensyuusya_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hensyuusya
+		}		
+	}
+	
+	hensyuusya_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hensyuusya2
+		}		
+	}
+	
+	
+	eng_artillery = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			eng_art
+		}		
+	}
+	
+	
+	eng_amphibious_tank_tt = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			eng_amphibious_tank
+		}		
+	}
+	
+	
+	eng_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			eng_inf
+		}		
+	}
+
+######	ITA	
+	alcpene_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			alcpene
+		}		
+	}
+	
+	
+	ita_artillery = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			ita_art
+		}		
+	}
+	
+	
+	ita_anti_air_armor = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			ita_antiair
+		}		
+	}
+	
+	
+	alcpene2_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			alcpene2
+		}		
+	}
+
+
+
+######	SOV	
+	kouhuku_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			kouhuku
+		}		
+	}
+	
+	
+	sov_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sov_inf
+		}		
+	}
+	
+	
+	shago_armor = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			shagohod
+		}		
+	}
+	
+	
+	
+	sov_amphibious_tank_tt = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sov_amphibious_tank
+		}		
+	}
+	
+	
+	sov_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sov_inf2
+		}		
+	}
+	
+	
+	
+######	GER
+	motorized_ger_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			motorized_ger
+		}		
+	}
+	
+	motorized_ger_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			motorized_ger2
+		}		
+	}
+	
+	
+	iwana_armor = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			iwana
+		}		
+	}
+	
+	
+	
+	ger_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			ger_inf
+		}		
+	}
+	
+	
+	ger_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			ger_inf2
+		}		
+	}
+	
+	azs_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			azs_inf
+		}		
+	}
+	
+	azs_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			azs_inf2
+		}		
+	}
+	
+	
+######	CHI PRC
+	chi_prc_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			chi_inf
+		}		
+	}
+	
+	
+	chi_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			chi_inf2
+		}		
+	}
+	
+	
+	chi_infantry3 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			chi_inf3
+		}		
+	}
+	
+	
+	
+######	PRC
+	prc_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			prc_inf
+		}		
+	}
+	
+	
+	prc_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			prc_inf2
+		}		
+	}
+	
+	
+	
+	
+######	JAP
+	jap_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			jap_inf
+		}		
+	}
+	
+	
+	jap_cavalry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			jap_cav
+		}		
+	}
+	
+	
+	jap_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			jap_inf2
+		}		
+	}
+	
+	jap_armor = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			jap_tank
+		}		
+	}
+	
+	
+	
+######	FRA
+	fra_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			fra_inf
+		}		
+	}
+	
+	fra_artillery = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			fra_art
+		}		
+	}
+	
+	
+	
+	fra_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			fra_inf2
+		}		
+	}
+	
+	
+	fra_infantry3 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			fra_inf3
+		}		
+	}
+	
+	
+######	YMN
+	ymn_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			ymn_inf
+		}		
+	}
+
+
+	ymn_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			ymn_inf2
+		}		
+	}	
+	
+	
+######	CAN
+	can_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			can_inf
+		}		
+	}	
+	
+	
+######	AUS
+	aus_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			aus_inf
+		}		
+	}
+	
+	
+	
+######	MAL
+	mal_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			mal_inf
+		}		
+	}
+	
+	
+######	USA
+	usa_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			usa_inf
+		}		
+	}
+	
+	usa_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			usa_inf2
+		}		
+	}
+	
+	usa_infantry3 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			usa_inf3
+		}		
+	}
+	
+	
+	usa_infantry4 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			usa_inf4
+		}		
+	}
+	
+	
+	usa_infantry5 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			usa_inf5
+		}		
+	}
+	
+	
+	usa_artillery = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			usa_art
+		}		
+	}
+	
+	
+	riba_armor = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			riba
+		}		
+	}
+	
+	
+	
+	
+######	BNK
+	bnk_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			bnk_inf
+		}		
+	}
+	
+	
+	bnk_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			bnk_inf2
+		}		
+	}
+	
+	
+	bnk_infantry3 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			bnk_inf3
+		}		
+	}
+	
+	bnk_infantry4 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			bnk_inf4
+		}		
+	}
+
+
+######	BRA
+	bra_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			bra_inf
+		}		
+	}
+	
+	bra_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			bra_inf2
+		}		
+	}
+	
+	bra_infantry3 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			bra_inf3
+		}		
+	}
+	
+	amazon_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			amazon_inf
+		}		
+	}
+	
+	
+	
+######	ROM
+	rom_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			rom_inf
+		}		
+	}
+	
+	rom_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			rom_inf2
+		}		
+	}
+	
+	
+######	POR
+	por_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			por_inf
+		}		
+	}
+	
+	
+######	SIA
+	sia_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sia_inf
+		}		
+	}
+	
+	
+	sia_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sia_inf2
+		}		
+	}	
+	
+	
+	
+######	TAN
+	tan_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			tan_inf
+		}		
+	}	
+	
+	
+######	KARATE
+	karate_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			karate
+		}		
+	}
+
+	karate_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			karate_2
+		}		
+	}	
+	
+	
+######	TUR
+	tur_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			tur_inf
+		}		
+	}
+	
+	tur_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			tur_inf2
+		}		
+	}
+	
+	tur_infantry3 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			tur_inf3
+		}		
+	}
+	
+	
+	tur_cavalry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			tur_cav
+		}		
+	}
+
+
+######	ISR
+	isr_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			isr_inf
+		}		
+	}	
+	
+	isr_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			isr_inf2
+		}		
+	}
+	
+	isr_infantry3 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			isr_inf3
+		}		
+	}
+	
+	
+	
+######	SWE
+	swe_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			swe_inf
+		}		
+	}	
+	
+	
+	
+	motorized_swe_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			motorized_swe
+		}		
+	}
+	
+	
+	
+######	HOL
+	remi_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			remi_inf
+		}		
+	}	
+	
+	
+	
+	hol_artillery = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hol_art
+		}		
+	}
+	
+	
+	
+	
+######	VEN
+	ven_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			ven_inf
+		}		
+	}	
+	
+	
+	
+	
+	
+	
+	sky_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sky_inf
+		}		
+	}	
+	
+	
+######	BEL
+	bel_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			bel_inf
+		}		
+	}		
+	
+
+
+######	CZE
+	cze_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			cze_inf
+		}		
+	}
+
+
+
+######	MEX
+	mex_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			mex_inf
+		}		
+	}
+	
+	mex_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			mex_inf2
+		}		
+	}
+
+
+######	SWI
+	swi_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			swi_inf
+		}		
+	}	
+
+
+
+
+######	VIN
+	vin_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			vin_inf
+		}		
+	}	
+
+
+
+######	DEN
+	den_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			den_inf
+		}		
+	}	
+
+	
+
+	
+	
+######	JNK
+	jnk_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			jnk_inf
+		}		
+	}
+	
+	
+	jnk_armord = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			jnk_arm
+		}		
+	}
+	
+######	LUX
+	lux_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			lux_inf
+		}		
+	}	
+	
+######	POL
+	pol_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			pol_inf
+		}		
+	}
+	
+	
+	pol_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			pol_inf2
+		}		
+	}
+	
+	
+	pol_infantry3 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			pol_inf3
+		}		
+	}
+	
+	
+######	HENT
+	hent_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hent_inf
+		}		
+	}
+
+
+	hent_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hent_inf2
+		}		
+	}
+
+
+	
+	
+	
+######	CROWN
+	crown_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			crown_inf
+		}		
+	}
+
+
+	crown_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			crown_inf2
+		}		
+	}
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+######	GENERIC
+
+
+
+
+	hohei_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf
+		}		
+	}
+	
+	
+	hohei_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf2
+		}		
+	}
+	
+	
+	hohei_infantry3 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf3
+		}		
+	}
+	
+	
+	hohei_infantry4 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf4
+		}		
+	}
+	
+	
+	hohei_infantry5 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf5
+		}		
+	}
+	
+	
+	hohei_infantry6 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf6
+		}		
+	}
+	
+	
+	hohei_infantry7 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf7
+		}		
+	}
+	
+	
+	hohei_infantry8 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf8
+		}		
+	}
+	
+	
+	hohei_infantry9 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf9
+		}		
+	}
+	
+	
+	hohei_infantry10 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf10
+		}		
+	}
+	
+	
+	hohei_infantry11 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf11
+		}		
+	}
+	
+	
+	hohei_infantry12 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			hohei_inf12
+		}		
+	}
+	
+	
+	sensya_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf
+		}		
+	}
+	
+	sensya_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf2
+		}		
+	}
+	
+	sensya_infantry3 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf3
+		}		
+	}
+	
+	sensya_infantry4 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf4
+		}		
+	}
+	
+	sensya_infantry5 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf5
+		}		
+	}
+	
+	sensya_infantry6 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf6
+		}		
+	}
+	
+	sensya_infantry7 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf7
+		}		
+	}
+	
+	sensya_infantry8 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf8
+		}		
+	}
+	
+	sensya_infantry9 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf9
+		}		
+	}
+	
+	sensya_infantry10 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf10
+		}		
+	}
+	
+	sensya_infantry11 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf11
+		}		
+	}
+	
+	sensya_infantry12 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sensya_inf12
+		}		
+	}
+	
+	
+	
+	
+	
+	
+	inm_infantry = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			inm_inf
+		}		
+	}
+	
+	
+	inm_infantry2 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			inm_inf2
+		}		
+	}
+	
+	
+	inm_infantry3 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			inm_inf3
+		}		
+	}
+	
+	inm_infantry4 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			inm_inf4
+		}		
+	}
+	
+	inm_infantry5 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			inm_inf5
+		}		
+	}
+	
+	inm_infantry6 = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			inm_inf6
+		}		
+	}
+	
+
+	
+##################################################################################################	
+	oshiro_boss = {
+		
+		allow = {
+			always = no
+		}
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			oshiro
+		}		
+	}
+	
+	
+	
+	
+}

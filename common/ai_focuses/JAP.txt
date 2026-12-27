@@ -1,0 +1,139 @@
+
+ai_historical_focus_list_JAP = {
+	ai_national_focuses = {
+		jap_oudou
+		JAP_liaison_conference_yaju
+		jap_oudou5
+		jap_oudou1
+		jap_oudou2
+		extra_tech_slot_yaju2
+		jap_oudou3
+		JAP_imperial_arsenals_yaju
+		jap_newoudou4
+		jap_newoudou11
+		jap_newoudou5
+		jap_newoudou6
+		JAP_intervene_in_china_yaju#13個目　GERと合わせる
+		jap_newoudou5
+		jap_newoudou6
+		JAP_national_defense_state_yaju
+		JAP_spiritual_mobilization_yaju
+		JAP_warrior_spirit_yaju
+		JAP_strengthen_the_divine_wind_yaju
+		yaju_old12
+		JAP_strike_south_doctrine_yaju
+		JAP_alliance_with_siam_yaju
+		JAP_non_aggression_pact_with_the_soviet_union_yaju
+		JAP_secure_the_philippines_yaju
+		JAP_strike_on_the_southern_resource_area_yaju
+		jap_newoudou18
+		jap_newoudou13
+		jap_newoudou21
+		jap_newoudou22
+		jap_newoudou23
+		jap_newoudou14
+		jap_newoudou15
+		jap_newoudou20
+	}
+}
+
+ai_focus_defense_JAP = {
+	research = {
+		defensive = 5.0	
+		radar_tech = 1.0
+		construction_tech = 2.0
+		artillery = 2.0
+	}
+}
+
+ai_focus_aggressive_JAP = {
+	research = {
+		offensive = 5.0
+		synth_resources = 1.0
+		motorized_equipment = 2.0
+		armor = 2.0
+	}
+}
+
+ai_focus_war_production_JAP = {
+	research = {
+		industry = 10.0
+		construction_tech = 2.0
+		electronics = 2.0
+		computing_tech = 2.0		
+	}
+}
+
+ai_focus_military_equipment_JAP = {
+	research = {
+		infantry_weapons = 50.0
+		infantry_tech = 15.0
+		artillery = 8.0
+		support_tech = 6.5
+	}
+}
+
+ai_focus_military_advancements_JAP = {
+	research = {
+		armor = 15.0
+		jet_technology = 5.0
+		land_doctrine = 100.0
+		HoC_land_doctrine = 100.0
+		rocketry = 7.5
+		radar_tech = 3.0
+		encryption_tech = 7.5
+		decryption_tech = 7.5
+		synth_resources = 3.0
+		motorized_equipment = 4.0
+		nuclear = 5.0
+		night_vision = 5.0
+	}
+}
+
+ai_focus_peaceful_JAP = {
+	research = {
+		industry = 15.0
+		construction_tech = 5.0
+		electronics = 10.0
+		computing_tech = 10.0
+	}
+}
+
+ai_focus_naval_JAP = {
+    research = {
+        naval_equipment = 5.0
+        naval_doctrine = 100.0
+        marine_tech = 20.0
+        dd_tech = 8.0
+        cl_tech = 5.0
+        ca_tech = 3.0
+        bc_tech = 5.0
+        bb_tech = 8.0
+        shbb_tech = 10.0
+        tp_tech = 5.0
+        cv_tech = 10.0
+        ss_tech = 8.0
+    }
+}
+
+ai_focus_naval_air_JAP = {
+	research = {
+		naval_air = 4.0
+		naval_bomber = 3.0
+	}
+}
+
+ai_focus_aviation_JAP = {
+	research = {
+		air_doctrine = 50.0
+		light_air = 4.0
+		light_fighter = 4.0
+		jet_technology = 1.0
+		cas_bomber = 2.0		
+		medium_air = 4.0
+		tactical_bomber = 5.0
+		heavy_air = 1.5
+		air_equipment = 5.0
+		para_tech = 10.0
+	}
+}

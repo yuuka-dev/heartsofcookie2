@@ -1,0 +1,43 @@
+state= {
+	id=315
+	name="STATE_315"
+	manpower = 28607919
+	resources={
+		steel=458
+		chromium=160
+		oil= 297
+		aluminium= 222
+	}
+	
+	state_category = megalopolis2
+
+	history= {
+		owner = CUB
+		buildings = {
+			infrastructure = 8
+			arms_factory = 10
+			industrial_complex = 3
+			dockyard = 15
+			air_base = 1
+			7622 = {
+				naval_base = 3
+			}
+			1550 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = CUB
+		victory_points = {
+			7622 5 
+		}
+		victory_points = {
+			7590 1
+		}
+
+	}
+	provinces={
+		1550 4476 4600 7451 7546 7590 7622 10374 10498 12347
+	}
+	
+	local_supplies=0.0
+}

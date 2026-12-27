@@ -1,0 +1,217 @@
+sia_jap_friend = {
+	enable = {
+		tag = SIA
+		SIA = { has_completed_focus = sia1_6_1 }
+	}
+	abort = {
+		always = no
+	}
+
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "JAP"
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"
+		value = 500
+	}	
+	
+}	
+
+
+sia_chi_friend = {
+	enable = {
+		tag = SIA
+		SIA = { has_completed_focus = sia1_7_1 }
+	}
+	abort = {
+		always = no
+	}
+
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "CHI"
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "CHI"
+		value = 500
+	}	
+	
+}	
+
+
+
+SIA_or_CHI_support = {
+	enable = {
+		OR = {
+		tag = USA
+		tag = FRA
+		tag = GER
+		tag = ENG
+		tag = ITA
+		tag = BRA
+		tag = SOV
+		}
+		has_war = no
+		SIA = { has_completed_focus = sia1_7_6 }
+	}
+
+	abort = {
+		OR = {
+			has_war = yes
+			has_war_with = SIA
+			has_war_with = CHI
+			}
+	}
+
+	ai_strategy = {
+		type = support
+		id = "SIA"
+		value = 100
+	}
+	
+	ai_strategy = {
+		type = support
+		id = "CHI"
+		value = 100
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = -75
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = light_armor
+		value = -25
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = medium_armor
+		value = -25
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = heavy_armor
+		value = -25
+	}
+}
+
+
+
+sia_raj_friend = {
+	enable = {
+		tag = RAJ
+		RAJ = { has_country_flag = ymn_sia }
+	}
+	abort = {
+		has_war_with = RAJ
+	}
+
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "SIA"
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "SIA"
+		value = 500
+	}	
+	
+}
+
+
+sia_vin_friend = {
+	enable = {
+		tag = VIN
+		VIN = { has_country_flag = midocya_sia }
+	}
+	abort = {
+		has_war_with = VIN
+	}
+
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "SIA"
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "SIA"
+		value = 500
+	}	
+	
+}	
+
+
+chi_sia_friend = {
+	enable = {
+		tag = SIA
+		SIA = { has_completed_focus = sia2_3_1 }
+	}
+	abort = {
+		has_war_with = PRC
+	}
+
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "PRC"
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "PRC"
+		value = 500
+	}	
+	
+}	
+
+
+chi_sia_friend = {
+	enable = {
+		tag = SIA
+		SIA = { has_completed_focus = sia2_3_2 }
+	}
+	abort = {
+		has_war_with = JAP
+	}
+
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "JAP"
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"
+		value = 500
+	}	
+	
+}		

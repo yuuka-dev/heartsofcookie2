@@ -1,0 +1,151 @@
+music_station = "ITAsong"
+
+
+music = {
+	song = "クレイジーサイコレズ戦神社"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "CrAzypsychoLesbian神社"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "Super Psycho Love"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "Bella Ciao☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "ベリーダンスしながらあたまわるわる"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "こんなものこんなダブステップなんて"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Highcharge Divolt☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Kubotite Umainer"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "クッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "クッキーマウスマーチVSボッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "マイドアリンダンス"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Receive_and_Bite_You"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}

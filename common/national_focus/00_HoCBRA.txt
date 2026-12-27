@@ -1,0 +1,5366 @@
+focus_tree = {
+	id = newjoker_focus
+
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = BRA
+		}
+	}
+	
+	default = no
+
+	focus = {
+		id = bra_kaihatu_1#新たな国家
+		icon = GFX_goal_generic_production
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		#relative_position_id = ITA_ICG10
+		x = 5
+		y = 0
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 100
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = bra_kaihatu_2#新たな国家
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = bra_kaihatu_1 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_1
+		x = -3
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_kaihatu_3#新たな国家
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = bra_kaihatu_1 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_1
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_kaihatu_4#新たな国家
+		icon = GFX_goal_generic_construct_civilian
+		prerequisite = { focus = bra_kaihatu_1 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_1
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 1
+				category = industry
+			}
+			500 = { add_resource = { type = oil amount = 20 }}
+			500 = { add_resource = { type = rubber amount = 55 }}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_kaihatu_5#新たな国家
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = bra_kaihatu_1 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_1
+		x = 3
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = ENG
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = FRA
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = COL
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = VEN
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 4
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+		}
+	}
+	
+	focus = {
+		id = bra_kaihatu_6#新たな国家
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = bra_kaihatu_2 focus = bra_kaihatu_3 focus = bra_kaihatu_4 focus = bra_kaihatu_5}
+		mutually_exclusive = { focus = bra_kaihatu_7 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_2
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	
+	focus = {
+		id = bra_kaihatu_7#新たな国家
+		text = secret_weapons_mob
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = bra_kaihatu_2 focus = bra_kaihatu_3 focus = bra_kaihatu_4 focus = bra_kaihatu_5}
+		mutually_exclusive = { focus = bra_kaihatu_6 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_4
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = bra_kaihatu_8#新たな国家
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = bra_kaihatu_6 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_6
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_kaihatu_8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_kaihatu_9#新たな国家
+		icon = GFX_goal_generic_position_armies
+		prerequisite = { focus = bra_kaihatu_8 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_8
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			air_experience = 50
+			add_tech_bonus = {
+				name = radar_focus
+				bonus = 1
+				uses = 3
+				category = radar_tech
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_kaihatu_10#新たな国家
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = bra_kaihatu_9 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_9
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = GER_mz6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_kaihatu_11#新たな国家
+		icon = GFX_goal_generic_construction
+		prerequisite = { focus = bra_kaihatu_9 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_9
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_kaihatu_11
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_kaihatu_12#新たな国家
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = bra_kaihatu_7 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_7
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_kaihatu_13#新たな国家
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = bra_kaihatu_12 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_12
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = industrial_complex
+					level = 7
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = industrial_complex
+					level = 7
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = industrial_complex
+					level = 7
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_kaihatu_14#新たな国家
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = bra_kaihatu_13 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_13
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	
+	focus = {
+		id = bra_kaihatu_15#新たな国家
+		icon = GFX_goal_joker1
+		prerequisite = { focus = bra_kaihatu_13 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_13
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 5
+			add_building_construction = {
+				type = air_base
+				level = 5
+				instant_build = yes
+				}
+			}
+			every_owned_state = {add_extra_state_shared_building_slots = 5
+			add_building_construction = {
+				type = anti_air_building
+				level = 5
+				instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_kaihatu_16#新たな国家
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = bra_kaihatu_13 focus = bra_kaihatu_9}
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_13
+		x = -3
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = bra_kaihatu_17#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker5
+		prerequisite = { focus = bra_kaihatu_16 }
+		#mutually_exclusive = { focus = bnk_com_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_kaihatu_16
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_kaihatu_17
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	
+########################################
+
+
+
+	focus = {
+		id = bra_midori_1#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker6
+		#prerequisite = { focus = bra_kaihatu_16 }
+		mutually_exclusive = { focus = bra_ryuga_1 }
+		available = {
+			NOT = { has_war_with = VIN }
+			country_exists = VIN
+			VIN = { has_government = communism }
+		}
+		bypass = {
+		}
+		#relative_position_id = bra_kaihatu_16
+		x = 20
+		y = 0
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 150
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = bra_midori_2#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		prerequisite = { focus = bra_midori_1 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_1
+		x = -2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_midori_2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_midori_3#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_demand_sudetenland
+		prerequisite = { focus = bra_midori_1 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_1
+		x = -4
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_midori_3
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_midori_4#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_build_airforce
+		prerequisite = { focus = bra_midori_1 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_1
+		x = -7
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_midori_4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_midori_5#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = bra_midori_2 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_2
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_midori_6#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = { focus = bra_midori_5 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_5
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_midori_6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_midori_7#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = bra_midori_5 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_5
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_midori_7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_midori_8#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = bra_midori_6 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_6
+		x = -3
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 2
+				uses = 3
+				category = artillery
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_midori_9#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = bra_midori_6 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_6
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_midori_9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_midori_10#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = bra_midori_8 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_8
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_midori_10
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_midori_11#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = { focus = bra_midori_8 focus = bra_midori_9 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_8
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_midori_11
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_midori_12#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_axis_build_infantry
+		prerequisite = { focus = bra_midori_7 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_7
+		x = 3
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_midori_12
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_midori_13#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_build_tank
+		prerequisite = { focus = bra_midori_7 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_7
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_midori_13
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_midori_14#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_RAJ_indian_gurkhas
+		prerequisite = { focus = bra_midori_12 focus = bra_midori_13 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_12
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			remove_ideas = bra_midori_2
+			add_ideas = bra_midori_14
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_midori_15#新たな国家
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = bra_midori_9 focus = bra_midori_13 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_9
+		x = 2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	
+	focus = {
+		id = bra_midori_16#新たな国家
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = bra_midori_4 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_4
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_midori_17#新たな国家
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = bra_midori_4 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_4
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = cas_bomber
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_midori_18#新たな国家
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = { focus = bra_midori_16 focus = bra_midori_17 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_16
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = bra_midori_19#新たな国家
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = bra_midori_3 }
+		#mutually_exclusive = { focus = bra_buki_2 }
+		available = {
+			VIN = { has_war_with = JAP }
+			VIN = { has_government = communism }
+			PRC = { is_in_faction_with = CHI }
+			PRU = { is_in_faction_with = BRA }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_midori_3
+		x = 0
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = JAP}	
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+######################################	
+	
+	
+	focus = {
+		id = bra_ryuga_1#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker4
+		#prerequisite = { focus = bra_kaihatu_16 }
+		mutually_exclusive = { focus = bra_midori_1 }
+		available = {
+			IRE = { is_in_faction_with = BRA }
+			
+		}
+		bypass = {
+		}
+		#relative_position_id = bra_kaihatu_16
+		x = 22
+		y = 0
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+			add_tech_bonus = {
+				name = air_doc_bonus
+				bonus = 1
+				uses = 1
+				category = air_doctrine
+			}
+			add_tech_bonus = {
+				name = land_doc_bonus
+				bonus = 1
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_2#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_prc_infiltration
+		prerequisite = { focus = bra_ryuga_1 }
+		#mutually_exclusive = { focus = bra_midori_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_1
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = syoutaihumei_bra
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_3#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_jap_spiritual_mobilization
+		prerequisite = { focus = bra_ryuga_1 }
+		#mutually_exclusive = { focus = bra_midori_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_1
+		x = 2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_ryuga_3
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_ryuga_4#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = bra_ryuga_1 }
+		#mutually_exclusive = { focus = bra_midori_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_1
+		x = 4
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = air_doc_bonus
+				bonus = 2
+				uses = 2
+				category = air_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_ryuga_5#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = bra_ryuga_1 }
+		#mutually_exclusive = { focus = bra_midori_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_1
+		x = 6
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = dockyard
+					level = 10
+					instant_build = yes
+					}
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_6#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = bra_ryuga_2 }
+		#mutually_exclusive = { focus = bra_midori_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_2
+		x = -2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_ryuga_6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_7#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_continuous_armor_production
+		prerequisite = { focus = bra_ryuga_2 }
+		#mutually_exclusive = { focus = bra_midori_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_2
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_ryuga_7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_8#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = bra_ryuga_6  focus = bra_ryuga_7 }
+		#mutually_exclusive = { focus = bra_midori_1 }
+		available = {
+			controls_state = 500
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_6
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			hidden_effect = { 
+				load_oob = itten_bra500
+				}
+			custom_effect_tooltip = joker_shidan
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_9#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_hol_united_netherlands
+		prerequisite = { focus = bra_ryuga_3 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_3
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_ouja
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_10#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = bra_ryuga_4 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_4
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_ryuga_10
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_11#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = { focus = bra_ryuga_10 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_10
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_ryuga_11
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_ryuga_12#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_air_naval_bomber
+		prerequisite = { focus = bra_ryuga_10 focus = bra_ryuga_15 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_10
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_ryuga_12
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_13#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = { focus = bra_ryuga_11 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_11
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			set_rule = {
+				can_use_kamikaze_pilots = yes
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_14#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_continuous_air_production
+		prerequisite = { focus = bra_ryuga_11 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_11
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_ryuga_14
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_15#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_continuous_naval_production
+		prerequisite = { focus = bra_ryuga_5 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_5
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_ryuga_15
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_16#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = bra_ryuga_5 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_5
+		x = 2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = naval_doc_bonus
+				bonus = 2
+				uses = 2
+				category = naval_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_ryuga_17#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_navy_anti_submarine
+		prerequisite = { focus = bra_ryuga_16 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_16
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_ryuga_17
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_ryuga_18#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = bra_ryuga_16 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_16
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			navy_experience = 25
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.5
+				ahead_reduction = 2
+				uses = 2
+				category = bc_tech
+				category = bb_tech
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_19#新たな国家
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = bra_ryuga_17 }
+		prerequisite = { focus = bra_ryuga_18 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_17
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	
+	focus = {
+		id = bra_ryuga_20#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_navy_carrier
+		prerequisite = { focus = bra_ryuga_19 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_19
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			navy_experience = 25
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cv_tech
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_ryuga_21#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_navy_cruiser
+		prerequisite = { focus = bra_ryuga_19 }
+		#mutually_exclusive = { focus = bra_midori_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_ryuga_19
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_ryuga_21
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+
+		
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+##################################################################################
+
+
+
+
+	focus = {
+		id = bra_joker_1#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker3
+		#prerequisite = { focus = bra_kaihatu_16 }
+		mutually_exclusive = { focus = bra_myourenji_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		#relative_position_id = bra_kaihatu_16
+		x = 44
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+			set_global_flag = nanbei_arasoi
+			#hidden_effect = {
+			#	USA = { country_event = { id = new_bra.34 } }
+			#	}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	
+	focus = {
+		id = bra_joker_2#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker7
+		#prerequisite = { focus = bra_kaihatu_16 }
+		mutually_exclusive = { focus = bra_joker_3 }
+		available = {
+			has_completed_focus = bra_joker_1
+			country_exists = PRU
+			NOT = { has_war_with = PRU }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_1
+		x = -8
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			PRU = { country_event = { id = new_bra.1 days = 1 } }
+			
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = bra_joker_3#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_aniki
+		#prerequisite = { focus = bra_kaihatu_16 }
+		mutually_exclusive = { focus = bra_joker_2 }
+		available = {
+			has_completed_focus = bra_joker_1
+			country_exists = USA
+			NOT = { has_war_with = USA }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_1
+		x = -6
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			USA = { country_event = { id = new_bra.4 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = bra_joker_4#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = bra_joker_1 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_1
+		x = -2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_joker_4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_5#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_hol_gateway_to_europe
+		prerequisite = { focus = bra_joker_1 }
+		#mutually_exclusive = { focus = bra_joker_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_1
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			army_experience = 100
+			air_experience = 75
+			navy_experience = 75
+			add_timed_idea = {idea = hard_work_sp days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_6#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = bra_joker_1 }
+		#mutually_exclusive = { focus = bra_joker_3 }
+		available = {
+			country_exists = BOL
+		}
+		bypass = {
+			OR = {
+			NOT = { country_exists = BOL }
+			has_war_with = BOL
+			}
+		}
+		relative_position_id = bra_joker_1
+		x = 2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			BOL = { country_event = { id = new_bra.7 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_7#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker1
+		prerequisite = { focus = bra_joker_4 }
+		prerequisite = { focus = bra_joker_5 }
+		prerequisite = { focus = bra_joker_6 }
+		#mutually_exclusive = { focus = bra_joker_3 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_5
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_joker_7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = bra_joker_8#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker3
+		prerequisite = { focus = bra_joker_7 }
+		mutually_exclusive = { focus = bra_joker_9 }
+		available = {
+			IRE = { is_in_faction_with = BRA }
+			NOT = { has_war_with = GER } 
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_7
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 350
+			IRE = { diplomatic_relation = {
+				country = HOL
+				relation = guarantee
+				active = no }
+			}
+			
+		IRE = { diplomatic_relation = {
+				country = BEL
+				relation = guarantee
+				active = no }
+			}	
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_9#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker2
+		prerequisite = { focus = bra_joker_7 }
+		mutually_exclusive = { focus = bra_joker_8 }
+		available = {
+			IRE = { is_in_faction_with = BRA }
+			NOT = { has_war_with = GER }
+			BEL = { is_in_faction = no }
+			HOL = { is_in_faction = no }
+			is_faction_leader = yes
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_7
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 350
+			BEL = { country_event = { id = new_bra.35 days = 1 } }
+			HOL = { country_event = { id = new_bra.23 days = 2 } }
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = bra_joker_10#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = bra_joker_2 }
+		#mutually_exclusive = { focus = bra_joker_8 }
+		available = {
+			has_country_flag = SSRHM_OK
+			NOT = { has_war_with = PRU }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_2
+		x = 0
+		y = 3
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sov_highpower
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_11#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = { focus = bra_joker_3 }
+		#mutually_exclusive = { focus = bra_joker_8 }
+		available = {
+			has_country_flag = RETEI_OK
+			NOT = { has_war_with = USA }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_3
+		x = 0
+		y = 3
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = kindaika
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_12#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = bra_joker_8 }
+		#mutually_exclusive = { focus = bra_joker_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_8
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_joker_12
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_13#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_wolf_pack
+		prerequisite = { focus = bra_joker_8 }
+		#mutually_exclusive = { focus = bra_joker_8 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_8
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_joker_13
+			hidden_effect = {
+				if = {
+					limit = { not = { has_dlc = "Man the Guns" } }
+				set_naval_oob = "BRA_nf_submarin_lagasy"
+				}
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+				set_naval_oob = "BRA_nf_submarin"
+				}
+			}
+			custom_effect_tooltip = BRA_NAVY
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_joker_14#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_strike_at_democracy3
+		prerequisite = { focus = bra_joker_10}
+		prerequisite = { focus = bra_joker_16}
+		mutually_exclusive = { focus = bra_joker_15 }
+		available = {
+			has_country_flag = SSRHM_OK
+			country_exists = USA
+		}
+		bypass = {
+			has_war_with = USA
+		}
+		relative_position_id = bra_joker_10
+		x = 0
+		y = 3
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = USA}
+			clr_country_flag = bra_jikkou
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+		focus = {
+		id = bra_joker_15#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_chi_mission_to_the_us
+		prerequisite = { focus = bra_joker_11}
+		prerequisite = { focus = bra_joker_16}
+		mutually_exclusive = { focus = bra_joker_14 }
+		available = {
+			has_country_flag = RETEI_OK
+			NOT = { has_war_with = USA }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_11
+		x = 0
+		y = 3
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			USA = { country_event = { id = new_bra.10 days = 2 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_16#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = bra_joker_12 focus = bra_joker_13}
+		#mutually_exclusive = { focus = bra_joker_14 }
+		available = {
+			IRE = { is_in_faction_with = BRA }
+		}
+		bypass = {
+			IRE = { NOT = { is_in_faction_with = BRA } }
+		}
+		relative_position_id = bra_joker_12
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			IRE = { country_event = { id = new_bra.12 days = 1 } }
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+			add_timed_idea = {idea = gyokusai_sp days = 60}
+			add_manpower = 400000
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_17#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = bra_joker_12 focus = bra_joker_13}
+		#mutually_exclusive = { focus = bra_joker_14 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_12
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = bra_joker_17 days = 270}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_18#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker8
+		prerequisite = { focus = bra_joker_17 }
+		mutually_exclusive = { focus = bra_joker_19 }
+		available = {
+			country_exists = VEN
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_17
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = -150
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_19#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_self_management
+		prerequisite = { focus = bra_joker_17 }
+		mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			country_exists = VEN
+			NOT = { has_war_with = VEN }
+			VEN = { has_government = fascism }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_17
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			VEN = { country_event = { id = new_bra.13 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = bra_joker_20#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_secret_rearmament
+		prerequisite = { focus = bra_joker_18 }
+		#mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			country_exists = VEN
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = VEN }
+				has_war_with = VEN
+				}
+		}
+		relative_position_id = bra_joker_18
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = VEN}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_21#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_mex_privatisation
+		prerequisite = { focus = bra_joker_19 }
+		#mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			country_exists = VEN
+		}
+		bypass = {
+			NOT = { country_exists = VEN }
+		}
+		relative_position_id = bra_joker_19
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			VEN = { country_event = { id = new_bra.14 days = 1 } }
+			add_timed_idea = {idea = kenkyuu days = 90}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_22#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_france
+		prerequisite = { focus = bra_joker_20 focus = bra_joker_21}
+		#mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			country_exists = FRA
+			FRA = { NOT = { is_in_faction_with = BRA } }
+		}
+		bypass = {
+			OR = {
+			FRA = { is_in_faction_with = BRA }
+			has_war_with = FRA
+			FRA = { NOT = { controls_state = 310 } }
+			}
+		}
+		relative_position_id = bra_joker_20
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			FRA = { country_event = { id = new_bra.15 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_23#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = bra_joker_20 focus = bra_joker_21}
+		#mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			country_exists = ENG
+			ENG = { NOT = { is_in_faction_with = BRA } }
+		}
+		bypass = {
+			OR = {
+			ENG = { is_in_faction_with = BRA }
+			has_war_with = ENG
+			ENG = { NOT = { controls_state = 687 } }
+			}
+		}
+		relative_position_id = bra_joker_20
+		x = 2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			ENG = { country_event = { id = new_bra.18 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_24#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_eng_ast
+		prerequisite = { focus = bra_joker_23  focus = bra_joker_22 }
+		#mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			country_exists = AST
+			ENG = { has_war = yes }
+		}
+		bypass = {
+			OR = {
+			NOT = { country_exists = AST }
+			has_war_with = AST
+			}
+		}
+		relative_position_id = bra_joker_23
+		x = -1
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = AST}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	
+	focus = {
+		id = bra_joker_28#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_home_defense
+		prerequisite = { focus = bra_joker_24 }
+		#mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_24
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = bra_joker_28 days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_joker_31#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = bra_joker_14 }
+		#mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			CUB = { has_government = communism }
+			MEX = { has_government = communism }
+			CUB = { is_in_faction_with = MEX }
+				CUB = { has_war_with = USA }
+				MEX = { has_war_with = USA }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_14
+		x = -5
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			CUB = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = CUB modifier = nakayoshi }
+				
+				hidden_effect = { 
+				if = { limit = { BRA = { is_ai = yes } }
+					MEX = { give_military_access = BRA }
+					CUB = { give_military_access = BRA }
+					}
+				}
+			
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_32#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_tfv_generic_tech_sharing
+		prerequisite = { focus = bra_joker_31 }
+		#mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			country_exists = CUB
+			CUB = { has_government = communism }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_31
+		x = -1
+		y = 1
+		cost = 4
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = aquacrush days = 365}
+			CUB = { country_event = { id = new_bra.21 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_33#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = bra_joker_31 }
+		#mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			country_exists = CUB
+			CUB = { has_government = communism }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_31
+		x = 1
+		y = 1
+		cost = 4
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+			CUB = { country_event = { id = new_bra.22 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_34#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = { focus = bra_joker_32 }
+		prerequisite = { focus = bra_joker_33 }
+		#mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			CUB = { has_government = communism }
+			MEX = { has_government = communism }
+			CUB = { is_in_faction_with = MEX }
+			OR = {
+				CUB = { has_war_with = USA }
+				MEX = { has_war_with = USA }
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_32
+		x = 1
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			BRA = { add_timed_idea = {idea = gyokusai_sp days = 100} }
+			MEX = { add_timed_idea = {idea = gyokusai_sp days = 100} }
+			CUB = { add_timed_idea = {idea = gyokusai_sp days = 100} }
+			BRA = { add_timed_idea = {idea = sisyu_sp days = 100} }
+			MEX = { add_timed_idea = {idea = sisyu_sp days = 100} }
+			CUB = { add_timed_idea = {idea = sisyu_sp days = 100} }
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_35#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_wolf_pack
+		prerequisite = { focus = bra_joker_14 }
+		#mutually_exclusive = { focus = bra_joker_18 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_14
+		x = -1
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = bra_joker_28 days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_36#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = bra_joker_35 }
+		mutually_exclusive = { focus = bra_joker_37 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_35
+		x = -1
+		y = 1
+		cost = 8
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			
+			custom_effect_tooltip = bra_vs_usa
+		
+			hidden_effect = {
+			BRA = {
+				if = { limit = { check_variable = { bra_point > 1499 } }#ブラジル勝ち
+					country_event = { id = new_bra.30 days = 1 }
+					}
+				else = {
+					USA = { country_event = { id = new_bra.28 days = 1 } }
+						}
+					}
+				}
+			}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		}
+	
+	
+	
+	focus = {
+		id = bra_joker_37#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = bra_joker_35 }
+		mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_35
+		x = 1
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+		URG = { if = { limit = { USA = { has_guaranteed = URG } } 
+			BRA = { declare_war_on = {type = annex_everything target = URG} }
+				}
+			}
+		ARG = { if = { limit = { USA = { has_guaranteed = ARG } } 
+			BRA = { declare_war_on = {type = annex_everything target = ARG} }
+				}
+			}
+		PAR = { if = { limit = { USA = { has_guaranteed = PAR } } 
+			BRA = { declare_war_on = {type = annex_everything target = PAR} }
+				}
+			}
+		CHL = { if = { limit = { USA = { has_guaranteed = CHL } } 
+			BRA = { declare_war_on = {type = annex_everything target = CHL} }
+				}
+			}
+		BOL = { if = { limit = { USA = { has_guaranteed = BOL } } 
+			BRA = { declare_war_on = {type = annex_everything target = BOL} }
+				}
+			}
+		PRU = { if = { limit = { USA = { has_guaranteed = PRU } } 
+			BRA = { declare_war_on = {type = annex_everything target = PRU} }
+				}
+			}
+		ECU = { if = { limit = { USA = { has_guaranteed = ECU } } 
+			BRA = { declare_war_on = {type = annex_everything target = ECU} }
+				}
+			}
+		COL = { if = { limit = { USA = { has_guaranteed = COL } } 
+			BRA = { declare_war_on = {type = annex_everything target = COL} }
+				}
+			}
+		VEN = { if = { limit = { USA = { has_guaranteed = VEN } } 
+			BRA = { declare_war_on = {type = annex_everything target = VEN} }
+				}
+			}
+			
+			remove_ideas = bra_hetakuso
+			add_timed_idea = {idea = bra_hetakuso days = 40}
+			
+			create_country_leader = {
+					name = "BRA_JOKER"
+					desc = "POLITICS_JOSIP_BROZ_TITO_DESC"
+					picture = "joker7.dds"
+					expire = "1965.1.1"
+					ideology = fascism_ideology
+					traits = {
+						joker_god
+						}
+					}
+			
+			
+			
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_38#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = bra_joker_36 focus = bra_joker_37 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_36
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_god days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_joker_43#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = bra_joker_15 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			country_exists = USA
+			NOT = { has_war_with = USA }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_15
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	
+	
+	focus = {
+		id = bra_joker_44#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = bra_joker_43 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_43
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 250
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = bra_joker_45#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_germany
+		prerequisite = { focus = bra_joker_44 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			country_exists = GER
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_44
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = GER}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = bra_joker_46#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_japan
+		prerequisite = { focus = bra_joker_44 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			country_exists = JAP
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_44
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = JAP}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+###############################################################################	
+	focus = {
+		id = bra_joker_47#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_chi_british_cooperation
+		prerequisite = { focus = bra_joker_9 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_9
+		x = -2
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			ENG = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = ENG modifier = nakayoshi }
+			#CUB = { country_event = { id = new_bra.22 days = 1 } }
+			remove_ideas = bra_hetakuso
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_48#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_support_the_left_right
+		prerequisite = { focus = bra_joker_9 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_9
+		x = 1
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			GER = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = GER modifier = daikirai }
+			ITA = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = ITA modifier = daikirai }
+			TUR = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = TUR modifier = daikirai }
+			POR = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = POR modifier = daikirai }
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_49#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_chi_flying_tigers
+		prerequisite = { focus = bra_joker_47 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_47
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = ENG_tis9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_joker_50#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_eng_expose_the_belly_of_the_bear
+		prerequisite = { focus = bra_joker_47 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_47
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = teppeki
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_joker_51#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_eng_move_to_secure_the_dominions
+		prerequisite = { focus = bra_joker_9 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_9
+		x = 4
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = closed_economy2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_52#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_mexico
+		prerequisite = { focus = bra_joker_51 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			MEX = { is_in_faction = no }
+			MEX = { NOT = { has_government = communism } }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_51
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = MEX}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_53#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_eng_imperial_federation
+		prerequisite = { focus = bra_joker_51 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_51
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = kougeki_bra
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_joker_54#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = bra_joker_48 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_48
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_joker_54
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_55#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_germany
+		prerequisite = { focus = bra_joker_54 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			country_exists = GER
+			GER = { has_government = fascism }
+		}
+		bypass = {
+			OR = {
+			has_war_with = GER
+			NOT = { country_exists = GER }
+			}
+		}
+		relative_position_id = bra_joker_54
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = GER}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = bra_joker_56#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_prc_agrarian_socialism
+		prerequisite = { focus = bra_joker_54 }
+		mutually_exclusive = { focus = bra_joker_57 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_54
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 350
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_57#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_ger_bulwark_against_bolshevism
+		prerequisite = { focus = bra_joker_54 }
+		mutually_exclusive = { focus = bra_joker_56 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_54
+		x = 5
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			SOV = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = SOV modifier = daikirai }
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_58#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_chi_reach_out_to_france
+		prerequisite = { focus = bra_joker_55 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			country_exists = FRA
+			NOT = { has_war_with = FRA }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_55
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = hsihtr days = 270}
+			add_timed_idea = {idea = gunhsi days = 270}
+			FRA = { country_event = { id = new_bra.26 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_59#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_chi_british_cooperation
+		prerequisite = { focus = bra_joker_55 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_55
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = ika days = 270}
+			add_timed_idea = {idea = tis days = 270}
+			ENG = { country_event = { id = new_bra.26 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_60#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = bra_joker_58 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_58
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_joker_60
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_61#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = bra_joker_59 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_59
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = bra_joker_62#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = bra_joker_56 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_56
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			JAP = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = JAP modifier = daikirai }
+			RAJ = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = RAJ modifier = daikirai }
+			MAN = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = MAN modifier = daikirai }
+			MEN = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = MEN modifier = daikirai }
+		}
+	}
+	
+	
+	focus = {
+		id = bra_joker_63#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_chi_collaboration_with_the_japanese
+		prerequisite = { focus = bra_joker_57 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			country_exists = JAP
+			NOT = { has_war_with = JAP }
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_57
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			JAP = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = JAP modifier = nakayoshi }
+			JAP = {
+				add_ai_strategy = {
+					type = alliance
+					id = BRA
+					value = 75
+					}
+				add_ai_strategy = {
+					type = befriend
+					id = BRA
+					value = 75
+					}
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_64#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_usa_focus_on_asia
+		prerequisite = { focus = bra_joker_62 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_62
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_joker_28
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_65#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_japan
+		prerequisite = { focus = bra_joker_64 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			country_exists = JAP
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_64
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = JAP}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_66#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_army_tanks2
+		prerequisite = { focus = bra_joker_64 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_64
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			remove_ideas = bra_joker_4
+			add_ideas = bra_joker_66
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_67#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = { focus = bra_joker_63 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			country_exists = JAP
+			country_exists = SOV
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = JAP }
+				NOT = { country_exists = SOV }
+				JAP = { has_war_with = SOV }
+				JAP = { is_ai = no }
+				}
+		}
+		relative_position_id = bra_joker_63
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			JAP = {
+				add_ai_strategy = {
+					type = antagonize
+					id = SOV
+					value = 75
+					}
+				add_ai_strategy = {
+					type = declare_war
+					id = SOV
+					value = 75
+					}
+				}
+			custom_effect_tooltip = JAP_SOV_BRA
+		}
+	}
+	
+	
+	focus = {
+		id = bra_joker_68#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_soviet
+		prerequisite = { focus = bra_joker_67 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			country_exists = SOV
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_67
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = SOV}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_69#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_rom_handle_king
+		prerequisite = { focus = bra_joker_56 focus = bra_joker_57 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			HOL = { is_in_faction_with = BRA }
+			country_exists = HOL
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_56
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			HOL = { country_event = { id = new_bra.27 days = 1 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_70#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_continuous_restrict_freedom
+		prerequisite = { focus = bra_joker_69 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			HOL = { is_in_faction_with = BRA }
+			country_exists = HOL
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_69
+		x = 0
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			HOL = { add_ideas = nagative_hol }
+			add_ideas = nagative_hol2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_71#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_continuous_def_against_influence
+		prerequisite = { focus = bra_joker_70 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_70
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			if = { limit = { difficulty > 3 BRA = { is_ai = yes } }
+						create_country_leader = {
+							name = "BRA_JOKER"
+							desc = ""
+							#picture = "joker_veryhard.dds"
+							picture = "GFX_joker"
+							expire = "1965.1.1"
+							ideology = fascism_ideology
+							traits = {
+								bra_veryhard joker_god
+								}
+										}
+				}
+				else = {
+				create_country_leader = {
+					name = "BRA_JOKER"
+					desc = "POLITICS_JOSIP_BROZ_TITO_DESC"
+					picture = "joker7.dds"
+					expire = "1965.1.1"
+					ideology = fascism_ideology
+					traits = {
+						joker_god
+						}
+					}
+				}
+				hidden_effect = {
+				country_event = { id = h_weapon.1 }
+				}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_72#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = bra_joker_71 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_71
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = TUR}
+			create_wargoal = {type = annex_everything target = ISR}
+			create_wargoal = {type = annex_everything target = BNK}	
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = bra_joker_73#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = bra_joker_71 }
+		#mutually_exclusive = { focus = bra_joker_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_71
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = USA}	
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	
+	
+	
+	
+	focus = {
+		id = bra_joker_74#新たな国家
+		text = bra_joker_36
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = bra_joker_73 }
+		mutually_exclusive = { focus = bra_joker_75 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_73
+		x = -1
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			
+			custom_effect_tooltip = bra_vs_usa
+		
+			hidden_effect = {
+			BRA = {
+				if = { limit = { check_variable = { bra_point > 50 } }#ブラジル勝ち
+					country_event = { id = new_bra.30 days = 1 }
+					}
+				else = {
+					USA = { country_event = { id = new_bra.28 days = 1 } }
+						}
+					}
+				}
+			}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		}
+	
+	
+	
+	focus = {
+		id = bra_joker_75#新たな国家
+		text = bra_joker_37
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = bra_joker_73 }
+		mutually_exclusive = { focus = bra_joker_74 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_joker_73
+		x = 1
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+		URG = { if = { limit = { USA = { has_guaranteed = URG } } 
+			BRA = { declare_war_on = {type = annex_everything target = URG} }
+				}
+			}
+		ARG = { if = { limit = { USA = { has_guaranteed = ARG } } 
+			BRA = { declare_war_on = {type = annex_everything target = ARG} }
+				}
+			}
+		PAR = { if = { limit = { USA = { has_guaranteed = PAR } } 
+			BRA = { declare_war_on = {type = annex_everything target = PAR} }
+				}
+			}
+		CHL = { if = { limit = { USA = { has_guaranteed = CHL } } 
+			BRA = { declare_war_on = {type = annex_everything target = CHL} }
+				}
+			}
+		BOL = { if = { limit = { USA = { has_guaranteed = BOL } } 
+			BRA = { declare_war_on = {type = annex_everything target = BOL} }
+				}
+			}
+		PRU = { if = { limit = { USA = { has_guaranteed = PRU } } 
+			BRA = { declare_war_on = {type = annex_everything target = PRU} }
+				}
+			}
+		ECU = { if = { limit = { USA = { has_guaranteed = ECU } } 
+			BRA = { declare_war_on = {type = annex_everything target = ECU} }
+				}
+			}
+		COL = { if = { limit = { USA = { has_guaranteed = COL } } 
+			BRA = { declare_war_on = {type = annex_everything target = COL} }
+				}
+			}
+		VEN = { if = { limit = { USA = { has_guaranteed = VEN } } 
+			BRA = { declare_war_on = {type = annex_everything target = VEN} }
+				}
+			}
+			
+			
+			
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+
+########################################
+
+
+
+	focus = {
+		id = bra_myourenji_1#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker9
+		#prerequisite = { focus = bra_kaihatu_16 }
+		mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		#relative_position_id = bra_kaihatu_16
+		x = 70
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+				dismantle_faction = yes
+				add_political_power = 400
+				add_stability = -0.50
+				add_war_support = -0.10
+				create_country_leader = {
+					name = "BRA_MYOURENJI_JOKER"
+					desc = "POLITICS_JOSIP_BROZ_TITO_DESC"
+					picture = "joker4.dds"
+					expire = "1965.1.1"
+					ideology = fascism_ideology
+					traits = {
+						joker
+						}
+					}
+					
+				hidden_effect = {
+				country_event = { id = h_weapon.1 }
+				}
+				remove_ideas = bra_hetakuso
+				
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_2#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = bra_myourenji_1 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_1
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+		
+			create_field_marshal = {
+				name = "BRA_HIJIRI"
+				portrait_path = GFX_portrait_BRA_hijiri
+				traits = { thorough_planner defensive_doctrine }
+				skill = 95
+				attack_skill = 100
+				defense_skill = 63
+				planning_skill = 75
+				logistics_skill = 75
+				}
+			create_corps_commander = {
+				name = "BRA_ICHIRIN"
+				portrait_path = GFX_portrait_BRA_itirin
+				traits = { inflexible_strategist career_officer }
+				skill = 85
+				attack_skill = 85
+				defense_skill = 78
+				planning_skill = 81
+				logistics_skill = 81
+				}
+			create_navy_leader = {
+				name = "BRA_NAZURIN"
+				portrait_path = GFX_portrait_BRA_nazu
+				traits = { seawolf safety_first torpedo_expert blockade_runner }
+				skill = 78
+				attack_skill = 75
+				defense_skill = 73
+				maneuvering_skill = 73
+				coordination_skill = 77
+				}
+			create_navy_leader = {
+				name = "BRA_SHO"
+				portrait_path = GFX_portrait_BRA_sho
+				traits = { seawolf safety_first }
+				skill = 70
+				attack_skill = 81
+				defense_skill = 50
+				maneuvering_skill = 65
+				coordination_skill = 70
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_3#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = bra_myourenji_1 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_1
+		x = -7
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_4#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = bra_myourenji_1 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_1
+		x = 7
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_5#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_jap_spiritual_mobilization
+		prerequisite = { focus = bra_myourenji_3 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_3
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sov_revo_bra
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_6#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_mex_triumph_over_the_cristeros
+		prerequisite = { focus = bra_myourenji_3 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_3
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 350
+			add_stability = 0.10
+			add_war_support = 0.10
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_7#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = bra_myourenji_4 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_4
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_8#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_military_academy
+		prerequisite = { focus = bra_myourenji_4 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_4
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_9#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = bra_myourenji_2 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_2
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = -100
+			add_stability = 0.50
+			add_war_support = 0.10
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_10#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = bra_myourenji_2 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_2
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = -100
+			add_stability = 0.10
+			add_war_support = 0.50
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_11#新たな国家
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = bra_myourenji_9 focus = bra_myourenji_10 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_9
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_12#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_sz
+		prerequisite = { focus = bra_myourenji_11 }
+		mutually_exclusive = { focus = bra_myourenji_13 }
+		available = {
+			ROM = { is_faction_leader = yes }
+			NOT = { has_war_with = ROM }
+			is_in_faction = no
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_11
+		x = -7
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			news_event = { hours = 1 id = news2.70 }
+			ROM = { add_to_faction = BRA }
+			add_ai_strategy = {
+			type = alliance
+			id = ROM
+			value = 500
+			}
+			add_ai_strategy = {
+			type = befriend
+			id = ROM
+			value = 500
+			}
+			
+			create_country_leader = {
+					name = "JOKER姉貴"
+					desc = "POLITICS_JOSIP_BROZ_TITO_DESC"
+					picture = "joker8.dds"
+					expire = "1965.1.1"
+					ideology = fascism_ideology
+					traits = {
+						joker_god
+						}
+					}
+				hidden_effect = {
+				country_event = { id = h_weapon.1 }
+				}
+			
+		}
+		#search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_14#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_szlv1
+		prerequisite = { focus = bra_myourenji_12 }
+		#mutually_exclusive = { focus = bra_myourenji_12 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_12
+		x = -4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			custom_effect_tooltip = kougeki_bra_TT
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = bra_myourenji_15#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_neutrality_focus
+		prerequisite = { focus = bra_myourenji_12 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_12
+		x = 4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_15
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	
+	}
+	
+	
+	
+	
+	focus = {
+		id = bra_myourenji_16#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_szlv2
+		prerequisite = { focus = bra_myourenji_14 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_14
+		x = -1
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			custom_effect_tooltip = kougeki_bra_TT
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_17#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_szlv3
+		prerequisite = { focus = bra_myourenji_16 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_16
+		x = 0
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			custom_effect_tooltip = kougeki_bra_TT
+		}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_18#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = bra_myourenji_17 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_17
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = bra_myourenji_18 days = 730}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_19#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = { focus = bra_myourenji_17 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_17
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_19
+			
+			army_experience = 150
+			add_tech_bonus = {
+				name = land_doc_bonus
+				bonus = 1
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_20#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = bra_myourenji_14 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			country_exists = ARG
+			ARG = { NOT = { is_in_faction_with = BRA } } 
+			}
+		bypass = {
+			OR = {
+				NOT = { country_exists = ARG }
+				ARG = { is_in_faction_with = BRA }
+				}
+		}
+		relative_position_id = bra_myourenji_14
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = ARG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_21#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker2
+		prerequisite = { focus = bra_myourenji_20 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			country_exists = IRE
+			IRE = { NOT = { is_in_faction_with = BRA } } 
+			}
+		bypass = {
+			OR = {
+				NOT = { country_exists = IRE }
+				IRE = { is_in_faction_with = BRA }
+				}
+		}
+		relative_position_id = bra_myourenji_20
+		x = -1
+		y = 3
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = IRE}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_22#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_rom_parties_end
+		prerequisite = { focus = bra_myourenji_15 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_15
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_22
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_23#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = bra_myourenji_15 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_15
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 0.8
+				category = nuclear
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_24#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		prerequisite = { focus = bra_myourenji_23 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_23
+		x = -1
+		y = 2
+		cost = 20
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 2500
+		}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_25#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_usa_guarantee_the_american_dream
+		prerequisite = { focus = bra_myourenji_24 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			has_political_power > 1500
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_24
+		x = -1
+		y = 1
+		cost = 25
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = -1500
+			every_owned_state = {add_extra_state_shared_building_slots = 3
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+				}
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_26#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_concessions
+		prerequisite = { focus = bra_myourenji_24 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_24
+		x = 1
+		y = 1
+		cost = 25
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_26
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+
+	
+	focus = {
+		id = bra_myourenji_30#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_continuous_def_against_influence
+		prerequisite = { focus = bra_myourenji_12 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_12
+		x = 0
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			ROM = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = ROM modifier = daikirai }
+		}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_31#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_continuous_armor_production
+		prerequisite = { focus = bra_myourenji_30 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_30
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 2
+				uses = 1
+				category = armor
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_32#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = bra_myourenji_31 }
+		prerequisite = { focus = bra_myourenji_20 }
+		prerequisite = { focus = bra_myourenji_22 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_31
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+			add_manpower = 400000
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_33#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = bra_myourenji_32 }
+		mutually_exclusive = { focus = bra_myourenji_34 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_32
+		x = -2
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			air_experience = 150
+			add_tech_bonus = {
+				name = air_doc_bonus
+				bonus = 1
+				uses = 3
+				category = air_doctrine
+			}	
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_34#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = bra_myourenji_32 }
+		mutually_exclusive = { focus = bra_myourenji_33 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_32
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			army_experience = 150
+			add_tech_bonus = {
+				name = land_doc_bonus
+				bonus = 2
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_35#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = { focus = bra_myourenji_33 focus = bra_myourenji_34 }
+		mutually_exclusive = { focus = bra_myourenji_36 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_34
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_35
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_36#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = bra_myourenji_33 focus = bra_myourenji_34 }
+		mutually_exclusive = { focus = bra_myourenji_35 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_34
+		x = 2
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_36
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_37#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_germany
+		prerequisite = { focus = bra_myourenji_35 focus = bra_myourenji_36 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			country_exists = GER
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_35
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = GER}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_38#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_soviet
+		prerequisite = { focus = bra_myourenji_35 focus = bra_myourenji_36 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			country_exists = SOV
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_35
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SOV}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_39#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = bra_myourenji_35 focus = bra_myourenji_36 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			country_exists = SOV
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_35
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = ENG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	
+################################################################	
+	
+	focus = {
+		id = bra_myourenji_13#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_alliance
+		prerequisite = { focus = bra_myourenji_11 }
+		mutually_exclusive = { focus = bra_myourenji_12 }
+		available = {
+			is_in_faction = no
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_11
+		x = 7
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_faction = "myourenji_daibouken"
+		}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_40#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_generic_army_tanks2
+		prerequisite = { focus = bra_myourenji_13 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			OR = {
+			has_tech = superior_firepower
+			has_tech = mass_assault
+			}
+		}
+		bypass = {
+			NOT = { has_tech = superior_firepower }
+			NOT = { has_tech = mass_assault }
+		}
+		relative_position_id = bra_myourenji_13
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			set_technology = {
+				superior_firepower = 1
+				mass_assault = 1
+				}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_41#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_eng_organise_the_blackshirts
+		prerequisite = { focus = bra_myourenji_13 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_13
+		x = 4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 200
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 2
+				uses = 4
+				category = industry
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_42#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker10
+		prerequisite = { focus = bra_myourenji_40 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_40
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 1000
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+			add_timed_idea = {idea = sisyu_sp days = 60}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_43#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker11
+		prerequisite = { focus = bra_myourenji_40 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_40
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = aquacrush days = 200}
+			add_timed_idea = {idea = nyn_okashi days = 200}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_44#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker12
+		prerequisite = { focus = bra_myourenji_40 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_40
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = gyokusai_sp days = 500}
+			add_timed_idea = {idea = sisyu_sp days = 500}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_45#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker13
+		prerequisite = { focus = bra_myourenji_42 }
+		prerequisite = { focus = bra_myourenji_43 }
+		prerequisite = { focus = bra_myourenji_44 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_43
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = bra_myourenji_18 days = 730}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_46#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker1
+		prerequisite = { focus = bra_myourenji_45 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_45
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_46
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_47#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_joker9
+		prerequisite = { focus = bra_myourenji_45 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_45
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_47
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = bra_myourenji_48#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = bra_myourenji_47 }
+		prerequisite = { focus = bra_myourenji_46 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_46
+		x = 1
+		y = 1
+		cost = 25
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			remove_ideas = bra_myourenji_47
+			remove_ideas = bra_myourenji_46
+			add_ideas = bra_GOD
+			create_country_leader = {
+					name = "BRA_MYOURENJI_JOKER"
+					desc = "POLITICS_JOSIP_BROZ_TITO_DESC"
+					picture = "joker6.dds"
+					expire = "1965.1.1"
+					ideology = fascism_ideology
+					traits = {
+						joker_god
+						}
+					}
+				hidden_effect = {
+				country_event = { id = h_weapon.1 }
+				}
+		}
+		#search_filters = {FOCUS_FILTER_STABILITY}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_49#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_build_tank
+		prerequisite = { focus = bra_myourenji_41 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_41
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {
+			add_building_construction = {
+				type = bunker
+				level = 3
+				instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_50#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_hol_united_netherlands
+		prerequisite = { focus = bra_myourenji_41 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_41
+		x = 0
+		y = 3
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = kodoku2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_51#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = bra_myourenji_49 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_49
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = bra_myourenji_51
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+
+	
+	
+	focus = {
+		id = bra_myourenji_53#新たな国家
+		#text = ENG_old12
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = bra_myourenji_50 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_50
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = ENG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_54#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = bra_myourenji_50 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_50
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = USA}
+			create_wargoal = {type = annex_everything target = GER}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_55#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = bra_myourenji_41 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_41
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = ARG}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = bra_myourenji_56#新たな国家
+		#text = ENG_old12
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = bra_myourenji_41 }
+		#mutually_exclusive = { focus = bra_joker_1 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = bra_myourenji_41
+		x = 5
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			BRA = { declare_war_on = {type = annex_everything target = URG} }
+			BRA = { declare_war_on = {type = annex_everything target = PAR} }
+			BRA = { declare_war_on = {type = annex_everything target = CHL} }
+			BRA = { declare_war_on = {type = annex_everything target = BOL} }
+			BRA = { declare_war_on = {type = annex_everything target = PRU} }
+			BRA = { declare_war_on = {type = annex_everything target = ECU} } 
+			BRA = { declare_war_on = {type = annex_everything target = COL} }
+			BRA = { declare_war_on = {type = annex_everything target = VEN} }
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+
+
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}
+	
+	

@@ -1,0 +1,282 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "sp_event_window"	
+		position = { x = 0 y = 0 }	
+		size = { width = 600 height = 510 }
+		orientation = center
+		origo = center
+		moveable = no
+		click_to_front = no
+		clipping = no
+
+		background = {
+			name = "Background"	
+			spriteType = "GFX_sp_event_window"
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_test"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_GER2"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_alc_marinas"
+			spriteType = "GFX_sp_HoC_Super_Event_alc_marinas"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_Boss_Hekate"
+			spriteType = "GFX_sp_HoC_Super_Event_Boss_Hekate"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_Boss_Junko"
+			spriteType = "GFX_sp_HoC_Super_Event_Boss_Junko"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_FinalAttack_BNK"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_BNK"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_FinalAttack_BRA"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_BRA"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_FinalAttack_GER"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_GER"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_FinalAttack_ITA"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_ITA"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_FinalAttack_ENG"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_ENG"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_FinalAttack_FRA"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_FRA"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_FinalAttack_SOV"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_SOV"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_FinalAttack_JAP"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_JAP"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_FinalAttack_USA"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_USA"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_FinalAttack_CHI"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_CHI"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_FinalAttack_PRC"
+			spriteType = "GFX_sp_HoC_Super_Event_FinalAttack_PRC"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_France_add_JNK"
+			spriteType = "GFX_sp_HoC_Super_Event_France_add_JNK"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_GER_SOV_Faction"
+			spriteType = "GFX_sp_HoC_Super_Event_GER_SOV_Faction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_ISR_NewFaction"
+			spriteType = "GFX_sp_HoC_Super_Event_ISR_NewFaction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_ITA_NewFaction"
+			spriteType = "GFX_sp_HoC_Super_Event_ITA_NewFaction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_ITA_NewFaction2"
+			spriteType = "GFX_sp_HoC_Super_Event_ITA_NewFaction2"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_JAP_YMN_Faction"
+			spriteType = "GFX_sp_HoC_Super_Event_JAP_YMN_Faction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_SOV_fascism"
+			spriteType = "GFX_sp_HoC_Super_Event_SOV_fascism"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_SOV_purge"
+			spriteType = "GFX_sp_HoC_Super_Event_SOV_purge"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_TAN_rtamode"
+			spriteType = "GFX_sp_HoC_Super_Event_TAN_rtamode"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_GER_AZS_NewFaction"
+			spriteType = "GFX_sp_HoC_Super_Event_GER_AZS_NewFaction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_GER_MZ_NewFaction"
+			spriteType = "GFX_sp_HoC_Super_Event_GER_MZ_NewFaction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_GER_NewFaction"
+			spriteType = "GFX_sp_HoC_Super_Event_GER_NewFaction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_TUR_NewFaction"
+			spriteType = "GFX_sp_HoC_Super_Event_TUR_NewFaction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_BNK_NewFaction"
+			spriteType = "GFX_sp_HoC_Super_Event_BNK_NewFaction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_SZ_NewFaction"
+			spriteType = "GFX_sp_HoC_Super_Event_SZ_NewFaction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_POR_NewFaction"
+			spriteType = "GFX_sp_HoC_Super_Event_POR_NewFaction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_PRC_NewFaction"
+			spriteType = "GFX_sp_HoC_Super_Event_PRC_NewFaction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_ENG_NewFaction"
+			spriteType = "GFX_sp_HoC_Super_Event_ENG_NewFaction"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_GER_VS_SOV"
+			spriteType = "GFX_sp_HoC_Super_Event_GER_VS_SOV"
+			position = {x = 0 y = 0}
+		}
+		
+		iconType = {
+			name = "Super_Event_Image_TUR_VS_ISR"
+			spriteType = "GFX_sp_HoC_Super_Event_TUR_VS_ISR"
+			position = {x = 0 y = 0}
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		#############
+		##INTERFACE##
+		#############
+		
+		iconType = {
+			name = "sp_event_text_underlay"
+			spriteType = "GFX_sp_event_underlay"
+			position = { x = 195 y = 332 }
+		}
+		
+		instantTextBoxType = {
+			name = "super_quote"
+			position = { x = 225 y = 336 }
+			font = "hoi_18mbs"
+			borderSize = {x = 0 y = 0}
+			text = "[get_super_event_quote]"
+			maxWidth = 348
+			maxHeight = 110
+			fixedsize = yes	
+			format = left
+		}
+		
+		instantTextboxType = {
+			name = "super_title"
+			position = { x = -52 y = 40 }
+			font = "hoi_24header"
+			format = center
+			borderSize = {x = 0 y = 0}
+			text = "[get_super_event_title]"
+			maxWidth = 700
+			maxHeight = 50
+			fixedsize = yes
+		}
+		
+		buttonType = {
+			name = "sp_event_close_button"
+			spriteType = "GFX_sp_event_close_button"
+			position = { x = 187 y = 475 }
+			clicksound = click_close
+			buttonText = "[get_super_event_remark]"
+			buttonFont = "hoi_20b"
+		}
+	}
+}

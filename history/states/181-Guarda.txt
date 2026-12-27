@@ -1,0 +1,35 @@
+
+state={
+	id=181
+	name="STATE_181"
+	manpower = 8564700
+	
+	state_category = megalopolis3
+	
+	resources={
+		tungsten=65 # was: 300
+	}
+
+	history={
+		owner = POR
+		victory_points = {
+			9787 10
+		}
+		victory_points = {
+			6996 1
+		}
+		buildings = {
+			infrastructure = 10
+			industrial_complex = 15
+			arms_factory = 12
+			nuclear_reactor = 1
+		}
+		add_core_of = POR
+	}
+
+	provinces={
+		845 889 938 3969 6818 6996 9787 11885 
+	}
+	
+	local_supplies=0.0
+}

@@ -1,0 +1,161 @@
+music_station = "BRAsong"
+
+
+music = {
+	song = "THE WHORLD REVOLVING☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "Spider Dance"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "Alphys Takes Action"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "Take Over"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+
+music = {
+	song = "Rivers In the Desert"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Mass Destruction"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+			#tag = GER
+		}
+	}
+}
+
+music = {
+	song = "Its Going Down Now"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+			#tag = GER
+		}
+	}	
+}
+
+music = {
+	song = "Hard_Mode_Disbelief_Themes"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+		}
+	}	
+}		
+
+music = {
+	song = "Highcharge Divolt☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Kubotite Umainer"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "クッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "クッキーマウスマーチVSボッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "Life Will Change"
+	
+	chance = {
+		modifier = {
+			factor = 25
+
+			has_war = yes
+		}	
+	}	
+}

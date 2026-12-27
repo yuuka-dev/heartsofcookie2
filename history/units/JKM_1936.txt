@@ -1,0 +1,490 @@
+﻿division_template = {
+	name = "Panzer-Division"
+
+	division_names_group = GER_Arm_01
+
+	regiments = {
+		iwana = { x = 0 y = 0 }
+		iwana = { x = 0 y = 1 }
+        iwana = { x = 1 y = 0 }
+		iwana = { x = 1 y = 1 }
+		iwana = { x = 1 y = 2 }
+		motorized_ger = { x = 2 y = 0 }
+        motorized_ger = { x = 2 y = 1 }
+		motorized_ger = { x = 2 y = 2 }
+		motorized_ger = { x = 2 y = 3 }
+		motorized_ger = { x = 2 y = 4 }
+	}
+	support = {
+        mot_recon = { x = 0 y = 0 }
+        engineer = { x = 0 y = 1 }
+        artillery = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "Infanterie-Division (mot.)" 			# Used to be SS division -> New system for SS. Also messed up the civil war by refusing to move to the fascists, and immersion-breaking to have them around as royalists
+
+	division_names_group = GER_MOT_02
+
+	regiments = {
+		motorized_ger = { x = 0 y = 0 }
+	    motorized_ger = { x = 0 y = 1 }
+		motorized_ger = { x = 0 y = 2 }
+		
+		motorized_ger = { x = 1 y = 0 }
+		motorized_ger = { x = 1 y = 1 }
+		motorized_ger = { x = 1 y = 2 }
+		
+		motorized_ger = { x = 2 y = 0 }
+	    motorized_ger = { x = 2 y = 1 }
+		motorized_ger = { x = 2 y = 2 }
+		motorized_ger = { x = 2 y = 3 }
+	}
+	support = {
+        mot_recon = { x = 0 y = 0 }
+	 	engineer = { x = 0 y = 1 }
+        artillery = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "Division d'Infanterie"		
+	division_names_group = FRA_INF_01
+	# Represents: Division d'Infanterie (Series A and B), Div. d'Inf. de Forteresse
+	# Difference is their equipment
+	regiments = {
+		fra_inf = { x = 0 y = 0 }
+		fra_inf = { x = 0 y = 1 }
+		fra_inf = { x = 0 y = 2 }
+		fra_inf = { x = 1 y = 0 }
+		fra_inf = { x = 1 y = 1 }
+		fra_inf = { x = 1 y = 2 }
+		fra_inf = { x = 2 y = 0 }
+		fra_inf = { x = 2 y = 1 }
+		fra_inf = { x = 2 y = 2 }
+		fra_inf = { x = 3 y = 0 }
+		fra_inf = { x = 3 y = 1 }
+		fra_inf = { x = 3 y = 2 }
+		fra_art = { x = 3 y = 3 }
+		
+	}
+	support = {
+		artillery = { x = 0 y = 0 } 	# Heavy Arty Regiment had 2x 155mm battalions
+	}
+}
+division_template = {
+	name = "Pupet　Division"			# 1st - 5th divisions = fully equipped, others = reserve divisions
+
+	regiments = {
+		can_inf = { x = 0 y = 0 }
+		can_inf = { x = 0 y = 1 }
+		can_inf = { x = 0 y = 2 }
+        mal_inf = { x = 1 y = 0 }
+		mal_inf = { x = 1 y = 1 }
+		mal_inf = { x = 1 y = 2 }
+        aus_inf = { x = 2 y = 0 }
+		aus_inf = { x = 2 y = 1 }
+		aus_inf = { x = 2 y = 2 }
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+       	artillery = { x = 0 y = 1 }
+	}
+}
+division_template = { 
+	name = "Divisione Alpina" 
+	division_names_group = ITA_MNT_01 
+
+	regiments = { 
+		alcpene = { x = 0 y = 0 } 												# (elite) Alpini Regiment
+		alcpene = { x = 0 y = 1 } 
+		alcpene = { x = 0 y = 2 } 
+		alcpene = { x = 0 y = 3 } 
+		alcpene = { x = 0 y = 4 } 
+		alcpene = { x = 1 y = 0 } 
+		alcpene = { x = 1 y = 1 } 
+		alcpene = { x = 1 y = 2 }
+		alcpene = { x = 1 y = 3 }
+		alcpene = { x = 1 y = 4 }
+	} 
+	support = { 
+		engineer = { x = 0 y = 0 } 
+		artillery = { x = 0 y = 1 } 
+	} 
+
+	priority = 2 
+}
+division_template = {
+	name = "Divizia de Infanterie"			# Infantry Division
+	# Note: also Fortress divisions
+
+	division_names_group = ROM_INF_01
+
+	regiments = {
+		ita_art = { x = 0 y = 0 }
+		ita_art = { x = 0 y = 1 }
+		rom_inf = { x = 1 y = 0 }
+		rom_inf = { x = 1 y = 1 }
+		rom_inf = { x = 1 y = 2 }
+		rom_inf = { x = 2 y = 0 }
+		rom_inf = { x = 2 y = 1 }
+		rom_inf = { x = 2 y = 2 }
+		rom_inf = { x = 2 y = 3 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }  # 2x 100mm howitzer bns, on average
+		engineer = { x = 0 y = 1 }   
+	}
+}
+division_template = {
+	name = "新米編集者"
+
+	regiments = {
+		hensyuusya = { x = 0 y = 0 }
+		hensyuusya = { x = 0 y = 1 }
+		hensyuusya = { x = 0 y = 2 }
+		hensyuusya = { x = 0 y = 3 }
+		hensyuusya = { x = 0 y = 4 }
+					
+		hensyuusya = { x = 1 y = 0 }
+		hensyuusya = { x = 1 y = 1 }
+		hensyuusya = { x = 1 y = 2 }
+		hensyuusya = { x = 1 y = 3 }
+		hensyuusya = { x = 1 y = 4 }
+		
+		eng_art = { x = 2 y = 0 }
+		hensyuusya = { x = 2 y = 1 }
+		hensyuusya = { x = 2 y = 2 }
+		
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+       	artillery = { x = 0 y = 1 }
+	}
+	priority = 2
+}
+division_template = {
+	name = "Kavallerie-Brigade"
+
+	division_names_group = GER_Cav_01
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+        cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+	}
+	support = {
+	
+	}
+}
+
+units = {
+
+division = {
+	location = 4180 
+	division_template = "Divisione Alpina"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Panzer-Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Divizia de Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Pupet　Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Division d'Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Infanterie-Division (mot.)"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "新米編集者"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Divisione Alpina"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Panzer-Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Divizia de Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Pupet　Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Division d'Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Infanterie-Division (mot.)"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "新米編集者"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Divisione Alpina"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Panzer-Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Divizia de Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Pupet　Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Division d'Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Infanterie-Division (mot.)"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "新米編集者"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Divisione Alpina"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Panzer-Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Divizia de Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Pupet　Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Division d'Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Infanterie-Division (mot.)"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "新米編集者"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Divisione Alpina"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Panzer-Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Divizia de Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Pupet　Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Division d'Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Infanterie-Division (mot.)"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "新米編集者"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Divisione Alpina"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Panzer-Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Divizia de Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Pupet　Division"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Division d'Infanterie"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "Infanterie-Division (mot.)"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+division = {
+	location = 4180 
+	division_template = "新米編集者"
+	start_experience_factor = 1
+	start_equipment_factor = 1 	
+	}
+	
+	
+	
+}
+
+
+#########################
+## STARTING PRODUCTION ##
+#########################
+
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "JKM"
+		}
+		requested_factories = 10
+		progress = 0.1
+		efficiency = 50
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "JKM" 
+		}
+		requested_factories = 2
+		progress = 0.3
+		efficiency = 50
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_1
+			creator = "JKM" 
+		}
+		requested_factories = 1
+		progress = 0.3
+		efficiency = 50
+	}
+
+
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "JKM" 
+		}
+		requested_factories = 2
+		progress = 0.4
+		efficiency = 50
+	}
+
+}
+
+#####################

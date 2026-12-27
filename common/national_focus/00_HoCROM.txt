@@ -1,0 +1,3403 @@
+focus_tree = {
+	id = newsz_focus
+
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = ROM
+		}
+	}
+	
+	default = no
+
+	focus = {
+		id = rom_kaihatu_1#制裁1
+		icon = GFX_goal_generic_construct_military
+		#mutually_exclusive = {focus = spr2}
+		available = {
+		}
+		bypass = {
+		}
+		#relative_position_id = ITA_ICG10
+		x = 5
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.25
+			add_war_support = 0.25
+				}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = rom_kaihatu_2#制裁1
+		icon = GFX_goal_generic_construct_civilian
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_1
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_3#制裁1
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_1
+		x = 7
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			set_equipment_fraction = 1.25
+			add_manpower = 750000
+				}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_4#制裁1
+		icon = GFX_goal_generic_construct_mil_factory
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_2
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = rom_kaihatu_5#制裁1
+		icon = GFX_goal_generic_construct_naval_dockyard
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_2 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_2
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			103 = {
+					add_building_construction = {
+						type = naval_base
+						level = 3
+						province = 321
+						instant_build = yes
+					}
+					add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+				}
+				}
+	}
+	
+	focus = {
+		id = rom_kaihatu_6#制裁1
+		icon = GFX_goal_generic_construct_civ_factory
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_4 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_4
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+				}
+			}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_7#制裁1
+		icon = GFX_goal_generic_construct_infrastructure
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_6 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_6
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_8#制裁1
+		icon = GFX_goal_generic_fortify_city
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_7 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_7
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = ITA
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 2
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = TUR
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 2
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CZE
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 2
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = POL
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 2
+						}
+					}
+				}
+		}
+	}
+	
+	focus = {
+		id = rom_kaihatu_9#制裁1
+		text = extra_tech_slot
+		icon = GFX_focus_research
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_8 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_8
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+				}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_10#制裁1
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_8 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_8
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+				}
+	}
+	
+
+
+	focus = {
+		id = rom_kaihatu_11#制裁1
+		icon = GFX_goal_continuous_air_production
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_3 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_3
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+				}
+	}
+	
+	
+	
+	focus = {
+		id = rom_kaihatu_12#制裁1
+		icon = GFX_goal_generic_allies_build_infantry
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_3 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_3
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+				}
+	}
+
+
+	focus = {
+		id = rom_kaihatu_13#制裁1
+		icon = GFX_goal_szlv1
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_12 }
+		available = {
+			has_country_leader = {
+				name = "SZ姉貴"
+				ruling_only = yes
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_12
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			custom_effect_tooltip = rom_kaihatu_13_tt
+				}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_14#制裁1
+		icon = GFX_goal_generic_army_tanks
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_12 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_12
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.50
+				uses = 1
+				category = armor
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_15#制裁1
+		icon = GFX_goal_generic_army_doctrines
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_14 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_14
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+				}
+	}
+
+	focus = {
+		id = rom_kaihatu_16#制裁1
+		icon = GFX_goal_szlv2
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_13 }
+		available = {
+			has_country_leader = {
+				name = "SZ姉貴"
+				ruling_only = yes
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_13
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			custom_effect_tooltip = rom_kaihatu_16_tt
+				}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_17#制裁1
+		icon = GFX_goal_szlv3
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_16 }
+		available = {
+			has_country_leader = {
+				name = "SZ姉貴"
+				ruling_only = yes
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_16
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			custom_effect_tooltip = rom_kaihatu_17_tt
+				}
+	}
+	
+	
+	
+	focus = {
+		id = rom_kaihatu_18#制裁1
+		icon = GFX_goal_szlv2b
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_13 }
+		available = {
+			has_country_leader = {
+				name = "SZ姉貴"
+				ruling_only = yes
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_13
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			custom_effect_tooltip = rom_kaihatu_18_tt
+				}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_19#制裁1
+		icon = GFX_goal_szlv3b
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_18 }
+		available = {
+			has_country_leader = {
+				name = "SZ姉貴"
+				ruling_only = yes
+				}
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_18
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			custom_effect_tooltip = rom_kaihatu_19_tt
+				}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_20#制裁1
+		icon = GFX_goal_generic_air_fighter
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_11 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_11
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_21#制裁1
+		icon = GFX_goal_continuous_naval_production
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_5 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_5
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = ss_tech
+			}
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_22#制裁1
+		icon = GFX_goal_generic_navy_carrier
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_20 focus = rom_kaihatu_21}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_20
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cv_tech
+			}
+				}
+	}
+
+	focus = {
+		id = rom_kaihatu_23#制裁1
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_22 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_22
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_kaihatu_24#制裁1
+		icon = GFX_goal_generic_air_doctrine
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_22 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_22
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+				}
+	}
+
+
+	
+	focus = {
+		id = rom_kaihatu_25#制裁1
+		text = extra_tech_slot
+		icon = GFX_focus_research
+		#mutually_exclusive = {focus = spr2}
+		prerequisite = { focus = rom_kaihatu_23 focus = rom_kaihatu_24 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_kaihatu_23
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+				}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+#########################################################################################
+
+
+	focus = {
+		id = rom_1#制裁1
+		icon = GFX_goal_sz
+		mutually_exclusive = {focus = rom_2}
+		#prerequisite = { focus = rom_kaihatu_22 }
+		available = {
+		}
+		bypass = {
+		}
+		#relative_position_id = rom_kaihatu_22
+		x = 25
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+				}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = rom_2#制裁1
+		icon = GFX_goal_rrn
+		mutually_exclusive = {focus = rom_1}
+		#prerequisite = { focus = rom_kaihatu_22 }
+		available = {
+		}
+		bypass = {
+		}
+		#relative_position_id = rom_kaihatu_22
+		x = 50
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+				}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+
+
+
+	focus = {
+		id = rom_sz_1#制裁1
+		icon = GFX_focus_generic_diplomatic_treaty
+		mutually_exclusive = {focus = rom_sz_2}
+		prerequisite = { focus = rom_1 }
+		available = {
+		NOT = { has_global_flag = niconico_del }
+		}
+		bypass = {
+		}
+		relative_position_id = rom_1
+		x = -6
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+		remove_ideas = POL_enemydown
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_2#制裁1
+		icon = GFX_focus_generic_strike_at_democracy1
+		mutually_exclusive = {focus = rom_sz_1}
+		prerequisite = { focus = rom_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_1
+		x = 6
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 150
+			leave_faction = yes
+				}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = rom_sz_3#制裁1
+		icon = GFX_focus_generic_self_management
+		prerequisite = { focus = rom_sz_1 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_1
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sz_assei
+			remove_ideas = yarukinashi
+			set_rule = { can_send_volunteers = yes }
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_4#制裁1
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = rom_sz_3 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_3
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = rom_sz_5#制裁1
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = rom_sz_3 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_3
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_sz_6#制裁1
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = rom_sz_3 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_3
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_sz_7#制裁1
+		text = extra_tech_slot
+		icon = GFX_focus_research
+		prerequisite = { focus = rom_sz_4 }
+		prerequisite = { focus = rom_sz_5 }
+		prerequisite = { focus = rom_sz_6 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_5
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_research_slot = 1
+				}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = rom_sz_8#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_sz_7 }
+		available = {
+			GRE = { exists = yes }
+		}
+		bypass = {
+			GRE = { exists = no }
+			
+		}
+		relative_position_id = rom_sz_7
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			if = { limit = { has_global_flag = hent_flag }
+				add_timed_idea = {idea = hard_work_god days = 150}
+				}
+			else = {
+				create_wargoal = {type = annex_everything target = GRE}
+				}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = rom_sz_9#制裁1
+		text = militarism_mob
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = rom_sz_8 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_8
+		x = -4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			if = {
+				limit = { has_idea = neutrality_idea }
+				remove_ideas = neutrality_idea
+			}			
+			add_ideas = militarism_focus
+			army_experience = 20
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_10#制裁1
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = rom_sz_8 }
+		available = {
+			date > 1940.1.30
+			has_war = no
+			#POL = { has_war = no }
+			OR = {
+			GER = { has_capitulated = yes }
+			SOV = { has_capitulated = yes }
+			ITA = { has_capitulated = yes }
+			}
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_8
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 450
+				}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = rom_sz_11#制裁1
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = rom_sz_9 }
+		available = {
+			has_war = no
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_9
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sz_trriger_happy
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_12#制裁1
+		icon = GFX_goal_generic_wolf_pack
+		prerequisite = { focus = rom_sz_9 }
+		available = {
+			has_war = no
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_9
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sz_wolf
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_13#制裁1
+		icon = GFX_goal_rhineland
+		prerequisite = { focus = rom_sz_11 }
+		available = {
+			has_war = no
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_11
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			remove_ideas = kowaiyukuri
+			add_ideas = kowaiyukuri2
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_14#制裁1
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = rom_sz_11 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_11
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = fleet_in_being_bonus
+				bonus = 1
+				uses = 2
+				category = fleet_in_being_tree
+			}
+				}
+	}
+	
+	
+	
+	focus = {
+		id = rom_sz_15#制裁1
+		icon = GFX_goal_continuous_armor_production
+		prerequisite = { focus = rom_sz_13 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_13
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.50
+				uses = 3
+				category = armor
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_sz_16#制裁1
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = rom_sz_13 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_13
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {	
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 4
+				category = infantry_weapons
+				category = artillery
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_sz_17#制裁1
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = { focus = rom_sz_14 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_14
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sz_seapa
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = rom_sz_18#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_sz_12 }
+		available = {
+			TUR = { exists = yes }
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_12
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = TUR}
+				}
+				search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = rom_sz_19#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_sz_12 }
+		available = {
+			SOV = { exists = yes }
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_12
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = SOV}
+				}
+				search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = rom_sz_20#制裁1
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = rom_sz_19 focus = rom_sz_18 }
+		available = {
+			has_tech = superior_firepower
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_19
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			set_technology = {
+				trench_warfare = 1
+				}
+				}
+	}
+	
+	
+	
+	focus = {
+		id = rom_sz_21#制裁1
+		text = nuclear_effort_mob
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = rom_sz_10 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_10
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 0.5
+				category = nuclear
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_sz_22#制裁1
+		text = rocket_effort_mob
+		icon = GFX_focus_rocketry
+		prerequisite = { focus = rom_sz_10 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_10
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = jet_rocket_bonus
+				ahead_reduction = 0.5
+				uses = 2
+				category = rocketry
+				category = jet_technology
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_sz_23#制裁1
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = rom_sz_21 focus = rom_sz_22 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_21
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sz_saiko
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_24#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_sz_23 }
+		available = {
+			is_puppet = no
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_23
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			leave_faction = yes
+			declare_war_on = {type = annex_everything target = POL}
+				}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+#################################################################
+
+
+	focus = {
+		id = rom_sz_25#制裁1
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = rom_sz_2 }
+		available = {
+			GRE = { exists = yes }
+		}
+		bypass = {
+			GRE = { exists = no }
+		}
+		relative_position_id = rom_sz_2
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			if = { limit = { has_global_flag = hent_flag }
+				add_timed_idea = {idea = hard_work_god days = 150}
+				}
+			else = {
+				create_wargoal = {type = annex_everything target = GRE}
+				}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+
+	
+	focus = {
+		id = rom_sz_27#制裁1
+		icon = GFX_focus_ger_oppose_hitler
+		mutually_exclusive = {focus = rom_sz_28 focus = rom_sz_29}
+		prerequisite = { focus = rom_sz_25 }
+		available = {
+			date > 1936.6.1
+			GER = { is_faction_leader = yes }
+			NOT = { has_war_with = GER }
+			NOT = { GER = { has_completed_focus = GER_marina2 } }
+		}
+		bypass = {
+			is_in_faction_with = GER
+		}
+		relative_position_id = rom_sz_25
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			GER = { country_event = { id = h_rom.2 } }
+				}
+			search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_28#制裁1
+		icon = GFX_goal_anschluss
+		mutually_exclusive = {focus = rom_sz_27 focus = rom_sz_29}
+		prerequisite = { focus = rom_sz_25 }
+		available = {
+			
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_25
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			set_rule = { can_create_factions = yes }
+			create_faction = sz_faction
+			news_event = { hours = 1 id = news2.56 }
+				}
+			search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_29#制裁1
+		icon = GFX_goal_generic_dangerous_deal
+		mutually_exclusive = {focus = rom_sz_28 focus = rom_sz_27}
+		prerequisite = { focus = rom_sz_25 }
+		available = {
+			date > 1937.1.1
+			BRA = { is_faction_leader = yes }
+			NOT = { has_war_with = BRA }
+		}
+		bypass = {
+			is_in_faction_with = BRA
+		}
+		relative_position_id = rom_sz_25
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 35	
+		}	
+		completion_reward = {
+			BRA = { country_event = { id = h_rom.5 } }
+				}
+			search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_30#制裁1
+		text = militarism_mob
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = rom_sz_27 focus = rom_sz_28 focus = rom_sz_29 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_28
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			if = {
+				limit = { has_idea = neutrality_idea }
+				remove_ideas = neutrality_idea
+			}			
+			add_ideas = militarism_focus
+			army_experience = 20
+			set_rule = { can_send_volunteers = yes }
+				}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_31#制裁1
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = rom_sz_27 focus = rom_sz_28 focus = rom_sz_29 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_28
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sz_tetsueidan
+			remove_ideas = yarukinashi
+				}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_32#制裁1
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = rom_sz_30 focus = rom_sz_31 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_30
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_manpower = 750000
+			hidden_effect = {
+				load_oob = HoC_sz
+					}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_sz_33#制裁1
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = rom_sz_32 }
+		available = {
+			#NOT = { has_idea_with_trait = sz }
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_32
+		x = -4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = closed_economy2
+				}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_34#制裁1
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = rom_sz_32 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_32
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			army_experience = 50
+			add_political_power = 250
+			add_stability = 0.25
+			add_war_support = 0.25
+				}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = rom_sz_35#制裁1
+		icon = GFX_goal_generic_build_tank
+		prerequisite = { focus = rom_sz_32 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_32
+		x = 4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			army_experience = -50
+				}
+	}
+	
+	
+	focus = {
+		id = rom_sz_36#制裁1
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = rom_sz_33 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_33
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+				}
+			}
+				}
+	}
+	
+	focus = {
+		id = rom_sz_37#制裁1
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = rom_sz_33 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_33
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = industrial_complex
+					level = 7
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = industrial_complex
+					level = 7
+					instant_build = yes
+				}
+			}
+				}
+	}
+	
+	focus = {
+		id = rom_sz_38#制裁1
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = rom_sz_37 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_37
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+		
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = anti_air_building
+				level = 4
+				instant_build = yes
+			}
+			} 
+				}
+	}
+	
+	
+	focus = {
+		id = rom_sz_39#制裁1
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = rom_sz_36 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_36
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sz_zangou
+				}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_40#制裁1
+		icon = GFX_goal_generic_construct_civilian
+		prerequisite = { focus = rom_sz_38 focus = rom_sz_39 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_38
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_sp2 days = 90}
+				}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_41#制裁1
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = rom_sz_35 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_35
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sz_kikou
+				}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_42#制裁1
+		icon = GFX_goal_generic_axis_build_infantry
+		prerequisite = { focus = rom_sz_35 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_35
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sz_hohei
+				}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_43#制裁1
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = rom_sz_41 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_41
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sz_trriger_happy
+				}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_44#制裁1
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = rom_sz_42 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_42
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = sz_erite
+				}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_45#制裁1
+		icon = GFX_goal_sz
+		prerequisite = { focus = rom_sz_44 focus = rom_sz_43 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_43
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			remove_country_leader_trait = sz
+			add_country_leader_trait = sz2
+			}
+			
+			
+	}
+	
+	
+	focus = {
+		id = rom_sz_46#制裁1
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = rom_sz_34 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_34
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = SOV_highpower
+				}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_47#制裁1
+		icon = GFX_focus_generic_military_academy
+		prerequisite = { focus = rom_sz_34 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_34
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = alison_life1
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_sz_48#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_sz_46 focus = rom_sz_47 }
+		available = {
+			TUR = { exists = yes }
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_46
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = TUR
+		}
+				}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = rom_sz_49#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_sz_48}
+		available = {
+			SOV = { exists = yes }
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_48
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = SOV
+		}
+				}
+	search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = rom_sz_50#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_sz_48}
+		available = {
+			ITA = { exists = yes }
+		}
+		bypass = {
+		}
+		relative_position_id = rom_sz_48
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = ITA
+		}
+				}
+	search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = rom_rrn_1#制裁1
+		icon = GFX_focus_rom_royal_dictatorship
+		prerequisite = { focus = rom_2}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_2
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			leave_faction = yes
+			add_ideas = rrn_rira_zura
+			remove_ideas = yarukinashi
+			create_country_leader = {
+				name = "ROM_MRMKRRRN"
+				desc = "POLITICS_GHEORGHE_TATARESCU_DESC"
+				picture = "mrmkrrrn.dds"
+				expire = "1965.1.1"
+				ideology = centrism
+				traits = {
+					rrn
+				}
+			}
+			
+			hidden_effect = { 
+				create_country_leader = {
+				name = "ROM_MRMKRRRN2"
+				desc = "POLITICS_GHEORGHE_TATARESCU_DESC"
+				picture = "mrmkrrrn.dds"
+				expire = "1965.1.1"
+				ideology = leninism
+				traits = {
+					rrn
+				}
+			}
+			create_country_leader = {
+				name = "ROM_MRMKRRRN3"
+				desc = "POLITICS_GHEORGHE_TATARESCU_DESC"
+				picture = "mrmkrrrn.dds"
+				expire = "1965.1.1"
+				ideology = conservatism
+				traits = {
+					rrn
+				}
+			}
+			create_country_leader = {
+				name = "ROM_MRMKRRRN4"
+				desc = "POLITICS_GHEORGHE_TATARESCU_DESC"
+				picture = "mrmkrrrn.dds"
+				expire = "1965.1.1"
+				ideology = fascism_ideology
+				traits = {
+					rrn
+				}
+			}
+			news_event = { hours = 1 id = news2.59 }
+		}
+	}
+	search_filters = {FOCUS_FILTER_INDUSTRY}
+	search_filters = {FOCUS_FILTER_STABILITY}
+}
+	
+	
+	focus = {
+		id = rom_rrn_2#制裁1
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = rom_rrn_1}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_1
+		x = -4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 150
+				}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_3#制裁1
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = rom_rrn_1}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_1
+		x = 4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 1
+				category = industry
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_4#制裁1
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = rom_rrn_2}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_2
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+				}
+	}
+	
+	
+	
+	focus = {
+		id = rom_rrn_5#制裁1
+		icon = GFX_focus_generic_military_academy
+		prerequisite = { focus = rom_rrn_2}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_2
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = rrn_power
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_6#制裁1
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = rom_rrn_4}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_4
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			
+				}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_7#制裁1
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = rom_rrn_4}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_4
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = rom_rrn_7
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_8#制裁1
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = rom_rrn_6}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_6
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = ITA
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 5
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 5
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = TUR
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 5
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 5
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = CZE
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 5
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 5
+						}
+					}
+				}
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = PREV
+						any_neighbor_state = {
+							is_controlled_by = POL
+						}
+					}
+					set_building_level = {
+						type = bunker
+						level = 5
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 5
+						}
+					}
+				}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_9#制裁1
+		icon = GFX_goal_generic_construction
+		prerequisite = { focus = rom_rrn_6}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_6
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			random_owned_state = { add_resource = { type = steel amount = 65 }}
+			random_owned_state = { add_resource = { type = rubber amount = 65 }}
+			random_owned_state = { add_resource = { type = tungsten amount = 65 }}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_10#制裁1
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = rom_rrn_7}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_7
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_manpower = 500000
+			add_ideas = rrn_fan1
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = rom_rrn_11#制裁1
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = { focus = rom_rrn_7}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_7
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 450
+				}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_12#制裁1
+		icon = GFX_focus_generic_concessions
+		prerequisite = { focus = rom_rrn_5}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_5
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			remove_ideas = rrn_rira_zura
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_13#制裁1
+		icon = GFX_focus_generic_home_defense
+		prerequisite = { focus = rom_rrn_12}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_12
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			set_cosmetic_tag = RRN
+				}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_14#制裁1
+		icon = GFX_focus_generic_commonwealth_build_infantry
+		prerequisite = { focus = rom_rrn_3}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_3
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_15#制裁1
+		icon = GFX_goal_continuous_air_production
+		prerequisite = { focus = rom_rrn_3}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_3
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_16#制裁1
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = rom_rrn_14}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_14
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_17#制裁1
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = rom_rrn_14}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_14
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}	
+				}
+	}
+	
+	focus = {
+		id = rom_rrn_18#制裁1
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = { focus = rom_rrn_15}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_15
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_19#制裁1
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = rom_rrn_15}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_15
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = ss_tech
+			}
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = dd_tech
+			}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_20#制裁1
+		icon = GFX_focus_ger_revive_kaiserreich
+		prerequisite = { focus = rom_rrn_13}
+		mutually_exclusive = {focus = rom_rrn_21 focus = rom_rrn_22}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_13
+		x = -8
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+				}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = rom_rrn_21#制裁1
+		icon = GFX_goal_rrn
+		prerequisite = { focus = rom_rrn_13}
+		mutually_exclusive = {focus = rom_rrn_20 focus = rom_rrn_22}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_13
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+			create_faction = "RRN_faction"
+				}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = rom_rrn_22#制裁1
+		icon = GFX_focus_ger_strike_at_the_source
+		prerequisite = { focus = rom_rrn_13}
+		mutually_exclusive = {focus = rom_rrn_20 focus = rom_rrn_21}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_13
+		x = 8
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_political_power = 300
+				}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_23#制裁1
+		icon = GFX_focus_chi_mission_to_germany
+		prerequisite = { focus = rom_rrn_20}
+		mutually_exclusive = {focus = rom_rrn_24 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_20
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			GER = { country_event = { id = h_rom.7 } }
+				}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_24#制裁1
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		prerequisite = { focus = rom_rrn_20}
+		mutually_exclusive = {focus = rom_rrn_23 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_20
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			SOV = { country_event = { id = h_rom.10 } }
+				}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_25#制裁1
+		icon = GFX_focus_generic_coastal_fort
+		prerequisite = { focus = rom_rrn_24 focus = rom_rrn_23}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_23
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = rrn_g
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_26#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_rrn_25 }
+		available = {
+			GER = { exists = yes }
+			NOT = { is_in_faction_with = GER }
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_25
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = GER
+		}
+				}
+	search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_27#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_rrn_25}
+		available = {
+			SOV = { exists = yes }
+			NOT = { is_in_faction_with = SOV }
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_25
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = SOV
+		}
+				}
+	search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = rom_rrn_28#制裁1
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = rom_rrn_21}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_21
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = closed_economy2
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_29#制裁1
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = rom_rrn_21}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_21
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_manpower = 750000
+			hidden_effect = {
+				load_oob = HoC_rrn
+					}
+				}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_30#制裁1
+		icon = GFX_goal_generic_neutrality_focus
+		prerequisite = { focus = rom_rrn_21}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_21
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			country_event = { id = h_rom.13 }
+				}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_31#制裁1
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = rom_rrn_28 focus = rom_rrn_29 focus = rom_rrn_30}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_29
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = rrn_dark
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = rom_rrn_32#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_rrn_31 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_31
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+		if = { limit = { GER = { exists = yes } }
+			create_wargoal = {
+				type = annex_everything
+				target = GER
+				}
+		}
+		if = { limit = { ITA = { exists = yes } }
+		create_wargoal = {
+				type = annex_everything
+				target = ITA
+				}
+		}
+		if = { limit = { FRA = { exists = yes } }
+		create_wargoal = {
+				type = annex_everything
+				target = FRA
+				}
+		}
+		if = { limit = { ENG = { exists = yes } }
+		create_wargoal = {
+				type = annex_everything
+				target = ENG
+				}
+		}
+		if = { limit = { POR = { exists = yes } }
+		create_wargoal = {
+				type = annex_everything
+				target = POR
+					}
+				}
+			}
+	search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_33#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_rrn_31 }
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_31
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			if = { limit = { SOV = { exists = yes } }
+					create_wargoal = {
+					type = annex_everything
+					target = SOV
+					}
+			}
+			if = { limit = { BNK = { exists = yes } }
+					create_wargoal = {
+					type = annex_everything
+					target = BNK
+					}
+			}
+			if = { limit = { TUR = { exists = yes } }
+					create_wargoal = {
+					type = annex_everything
+					target = TUR
+					}
+			}
+			if = { limit = { ISR = { exists = yes } }
+					create_wargoal = {
+					type = annex_everything
+					target = ISR
+					}
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_34#制裁1
+		icon = GFX_focus_chi_british_cooperation
+		prerequisite = { focus = rom_rrn_22 }
+		mutually_exclusive = {focus = rom_rrn_35}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_22
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			ENG = { country_event = { id = h_rom.14 } }
+				}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_35#制裁1
+		icon = GFX_focus_chi_mission_to_the_us
+		prerequisite = { focus = rom_rrn_22 }
+		mutually_exclusive = {focus = rom_rrn_34}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_22
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			USA = { country_event = { id = h_rom.17 } }
+				}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_36#制裁1
+		icon = GFX_focus_generic_air_defense
+		prerequisite = { focus = rom_rrn_34 focus = rom_rrn_35 }
+		#mutually_exclusive = {focus = rom_rrn_34}
+		available = {
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_34
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+			add_ideas = rrn_f
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_37#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_rrn_36 }
+		#mutually_exclusive = {focus = rom_rrn_34}
+		available = {
+			TUR = { exists = yes }
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_36
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+				create_wargoal = {
+					type = annex_everything
+					target = TUR
+					}
+				}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = rom_rrn_38#制裁1
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = rom_rrn_36 }
+		#mutually_exclusive = {focus = rom_rrn_34}
+		available = {
+			GRE = { exists = yes }
+		}
+		bypass = {
+		}
+		relative_position_id = rom_rrn_36
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10		
+		}	
+		completion_reward = {
+				create_wargoal = {
+					type = annex_everything
+					target = GRE
+					}
+				}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+		
+	
+	
+	
+	
+	
+	
+	
+	
+
+
+
+
+
+
+
+	
+}
+	

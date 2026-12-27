@@ -1,0 +1,26 @@
+
+state={
+	id=434
+	name="STATE_434"
+	manpower = 200000
+	
+	state_category = megalopolis
+	resources={
+		tungsten=54
+		aluminium=100	
+	}
+
+	history={
+		owner = RAJ
+		buildings = {
+			infrastructure = 1
+			arms_factory = 10
+		}
+
+	}
+
+	provinces={
+		1116 1996 10810 12322 12730 
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,380 @@
+﻿division_template = {
+				name = "幸福安心委員会" 
+
+				regiments = {
+					kouhuku = { x = 0 y = 0 }
+					kouhuku = { x = 0 y = 1 }
+					kouhuku = { x = 0 y = 2 }
+					kouhuku = { x = 0 y = 3 }
+					kouhuku = { x = 0 y = 4 }
+					
+					kouhuku = { x = 1 y = 0 }
+					kouhuku = { x = 1 y = 1 }
+					kouhuku = { x = 1 y = 2 }
+					kouhuku = { x = 1 y = 3 }
+					kouhuku = { x = 1 y = 4 }
+					
+					kouhuku = { x = 2 y = 0 }
+					kouhuku = { x = 2 y = 1 }
+					sov_inf = { x = 2 y = 2 }
+					sov_inf = { x = 2 y = 3 }
+					sov_inf = { x = 2 y = 4 }
+					
+					sov_inf = { x = 3 y = 0 }
+					sov_inf = { x = 3 y = 1 }
+					sov_inf = { x = 3 y = 2 }
+					sov_inf = { x = 3 y = 3 }
+					
+					rocket_artillery_brigade = { x = 4 y = 0 }
+					rocket_artillery_brigade = { x = 4 y = 1 }
+					rocket_artillery_brigade = { x = 4 y = 2 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+			
+
+			
+			
+			
+division_template = {
+	name = "シャゴホッド+随伴歩兵"			# Airborne Brigade
+	division_names_group = SOV_PAR_01
+
+	regiments = {
+		shagohod = { x = 0 y = 0 }
+		sov_inf = { x = 1 y = 0 }
+		sov_inf = { x = 1 y = 1 }
+		sov_inf = { x = 1 y = 2 }
+		sov_inf = { x = 1 y = 3 }
+		sov_inf = { x = 1 y = 4 }
+	}
+}
+
+units = {
+	division = {
+		name = "シャゴホッド+随伴歩兵"
+		location = 6380
+		division_template = "シャゴホッド+随伴歩兵"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "シャゴホッド+随伴歩兵"
+		location = 6380
+		division_template = "シャゴホッド+随伴歩兵"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "シャゴホッド+随伴歩兵"
+		location = 6380
+		division_template = "シャゴホッド+随伴歩兵"
+		start_experience_factor = 5
+	}
+
+
+
+
+	division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+division = {
+		name = "幸福安心委員会"
+		location = 6380
+		division_template = "幸福安心委員会"
+		start_experience_factor = 5
+	}
+}

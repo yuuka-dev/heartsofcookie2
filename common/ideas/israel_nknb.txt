@@ -1,0 +1,342 @@
+ideas = {
+
+	political_advisor = {
+
+		ISR_o1 = {
+
+			picture = generic_political_advisor_arab_1
+			
+			allowed = {
+			OR = { 
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+			traits = { captain_of_industry }
+		}
+
+		ISR_o2 = {
+
+			picture = generic_political_advisor_arab_2
+				
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+			traits = { compassionate_gentleman }
+		}
+
+		ISR_o3 = {
+
+			picture = generic_political_advisor_arab_1
+			
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+			traits = { silent_workhorse }
+		}
+	}
+
+	theorist = {
+
+		ISR_o4 = {
+			ledger = army		
+			picture = generic_army_arab_1
+
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+			research_bonus = {
+				land_doctrine = 0.10
+				HoC_land_doctrine = 0.15
+			}
+			
+			traits = { military_theorist }
+		}
+
+		ISR_o5 = {
+			ledger = air		
+			picture = generic_air_arab_1
+				
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+			research_bonus = {
+				air_doctrine = 0.07
+			}
+			
+			traits = { air_warfare_theorist }
+		}
+
+		ISR_o6 = {
+				ledger = navy	
+					
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+			picture = generic_political_advisor_arab_1
+			
+			research_bonus = {
+				naval_doctrine = 0.07
+			}
+			
+			traits = { naval_theorist }
+		}
+	}
+
+	high_command = {
+
+		ISR_o7 = {
+			ledger = air
+			picture = generic_air_arab_1
+			
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+			traits = { air_air_superiority_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		ISR_o8 = {
+			ledger = air
+			picture = generic_air_arab_2
+			
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+			traits = { air_bomber_interception_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		ISR_o9 = {
+			ledger = army
+			picture = generic_army_arab_3
+			
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+			traits = { army_logistics_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		ISR_o10 = {
+			ledger = army
+			picture = generic_army_arab_1
+			
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+			traits = { army_infantry_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	# MILITARY
+	army_chief = {
+
+		ISR_o11 = {
+			
+			picture = generic_army_arab_2
+			
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+
+			
+			traits = { army_chief_defensive_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		
+		ISR_o12 = {
+			
+			picture = generic_army_arab_1
+			
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+
+			
+			traits = { army_chief_offensive_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	air_chief = {
+
+		ISR_o13 = {
+			
+			picture = generic_air_arab_3
+			
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+
+			
+			traits = { air_chief_safety_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		ISR_o14 = {
+			
+			picture = generic_air_arab_2
+			
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+
+			
+			traits = { air_chief_all_weather_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	navy_chief = {
+
+		ISR_o15 = {
+			
+			picture = generic_navy_arab_2
+			
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+
+			
+			traits = { navy_chief_maneuver_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		ISR_o16 = {
+			
+			picture = generic_navy_arab_3
+			
+			allowed = {
+			OR = {
+				original_tag = ISR
+				original_tag = BNK
+				original_tag = IKD
+				original_tag = JKM
+				}
+			}
+			
+
+			
+			traits = { navy_chief_commerce_raiding_2 }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+}

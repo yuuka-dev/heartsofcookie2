@@ -1,0 +1,638 @@
+technologies = {
+	
+	@1918 = 0
+	@1936 = 2
+	@1937 = 3
+	@1938 = 4
+	@1939 = 6
+	@1940 = 8
+	@1941 = 10
+	@1942 = 12
+	@1943 = 14
+	@1944 = 16
+	@1945 = 18
+	@1946 = 20
+	
+	
+	
+	HoC_unit_tec = {
+
+		category_hoc_unit = {
+			hard_attack = 0.05
+			soft_attack = 0.05
+			defense = 0.05
+		}
+		
+		path = {
+			leads_to_tech = HoC_unit_tec2
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = HoC_unit_tec3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1918
+		xp_research_type = army
+		xp_boost_cost = 75
+		xp_research_bonus = 2.50
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1918 }
+		}
+		
+		allow_branch = {
+		}
+		
+		categories = {
+			infantry_weapons
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			
+			modifier = {
+				factor = 15
+				date > "1936.1.1"
+			}
+			
+			modifier = {
+				factor = 2
+				date > "1937.1.1"
+			}
+			
+			modifier = {
+				factor = 2
+				date > "1938.1.1"
+			}
+		}
+	}
+	
+	
+	
+	HoC_unit_tec2 = {
+
+		category_hoc_unit = {
+			ap_attack = 0.10
+			air_attack = 0.10
+			soft_attack = 0.10
+			hard_attack = 0.10
+		}
+		
+
+		 XOR = {
+           HoC_unit_tec3
+        }
+		path = {
+			leads_to_tech = HoC_unit_tec4
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 1.5
+		start_year = 1936
+		xp_research_type = army
+		xp_boost_cost = 75
+		xp_research_bonus = 2.50
+		folder = {
+			name = infantry_folder
+			position = { x = -2 y = @1936 }
+		}
+		
+		allow_branch = {
+		}
+		
+		categories = {
+			infantry_weapons
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			
+			modifier = {
+				factor = 5
+				date > "1936.1.3"
+			}
+			
+			modifier = {
+				factor = 2
+				date > "1938.1.1"
+			}
+			
+			modifier = {
+				factor = 2
+				date > "1939.1.1"
+			}
+		}
+	}
+	
+	
+	
+	HoC_unit_tec4 = {
+
+		category_hoc_unit = {
+			ap_attack = 0.15
+			air_attack = 0.15
+			soft_attack = 0.15
+			hard_attack = 0.15
+		}
+		path = {
+			leads_to_tech = HoC_unit_tec6
+			research_cost_coeff = 1
+		}
+		
+
+		research_cost = 1.5
+		start_year = 1938
+		xp_research_type = army
+		xp_boost_cost = 200
+		xp_research_bonus = 3.50
+		folder = {
+			name = infantry_folder
+			position = { x = -2 y = @1938 }
+		}
+		
+		allow_branch = {
+		}
+		
+		categories = {
+			infantry_weapons
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			
+			modifier = {
+				factor = 5
+				date > "1937.10.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1938.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1939.1.1"
+			}
+		}
+	}
+	
+	
+	
+
+	
+	HoC_unit_tec3 = {
+
+		category_hoc_unit = {
+			defense = 0.15
+			breakthrough = 0.10
+			max_strength = 0.20
+		}
+		
+		 XOR = {
+           HoC_unit_tec2
+        }
+		path = {
+			leads_to_tech = HoC_unit_tec5
+			research_cost_coeff = 1
+		}
+		
+
+		research_cost = 1.5
+		start_year = 1936
+		xp_research_type = army
+		xp_boost_cost = 75
+		xp_research_bonus = 2.50
+		folder = {
+			name = infantry_folder
+			position = { x = 2 y = @1936 }
+		}
+		
+		allow_branch = {
+		}
+		
+		categories = {
+			infantry_weapons
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			
+			modifier = {
+				factor = 5
+				date > "1936.1.3"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1937.1.1"
+			}
+			
+			modifier = {
+				factor = 10
+				date > "1938.1.1"
+			}
+		}
+	}
+	
+	
+	
+	HoC_unit_tec5 = {
+
+		category_hoc_unit = {
+			defense = 0.20
+			breakthrough = 0.20
+			max_strength = 0.20
+		}
+		path = {
+			leads_to_tech = HoC_unit_tec6
+			research_cost_coeff = 1
+		}
+		
+
+		research_cost = 1.5
+		start_year = 1938
+		xp_research_type = army
+		xp_boost_cost = 200
+		xp_research_bonus = 3.50
+		folder = {
+			name = infantry_folder
+			position = { x = 2 y = @1938 }
+		}
+		
+		allow_branch = {
+		}
+		
+		categories = {
+			infantry_weapons
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			
+			modifier = {
+				factor = 5
+				date > "1937.12.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1938.1.1"
+			}
+			
+			modifier = {
+				factor = 10
+				date > "1939.1.1"
+			}
+		}
+	}
+	
+	
+	
+	
+	HoC_unit_tec6 = {
+
+		category_hoc_unit = {
+			defense = 0.10
+			breakthrough = 0.10
+			max_strength = 0.10
+			hard_attack = 0.10
+			soft_attack = 0.10
+			ap_attack = 0.10
+			air_attack = 0.10
+			default_morale = 0.10
+		}
+		path = {
+			leads_to_tech = HoC_unit_tec7
+			research_cost_coeff = 1
+		}
+		
+
+		research_cost = 1.5
+		start_year = 1939
+		xp_research_type = army
+		xp_boost_cost = 600
+		xp_research_bonus = 4.00
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1939 }
+		}
+		
+		allow_branch = {
+		}
+		
+		categories = {
+			infantry_weapons
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			
+			modifier = {
+				factor = 5
+				date > "1939.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1940.1.1"
+			}
+			
+			modifier = {
+				factor = 10
+				date > "1941.1.1"
+			}
+		}
+	}
+	
+	
+	
+	
+	HoC_unit_tec7 = {
+
+		category_hoc_unit = {
+			defense = 0.10
+			breakthrough = 0.10
+			max_strength = 0.10
+			hard_attack = 0.10
+			soft_attack = 0.10
+			ap_attack = 0.10
+			air_attack = 0.10
+			default_morale = 0.10
+		}
+		path = {
+			leads_to_tech = HoC_unit_tec8
+			research_cost_coeff = 1
+		}
+		
+
+		research_cost = 1.5
+		start_year = 1941
+		xp_research_type = army
+		xp_boost_cost = 1200
+		xp_research_bonus = 4.50
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1941 }
+		}
+		
+		allow_branch = {
+		}
+		
+		categories = {
+			infantry_weapons
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			
+			modifier = {
+				factor = 5
+				date > "1941.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1942.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1943.1.1"
+			}
+		}
+	}
+	
+	
+	
+	HoC_unit_tec8 = {
+
+		category_hoc_unit = {
+			defense = 0.10
+			breakthrough = 0.10
+			max_strength = 0.10
+			hard_attack = 0.10
+			soft_attack = 0.10
+			ap_attack = 0.10
+			air_attack = 0.10
+			default_morale = 0.10
+		}
+		path = {
+			leads_to_tech = HoC_unit_tec9
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = HoC_unit_tec10
+			research_cost_coeff = 1
+		}
+		
+
+		research_cost = 1.5
+		start_year = 1943
+		xp_research_type = army
+		xp_boost_cost = 1800
+		xp_research_bonus = 5.50
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1943 }
+		}
+		
+		allow_branch = {
+		}
+		
+		categories = {
+			infantry_weapons
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			
+			modifier = {
+				factor = 5
+				date > "1943.1.1"
+			}
+			
+			modifier = {
+				factor = 10
+				date > "1944.1.1"
+			}
+			
+			modifier = {
+				factor = 15
+				date > "1945.1.1"
+			}
+
+		}
+	}
+	
+	
+	
+	HoC_unit_tec9 = {
+
+		category_hoc_unit = {
+			hard_attack = 0.15
+			soft_attack = 0.15
+			ap_attack = 0.15
+			air_attack = 0.15
+		}
+		XOR = { 
+			HoC_unit_tec10
+			}
+		
+
+		research_cost = 1.5
+		start_year = 1945
+		xp_research_type = army
+		xp_boost_cost = 2500
+		xp_research_bonus = 6.00
+		folder = {
+			name = infantry_folder
+			position = { x = -2 y = @1945 }
+		}
+		
+		allow_branch = {
+		}
+		
+		categories = {
+			infantry_weapons
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			
+			modifier = {
+				factor = 2
+				date > "1945.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1946.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1947.1.1"
+			}
+			
+			modifier = {
+				factor = 15
+				date > "1943.1.1"
+				OR = {
+					tag = GER
+					tag = ITA
+					tag = JAP
+					tag = RAJ
+					tag = USA
+					tag = BNK
+					tag = ISR
+					tag = TUR
+					}
+			}
+		}
+	}
+	
+	
+	
+	HoC_unit_tec10 = {
+
+		category_hoc_unit = {
+			breakthrough = 0.15
+			max_strength = 0.10
+			defense = 0.15
+			default_morale = 0.15
+		}
+		XOR = { 
+			HoC_unit_tec9
+			}
+
+		research_cost = 1.5
+		start_year = 1945
+		xp_research_type = army
+		xp_boost_cost = 2500
+		xp_research_bonus = 6.00
+		folder = {
+			name = infantry_folder
+			position = { x = 2 y = @1945 }
+		}
+		
+		allow_branch = {
+		}
+		
+		categories = {
+			infantry_weapons
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			
+			modifier = {
+				factor = 2
+				date > "1945.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1946.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1947.1.1"
+			}
+			
+			modifier = {
+				factor = 15
+				date > "1943.1.1"
+				OR = {
+					tag = SOV
+					tag = ENG
+					tag = FRA
+					tag = BRA
+					tag = CUB
+					}
+			}
+		}
+	}
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}

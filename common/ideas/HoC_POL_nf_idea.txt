@@ -1,0 +1,369 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		por_senryaku_4 = {
+			picture = generic_acquire_tanks
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 1
+				army_armor_defence_factor = 1
+				army_armor_speed_factor = 0.30
+			}
+			
+		}
+		
+		
+		por_senryaku_5 = {
+			picture = generic_air_research
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_ace_generation_chance_factor = 0.35
+				army_bonus_air_superiority_factor = 0.25
+				air_accidents_factor = -0.50
+				air_night_penalty = -0.35
+				air_weather_penalty = -0.35
+				air_cas_present_factor = 2
+			}
+			
+		}
+		
+		
+		por_senryaku_6 = {
+			picture = generic_license_production
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 1
+				army_defence_factor = 1
+				army_morale_factor = 1
+			}
+			
+		}
+		
+		
+		por_senryaku_8 = {
+			picture = state_shintoism
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				cavalry_attack_factor = 1
+				cavalry_defence_factor = 1
+				army_org_Factor = 0.50
+				
+			}
+			
+		}
+		
+		
+		por_senryaku_9 = {
+			picture = sisu
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_defence_factor = 1
+			}
+			
+		}
+		
+		
+		por_senryaku_14 = {
+			picture = man_five_year_plan_air
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_artillery_attack_factor = 0.80
+				army_artillery_defence_factor = 0.75
+				air_interception_attack_factor = 1
+				air_interception_defence_factor = 1
+				air_interception_agility_factor = 1
+			}
+			
+		}
+		
+		
+		por_senryaku_15 = {
+			picture = man_five_year_plan_air
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_artillery_attack_factor = 0.80
+				army_artillery_defence_factor = 0.75
+				air_close_air_support_attack_factor = 1
+				air_close_air_support_defence_factor = 1
+				air_close_air_support_agility_factor = 1
+			}
+			
+		}
+		
+		
+		por_senryaku_16 = {
+			picture = jap_militarism_showa
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				planning_speed = 2
+				max_planning = 1
+				army_core_attack_factor = 1
+				army_core_defence_factor = 1
+				conscription = 0.25
+			}
+			
+		}
+		
+		
+		por_senryaku_17 = {
+			picture = biim_idea3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				planning_speed = -0.50
+				max_planning = -0.50
+				army_core_attack_factor = -0.85
+				army_core_defence_factor = -0.85
+			}
+			
+		}
+		
+		
+		por_senryaku_21 = {
+			picture = ittenudk
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.75
+				army_armor_defence_factor = 0.75
+				army_armor_speed_factor = 0.25
+			}
+			
+		}
+		
+		
+		por_senryaku_22 = {
+			picture = ittenusa
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.75
+				army_infantry_defence_factor = 0.75
+			}
+			
+		}
+		
+		
+		por_senryaku_23 = {
+			picture = biim_idea4
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_speed_factor = 0.25
+			}
+			
+		}
+		
+		
+		por_senryaku_24 = {
+			picture = joker
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				land_reinforce_rate = 0.3
+				decryption_factor = 0.6
+				encryption_factor = 0.6
+			}
+			
+		}
+		
+		
+		por_senryaku_25 = {
+			picture = jyunko3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 1.50
+				army_defence_factor = -0.75
+			}
+			
+		}
+		
+		
+		por_senryaku_27 = {
+			picture = generic_exploit_mines
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				industry_free_repair_factor = 1
+				industry_repair_factor = 0.25
+				industry_air_damage_factor = -0.99
+			}
+			
+		}
+		
+		
+		por_senryaku_28 = {
+			picture = marisa
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.50
+				MONTHLY_POPULATION = 2
+				industrial_capacity_factory = 2
+				industrial_capacity_dockyard = 2
+			}
+			
+		}
+		
+		
+		por_senryaku_29 = {
+			picture = melt
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 2
+				army_infantry_defence_factor = 2
+			}
+			
+		}
+		
+		
+		por_senryaku_30 = {
+			picture = melt2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 2
+				army_armor_defence_factor = 2
+			}
+			
+		}
+		
+}
+		

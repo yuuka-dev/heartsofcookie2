@@ -1,0 +1,5739 @@
+focus_tree = {
+	id = newengland_focus
+	#id = british_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = ENG
+		}
+	}
+
+	
+	
+	
+	default = no
+
+	
+	#continuous_focus_position = { x = 40 y = 1200 }
+	
+	
+	focus = {
+		id = ENG_newkaihatu_1_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_1
+		icon = GFX_goal_tfv_strengthen_commonwealth_ties
+		#prerequisite = { focus = ENG_newhzn_6 }
+		#relative_position_id = ENG_newhzn_6
+		x = 1
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.35
+			
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+
+
+
+		
+	focus = {
+		id = ENG_newkaihatu_2_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_2
+		icon = GFX_focus_rom_royal_dictatorship
+		#prerequisite = { focus = ENG_newhzn_6 }
+		#relative_position_id = ENG_newhzn_6
+		x = 3
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 75
+			add_war_support	 = 0.35
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+	focus = {
+		id = ENG_newkaihatu_3_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_3
+		icon = GFX_goal_eng_ast
+		prerequisite = { focus = ENG_newkaihatu_1_n }
+		relative_position_id = ENG_newkaihatu_1_n
+		available = {
+		OR = {
+			AST = { is_puppet_of = ENG }
+			AST = { is_subject_of = ENG }
+			}
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+			AST = { country_event = { id = new_ENG.16 days = 2 } }
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		}	
+		
+
+	focus = {
+		id = ENG_newkaihatu_5_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_5
+		icon = GFX_goal_eng_yzy
+		prerequisite = { focus = ENG_newkaihatu_3_n }
+		relative_position_id = ENG_newkaihatu_3_n
+		available = {
+		OR = {
+			CAN = { is_puppet_of = ENG }
+			CAN = { is_subject_of = ENG }
+			}
+		}
+		x = 0
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+			CAN = { country_event = { id = new_ENG.16 days = 2 } }
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+	focus = {
+		id = ENG_newkaihatu_6_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_6
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = ENG_newkaihatu_2_n }
+		relative_position_id = ENG_newkaihatu_2_n
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			123 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			125 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			127 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			122 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			}
+		}
+		
+	focus = {
+		id = ENG_newkaihatu_7_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_7
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = ENG_newkaihatu_6_n }
+		relative_position_id = ENG_newkaihatu_6_n
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			549 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			551 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			269 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			547 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			326 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	
+	focus = {
+		id = ENG_newkaihatu_8_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_8
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = ENG_newkaihatu_7_n }
+		relative_position_id = ENG_newkaihatu_7_n
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				549 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			551 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			269 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			547 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			326 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			}
+		}
+		
+	
+	focus = {
+		id = ENG_newkaihatu_9_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_9
+		icon = GFX_goal_tfv_sever_ties_with_uk
+		prerequisite = { focus = ENG_newkaihatu_5_n focus = ENG_newkaihatu_8_n }
+		relative_position_id = ENG_newkaihatu_5_n
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_newtis_8
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}	
+		
+		
+		
+	focus = {
+		id = ENG_newkaihatu_10_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_10
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = ENG_newkaihatu_6_n }
+		relative_position_id = ENG_newkaihatu_6_n
+		available = {
+			OR = {
+				has_war = yes
+				NOT = { has_idea = ENG_the_war_to_end_all_wars
+				}
+			}
+		}
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			126 = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}
+			
+			128 = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}
+			
+			
+		}
+	}	
+		
+		
+	focus = {
+		id = ENG_newkaihatu_11_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_11
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = ENG_newkaihatu_10_n }
+		relative_position_id = ENG_newkaihatu_10_n
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			126 = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = industrial_complex
+					level = 10
+					instant_build = yes
+				}
+			}
+			
+			128 = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = industrial_complex
+					level = 10
+					instant_build = yes
+				}
+			}
+			}
+		}
+
+
+		
+	focus = {
+		id = ENG_newkaihatu_12_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_12
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = ENG_newkaihatu_11_n }
+		relative_position_id = ENG_newkaihatu_11_n
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			set_equipment_fraction = 1.25
+			add_manpower = 750000
+			}
+		}
+		
+	focus = {
+		id = ENG_newkaihatu_13_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_13
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = ENG_newkaihatu_11_n }
+		relative_position_id = ENG_newkaihatu_11_n
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = ENG_newkaihatu_16_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_16
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = ENG_newkaihatu_11_n }
+		relative_position_id = ENG_newkaihatu_11_n
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+			}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_old12_n#開戦に備えた軍事工場を移転
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = ENG_newkaihatu_16_n }
+		relative_position_id = ENG_newkaihatu_16_n
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+				every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			} 
+		}		
+	}
+
+
+	focus = {
+		id = ENG_newkaihatu_14_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_14
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = ENG_newkaihatu_9_n }
+		relative_position_id = ENG_newkaihatu_9_n
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			if = { limit = { OR = { AST = { is_puppet_of = ENG } AST = { is_subject_of = ENG } } }
+			AST = { country_event = { id = new_ENG.17 days = 2 } }
+			}
+			if = { limit = { OR = { CAN = { is_puppet_of = ENG } CAN = { is_subject_of = ENG } } }
+			CAN = { country_event = { id = new_ENG.17 days = 2 } }
+			}
+			if = { limit = { OR = { MAL = { is_puppet_of = ENG } MAL = { is_subject_of = ENG } } }
+			MAL = { country_event = { id = new_ENG.17 days = 2 } }
+			}
+			if = { limit = { OR = { NZL = { is_puppet_of = ENG } NZL = { is_subject_of = ENG } } }
+			NZL = { country_event = { id = new_ENG.17 days = 2 } }
+			}
+			if = { limit = { OR = { SAF = { is_puppet_of = ENG } SAF = { is_subject_of = ENG } } }
+			SAF = { country_event = { id = new_ENG.17 days = 2 } }
+			}
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+
+	
+	focus = {
+		id = ENG_newkaihatu_15_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_15
+		icon = GFX_goal_generic_production2
+		prerequisite = { focus = ENG_newkaihatu_9_n }
+		relative_position_id = ENG_newkaihatu_9_n
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			if = { limit = { OR = { AST = { is_puppet_of = ENG } AST = { is_subject_of = ENG } } }
+			AST = { country_event = { id = new_ENG.18 days = 2 } }
+			}
+			if = { limit = { OR = { CAN = { is_puppet_of = ENG } CAN = { is_subject_of = ENG } } }
+			CAN = { country_event = { id = new_ENG.18 days = 2 } }
+			}
+			if = { limit = { OR = { MAL = { is_puppet_of = ENG } MAL = { is_subject_of = ENG } } }
+			MAL = { country_event = { id = new_ENG.18 days = 2 } }
+			}
+			if = { limit = { OR = { NZL = { is_puppet_of = ENG } NZL = { is_subject_of = ENG } } }
+			NZL = { country_event = { id = new_ENG.18 days = 2 } }
+			}
+			if = { limit = { OR = { SAF = { is_puppet_of = ENG } SAF = { is_subject_of = ENG } } }
+			SAF = { country_event = { id = new_ENG.18 days = 2 } }
+				}
+			}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+
+###########################################################################
+
+
+		focus = {
+		id = ENG_tis3_n#民間に対しての警笛
+		text = ENG_tis3_n_tx
+		icon = GFX_goal_continuous_def_against_influence
+		#prerequisite = { focus = ENG_tis1 }
+		#relative_position_id = ENG_tis1
+		
+		available = {
+			OR ={
+				threat > 0.50
+				date > 1937.1.1
+				}
+		}
+		
+		bypass = {
+				OR = {
+				NOT = { has_idea = ENG_the_war_to_end_all_wars }
+				}
+			}
+		
+		
+		x = 23
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				remove_ideas = ENG_the_war_to_end_all_wars
+				add_research_slot = 1
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+
+
+
+		focus = {
+		id = army_effort_eng
+		text = army_effort_mob
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = ENG_tis3_n }
+		relative_position_id = ENG_tis3_n
+		x = -10
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 5
+			add_tech_bonus = {
+				name = land_doc_bonus
+				bonus = 1
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = equipment_effort_eng
+		text = equipment_effort_mob
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = army_effort_eng }
+		relative_position_id = army_effort_eng
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = motorization_effort_eng
+		text = motorization_effort_mob
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = { focus = army_effort_eng }
+		relative_position_id = army_effort_eng
+		bypass = { has_tech = motorised_infantry }
+		x = -2
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = motorized_bonus
+				bonus = 1.50
+				technology = motorised_infantry
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = doctrine_effort_eng
+		text = doctrine_effort_mob
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = army_effort_eng }
+		relative_position_id = army_effort_eng
+		x = 2
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 5
+			add_tech_bonus = {
+				name = land_doc_bonus
+				bonus = 1
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = equipment_effort_2_eng
+		text = equipment_effort_2_mob
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = { focus = equipment_effort_eng }
+		relative_position_id = equipment_effort_eng
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = mechanization_effort_eng
+		text = mechanization_effort_mob
+		icon = GFX_goal_generic_build_tank
+		prerequisite = { focus = motorization_effort_eng focus = ENG_newkaihatu_10_n}
+		relative_position_id = motorization_effort_eng
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = motorized_bonus
+				ahead_reduction = 0.5
+				uses = 1
+				category = motorized_equipment
+			}
+		}
+	}
+
+	focus = {
+		id = doctrine_effort_2_eng
+		text = doctrine_effort_2_mob
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = doctrine_effort_eng focus = ENG_tis9_n}
+		relative_position_id = doctrine_effort_eng
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 5
+			add_tech_bonus = {
+				name = land_doc_bonus
+				bonus = 1
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = equipment_effort_3_eng
+		text = equipment_effort_3_mob
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = equipment_effort_2_eng }
+		relative_position_id = equipment_effort_2_eng
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				ahead_reduction = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = abadon_hans
+		icon = GFX_goal_abadon
+		prerequisite = { focus = equipment_effort_3_eng }
+		x = 0
+		y = 1
+		cost = 2.5
+		relative_position_id = equipment_effort_3_eng
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = abadon_hans_tt
+				}
+				
+		}
+	
+	
+	focus = {
+		id = armor_effort_eng
+		text = ENG_tis5_armor_effort
+		icon = GFX_goal_continuous_armor_production
+		prerequisite = { focus = motorization_effort_eng focus = ENG_newkaihatu_10_n}
+		relative_position_id = motorization_effort_eng
+		x = -2
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 20
+		}
+		
+				completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = special_forces_eng_n
+		text = special_forces_mob
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = doctrine_effort_eng focus = ENG_tis9_n}
+		relative_position_id = doctrine_effort_eng
+		x = 2
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1
+				uses = 1
+				technology = paratroopers
+				technology = paratroopers2
+				technology = marines
+				technology = marines2
+				technology = tech_mountaineers
+				technology = tech_mountaineers2
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = special_forces_eng_2
+		text = SOV_knn17
+		icon = GFX_focus_generic_license_production
+		prerequisite = { focus = mechanization_effort_eng }
+		prerequisite = { focus = armor_effort_eng }
+		relative_position_id = mechanization_effort_eng
+		x = -1
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = SOV_highpower
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_alc17_eng
+		text = ITA_alc17
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_generic_special_forces
+		prerequisite = {focus = special_forces_eng_n }
+		prerequisite = { focus = doctrine_effort_2_eng }
+		relative_position_id = special_forces_eng_n
+		available = {
+		}
+		x = -1
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ita_special
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	
+	focus = {
+		id = naval_effort_eng
+		text = naval_effort_mob
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = ENG_tis3_n }
+		relative_position_id = ENG_tis3_n
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+
+		available = {
+			any_state = {
+				is_coastal = yes
+				is_controlled_by = ROOT
+			}
+		}
+
+		complete_tooltip = {
+			navy_experience = 25
+			add_extra_state_shared_building_slots = 3
+			add_building_construction = {
+				type = dockyard
+				level = 3
+				instant_build = yes
+			}
+		}
+		
+		completion_reward = {
+			navy_experience = 25
+			if = {
+				limit = {
+					NOT = {
+						any_owned_state = {
+							dockyard > 0
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+					any_owned_state = {
+						is_coastal = yes
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						is_coastal = yes
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+				set_country_flag = naval_effort_built
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = naval_effort_built }
+					any_owned_state = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+				set_country_flag = naval_effort_built
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = naval_effort_built }
+					NOT = {
+						any_owned_state = {
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+				}
+				random_state = {
+					limit = {
+						controller = { tag = ROOT }
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+			}			
+		}
+	}
+	
+	
+	focus = {
+		id = flexible_navy_eng_n
+		text = flexible_navy_mob
+		icon = GFX_goal_generic_build_navy
+		prerequisite = { focus = naval_effort_eng }
+		relative_position_id = naval_effort_eng
+		x = -2
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				all_owned_state = {
+					OR = {
+						is_coastal = no
+						dockyard < 1
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = sub_op_bonus
+				bonus = 1
+				uses = 2
+				technology = convoy_interdiction_ti
+				technology = unrestricted_submarine_warfare
+				technology = wolfpacks
+				technology = advanced_submarine_warfare
+				technology = combined_operations_raiding
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = large_navy_eng_n
+		text = large_navy_mob
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = naval_effort_eng }
+		relative_position_id = naval_effort_eng
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				all_owned_state = {
+					OR = {
+						is_coastal = no
+						dockyard < 1
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = fleet_in_being_bonus
+				bonus = 1
+				uses = 2
+				category = fleet_in_being_tree
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = submarine_effort_eng_n
+		text = submarine_effort_mob
+		icon = GFX_goal_generic_navy_submarine
+		prerequisite = { focus = flexible_navy_eng_n }
+		relative_position_id = flexible_navy_eng_n
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				all_owned_state = {
+					OR = {
+						is_coastal = no
+						dockyard < 1
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = ss_tech
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = cruiser_effort_eng_n
+		text = cruiser_effort_mob
+		icon = GFX_goal_generic_navy_cruiser
+		prerequisite = { focus = large_navy_eng_n }
+		relative_position_id = large_navy_eng_n
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				all_owned_state = {
+					OR = {
+						is_coastal = no
+						dockyard < 1
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = destroyer_effort_eng_n
+		text = destroyer_effort_mob
+		icon = GFX_goal_generic_wolf_pack
+		prerequisite = { focus = submarine_effort_eng_n }
+		relative_position_id = submarine_effort_eng_n
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				all_owned_state = {
+					OR = {
+						is_coastal = no
+						dockyard < 1
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = dd_tech
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = capital_ships_effort_eng_n
+		text = capital_ships_effort_mob
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = cruiser_effort_eng_n }
+		relative_position_id = cruiser_effort_eng_n
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				all_owned_state = {
+					OR = {
+						is_coastal = no
+						dockyard < 1
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			navy_experience = 25
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+				category = cv_tech
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ENG_tis9_n#ヴォイスドラマミサイル
+		text = ENG_tis9
+		icon = GFX_focus_chi_flying_tigers
+		prerequisite = { focus = naval_effort_eng }
+		relative_position_id = naval_effort_eng
+		x = -5
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = ENG_tis9
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+	
+	
+	
+		focus = {
+		id = ENG_newtis2_nn#ロンギヌス
+		text = ENG_newtis2
+		icon = GFX_goal_generic_air_naval_bomber
+		prerequisite = { focus = capital_ships_effort_eng_n }
+		prerequisite = { focus = destroyer_effort_eng_n }
+		relative_position_id = capital_ships_effort_eng_n
+		x = -1
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = ENG_newtis2
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_navy_new1#ロンギヌス
+		#text = ENG_newtis2
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = ENG_newtis2_nn }
+		#prerequisite = { focus = destroyer_effort_eng_n }
+		relative_position_id = ENG_newtis2_nn
+		x = -1
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = ENG_navy_new1
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_navy_new2#ロンギヌス
+		#text = ENG_newtis2
+		icon = GFX_goal_generic_navy_cruiser
+		prerequisite = { focus = ENG_newtis2_nn }
+		#prerequisite = { focus = destroyer_effort_eng_n }
+		relative_position_id = ENG_newtis2_nn
+		x = 1
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = ENG_navy_new2
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	#focus = {
+	#	id = ENG_navy_new3
+	#	icon = GFX_goal_maelstrom
+	#	prerequisite = { focus = ENG_navy_new2 }
+	#	prerequisite = { focus = ENG_navy_new1 }
+	#	x = 1
+	#	y = 1
+	#	cost = 2.5
+	#	relative_position_id = ENG_navy_new1
+	#	ai_will_do = {
+	#		factor = 10
+	#	}
+	#	
+	#	completion_reward = {
+	#		custom_effect_tooltip = ENG_navy_new3_tt
+	#			}
+	#			
+	#	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+############################
+
+	
+	focus = {
+		id = aviation_effort_eng
+		text = aviation_effort_mob
+		icon = GFX_goal_generic_build_airforce
+		prerequisite = { focus = ENG_tis3_n }
+		relative_position_id = ENG_tis3_n
+		x = 6
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+
+		complete_tooltip = {
+			air_experience = 25
+			if = { limit = { has_country_flag = aviation_effort_AB }
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}			
+			add_tech_bonus = {
+				name = air_doc_bonus
+				bonus = 1
+				uses = 1
+				category = air_doctrine
+			}			
+		}
+		
+	}
+	
+	
+	focus = {
+		id = fighter_focus_eng_n
+		text = fighter_focus_mob
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = aviation_effort_eng }
+		relative_position_id = aviation_effort_eng
+		x = 0
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1.5
+				ahead_reduction = 1.5
+				uses = 3
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = bomber_focus_eng_n
+		text = bomber_focus_mob
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = { focus = aviation_effort_eng }
+		relative_position_id = aviation_effort_eng
+		x = 2
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1.5
+				ahead_reduction = 1.5
+				uses = 3
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = aviation_effort_2_eng_n
+		text = aviation_effort_2_mob
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = bomber_focus_eng_n focus = fighter_focus_eng_n }
+		relative_position_id = bomber_focus_eng_n
+		x = -1
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+
+		complete_tooltip = {
+			air_experience = 25
+			if = { limit = { has_country_flag = aviation_effort_2_AB }
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name =  air_doc_bonus
+				bonus = 1
+				uses = 1
+				category = air_doctrine
+			}
+		}
+		completion_reward = {
+			air_experience = 25
+			if = {
+				limit = {
+					capital_scope = {
+						OR = {
+							NOT = { is_controlled_by = ROOT }
+							NOT = {
+								free_building_slots = {
+									building = air_base
+									size > 1
+								}
+							}
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
+			if = {
+				limit = {
+					capital_scope = {
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+				}
+				capital_scope = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}				
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
+			add_tech_bonus = {
+				name =  air_doc_bonus
+				bonus = 1
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = CAS_effort_eng_n
+		text = CAS_effort_mob
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = aviation_effort_2_eng_n }
+		relative_position_id = aviation_effort_2_eng_n
+		x = -1
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = cas_bomber
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = rocket_effort_eng_n
+		text = rocket_effort_mob
+		icon = GFX_focus_rocketry
+		prerequisite = { focus = aviation_effort_2_eng_n }
+		relative_position_id = aviation_effort_2_eng_n
+		x = 1
+		y = 1
+		cost = 2.5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = jet_rocket_bonus
+				ahead_reduction = 3
+				uses = 2
+				category = rocketry
+				category = jet_technology
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0.25
+				always = yes
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ENG_tis12_n#TIS空挺団
+		text = ENG_tis12
+		icon = GFX_focus_generic_paratrooper
+		prerequisite = { focus = rocket_effort_eng_n }
+		prerequisite = { focus = CAS_effort_eng_n }
+		relative_position_id = rocket_effort_eng_n
+		x = -1
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = ENG_tis12
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_tis15_n#欧州へ一歩
+		text = JAP_spiritual_mobilization
+		icon = GFX_focus_jap_spiritual_mobilization
+		prerequisite = { focus = ENG_tis12_n }
+		relative_position_id = ENG_tis12_n
+		
+		available = {
+		}
+		
+		
+		x = -1
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+			add_ideas = spiritual_mobilization_idea
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_tis16_n#欧州へ一歩
+		text = JAP_supremacy_of_will
+		icon = GFX_goal_demand_sudetenland
+		prerequisite = { focus = ENG_tis12_n }
+		relative_position_id = ENG_tis12_n
+		
+		available = {
+		}
+		
+		
+		x = 1
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+			add_ideas = JAP_superior_will
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = ENG_tis17_n#欧州へ一歩
+		text = ENG_tis17
+		icon = GFX_focus_generic_license_production
+		prerequisite = { focus = ENG_tis16_n }
+		prerequisite = { focus = ENG_tis15_n }
+		relative_position_id = ENG_tis15_n
+		
+		available = {
+		}
+		
+		
+		x = 1
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+			add_ideas = tis_idea
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+			
+		}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+		
+		
+		
+	focus = {
+		id = ENG_tis1_n#レーダーの開発
+		text = ENG_tis1
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = aviation_effort_eng focus = naval_effort_eng }
+		relative_position_id = aviation_effort_eng
+		x = -3
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			air_experience = 25
+			add_tech_bonus = {
+				name = radar_focus
+				bonus = 1
+				uses = 3
+				category = radar_tech
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = GER_jyunbi2_eng# MZ流再軍備計画１
+		text = GER_jyunbi2
+		icon = GFX_goal_mz
+		prerequisite = { focus = ENG_tis1_n }
+		relative_position_id = ENG_tis1_n
+		x = 0
+		y = 1
+		cost = 2.5
+		#relative_position_id = GER_jyunbi
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+			
+			add_ideas = GERmz
+		}
+	#search_filters = {FOCUS_FILTER_INDUSTRY}
+
+	}
+	
+	
+	
+	focus = {
+		id = GER_mz6_eng
+		text = GER_mz6
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = GER_jyunbi2_eng }
+		x = -1
+		y = 1
+		cost = 2.5
+		relative_position_id = GER_jyunbi2_eng
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mz6
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+		
+		
+	focus = {
+		id = GER_mz11_eng
+		text = GER_mz11
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = GER_jyunbi2_eng }
+		x = 1
+		y = 1
+		cost = 2.5
+		relative_position_id = GER_jyunbi2_eng
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = GER_mz11
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newtis1_n#ヴォイスドラマミサイル
+		text = ENG_newtis1
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = GER_mz6_eng focus = GER_mz11_eng}
+		relative_position_id = GER_mz6_eng
+		x = 1
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = ENG_newtis1
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newtis4_n#ヴォイスドラマミサイル
+		text = ENG_newtis4
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = ENG_newtis1_n}
+		relative_position_id = ENG_newtis1_n
+		available = {
+			has_war = yes
+		}
+		x = 1
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				every_enemy_country = { if = { limit = { NOT = { has_idea = closed_economy2 } }
+				country_event = {id = new_ENG.10 } }
+				}
+			}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		focus = {
+		id = ENG_newtis3_n#ヴォイスドラマミサイル
+		text = ENG_newtis3
+		icon = GFX_goal_generic_CAS
+		prerequisite = { focus = ENG_newtis1_n}
+		relative_position_id = ENG_newtis1_n
+		x = -1
+		y = 1
+		cost = 2.5
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = ENG_newtis3
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+	
+	
+############################################
+
+
+
+
+	focus = {
+		id = ENG_new_smell_1
+		icon = GFX_goal_generic_propaganda
+		#prerequisite = { focus = GER_jyunbi2 }
+		
+		x = 40
+		y = 0
+		cost = 10
+		#relative_position_id = GER_jyunbi2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 150	
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = ENG_new_smell_2
+		text = construction_effort_mob
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = ENG_new_smell_1}
+		relative_position_id = ENG_new_smell_1
+		available = {
+			has_war = no
+		}
+		x = -6
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = ENG_new_smell_3
+		text = production_effort_mob
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = ENG_new_smell_1}
+		relative_position_id = ENG_new_smell_1
+		available = {
+			has_war = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+				
+		}
+	}
+	
+	
+	focus = {
+		id = ENG_tis7_new#重点的な経済政策
+		text = ENG_tis7
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = { focus = ENG_new_smell_2 focus = ENG_new_smell_3 }
+		relative_position_id = ENG_new_smell_2
+		available = {
+			has_war = no
+		}
+
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		
+		bypass = {
+				OR = {
+				has_idea = partial_economic_mobilisation
+				has_idea = war_economy
+				has_idea = tot_economic_mobilisation
+				}
+			}
+		
+		
+		
+		completion_reward = {
+				add_ideas = partial_economic_mobilisation
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+	
+	
+	
+	focus = {
+		id = ENG_new_smell_4
+		text = construction_effort_2_mob
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = ENG_new_smell_2}
+		relative_position_id = ENG_new_smell_2
+		available = {
+			has_war = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = industrial_complex
+					level = 5
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = industrial_complex
+					level = 5
+					instant_build = yes
+				}
+			}
+				
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = infrastructure_effort_eng
+		text = infrastructure_effort_mob
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = ENG_new_smell_4}
+		relative_position_id = ENG_new_smell_4
+		available = {
+			has_war = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = infrastructure_effort_tt
+				all_owned_state = {			
+					free_building_slots = {
+						building = infrastructure
+						size < 1
+					}
+				}
+			}
+		}
+
+		complete_tooltip = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = infrastructure
+										size > 0
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 1
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = infrastructure
+										size > 1
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+				
+				
+			}
+			add_timed_idea = {idea = hard_work_sp days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = infrastructure_effort_2_eng
+		text = infrastructure_effort_2_mob
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = infrastructure_effort_eng}
+		relative_position_id = infrastructure_effort_eng
+		available = {
+			has_war = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = infrastructure_effort_tt
+				all_owned_state = {			
+					free_building_slots = {
+						building = infrastructure
+						size < 1
+					}
+				}
+			}
+		}
+
+		complete_tooltip = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = infrastructure
+										size > 0
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 1
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = infrastructure
+										size > 1
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_timed_idea = {idea = kenkyuu days = 60}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ENG_new_smell_5
+		text = construction_effort_3_mob
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = infrastructure_effort_2_eng}
+		relative_position_id = infrastructure_effort_2_eng
+		available = {
+			has_war = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = industrial_complex
+					level = 10
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = industrial_complex
+					level = 10
+					instant_build = yes
+				}
+			}
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ENG_new_smell_6
+		text = production_effort_2_mob
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = ENG_new_smell_3}
+		relative_position_id = ENG_new_smell_3
+		available = {
+			has_war = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = arms_factory
+					level = 6
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = arms_factory
+					level = 6
+					instant_build = yes
+				}
+			}
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ENG_new_smell_7
+		text = production_effort_3_mob
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = ENG_new_smell_6}
+		relative_position_id = ENG_new_smell_6
+		available = {
+			has_war = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 10
+				add_building_construction = {
+					type = arms_factory
+					level = 10
+					instant_build = yes
+				}
+			}
+				
+		}
+	}
+	
+	
+	
+	focus = {
+		id = nuclear_effort_eng
+		text = nuclear_effort_mob
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = ENG_new_smell_7}
+		relative_position_id = ENG_new_smell_7
+		available = {
+			has_war = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 0.5
+				category = nuclear
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0.25
+				always = yes
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = secret_weapons_eng
+		text = secret_weapons_mob
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = nuclear_effort_eng}
+		relative_position_id = nuclear_effort_eng
+		available = {
+			has_war = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0.25
+				always = yes
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ENG_new_smell_8
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = infrastructure_effort_eng focus = ENG_new_smell_7 }
+		prerequisite = { focus = ENG_tis7_new }
+		relative_position_id = ENG_new_smell_7
+		available = {
+			has_war = no
+		}
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+				}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+				
+		}
+		
+		
+	focus = {
+		id = ENG_tis4_new#次世代の研究
+		text = ENG_tis4
+		icon = GFX_goal_continuous_research
+		prerequisite = { focus = ENG_new_smell_8 }
+		relative_position_id = ENG_new_smell_8
+		available = {
+			has_war = no
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				category = cas_bomber
+			}
+			add_tech_bonus = {
+				name = jet_rocket_bonus
+				ahead_reduction = 0.5
+				uses = 2
+				category = rocketry
+				category = jet_technology
+			}
+			
+			
+			}
+		}
+
+
+
+
+	
+		
+		
+		
+	focus = {
+		id = ENG_new_smell_9
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = { focus = ENG_new_smell_1 }
+		relative_position_id = ENG_new_smell_1
+		x = 6
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+		}
+				
+	}
+		
+		
+		
+	focus = {
+		id = ENG_new_smell_10
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_increase_nu
+		prerequisite = { focus = ENG_new_smell_9 }
+		relative_position_id = ENG_new_smell_9
+		mutually_exclusive = { focus = ENG_new_smell_11 }
+		x = -4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_new_smell_10
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+		
+	focus = {
+		id = ENG_new_smell_11
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_support_the_left_right
+		prerequisite = { focus = ENG_new_smell_9 }
+		relative_position_id = ENG_new_smell_9
+		mutually_exclusive = { focus = ENG_new_smell_10 }
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_new_smell_11
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+		
+	focus = {
+		id = ENG_new_smell_12
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_manpower
+		prerequisite = { focus = ENG_new_smell_10 }
+		relative_position_id = ENG_new_smell_10
+		x = 0
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_new_smell_12
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+		
+	focus = {
+		id = ENG_new_smell_13
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = ENG_new_smell_11 }
+		relative_position_id = ENG_new_smell_11
+		x = 0
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_new_smell_13
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+		
+	focus = {
+		id = ENG_new_smell_14
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_self_management
+		prerequisite = { focus = ENG_new_smell_12 focus = ENG_new_smell_13 }
+		relative_position_id = ENG_new_smell_12
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_new_smell_14
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+	focus = {
+		id = ENG_new_smell_15
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_rubber
+		prerequisite = { focus = ENG_new_smell_9 }
+		relative_position_id = ENG_new_smell_9
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			126 = { add_resource = { type = rubber amount = 55 }}
+				}
+				
+		}
+		
+		
+		
+	focus = {
+		id = ENG_new_smell_16
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_oil_refinery
+		prerequisite = { focus = ENG_new_smell_15 }
+		relative_position_id = ENG_new_smell_15
+		x = 2
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			126 = { add_resource = { type = oil amount = 40 }}
+				}
+				
+		}
+		
+		
+		
+	focus = {
+		id = ENG_new_smell_17
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_spa_save_the_alcazar
+		prerequisite = { focus = ENG_new_smell_15 }
+		relative_position_id = ENG_new_smell_15
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+				}
+				
+		}
+		
+		
+		
+	focus = {
+		id = ENG_new_smell_18
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_repairments
+		prerequisite = { focus = ENG_new_smell_15 }
+		relative_position_id = ENG_new_smell_15
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_new_smell_18
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+		
+	focus = {
+		id = ENG_new_smell_19
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = ENG_new_smell_17 focus = ENG_new_smell_18 }
+		relative_position_id = ENG_new_smell_17
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_new_smell_19
+				}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+				
+		}
+		
+		
+	
+	
+	
+		
+		
+		
+		
+###############################################################
+
+
+
+
+	focus = {
+		id = ENG_2_new#TIS姉貴PCLの政治
+		text = ENG_2
+		icon = GFX_goal_engtis
+		mutually_exclusive = { focus = ENG_1_new}
+		x = 60
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+					add_political_power = 300
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+	focus = {
+		id = ENG_newnf_tis1#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = ENG_2_new}
+		relative_position_id = ENG_2_new
+		#mutually_exclusive = { focus = }
+		x = -7
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_tech_bonus = {
+				name = land_doc_bonus
+				bonus = 1
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+				}
+				add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+				}
+			}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis2#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_focus_chi_mission_to_the_us
+		prerequisite = { focus = ENG_newnf_tis1}
+		relative_position_id = ENG_newnf_tis1
+		#mutually_exclusive = { focus = }
+		available = {
+			country_exists = USA
+		}
+		bypass = {
+			USA = { exists = no }
+		}
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+					add_political_power = -300
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+	focus = {
+		id = ENG_newnf_tis3#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_focus_chi_reach_out_to_france
+		prerequisite = { focus = ENG_newnf_tis1}
+		relative_position_id = ENG_newnf_tis1
+		available = {
+			country_exists = FRA
+		}
+		bypass = {
+			FRA = { exists = no }
+		}
+		#mutually_exclusive = { focus = }
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+					add_political_power = -100
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis4#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_goal_vvan_1
+		prerequisite = { focus = ENG_newnf_tis1}
+		relative_position_id = ENG_newnf_tis1
+		#mutually_exclusive = { focus = }
+		available = {
+			country_exists = PRC
+		}
+		bypass = {
+			PRC = { exists = no }
+		}
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+					add_political_power = -150
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+	focus = {
+		id = ENG_newnf_tis5#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_focus_generic_concessions
+		prerequisite = { focus = ENG_newnf_tis2}
+		relative_position_id = ENG_newnf_tis2
+		#mutually_exclusive = { focus = }
+		available = {
+			country_exists = USA
+		}
+		bypass = {
+			USA = { exists = no }
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			random_list = {
+				80 = {
+					add_ideas = tsuyoshi
+				}
+				20 = {
+					add_ideas = tsuyoshi
+					set_technology = {
+						usa_infantry = 1
+					}
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+		
+		
+	focus = {
+		id = ENG_newnf_tis6#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_focus_generic_concessions
+		prerequisite = { focus = ENG_newnf_tis3}
+		relative_position_id = ENG_newnf_tis3
+		#mutually_exclusive = { focus = }
+		available = {
+			country_exists = FRA
+		}
+		bypass = {
+			FRA = { exists = no }
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			random_list = {
+				50 = {
+					add_ideas = black_hsi
+				}
+				50 = {
+					add_ideas = black_hsi
+					set_technology = {
+						fra_artillery = 1
+					}
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+		
+		
+	focus = {
+		id = ENG_newnf_tis7#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_focus_generic_concessions
+		prerequisite = { focus = ENG_newnf_tis4}
+		relative_position_id = ENG_newnf_tis4
+		#mutually_exclusive = { focus = }
+		available = {
+			country_exists = PRC
+		}
+		bypass = {
+			PRC = { exists = no }
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			random_list = {
+				25 = {
+					add_ideas = niku
+				}
+				75 = {
+					add_ideas = niku
+					set_technology = {
+						prc_infantry = 1
+					}
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = ENG_newnf_tis8#素敵なプレゼントを差し上げましょう
+		text = ENG_newkaihatu_16
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = ENG_newnf_tis5 focus = ENG_newnf_tis6 focus = ENG_newnf_tis7 }
+		relative_position_id = ENG_newnf_tis6
+		available = {
+		
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+			}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis9#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_goal_por_ndk
+		prerequisite = { focus = ENG_newnf_tis8}
+		relative_position_id = ENG_newnf_tis8
+		#mutually_exclusive = { focus = }
+		available = {
+			country_exists = POR
+			POR = { NOT = { has_government = democratic } }
+		}
+		bypass = {
+			has_war_with = POR
+		}
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = POR
+				}
+			}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+	#focus = {
+	#	id = ENG_newnf_tis10#TIS姉貴PCLの政治
+	#	#text = ENG_2
+	#	icon = GFX_goal_hrn
+	#	prerequisite = { focus = ENG_newnf_tis9}
+	#	relative_position_id = ENG_newnf_tis9
+	#	#mutually_exclusive = { focus = }
+	#	available = {
+	#	
+	#	}
+	#	x = 0
+	#	y = 1
+	#	cost = 10
+	#	ai_will_do = {
+	#		factor = 20
+	#	}
+	#	
+	#	completion_reward = {
+	#				add_political_power = 300
+	#		}
+	#	search_filters = {FOCUS_FILTER_POLITICAL}
+	#	}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis11#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = ENG_newnf_tis8}
+		relative_position_id = ENG_newnf_tis8
+		#mutually_exclusive = { focus = }
+		available = {
+		
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_ideas = hsi_tis
+				add_ideas = bom
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis12#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_goal_tfv_generic_tech_sharing
+		prerequisite = { focus = ENG_newnf_tis11}
+		relative_position_id = ENG_newnf_tis11
+		#mutually_exclusive = { focus = }
+		available = {
+		
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+					add_ideas = ENG_newnf_tis12
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis14#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = ENG_2_new}
+		relative_position_id = ENG_2_new
+		#mutually_exclusive = { focus = }
+		available = {
+			threat > 0.75
+		}
+		bypass = {
+			has_war = yes
+		}
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_timed_idea = {idea = final_order days = 150}
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis15#TIS姉貴PCLの政治
+		#text = ENG_2
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = ENG_newnf_tis14}
+		relative_position_id = ENG_newnf_tis14
+		#mutually_exclusive = { focus = }
+		available = {
+		
+		}
+		x = -3
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+			every_owned_state = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}
+		#search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_tis8_new#企画者の凱旋
+		text = ENG_tis8
+		icon = GFX_focus_chi_british_cooperation
+		prerequisite = { focus = ENG_newnf_tis15 }
+		relative_position_id = ENG_newnf_tis15
+		available = {
+		threat > 0.80
+		}
+		x = 0
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 20
+		}
+		
+		completion_reward = {
+				add_country_leader_trait = alicetis
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_newtis6_new#素敵なプレゼントを差し上げましょう
+		text = ENG_newtis6
+		icon = GFX_goal_engtis_mz
+		prerequisite = { focus = ENG_tis8_new}
+		relative_position_id = ENG_tis8_new
+		available = {
+			has_war_with = GER
+			GER = { OR = {
+					controls_state = 56
+					controls_state = 58
+					controls_state = 59 
+						}
+					}
+		}
+		x = -2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			GER = { country_event = {id = new_ENG.11 } }
+			}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		}
+	
+	
+		focus = {
+		id = ENG_newtis7_new#素敵なプレゼントを差し上げましょう
+		text = ENG_newtis7
+		icon = GFX_goal_engtis_mz
+		prerequisite = { focus = ENG_tis8_new}
+		relative_position_id = ENG_tis8_new
+		
+		available = {
+			has_war_with = ITA
+		}
+		
+		
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			ITA = { country_event = {id = new_ENG.12 } }
+			}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis16#素敵なプレゼントを差し上げましょう
+		#text = ENG_newtis7
+		icon = GFX_goal_engtis
+		prerequisite = { focus = ENG_newtis7_new focus = ENG_newtis6_new focus = ENG_newnf_tis23}
+		relative_position_id = ENG_newtis7_new
+		
+		available = {
+		}
+		
+		
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				create_country_leader = {
+					name = "ENG_tis2"
+				desc = ""
+				picture = "TIS3.dds"
+				expire = "1965.1.1"
+				ideology = conservatism
+				traits = {
+					tispcl_2 cookie_leader
+					}
+				}
+			hidden_effect = {
+				create_country_leader = {
+					name = "ENG_tis3"
+				desc = ""
+				picture = "TIS3.dds"
+				expire = "1965.1.1"
+				ideology = fascism_ideology
+				traits = {
+					tispcl_2 cookie_leader
+					}
+				}
+				create_country_leader = {
+					name = "ENG_tis4"
+				desc = ""
+				picture = "TIS3.dds"
+				expire = "1965.1.1"
+				ideology = stalinism
+				traits = {
+					tispcl_2 cookie_leader
+					}
+				}
+			}
+			
+			hidden_effect = {
+				if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 51100
+			}
+			else = {
+				remove_unit_leader = 1100
+				}
+				if = {
+					limit = {
+					difficulty > 3
+					is_ai = yes 
+					}
+					
+					}
+					else = {
+				
+				
+				
+				create_field_marshal = {
+					name = "ENG_tis5"
+					portrait_path = GFX_portrait_ENG_tis_kakusei
+					traits = { defensive_doctrine trait_cautious career_officer }
+					skill = 95
+					attack_skill = 95
+					defense_skill = 90
+					planning_skill = 100
+					logistics_skill = 100
+					}
+				}
+			}
+			
+			if = { 
+				limit = { GER = { is_ai = no } }
+					play_song = R.I.P
+				}
+			if = { 
+				limit = { ITA = { is_ai = no } }
+					play_song = R.I.P
+				}
+			
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis17#素敵なプレゼントを差し上げましょう
+		#text = ENG_newtis7
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = ENG_newnf_tis14}
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_newnf_tis14
+		
+		available = {
+		}
+		
+		
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+			}
+		#search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis18#素敵なプレゼントを差し上げましょう
+		#text = ENG_newtis7
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = ENG_newnf_tis14}
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_newnf_tis14
+		
+		available = {
+		}
+		
+		
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+					}
+				}
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+					}
+				}
+			}
+		#search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis19#素敵なプレゼントを差し上げましょう
+		#text = ENG_newtis7
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = ENG_newnf_tis14}
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_newnf_tis14
+		
+		available = {
+		}
+		
+		
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				add_ideas = ENG_newnf_tis19
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis20#素敵なプレゼントを差し上げましょう
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = ENG_newnf_tis17 focus = ENG_newnf_tis18 focus = ENG_newnf_tis19 }
+		#prerequisite = { focus = ENG_newtis6_new}
+		mutually_exclusive = { focus = ENG_newnf_tis21 }
+		relative_position_id = ENG_newnf_tis18
+		
+		available = {
+		}
+		
+		
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				add_research_slot = 1
+			}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis21#素敵なプレゼントを差し上げましょう
+		text = bra_joker_38
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = ENG_newnf_tis17 focus = ENG_newnf_tis18 focus = ENG_newnf_tis19 }
+		#prerequisite = { focus = ENG_newtis6_new}
+		mutually_exclusive = { focus = ENG_newnf_tis20 }
+		relative_position_id = ENG_newnf_tis18
+		
+		available = {
+		}
+		
+		
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_god days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis22#素敵なプレゼントを差し上げましょう
+		#text = bra_joker_38
+		icon = GFX_goal_generic_attack_allies
+		prerequisite = { focus = ENG_newnf_tis20 focus = ENG_newnf_tis21 }
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_newnf_tis20
+		
+		available = {
+		}
+		
+		
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_newnf_tis22
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis23#デンマーク保護
+		#text = bra_joker_38
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = ENG_newnf_tis22 }
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_newnf_tis22
+		
+		available = {
+		}
+		
+		
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			every_country = { limit = { is_in_faction_with = ENG }
+				add_timed_idea = {idea = gyokusai_sp days = 120}
+				add_timed_idea = {idea = sisyu_sp days = 120}
+			}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+
+		
+		
+	focus = {
+		id = ENG_newtis8_new#素敵なプレゼントを差し上げましょう
+		text = ENG_newtis8
+		icon = GFX_goal_generic_air_production
+		prerequisite = { focus = ENG_newnf_tis22 focus = ENG_hzn_7 }
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_newnf_tis22
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_political_power = 350
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_newtis9_new#素敵なプレゼントを差し上げましょう
+		text = ENG_newtis9
+		icon = GFX_goal_anti_comintern_pact
+		prerequisite = { focus = ENG_newtis8_new}
+		mutually_exclusive = {focus = ENG_newtis10_new}
+		relative_position_id = ENG_newtis8_new
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			JAP = { add_opinion_modifier = { target = ROOT modifier = saranityottonakayoshi } }
+				add_opinion_modifier = { target = JAP modifier = saranityottonakayoshi }
+				
+			RAJ = { add_opinion_modifier = { target = ROOT modifier = saranityottonakayoshi } }
+				add_opinion_modifier = { target = RAJ modifier = saranityottonakayoshi }	
+				
+			FIN = { add_opinion_modifier = { target = ROOT modifier = saranityottonakayoshi } }
+				add_opinion_modifier = { target = FIN modifier = saranityottonakayoshi }	
+				
+			SOV = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+				add_opinion_modifier = { target = SOV modifier = daikirai }	
+				
+				
+				
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_nocom_1_n#素敵なプレゼントを差し上げましょう
+		text = ENG_nocom_1
+		icon = GFX_focus_chi_collaboration_with_the_japanese
+		prerequisite = { focus = ENG_newtis9_new}
+		relative_position_id = ENG_newtis9_new
+		available = {
+		NOT = { has_war_with = JAP }
+		NOT = { has_war_with = POL }
+		}
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				JAP = { add_opinion_modifier = { target = ROOT modifier = nakayoshi } }
+				add_opinion_modifier = { target = JAP modifier = nakayoshi }
+				JAP = { set_country_flag = JAP_ENG_nakayoshi }
+			}
+		}
+		
+		
+		focus = {
+		id = ENG_nocom_2_n#素敵なプレゼントを差し上げましょう
+		text = ENG_nocom_2
+		icon = GFX_focus_RAJ_seek_help_from_soviet
+		prerequisite = { focus = ENG_newtis9_new}
+		relative_position_id = ENG_newtis9_new
+		available = {
+		NOT = { has_war_with = RAJ }
+		NOT = { has_war_with = POL }
+		}
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			RAJ = { country_event = { id = new_ENG.13 } }
+			}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		}
+	
+	
+	
+	focus = {
+		id = ENG_nocom_3_n#素敵なプレゼントを差し上げましょう
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = ENG_nocom_1_n focus = ENG_nocom_2_n}
+		relative_position_id = ENG_nocom_2_n
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+			}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+		
+		
+	focus = {
+		id = SOV_kaisen_e_n#ソビエト連邦を併合
+		text = SOV_kaisen_e
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = ENG_nocom_3_n }
+		relative_position_id = ENG_nocom_3_n
+		available = {
+			NOT = { has_global_flag = niconico_del }
+			NOT = { SOV = { is_puppet_of = ENG } }
+			#
+			OR = { 
+			POL = { is_puppet = yes }
+			NOT = { country_exists = POL }
+				}
+		}
+		bypass = {
+				OR = {
+				NOT = { country_exists = SOV }
+				ENG = { is_in_faction_with = SOV }
+				}
+		}
+		will_lead_to_war_with = SOV
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					any_other_country = {
+						has_war_with = ROOT
+						is_major = yes
+					}
+				}
+			}			
+		}	
+		completion_reward = {
+			declare_war_on = {
+				type = annex_everything
+				target = SOV
+			}
+		
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+		
+		
+		
+	focus = {
+		id = ENG_newtis10_new#素敵なプレゼントを差し上げましょう
+		text = ENG_newtis10
+		icon = GFX_goal_generic_war_with_comintern
+		prerequisite = { focus = ENG_newtis8_new}
+		mutually_exclusive = {focus = ENG_newtis9_new}
+		relative_position_id = ENG_newtis8_new
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		
+			JAP = { add_opinion_modifier = { target = ROOT modifier = tyottokirai } }
+				add_opinion_modifier = { target = JAP modifier = tyottokirai }
+				
+			RAJ = { add_opinion_modifier = { target = ROOT modifier = tyottokirai } }
+				add_opinion_modifier = { target = RAJ modifier = tyottokirai }	
+				
+			FIN = { add_opinion_modifier = { target = ROOT modifier = tyottokirai } }
+				add_opinion_modifier = { target = FIN modifier = tyottokirai }	
+				
+			SOV = { add_opinion_modifier = { target = ROOT modifier = tyottonakayoshi } }
+				add_opinion_modifier = { target = SOV modifier = tyottonakayoshi }	
+		
+		
+		
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_com_1_n#素敵なプレゼントを差し上げましょう
+		text = ENG_com_1
+		icon = GFX_focus_generic_army_tanks2
+		prerequisite = { focus = ENG_newtis10_new}
+		relative_position_id = ENG_newtis10_new
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 3
+				category = armor
+			}
+			}
+		}
+	
+	focus = {
+		id = ENG_com_2_n#素敵なプレゼントを差し上げましょう
+		text = ENG_com_2
+		text = mechanization_effort_mob
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = { focus = ENG_com_1_n}
+		relative_position_id = ENG_com_1_n
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = motorized_bonus
+				ahead_reduction = 0.5
+				uses = 2
+				category = motorized_equipment
+			}
+			}
+		}
+	
+	
+	
+	focus = {
+		id = ENG_com_3_n#素敵なプレゼントを差し上げましょう
+		text = ENG_com_3
+		text = secret_weapons_mob
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = ENG_com_1_n}
+		relative_position_id = ENG_com_1_n
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+			}
+		}
+	
+	
+	focus = {
+		id = ENG_com_4_n#素敵なプレゼントを差し上げましょう
+		text = ENG_com_4
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		prerequisite = { focus = ENG_com_3_n focus = ENG_com_2_n }
+		relative_position_id = ENG_com_2_n
+		available = {
+		NOT = { has_war_with = SOV }
+		NOT = { has_war_with = POL }
+		}
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			SOV = { country_event = { id = new_ENG.14 } }
+			}
+		search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_tis13_new#欧州へ一歩
+		text = ENG_tis13
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = ENG_newnf_tis16 }
+		relative_position_id = ENG_newnf_tis16
+		
+		available = {
+		threat > 0.99
+		has_war = NO
+		}
+		
+		bypass = {
+			OR = {
+				has_war_with = GER
+				NOT = { country_exists = GER }
+				ENG = { is_in_faction_with = GER }
+			}
+		}
+		
+		
+		x = -4
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+				create_wargoal = {
+				type = puppet_wargoal_focus
+				target = GER
+			}
+			}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis24#デンマーク保護
+		#text = bra_joker_38
+		icon = GFX_focus_hol_the_foundations_of_defense
+		prerequisite = { focus = ENG_tis13_new }
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_tis13_new
+		
+		available = {
+		}
+		
+		
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_manpower = 2000000
+			add_political_power = 5000
+			
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis25#デンマーク保護
+		#text = bra_joker_38
+		icon = GFX_focus_por_the_pink_map
+		prerequisite = { focus = ENG_tis13_new }
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_tis13_new
+		
+		available = {
+		}
+		
+		
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 2
+			army_experience = 9000
+			navy_experience = 9000
+			air_experience = 9000
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis26#デンマーク保護
+		#text = bra_joker_38
+		icon = GFX_focus_rom_royal_dictatorship
+		prerequisite = { focus = ENG_newnf_tis16 }
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_newnf_tis16
+		
+		available = {
+		}
+		
+		
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_newnf_tis26
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = ENG_newnf_tis27#デンマーク保護
+		#text = bra_joker_38
+		icon = GFX_focus_generic_monarchy_2
+		prerequisite = { focus = ENG_newnf_tis26 }
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_newnf_tis26
+		
+		available = {
+		}
+		
+		
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_newnf_tis27
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+
+
+
+
+###########################		HZN		
+	focus = {
+		id = ENG_1_new#旧企画者の復権
+		text = ENG_1
+		icon = GFX_goal_enghzn
+		mutually_exclusive = { focus = ENG_2_new }
+		x = 70
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+					add_political_power = 300
+					
+					
+				create_country_leader = {
+					name = "HZN"
+				desc = ""
+				picture = "hzn.dds"
+				expire = "1965.1.1"
+				ideology = conservatism
+				traits = {
+					hzn
+					}
+				}
+				create_country_leader = {
+					name = "HZN"
+				desc = ""
+				picture = "hzn.dds"
+				expire = "1965.1.1"
+				ideology = fascism_ideology
+				traits = {
+					hzn
+					}
+				}
+				create_country_leader = {
+					name = "HZN"
+				desc = ""
+				picture = "hzn.dds"
+				expire = "1965.1.1"
+				ideology = stalinism
+				traits = {
+					hzn
+					}
+				}
+			hidden_effect = {
+				news_event = { hours = 1 id = news2.96 }
+				}
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+			
+			
+		}
+		
+		
+		
+	focus = {
+		id = ENG_old6_new#全てを立て直す
+		text = ENG_old6
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = ENG_1_new }
+		relative_position_id = ENG_1_new
+		x = 5
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				add_political_power = 250
+			}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+	focus = {
+		id = ENG_old14_new#ドクトリンへの注力HZN式
+		text = ENG_old14
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = ENG_old6_new }
+		relative_position_id = ENG_old6_new
+		x = 3
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				army_experience = 50
+			add_tech_bonus = {
+				name = land_doc_bonus
+				bonus = 1
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			} 
+		}
+		
+		
+	focus = {
+		id = ENG_old15_new#ドクトリンへの注力HZN式2
+		text = ENG_old15
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = ENG_old6_new }
+		relative_position_id = ENG_old6_new
+		x = -2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1.50
+				uses = 3
+				category = nuclear
+			}
+			} 
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newhzn_1_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newhzn_1
+		icon = GFX_goal_generic_defence
+		prerequisite = { focus = ENG_old15_new }
+		relative_position_id = ENG_old15_new
+		x = -1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			every_owned_state = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 4
+						}
+					}
+				}
+			}
+		}
+
+
+	focus = {
+		id = ENG_newhzn_2_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newhzn_2
+		icon = GFX_focus_generic_treaty
+		prerequisite = { focus = ENG_old15_new }
+		relative_position_id = ENG_old15_new
+		x = 1
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_country_leader_trait = dictator
+			}
+		}
+
+
+	focus = {
+		id = ENG_newhzn_3_n#素敵なプレゼントを差し上げましょう
+		text = ENG_newhzn_3
+		icon = GFX_focus_generic_the_giant_wakes
+		prerequisite = { focus = ENG_old14_new }
+		relative_position_id = ENG_old14_new
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+			
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}	
+			
+			
+			
+			
+			
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_newhzn_4_new#素敵なプレゼントを差し上げましょう
+		text = ENG_newhzn_4
+		icon = GFX_focus_generic_support_the_left_right
+		prerequisite = { focus = ENG_newhzn_3_n }
+		relative_position_id = ENG_newhzn_3_n
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = nameruna
+			every_country = { add_opinion_modifier = { target = ROOT modifier = daikirai } }
+			}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+
+
+	focus = {
+		id = ENG_newhzn_5_new#素敵なプレゼントを差し上げましょう
+		text = ENG_newhzn_5
+		icon = GFX_focus_ger_strike_at_the_source
+		prerequisite = { focus = ENG_newhzn_3_n }
+		relative_position_id = ENG_newhzn_3_n
+		x = 2
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+		if = { limit = { SOV = {NOT = { is_in_faction_with = ENG } } }
+			SOV = { country_event = { id = new_ENG.15 } }
+			}
+		if = { limit = { GER = {NOT = { is_in_faction_with = ENG } } }
+			GER = { country_event = { id = new_ENG.15 } }
+			}
+		if = { limit = { USA = {NOT = { is_in_faction_with = ENG } } }
+			USA = { country_event = { id = new_ENG.15 } }
+			}
+		if = { limit = { JAP = {NOT = { is_in_faction_with = ENG } } }
+			JAP = { country_event = { id = new_ENG.15 } }
+			}
+		if = { limit = { ITA = {NOT = { is_in_faction_with = ENG } } }
+			ITA = { country_event = { id = new_ENG.15 } }
+			}
+		if = { limit = { FRA = {NOT = { is_in_faction_with = ENG } } }
+			FRA = { country_event = { id = new_ENG.15 } }
+			}
+		if = { limit = { BRA = {NOT = { is_in_faction_with = ENG } } }
+			BRA = { country_event = { id = new_ENG.15 } }
+			}
+		}
+	search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = ENG_old23_new#HZNオーダー
+		text = ENG_old23
+		icon = GFX_goal_generic_territory_or_war
+		prerequisite = { focus = ENG_newhzn_4_new }
+		prerequisite = { focus = ENG_newhzn_5_new }
+		relative_position_id = ENG_newhzn_4_new
+		x = 1
+		y = 2
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				add_ideas = closed_economy2
+				add_ideas = hzn_idea
+			} 
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_old9_new#次世代の空軍を開発
+		text = ENG_old9
+		icon = GFX_goal_continuous_air_production
+		prerequisite = { focus = ENG_newhzn_1_n }
+		relative_position_id = ENG_newhzn_1_n
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+					add_tech_bonus = {
+				name = air_doc_bonus
+				bonus = 1
+				uses = 2
+				category = air_doctrine
+			}
+			} 
+		}
+		
+		
+		
+	focus = {
+		id = ENG_old10_new#HZNの国力開発術
+		text = ENG_old10
+		icon = GFX_goal_continuous_repairments
+		prerequisite = { focus = ENG_newhzn_2_n }
+		relative_position_id = ENG_newhzn_2_n
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1
+				uses = 4
+				category = electronics
+				category = rocketry
+			}
+			} 
+		}
+
+
+
+	focus = {
+		id = ENG_hzn_1
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = ENG_old9_new }
+		prerequisite = {focus = ENG_old10_new }
+		x = 1
+		y = 2
+		cost = 5
+		relative_position_id = ENG_old9_new
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+				}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+				
+		}		
+		
+		
+		
+	focus = {
+		id = ENG_hzn_2#素敵なプレゼントを差し上げましょう
+		text = bra_joker_38
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = ENG_hzn_1 focus = ENG_old23_new}
+		relative_position_id = ENG_hzn_1
+		
+		available = {
+		}
+		
+		
+		x = 3
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_god days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_old24_new#カミカゼアタック
+		text = ENG_old24
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = { focus = ENG_hzn_2 }
+		relative_position_id = ENG_hzn_2
+		
+		
+		
+		x = 0
+		y = 1
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				set_equipment_fraction = 1.5
+				hidden_effect = {
+				set_rule = { can_use_kamikaze_pilots = yes }
+			}
+			custom_effect_tooltip = kamikaze_focus_tooltip
+			} 
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newhzn_6_new#素敵なプレゼントを差し上げましょう
+		text = ENG_newhzn_6
+		icon = GFX_focus_RAJ_british_investors
+		prerequisite = { focus = ENG_old24_new}
+		relative_position_id = ENG_old24_new
+		x = 2
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = RAJ}
+			if = { 
+				limit = { RAJ = { is_ai = no } }
+					play_song = 健啖の悪魔
+				}
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+					}
+				}
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+					}
+				}
+			}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_old21_new#ドイツを吸収
+		text = ENG_old21
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = ENG_old24_new }
+		relative_position_id = ENG_old24_new
+		
+		bypass = {
+			OR = {
+				has_war_with = GER
+				NOT = { country_exists = GER }
+			}
+		}
+		
+		
+		x = -2
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+					declare_war_on = {type = annex_everything target = GER}
+			if = { 
+				limit = { GER = { is_ai = no } }
+					play_song = 健啖の悪魔
+				}
+			hidden_effect = {
+				set_technology = {
+					eng_infantry = 1
+					}
+				if = {
+					limit = {
+					ENG = {controls_state = 126}
+					}
+					ENG = { load_oob = itten_eng126_b }
+					}
+					if = {
+					limit = {
+					ENG = {controls_state = 128}
+					}
+					ENG = { load_oob = itten_eng128_b }
+					}
+					if = {
+					limit = {
+					ENG = {controls_state = 132}
+					}
+					ENG = { load_oob = itten_eng132_b }
+					}
+				}
+			}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newhzn_7_new#素敵なプレゼントを差し上げましょう
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = ENG_newhzn_6_new focus = ENG_old21_new }
+		relative_position_id = ENG_newhzn_6_new
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+			}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+	
+	focus = {
+		id = ENG_newhzn_8_new#素敵なプレゼントを差し上げましょう
+		text = ENG_newhzn_8
+		icon = GFX_goal_tfv_strengthen_commonwealth_ties
+		prerequisite = { focus = ENG_newhzn_6_new }
+		relative_position_id = ENG_newhzn_6_new
+		x = 2
+		y = 1
+		cost = 1000
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+			create_wargoal = {type = annex_everything target = USA}
+			}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_hzn_3#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_goal_joker1
+		prerequisite = { focus = ENG_old21_new }
+		relative_position_id = ENG_old21_new
+		
+		bypass = {
+			OR = {
+				has_war_with = BRA
+				NOT = { country_exists = BRA }
+			}
+		}
+		
+		
+		x = -2
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+			declare_war_on = {type = annex_everything target = BRA}
+			if = { 
+				limit = { BRA = { is_ai = no } }
+					play_song = 健啖の悪魔
+				}
+			hidden_effect = {
+				set_technology = {
+					eng_infantry = 1
+					}
+				if = {
+					limit = {
+					ENG = {controls_state = 126}
+					}
+					ENG = { load_oob = itten_eng126_b }
+					}
+					if = {
+					limit = {
+					ENG = {controls_state = 128}
+					}
+					ENG = { load_oob = itten_eng128_b }
+					}
+					if = {
+					limit = {
+					ENG = {controls_state = 132}
+					}
+					ENG = { load_oob = itten_eng132_b }
+					}
+				}
+			}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_hzn_4#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_goal_enghzn
+		prerequisite = { focus = ENG_hzn_3 focus = ENG_newhzn_8_new focus = ENG_newnf_tis24_hzn focus = ENG_newnf_tis25_hzn}
+		relative_position_id = ENG_hzn_3
+		
+		bypass = {
+		}
+		
+		
+		x = 4
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			create_country_leader = {
+					name = "ENG_hzn"
+				desc = ""
+				picture = "hzn2.dds"
+				expire = "1965.1.1"
+				ideology = conservatism
+				traits = {
+					hzn_2 tispcl
+					}
+				}
+			hidden_effect = {
+				create_country_leader = {
+					name = "ENG_hzn"
+				desc = ""
+				picture = "hzn2.dds"
+				expire = "1965.1.1"
+				ideology = fascism_ideology
+				traits = {
+					hzn_2 tispcl
+					}
+				}
+				create_country_leader = {
+					name = "ENG_hzn"
+				desc = ""
+				picture = "hzn2.dds"
+				expire = "1965.1.1"
+				ideology = stalinism
+				traits = {
+					hzn_2 tispcl
+					}
+				}
+			}
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_hzn_5#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = ENG_1_new }
+		relative_position_id = ENG_1_new
+		
+		bypass = {
+		}
+		
+		
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+					}
+				}
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_old18_new#ベルギーへ宣戦布告
+		text = ENG_old18
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = ENG_hzn_5 }
+		relative_position_id = ENG_hzn_5
+		
+		available = {			
+			NOT = { has_war_with = BEL }
+			}
+		bypass = {
+			OR = {
+				has_war_with = BEL
+				NOT = { country_exists = BEL }
+			}
+		}
+		
+		
+		x =-4
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				declare_war_on = {type = annex_everything target = BEL}
+			if = { 
+				limit = { BEL = { is_ai = no } }
+					play_song = 健啖の悪魔
+				}
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		}		
+		
+		
+		
+	focus = {
+		id = ENG_old19_new#オランダへ宣戦布告
+		text = ENG_old19
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = ENG_hzn_5 }
+		relative_position_id = ENG_hzn_5
+		
+		
+		available = {			
+			NOT = { has_war_with = HOL }
+			}
+		
+		bypass = {
+			OR = {
+				has_war_with = HOL
+				NOT = { country_exists = HOL }
+			}
+		}
+		
+		
+		
+		x = -2
+		y = 1
+		cost = 1
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				declare_war_on = {type = annex_everything target = HOL}
+			if = { 
+				limit = { HOL = { is_ai = no } }
+					play_song = 健啖の悪魔
+				}
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+					}
+				}
+			}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+
+
+
+
+
+
+
+
+	focus = {
+		id = ENG_old20_new#同盟との協力
+		text = ENG_old20
+		icon = GFX_goal_tfv_strengthen_commonwealth_ties
+		prerequisite = { focus = ENG_hzn_5 }
+		relative_position_id = ENG_hzn_5
+		
+		available = {			
+			NOT = { has_war_with = FRA }
+			}
+		
+		
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			CAN = {add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1.50
+				uses = 4
+				category = industry
+				}
+			}
+			AST = {add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1.50
+				uses = 4
+				category = industry
+				}
+			}
+			MAL = {add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1.50
+				uses = 4
+				category = industry
+				}
+			}
+			} 
+		}
+		
+		
+	focus = {
+		id = ENG_hzn_6#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = ENG_old18_new }
+		prerequisite = { focus = ENG_old19_new}
+		relative_position_id = ENG_old18_new
+		
+		available = {			
+			NOT = { has_war_with = IRE }
+			}
+		
+		bypass = {
+			OR = {
+				has_war_with = IRE
+				NOT = { country_exists = IRE }
+			}
+		}
+		
+		
+		x = 1
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				declare_war_on = {type = annex_everything target = IRE}
+			if = { 
+				limit = { IRE = { is_ai = no } }
+					play_song = 健啖の悪魔
+				}
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+					}
+				}
+			}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_hzn_7#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = ENG_hzn_6 }
+		relative_position_id = ENG_hzn_6
+		
+		available = {			
+			NOT = { has_war_with = BNK }
+			}
+		
+		bypass = {
+			OR = {
+				has_war_with = BNK
+				NOT = { country_exists = BNK }
+			}
+		}
+		
+		
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = BNK}
+			if = { 
+				limit = { BNK = { is_ai = no } }
+					play_song = 健啖の悪魔
+				}
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+	focus = {
+		id = ENG_hzn_8#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_goal_nfalc2
+		prerequisite = { focus = ENG_old20_new }
+		mutually_exclusive = { focus = ENG_hzn_9 }
+		relative_position_id = ENG_old20_new
+		
+		available = {			
+			NOT = { has_war_with = ITA }
+			}
+		
+		bypass = {
+			OR = {
+				has_war_with = ITA
+				NOT = { country_exists = ITA }
+			}
+		}
+		
+		
+		x = -2
+		y = 1
+		cost = 0.2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = ITA}
+			if = { 
+				limit = { ITA = { is_ai = no } }
+					play_song = 健啖の悪魔
+				}
+			hidden_effect = {
+				set_technology = {
+					eng_infantry = 1
+					}
+				if = {
+					limit = {
+					ENG = {controls_state = 126}
+					}
+					ENG = { load_oob = itten_eng126_b }
+					}
+					if = {
+					limit = {
+					ENG = {controls_state = 128}
+					}
+					ENG = { load_oob = itten_eng128_b }
+					}
+					if = {
+					limit = {
+					ENG = {controls_state = 132}
+					}
+					ENG = { load_oob = itten_eng132_b }
+					}
+				}
+				
+				hidden_effect = {
+					ITA = { country_event = { id = new_ENG.20 } }
+				}
+				
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+		focus = {
+		id = ENG_hzn_9#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_goal_nfalc1
+		prerequisite = { focus = ENG_old20_new }
+		mutually_exclusive = { focus = ENG_hzn_8 }
+		relative_position_id = ENG_old20_new
+		
+		bypass = {
+		}
+		
+		
+		
+		
+		x = 1
+		y = 1
+		cost = 100000
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			
+			}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_hzn_10#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_goal_ndk2
+		prerequisite = { focus = ENG_hzn_8 }
+		relative_position_id = ENG_hzn_8
+		
+		available = {			
+			NOT = { has_war_with = POR }
+			}
+		
+		bypass = {
+			OR = {
+				has_war_with = POR
+				NOT = { country_exists = POR }
+			}
+		}
+		
+		
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			declare_war_on = {type = annex_everything target = POR}
+			if = { 
+				limit = { POR = { is_ai = no } }
+					play_song = 健啖の悪魔
+				}
+			add_research_slot = 2
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+	focus = {
+		id = ENG_hzn_11
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = ENG_hzn_8 focus = ENG_hzn_9 }
+		x = 2
+		y = 2
+		cost = 10
+		relative_position_id = ENG_hzn_8
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+				}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+				
+		}
+		
+		
+		
+	focus = {
+		id = ENG_hzn_12#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = ENG_hzn_11 }
+		relative_position_id = ENG_hzn_11
+		mutually_exclusive = { focus = ENG_hzn_13 }
+		
+		bypass = {
+		}
+		
+		
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = aquacrush
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = ENG_hzn_13#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = ENG_hzn_11 }
+		relative_position_id = ENG_hzn_11
+		mutually_exclusive = { focus = ENG_hzn_12 }
+		
+		bypass = {
+		}
+		
+		
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_ideas = ENG_tis6
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+		
+	focus = {
+		id = ENG_hzn_15#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = ENG_hzn_12 focus = ENG_hzn_13 }
+		relative_position_id = ENG_hzn_12
+		
+		bypass = {
+		}
+		
+		
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				add_ideas = ENG_hzn_15
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	
+		
+		
+		
+	focus = {
+		id = ENG_hzn_17#ソ連を吸収
+		#text = ENG_old21
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = ENG_hzn_15 }
+		relative_position_id = ENG_hzn_15
+		
+		bypass = {
+		}
+		
+		
+		x = 0
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+				add_ideas = ENG_hzn_17
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis24_hzn#デンマーク保護
+		text = ENG_newnf_tis24
+		#text = bra_joker_38
+		icon = GFX_focus_hol_the_foundations_of_defense
+		prerequisite = { focus = ENG_hzn_17 }
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_hzn_17
+		
+		available = {
+		}
+		
+		
+		x = -1
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_manpower = 2000000
+			add_political_power = 5000
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+	focus = {
+		id = ENG_newnf_tis25_hzn#デンマーク保護
+		text = ENG_newnf_tis25
+		#text = bra_joker_38
+		icon = GFX_focus_por_the_pink_map
+		prerequisite = { focus = ENG_hzn_17 }
+		#prerequisite = { focus = ENG_newtis6_new}
+		relative_position_id = ENG_hzn_17
+		
+		available = {
+		}
+		
+		
+		x = 1
+		y = 2
+		cost = 10
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			add_research_slot = 2
+			army_experience = 9000
+			navy_experience = 9000
+			air_experience = 9000
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+		
+	
+	
+	
+	
+	
+}

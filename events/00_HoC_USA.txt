@@ -1,0 +1,617 @@
+﻿add_namespace = h_usa
+
+
+
+##############横取り作戦############
+country_event = {
+	id = h_usa.1
+	title = h_usa.1.t
+	desc = h_usa.1.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = USA
+		POL = { has_war = yes }
+		POL = { is_puppet = no }
+		date > 1940.2.1
+		#USA = { has_war = no }
+		USA = { is_puppet = no }
+		USA = { exists = yes }
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = { # OptionA
+		name = h_usa.1.a
+		ai_chance = { factor = 100 }
+			USA = { 
+			declare_war_on = {
+			target = POL
+			type = annex_everything}
+			hidden_effect = {
+			news_event = { hours = 1 id = news2.24 }
+							}
+			
+		}
+			}
+		
+	option = { # OptionA
+		name = h_usa.1.b
+		ai_chance = { factor = 0 }
+		}
+	}
+	
+	
+	
+	
+##############アメリカ支援############
+country_event = {
+	id = h_usa.2
+	title = h_usa.2.t
+	desc = h_usa.2.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_usa.2.a
+		ai_chance = { factor = 100 }
+			THIS = { set_country_flag = usa_sien }
+			USA = { country_event = { id = h_usa.3 } }
+			}
+		
+	option = { # OptionA
+		name = h_usa.2.b
+		ai_chance = { factor = 0 }
+		USA = { country_event = { id = h_usa.4 } }
+		}
+	}
+	
+	
+	
+country_event = {
+	id = h_usa.3
+	title = h_usa.3.t
+	desc = h_usa.3.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_usa.3.a
+		}
+		
+
+	}
+	
+country_event = {
+	id = h_usa.4
+	title = h_usa.4.t
+	desc = h_usa.4.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_usa.4.a
+		}
+		
+
+	}
+
+	
+################アメリカ支援2######################################	
+	country_event = {
+	id = h_usa.5
+	title = h_usa.5.t
+	desc = h_usa.5.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_usa.5.a
+		ai_chance = { factor = 100 }
+			THIS = { set_country_flag = usa_sien2 }
+			}
+			
+	}
+	
+	
+	
+################アメリカ挑発######################################	
+	country_event = {
+	id = h_usa.6
+	title = h_usa.6.t
+	desc = h_usa.6.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_usa.6.a
+		ai_chance = { factor = 100 }
+			create_wargoal = {type = annex_everything target = USA }
+			}
+			
+	}
+	
+	
+	
+	
+################アメリカ嫌がらせ######################################	
+	country_event = {
+	id = h_usa.7
+	title = h_usa.7.t
+	desc = h_usa.7.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_usa.7.a
+		ai_chance = { factor = 100 }
+			add_timed_idea = {idea = spy3_sp days = 60}
+			}
+			
+			
+	option = { # OptionA
+		name = h_usa.7.b
+		ai_chance = { factor = 0 }
+			add_political_power = -150
+			}
+			
+	}
+	
+	
+	
+	
+	country_event = {
+	id = h_usa.8
+	title = h_usa.8.t
+	desc = h_usa.8.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_usa.7.a
+		ai_chance = { factor = 100 }
+			add_timed_idea = {idea = spy1_sp days = 60}
+			}
+			
+			
+	option = { # OptionA
+		name = h_usa.7.b
+		ai_chance = { factor = 0 }
+			add_political_power = -150
+			}
+			
+	}
+	
+	
+	
+	
+	
+################国家元首選択######################################	
+	country_event = {
+	id = h_usa.9
+	title = h_usa.9.t
+	desc = h_usa.9.d
+	picture = GFX_event_usa1
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_usa.9.a
+		ai_chance = { factor = 100 }
+			create_country_leader = {
+				name = "ビリー・ヘリントン"
+				desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+				picture = "aniki.dds"
+				expire = "1999.1.1"
+				ideology = liberalism
+				traits = {
+					aniki
+					}
+				}
+			hidden_effect = {
+				#country_event = { id = h_usa.9 days = 365}
+				country_event = { id = h_weapon.1 }
+					}
+			}
+			
+			
+	option = { # OptionA
+		name = h_usa.9.b
+		ai_chance = { factor = 0 }
+			create_country_leader = {
+				name = "鎌田吾作"
+				desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+				picture = "kamata.dds"
+				expire = "1999.1.1"
+				ideology = liberalism
+				traits = {
+					kamata
+					}
+				}
+			hidden_effect = {
+				#country_event = { id = h_usa.9 days = 365}
+				country_event = { id = h_weapon.1 }
+					}
+			}
+			
+	option = { # OptionA
+		name = h_usa.9.c
+		ai_chance = { factor = 0 }
+			create_country_leader = {
+				name = "チャベス・オバマ"
+				desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+				picture = "obama.dds"
+				expire = "1999.1.1"
+				ideology = liberalism
+				traits = {
+					obama
+					}
+				}
+			hidden_effect = {
+				#country_event = { id = h_usa.9 days = 365}
+				country_event = { id = h_weapon.1 }
+					}
+			}
+			
+			
+	option = { # OptionA
+		name = h_usa.9.e
+		ai_chance = { factor = 0 }
+			hidden_effect = {
+				country_event = { id = h_usa.10 }
+					}
+			}
+	}
+	
+	
+	
+	country_event = {
+	id = h_usa.10
+	title = h_usa.10.t
+	desc = h_usa.10.d
+	picture = GFX_event_usa1
+	
+	
+	is_triggered_only = yes
+	
+			
+	option = { # OptionA
+		name = h_usa.10.a
+		ai_chance = { factor = 0 }
+			create_country_leader = {
+				name = "井上シャブレラ"
+				desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+				picture = "inue.dds"
+				expire = "1999.1.1"
+				ideology = liberalism
+				traits = {
+					inoue
+					}
+				}
+			hidden_effect = {
+				#country_event = { id = h_usa.9 days = 365}
+				country_event = { id = h_weapon.1 }
+					}
+			}
+			
+			
+	option = { # OptionA
+		name = h_usa.10.b
+		ai_chance = { factor = 0 }
+			create_country_leader = {
+				name = "パチュリー(レ)"
+				desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+				picture = "pcl.dds"
+				expire = "1999.1.1"
+				ideology = liberalism
+				traits = {
+					pclu
+					}
+				}
+			hidden_effect = {
+				#country_event = { id = h_usa.9 days = 365}
+				country_event = { id = h_weapon.1 }
+					}
+			}
+			
+			
+	option = { # OptionA
+		name = h_usa.10.c
+		ai_chance = { factor = 0 }
+			create_country_leader = {
+				name = "須藤さん"
+				desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+				picture = "sudou.dds"
+				expire = "1999.1.1"
+				ideology = liberalism
+				traits = {
+					sudou
+					}
+				}
+			hidden_effect = {
+				#country_event = { id = h_usa.9 days = 365}
+				country_event = { id = h_weapon.1 }
+					}
+			}
+			
+			
+	option = { # OptionA
+		name = h_usa.10.e
+		ai_chance = { factor = 0 }
+			hidden_effect = {
+				country_event = { id = h_usa.11 }
+					}
+			}
+			
+	}
+	
+	
+	
+	
+country_event = {
+	id = h_usa.11
+	title = h_usa.11.t
+	desc = h_usa.11.d
+	picture = GFX_event_usa1
+	
+	
+	is_triggered_only = yes
+	
+			
+	option = { # OptionA
+		name = h_usa.11.a
+		ai_chance = { factor = 0 }
+			create_country_leader = {
+				name = "暁美ほむら"
+				desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+				picture = "ohomu.dds"
+				expire = "1999.1.1"
+				ideology = liberalism
+				traits = {
+					ohomu
+					}
+				}
+			hidden_effect = {
+				#country_event = { id = h_usa.9 days = 365}
+				country_event = { id = h_weapon.1 }
+					}
+			}
+			
+			
+	option = { # OptionA
+		name = h_usa.11.b
+		ai_chance = { factor = 0 }
+			create_country_leader = {
+				name = "木吉 カズヤ"
+				desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+				picture = "kzy.dds"
+				expire = "1999.1.1"
+				ideology = liberalism
+				traits = {
+					kazuya
+					}
+				}
+			hidden_effect = {
+				#country_event = { id = h_usa.9 days = 365}
+				country_event = { id = h_weapon.1 }
+					}
+			}
+			
+			
+	option = { # OptionA
+		name = h_usa.11.c
+		ai_chance = { factor = 0 }
+			create_country_leader = {
+				name = "VAN様"
+				desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+				picture = "van.dds"
+				expire = "1999.1.1"
+				ideology = liberalism
+				traits = {
+					vansama
+					}
+				}
+			hidden_effect = {
+				#country_event = { id = h_usa.9 days = 365}
+				country_event = { id = h_weapon.1 }
+					}
+			}
+			
+			
+	option = { # OptionA
+		name = h_usa.11.e
+		ai_chance = { factor = 0 }
+			hidden_effect = {
+				country_event = { id = h_usa.12 }
+					}
+			}
+			
+	}
+	
+	
+	
+	
+country_event = {
+	id = h_usa.12
+	title = h_usa.12.t
+	desc = h_usa.12.d
+	picture = GFX_event_usa1
+	
+	
+	is_triggered_only = yes
+	
+			
+	option = { # OptionA
+		name = h_usa.12.a
+		ai_chance = { factor = 0 }
+			create_country_leader = {
+				name = "萩原雪歩"
+				desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+				picture = "yukipo.dds"
+				expire = "1999.1.1"
+				ideology = liberalism
+				traits = {
+					pclu
+					}
+				}
+			hidden_effect = {
+				#country_event = { id = h_usa.9 days = 365}
+				country_event = { id = h_weapon.1 }
+					}
+			}
+			
+			
+	option = { # OptionA
+		name = h_usa.12.b
+		ai_chance = { factor = 0 }
+			create_country_leader = {
+				name = "クラウンピース"
+				desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+				picture = "peace2.dds"
+				expire = "1999.1.1"
+				ideology = liberalism
+				traits = {
+					usa_peace
+					}
+				}
+			hidden_effect = {
+				#country_event = { id = h_usa.9 days = 365}
+				country_event = { id = h_weapon.1 }
+					}
+			}
+			
+			
+	#option = { # OptionA
+	#	name = h_usa.12.c
+	#	ai_chance = { factor = 0 }
+	#		create_country_leader = {
+	#			name = "クラウンピース"
+	#			desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
+	#			picture = "peace.dds"
+	#			expire = "1999.1.1"
+	#			ideology = liberalism
+	#			traits = {
+	#				boss_peace
+	#				}
+	#			}
+	#		hidden_effect = {
+	#			#country_event = { id = h_usa.9 days = 365}
+	#			country_event = { id = h_weapon.1 }
+	#				}
+	#		add_political_power = -2500
+	#		add_timed_idea = {idea = spy2_sp days = 150}
+	#		add_timed_idea = {idea = spy3_sp days = 150}
+	#		}
+			
+	option = { # OptionA
+		name = h_usa.12.e
+		ai_chance = { factor = 0 }
+			hidden_effect = {
+				country_event = { id = h_usa.9 }
+					}
+			}
+			
+	}
+	
+	
+	
+	
+country_event = {
+	id = h_usa.13
+	title = h_usa.13.t
+	desc = h_usa.13.d
+	picture = GFX_event_usa1
+	
+	
+	is_triggered_only = yes
+	
+			
+	option = { # OptionA
+		name = h_usa.13.a
+		ai_chance = { factor = 0 }
+		USA = { give_guarantee = ENG }
+		add_opinion_modifier = { target = USA modifier = tyottonakayoshi }
+	}
+	
+}
+
+
+country_event = {
+	id = h_usa.14
+	title = h_usa.13.t
+	desc = h_usa.13.d
+	picture = GFX_event_usa1
+	
+	
+	is_triggered_only = yes
+	
+			
+	option = { # OptionA
+		name = h_usa.13.a
+		ai_chance = { factor = 0 }
+		USA = { give_guarantee = CHI }
+		add_opinion_modifier = { target = USA modifier = tyottonakayoshi }
+	}
+	
+}
+
+
+country_event = {
+	id = h_usa.15
+	title = h_usa.13.t
+	desc = h_usa.13.d
+	picture = GFX_event_usa1
+	
+	
+	is_triggered_only = yes
+	
+			
+	option = { # OptionA
+		name = h_usa.13.a
+		ai_chance = { factor = 0 }
+		USA = { give_guarantee = GER }
+		add_opinion_modifier = { target = USA modifier = tyottonakayoshi }
+	}
+	
+}
+
+
+country_event = {
+	id = h_usa.16
+	title = h_usa.13.t
+	desc = h_usa.13.d
+	picture = GFX_event_usa1
+	
+	
+	is_triggered_only = yes
+	
+			
+	option = { # OptionA
+		name = h_usa.13.a
+		ai_chance = { factor = 0 }
+		USA = { give_guarantee = JAP }
+		add_opinion_modifier = { target = USA modifier = tyottonakayoshi }
+	}
+	
+}

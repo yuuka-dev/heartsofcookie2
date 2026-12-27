@@ -1,0 +1,42 @@
+﻿
+add_namespace = germany
+
+
+
+# France national focus -  requests to join germany
+country_event = {
+	id = germany.91
+	title = germany.91.t
+	desc = germany.91.d
+	picture = GFX_report_event_fascist_gathering
+
+	is_triggered_only = yes
+		
+	option = {
+		name = germany.91.a
+		GER = { add_to_faction = FRA }
+		FRA = {
+			add_ai_strategy = {
+				type = alliance
+				id = "GER"
+				value = 200
+			}
+		}
+		hidden_effect = {
+			news_event = { hours = 6 id = news.182 }
+		}
+	}
+	option = {
+		name = germany.91.b
+		ai_chance = { factor = 0 }
+		FRA = {
+			add_opinion_modifier = {
+				target = GER
+				modifier = GER_FRA_join_germany_reject
+			}
+		}
+		hidden_effect = {
+			news_event = { hours = 6 id = news.183 }
+		}
+	}
+}

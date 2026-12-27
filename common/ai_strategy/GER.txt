@@ -1,0 +1,1127 @@
+
+GER_unit_production = {
+	enable = {
+		original_tag = GER
+	}
+	abort = {
+		date > 1999.1.1
+	}
+	
+	ai_strategy = {
+		type = build_army
+		id = infantry
+		value = 100 #88 to 70
+	}
+	
+	ai_strategy = {
+		type = build_army
+		id = armor
+		value = 100 #88 to 70
+	}
+	
+	
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = 100 #88 to 70
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = 150 #88 to 70
+	}
+	
+	#Air unit factors
+	ai_strategy = {
+		type = unit_ratio
+		id = fighter
+		value = 100
+	}
+	
+	ai_strategy = {
+		type = unit_ratio
+		id = cas
+		value = 50 #because doctrine this = 15
+	}
+	
+	ai_strategy = {
+		type = unit_ratio
+		id = tactical_bomber
+		value = -40
+	}
+	
+	ai_strategy = {
+		type = unit_ratio
+		id = strategic_bomber
+		value = -10
+	}
+	
+	ai_strategy = {
+		type = unit_ratio
+		id = naval_bomber
+		value = 50
+	}
+	
+	
+	# Naval unit factors
+	ai_strategy = {
+		type = unit_ratio
+		id = capital_ship
+		value = 15
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = submarine
+		value = -50 #because doctrine this = 50
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = screen_ship
+		value = 20
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = convoy
+		value = 20
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = fighter
+		value = 175
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = suicide
+		value = 100
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = cas
+		value = 150
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = tactical_bomber
+		value = -80
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = naval_bomber
+		value = -120
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = strategic_bomber
+		value = -200
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = infantry
+		value = 10 #30 to 50
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = anti_tank
+		value = 20
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = anti_air
+		value = 50
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = artillery
+		value = 85 #20 to 40
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = armor
+		value = 150 
+	} 
+	ai_strategy = {
+		type = equipment_production_factor
+		id = motorized
+		value = 150
+	}
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = artillery
+		value = 3
+	}
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = fighter
+		value = 10
+	}
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = suicide
+		value = 8
+	}
+	ai_strategy = {
+		type = equipment_variant_production_factor
+		id = large_plane_airframe
+		value = -100
+	}
+	ai_strategy = {
+		type = equipment_variant_production_factor
+		id = support_equipment
+		value = 30
+	}
+}	
+
+GER_naval_role_ratios_ahistorical = {
+	enable = {
+		has_dlc = "Man the Guns"
+		original_tag = GER
+	}
+	abort = {
+		always = no
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bb
+		value = -10
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bc
+		value = 0
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_carrier
+		value = 0
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_submarine
+		value = 150
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_screen
+		value = 90
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_light
+		value = 10
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_heavy
+		value = 5
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_sweeper
+		value = 15
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_layer
+		value = 10
+	}
+}
+
+
+#UDK姉貴はALCの事を嫌いではない。
+ger_normal_udk_ai = {
+	enable = {
+		tag = GER
+		has_government = fascism
+		ITA = { has_government = fascism }
+	}
+	abort = {
+		OR = {
+			NOT = { has_government = fascism }
+			NOT = { ITA = { has_government = fascism } }
+			has_war_with = ITA
+			}
+	}
+
+	
+	#ALC~
+	ai_strategy = {
+		type = befriend
+		id = "ITA"
+		value = 200
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "ITA"			
+		value = 200
+	}
+
+}
+
+#ホンシャ戦は他の国と敵対しないように設定しませう
+ger_niconico = {
+	enable = {
+		tag = GER
+		date > 1940.1.1
+		has_war = YES
+		has_war_with = POL
+	}
+	abort = {
+	OR = {
+	POL = { is_puppet = yes }
+	NOT = { country_exists = POL }
+	NOT = { has_war_with = POL }
+	}
+
+	}
+	
+	#ホンシャをぶちのめす
+	ai_strategy = {
+		type = invade
+		id = "POL"			
+		value = 20000
+	}
+
+	
+	#守らせる場所を設定するよ！
+	ai_strategy = {
+		type = protect
+		id = "GER"			
+		value = 20000
+	}
+	
+	#戦争させないために仲良くさせるよ！
+	ai_strategy = {
+		type = befriend
+		id = "ENG"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ITA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "SOV"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "TUR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ISR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "RAJ"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "USA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "FRA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "BEL"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "HOL"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "LUX"
+		value = 20000
+	}
+	
+	
+	ai_strategy = {
+		type = befriend
+		id = "POR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "SWI"
+		value = 20000
+	}
+	
+	
+	
+}
+
+
+#ホンシャ不在時ソ連攻め
+ger_vs_sov = {
+	enable = {
+		tag = GER
+		date > 1938.10.1
+		has_war = YES
+		#has_war_with = ENG
+		OR = { 
+		has_government = fascism
+		has_completed_focus = GER_marina
+		}
+		SOV = { NOT = { has_government = fascism } }
+		OR = {
+			FRA = { has_capitulated = yes }
+			FRA = { is_puppet = yes }
+			}
+		has_global_flag = niconico_del
+		NOT = { has_global_flag = jnk_shidou }
+	}
+	abort = {
+	OR = {
+	SOV = { is_puppet = yes }
+	NOT = { country_exists = SOV }
+	NOT = { has_global_flag = niconico_del }
+	}
+
+	}
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "SOV"
+		value = 50000000
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SOV"			
+		value = 5000000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "SOV"			
+		value = 5000000
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "SOV"
+		value = 5000000
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "SOV"
+		value = 50000000
+	}
+	
+	
+	
+}
+
+
+
+#ベース
+ger_base = {
+	enable = {
+		tag = GER
+	}
+	abort = {
+		always = no
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "LBA"			
+		value = 100
+	}
+
+	ai_strategy = {
+		type = antagonize
+		id = "ETH"			
+		value = 100
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "TUR"			
+		value = 100
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "FIN"			
+		value = 100
+	}
+	
+	
+}
+
+
+#ホンシャ不在時チェコス攻め
+ger_vs_cze = {
+	enable = {
+		tag = GER
+		date > 1938.1.1
+		has_war = YES
+		#has_war_with = ENG
+		has_government = fascism
+		CZE = { NOT = { has_government = fascism } }
+		CZE = { NOT = { has_government = communism } }
+		has_global_flag = niconico_del
+		NOT = { has_global_flag = jnk_shidou }
+	}
+	abort = {
+	OR = {
+	CZE = { is_puppet = yes }
+	NOT = { country_exists = CZE }
+	NOT = { has_global_flag = niconico_del }
+	}
+
+	}
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "CZE"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "CZE"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "CZE"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "CZE"
+		value = 500
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "CZE"
+		value = 5000
+	}
+	
+	
+	
+}
+
+
+#ホンシャ不在時ソ連死亡発狂
+ger_world_war = {
+	enable = {
+		tag = GER
+		date > 1939.1.1
+		has_government = fascism
+		NOT = { has_war_with = SOV }
+		OR = {
+		NOT = { country_exists = SOV }
+		SOV = { is_puppet = yes }
+		SOV = { NOT = { has_government = communism } }
+		}
+		has_global_flag = niconico_del
+		NOT = { has_global_flag = jnk_shidou }
+	}
+	abort = {
+		always = no
+	}
+
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "USA"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "USA"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "USA"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "USA"
+		value = 500
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "USA"
+		value = 5000
+	}
+	
+	
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "TUR"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "TUR"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "TUR"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "TUR"
+		value = 500
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "TUR"
+		value = 5000
+	}
+	
+	
+	
+	
+	
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "ISR"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ISR"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "ISR"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "ISR"
+		value = 500
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "ISR"
+		value = 5000
+	}
+	
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "SWI"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SWI"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "SWI"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "SWI"
+		value = 500
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "SWI"
+		value = 5000
+	}
+	
+}
+
+
+
+
+
+
+#HSIパラダイス倒した後のドイツ
+ger_world_war = {
+	enable = {
+		tag = GER
+		date > 1937.10.1
+		has_government = fascism
+		NOT = { has_war_with = FRA }
+		#FRA = { has_completed_focus = FRA_newfocus8 }
+		OR = {
+			FRA = { exists = no }
+			FRA = { is_puppet = yes }
+			}
+	}
+	abort = {
+		GER = { has_war_with = SOV }
+	}
+
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "ENG"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ENG"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "ENG"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "ENG"
+		value = 500
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "ENG"
+		value = 5000
+	}
+}
+
+
+
+#ホンシャ戦は他の国と敵対しないように設定しませう
+ger_niconico = {
+	enable = {
+		tag = GER
+		SOV = { has_government = democratic }
+	}
+	abort = {
+		has_war_with = SOV
+	}
+
+	#戦争させないために仲良くさせるよ！
+	ai_strategy = {
+		type = befriend
+		id = "SOV"
+		value = 20000
+	}
+	
+	
+
+	
+	
+	
+}
+
+
+#マリナ警戒
+ger_vs_sov = {
+	enable = {
+		tag = GER
+		OR = {
+		focus_progress = { focus = GER_mariari11 progress > 0.5 }
+		focus_progress = { focus = GER_newmarina46 progress > 0.5 }
+		focus_progress = { focus = GER_mariari11 progress > 0.5 }
+		}
+	}
+	abort = {
+	OR = {
+	has_war_with = HOL
+	has_war_with = FRA
+	has_war_with = ENG
+		}
+	}
+	
+	
+
+	ai_strategy = {
+		type = prepare_for_war
+		id = "FRA"
+		value = 500
+	}
+	ai_strategy = {
+		type = prepare_for_war
+		id = "HOL"
+		value = 500
+	}
+	ai_strategy = {
+		type = prepare_for_war
+		id = "BEL"
+		value = 500
+	}
+	ai_strategy = {
+		type = prepare_for_war
+		id = "LUX"
+		value = 500
+	}
+	ai_strategy = {
+		type = prepare_for_war
+		id = "ENG"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = ignore
+		id = "POL"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = ignore
+		id = "SOV"
+		value = 500
+	}
+	
+	
+}
+
+
+
+
+#マリナ警戒早口おばさん
+ger_vs_swi = {
+	enable = {
+		tag = GER
+		focus_progress = { focus = GER_newmarina52 progress > 0.5 }
+	}
+	abort = {
+	OR = {
+	has_war_with = SWI
+		}
+	}
+	
+	
+
+	ai_strategy = {
+		type = prepare_for_war
+		id = "SWI"
+		value = 5000
+	}
+}
+
+
+
+#マリナ警戒早口おばさん
+ger_vs_sov_jyunbi = {
+	enable = {
+		tag = GER
+		focus_progress = { focus = GER_udk_ru6 progress > 0.2 }
+	}
+	abort = {
+		has_war_with = SOV
+	}
+	
+	
+
+	ai_strategy = {
+		type = prepare_for_war
+		id = "SOV"
+		value = 5000
+	}
+}
+
+
+#早口おばさんぶちのめす
+ger_world_war = {
+	enable = {
+		OR = {
+			tag = GER
+			tag = ITA
+		}
+		date > 1939.1.1
+		has_government = fascism
+		NOT = { has_war_with = ENG }
+		NOT = { has_war_with = FRA }
+		NOT = { has_war_with = SOV }
+	}
+	
+	abort = {
+		has_war_with = SOV
+	}
+
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "SWI"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SWI"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "SWI"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "SWI"
+		value = 500
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "SWI"
+		value = 5000
+	}
+	
+	
+}
+
+
+
+#北欧潰す
+ger_world_war = {
+	enable = {
+		tag = GER
+		date > 1938.1.1
+		has_government = fascism
+		has_war_with = ENG
+		has_war_with = FRA
+		FRA = { has_capitulated = yes }
+		has_global_flag = niconico_del
+	}
+	
+	abort = {
+		has_war_with = SOV
+	}
+
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "NOR"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "NOR"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "NOR"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "NOR"
+		value = 500
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "NOR"
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = declare_war
+		id = "DEN"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "DEN"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "DEN"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "DEN"
+		value = 500
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "DEN"
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = declare_war
+		id = "SWE"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SWE"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "SWE"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "SWE"
+		value = 500
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "SWE"
+		value = 5000
+	}
+	
+	
+}
+
+
+#オーストリア滅べ
+ger_world_war = {
+	enable = {
+		tag = GER
+		has_government = fascism
+		OR = {
+			has_war_with = ENG
+			has_war_with = FRA
+		}
+		GER = { is_in_faction_with = ITA }
+	}
+	
+	abort = {
+		has_war_with = SOV
+	}
+
+	
+	
+	ai_strategy = {
+		type = declare_war
+		id = "AUS"
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "AUS"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "AUS"			
+		value = 500
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "AUS"
+		value = 500
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "AUS"
+		value = 5000
+	}
+	
+	
+}

@@ -1,0 +1,241 @@
+
+#ホンシャ戦は他の国と敵対しないように設定しませう
+pol_niconico = {
+	enable = {
+		original_tag = POL
+	}
+	abort = {
+		always = no
+	}
+
+	
+
+	ai_strategy = {
+		type = prepare_for_war
+		id = "GER"			
+		value = 20000
+	}
+
+	ai_strategy = {
+		type = prepare_for_war
+		id = "ITA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "SOV"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "FRA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "ISR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "JAP"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "RAJ"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "USA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "ENG"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "FRA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "BEL"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = "HOL"
+		value = 20000
+	}
+	
+	
+}
+
+
+
+pol_niconico_kill = {
+	enable = {
+		NOT = { tag = POL }
+		date > 1940.1.11
+		OR = {
+			has_game_rule = {
+					rule = NICONICO_DEL
+					option = YES
+						}
+			has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHINHONSYA
+						}
+			has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA
+						}
+			has_game_rule = {
+					rule = NICONICO_DEL
+					option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+			}
+	}
+	abort = {
+		always = no
+	}
+
+	
+
+	ai_strategy = {
+		type = befriend
+		id = "ENG"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ITA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "SOV"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "TUR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ISR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "RAJ"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "USA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "FRA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "BEL"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "HOL"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "LUX"
+		value = 20000
+	}
+	
+	
+	ai_strategy = {
+		type = befriend
+		id = "POR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "SWI"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "CHI"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "BRA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "CUB"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "CAN"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ARG"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "MEX"
+		value = 20000
+	}
+	
+	
+}

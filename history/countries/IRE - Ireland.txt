@@ -1,0 +1,178 @@
+﻿capital = 113
+
+
+oob = "IRE_1936"
+
+set_research_slots = 3
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_recon = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	marines  = 1
+	tech_mountaineers = 1
+	gw_artillery = 1
+	basic_heavy_tank = 1
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	cv_early_fighter = 1
+	cv_CAS1 = 1
+	cv_naval_bomber1 = 1
+	early_fighter = 1
+	naval_bomber1 = 1
+	early_bomber = 1
+	CAS1 = 1
+	early_submarine = 1
+	basic_submarine = 1
+	early_destroyer = 1
+	early_light_cruiser = 1
+	basic_light_cruiser = 1
+	early_heavy_cruiser = 1
+	basic_heavy_cruiser = 1
+	early_battleship = 1
+	basic_battleship = 1
+	early_battlecruiser = 1
+	early_carrier = 1
+	basic_carrier = 1
+	transport = 1
+	trench_warfare = 1
+	base_strike = 1
+	synth_oil_experiments = 1
+	
+	sky_infantry = 1
+	hohei_infantry = 1
+	hohei_infantry2 = 1
+	hohei_infantry3 = 1
+	hohei_infantry4 = 1
+	hohei_infantry11 = 1
+	hohei_infantry12 = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1  # PLACEHOLDER
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+	}
+}
+
+add_ideas = {
+	ire_shop
+	mugensendou2
+	limited_exports
+	limited_conscription
+	partial_economic_mobilisation
+}
+
+
+set_convoys = 350
+set_country_flag = hohei_1_tt
+set_country_flag = hohei_2_tt
+set_country_flag = hohei_3_tt
+set_country_flag = hohei_4_tt
+set_country_flag = hohei_11_tt
+set_country_flag = hohei_12_tt
+
+1939.1.1 = {
+
+	add_political_power = 1198
+	
+	#generic focuses
+	complete_national_focus = army_effort
+	complete_national_focus = equipment_effort
+	complete_national_focus = motorization_effort
+	complete_national_focus = aviation_effort
+	complete_national_focus = naval_effort
+	complete_national_focus = large_navy
+	complete_national_focus = industrial_effort
+	complete_national_focus = construction_effort
+	complete_national_focus = production_effort
+	
+	oob = "IRE_1939"
+	set_technology = {
+		gw_artillery = 1
+		interwar_antiair = 1
+		infantry_weapons2 = 1
+
+		#doctrines
+		air_superiority = 1
+		grand_battle_plan = 1
+		trench_warfare = 1
+		fleet_in_being = 1
+		battlefleet_concentration = 1
+		convoy_sailing = 1
+
+		#electronics
+		electronic_mechanical_engineering = 1
+		radio = 1
+		radio_detection = 1
+		mechanical_computing = 1
+		computing_machine = 1
+
+		#industry
+		basic_machine_tools = 1
+		improved_machine_tools = 1
+		advanced_machine_tools = 1
+		construction1 = 1
+		construction2 = 1
+		dispersed_industry = 1
+		dispersed_industry2 = 1
+		fuel_refining = 1
+	}
+}
+set_politics = {	
+	ruling_party = fascism
+	last_election = "1933.1.24"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 1
+	fascism = 99
+}
+
+#create_faction = 正統派二軍連盟
+give_guarantee = HOL
+give_guarantee = BEL
+
+#diplomatic_relation = {
+#    country = ENG					#指定するタグ
+#   relation = non_aggression_pact	#不可侵
+#		}	
+
+
+recruit_character = IRE_michael_costello
+recruit_character = IRE_p_a_mulcahy
+recruit_character = IRE_liam_archer
+recruit_character = IRE_a_t_lawlor
+recruit_character = IRE_oscar_traynor
+recruit_character = IRE_frank_fahy
+recruit_character = IRE_h_t_green
+recruit_character = IRE_michael_brennan
+recruit_character = IRE_richard_james_mulcahy
+recruit_character = IRE_michael_joe_costello
+recruit_character = IRE_dan_mckenna
+recruit_character = IRE_s_muiris
+recruit_character = IRE_john_byrne
+recruit_character = IRE_sean_lemass
+recruit_character = IRE_douglas_hyde
+recruit_character = IRE_sean_ceallaigh
+
+recruit_character = IRE_RYUGA
+recruit_character = IRE_KIM
+recruit_character = IRE_TKNUC
+

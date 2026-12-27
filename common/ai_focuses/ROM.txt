@@ -1,0 +1,29 @@
+ai_historical_focus_list_ROM = {
+	ai_national_focuses = {
+		rom_kaihatu_1
+		rom_1
+		rom_sz_2
+		rom_sz_25
+		rom_kaihatu_1
+		rom_kaihatu_4
+		rom_kaihatu_6
+		rom_sz_27
+		rom_sz_31
+		rom_kaihatu_7
+		rom_kaihatu_8
+		rom_kaihatu_9
+		rom_kaihatu_10
+		rom_kaihatu_5
+		rom_kaihatu_21
+		rom_kaihatu_22
+		rom_kaihatu_23
+		rom_kaihatu_25
+		rom_sz_32
+		rom_sz_35
+		rom_sz_42
+		rom_sz_41
+		rom_sz_43
+		rom_sz_45
+		rom_sz_44
+	}
+}

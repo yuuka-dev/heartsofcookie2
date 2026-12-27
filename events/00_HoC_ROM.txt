@@ -1,0 +1,589 @@
+﻿add_namespace = h_rom
+
+
+##############UDK陣営に加盟するかどうか############
+country_event = {
+	id = h_rom.1
+	title = h_rom.1.t
+	desc = h_rom.1.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+
+	option = { # OptionA
+		name = h_rom.1.a
+			ai_chance = {
+				factor = 55 
+			modifier = {
+				factor = 90						
+				#ITA = { has_completed_focus = ITA_romania_friend_alc}
+				ITA = { is_faction_leader = no }
+				ITA = { NOT = { has_war_with = GER } }
+							}
+						}
+				GER = { country_event = { id = h_rom.2 days = 1 } }
+				
+				}
+				
+				
+	option = { # OptionA
+		name = h_rom.1.b
+		ai_chance = { factor = 45 }
+		}
+	}
+	
+##########################UDK側の選択###########################
+
+country_event = {
+	id = h_rom.2
+	title = h_rom.2.t
+	desc = h_rom.2.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.2.a
+		ai_chance = { factor = 99 }
+				ROM = { country_event = { id = h_rom.3 days = 1 } }
+		}
+		
+	option = { # OptionA
+		name = h_rom.2.b
+		ai_chance = { factor = 1 }
+		ROM = { country_event = { id = h_rom.4 days = 1 } }
+		}
+	}
+	
+	
+	
+	
+	
+##########################答え、承諾###########################
+
+country_event = {
+	id = h_rom.3
+	title = h_rom.3.t
+	desc = h_rom.3.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.3.a
+				ROM = { leave_faction = yes }
+				GER = { add_to_faction = ROM }
+				
+				
+				
+				
+				ROM = { 
+				set_popularities = {
+					fascism = 85
+					neutrality = 15
+						}
+					set_politics = {
+					ruling_party = fascism
+								}	
+								
+			}
+			news_event = { hours = 1 id = news2.23 }
+		}
+
+	}
+	
+	
+	
+	
+##########################答え、拒否###########################
+
+country_event = {
+	id = h_rom.4
+	title = h_rom.4.t
+	desc = h_rom.4.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.4.a
+		}
+
+	}
+
+	
+	
+	
+	
+	
+##########################答え、承諾###########################
+
+country_event = {
+	id = h_rom.5
+	title = h_rom.5.t
+	desc = h_rom.5.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.5.a
+		ai_chance = {factor = 95} 
+				ROM = { leave_faction = yes }
+				BRA = { add_to_faction = ROM }
+				
+
+				
+				
+				
+				ROM = { 
+				set_popularities = {
+				fascism = 85
+				neutrality = 15
+						}
+				set_politics = {
+					ruling_party = fascism
+					}	
+								
+			}
+			news_event = { hours = 1 id = news2.52 }
+		}
+		
+		
+		
+		option = { # OptionA
+		name = h_rom.5.a
+		ai_chance = {factor = 5}
+			ROM = { country_event = { id = h_rom.6 days = 1 } }
+		}
+
+}
+		
+		
+
+	
+	
+	
+	
+##########################答え、拒否###########################
+
+country_event = {
+	id = h_rom.6
+	title = h_rom.6.t
+	desc = h_rom.6.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.6.a
+		}
+
+	}
+	
+	
+	
+	
+	
+##########################ドイツ陣営加入リラ###########################
+
+country_event = {
+	id = h_rom.7
+	title = h_rom.7.t
+	desc = h_rom.5.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.5.a
+		ai_chance = {factor = 95} 
+			ROM = { country_event = { id = h_rom.8 days = 1 } }
+		}
+		
+		
+		
+		option = { # OptionA
+		name = h_rom.5.a
+		ai_chance = {factor = 5}
+			ROM = { country_event = { id = h_rom.9 days = 1 } }
+		}
+
+}
+		
+		
+
+	
+	
+	
+	
+##########################答え承諾###########################
+
+country_event = {
+	id = h_rom.8
+	title = h_rom.8.t
+	desc = h_rom.8.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.8.a
+			GER = { add_to_faction = ROM }
+			add_ai_strategy = {
+				type = alliance
+				id = "GER"			
+				value = 500
+						}	
+			add_ai_strategy = {
+				type = befriend
+				id = "GER"			
+				value = 500
+						}
+		}
+
+	}
+	
+	
+##########################答え、拒否###########################
+
+country_event = {
+	id = h_rom.9
+	title = h_rom.6.t
+	desc = h_rom.6.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.6.a
+		}
+
+	}
+	
+
+	
+	
+	
+##########################sorenn陣営加入リラ###########################
+
+country_event = {
+	id = h_rom.10
+	title = h_rom.7.t
+	desc = h_rom.5.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.5.a
+		ai_chance = {factor = 95} 
+			ROM = { country_event = { id = h_rom.11 days = 1 } }
+		}
+		
+		
+		
+		option = { # OptionA
+		name = h_rom.5.a
+		ai_chance = {factor = 5}
+			ROM = { country_event = { id = h_rom.12 days = 1 } }
+		}
+
+}
+		
+		
+
+	
+	
+	
+	
+##########################答え承諾###########################
+
+country_event = {
+	id = h_rom.11
+	title = h_rom.8.t
+	desc = h_rom.8.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.8.a
+			SOV = { add_to_faction = ROM }
+			add_ai_strategy = {
+				type = alliance
+				id = "SOV"			
+				value = 500
+						}	
+			add_ai_strategy = {
+				type = befriend
+				id = "SOV"			
+				value = 500
+						}
+		}
+
+	}
+	
+	
+##########################答え、拒否###########################
+
+country_event = {
+	id = h_rom.12
+	title = h_rom.6.t
+	desc = h_rom.6.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.6.a
+		}
+
+	}
+	
+
+	
+	
+	
+##########################リラはずらは？###########################
+
+country_event = {
+	id = h_rom.13
+	title = h_rom.13.t
+	desc = h_rom.13.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.13.a
+		ai_chance = {factor = 95} 
+			add_ideas = rrn_rira
+		}
+		
+		
+		
+		option = { # OptionA
+		name = h_rom.13.a
+		ai_chance = {factor = 5}
+			add_ideas = rrn_zura
+		}
+
+}
+
+
+
+
+
+
+##########################ENG陣営加入リラ###########################
+
+country_event = {
+	id = h_rom.14
+	title = h_rom.7.t
+	desc = h_rom.5.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.5.a
+		ai_chance = {factor = 95} 
+			ROM = { country_event = { id = h_rom.15 days = 1 } }
+		}
+		
+		
+		
+		option = { # OptionA
+		name = h_rom.5.a
+		ai_chance = {factor = 5}
+			ROM = { country_event = { id = h_rom.16 days = 1 } }
+		}
+
+}
+		
+		
+
+	
+	
+	
+	
+##########################答え承諾###########################
+
+country_event = {
+	id = h_rom.15
+	title = h_rom.8.t
+	desc = h_rom.8.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.8.a
+			ENG = { add_to_faction = ROM }
+			add_ai_strategy = {
+				type = alliance
+				id = "ENG"			
+				value = 500
+						}	
+			add_ai_strategy = {
+				type = befriend
+				id = "ENG"			
+				value = 500
+						}
+		}
+
+	}
+	
+	
+##########################答え、拒否###########################
+
+country_event = {
+	id = h_rom.16
+	title = h_rom.6.t
+	desc = h_rom.6.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.6.a
+		}
+
+	}
+	
+
+##########################USA陣営加入リラ###########################
+
+country_event = {
+	id = h_rom.17
+	title = h_rom.7.t
+	desc = h_rom.5.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.5.a
+		ai_chance = {factor = 95} 
+			ROM = { country_event = { id = h_rom.18 days = 1 } }
+		}
+		
+		
+		
+		option = { # OptionA
+		name = h_rom.5.a
+		ai_chance = {factor = 5}
+			ROM = { country_event = { id = h_rom.19 days = 1 } }
+		}
+
+}
+		
+		
+
+	
+	
+	
+	
+##########################答え承諾###########################
+
+country_event = {
+	id = h_rom.18
+	title = h_rom.8.t
+	desc = h_rom.8.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.8.a
+			USA = { add_to_faction = ROM }
+			add_ai_strategy = {
+				type = alliance
+				id = "USA"			
+				value = 500
+						}	
+			add_ai_strategy = {
+				type = befriend
+				id = "USA"			
+				value = 500
+						}
+		}
+
+	}
+	
+	
+##########################答え、拒否###########################
+
+country_event = {
+	id = h_rom.19
+	title = h_rom.6.t
+	desc = h_rom.6.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.6.a
+		}
+
+	}
+	
+	
+	
+	
+##########################コンボ###########################
+
+country_event = {
+	id = h_rom.20
+	title = h_rom.6.t
+	desc = h_rom.6.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.6.a
+			set_country_flag = sz_combo1
+		}
+
+	}
+	
+	
+country_event = {
+	id = h_rom.21
+	title = h_rom.6.t
+	desc = h_rom.6.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_rom.6.a
+			set_country_flag = sz_combo2
+		}
+
+	}	

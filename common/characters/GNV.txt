@@ -1,0 +1,21 @@
+characters={
+	
+	GNV_inmu1={
+		name="GNV_inmu1"
+		portraits={
+			army={
+				large="gfx/leaders/GNV/a_inmu_n.dds"
+				small="gfx/interface/ideas/portrait_s_inmu.dds"
+			}
+		}
+		navy_leader={
+			traits = { trickster }
+			skill = 40
+			attack_skill = 60
+			defense_skill = 35
+			maneuvering_skill = 35
+			coordination_skill = 35
+		}
+	}
+	
+}

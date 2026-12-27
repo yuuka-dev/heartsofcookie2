@@ -1,0 +1,222 @@
+sound =
+{
+	name = "akys1"
+	file = "menu/akys1.wav"
+}
+sound =
+{
+	name = "nyn1"
+	file = "menu/nyn1.wav"
+}
+sound =
+{
+	name = "nyn2"
+	file = "menu/nyn2.wav"
+}
+sound =
+{
+	name = "nyn3"
+	file = "menu/nyn3.wav"
+}
+sound =
+{
+	name = "nyn4"
+	file = "menu/nyn4.wav"
+}
+sound =
+{
+	name = "nyn5"
+	file = "menu/nyn5.wav"
+}
+sound =
+{
+	name = "nyn6"
+	file = "menu/nyn6.wav"
+}
+sound =
+{
+	name = "nyn7"
+	file = "menu/nyn7.wav"
+}
+sound =
+{
+	name = "udk1"
+	file = "menu/udk1.wav"
+}
+sound =
+{
+	name = "udk2"
+	file = "menu/udk2.wav"
+}
+sound =
+{
+	name = "udk3"
+	file = "menu/udk3.wav"
+}
+sound =
+{
+	name = "sov_down"
+	file = "menu/sov_down.wav"
+}
+
+sound =
+{
+	name = "ger_down"
+	file = "menu/ger_down.wav"
+}
+sound =
+{
+	name = "ita_down"
+	file = "menu/ita_down.wav"
+}
+sound =
+{
+	name = "jap_down"
+	file = "menu/jap_down.wav"
+}
+sound =
+{
+	name = "eng_down"
+	file = "menu/eng_down.wav"
+}
+sound =
+{
+	name = "usa_down"
+	file = "menu/usa_down.wav"
+}
+sound =
+{
+	name = "fra_down"
+	file = "menu/fra_down.wav"
+}
+
+sound =
+{
+	name = "pol_aragae"
+	file = "menu/pol_aragae.wav"
+}
+sound =
+{
+	name = "pityuun"
+	file = "menu/pityuun.wav"
+}
+sound =
+{
+	name = "spell_card"
+	file = "menu/spell_card.wav"
+}
+sound =
+{
+	name = "failed"
+	file = "menu/failed.wav"
+}
+sound =
+{
+	name = "trumpet2"
+	file = "menu/trumpet2.wav"
+}
+sound =
+{
+	name = "trumpet1"
+	file = "menu/trumpet1.wav"
+}
+sound =
+{
+	name = "uwaaa"
+	file = "menu/uwaaa.wav"
+}
+sound =
+{
+	name = "sz1"
+	file = "menu/sz1.wav"
+}
+sound =
+{
+	name = "sz2"
+	file = "menu/sz2.wav"
+}
+sound =
+{
+	name = "sz3"
+	file = "menu/sz3.wav"
+}
+sound =
+{
+	name = "sz4"
+	file = "menu/sz4.wav"
+}
+sound =
+{
+	name = "explosion"
+	file = "menu/explosion.wav"
+}
+sound =
+{
+	name = "pol_ame"
+	file = "menu/pol_ame.wav"
+}
+sound =
+{
+	name = "pol_aragae2"
+	file = "menu/pol_aragae2.wav"
+}
+sound =
+{
+	name = "pol_omoshiroi"
+	file = "menu/pol_omoshiroi.wav"
+}
+sound =
+{
+	name = "pol_warai"
+	file = "menu/pol_warai.wav"
+}
+sound =
+{
+	name = "magic-worp1"
+	file = "menu/magic-worp1.wav"
+}
+sound =
+{
+	name = "pol_kurae"
+	file = "menu/pol_kurae.wav"
+}
+sound =
+{
+	name = "pol_muda"
+	file = "menu/pol_muda.wav"
+}
+sound =
+{
+	name = "itetsuku"
+	file = "menu/itetsuku.wav"
+}
+sound =
+{
+	name = "ndk"
+	file = "menu/ndk.wav"
+}
+sound =
+{
+	name = "magic-status-cure1"
+	file = "menu/magic-status-cure1.wav"
+}
+sound =
+{
+	name = "punch-high2"
+	file = "menu/punch-high2.wav"
+}
+sound =
+{
+	name = "sword-clash3"
+	file = "menu/sword-clash3.wav"
+}
+sound =
+{
+	name = "aura2"
+	file = "menu/aura2.wav"
+}
+sound =
+{
+	name = "kamo-n"
+	file = "menu/kamo-n.wav"
+}

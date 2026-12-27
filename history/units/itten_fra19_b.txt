@@ -1,0 +1,202 @@
+﻿division_template = {
+				name = "グラン・ダルメ" 
+				priority = 2
+				is_locked = yes
+				
+				regiments = {
+					fra_inf3 = { x = 0 y = 0 }
+					fra_inf3 = { x = 0 y = 1 }
+					fra_inf3 = { x = 0 y = 2 }
+					fra_inf3 = { x = 0 y = 3 }
+					fra_inf3 = { x = 0 y = 4 }
+					
+					fra_inf3 = { x = 1 y = 0 }
+					fra_inf3 = { x = 1 y = 1 }
+					fra_inf3 = { x = 1 y = 2 }
+					fra_inf3 = { x = 1 y = 3 }
+					fra_inf3 = { x = 1 y = 4 }
+					
+					fra_inf3 = { x = 2 y = 0 }
+					fra_inf3 = { x = 2 y = 1 }
+					fra_inf3 = { x = 2 y = 2 }
+					fra_inf3 = { x = 2 y = 3 }
+					fra_inf3 = { x = 2 y = 4 }
+					
+					fra_inf3 = { x = 3 y = 0 }
+					fra_inf3 = { x = 3 y = 1 }
+					fra_inf3 = { x = 3 y = 2 }
+					fra_inf3 = { x = 3 y = 3 }
+					fra_inf3 = { x = 3 y = 4 }
+				}
+				support = {
+						mot_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						anti_tank = { x = 0 y = 2 }			
+							}
+			}
+
+units = {
+	division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+division = {
+		name = "グラン・ダルメ"
+		location = 9737
+		division_template = "グラン・ダルメ"
+		start_experience_factor = 5
+	}
+
+}

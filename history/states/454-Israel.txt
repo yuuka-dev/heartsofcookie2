@@ -1,0 +1,43 @@
+
+state={
+	id=454
+	name="STATE_454" #Palestine
+	manpower = 14568760
+	
+	state_category = megalopolis3
+
+	
+	
+	resources={		
+		steel=100				
+		tungsten=10			
+		oil=55				
+		aluminium=55		
+
+		}
+	history={
+		owner = ISR
+		buildings = {
+			arms_factory = 15
+			infrastructure = 10
+			industrial_complex = 15
+			air_base = 2
+			4206 = {
+				naval_base = 10
+			}
+		}
+		victory_points = {
+			1086 1 
+		}
+		victory_points = {
+			4206 1 
+		}
+		add_core_of = PAL
+		add_core_of = ISR
+	}
+
+	provinces={
+		1015 1065 1086 1201 4088 4206 7107 7176 11970 1
+	}
+	local_supplies=0.0
+}

@@ -1,0 +1,180 @@
+﻿capital = 307
+
+oob = "VEN_1936"
+
+add_ideas = {
+hsk_idea
+karintou
+taiyaki
+limited_exports
+limited_conscription
+partial_economic_mobilisation
+}
+
+# Starting tech
+set_research_slots = 4
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	interwar_antiair = 1
+	tech_support = 1		
+	tech_engineers = 1
+	early_fighter = 1
+	fighter1 = 1
+	early_bomber = 1
+	strategic_bomber1 = 1
+	naval_bomber1 = 1
+	CAS1 = 1
+	cv_early_fighter = 1
+	cv_naval_bomber1 = 1
+	early_submarine = 1
+	basic_submarine = 1
+	early_destroyer = 1
+	transport = 1
+	superior_firepower = 1
+	atomic_research = 1
+	nuclear_reactor = 1
+	nukes = 1
+	magic_power = 1
+	ven_infantry = 1
+	amazon_infantry = 1
+}
+if = {
+	limit = { not = { has_dlc = "Man the Guns" } }
+	set_technology = {
+		early_submarine = 1
+		early_destroyer = 1
+		basic_destroyer = 1
+		early_light_cruiser = 1
+		early_heavy_cruiser = 1
+		early_battleship = 1
+		early_battlecruiser = 1
+		early_carrier = 1
+		transport = 1
+	}
+}
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		#basic_secondary_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		#improved_secondary_battery = 1
+		#basic_fire_control_system = 1
+	}
+}
+#set_country_flag = monroe_doctrine
+
+1939.1.1 = {
+
+	add_political_power = 1198
+	
+	#generic focuses
+	complete_national_focus = army_effort
+	complete_national_focus = equipment_effort
+	complete_national_focus = motorization_effort
+	complete_national_focus = aviation_effort
+	complete_national_focus = naval_effort
+	complete_national_focus = flexible_navy
+	complete_national_focus = industrial_effort
+	complete_national_focus = construction_effort
+	complete_national_focus = production_effort
+	
+	oob = "VEN_1939"
+	set_technology = {
+		interwar_artillery = 1
+		infantry_weapons1 = 1
+		infantry_weapons2 = 1
+		support_weapons = 1
+
+		#doctrines
+		air_superiority = 1
+		grand_battle_plan = 1
+		trench_warfare = 1
+		fleet_in_being = 1
+		battlefleet_concentration = 1
+		convoy_sailing = 1
+
+		#electronics
+		electronic_mechanical_engineering = 1
+		radio = 1
+		radio_detection = 1
+		mechanical_computing = 1
+
+		#industry
+		basic_machine_tools = 1
+		improved_machine_tools = 1
+		advanced_machine_tools = 1
+		fuel_refining2 = 1
+		construction1 = 1
+		construction2 = 1
+		dispersed_industry = 1
+		dispersed_industry2 = 1
+	}
+}
+
+set_convoys = 200
+set_politics = {	
+	ruling_party = fascism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+		democratic = 5
+
+		fascism = 80
+		
+		communism = 15
+	}
+
+
+recruit_character = VEN_juan_bautista_fuenmayor
+recruit_character = VEN_luis_figueroa
+recruit_character = VEN_patricio_franco
+recruit_character = VEN_isaias_medina_angarita
+recruit_character = VEN_humberto_santabria_villa
+recruit_character = VEN_carlos_molina_talavayo
+recruit_character = VEN_roberto_de_luca_varesano
+recruit_character = VEN_carlos_garcia_mendoza
+recruit_character = VEN_miguel_diaz_fraile
+recruit_character = VEN_victor_sanchez_croes
+recruit_character = VEN_antonio_casas_gonzalez
+recruit_character = VEN_carlos_ramos_diaz
+recruit_character = VEN_david_lopez_henriques
+recruit_character = VEN_jose_polares_pavon
+recruit_character = VEN_tomas_contreras_villalobos
+recruit_character = VEN_carlos_delgado_chalbaud
+recruit_character = VEN_manuel_diaz_rodriguez
+recruit_character = VEN_romulo_gallegos_freire
+recruit_character = VEN_isidoro_ruiz_tuerro
+
+recruit_character = VEN_HSK
+recruit_character = VEN_DEVILMAN
+recruit_character = VEN_HSK2
+recruit_character = VEN_HSK3
+recruit_character = VEN_HSK4
+recruit_character = VEN_HSKY
+

@@ -1,0 +1,377 @@
+﻿capital = 267
+
+set_oob = "BNK_1936"
+
+if = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+	add_ideas = {
+		spy_nknb
+	}
+}
+add_ideas = {
+		new_bnk_idea1
+		new_bnk_idea2
+		new_bnk_idea3
+		sov_revo2
+		#bnkrg_style
+		BNK_shigeki
+		BNK_chaos
+		kodoku
+		limited_exports
+	limited_conscription
+	partial_economic_mobilisation
+}
+
+
+set_research_slots = 4
+set_stability = 0.15
+set_war_support = 0.20
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_military_police = 1
+	tech_mountaineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	paratroopers = 1
+	gw_artillery = 1
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	early_submarine = 1
+	basic_submarine = 1
+	early_destroyer = 1
+	early_light_cruiser = 1
+	early_heavy_cruiser = 1
+	early_battleship = 1
+	early_battlecruiser = 1
+	transport = 1
+	mass_assault = 1
+	fleet_in_being = 1
+	last_battle = 1
+	interwar_antitank = 1
+	basic_train = 1
+	
+	bnk_infantry = 1
+	bnk_infantry2 = 1
+	
+	HoC_unit_tec = 1
+	HoC_unit_tec2 = 1
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+		set_air_oob = "SOV_1936_air_bba"
+		set_technology = {
+			iw_small_airframe = 1
+			aa_lmg = 1
+			aa_cannon_1 = 1
+			early_bombs = 1
+			engines_1 = 1
+			engines_2 = 1
+			iw_medium_airframe = 1
+			iw_large_airframe = 1
+			basic_small_airframe = 1
+			basic_medium_airframe = 1
+			aircraft_construction = 1
+		}
+	else = {
+		set_air_oob = "SOV_1936_air_legacy"
+		set_technology = {
+			early_fighter = 1
+			fighter1 = 1
+			early_bomber = 1
+			strategic_bomber1 = 1
+			naval_bomber1 = 1
+		}
+	}
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1  # PLACEHOLDER
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+	}
+}
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		#basic_secondary_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		#improved_secondary_battery = 1
+		#basic_fire_control_system = 1
+	}
+	#set_naval_oob = "BRA_1936_naval_mtg"
+}
+if = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+	set_technology = {
+		armored_car1 = 1
+	}
+}
+
+
+set_convoys = 50
+set_politics = {	
+	ruling_party = fascism
+	last_election = "1933.7.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	fascism = 99	
+	communism = 1
+}
+
+recruit_character = SOV_grigory_kulik
+recruit_character = SOV_kirill_meretskov
+recruit_character = SOV_filipp_golikov
+recruit_character = SOV_andrey_yeryomenko
+recruit_character = SOV_georgy_zakharov
+recruit_character = SOV_yakov_cherevichenko
+recruit_character = SOV_maks_reyter
+recruit_character = SOV_nikandr_chibisov
+recruit_character = SOV_vasily_kuznetsov
+recruit_character = SOV_andrey_vlasov
+recruit_character = SOV_ivan_fedyuninsky
+recruit_character = SOV_maksim_purkayev
+recruit_character = SOV_kuzma_galitsky
+recruit_character = SOV_markian_popov
+
+recruit_character = BNK_BNKRG
+recruit_character = BNK_PSR
+recruit_character = BNK_AMRA
+
+recruit_character = BNK_agliberto_vieira
+recruit_character = BNK_eduardo_gomes
+recruit_character = BNK_salgado_filho
+recruit_character = BNK_floriano_peixoto
+recruit_character = BNK_aristides_guilhem
+recruit_character = BNK_joao_neves_da_fontoura
+recruit_character = BNK_epaminondas_dos_santos
+recruit_character = BNK_moreira_lima
+recruit_character = BNK_nero_fiuza_de_castro
+recruit_character = BNK_artur_da_costa_e_silva
+recruit_character = BNK_ismael_motta_paes
+recruit_character = BNK_jorge_martins
+recruit_character = BNK_newton_cavalcanti
+recruit_character = BNK_afranio_de_mello_franco
+recruit_character = BNK_washington_luis_pereira
+recruit_character = BNK_osvaldo_aranha
+
+recruit_character = SOV_aleksandr_yegorov
+recruit_character = SOV_vasily_blyukher
+recruit_character = SOV_aleksandr_novikov
+recruit_character = SOV_vitaly_primakov
+recruit_character = SOV_vasily_korzh
+recruit_character = SOV_sidor_kovpak
+recruit_character = SOV_lev_dovator
+recruit_character = SOV_pavel_rybalko
+recruit_character = SOV_anton_denikin
+recruit_character = SOV_pyotr_krasnov
+recruit_character = SOV_konstantin_nechayev
+recruit_character = SOV_aleksandr_rodzyanko
+recruit_character = SOV_andrey_shkuro
+recruit_character = SOV_vladimir_kosmin
+
+
+
+### Ship Variants ###
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	create_equipment_variant = {
+		name = "T-27"
+		type = light_tank_chassis_0
+		parent_version = 0
+		modules = {
+			main_armament_slot = tank_heavy_machine_gun
+			turret_type_slot = tank_light_fixed_superstructure_turret
+			suspension_type_slot = tank_bogie_suspension
+			armor_type_slot = tank_riveted_armor
+			engine_type_slot = tank_gasoline_engine
+		}
+		upgrades = {
+			tank_nsb_engine_upgrade = 1
+			tank_nsb_armor_upgrade = 1
+		}
+		obsolete = yes
+		icon = "gfx/interface/technologies/gwtank.dds"
+	}
+
+	create_equipment_variant = {
+		name = "T-26TU mod. 1933"
+		type = light_tank_chassis_1
+		parent_version = 0
+		modules = {
+			main_armament_slot = tank_small_cannon_2
+			turret_type_slot = tank_light_two_man_tank_turret
+			suspension_type_slot = tank_bogie_suspension
+			armor_type_slot = tank_riveted_armor
+			engine_type_slot = tank_gasoline_engine
+			special_type_slot_1 = tank_radio_1
+		}
+		upgrades = {
+			tank_nsb_engine_upgrade = 2
+			tank_nsb_armor_upgrade = 2
+		}
+		icon = "gfx/interface/technologies/SOV_basic_light_tank.dds"
+	}
+	create_equipment_variant = {
+		name = "BT-5"
+		type = light_tank_chassis_1
+		parent_version = 1
+		modules = {
+			main_armament_slot = tank_small_cannon_2
+			turret_type_slot = tank_light_one_man_tank_turret
+			suspension_type_slot = tank_christie_suspension
+			armor_type_slot = tank_riveted_armor
+			engine_type_slot = tank_gasoline_engine
+		}
+		upgrades = {
+			tank_nsb_engine_upgrade = 8
+			tank_nsb_armor_upgrade = 1
+		}
+		icon = "gfx/interface/technologies/SOV_imp_light_tank.dds"
+	}
+
+
+	create_equipment_variant = {
+		name = "T-28"
+		type = medium_tank_chassis_0
+		parent_version = 0
+		modules = {
+			main_armament_slot = tank_close_support_gun
+			turret_type_slot = tank_medium_three_man_tank_turret
+			suspension_type_slot = tank_bogie_suspension
+			armor_type_slot = tank_riveted_armor
+			engine_type_slot = tank_gasoline_engine
+			special_type_slot_1 = tank_radio_1
+			special_type_slot_2 = secondary_turret_hmg
+			special_type_slot_3 = secondary_turret_hmg
+		}
+		upgrades = {
+			tank_nsb_armor_upgrade = 3
+			tank_nsb_engine_upgrade = 10
+		}
+		icon = "gfx/interface/technologies/SOV_basic_heavy_tank.dds"
+	}
+	create_equipment_variant = {
+		name = "T-35"
+		type = heavy_tank_chassis_0
+		parent_version = 0
+		modules = {
+			main_armament_slot = tank_close_support_gun
+			turret_type_slot = tank_medium_three_man_tank_turret
+			suspension_type_slot = tank_bogie_suspension
+			armor_type_slot = tank_riveted_armor
+			engine_type_slot = tank_gasoline_engine
+			special_type_slot_1 = tank_radio_1
+			special_type_slot_2 = secondary_turret_hmg
+			special_type_slot_3 = secondary_turret_hmg
+			special_type_slot_4 = secondary_turret_small_cannon
+		}
+		upgrades = {
+			tank_nsb_armor_upgrade = 3
+			tank_nsb_engine_upgrade = 10
+		}
+		icon = "gfx/interface/technologies/SOV_basic_heavy_tank.dds"
+	}
+}
+
+create_equipment_variant = {
+	name = "Series I Debakrist"
+	type = submarine_1
+	upgrades = {
+		ship_reliability_upgrade = 1
+		sub_engine_upgrade = 1
+		sub_stealth_upgrade = 1
+		sub_torpedo_upgrade = 1
+	}
+	obsolete = yes
+}
+
+create_equipment_variant = {
+	name = "Series IX Srednyaya"
+	type = submarine_2
+	upgrades = {
+		ship_reliability_upgrade = 1
+		sub_engine_upgrade = 1
+		sub_stealth_upgrade = 1
+		sub_torpedo_upgrade = 1
+	}
+}
+
+create_equipment_variant = {
+	name = "Leningrad & Minsk Class"
+	type = destroyer_1
+	upgrades = {
+		ship_torpedo_upgrade = 3
+		destroyer_engine_upgrade = 3
+		ship_ASW_upgrade = 3
+		ship_anti_air_upgrade = 3
+	}
+}
+
+1939.1.1 = {
+
+	create_equipment_variant = {
+		name = "Series X Shchuka"
+		type = submarine_2
+		upgrades = {
+			ship_reliability_upgrade = 3
+			sub_engine_upgrade = 3
+			sub_stealth_upgrade = 3
+			sub_torpedo_upgrade = 3
+		}
+	}
+
+	create_equipment_variant = {
+		name = "Maxim Gorky Class"
+		type = heavy_cruiser_2
+		upgrades = {
+			ship_reliability_upgrade = 2
+			ship_engine_upgrade = 2
+			ship_armor_upgrade = 2
+			ship_gun_upgrade = 2
+		}
+	}
+}

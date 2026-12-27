@@ -1,0 +1,153 @@
+ai_historical_focus_list_BNK = {
+	ai_national_focuses = {
+		bnk_nknb_1
+		bnk_nknb_2
+		bnk_nknb_4
+		bnk_nknb_9
+		bnk_nknb_10
+		bnk_fas_1
+		bnk_newfas_1
+		bnk_newfas_6
+		bnk_newfas_8
+		bnk_newfas_12
+		bnk_newfas_13
+		bnk_newfas_14
+		bnk_nknb_12
+		bnk_nknb_13
+		bnk_nknb_11
+		bnk_nknb_14
+		bnk_nknb_15
+		bnk_nknb_16
+		bnk_nknb_17
+		bnk_nknb_6
+		bnk_nknb_18
+		bnk_nknb_20
+		bnk_nknb_25
+		bnk_nknb_19
+		bnk_nknb_7
+		bnk_nknb_22
+		bnk_nknb_28
+		bnk_nknb_8
+		bnk_nknb_29
+		bnk_nknb_30
+		bnk_nknb_23
+		bnk_newfas_15
+		bnk_newfas_16
+		bnk_newfas_17
+		bnk_newfas_4
+		bnk_newfas_18
+		bnk_newfas_19
+		bnk_newfas_20
+		bnk_newfas_26
+		bnk_newfas_29
+		bnk_kougyou_1
+		bnk_kougyou_2
+		bnk_kougyou_4
+		bnk_kougyou_3
+		bnk_kougyou_9
+		bnk_kougyou_10
+		bnk_kougyou_11
+	}
+}
+
+
+ai_focus_defense_BNK = {
+	research = {
+		defensive = 5.0	
+		radar_tech = 1.0
+		construction_tech = 2.0
+		artillery = 2.0
+	}
+}
+
+ai_focus_aggressive_BNK = {
+	research = {
+		offensive = 5.0
+		synth_resources = 1.0
+		motorized_equipment = 2.0
+		armor = 2.0
+	}
+}
+
+ai_focus_war_production_BNK = {
+	research = {
+		industry = 10.0
+		construction_tech = 2.0
+		electronics = 2.0
+		computing_tech = 2.0		
+	}
+}
+
+ai_focus_military_equipment_BNK = {
+	research = {
+		infantry_weapons = 50.0
+		infantry_tech = 15.0
+		artillery = 8.0
+		support_tech = 6.5
+	}
+}
+
+ai_focus_military_advancements_BNK = {
+	research = {
+		armor = 20.0
+		jet_technology = 5.0
+		land_doctrine = 100.0
+		HoC_land_doctrine = 100.0
+		rocketry = 7.5
+		radar_tech = 3.0
+		encryption_tech = 7.5
+		decryption_tech = 7.5
+		synth_resources = 3.0
+		motorized_equipment = 4.0
+		nuclear = 5.0
+		night_vision = 5.0
+	}
+}
+
+ai_focus_peaceful_BNK = {
+	research = {
+		industry = 15.0
+		construction_tech = 5.0
+		electronics = 10.0
+		computing_tech = 10.0
+	}
+}
+
+ai_focus_naval_BNK = {
+    research = {
+        naval_equipment = 5.0
+        naval_doctrine = 50.0
+        marine_tech = 15.0
+        dd_tech = 8.0
+        cl_tech = 5.0
+        ca_tech = 3.0
+        bc_tech = 8.0
+        bb_tech = 5.0
+        shbb_tech = 3.0
+        tp_tech = 3.0
+        cv_tech = 3.0
+        ss_tech = 8.0
+    }
+}
+
+ai_focus_naval_air_BNK = {
+	research = {
+		naval_air = 4.0
+		naval_bomber = 3.0
+	}
+}
+
+ai_focus_aviation_BNK = {
+	research = {
+		air_doctrine = 50.0
+		light_air = 4.0
+		light_fighter = 4.0
+		jet_technology = 1.0
+		cas_bomber = 2.0		
+		medium_air = 4.0
+		tactical_bomber = 5.0
+		heavy_air = 1.5
+		air_equipment = 5.0
+		para_tech = 10.0
+	}
+}

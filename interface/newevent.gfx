@@ -1,0 +1,969 @@
+spriteTypes = {	
+
+	#########ニュース・イベント用の定義###############
+	spriteType = {
+		name = "GFX_news_marina"
+		texturefile = "gfx/event_pictures/news_marina.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_news_event_sik1"
+		texturefile = "gfx/event_pictures/news_event_sik1.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_biim_event"
+		texturefile = "gfx/event_pictures/biimevent.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_ixabata_event"
+		texturefile = "gfx/event_pictures/ixabata_event.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_nyn_event"
+		texturefile = "gfx/event_pictures/nyn_event.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_nyn_event2"
+		texturefile = "gfx/event_pictures/nyn_event2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_ndk_news"
+		texturefile = "gfx/event_pictures/ndk_news.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_sik1"
+		texturefile = "gfx/event_pictures/news_event_sik1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_sik2"
+		texturefile = "gfx/event_pictures/news_event_sik2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_jyunko"
+		texturefile = "gfx/event_pictures/news_event_jyunko.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_jyunko1"
+		texturefile = "gfx/event_pictures/news_event_jyunko1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_jyunko2"
+		texturefile = "gfx/event_pictures/news_event_jyunko2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_jyunko3"
+		texturefile = "gfx/event_pictures/news_event_jyunko3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_jyunko4"
+		texturefile = "gfx/event_pictures/news_event_jyunko4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_peace"
+		texturefile = "gfx/event_pictures/news_event_peace.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_hent"
+		texturefile = "gfx/event_pictures/news_event_hent.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_pnk_event"
+		texturefile = "gfx/event_pictures/pnk_event.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_yaju"
+		texturefile = "gfx/event_pictures/yaju.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_ruder_event"
+		texturefile = "gfx/event_pictures/ruder_event.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_gusya"
+		texturefile = "gfx/event_pictures/event_gusya.dds"
+	}
+	spriteType = {
+		name = "GFX_event_majyutushi"
+		texturefile = "gfx/event_pictures/event_majyutushi.dds"
+	}
+	spriteType = {
+		name = "GFX_event_mekyoukou"
+		texturefile = "gfx/event_pictures/event_mekyoukou.dds"
+	}
+	spriteType = {
+		name = "GFX_event_jyotei"
+		texturefile = "gfx/event_pictures/event_jyotei.dds"
+	}
+	spriteType = {
+		name = "GFX_event_koutei"
+		texturefile = "gfx/event_pictures/event_koutei.dds"
+	}
+	spriteType = {
+		name = "GFX_event_kyoukou"
+		texturefile = "gfx/event_pictures/event_kyoukou.dds"
+	}
+	spriteType = {
+		name = "GFX_event_renai"
+		texturefile = "gfx/event_pictures/event_renai.dds"
+	}
+	spriteType = {
+		name = "GFX_event_sensya"
+		texturefile = "gfx/event_pictures/event_sensya.dds"
+	}
+	spriteType = {
+		name = "GFX_event_gouki"
+		texturefile = "gfx/event_pictures/event_gouki.dds"
+	}
+	spriteType = {
+		name = "GFX_event_injya"
+		texturefile = "gfx/event_pictures/event_injya.dds"
+	}
+	spriteType = {
+		name = "GFX_event_unmei"
+		texturefile = "gfx/event_pictures/event_unmei.dds"
+	}
+	spriteType = {
+		name = "GFX_event_seigi"
+		texturefile = "gfx/event_pictures/event_seigi.dds"
+	}
+	spriteType = {
+		name = "GFX_event_keishisya"
+		texturefile = "gfx/event_pictures/event_keishisya.dds"
+	}
+	spriteType = {
+		name = "GFX_event_shiniggami"
+		texturefile = "gfx/event_pictures/event_shiniggami.dds"
+	}
+	spriteType = {
+		name = "GFX_event_sessei"
+		texturefile = "gfx/event_pictures/event_sessei.dds"
+	}
+	spriteType = {
+		name = "GFX_event_akuma"
+		texturefile = "gfx/event_pictures/event_akuma.dds"
+	}
+	spriteType = {
+		name = "GFX_event_tou"
+		texturefile = "gfx/event_pictures/event_tou.dds"
+	}
+	spriteType = {
+		name = "GFX_event_hoshi"
+		texturefile = "gfx/event_pictures/event_hoshi.dds"
+	}
+	spriteType = {
+		name = "GFX_event_tuki"
+		texturefile = "gfx/event_pictures/event_tuki.dds"
+	}
+	spriteType = {
+		name = "GFX_event_sun"
+		texturefile = "gfx/event_pictures/event_sun.dds"
+	}
+	spriteType = {
+		name = "GFX_event_sinpan"
+		texturefile = "gfx/event_pictures/event_sinpan.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_ok1"
+		texturefile = "gfx/event_pictures/event_syamu_ok1.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_ok2"
+		texturefile = "gfx/event_pictures/event_syamu_ok2.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_ok3"
+		texturefile = "gfx/event_pictures/event_syamu_ok3.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_ok4"
+		texturefile = "gfx/event_pictures/event_syamu_ok4.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_ok5"
+		texturefile = "gfx/event_pictures/event_syamu_ok5.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_ok6"
+		texturefile = "gfx/event_pictures/event_syamu_ok6.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_ok7"
+		texturefile = "gfx/event_pictures/event_syamu_ok7.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_ok8"
+		texturefile = "gfx/event_pictures/event_syamu_ok8.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_ok9"
+		texturefile = "gfx/event_pictures/event_syamu_ok9.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_ok10"
+		texturefile = "gfx/event_pictures/event_syamu_ok10.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_start"
+		texturefile = "gfx/event_pictures/event_syamu_start.dds"
+	}
+	spriteType = {
+		name = "GFX_event_syamu_bad1"
+		texturefile = "gfx/event_pictures/event_syamu_bad1.dds"
+	}
+	spriteType = {
+		name = "GFX_event_noimage"
+		texturefile = "gfx/event_pictures/event_noimage.dds"
+	}
+	spriteType = {
+		name = "GFX_event_jyunko"
+		texturefile = "gfx/event_pictures/event_jyunko.dds"
+	}
+	spriteType = {
+		name = "GFX_event_udkkill"
+		texturefile = "gfx/event_pictures/event_udkkill.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_gatya"
+		texturefile = "gfx/event_pictures/event_gatya.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kouken1"
+		texturefile = "gfx/event_pictures/event_kouken1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kouken2"
+		texturefile = "gfx/event_pictures/event_kouken2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kouken3"
+		texturefile = "gfx/event_pictures/event_kouken3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kouken4"
+		texturefile = "gfx/event_pictures/event_kouken4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kouken5"
+		texturefile = "gfx/event_pictures/event_kouken5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kouken6"
+		texturefile = "gfx/event_pictures/event_kouken6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kouken7"
+		texturefile = "gfx/event_pictures/event_kouken7.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kouken8"
+		texturefile = "gfx/event_pictures/event_kouken8.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kouken9"
+		texturefile = "gfx/event_pictures/event_kouken9.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_kouken10"
+		texturefile = "gfx/event_pictures/event_kouken10.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_usa1"
+		texturefile = "gfx/event_pictures/event_usa1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_shinki"
+		texturefile = "gfx/event_pictures/event_shinki.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_mm"
+		texturefile = "gfx/event_pictures/event_mm.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_heka1"
+		texturefile = "gfx/event_pictures/event_heka1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_heka2"
+		texturefile = "gfx/event_pictures/event_heka2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_crown"
+		texturefile = "gfx/event_pictures/event_crown.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_aki"
+		texturefile = "gfx/event_pictures/event_aki.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_natsu"
+		texturefile = "gfx/event_pictures/event_natsu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_huyu"
+		texturefile = "gfx/event_pictures/event_huyu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_haru"
+		texturefile = "gfx/event_pictures/event_haru.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_okina2"
+		texturefile = "gfx/event_pictures/event_okina2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_junpei"
+		texturefile = "gfx/event_pictures/event_junpei.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_vvan"
+		texturefile = "gfx/event_pictures/event_vvan.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_jkm1"
+		texturefile = "gfx/event_pictures/event_jkm1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_hzn1"
+		texturefile = "gfx/event_pictures/event_hzn1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_azs1"
+		texturefile = "gfx/event_pictures/event_azs1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_azs2"
+		texturefile = "gfx/event_pictures/event_azs2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_azs3"
+		texturefile = "gfx/event_pictures/event_azs3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_azs4"
+		texturefile = "gfx/event_pictures/event_azs4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_mz1"
+		texturefile = "gfx/event_pictures/event_mz1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_mz2"
+		texturefile = "gfx/event_pictures/event_mz2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_mz3"
+		texturefile = "gfx/event_pictures/event_mz3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_mz4"
+		texturefile = "gfx/event_pictures/event_mz4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_junko"
+		texturefile = "gfx/event_pictures/event_alc_cooking_junko.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_niku"
+		texturefile = "gfx/event_pictures/event_alc_cooking_niku.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_syokuzai"
+		texturefile = "gfx/event_pictures/event_alc_cooking_syokuzai.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_alc"
+		texturefile = "gfx/event_pictures/event_alc_cooking_alc.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_alc2"
+		texturefile = "gfx/event_pictures/event_alc_cooking_alc2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_musso"
+		texturefile = "gfx/event_pictures/event_alc_cooking_musso.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_musso2"
+		texturefile = "gfx/event_pictures/event_alc_cooking_musso2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai1"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai2"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai3"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai4"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai5"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai6"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai7"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai7.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai8"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai8.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai9"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai9.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai10"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai10.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai11"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai12.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai12"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai12.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai13"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai13.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_yowai14"
+		texturefile = "gfx/event_pictures/event_alc_cooking_yowai14.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu1"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu2"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu3"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu4"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu5"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu6"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu7"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu7.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu8"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu8.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu9"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu9.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu10"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu10.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu11"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu11.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu12"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu12.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu13"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu13.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_hutuu14"
+		texturefile = "gfx/event_pictures/event_alc_cooking_hutuu14.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_tsuyoi1"
+		texturefile = "gfx/event_pictures/event_alc_cooking_tsuyoi1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_tsuyoi2"
+		texturefile = "gfx/event_pictures/event_alc_cooking_tsuyoi2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_tsuyoi3"
+		texturefile = "gfx/event_pictures/event_alc_cooking_tsuyoi3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_tsuyoi4"
+		texturefile = "gfx/event_pictures/event_alc_cooking_tsuyoi4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_tsuyoi5"
+		texturefile = "gfx/event_pictures/event_alc_cooking_tsuyoi5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_tsuyoi6"
+		texturefile = "gfx/event_pictures/event_alc_cooking_tsuyoi6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_tsuyoi7"
+		texturefile = "gfx/event_pictures/event_alc_cooking_tsuyoi7.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_tsuyoi8"
+		texturefile = "gfx/event_pictures/event_alc_cooking_tsuyoi8.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_tsuyoi9"
+		texturefile = "gfx/event_pictures/event_alc_cooking_tsuyoi9.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_tsuyoi10"
+		texturefile = "gfx/event_pictures/event_alc_cooking_tsuyoi10.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_saikyou1"
+		texturefile = "gfx/event_pictures/event_alc_cooking_saikyou1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_saikyou2"
+		texturefile = "gfx/event_pictures/event_alc_cooking_saikyou2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_saikyou3"
+		texturefile = "gfx/event_pictures/event_alc_cooking_saikyou3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_saikyou4"
+		texturefile = "gfx/event_pictures/event_alc_cooking_saikyou4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_alc_cooking_saikyou5"
+		texturefile = "gfx/event_pictures/event_alc_cooking_saikyou5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_eng_project1"
+		texturefile = "gfx/event_pictures/event_eng_project1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_baji"
+		texturefile = "gfx/event_pictures/event_baji.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_takarabako"
+		texturefile = "gfx/event_pictures/event_takarabako.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_tan_astk"
+		texturefile = "gfx/event_pictures/event_tan_astk.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_King_Zog"
+		texturefile = "gfx/event_pictures/event_King_Zog.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_ri"
+		texturefile = "gfx/event_pictures/event_ri.dds"
+	}
+	
+	
+	
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_event_eng_project2"
+		texturefile = "gfx/leaders/Europe/Portrait_Europe_Generic_3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_ENG_scout_collection"
+		texturefile = "gfx/interface/ENG_scout_collection.dds"
+	}
+	
+	#ニュース
+	
+	spriteType = {
+		name = "GFX_news_event_olympics_1940"
+		texturefile = "gfx/event_pictures/news_event_olympics_1940.dds"
+	}
+	spriteType = {
+		name = "GFX_hsi_event"
+		texturefile = "gfx/event_pictures/hsi_event.dds"
+	}
+	spriteType = {
+		name = "GFX_hsi_event2"
+		texturefile = "gfx/event_pictures/hsi_event2.dds"
+	}
+	spriteType = {
+		name = "GFX_marinas"
+		texturefile = "gfx/event_pictures/marinas.dds"
+	}
+	spriteType = {
+		name = "GFX_honobono"
+		texturefile = "gfx/event_pictures/honobono.dds"
+	}
+	spriteType = {
+		name = "GFX_voicedrama"
+		texturefile = "gfx/event_pictures/voicedrama.dds"
+	}
+	spriteType = {
+		name = "GFX_news_inyume1"
+		texturefile = "gfx/event_pictures/news_inyume1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_inyume2"
+		texturefile = "gfx/event_pictures/news_inyume2.dds"
+	}
+	spriteType = {
+		name = "GFX_news_sz1"
+		texturefile = "gfx/event_pictures/news_sz1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_re1"
+		texturefile = "gfx/event_pictures/news_re1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_swi1"
+		texturefile = "gfx/event_pictures/news_swi1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_cze1"
+		texturefile = "gfx/event_pictures/news_cze1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_ita1"
+		texturefile = "gfx/event_pictures/news_ita1.dds"
+	}
+	spriteType = {
+		name = "GFX_inyume"
+		texturefile = "gfx/event_pictures/inyume.dds"
+	}
+	spriteType = {
+		name = "GFX_news_inyume3"
+		texturefile = "gfx/event_pictures/news_inyume3.dds"
+	}
+	spriteType = {
+		name = "GFX_news_rein"
+		texturefile = "gfx/event_pictures/news_rein.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_world_vs_por"
+		texturefile = "gfx/event_pictures/news_event_world_vs_por.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_szjinei"
+		texturefile = "gfx/event_pictures/news_event_szjinei.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_GERvsSOV"
+		texturefile = "gfx/event_pictures/news_event_GERvsSOV.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_TURvsISR"
+		texturefile = "gfx/event_pictures/news_event_TURvsISR.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_romrrn"
+		texturefile = "gfx/event_pictures/news_event_romrrn.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_jap1"
+		texturefile = "gfx/event_pictures/news_event_jap1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_bnkrg1"
+		texturefile = "gfx/event_pictures/news_event_bnkrg1.dds"
+	}
+	
+	
+	spriteType = {
+		name = "GFX_news_event_itteneng"
+		texturefile = "gfx/event_pictures/news_event_itteneng.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ittenfra"
+		texturefile = "gfx/event_pictures/news_event_ittenfra.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ittensov"
+		texturefile = "gfx/event_pictures/news_event_ittensov.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ittenjap"
+		texturefile = "gfx/event_pictures/news_event_ittenjap.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ittenita"
+		texturefile = "gfx/event_pictures/news_event_ittenita.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ittenusa"
+		texturefile = "gfx/event_pictures/news_event_ittenusa.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ittenger"
+		texturefile = "gfx/event_pictures/news_event_ittenger.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ittenbra"
+		texturefile = "gfx/event_pictures/news_event_ittenbra.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ittenchi"
+		texturefile = "gfx/event_pictures/news_event_ittenchi.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ittenprc"
+		texturefile = "gfx/event_pictures/news_event_ittenprc.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ittenbnk"
+		texturefile = "gfx/event_pictures/news_event_ittenbnk.dds"
+	}
+	
+	
+	spriteType = {
+		name = "GFX_news_event_szjoker"
+		texturefile = "gfx/event_pictures/news_event_szjoker.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_uso"
+		texturefile = "gfx/event_pictures/news_event_uso.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_biim"
+		texturefile = "gfx/event_pictures/news_event_biim.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_bra_usa1"
+		texturefile = "gfx/event_pictures/news_event_bra_usa1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_gyuukomu"
+		texturefile = "gfx/event_pictures/news_event_gyuukomu.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_rrm1"
+		texturefile = "gfx/event_pictures/news_event_rrm1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_rrm2"
+		texturefile = "gfx/event_pictures/news_event_rrm2.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ri1"
+		texturefile = "gfx/event_pictures/news_event_ri1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ri2"
+		texturefile = "gfx/event_pictures/news_event_ri2.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_joker1"
+		texturefile = "gfx/event_pictures/news_event_joker1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_usa1"
+		texturefile = "gfx/event_pictures/news_event_usa1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_okina"
+		texturefile = "gfx/event_pictures/news_event_okina.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_okina2"
+		texturefile = "gfx/event_pictures/news_event_okina2.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_okina3"
+		texturefile = "gfx/event_pictures/news_event_okina3.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_marina"
+		texturefile = "gfx/event_pictures/news_event_marina.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_marina2"
+		texturefile = "gfx/event_pictures/news_event_marina2.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_udkkill"
+		texturefile = "gfx/event_pictures/news_event_udkkill.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_chivsprc"
+		texturefile = "gfx/event_pictures/news_event_chivsprc.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_chivsprc2"
+		texturefile = "gfx/event_pictures/news_event_chivsprc2.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_hzn1"
+		texturefile = "gfx/event_pictures/news_event_hzn1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_den_1"
+		texturefile = "gfx/event_pictures/news_event_den_1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_den_2"
+		texturefile = "gfx/event_pictures/news_event_den_2.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_gaba"
+		texturefile = "gfx/event_pictures/news_event_gaba.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_bnkrg2"
+		texturefile = "gfx/event_pictures/news_event_bnkrg2.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_tan_astk"
+		texturefile = "gfx/event_pictures/news_event_tan_astk.dds"
+	}
+	########
+	spriteType = {
+		name = "GFX_swi_event"
+		texturefile = "gfx/event_pictures/swi_event.dds"
+	}
+	spriteType = {
+		name = "GFX_swi_event2"
+		texturefile = "gfx/event_pictures/swi_event2.dds"
+	}
+	spriteType = {
+		name = "GFX_swi_event3"
+		texturefile = "gfx/event_pictures/swi_event3.dds"
+	}
+	spriteType = {
+		name = "GFX_xmas_event"
+		texturefile = "gfx/event_pictures/xmas_event.dds"
+	}
+}

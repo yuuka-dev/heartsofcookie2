@@ -1,0 +1,43 @@
+ai_historical_focus_list_RAJ = {
+	ai_national_focuses = {
+		ymn_1
+		ymn_2
+		ymn_3
+		ymn_4
+		ymn_5
+		ymn_9
+		ymn_10
+		ymn_n1
+		ymn_n2
+		ymn_n6
+		ymn_n11
+		ymn_n12
+		#
+		ymn_n13#対中国
+		ymn_n14
+		ymn_n16
+		ymn_n30
+		ymn_n31
+		ymn_n32
+		ymn_n33
+		ymn_n37
+		ymn_n34
+		ymn_n36
+		ymn_n38
+		#
+		komugiko_1
+		komugiko_2
+		komugiko_3
+		komugiko_4
+		komugiko_5
+		komugiko_6
+		komugiko_7
+		komugiko_8
+		shisou_1
+		shisou_2
+		shisou_4
+		shisou_5
+		shisou_7
+		shisou_8
+	}
+}

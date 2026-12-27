@@ -1,0 +1,339 @@
+﻿l_japanese:
+ kouken.1.t:0 "我が国は[From.GetFactionName]に大きく貢献した！"
+ kouken.1.d:0 "[From.GetFactionName]加盟国一同はあなたを認めている"
+ kouken.1.a:0 "やったぜ。"
+ kouken.2.t:0 "我が国は[From.GetFactionName]にさらなる貢献をした！"
+ kouken.2.d:0 "[From.GetFactionName]加盟国一同はあなたをこの戦争におけるキーマンだと思っている"
+ kouken.2.a:0 "やったぜ。"
+ kouken.3.t:0 "我が国は[From.GetFactionName]に多大なる貢献をした！"
+ kouken.3.d:0 "[From.GetFactionName]加盟国一同はあなたを歴史上類を見ない偉大なる国家だと認めている"
+ kouken.3.a:0 "やったぜ。"
+ kouken.4.t:0 "我が国は[From.GetFactionName]規格外の貢献をした！"
+ kouken.4.d:0 "[From.GetFactionName]加盟国一同はあなたこそがこの陣営を引っ張っていくべきだと思っている"
+ kouken.4.a:0 "やったぜ。"
+ kouken.5.t:0 "我が国は[From.GetFactionName]に貢献し、そして敵対国をありえないほどに叩き潰した"
+ kouken.5.d:0 "[From.GetFactionName]加盟国一同はあなたを味方に引き入れてよかったと思い、同時に敵にまわさなくて本当によかったと思った。"
+ kouken.5.a:0 "我はメシア、この世界を粛清する"
+ #
+ kouken.6.t:0 "我が国は[From.GetFactionName]の盟主として意地を見せた！"
+ kouken.6.d:0 "[From.GetFactionName]加盟国一同はあなたを認めている"
+ kouken.6.a:0 "次行こうぜ"
+ kouken.7.t:0 "我が国は[From.GetFactionName]の盟主として味方を引っ張った！"
+ kouken.7.d:0 "[From.GetFactionName]加盟国一同はあなたを信頼している"
+ kouken.7.a:0 "次行こうぜ"
+ kouken.8.t:0 "我が国は[From.GetFactionName]の盟主として力を見せつけた！"
+ kouken.8.d:0 "[From.GetFactionName]加盟国一同はあなたに味方すれば怖いものはいないと思っている"
+ kouken.8.a:0 "次行こうぜ"
+ kouken.9.t:0 "我が国は[From.GetFactionName]の盟主として圧倒的な力を見せつけた！"
+ kouken.9.d:0 "[From.GetFactionName]加盟国一同はもはやあなたに恐怖を感じている"
+ kouken.9.a:0 "次行こうぜ"
+ kouken.10.t:0 "我が国は[From.GetFactionName]の盟主として敵対国にあり得ないほどの損害を与えた"
+ kouken.10.d:0 "[From.GetFactionName]はもはや神の領域に達している"
+ kouken.10.a:0 "我はメシア、この世界を粛清する"
+ #
+ #
+ #
+ #
+ #
+ #
+ #
+ #UNIT_NAME
+ #
+ category_hoc_unit:0 "固有兵科"
+ #ENG
+ hensyuusya_infantry:0 "編集者"
+ hensyuusya:0 "編集者"
+ hensyuusya_infantry2:0 "プロットマスター"
+ hensyuusya2:0 "プロットマスター"
+ eng_artillery:0 "あさこ爆裂砲兵"
+ eng_art:0 "あさこ爆裂砲兵"
+ #ITA
+ alcpene_infantry:0 "アリスピーニ"
+ alcpene:0 "アリスピーニ"
+ ita_anti_air_armor:0 "ふわふわうさぎちゃん"
+ ita_antiair:0 "ふわふわうさぎちゃん"
+ ita_artillery:0 "ICG式爆撃砲"
+ ita_art:0 "ICG式爆撃砲"
+ #GER
+ iwana_armor:0 "魔導機甲兵"
+ iwana:0 "魔導機甲兵"
+ motorized_ger_infantry:0 "魔導突撃兵"
+ motorized_ger:0 "魔導突撃兵"
+ motorized_ger_infantry2:0 "第187イワナチス兵"
+ motorized_ger2:0 "第187イワナチス兵"
+ azs_infantry:0 "からくり兵"
+ azs_inf:0 "からくり兵"
+ azs_infantry2:0 "キラーマジンガ"
+ azs_inf2:0 "キラーマジンガ"
+ #SOV
+ shago_armor:0 "シャゴホッド核搭載戦車"
+ shagohod:0 "シャゴホッド核搭載戦車"
+ kouhuku_infantry:0 "幸福安心委員会"
+ kouhuku:0 "幸福安心委員会"
+ sov_infantry:0 "人民突撃兵"
+ sov_inf:0 "人民突撃兵"
+ sov_amphibious_tank_tt:0 "SNNNドルフィン両用戦車"
+ sov_amphibious_tank:0 "SNNNドルフィン両用戦車"
+ #CHI_PRC
+ chi_prc_infantry:0 "中華決死突撃兵"
+ chi_inf:0 "中華決死突撃兵"
+ chi_infantry:0 "悪椎弩ウェイター"
+ chi_inf2:0 "悪椎弩ウェイター"
+ prc_infantry:0 "奥多摩メガ盛りつゆだく兵"
+ prc_inf:0 "奥多摩メガ盛りつゆだく兵"
+ prc_infantry2:0 "ESK切り込み隊長"
+ prc_inf2:0 "ESK切り込み隊長"
+ #JAP
+ jap_infantry:0 "野獣号聯隊"
+ jap_inf:0 "野獣号聯隊"
+ jap_cavalry:0 "武田騎馬隊(淫夢)"
+ jap_cav:0 "武田騎馬隊(淫夢)"
+ jap_armor:0 "屋台型軽戦車"
+ jap_tank:0 "屋台型軽戦車"
+ #FRA
+ fra_infantry:0 "BB女優"
+ fra_inf:0 "BB女優"
+ fra_infantry2:0 "軍楽隊"
+ fra_inf2:0 "軍楽隊"
+ fra_artillery:0 "てゐ式256連複合砲"
+ fra_art:0 "てゐ式256連複合砲"
+ #RAJ
+ ymn_infantry:0 "ウレサセバトミサタ民"
+ ymn_inf:0 "ウレサセバトミサタ民"
+ ymn_infantry2:0 "装甲化ウレサセバ民"
+ ymn_inf2:0 "装甲化ウレサセバ民"
+ #CAN
+ can_infantry:0 "超重YZY歩兵"
+ can_inf:0 "超重YZY歩兵"
+ #AUS
+ aus_infantry:0 "狩猟狙撃兵"
+ aus_inf:0 "狩猟狙撃兵"
+ #MAL
+ mal_infantry:0 "浄化警備隊"
+ mal_inf:0 "浄化警備隊"
+ #USA
+ riba_armor:0 "リバティ・プライム"
+ riba:0 "リバティ・プライム"
+ usa_infantry:0 "レスリング突撃兵"
+ usa_inf:0 "レスリング突撃兵"
+ usa_infantry2:0 "レインボーアーミー"
+ usa_inf2:0 "レインボーアーミー"
+ usa_infantry3:0 "茂美"
+ usa_inf3:0 "茂美"
+ usa_artillery:0 "キャノン砲撃兵"
+ usa_art:0 "キャノン砲撃兵"
+ #BNK
+ bnk_infantry:0 "猫狩り隊"
+ bnk_inf:0 "猫狩り隊"
+ bnk_infantry2:0 "PSR風祝"
+ bnk_inf2:0 "PSR風祝"
+ bnk_infantry3:0 "NKNB秘密警察"
+ bnk_inf3:0 "NKNB秘密警察"
+ #BRA
+ bra_infantry:0 "正体不明"
+ bra_inf:0 "正体不明"
+ bra_infantry2:0 "AKNM二軍歩兵"
+ bra_inf2:0 "AKNM二軍歩兵"
+ bra_infantry3:0 "ラディッシュ=ノルデンフェルト"
+ bra_inf3:0 "ラディッシュ=ノルデンフェルト"
+ amazon_infantry:0 "アマゾネス"
+ amazon_inf:0 "アマゾネス"
+ #ROM
+ rom_infantry:0 "破壊者"
+ rom_inf:0 "破壊者"
+ rom_infantry2:0 "鉄衛団"
+ rom_inf2:0 "鉄衛団"
+ #POR
+ por_infantry:0 "空中核投下なでこ"
+ por_inf:0 "空中核投下なでこ"
+ #SIA
+ sia_infantry:0 "零人"
+ sia_inf:0 "零人"
+ sia_infantry2:0 "業人"
+ sia_inf2:0 "業人"
+ #TAN
+ tan_infantry:0 "ランナー"
+ tan_inf:0 "ランナー"
+ #FIN_JAP
+ karate_infantry:0 "迫真空手部員"
+ karate:0 "迫真空手部員"
+ karate_infantry2:0 "迫真空手部員"
+ karate_2:0 "迫真空手部員"
+ #TUR
+ tur_infantry:0 "SWW教信者"
+ tur_inf:0 "SWW教信者"
+ tur_infantry2:0 "＋⌒o⌒＋"
+ tur_inf2:0 "＋⌒o⌒＋"
+ tur_cavalry:0 "ハリボテエレジー"
+ tur_cav:0 "ハリボテエレジー"
+ tur_infantry3:0 "イェニチェリ"
+ tur_inf3:0 "イェニチェリ"
+ #ISR
+ isr_infantry:0 "GO教信者"
+ isr_inf:0 "GO教信者"
+ isr_infantry2:0 "エグゼクティブビリーバーズ"
+ isr_inf2:0 "エグゼクティブビリーバーズ"
+ isr_infantry3:0 "発狂信者"
+ isr_inf3:0 "発狂信者"
+ #SWE
+ swe_infantry:0 "カチコミ鉄砲玉"
+ swe_inf:0 "カチコミ鉄砲玉"
+ motorized_swe_infantry:0 "黒塗りの高級車"
+ motorized_swe:0 "黒塗りの高級車"
+ #HOL
+ remi_infantry:0 "不夜城♂レッド"
+ remi_inf:0 "不夜城♂レッド"
+ hol_artillery:0 "砲さくら"
+ hol_art:0 "砲さくら"
+ #VEN
+ ven_infantry:0 "暗黒生命体HSK"
+ ven_inf:0 "暗黒生命体HSK"
+ #RMRA_COUNTRY
+ sky_infantry:0 "完全で瀟洒な従者"
+ sky_inf:0 "完全で瀟洒な従者"
+ #BEL
+ bel_infantry:0 "荒ぶる1ルピー"
+ bel_inf:0 "荒ぶる1ルピー"
+ #CZE
+ cze_infantry:0 "sm22891037"
+ cze_inf:0 "sm22891037"
+ #MEX
+ mex_infantry:0 "アステカの護り"
+ mex_inf:0 "アステカの護り"
+ mex_infantry2:0 "戦象"
+ mex_inf2:0 "戦象"
+ #SWI
+ swi_infantry:0 "早口まこた"
+ swi_inf:0 "早口まこた"
+ #VIN
+ vin_infantry:0 "ディエンビエンフー"
+ vin_inf:0 "ディエンビエンフー"
+ #LUX
+ lux_infantry:0 "人民死神兵"
+ lux_inf:0 "人民死神兵"
+ #
+ #
+ #
+ #汎用兵科
+ hohei_infantry:0 "レッド・アクシード・マスケッター"
+ hohei_inf:0 "レッド・アクシード・マスケッター"
+ hohei_infantry2:0 "雑賀衆"
+ hohei_inf2:0 "雑賀衆"
+ hohei_infantry3:0 "アイアンナイト"
+ hohei_inf3:0 "アイアンナイト"
+ hohei_infantry4:0 "重装歩兵"
+ hohei_inf4:0 "重装歩兵"
+ hohei_infantry5:0 "アクシード魔法兵"
+ hohei_inf5:0 "アクシード魔法兵"
+ hohei_infantry6:0 "アクシードバトルメカ"
+ hohei_inf6:0 "アクシードバトルメカ"
+ hohei_infantry7:0 "禁忌の双子"
+ hohei_inf7:0 "禁忌の双子"
+ hohei_infantry8:0 "喘息少女"
+ hohei_inf8:0 "喘息少女"
+ hohei_infantry9:0 "リザードマン(淫夢)"
+ hohei_inf9:0 "リザードマン(淫夢)"
+ hohei_infantry10:0 "エイリアン(淫夢)"
+ hohei_inf10:0 "エイリアン(淫夢)"
+ hohei_infantry11:0 "バイキング"
+ hohei_inf11:0 "バイキング"
+ hohei_infantry12:0 "土方工兵"
+ hohei_inf12:0 "土方工兵"
+ #
+ sensya_infantry:0 "マシンファイター"
+ sensya_inf:0 "マシンファイター"
+ sensya_infantry2:0 "タンクハンター"
+ sensya_inf2:0 "タンクハンター"
+ sensya_infantry3:0 "ひとくちUFO"
+ sensya_inf3:0 "ひとくちUFO"
+ sensya_infantry4:0 "マジノガンダム"
+ sensya_inf4:0 "マジノガンダム"
+ sensya_infantry5:0 "天道機甲神話(淫夢)"
+ sensya_inf5:0 "天道機甲神話(淫夢)"
+ sensya_infantry6:0 "ダイダロス(淫夢)"
+ sensya_inf6:0 "ダイダロス(淫夢)"
+ sensya_infantry7:0 "カリョバトラー(淫夢)"
+ sensya_inf7:0 "カリョバトラー(淫夢)"
+ sensya_infantry8:0 "P114514-MONSTER"
+ sensya_inf8:0 "P114514-MONSTER"
+ sensya_infantry9:0 "U-シャーク(淫夢)"
+ sensya_inf9:0 "U-シャーク(淫夢)"
+ sensya_infantry10:0 "軍艦サウルス(淫夢)"
+ sensya_inf10:0 "軍艦サウルス(淫夢)"
+ sensya_infantry11:0 "化物ゆうひぃ"
+ sensya_inf11:0 "化物ゆうひぃ"
+ sensya_infantry12:0 "唯一神最終決戦兵器"
+ sensya_inf12:0 "唯一神最終決戦兵器"
+ #
+ inm_infantry:0 "剣兵淫夢くん"
+ inm_inf:0 "剣兵淫夢くん"
+ inm_infantry2:0 "槍兵淫夢くん"
+ inm_inf2:0 "槍兵淫夢くん"
+ inm_infantry3:0 "弓兵淫夢くん"
+ inm_inf3:0 "弓兵淫夢くん"
+ inm_infantry4:0 "赤魔術士淫夢くん"
+ inm_inf4:0 "赤魔術士淫夢くん"
+ inm_infantry5:0 "青魔術士淫夢くん"
+ inm_inf5:0 "青魔術士淫夢くん"
+ inm_infantry6:0 "黄魔術士淫夢くん"
+ inm_inf6:0 "黄魔術士淫夢くん"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ #EX UNIT
+ jnk_inf:0 "確実に戦場で殺すための兵"
+ jnk_arm:0 "戦場の極光"
+ #
+ pol_infantry:0 "死霊ホモガキ"
+ pol_inf:0 "死霊ホモガキ"
+ pol_infantry2:0 "死霊ホモガキ"
+ pol_inf2:0 "死霊ホモガキ"
+ pol_infantry3:0 "死霊ホモガキ"
+ pol_inf3:0 "死霊ホモガキ"
+ #
+ hent_infantry:0 "ファッションリーダー"
+ hent_inf:0 "ファッションリーダー"
+ hent_infantry2:0 "ファッションマスター"
+ hent_inf2:0 "ファッションマスター"
+ crown_infantry:0 "スピードスター"
+ crown_inf:0 "スピードスター"
+ crown_infantry2:0 "スピードマスター"
+ crown_inf2:0 "スピードマスター"
+ hent_infantry2:0 "ナチュナルスタイリスト"
+ #hent_inf2:0 "ナチュラルスタイリスト"
+ ger_infantry:0 "UDKの右腕達"
+ ger_inf:0 "UDKの右腕達"
+ ger_infantry2:0 "UDKの右腕達"
+ ger_inf2:0 "UDKの右腕達"
+ alcpene2_infantry:0 "怒りの日の奏者達"
+ alcpene2:0 "怒りの日の奏者達"
+ sov_infantry2:0 "国家保安総局"
+ sov_inf2:0 "国家保安総局"
+ jap_infantry2:0 "不死身の八百万伝説"
+ jap_inf2:0 "不死身の八百万伝説"
+ eng_infantry:0 "クイーンタイサオーダー"
+ eng_inf:0 "クイーンタイサオーダー"
+ fra_infantry3:0 "赤き英雄達"
+ fra_inf3:0 "赤き英雄達"
+ usa_inf4:0 "フリーダムウォーズ"
+ usa_infantry4:0 "フリーダムウォーズ"
+ usa_inf5:0 "フリーダムウォーズ"
+ usa_infantry5:0 "フリーダムウォーズ"
+ chi_infantry3:0 "中華決死龍撃隊"
+ chi_inf3:0 "中華決死龍撃隊"
+ bnk_infantry4:0 "禁忌の火炎術師"
+ bnk_inf4:0 "禁忌の火炎術師"
+ 
+ 
+ 
+ 
+ 
+ 
+ 

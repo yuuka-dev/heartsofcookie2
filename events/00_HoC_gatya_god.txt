@@ -1,0 +1,234 @@
+﻿add_namespace = h_gatya_god
+
+
+
+##############ガチャ始動############
+country_event = {
+	id = h_gatya_god.1
+	title = h_gatya_god.1.t
+	desc = h_gatya_god.1.d
+	picture = GFX_event_gatya_god
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_gatya.1.a
+		hidden_effect = {
+		
+			#sound_effect = "kamo-n"
+		
+			random_list = {
+						6 = { if = { limit = { NOT = { has_country_flag = tajiri } }
+								#set_country_flag = tajiri
+								country_event = { id = h_gatya.11 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.2 days = 1 } }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = nobunaga } }
+								#set_country_flag = nobunaga
+								country_event = { id = h_gatya.12 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.3 days = 1 } }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = tanya } }
+								#set_country_flag = tanya
+								country_event = { id = h_gatya.13 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.4 days = 1 } }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = heihe } }
+								#set_country_flag = heihe
+								country_event = { id = h_gatya.14 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.5 days = 1 } }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = ruder } }
+								#set_country_flag = ruder
+								country_event = { id = h_gatya.15 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.2 days = 1 } }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = hunasaka } }
+								#set_country_flag = hunasaka
+								country_event = { id = h_gatya.16 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.3 days = 1 } }
+							}
+						
+						6 = { if = { limit = { NOT = { has_country_flag = nasu } }
+								#set_country_flag = nasu
+								country_event = { id = h_gatya.25 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.4 days = 1 } }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = mannerheim } }
+								#set_country_flag = mannerheim
+								country_event = { id = h_gatya.26 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.5 days = 1 } }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = akira } }
+								#set_country_flag = akira
+								country_event = { id = h_gatya.27 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.2 days = 1 } }
+							}
+						
+						6 = { if = { limit = { NOT = { has_country_flag = bigboss } }
+								#set_country_flag = bigboss
+								country_event = { id = h_gatya.50 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.3 days = 1 } }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = napo } }
+								#set_country_flag = napo
+								country_event = { id = h_gatya.51 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.4 days = 1 } }
+							}
+						
+						6 = { if = { limit = { NOT = { has_country_flag = jkc } }
+								#set_country_flag = jkc
+								country_event = { id = h_gatya.52 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.5 days = 1 } }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = momotarou } }
+								#set_country_flag = momotarou
+								country_event = { id = h_gatya.53 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.2 days = 1 } }
+							}
+							
+						6 = { if = { limit = { NOT = { has_country_flag = yuujirou } }
+								#set_country_flag = yuujirou
+								country_event = { id = h_gatya.54 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya.3 days = 1 } }
+							}
+							#84%
+							
+							
+						1 = { if = { limit = { NOT = { has_country_flag = tougou } }
+								#set_country_flag = tougou
+								country_event = { id = h_gatya_n.11 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.2 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = hiretu } }
+								#set_country_flag = hiretu
+								country_event = { id = h_gatya_n.12 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.3 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = Horatio } }
+								#set_country_flag = Horatio
+								country_event = { id = h_gatya_n.100 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.4 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = hirahu } }
+								#set_country_flag = hirahu
+								country_event = { id = h_gatya_n.101 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.5 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = yoshitsune } }
+								#set_country_flag = yoshitsune
+								country_event = { id = h_gatya_n.102 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.2 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = syunshin } }
+								#set_country_flag = syunshin
+								country_event = { id = h_gatya_n.103 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.3 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = Francis } }
+								#set_country_flag = Francis
+								country_event = { id = h_gatya_n.104 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.4 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = per } }
+								#set_country_flag = per
+								country_event = { id = h_gatya_n.105 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.5 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = Vasco } }
+								#set_country_flag = Vasco
+								country_event = { id = h_gatya_n.106 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.2 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = leif } }
+								#set_country_flag = leif
+								country_event = { id = h_gatya_n.107 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.3 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = kisame } }
+								#set_country_flag = kisame
+								country_event = { id = h_gatya_n.108 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.4 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = akagi } }
+								#set_country_flag = akagi
+								country_event = { id = h_gatya_n.109 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.5 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = kaga } }
+								#set_country_flag = kaga
+								country_event = { id = h_gatya_n.110 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.2 days = 1 } }
+							}
+							
+						1 = { if = { limit = { NOT = { has_country_flag = kongou } }
+								#set_country_flag = kongou
+								country_event = { id = h_gatya_n.111 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.3 days = 1 } }
+							}
+							
+						2 = { if = { limit = { NOT = { has_country_flag = seiki } }
+								#set_country_flag = seiki
+								country_event = { id = h_gatya_n.112 days = 1 } 
+								}
+							else = { country_event = { id = h_gatya_n.4 days = 1 } }
+							}
+						
+						}
+					
+				
+				}
+				
+			}
+		
+}

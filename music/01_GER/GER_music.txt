@@ -1,0 +1,442 @@
+music_station = "GERsong"
+
+
+music = {
+	song = "ラインの守り神社"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			#tag = GER
+			has_war = no
+		}
+	}	
+}
+
+music = {
+	song = "LAB=01☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			#tag = GER
+			has_war = no
+		}
+	}	
+}
+
+music = {
+	song = "論理空軍"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			#tag = GER
+			has_war = no
+		}
+	}	
+}
+
+music = {
+	song = "パレード☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			#tag = GER
+			has_war = no
+		}
+	}	
+}
+
+music = {
+	song = "Erika"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			#tag = GER
+			has_war = no
+		}
+	}	
+}
+
+# 戦時 ####################
+
+music = {
+	song = "M3GAL6V4NIA"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+
+			has_war = yes
+		}	
+	}	
+}
+
+music = {
+	song = "星の器神社"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "B4UDK"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "ウヅキ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "Big Brother☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "黒白来航"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "さぁ、ちからみなぎる、おれが相手だ!"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "Big Brother☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+
+			has_war_with = SOV
+		}
+	}	
+}
+
+music = {
+	song = "Deltarune BIG SHOT"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "Unser Panzerdivision"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				
+			has_war_with = GER
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "朱に染むる夜宴"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "ウヅキ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				
+			has_war_with = GER
+			has_war = yes
+			GER = { surrender_progress > 0.75 }
+		}
+	}	
+}
+
+music = {
+	song = "Theme of phoebus"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+
+			has_war = yes
+		}
+	}	
+}
+
+music = {
+	song = "the Nightmare Diary"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+			has_completed_focus = GER_marina
+			has_war = yes
+		}
+	}	
+}
+
+
+music = {
+	song = "ラストオカルティズム～ 現し世の秘術師"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+			has_completed_focus = GER_marina
+			has_war = yes
+		}
+	}	
+}
+########GERvsSOV戦##################
+
+music = {
+	song = "怨魔の契り 閻魔の誓い"
+	
+	chance = {
+		modifier = {
+			factor = 20
+				#tag = GER
+		}		
+	}
+}
+
+
+music = {
+	song = "Devil Trigger"
+	
+	chance = {
+		modifier = {
+			factor = 20
+				#tag = GER
+
+		}		
+	}
+}
+
+
+
+music = {
+	song = "スマブラX　終点"
+	
+	chance = {
+		modifier = {
+			factor = 25
+				#tag = GER
+		}		
+	}
+}
+
+music = {
+	song = "BEAT NEW WORLD"
+	
+	chance = {
+		modifier = {
+			factor = 20
+			#tag = GER
+		}		
+	}
+}
+
+music = {
+	song = "Teminite-Spider"
+	
+	chance = {
+		modifier = {
+			factor = 20
+			#tag = GER
+		}			
+	}
+}
+
+music = {
+	song = "USAO Chariot"
+	
+	chance = {
+		modifier = {
+			factor = 20
+			#tag = GER
+		}		
+	}
+}
+
+
+
+music = {
+	song = "Highcharge Divolt☆"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+			#tag = GER
+		}
+	}	
+}
+
+
+music = {
+	song = "Kubotite Umainer"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+			OR = {
+				#tag = GER
+			}
+		}
+	}	
+}
+
+
+music = {
+	song = "クッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+			OR = {
+				#tag = GER
+			}
+		}
+	}	
+}
+
+
+
+
+music = {
+	song = "クッキーマウスマーチVSボッキーマウスマーチ"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+			#tag = GER
+		
+		}
+	}	
+}
+
+music = {
+	song = "ポケモン剣盾ジムリーダー戦"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+				#tag = GER
+		}
+	}	
+}
+
+
+
+music = {
+	song = "Mass Destruction"
+	
+	chance = {
+		modifier = {
+			factor = 20
+			has_war = yes
+			#tag = GER
+		}
+	}
+}
+
+music = {
+	song = "Its Going Down Now"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+			#tag = GER
+		}
+	}	
+}
+
+music = {
+	song = "Hard_Mode_Disbelief_Themes"
+	
+	chance = {
+		modifier = {
+			factor = 25
+			has_war = yes
+			#tag = GER
+		}
+	}	
+}		

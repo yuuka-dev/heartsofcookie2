@@ -1,0 +1,277 @@
+﻿division_template = {
+				name = "博霊秘密結社" 
+
+				regiments = {
+					sov_inf2 = { x = 0 y = 0 }
+					sov_inf2 = { x = 0 y = 1 }
+					sov_inf2 = { x = 0 y = 2 }
+					sov_inf2 = { x = 0 y = 3 }
+					sov_inf2 = { x = 0 y = 4 }
+					
+					sov_inf2 = { x = 1 y = 0 }
+					sov_inf2 = { x = 1 y = 1 }
+					sov_inf2 = { x = 1 y = 2 }
+					sov_inf2 = { x = 1 y = 3 }
+					sov_inf2 = { x = 1 y = 4 }
+					
+					sov_inf2 = { x = 2 y = 0 }
+					sov_inf2 = { x = 2 y = 1 }
+					sov_inf2 = { x = 2 y = 2 }
+					sov_inf2 = { x = 2 y = 3 }
+					sov_inf2 = { x = 2 y = 4 }
+					
+					sov_inf2 = { x = 3 y = 0 }
+					sov_inf2 = { x = 3 y = 1 }
+					sov_inf2 = { x = 3 y = 2 }
+					sov_inf2 = { x = 3 y = 3 }
+					sov_inf2 = { x = 3 y = 4 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+
+units = {
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "博霊秘密結社"
+		location = 8049
+		division_template = "博霊秘密結社"
+		start_experience_factor = 5
+	}
+}

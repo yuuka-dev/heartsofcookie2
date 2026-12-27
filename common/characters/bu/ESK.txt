@@ -1,0 +1,49 @@
+characters = {
+	ESK_ESK = {
+		name = ESK_ESK
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ESK/esk.dds"
+			}
+			army = {
+				large = "gfx/leaders/ESK/esk.dds"
+				small="gfx/interface/ideas/portrait_esk.dds"
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			traits = { esk }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { esk }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { esk }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { esk }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+
+		
+		field_marshal={
+			traits = { infantry_officer organizer }
+			skill = 82
+			attack_skill = 85
+			defense_skill = 71
+			planning_skill = 88
+			logistics_skill = 75
+		}
+	}
+}
+	

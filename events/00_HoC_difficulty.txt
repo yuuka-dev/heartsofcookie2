@@ -1,0 +1,900 @@
+﻿add_namespace = HoC_VeryHard
+
+
+
+
+
+
+#########ゲーム開始ベリーハード################
+country_event = {
+	id = HoC_VeryHard.1
+	title = HoC_VeryHard.1.t
+	desc = HoC_VeryHard.1.d
+	picture = GFX_news_event_marina_01
+	
+	hidden = yes
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	
+	option = { # OptionA
+		name = HoC_VeryHard.1.a
+			if = { limit = { GER = {is_ai = yes} }
+					GER = {
+					hidden_effect = {
+				kill_country_leader = yes }
+				create_country_leader = {
+				name = "UDK姉貴"
+				desc = ""
+				#picture = "udk_veryhard.dds"
+				picture = "GFX_udk"
+				expire = "1965.1.1"
+				ideology = nazism
+					traits = {
+							udk_veryhard
+					}
+				}
+										
+				
+										
+										
+
+				add_stability = 1
+				add_war_support = 1
+				add_political_power = 2000
+				set_research_slots = 8
+				
+				add_ideas = animal_fuck
+				add_ideas = busou
+				add_ideas = jpn_st
+				
+				add_ideas = azs_st
+				set_technology = { antitank1 = 1 } 
+
+							}
+				}
+				
+				
+		if = { limit = { SOV = {is_ai = yes} }
+					SOV = {
+					hidden_effect = {
+				kill_country_leader = yes }
+				create_country_leader = {
+				name = "KNN姉貴"
+				desc = ""
+				#picture = "knn_veryhard.dds"
+				picture = "GFX_knn"
+				expire = "1965.1.1"
+				ideology = stalinism
+					traits = {
+							knn_veryhard
+							}
+										}
+										
+										
+				
+				
+										
+										
+										
+
+				add_stability = 1
+				add_war_support = 1
+				add_political_power = 2000
+				set_research_slots = 8
+				
+				add_ideas = kougeki
+				add_ideas = busou
+				add_ideas = nue_idea
+				
+				add_ideas = ru_st
+				set_technology = { antitank1 = 1 }
+
+							}
+				}		
+				
+				
+				
+				
+		if = { limit = { ENG = {is_ai = yes} }
+				#complete_national_focus = ENG_tis8
+					ENG = {
+					hidden_effect = {
+				kill_country_leader = yes }
+				create_country_leader = {
+				name = "TIS姉貴"
+				desc = ""
+				#picture = "tis_veryhard.dds"
+				picture = "GFX_tis"
+				expire = "1965.1.1"
+				ideology = conservatism
+					traits = {
+							tis_veryhard
+							}
+										}
+										
+										
+				ENG_tis = { remove_unit_leader_role = yes }
+				
+
+				add_stability = 1
+				add_war_support = 1
+				add_political_power = 2000
+				set_research_slots = 8
+				
+				add_ideas = save_st
+				add_ideas = c_ok
+				add_ideas = nue_idea
+				
+				add_ideas = ru_st
+				set_technology = { antitank1 = 1 }
+							}
+				}		
+				
+				
+		if = { limit = { JAP = {is_ai = yes} }
+					JAP = {
+					hidden_effect = {
+				kill_country_leader = yes }
+				create_country_leader = {
+				name = "野獣先輩"
+				desc = ""
+				#picture = "yaju_veryhard.dds"
+				picture = "GFX_yaju2"
+				expire = "1965.1.1"
+				ideology = fascism_ideology
+					traits = {
+							yaju_veryhard yaju
+							}
+										}
+										
+										
+				JAP_YAJU = { remove_unit_leader_role = yes }
+				
+
+				add_stability = 1
+				add_war_support = 1
+				add_political_power = 2000
+				set_research_slots = 8
+				
+				add_ideas = busou
+				add_ideas = jpn_st
+				add_ideas = inmu_ok
+				
+				add_ideas = kmr_st
+				set_technology = { antitank1 = 1 }
+
+							}
+				}	
+
+
+		if = { limit = { USA = {is_ai = yes} }
+					USA = {
+					hidden_effect = {
+				kill_country_leader = yes }
+				create_country_leader = {
+				name = "ビリー・ヘリントン"
+				desc = ""
+				#picture = "aniki_veryhard.dds"
+				picture = "GFX_aniki"
+				expire = "1965.1.1"
+				ideology = liberalism
+					traits = {
+							aniki_veryhard
+							}
+										}
+										
+										
+				USA_ANIKI = { remove_unit_leader_role = yes }
+				
+				
+
+				add_stability = 1
+				add_war_support = 1
+				add_political_power = 2000
+				set_research_slots = 10
+				
+				add_ideas = save_st2
+				add_ideas = nuke_ok
+				add_ideas = re_ok
+				
+				add_ideas = btmn_st
+				set_technology = { antitank1 = 1 }
+				
+				
+					every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+										}
+						}
+					
+					
+					every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+					type = dockyard
+					level = 5
+					instant_build = yes
+										}
+						}
+					
+					every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+										}
+						}
+					
+				
+							}
+				}
+
+
+
+		if = { limit = { ITA = {is_ai = yes} }
+					ITA = {
+					hidden_effect = {
+				kill_country_leader = yes }
+				create_country_leader = {
+				name = "ALC"
+				desc = ""
+				#picture = "alc_veryhard.dds"
+				picture = "GFX_alc"
+				expire = "1965.1.1"
+				ideology = fascism_ideology
+					traits = {
+							alc_veryhard
+							}
+										}
+										
+										
+				ITA_ALC = { remove_unit_leader_role = yes }
+				
+
+				add_stability = 1
+				add_war_support = 1
+				add_political_power = 2000
+				set_research_slots = 8
+				
+				add_ideas = c_ok
+				add_ideas = animal_fuck
+				add_ideas = busou
+				
+				add_ideas = icg_st
+				set_technology = { antitank1 = 1 }
+
+							}
+				}
+
+
+
+		if = { limit = { FRA = {is_ai = yes} }
+					FRA = {
+					hidden_effect = {
+				kill_country_leader = yes }
+				create_country_leader = {
+				name = "HSI姉貴"
+				desc = ""
+				#picture = "hsi_veryhard.dds"
+				picture = "GFX_hsi"
+				expire = "1965.1.1"
+				ideology = socialism
+					traits = {
+							hsi_veryhard
+							}
+										}
+																		
+				add_stability = 1
+				add_war_support = 1
+				add_political_power = 2000
+				set_research_slots = 8
+				
+				add_ideas = save_st
+				add_ideas = save_st3
+				add_ideas = busou
+				
+				#add_ideas = ern_st
+				set_technology = { antitank1 = 1 }
+
+							}
+				
+				}
+				
+				
+				
+			if = { limit = { BRA = {is_ai = yes} }
+					BRA = {
+					hidden_effect = {
+				kill_country_leader = yes }
+				create_country_leader = {
+				name = "BRA_JOKER4"
+				desc = ""
+				#picture = "joker_veryhard.dds"
+				picture = "GFX_jokeraneki"
+				expire = "1965.1.1"
+				ideology = fascism_ideology
+					traits = {
+							bra_veryhard
+							}
+										}
+																		
+				add_stability = 1
+				add_war_support = 1
+				add_political_power = 2000
+				set_research_slots = 8
+				
+				add_ideas = save_st
+				add_ideas = save_st3
+				add_ideas = busou
+				
+				add_ideas = joker_st
+				set_technology = { antitank1 = 1 }
+
+							}
+				
+				}
+				
+				
+				
+			if = { limit = { BNK = {is_ai = yes} }
+					BNK = {
+					hidden_effect = {
+				kill_country_leader = yes }
+				create_country_leader = {
+				name = "BNKRG姉貴"
+				desc = ""
+				#picture = "joker_veryhard.dds"
+				picture = "GFX_bnkrg"
+				expire = "1965.1.1"
+				ideology = fascism_ideology
+					traits = {
+							bnk_veryhard
+							}
+										}
+																		
+				add_stability = 1
+				add_war_support = 1
+				add_political_power = 2000
+				set_research_slots = 8
+				
+				add_ideas = save_st
+				add_ideas = save_st3
+				add_ideas = busou
+				
+				add_ideas = sz_st
+				set_technology = { antitank1 = 1 }
+
+							}
+				
+				}
+				
+				
+				
+				
+				
+				
+				
+				
+			if = { limit = { TUR = {is_ai = yes} }
+					TUR = {
+					hidden_effect = {
+				kill_country_leader = yes }
+				create_country_leader = {
+				name = "SWK様"
+				desc = ""
+				#picture = "swkisgod.dds"
+				picture = "GFX_sww"
+				expire = "1965.1.1"
+				ideology = fascism_ideology
+					traits = {
+							swk_veryhard
+							}
+										}
+										
+									
+										
+				add_stability = 1
+				add_war_support = 1
+				add_political_power = 2000
+				set_research_slots = 8
+			
+				add_ideas = c_ok
+				add_ideas = animal_fuck
+				add_ideas = busou
+				
+				add_ideas = icg_st
+				set_technology = { antitank1 = 1 }
+
+							}
+				
+				}
+				
+				
+				
+				if = { limit = { ISR = {is_ai = yes} }
+					ISR = {
+					hidden_effect = {
+				kill_country_leader = yes }
+				create_country_leader = {
+				name = "ALISON"
+				desc = ""
+				#picture = "alison2.dds"
+				picture = "GFX_alison"
+				expire = "1965.1.1"
+				ideology = leninism
+					traits = {
+							alison_veryhard
+							}
+										}
+	
+				add_stability = 1
+				add_war_support = 1
+				add_political_power = 2000
+				set_research_slots = 8
+				
+				add_ideas = busou
+				add_ideas = jpn_st
+				add_ideas = inmu_ok
+				
+				#add_ideas = ern_st
+				set_technology = { antitank1 = 1 }
+
+							}
+				
+				}
+				
+				
+				
+				
+				
+
+			every_country = {
+					if = { limit = { is_ai = yes}
+					add_ideas = heiten#強化します
+						}
+					}
+
+
+
+
+
+
+
+
+
+			
+				
+				
+				
+				
+				
+			}
+			
+}
+
+
+
+
+
+
+	
+#########スペイン内戦に閉店を付ける################
+country_event = {
+	id = HoC_VeryHard.2
+	title = HoC_VeryHard.2.t
+	desc = HoC_VeryHardt.2.d
+	picture = GFX_news_event_marina_01
+
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	
+	trigger = {
+		SPR = { has_civil_war = yes }
+		difficulty > 3
+		difficulty < 5
+	}
+
+	mean_time_to_happen = {
+		days = 5
+	}
+	
+	option = { # OptionA
+		name = newevent.42.a
+		SPR = { add_ideas = heiten }
+		D01 = { add_ideas = heiten }
+			}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+#######ハード敵にプレゼント######################
+country_event = {
+	id = HoC_VeryHard.3
+	title = HoC_VeryHard.3.t
+	desc = HoC_VeryHard.3.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.1.a
+					if = {
+					limit = {
+					JAP = {controls_state = 282}
+					JAP = { is_ai = yes }
+					JAP = { has_war = NO }
+					JAP = { num_divisions < 100 }
+					}
+					JAP = { load_oob = HoC_jap_dif }
+					JAP = { load_oob = HoC_jap_dif }
+					}
+					
+					if = {
+					limit = {
+					ENG = {controls_state = 126}
+					ENG = { is_ai = yes }
+					ENG = { has_war = NO }
+					ENG = { num_divisions < 100 }
+					}
+					ENG = { load_oob = HoC_eng_dif }
+					ENG = { load_oob = HoC_eng_dif }
+					}
+					
+					if = {
+					limit = {
+					GER = {controls_state = 64}
+					GER = { is_ai = yes }
+					GER = { has_war = NO }
+					GER = { num_divisions < 100 }
+					}
+					GER = { load_oob = HoC_ger_dif }
+					GER = { load_oob = HoC_ger_dif }
+					}
+					
+					if = {
+					limit = {
+					SOV = {controls_state = 219}
+					SOV = { is_ai = yes }
+					SOV = { has_war = NO }
+					SOV = { num_divisions < 400 }
+					}
+					SOV = { load_oob = HoC_sov_dif }
+					SOV = { load_oob = HoC_sov_dif }
+					}
+					
+					if = {
+					limit = {
+					ITA = {controls_state = 2}
+					ITA = { is_ai = yes }
+					ITA = { num_divisions < 100 }
+					}
+					ITA = { load_oob = HoC_ita_dif }
+					ITA = { load_oob = HoC_ita_dif }
+					}
+					
+					if = {
+					limit = {
+					USA = {controls_state = 361}
+					USA = { is_ai = yes }
+					USA = { has_war = NO }
+					USA = { num_divisions < 100 }
+					}
+					USA = { load_oob = HoC_usa_dif }
+					USA = { load_oob = HoC_usa_dif }
+					}
+					
+					
+					if = {
+					limit = {
+					TUR = {controls_state = 49}
+					TUR = { is_ai = yes }
+					TUR = { has_war = NO }
+					TUR = { num_divisions < 100 }
+					}
+					TUR = { load_oob = HoC_tur_dif }
+					#TUR = { load_oob = HoC_tur_dif }
+					}
+					
+					
+					if = {
+					limit = {
+					ISR = {controls_state = 454}
+					ISR = { is_ai = yes }
+					ISR = { has_war = NO }
+					ISR = { num_divisions < 100 }
+					}
+					ISR = { load_oob = HoC_isr_dif }
+					#ISR = { load_oob = HoC_isr_dif }
+					}
+					
+					
+					
+					if = {
+					limit = {
+					FRA = {controls_state = 16}
+					FRA = { is_ai = yes }
+					FRA = { has_war = NO }
+					FRA = { num_divisions < 200 }
+					}
+					FRA = { load_oob = HoC_fra_dif }
+					FRA = { load_oob = HoC_fra_dif }
+					}
+					
+					if = {
+					limit = {
+					BRA = {controls_state = 500}
+					BRA = { is_ai = yes }
+					BRA = { has_war = NO }
+					BRA = { num_divisions < 200 }
+					}
+					BRA = { load_oob = itten_bra500 }
+					BRA = { load_oob = itten_bra500 }
+					}
+					
+					if = {
+					limit = {
+					BNK = {controls_state = 267}
+					BNK = { is_ai = yes }
+					BNK = { has_war = NO }
+					BNK = { num_divisions < 200 }
+					}
+					BNK = { load_oob = BNK_def }
+					}
+					
+					
+				}
+	}
+		
+		
+		
+		
+#######ベリーハード敵にプレゼント######################
+country_event = {
+	id = HoC_VeryHard.4
+	title = HoC_VeryHard.4.t
+	desc = HoC_VeryHard.4.d
+	picture = GFX_report_event_german_parade_paris
+	
+
+	hidden = yes
+	major = yes
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	######調整が必要なんだからね！！！#######
+	option = { # OptionA
+		name = finalattack.1.a
+					if = {
+					limit = {
+					JAP = {controls_state = 282}
+					JAP = { is_ai = yes }
+					JAP = { has_war = NO }
+					JAP = { num_divisions < 250 }
+					}
+					JAP = { load_oob = HoC_jap_dif }
+					JAP = { load_oob = HoC_jap_dif }
+					JAP = { load_oob = HoC_jap_dif }
+						random_list = {
+								50 = {
+										JAP = { load_oob = HoC_jap_dif }
+										}
+								50 = {
+										}
+										
+									}
+					}
+					
+					if = {
+					limit = {
+					ENG = {controls_state = 126}
+					ENG = { is_ai = yes }
+					ENG = { has_war = NO }
+					ENG = { num_divisions < 250 }
+					}
+					ENG = { load_oob = HoC_eng_dif }
+					ENG = { load_oob = HoC_eng_dif }
+								random_list = {
+								50 = {
+										ENG = { load_oob = HoC_eng_dif }
+										}
+								50 = {
+										}
+									}
+					}
+					
+					if = {
+					limit = {
+					GER = {controls_state = 64}
+					GER = { is_ai = yes }
+					GER = { has_war = NO }
+					GER = { num_divisions < 250 }
+					}
+					GER = { load_oob = HoC_ger_dif }
+					GER = { load_oob = HoC_ger_dif }
+					GER = { load_oob = HoC_ger_dif }
+					GER = { load_oob = HoC_ger_dif }
+								random_list = {
+								50 = {
+										GER = { load_oob = HoC_ger_dif }
+										}
+								50 = {
+										}		
+										
+									}
+					}
+					
+					if = {
+					limit = {
+					SOV = {controls_state = 219}
+					SOV = { is_ai = yes }
+					SOV = { has_war = NO }
+					SOV = { num_divisions < 250 }
+					}
+					SOV = { load_oob = HoC_sov_dif }
+					SOV = { load_oob = HoC_sov_dif }
+					SOV = { load_oob = HoC_sov_dif }
+					}
+					
+					if = {
+					limit = {
+					ITA = {controls_state = 2}
+					ITA = { is_ai = yes }
+					ITA = { num_divisions < 250 }
+					}
+					ITA = { load_oob = HoC_ita_dif }
+					ITA = { load_oob = HoC_ita_dif }
+					ITA = { load_oob = HoC_ita_dif }
+								random_list = {
+								50 = {
+										ITA = { load_oob = HoC_ita_dif }
+										}
+								50 = {
+										}
+									}
+					}
+					
+					if = {
+					limit = {
+					USA = {controls_state = 361}
+					USA = { is_ai = yes }
+					USA = { has_war = NO }
+					USA = { num_divisions < 250 }
+					}
+					USA = { load_oob = HoC_usa_dif }
+					USA = { load_oob = HoC_usa_dif }
+					USA = { load_oob = HoC_usa_dif }
+					}
+					
+					
+					if = {
+					limit = {
+					TUR = {controls_state = 49}
+					TUR = { is_ai = yes }
+					TUR = { has_war = NO }
+					TUR = { num_divisions < 100 }
+					}
+					TUR = { load_oob = HoC_tur_dif }
+					TUR = { load_oob = HoC_tur_dif }
+					#TUR = { load_oob = HoC_tur_dif }
+								#random_list = {
+								#50 = {
+								#		TUR = { load_oob = HoC_tur_dif }
+								#		TUR = { load_oob = HoC_tur_dif }
+								#		}
+								#50 = {
+								#		}
+								#	}
+					}
+					
+					
+					if = {
+					limit = {
+					ISR = {controls_state = 454}
+					ISR = { is_ai = yes }
+					ISR = { has_war = NO }
+					ISR = { num_divisions < 100 }
+					}
+					ISR = { load_oob = HoC_isr_dif }
+					ISR = { load_oob = HoC_isr_dif }
+					#ISR = { load_oob = HoC_isr_dif }
+								#random_list = {
+								#50 = {
+								#		ISR = { load_oob = HoC_isr_dif }
+								#		ISR = { load_oob = HoC_isr_dif }
+								#		}
+								#50 = {
+								#		}
+								#	}
+					}
+					
+					
+					if = {
+					limit = {
+					FRA = {controls_state = 16}
+					FRA = { is_ai = yes }
+					FRA = { has_war = NO }
+					FRA = { num_divisions < 200 }
+					}
+					FRA = { load_oob = HoC_fra_dif }
+								random_list = {
+								25 = {FRA = { load_oob = HoC_fra_dif }
+								FRA = { load_oob = HoC_fra_dif }
+								FRA = { load_oob = HoC_fra_dif }
+										}
+								75 = {
+										#FRA = { load_oob = HoC_fra_dif }
+										FRA = { load_oob = HoC_fra_dif }
+										FRA = { load_oob = HoC_fra_dif }
+										}
+									}
+					}
+					
+					if = {
+					limit = {
+					BRA = {controls_state = 500}
+					BRA = { is_ai = yes }
+					BRA = { has_war = NO }
+					BRA = { num_divisions < 200 }
+					}
+					BRA = { load_oob = itten_bra500 }
+					BRA = { load_oob = itten_bra500 }
+					BRA = { load_oob = itten_bra500 }
+					}
+					
+					
+					if = {
+					limit = {
+					BNK = {controls_state = 267}
+					BNK = { is_ai = yes }
+					BNK = { has_war = NO }
+					BNK = { num_divisions < 200 }
+					}
+					BNK = { load_oob = BNK_def }
+					BNK = { load_oob = BNK_def }
+					BNK = { load_oob = BNK_def }
+					}
+					
+					
+					
+					
+				}
+	}
+			
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,228 @@
+spriteTypes = {	
+
+
+
+############	JUNKO
+
+	spriteType = {
+		name = "GFX_JNK_cutin"
+		texturefile = "gfx/interface/cutin/JNK_cutin.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_JNK_cutin2"
+		texturefile = "gfx/interface/cutin/JNK_cutin2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_JNK_cutin3"
+		texturefile = "gfx/interface/cutin/JNK_cutin3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_JNK_cutin4"
+		texturefile = "gfx/interface/cutin/JNK_cutin4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_JNK_cutin_name"
+		texturefile = "gfx/interface/cutin/JNK_cutin_name.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_JNK_cutin_name2"
+		texturefile = "gfx/interface/cutin/JNK_cutin_name2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_JNK_cutin_name3"
+		texturefile = "gfx/interface/cutin/JNK_cutin_name3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_JNK_cutin_name4"
+		texturefile = "gfx/interface/cutin/JNK_cutin_name4.dds"
+	}
+	
+	
+	spriteType = {
+		name = "GFX_biim_result"
+		texturefile = "gfx/interface/cutin/biim_result.dds"
+	}
+	
+	
+############	HEKA
+
+	spriteType = {
+		name = "GFX_heka_cutin"
+		texturefile = "gfx/interface/cutin/heka_cutin.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_heka_cutin_name"
+		texturefile = "gfx/interface/cutin/heka_cutin_name.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_heka_cutin2"
+		texturefile = "gfx/interface/cutin/heka_cutin2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_heka_cutin_name2"
+		texturefile = "gfx/interface/cutin/heka_cutin_name2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_heka_cutin3"
+		texturefile = "gfx/interface/cutin/heka_cutin3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_heka_cutin_name3"
+		texturefile = "gfx/interface/cutin/heka_cutin_name3.dds"
+	}
+	
+	
+############	CROWN
+
+	spriteType = {
+		name = "GFX_crown_cutin"
+		texturefile = "gfx/interface/cutin/crown_cutin.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_crown_cutin_name"
+		texturefile = "gfx/interface/cutin/crown_cutin_name.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_crown_cutin2"
+		texturefile = "gfx/interface/cutin/crown_cutin2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_crown_cutin_name2"
+		texturefile = "gfx/interface/cutin/crown_cutin_name2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_crown_cutin3"
+		texturefile = "gfx/interface/cutin/crown_cutin3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_crown_cutin_name3"
+		texturefile = "gfx/interface/cutin/crown_cutin_name3.dds"
+	}
+	
+	
+############	OKINA
+
+	spriteType = {
+		name = "GFX_OKN_cutin"
+		texturefile = "gfx/interface/cutin/OKN_cutin.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin2"
+		texturefile = "gfx/interface/cutin/OKN_cutin2.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin3"
+		texturefile = "gfx/interface/cutin/OKN_cutin3.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin4"
+		texturefile = "gfx/interface/cutin/OKN_cutin4.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin5"
+		texturefile = "gfx/interface/cutin/OKN_cutin5.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin6"
+		texturefile = "gfx/interface/cutin/OKN_cutin6.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin7"
+		texturefile = "gfx/interface/cutin/OKN_cutin7.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin8"
+		texturefile = "gfx/interface/cutin/OKN_cutin8.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_OKN_cutin_name"
+		texturefile = "gfx/interface/cutin/OKN_cutin_name.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin_name2"
+		texturefile = "gfx/interface/cutin/OKN_cutin_name2.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin_name3"
+		texturefile = "gfx/interface/cutin/OKN_cutin_name3.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin_name4"
+		texturefile = "gfx/interface/cutin/OKN_cutin_name4.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin_name5"
+		texturefile = "gfx/interface/cutin/OKN_cutin_name5.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin_name6"
+		texturefile = "gfx/interface/cutin/OKN_cutin_name6.dds"
+	}
+	spriteType = {
+		name = "GFX_OKN_cutin_name7"
+		texturefile = "gfx/interface/cutin/OKN_cutin_name7.dds"
+	}
+	
+	
+############	SATOMAI
+
+	spriteType = {
+		name = "GFX_SATOMAI_cutin"
+		texturefile = "gfx/interface/cutin/SATOMAI_cutin.dds"
+	}
+	spriteType = {
+		name = "GFX_SATOMAI_cutin2"
+		texturefile = "gfx/interface/cutin/SATOMAI_cutin2.dds"
+	}
+
+	spriteType = {
+		name = "GFX_SATOMAI_cutin_name"
+		texturefile = "gfx/interface/cutin/SATOMAI_cutin_name.dds"
+	}
+	spriteType = {
+		name = "GFX_SATOMAI_cutin_name2"
+		texturefile = "gfx/interface/cutin/SATOMAI_cutin_name2.dds"
+	}	
+	
+	
+############	ITTEN CUTIN
+	
+	spriteType = {
+		name = "GFX_ITTENKOUSEI_cutin"
+		texturefile = "gfx/interface/cutin/ITTENKOUSEI.dds"
+	}
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_ITTEN_ITA_cutin"
+		texturefile = "gfx/interface/cutin/itten_ita.dds"
+	}
+
+
+
+	
+
+
+	
+
+}

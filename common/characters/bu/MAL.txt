@@ -1,0 +1,98 @@
+characters={
+	MAL_DIYUSI = {
+		name = MAL_DIYUSI
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MAL/diyusi.dds"
+			}
+			army = {
+				large = "gfx/leaders/MAL/diyusi.dds"
+				small="gfx/interface/ideas/portrait_diyusi.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { diyusi }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		field_marshal={
+			legacy_id=50008
+			traits = { 
+				offensive_doctrine
+				politically_connected
+			}
+			skill = 75
+			attack_skill = 81
+			defense_skill = 71
+			planning_skill = 75
+			logistics_skill = 77
+		}
+	}
+	MAL_NEL = {
+		name = MAL_NEL
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MAL/nel.dds"
+			}
+			army = {
+				large = "gfx/leaders/MAL/nel.dds"
+				small="gfx/interface/ideas/portrait_nel.dds"
+			}
+		}
+		field_marshal={
+			traits = { trickster brilliant_strategist panzer_leader armor_officer career_officer }
+			skill = 75
+			attack_skill = 58
+			defense_skill = 59
+			planning_skill = 85
+			logistics_skill = 83
+		}
+	}
+	MAL_onn_jaafar={
+		name="Onn Jaafar"
+		portraits={
+			civilian={
+				large="gfx/leaders/Asia/Portrait_Asia_Generic_democracy.dds"
+			}
+		}
+		
+	}
+	MAL_shenton_thomas={
+		name="Shenton Thomas"
+		portraits={
+			civilian={
+				large="GFX_portrait_malaya_shenton_thomas"
+			}
+		}
+		
+	}
+	MAL_lai_teck={
+		name="Lai Teck"
+		portraits={
+			civilian={
+				large="gfx/leaders/Asia/Portrait_Asia_Generic_1.dds"
+			}
+		}
+		
+	}
+	MAL_ibrahim_hj_yaacob={
+		name="Ibrahim Hj Yaacob"
+		portraits={
+			civilian={
+				large="gfx/leaders/Asia/Portrait_Asia_Generic_fascism.dds"
+			}
+		}
+		
+	}
+	MAL_winston_tyron={
+		name="Winston Tyron"
+		portraits={
+			civilian={
+				large="gfx/leaders/Asia/Portrait_Asia_Generic_3.dds"
+			}
+		}
+		
+	}
+}

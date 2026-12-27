@@ -1,0 +1,334 @@
+hoc_dicision = {
+	arg_chusha = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		
+		
+		allowed = {
+			always = no
+			#added through on_action
+		}
+		
+		
+		
+		available = {#使用するための条件
+		tag = ARG
+		OR = {
+		has_idea = chusha1
+		has_idea = chusha2
+		has_idea = chusha3
+			}
+		}
+		
+		
+		#visible = {#ディシジョンが見える条件
+		#tag = ARG
+		#OR = {
+		#has_idea = chusha1
+		#has_idea = chusha2
+		#has_idea = chusha3
+		#	}
+		#}
+		
+		
+		
+		#fire_only_once = yes
+		selectable_mission = yes
+		is_good = no
+		cost = chusha
+		days_mission_timeout = 90
+		
+		
+		timeout_effect = {
+			remove_ideas = chusha1
+			remove_ideas = chusha2
+			remove_ideas = chusha3
+			add_ideas = chusha_dead
+			#ARG = { remove_targeted_decision = arg_chusha }
+		}
+		
+		
+		complete_effect = {
+		add_to_variable = { var = chusha value = 30 }
+			if = {#1
+				limit = {
+					check_variable = { var = chusha value = 30 compare = equals }
+				}
+				#add_political_power = -50
+				add_ideas = chusha1
+				}
+				
+			if = {#2
+				limit = {
+					check_variable = { var = chusha value = 60 compare = equals }
+				}
+				#add_political_power = -75
+				add_ideas = chusha1
+				}	
+				
+			if = {#3
+				limit = {
+					check_variable = { var = chusha value = 90 compare = equals }
+				}
+				#add_political_power = -100
+				add_ideas = chusha1
+				}	
+				
+			if = {#4
+				limit = {
+					check_variable = { var = chusha value = 120 compare = equals }
+				}
+				#add_political_power = -125
+				add_ideas = chusha1
+				}	
+				
+			if = {#5
+				limit = {
+					check_variable = { var = chusha value = 150 compare = equals }
+				}
+				#add_political_power = -150
+				add_ideas = chusha1
+				}		
+				
+			if = {#6
+				limit = {
+					check_variable = { var = chusha value = 180 compare = equals }
+				}
+				#add_political_power = -175
+				remove_ideas = chusha1
+				add_ideas = chusha2
+				}
+			
+			if = {#7
+				limit = {
+					check_variable = { var = chusha value = 210 compare = equals }
+				}
+				#add_political_power = -200
+				#remove_ideas = chusha1
+				add_ideas = chusha2
+				}
+			
+			if = {#8
+				limit = {
+					check_variable = { var = chusha value = 240 compare = equals }
+				}
+				#add_political_power = -225
+				#remove_ideas = chusha1
+				add_ideas = chusha2
+				}
+			
+			if = {#9
+				limit = {
+					check_variable = { var = chusha value = 270 compare = equals }
+				}
+				#add_political_power = -250
+				#remove_ideas = chusha1
+				add_ideas = chusha2
+				}
+			
+			if = {#10
+				limit = {
+					check_variable = { var = chusha value = 300 compare = equals }
+				}
+				#add_political_power = -275
+				#remove_ideas = chusha1
+				add_ideas = chusha2
+				}
+			
+			
+			
+			if = {#11
+				limit = {
+					check_variable = { var = chusha value = 330 compare = equals }
+				}
+				#add_political_power = -300
+				#remove_ideas = chusha1
+				remove_ideas = chusha2
+				add_ideas = chusha3
+				}
+			
+			if = {#12~
+				limit = {
+					check_variable = { var = chusha value > 360 }
+				}
+				#add_political_power = -350
+				#remove_ideas = chusha1
+				#remove_ideas = chusha2
+				add_ideas = chusha3
+				}
+			
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	arg_chusha2 = {
+
+		icon = generic_prepare_civil_war
+		
+		
+		available = {#使用するための条件
+			
+		tag = ARG
+		has_idea = chusha_dead	
+		}
+
+		visible = {#ディシジョンが見える条件
+		tag = ARG
+		has_idea = chusha_dead
+		}
+		
+		fire_only_once = yes
+		cost = 75
+		
+		
+		
+		complete_effect = {
+		remove_ideas = chusha_dead
+		kill_country_leader = yes
+			set_politics = {
+				ruling_party = fascism
+			}
+			set_popularities = {
+					fascism = 100
+						}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	
+#	arg_chusha3 = {
+#
+#		icon = generic_prepare_civil_war
+#		
+#		
+#		available = {#使用するための条件
+#			
+#		tag = ARG
+#		has_idea = chusha_dead	
+#		}
+#
+#		visible = {#ディシジョンが見える条件
+#		tag = ARG
+#		has_idea = chusha_dead
+#		}
+#		
+#		fire_only_once = yes
+#		cost = 150
+#		
+#		
+#		
+#		complete_effect = {
+#		add_to_variable = { var = chusha value = 100 }
+#		add_ideas = chusha3
+#		remove_ideas = chusha_dead
+#		activate_targeted_decision = {
+#					target = ARG
+#					decision = arg_chusha
+#				}
+#		}
+#		
+#		ai_will_do = {
+#			factor = 0
+#		}
+#	}
+#	
+
+
+	arg_chusha_remove = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		
+		
+		allowed = {
+			original_tag = ARG
+		}
+		
+		
+		
+		available = {#使用するための条件
+		tag = ARG
+		OR = {
+		has_idea = chusha1
+		has_idea = chusha2
+		has_idea = chusha3
+			}
+		}
+		
+		
+		#visible = {#ディシジョンが見える条件
+		#tag = ARG
+		#OR = {
+		#has_idea = chusha1
+		#has_idea = chusha2
+		#has_idea = chusha3
+		#	}
+		#}
+		
+		
+		
+		fire_only_once = yes
+		
+		cost = 500
+		
+		
+		complete_effect = {
+			remove_ideas = chusha1
+			remove_ideas = chusha2
+			remove_ideas = chusha3
+			remove_targeted_decision = {
+				target = ARG
+				decision = arg_chusha
+				}
+			hidden_effect = {
+				remove_country_leader_trait = httn
+				add_country_leader_trait = httn2
+				remove_unit_leader = 10001
+				
+				
+				
+				create_corps_commander = {
+					name = "ARG_HTTN2"
+					portrait_path = GFX_portrait_ARG_httn
+					traits = { urban_assault_specialist fortress_buster }
+					skill = 84
+					attack_skill = 88
+					defense_skill = 91
+					planning_skill = 85
+					logistics_skill = 86
+					}
+				
+				
+				}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}

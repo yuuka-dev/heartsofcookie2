@@ -1,0 +1,217 @@
+﻿add_namespace = bagfix
+
+
+
+##############効果が発動しない国民精神を付け直す############
+country_event = {
+	id = bagfix.1
+	title = bagfix.1.t
+	desc = bagfix.1.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	fire_only_once = yes
+	major = yes
+	
+	trigger = {
+		#date > 1936.1.1
+		date > 1999.1.1
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = bagfix.1.a
+		ITA = { remove_ideas = nyn_okashi }
+		ITA = { add_ideas = nyn_okashi }
+		JAP = { remove_ideas = nippe }
+		JAP = { add_ideas = nippe }
+		USA = { remove_ideas = tsuyoshi }
+		USA = { add_ideas = tsuyoshi }
+		ENG = { remove_ideas = ika }
+		ENG = { add_ideas = ika }
+		FRA = { remove_ideas = gunhsi }
+		FRA = { add_ideas = gunhsi }
+		GER = { remove_ideas = marisa }
+		GER = { add_ideas = marisa }
+		CUB = { remove_ideas = aquacrush }
+		CUB = { add_ideas = aquacrush }
+		}
+	}
+	
+
+
+
+##############強制的にドイツ変更############
+country_event = {
+	id = bagfix.2
+	title = bagfix.2.t
+	desc = bagfix.2.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		tag = GER
+		AND = {
+			num_of_factories> 150
+			has_army_manpower = {size> 800000}
+				}
+			OR = {
+			GER = {has_war_with = SOV}
+			GER = {has_war_with = ENG}
+				}
+		has_political_power> 140
+		GER = { exists = yes }
+		GER = {is_ai = yes}
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = bagfix.1.a
+		GER = { add_ideas = closed_economyudk }
+		}
+	}
+	
+	
+##############強制的にイタリア変更############
+country_event = {
+	id = bagfix.3
+	title = bagfix.2.t
+	desc = bagfix.2.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		tag = ITA
+		AND = {
+				tag = ITA
+				ITA = {has_war_together_with = GER}
+				num_of_factories> 100
+					}
+		has_political_power> 140
+		ITA = { exists = yes }
+		ITA = {is_ai = yes}
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = bagfix.1.a
+		ITA = { add_ideas = closed_economyalc }
+		}
+	}
+		
+##############強制的にknn変更############
+country_event = {
+	id = bagfix.4
+	title = bagfix.2.t
+	desc = bagfix.2.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		tag = SOV
+		OR = {
+				num_of_factories> 300
+				num_divisions> 200
+					}
+		has_political_power> 140
+		SOV = { exists = yes }
+		SOV = {is_ai = yes}
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = bagfix.1.a
+		SOV = { add_ideas = closed_economyknn }
+		}
+	}
+	
+	
+			
+##############強制的にyaju変更############
+country_event = {
+	id = bagfix.5
+	title = bagfix.2.t
+	desc = bagfix.2.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		tag = JAP
+		OR = {
+				num_of_factories> 150
+				has_army_manpower = {size> 800000}
+					}
+		has_political_power> 140
+		JAP = { exists = yes }
+		JAP = {is_ai = yes}
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = bagfix.1.a
+		JAP = { add_ideas = closed_economyyaju }
+		}
+	}
+	
+				
+##############強制的にtis変更############
+country_event = {
+	id = bagfix.6
+	title = bagfix.2.t
+	desc = bagfix.2.d
+	picture = GFX_event_test
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	trigger = {
+		tag = ENG
+		OR = {
+					num_of_factories> 140
+					has_country_leader = { name = "TIS姉貴" }
+				}
+		has_political_power> 140
+		ENG = { exists = yes }
+		ENG = {is_ai = yes}
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = bagfix.1.a
+		ENG = { add_ideas = closed_economytis }
+		}
+	}
+	
+	
+	

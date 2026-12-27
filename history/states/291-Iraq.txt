@@ -1,0 +1,40 @@
+
+state={
+	id=291
+	name="STATE_291"
+	manpower = 12044165
+	
+	state_category = megalopolis3
+	
+	resources={
+		oil=22
+		rubber=55
+		steel=100
+	}
+
+	history={
+		owner = IRQ
+		victory_points = {
+			2097 5
+		}
+		victory_points = {
+			2089 1 
+		}
+		buildings = {
+			arms_factory = 15
+			infrastructure = 10
+			industrial_complex = 15
+			air_base = 4
+			2089 = {
+				naval_base = 5
+			}
+		}
+		add_core_of = ISR
+		add_core_of = IRQ
+	}
+
+	provinces={
+		78 2004 2089 2097 3795 7977 7994 8001 10876 12046 12726 12839 12855 
+	}
+	local_supplies=0.0
+}

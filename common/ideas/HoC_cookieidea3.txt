@@ -1,0 +1,1952 @@
+ideas = {
+		cookie_idea3 = {
+		law = yes
+		
+		
+		
+
+
+		
+		#nyn_shop = {#NYNSHOP
+		#	picture = nyn
+		#	
+		#
+		#	cost = 150
+		#	removal_cost = 99999
+		#	
+		#	available = {
+		#		OR = {
+		#			tag = ITA
+		#			is_in_faction_with = ITA
+		#			has_idea = card_idea
+		#			any_allied_country = { has_idea = card_idea }
+		#			}
+		#			NOT = { has_global_flag = weapon_no }
+		#	}
+		#	
+		#	
+		#	on_add = {
+		#	hidden_effect = {
+		#		ROOT = {country_event = { id = nyn_shop.1 }
+		#		if = { limit = { has_country_leader = { name = "NYN姉貴" } }
+		#		add_political_power = 112
+		#		}
+		#		else = {
+		#		add_political_power = 150
+		#		}
+		#		sound_effect = nyn1
+		#			} }
+		#			custom_effect_tooltip = nyn_shop_TT
+		#	}
+		#	
+		#	
+		#	cancel_if_invalid = no
+		#	
+		#	ai_will_do = {
+   		#		factor = 0
+		#
+   		#	}
+		#}
+		
+
+
+#####################国固有の命令###############################
+
+sov_mission1 = {#ほのぼの突撃軍
+			picture = peoples_army
+			
+		allowed = {
+				tag = SOV
+			}
+		
+		
+		available = {
+					tag = SOV
+					has_war = yes
+					#is_faction_leader = yes
+					219 = {is_controlled_by = SOV}
+					check_variable = { sov_mission_vv < 5 }
+			}
+		
+		
+		
+		
+			cost = 750
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				SOV = { load_oob = itten_sov219 }
+				#add_to_variable = { var = sov_mission1_vv value = 200 }
+				country_event = { id = cookie_order.100 days = 0 }
+				sound_effect = SOV_sup
+				sound_effect = spell_card
+					}
+					custom_effect_tooltip = sov_mission1_TT
+					add_to_variable = { var = sov_mission_vv value = 1 }
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+################sov2######################
+
+
+sov_mission2 = {#フェニックス・ヒューマンウェーブ
+			picture = grand_assault
+			
+		allowed = {
+				tag = SOV
+			}
+		
+		
+		available = {
+					tag = SOV
+					has_war = yes
+					#is_faction_leader = yes
+			}
+		
+		
+		
+		
+			cost = 200
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.27 days = 0 }
+				country_event = { id = cookie_order.100 days = 200 }
+				if = { limit = { is_ai = no }
+				sound_effect = SOV_sup
+				sound_effect = spell_card
+					}
+				else = {
+					}
+				}
+					custom_effect_tooltip = sov_mission2_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 25
+					tag = SOV
+					difficulty > 4
+					has_war = yes
+				}
+   			}
+		}
+
+
+
+
+
+
+
+######################sov3#############################
+
+sov_mission3 = {#ほのぼの神社的政治宣伝
+			picture = guerilla_warfare
+			
+		allowed = {
+				tag = SOV
+			}
+		
+		
+		available = {
+					tag = SOV
+					has_war = yes
+					#is_faction_leader = yes
+					219 = {is_controlled_by = SOV}
+			}
+		
+		
+		
+		
+			cost = 300
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.28 days = 0 }
+				country_event = { id = cookie_order.100 days = 150 }
+				sound_effect = SOV_sup
+				sound_effect = spell_card
+					}
+					custom_effect_tooltip = sov_mission3_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+
+
+		
+		
+		
+		
+		
+		
+		
+		
+######################ger###################################
+ger_mission1 = {#至高の電撃戦
+			picture = modern_blitzkrieg
+			
+		allowed = {
+				tag = GER
+			}
+		
+		
+		available = {
+					tag = GER
+					has_war = yes
+					#is_faction_leader = yes
+					64 = {is_controlled_by = GER}
+					check_variable = { ger_mission_vv < 5 }
+			}
+		
+		
+		
+		
+			cost = 1750
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				GER = { load_oob = itten_udk64 }
+				#add_to_variable = { var = 1750 value = 350 }
+				country_event = { id = cookie_order.100 days = 0 }
+				sound_effect = GER_sup
+				sound_effect = spell_card
+					}
+					custom_effect_tooltip = ger_mission1_TT
+					add_to_variable = { var = ger_mission_vv value = 1 }
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		
+		
+######################ger###################################
+ger_mission2 = {#報復命令
+			picture = ast_abandon_the_westminster_system_fascism
+			
+		allowed = {
+				tag = GER
+			}
+		
+		
+		available = {
+					tag = GER
+					#is_faction_leader = yes
+			}
+		
+		
+		
+		
+			cost = 200
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				GER = { add_political_power = 1500 }
+				country_event = { id = cookie_order.100 days = 120 }
+				sound_effect = GER_sup
+				sound_effect = spell_card
+					}
+					custom_effect_tooltip = ger_mission2_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+				
+		
+		
+		
+		
+		
+		
+		
+######################ger3#############################
+
+ger_mission3 = {#ほのぼの神社的政治宣伝
+			picture = kampfgruppe
+			
+		allowed = {
+				tag = GER
+			}
+		
+		
+		available = {
+					tag = GER
+					has_war = yes
+					#is_faction_leader = yes
+			}
+		
+		
+		
+		
+			cost = 300
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.29 days = 0 }
+				country_event = { id = cookie_order.100 days = 120 }
+				if = { limit = { is_ai = no }
+				sound_effect = GER_sup
+				sound_effect = spell_card
+					}
+				else = {
+					}
+				}
+					custom_effect_tooltip = ger_mission3_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 25
+					tag = GER
+					difficulty > 4
+					has_war = yes
+				}
+   			}
+		}
+
+
+		
+		
+		
+		
+		
+		
+		
+
+
+######################eng1#############################
+
+eng_mission1 = {#敵国編集
+			picture = pclclo
+			
+		allowed = {
+				tag = ENG
+			}
+		
+		
+		available = {
+					tag = ENG
+					has_war = yes
+					#is_faction_leader = yes
+			}
+		
+		
+		
+		
+			cost = 100
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.30 days = 0 }
+				country_event = { id = cookie_order.100 days = 60 }
+				sound_effect = ENG_sup
+				sound_effect = spell_card
+					}
+					custom_effect_tooltip = eng_mission1_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+
+
+		
+
+eng_mission2 = {#TIS・オーダー
+			picture = itteneng
+			
+		allowed = {
+				tag = ENG
+			}
+		
+		
+		available = {
+					tag = ENG
+					has_war = yes
+					#is_faction_leader = yes
+					126 = {is_controlled_by = ENG}
+					check_variable = { eng_mission_vv < 5 }
+			}
+		
+		
+		
+		
+			cost = 750
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				ENG = { load_oob = itten_eng126 }
+				#add_to_variable = { var = 750 value = 200 }
+				country_event = { id = cookie_order.100 days = 0 }
+				sound_effect = ENG_sup
+				sound_effect = spell_card
+					}
+					custom_effect_tooltip = eng_mission2_TT
+					add_to_variable = { var = eng_mission_vv value = 1 }
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		
+		
+		
+######################eng3#############################
+
+eng_mission3 = {#敵国編集
+			picture = concentrated_industry5
+			
+		allowed = {
+				tag = ENG
+			}
+		
+		
+		available = {
+					tag = ENG
+					has_war = yes
+					#is_faction_leader = yes
+			}
+		
+		
+		
+		
+			cost = 150
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.31 days = 0 }
+				country_event = { id = cookie_order.100 days = 150 }
+				if = { limit = { is_ai = no }
+				sound_effect = ENG_sup
+				sound_effect = spell_card
+					}
+				else = {
+					}
+				}
+					custom_effect_tooltip = eng_mission3_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 25
+					tag = ENG
+					difficulty > 4
+					has_war = yes
+				}
+   			}
+		}
+
+
+				
+		
+		
+		
+		
+		
+################フランス:国民志願兵招集##########################	
+fra_mission1 = {
+			picture = peoples_army
+			
+		allowed = {
+				tag = FRA
+			}
+		
+		
+		available = {
+					tag = FRA
+					16 = {is_controlled_by = FRA}
+					check_variable = { fra_mission_vv < 10 }
+					}
+		
+		
+		
+		
+			cost = 400
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				FRA = { load_oob = HoC_fra_mision1 }
+				#add_to_variable = { var = fra_mission1_vv value = 150 }
+				country_event = { id = cookie_order.100 days = 25 }
+				sound_effect = FRA_infantry_positive_combat
+				sound_effect = spell_card
+					}
+					custom_effect_tooltip = fra_mission1_TT
+					add_to_variable = { var = fra_mission_vv value = 1 }
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+				
+		
+		
+
+
+
+################フランス:鉄壁##########################	
+fra_mission2 = {
+			picture = generic_wall_line
+			
+		allowed = {
+				tag = FRA
+			}
+		
+		
+		available = {
+					tag = FRA
+					has_war = yes
+					}
+		
+		
+		
+		
+			cost = 250
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.32 days = 0 }
+				country_event = { id = cookie_order.100 days = 90 }
+				if = { limit = { is_ai = no }
+					sound_effect = FRA_infantry_positive_combat
+					sound_effect = spell_card
+					}
+				else = {
+					}
+				}
+					custom_effect_tooltip = fra_mission2_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 25
+					tag = FRA
+					difficulty > 4
+					has_war = yes
+				}
+   			}
+		}
+
+
+################フランス:怠惰からの開放##########################	
+fra_mission3 = {
+			picture = man_five_year_plan_industry
+			
+		allowed = {
+				tag = FRA
+			}
+		
+		
+		available = {
+					tag = FRA
+					#has_war = yes
+					}
+		
+		
+		
+		
+			cost = 250
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.33 days = 0 }
+				country_event = { id = cookie_order.100 days = 120 }
+					sound_effect = FRA_infantry_positive_combat
+					sound_effect = spell_card
+					}
+					custom_effect_tooltip = fra_mission3_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+
+
+################イタリア:アリスゲート##########################	
+ita_mission1 = {
+			picture = chi_war_of_resistance3
+			
+		allowed = {
+				tag = ITA
+			}
+		
+		
+		available = {
+					tag = ITA
+					2 = {is_controlled_by = ITA}
+					has_war = yes
+					check_variable = { ita_mission_vv < 5 }
+					}
+		
+		
+		
+		
+			cost = 1250
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				ITA = { load_oob = itten_ita2 }
+				#add_to_variable = { var = ita_mission1_vv value = 300 }
+				country_event = { id = cookie_order.100 days = 0 }
+					sound_effect = ITA_infantry_positive_combat
+					sound_effect = spell_card
+					}
+					custom_effect_tooltip = ita_mission1_TT
+					add_to_variable = { var = ita_mission_vv value = 1 }
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+				
+		
+		
+################イタリア:ブラックチャージ##########################	
+ita_mission2 = {
+			picture = generic_purge
+			
+		allowed = {
+				tag = ITA
+			}
+		
+		
+		available = {
+					tag = ITA
+					has_war = yes
+					}
+		
+		
+		
+		
+			cost = 150
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.34 days = 0 }
+				country_event = { id = cookie_order.100 days = 60 }
+				if = { limit = { is_ai = no }
+					sound_effect = ITA_infantry_positive_combat
+					sound_effect = spell_card
+					}
+				else = {
+					}
+				}
+					custom_effect_tooltip = ita_mission2_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 25
+					tag = ITA
+					difficulty > 4
+					has_war = yes
+				}
+   			}
+		}		
+		
+		
+		
+		
+################イタリア:死んでくれる？##########################	
+ita_mission3 = {
+			picture = generic_oppression
+			
+		allowed = {
+				tag = ITA
+			}
+		
+		
+		available = {
+					tag = ITA
+					has_war = yes
+					}
+		
+		
+		
+		
+			cost = 150
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.35 days = 0 }
+				country_event = { id = cookie_order.100 days = 90 }
+				if = { limit = { is_ai = no }
+					sound_effect = ITA_infantry_positive_combat
+					sound_effect = spell_card
+					}
+				else = {
+					}
+				}
+					custom_effect_tooltip = ita_mission3_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 25
+					tag = ITA
+					difficulty > 4
+					has_war = yes
+				}
+   			}
+		}				
+		
+		
+		
+		
+################日本:野獣近衛師団招集##########################	
+jap_mission1 = {
+			picture = generic_reserve_divisions
+			
+		allowed = {
+				tag = JAP
+			}
+		
+		
+		available = {
+					tag = JAP
+					282 = {is_controlled_by = JAP}
+					has_war = yes
+					check_variable = { jap_mission_vv < 5 }
+					}
+		
+		
+		
+		
+			cost = 1350
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				JAP = { load_oob = itten_jap282 }
+				#add_to_variable = { var = jap_mission1_vv value = 300 }
+				country_event = { id = cookie_order.100 days = 0 }
+					sound_effect = JAP_infantry_positive_combat
+					sound_effect = spell_card
+					}
+					custom_effect_tooltip = jap_mission1_TT
+					add_to_variable = { var = jap_mission_vv value = 1 }
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+				
+		
+		
+################日本:熱い思い、胸にかけて胸に！##########################	
+jap_mission2 = {
+			picture = jap_the_unthinkable_option
+			
+		allowed = {
+				tag = JAP
+			}
+		
+		
+		available = {
+					tag = JAP
+					has_war = yes
+					}
+		
+		
+		
+		
+			cost = 250
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.36 days = 0 }
+				country_event = { id = cookie_order.100 days = 120 }
+				if = { limit = { is_ai = no }
+					sound_effect = JAP_infantry_positive_combat
+					sound_effect = spell_card
+					}
+				else = {
+					}
+				}
+					custom_effect_tooltip = jap_mission2_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 25
+					tag = JAP
+					difficulty > 4
+					has_war = yes
+				}
+   			}
+		}			
+		
+		
+		
+################日本:お前の事が好きだったんだよ……！##########################	
+jap_mission3 = {
+			picture = happy_kiss
+			
+		allowed = {
+				tag = JAP
+			}
+		
+		
+		available = {
+					tag = JAP
+					has_war = yes
+					}
+		
+		
+		
+		
+			cost = 999
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.37 days = 0 }
+				country_event = { id = cookie_order.100 days = 50 }
+				if = { limit = { is_ai = no }
+					sound_effect = JAP_infantry_positive_combat
+					sound_effect = spell_card
+					}
+				else = {
+					}
+				}
+					custom_effect_tooltip = jap_mission3_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 25
+					tag = JAP
+					difficulty > 4
+					has_war = yes
+				}
+   			}
+		}
+
+
+
+
+################USA:本格的♂ファイナルオーダー##########################	
+usa_mission1 = {
+			picture = generic_central_management
+			
+		allowed = {
+				tag = USA
+			}
+		
+		
+		available = {
+					tag = USA
+					has_war = no
+					NOT = { has_idea = shigemi }
+					}
+		
+		
+		
+		
+			cost = 500
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.52 days = 0 }
+				country_event = { id = cookie_order.100 days = 90 }
+				sound_effect = USA_infantry_positive_combat
+				sound_effect = spell_card
+					}
+					custom_effect_tooltip = usa_mission1_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}			
+		
+		
+################USA:歪みの螺旋##########################	
+usa_mission2 = {
+			picture = generic_purge
+			
+		allowed = {
+				tag = USA
+			}
+		
+		
+		available = {
+					tag = USA
+					has_war = yes
+					NOT = { has_idea = shigemi }
+					}
+		
+		
+		
+		
+			cost = 450
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.51 days = 0 }
+				country_event = { id = cookie_order.100 days = 90 }
+				if = { limit = { is_ai = no }
+					sound_effect = USA_infantry_positive_combat
+					sound_effect = spell_card
+					}
+				else = {
+					}
+				}
+					custom_effect_tooltip = usa_mission2_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+				
+				modifier = {
+					factor = 25
+					tag = USA
+					difficulty > 4
+					has_war = yes
+				}
+   			}
+		}			
+		
+		
+		
+		
+################USA:ゲネシス・ガチムチ##########################	
+usa_mission3 = {
+			picture = bul_zveno
+			
+		allowed = {
+				tag = USA
+			}
+		
+		
+		available = {
+					tag = USA
+					has_war = yes
+					NOT = { has_idea = shigemi }
+					}
+		
+		
+		
+		
+			cost = 1500
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.65 days = 0 }
+				country_event = { id = cookie_order.100 days = 20 }
+				if = { limit = { is_ai = no }
+					sound_effect = USA_infantry_positive_combat
+					sound_effect = spell_card
+					}
+				else = {
+					}
+				}
+					custom_effect_tooltip = usa_mission3_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}			
+		
+		
+		
+				
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+##########################################################		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+
+
+		
+		gyokusai = {#玉砕精神
+			picture = extensive_conscription
+			
+		
+			cost = 150
+			removal_cost = 99999
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.16  days = gyokusai_vv }#10days
+					}
+					custom_effect_tooltip = gyokusai_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		sisyu = {#死守
+			picture = extensive_conscription
+			
+		
+			cost = 150
+			removal_cost = 99999
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.17  days = sisyu_vv }#10days
+					}
+					custom_effect_tooltip = sisyu_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		kyouseityou = {#強制徴兵
+			picture = extensive_conscription
+			
+		
+			cost = 300
+			removal_cost = 99999
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.26  days = kyouseityou_vv }#10days
+					}
+					custom_effect_tooltip = kyouseityou_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		
+		spy1_s = {#スパイ活動「武器庫破壊」
+			picture = generic_spy_coup
+			
+		
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			cost = 250
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.60  days = spy1_s_vv }#40days
+					}
+					custom_effect_tooltip = spy1_s_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		spy2_s = {#スパイ活動「経済崩壊」
+			picture = generic_spy_coup
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			cost = 250
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.61  days = spy2_s_vv }#40days
+					}
+					custom_effect_tooltip = spy2_s_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		
+		spy3_s = {#スパイ活動「工場破壊」
+			picture = generic_spy_coup
+			
+		
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			cost = 250
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.62  days = spy3_s_vv }#40days
+					}
+					custom_effect_tooltip = spy3_s_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		
+		
+		
+		
+		spy1 = {#スパイ活動「武器庫破壊」
+			picture = generic_spy_coup
+			
+		
+			allowed = {
+				has_dlc = "La Resistance" 
+			}
+			available = {
+				OR = {
+					tag = SOV
+					tag = BNK
+					tag = ENG
+					tag = PRC
+					tag = BRA
+					has_done_agency_upgrade = upgrade_decryption_boost_2
+				}
+			}
+		
+			cost = 500
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.1  days = spy1_vv }#40days
+					}
+					custom_effect_tooltip = spy1_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		spy2 = {#スパイ活動「経済崩壊」
+			picture = generic_spy_coup
+			
+			allowed = {
+				has_dlc = "La Resistance" 
+			}
+			available = {
+				OR = {
+					tag = SOV
+					tag = BNK
+					tag = ENG
+					tag = PRC
+					tag = BRA
+					has_done_agency_upgrade = upgrade_decryption_boost_2
+				}
+			}
+		
+			cost = 500
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.2  days = spy2_vv }#40days
+					}
+					custom_effect_tooltip = spy2_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		
+		spy3 = {#スパイ活動「工場破壊」
+			picture = generic_spy_coup
+			
+		
+			allowed = {
+				has_dlc = "La Resistance" 
+			}
+			available = {
+				OR = {
+					tag = SOV
+					tag = BNK
+					tag = ENG
+					tag = PRC
+					tag = BRA
+					has_done_agency_upgrade = upgrade_decryption_boost_2
+				}
+			}
+		
+			cost = 500
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.3  days = spy3_vv }#40days
+					}
+					custom_effect_tooltip = spy3_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		
+		
+		c_lobbying = {#ロビー活動
+			picture = generic_spy_coup
+			
+			allowed = {
+				always = no
+			}
+		
+		available = {
+			NOT = { has_government =neutrality }
+			difficulty < 3
+			}
+		
+			cost = 750
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.18  days = c_lobbying_vv }#60days
+					}
+					custom_effect_tooltip = c_lobbying_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		
+		spy4 = {#資源の採掘
+			picture = generic_production_bonus
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			cost = 100
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.4  days = spy4_vv }#7days
+					}
+					custom_effect_tooltip = spy4_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		spy5 = {#資源の採掘
+			picture = generic_production_bonus
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			cost = 150
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.40  days = spy5_vv }#20days
+					}
+					custom_effect_tooltip = spy5_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		slotplus = {#建築物の配置転換
+			picture = generic_production_bonus
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			cost = 200
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.24  days = slotplus_vv }#30days
+					}
+					custom_effect_tooltip = slotplus_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		training_army_idea = {#訓練の実行！
+			picture = generic_intel_bonus
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+		
+			available = {
+			}
+		
+		
+			cost = 100
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.53  days = training_army_idea_vv }#5days
+					}
+					custom_effect_tooltip = training_army_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		
+		training_army_idea2 = {#訓練の実行！
+			picture = generic_intel_bonus
+			
+		
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			available = {
+			}
+		
+		
+			cost = 200
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.54  days = training_army_idea2_vv }#15days
+					}
+					custom_effect_tooltip = training_army2_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		hard_work = {#第一次強制労働
+			picture = generic_infantry_bonus
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			available = {
+				NOT = {
+			has_country_flag =hard_work_flag
+					}
+			}
+		
+		
+			cost = 100
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.11  days = hard_work_vv }#30days
+					}
+					custom_effect_tooltip = hard_work_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 15
+
+   			}
+		}
+		
+		
+		
+		hard_work2 = {#第二次強制労働
+			picture = generic_infantry_bonus
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			available = {
+			has_country_flag =hard_work_flag
+				NOT = {
+			has_country_flag =hard_work_flag2
+					}
+			}
+		
+		
+			cost = 250
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.12  days = hard_work2_vv }#30days
+					}
+					custom_effect_tooltip = hard_work2_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 15
+
+   			}
+		}
+		
+		
+		
+		
+		hard_work3 = {#第三次強制労働
+			picture = generic_infantry_bonus
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			available = {
+			has_country_flag =hard_work_flag
+			has_country_flag =hard_work_flag2
+				NOT = {
+			has_country_flag =hard_work_flag3
+					}
+			}
+		
+		
+			cost = 400
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.13  days = hard_work3_vv }#30days
+					}
+					custom_effect_tooltip = hard_work3_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 15
+
+   			}
+		}
+		
+		hard_work4 = {#定期的強制労働
+			picture = generic_infantry_bonus
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			available = {
+			has_country_flag =hard_work_flag
+			has_country_flag =hard_work_flag2
+			has_country_flag =hard_work_flag3
+			NOT = { has_idea = hard_work_sp }
+			NOT = { has_idea = hard_work_sp2 }
+			NOT = { has_idea = hard_work_sp3 }
+			NOT = { has_idea = hard_work_god }
+			NOT = { has_idea = hard_work_god2 }
+			}
+		
+		
+			cost = 0
+			removal_cost = 0
+			
+			modifier = {
+				political_power_factor = -0.25
+				consumer_goods_factor = -0.10
+				industrial_capacity_factory = 0.45
+				industry_repair_factor = 0.25
+				local_resources_factor = 0.60
+				production_speed_buildings_factor = 0.50
+				research_speed_factor = 0.15
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 30
+				
+				modifier = {
+					factor = 0
+					has_war = yes
+				}
+
+   			}
+		}
+		
+		
+		
+		slotplus2 = {#研究機関の拡張
+			picture = generic_central_management
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+		
+			cost = 750
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.25  days = slotplus2_vv }#120days
+					}
+					custom_effect_tooltip = slotplus2_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 1
+				
+				modifier = {
+					factor = 0
+					has_war = yes
+				}
+				
+				modifier = {
+					factor = 0
+					amount_research_slots > 5
+				}
+				
+				modifier = {
+					factor = 20
+					amount_research_slots < 6
+				}
+				
+				modifier = {
+					factor = 1
+					date > 1937.8.1
+				}
+
+   			}
+		}
+		
+		
+		
+		
+		puppet_action1 = {#傀儡国に対する圧力
+			picture = neutrality_idea
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			available = {
+				is_puppet = no
+				is_subject = no
+				num_subjects > 0
+			}
+			
+		
+			cost = 150
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.151  days = puppet_action1_vv }#20days
+					}
+					custom_effect_tooltip = puppet_action1_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		
+		puppet_action2 = {#自立への努力
+			picture = chi_war_of_resistance3
+			
+			allowed = {
+				#NOT = { tag = JKM }
+			}
+		
+			available = {
+				OR = {
+					is_puppet = yes
+					is_subject = yes
+					}
+			}
+			
+		
+			cost = 150
+			removal_cost = 99999
+			
+			on_add = {
+			hidden_effect = {
+				country_event = { id = cookie_order.152  days = puppet_action2_vv }#20days
+					}
+					custom_effect_tooltip = puppet_action2_TT
+			}
+			
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+
+   			}
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		##############陣営盟主のアイデア：実際はダミーで効果を表記させるだけです##################################################################
+		
+		ger_sup = {
+		
+			picture = ger_sup
+			allowed = {
+				always = no
+			}
+			on_add = {
+			custom_effect_tooltip = ger_sup_TT
+				}
+		}
+		
+		sov_sup = {
+		
+			picture = sov_sup
+			allowed = {
+				always = no
+			}
+			on_add = {
+			custom_effect_tooltip = sov_sup_TT
+				}
+		}
+		
+		eng_sup = {
+		
+			picture = eng_sup
+			allowed = {
+				always = no
+			}
+			on_add = {
+			custom_effect_tooltip = eng_sup_TT
+				}
+		}
+
+		jap_sup = {
+		
+			picture = ittenjpn
+			allowed = {
+				always = no
+			}
+			on_add = {
+			custom_effect_tooltip = jap_sup_TT
+				}
+		}
+		
+		
+		usa_sup = {
+		
+			picture = ittenusa
+			allowed = {
+				always = no
+			}
+			on_add = {
+			custom_effect_tooltip = usa_sup_TT
+				}
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+}

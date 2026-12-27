@@ -1,0 +1,1918 @@
+spriteTypes = {	
+
+	
+	
+	spriteType = {
+		name = GFX_portrait_GAT_inmu1
+		texturefile = "gfx/leaders/GAT/a_inmu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_inmu1_small
+		texturefile = "gfx/interface/ideas/portrait_a_inmu.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_inmu2
+		texturefile = "gfx/leaders/GAT/d_inmu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_inmu2_small
+		texturefile = "gfx/interface/ideas/portrait_d_inmu.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_inmu3
+		texturefile = "gfx/leaders/GAT/s_inmu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_inmu3_small
+		texturefile = "gfx/interface/ideas/portrait_s_inmu.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_inmu4
+		texturefile = "gfx/leaders/GAT/s_inmu2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_inmu4_small
+		texturefile = "gfx/interface/ideas/portrait_s_inmu2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_akasz
+		texturefile = "gfx/leaders/GAT/akasz.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_akasz_small
+		texturefile = "gfx/interface/ideas/portrait_akasz.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_tiger
+		texturefile = "gfx/leaders/GAT/tiger.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_tiger_small
+		texturefile = "gfx/interface/ideas/portrait_tiger.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_okina
+		texturefile = "gfx/leaders/GAT/okina.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_okina_small
+		texturefile = "gfx/interface/ideas/portrait_okina.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_orga
+		texturefile = "gfx/leaders/GAT/orga.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_orga_small
+		texturefile = "gfx/interface/ideas/portrait_orga.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_ted
+		texturefile = "gfx/leaders/GAT/ted.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_ted_small
+		texturefile = "gfx/interface/ideas/portrait_ted.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_bene
+		texturefile = "gfx/leaders/GAT/bene.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_bene_small
+		texturefile = "gfx/interface/ideas/portrait_bene.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_sunsun
+		texturefile = "gfx/leaders/GAT/sunsun.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_sunsun_small
+		texturefile = "gfx/interface/ideas/portrait_sunsun.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_erika
+		texturefile = "gfx/leaders/GAT/erika.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_erika_small
+		texturefile = "gfx/interface/ideas/portrait_erika.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_tiyomi
+		texturefile = "gfx/leaders/GAT/tiyomi.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_tiyomi_small
+		texturefile = "gfx/interface/ideas/portrait_tiyomi.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_Portrait_Italy_Benito_Mussolini
+		texturefile = "gfx/leaders/ITA/Portrait_Italy_Benito_Mussolini.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_Portrait_Italy_Benito_Mussolini_small
+		texturefile = "gfx/interface/ideas/portrait_Portrait_Italy_Benito_Mussolini.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_barara
+		texturefile = "gfx/leaders/GAT/barara.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_barara_small
+		texturefile = "gfx/interface/ideas/portrait_barara.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_mutaguti
+		texturefile = "gfx/leaders/GAT/mutaguti.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_mutaguti_small
+		texturefile = "gfx/interface/ideas/portrait_mutaguti.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_masa
+		texturefile = "gfx/leaders/GAT/masa.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_masa_small
+		texturefile = "gfx/interface/ideas/portrait_masa.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_ags
+		texturefile = "gfx/leaders/GAT/ags.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_ags_small
+		texturefile = "gfx/interface/ideas/portrait_ags.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_suiso
+		texturefile = "gfx/leaders/GAT/suiso.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_suiso_small
+		texturefile = "gfx/interface/ideas/portrait_suiso.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_debu
+		texturefile = "gfx/leaders/GAT/debu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_debu_small
+		texturefile = "gfx/interface/ideas/portrait_debu.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_hatman
+		texturefile = "gfx/leaders/GAT/hatman.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_hatman_small
+		texturefile = "gfx/interface/ideas/portrait_hatman.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_puniki
+		texturefile = "gfx/leaders/GAT/puniki.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_puniki_small
+		texturefile = "gfx/interface/ideas/portrait_puniki.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_poteti
+		texturefile = "gfx/leaders/GAT/poteti.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_poteti_small
+		texturefile = "gfx/interface/ideas/portrait_poteti.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_muzan
+		texturefile = "gfx/leaders/GAT/muzan.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_muzan_small
+		texturefile = "gfx/interface/ideas/portrait_muzan.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_kokushibou
+		texturefile = "gfx/leaders/GAT/kokushibou.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_kokushibou_small
+		texturefile = "gfx/interface/ideas/portrait_kokushibou.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_douma
+		texturefile = "gfx/leaders/GAT/douma.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_douma_small
+		texturefile = "gfx/interface/ideas/portrait_douma.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_akaza
+		texturefile = "gfx/leaders/GAT/akaza.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_akaza_small
+		texturefile = "gfx/interface/ideas/portrait_akaza.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_hantengu
+		texturefile = "gfx/leaders/GAT/hantengu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_hantengu_small
+		texturefile = "gfx/interface/ideas/portrait_hantengu.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_nakime
+		texturefile = "gfx/leaders/GAT/nakime.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_nakime_small
+		texturefile = "gfx/interface/ideas/portrait_nakime.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_gyokko
+		texturefile = "gfx/leaders/GAT/gyokko.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_gyokko_small
+		texturefile = "gfx/interface/ideas/portrait_gyokko.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_daki
+		texturefile = "gfx/leaders/GAT/daki.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_daki_small
+		texturefile = "gfx/interface/ideas/portrait_daki.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_kaigaku
+		texturefile = "gfx/leaders/GAT/kaigaku.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_kaigaku_small
+		texturefile = "gfx/interface/ideas/portrait_kaigaku.dds"
+	}
+	
+	
+	
+	
+	
+	
+	spriteType = {
+		name = GFX_portrait_GAT_tajiri
+		texturefile = "gfx/leaders/GAT/tajiri.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_tajiri_small
+		texturefile = "gfx/interface/ideas/portrait_tajiri.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_nobunaga
+		texturefile = "gfx/leaders/GAT/nobunaga.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_nobunaga_small
+		texturefile = "gfx/interface/ideas/portrait_nobunaga.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_tanya
+		texturefile = "gfx/leaders/GAT/tanya.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_tanya_small
+		texturefile = "gfx/interface/ideas/portrait_tanya.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_heihe
+		texturefile = "gfx/leaders/GAT/heihe.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_heihe_small
+		texturefile = "gfx/interface/ideas/portrait_heihe.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_rudel
+		texturefile = "gfx/leaders/GAT/rudel.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_rudel_small
+		texturefile = "gfx/interface/ideas/portrait_rudel.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_hunasaka
+		texturefile = "gfx/leaders/GAT/hunasaka.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_hunasaka_small
+		texturefile = "gfx/interface/ideas/portrait_hunasaka.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_nasu
+		texturefile = "gfx/leaders/GAT/nasu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_nasu_small
+		texturefile = "gfx/interface/ideas/portrait_nasu.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_mannerheim
+		texturefile = "gfx/leaders/GAT/mannerheim.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_mannerheim_small
+		texturefile = "gfx/interface/ideas/portrait_mannerheim.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_akira
+		texturefile = "gfx/leaders/GAT/akira.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_akira_small
+		texturefile = "gfx/interface/ideas/portrait_akira.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_bigboss
+		texturefile = "gfx/leaders/GAT/bigboss.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_bigboss_small
+		texturefile = "gfx/interface/ideas/portrait_bigboss.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_napo
+		texturefile = "gfx/leaders/GAT/napo.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_napo_small
+		texturefile = "gfx/interface/ideas/portrait_napo.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_jkc
+		texturefile = "gfx/leaders/GAT/jkc.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_jkc_small
+		texturefile = "gfx/interface/ideas/portrait_jkc.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_momotarou
+		texturefile = "gfx/leaders/GAT/momotarou.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_momotarou_small
+		texturefile = "gfx/interface/ideas/portrait_momotarou.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_yuujirou
+		texturefile = "gfx/leaders/GAT/yuujirou.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_yuujirou_small
+		texturefile = "gfx/interface/ideas/portrait_yuujirou.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_robin
+		texturefile = "gfx/leaders/GAT/robin.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_robin_small
+		texturefile = "gfx/interface/ideas/portrait_robin.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_rengoku
+		texturefile = "gfx/leaders/GAT/rengoku.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_rengoku_small
+		texturefile = "gfx/interface/ideas/portrait_rengoku.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_udk
+		texturefile = "gfx/leaders/GAT/fes_udk.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_udk_small
+		texturefile = "gfx/interface/ideas/portrait_fesudk.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_tis
+		texturefile = "gfx/leaders/GAT/fes_tis.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_tis_small
+		texturefile = "gfx/interface/ideas/portrait_festis.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_hsi
+		texturefile = "gfx/leaders/GAT/fes_hsi.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_hsi_small
+		texturefile = "gfx/interface/ideas/portrait_feshsi.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_joker
+		texturefile = "gfx/leaders/GAT/fes_joker.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_joker_small
+		texturefile = "gfx/interface/ideas/portrait_fesjoker.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_bnkrg
+		texturefile = "gfx/leaders/GAT/fes_bnkrg.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_bnkrg_small
+		texturefile = "gfx/interface/ideas/portrait_fesbnkrg.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_sz
+		texturefile = "gfx/leaders/GAT/fes_sz.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_sz_small
+		texturefile = "gfx/interface/ideas/portrait_fessz.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_icg3
+		texturefile = "gfx/leaders/GAT/icg3.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_icg3_small
+		texturefile = "gfx/interface/ideas/portrait_icg3.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GAT_shake
+		texturefile = "gfx/leaders/GAT/shake.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GAT_shake_small
+		texturefile = "gfx/interface/ideas/portrait_shake.dds"
+	}
+	
+	
+	
+	
+	
+	spriteType = {
+		name = GFX_portrait_GNV_inmu1
+		texturefile = "gfx/leaders/GNV/a_inmu_n.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_inmu1_small
+		texturefile = "gfx/interface/ideas/portrait_a_inmu_n.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_inmu2
+		texturefile = "gfx/leaders/GNV/d_inmu_n.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_inmu2_small
+		texturefile = "gfx/interface/ideas/portrait_d_inmu_n.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_inmu3
+		texturefile = "gfx/leaders/GNV/s_inmu_n.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_inmu3_small
+		texturefile = "gfx/interface/ideas/portrait_s_inmu_n.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_inmu4
+		texturefile = "gfx/leaders/GNV/s_inmu2_n.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_inmu4_small
+		texturefile = "gfx/interface/ideas/portrait_s_inmu2_n.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_jibaku
+		texturefile = "gfx/leaders/GNV/jibaku.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_jibaku_small
+		texturefile = "gfx/interface/ideas/portrait_jibaku.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_jows
+		texturefile = "gfx/leaders/GNV/jows.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_jows_small
+		texturefile = "gfx/interface/ideas/portrait_jows.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_muramoto
+		texturefile = "gfx/leaders/GNV/muramoto.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_muramoto_small
+		texturefile = "gfx/interface/ideas/portrait_muramoto.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_muratake
+		texturefile = "gfx/leaders/GNV/muratake.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_muratake_small
+		texturefile = "gfx/interface/ideas/portrait_muratake.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_toyoda
+		texturefile = "gfx/leaders/GNV/toyoda.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_toyoda_small
+		texturefile = "gfx/interface/ideas/portrait_toyoda.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_kuki
+		texturefile = "gfx/leaders/GNV/kuki.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_kuki_small
+		texturefile = "gfx/interface/ideas/portrait_kuki.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_murasa
+		texturefile = "gfx/leaders/GNV/murasa.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_murasa_small
+		texturefile = "gfx/interface/ideas/portrait_murasa.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_Horthy
+		texturefile = "gfx/leaders/GNV/Horthy.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_Horthy_small
+		texturefile = "gfx/interface/ideas/portrait_Horthy.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_magellan
+		texturefile = "gfx/leaders/GNV/magellan.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_magellan_small
+		texturefile = "gfx/interface/ideas/portrait_magellan.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_columbus
+		texturefile = "gfx/leaders/GNV/columbus.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_columbus_small
+		texturefile = "gfx/interface/ideas/portrait_columbus.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_john
+		texturefile = "gfx/leaders/GNV/john.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_john_small
+		texturefile = "gfx/interface/ideas/portrait_john.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_teiwa
+		texturefile = "gfx/leaders/GNV/teiwa.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_teiwa_small
+		texturefile = "gfx/interface/ideas/portrait_teiwa.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_luiji
+		texturefile = "gfx/leaders/GNV/luiji.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_luiji_small
+		texturefile = "gfx/interface/ideas/portrait_luiji.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_tousyun
+		texturefile = "gfx/leaders/GNV/tousyun.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_tousyun_small
+		texturefile = "gfx/interface/ideas/portrait_tousyun.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_huto
+		texturefile = "gfx/leaders/GNV/huto.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_huto_small
+		texturefile = "gfx/interface/ideas/portrait_huto.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_komachi
+		texturefile = "gfx/leaders/GNV/komachi.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_komachi_small
+		texturefile = "gfx/interface/ideas/portrait_komachi.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_mei
+		texturefile = "gfx/leaders/GNV/mei.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_mei_small
+		texturefile = "gfx/interface/ideas/portrait_mei.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_yuudati
+		texturefile = "gfx/leaders/GNV/yuudati.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_yuudati_small
+		texturefile = "gfx/interface/ideas/portrait_yuudati.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_hoppo
+		texturefile = "gfx/leaders/GNV/hoppo.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_hoppo_small
+		texturefile = "gfx/interface/ideas/portrait_hoppo.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_wakka
+		texturefile = "gfx/leaders/GNV/wakka.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_wakka_small
+		texturefile = "gfx/interface/ideas/portrait_wakka.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_tougou
+		texturefile = "gfx/leaders/GNV/tougou.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_tougou_small
+		texturefile = "gfx/interface/ideas/portrait_tougou.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_hiretu
+		texturefile = "gfx/leaders/GNV/hiretu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_hiretu_small
+		texturefile = "gfx/interface/ideas/portrait_hiretu.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_Horatio
+		texturefile = "gfx/leaders/GNV/Horatio.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_Horatio_small
+		texturefile = "gfx/interface/ideas/portrait_Horatio.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_hirahu
+		texturefile = "gfx/leaders/GNV/hirahu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_hirahu_small
+		texturefile = "gfx/interface/ideas/portrait_hirahu.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_yoshitsune
+		texturefile = "gfx/leaders/GNV/yoshitsune.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_yoshitsune_small
+		texturefile = "gfx/interface/ideas/portrait_yoshitsune.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_syunshin
+		texturefile = "gfx/leaders/GNV/syunshin.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_syunshin_small
+		texturefile = "gfx/interface/ideas/portrait_syunshin.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_Francis
+		texturefile = "gfx/leaders/GNV/Francis.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_Francis_small
+		texturefile = "gfx/interface/ideas/portrait_Francis.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_per
+		texturefile = "gfx/leaders/GNV/per.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_per_small
+		texturefile = "gfx/interface/ideas/portrait_per.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_Vasco
+		texturefile = "gfx/leaders/GNV/Vasco.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_Vasco_small
+		texturefile = "gfx/interface/ideas/portrait_Vasco.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_leif
+		texturefile = "gfx/leaders/GNV/leif.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_leif_small
+		texturefile = "gfx/interface/ideas/portrait_leif.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_kisame
+		texturefile = "gfx/leaders/GNV/kisame.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_kisame_small
+		texturefile = "gfx/interface/ideas/portrait_kisame.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_akagi
+		texturefile = "gfx/leaders/GNV/akagi.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_akagi_small
+		texturefile = "gfx/interface/ideas/portrait_akagi.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_kaga
+		texturefile = "gfx/leaders/GNV/kaga.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_kaga_small
+		texturefile = "gfx/interface/ideas/portrait_kaga.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_kongou
+		texturefile = "gfx/leaders/GNV/kongou.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_kongou_small
+		texturefile = "gfx/interface/ideas/portrait_kongou.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GNV_seiki
+		texturefile = "gfx/leaders/GNV/seiki.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GNV_seiki_small
+		texturefile = "gfx/interface/ideas/portrait_seiki.dds"
+	}
+	
+######	ARG
+	spriteType = {
+		name = GFX_portrait_ARG_httn
+		texturefile = "gfx/leaders/ARG/httn.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_BNK_bnkrg2_small
+		texturefile = "gfx/interface/ideas/portrait_httn.dds"
+	}
+
+	
+######	BNK
+	spriteType = {
+		name = GFX_portrait_BNK_bnkrg2
+		texturefile = "gfx/leaders/BNK/bnkrg2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_BNK_bnkrg2_small
+		texturefile = "gfx/interface/ideas/portrait_bnkrg2.dds"
+	}
+	
+######	BRA
+	spriteType = {
+		name = GFX_portrait_BRA_hijiri
+		texturefile = "gfx/leaders/BRA/hijiri.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_BRA_hijiri_small
+		texturefile = "gfx/interface/ideas/portrait_hijiri.dds"
+	}
+	
+	
+	spriteType = {
+		name = GFX_portrait_BRA_itirin
+		texturefile = "gfx/leaders/BRA/itirin.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_BRA_itirin_small
+		texturefile = "gfx/interface/ideas/portrait_itirin.dds"
+	}
+	
+	
+	spriteType = {
+		name = GFX_portrait_BRA_nazu
+		texturefile = "gfx/leaders/BRA/nazu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_BRA_nazu_small
+		texturefile = "gfx/interface/ideas/portrait_nazu.dds"
+	}
+	
+	
+	spriteType = {
+		name = GFX_portrait_BRA_sho
+		texturefile = "gfx/leaders/BRA/sho.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_BRA_sho_small
+		texturefile = "gfx/interface/ideas/portrait_sho.dds"
+	}
+######	ENG
+	spriteType = {
+		name = GFX_portrait_ENG_tis_kakusei
+		texturefile = "gfx/leaders/ENG/TIS3.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_ENG_tis_kakusei_small
+		texturefile = "gfx/interface/ideas/portrait_tis_kakusei.dds"
+	}
+#####	FRA
+	spriteType = {
+		name = GFX_portrait_FRA_bosshsi
+		texturefile = "gfx/leaders/FRA/bosshsi.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_FRA_bosshsi_small
+		texturefile = "gfx/interface/ideas/portrait_bosshsi.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_FRA_ri
+		texturefile = "gfx/leaders/FRA/ri.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_FRA_ri_small
+		texturefile = "gfx/interface/ideas/portrait_ri.dds"
+	}
+	
+	
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsia
+		texturefile = "gfx/leaders/FRA/mtlhsia.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsia_small
+		texturefile = "gfx/interface/ideas/portrait_mtlhsia.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsib
+		texturefile = "gfx/leaders/FRA/mtlhsib.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsib_small
+		texturefile = "gfx/interface/ideas/portrait_mtlhsib.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsic
+		texturefile = "gfx/leaders/FRA/mtlhsic.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsic_small
+		texturefile = "gfx/interface/ideas/portrait_mtlhsic.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsid
+		texturefile = "gfx/leaders/FRA/mtlhsid.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsid_small
+		texturefile = "gfx/interface/ideas/portrait_mtlhsid.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsie
+		texturefile = "gfx/leaders/FRA/mtlhsie.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsie_small
+		texturefile = "gfx/interface/ideas/portrait_mtlhsie.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsif
+		texturefile = "gfx/leaders/FRA/mtlhsif.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsif_small
+		texturefile = "gfx/interface/ideas/portrait_mtlhsif.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsig
+		texturefile = "gfx/leaders/FRA/mtlhsig.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_FRA_mtlhsig_small
+		texturefile = "gfx/interface/ideas/portrait_mtlhsig.dds"
+	}
+######	GER
+
+	spriteType = {
+		name = GFX_portrait_GER_udk4
+		texturefile = "gfx/leaders/GER/udk4.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_udk4_small
+		texturefile = "gfx/interface/ideas/portrait_udk4.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GER_udk2
+		texturefile = "gfx/leaders/GER/udk2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_udk2_small
+		texturefile = "gfx/interface/ideas/portrait_udk2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GER_mrn3
+		texturefile = "gfx/leaders/GER/mrn3.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_mrn3_small
+		texturefile = "gfx/interface/ideas/portrait_mrn3.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_GER_mm
+		texturefile = "gfx/leaders/GER/mm.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_mm_small
+		texturefile = "gfx/interface/ideas/portrait_mm.dds"
+	}
+
+#####	ITA
+
+	spriteType = {
+		name = GFX_portrait_ITA_Shinki
+		texturefile = "gfx/leaders/ITA/shinki.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_ITA_Shinki_small
+		texturefile = "gfx/interface/ideas/portrait_shinki.dds"
+	}
+	
+#####	ISR
+
+	spriteType = {
+		name = GFX_portrait_ISR_ru
+		texturefile = "gfx/leaders/ISR/ru.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_ISR_ru_small
+		texturefile = "gfx/interface/ideas/portrait_ru.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_ISR_go
+		texturefile = "gfx/leaders/ISR/go2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_ISR_go_small
+		texturefile = "gfx/interface/ideas/portrait_go.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_ISR_alison2
+		texturefile = "gfx/leaders/ISR/alison2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_ISR_alison2_small
+		texturefile = "gfx/interface/ideas/portrait_alison2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_ISR_szk
+		texturefile = "gfx/leaders/ISR/szk.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_ISR_szk_small
+		texturefile = "gfx/interface/ideas/portrait_szk.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_ISR_majime
+		texturefile = "gfx/leaders/ISR/majime.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_ISR_majime_small
+		texturefile = "gfx/interface/ideas/portrait_majime.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_ISR_mob_small
+		texturefile = "gfx/interface/ideas/portrait_isr_army.dds"
+	}
+#####	JAP
+
+	spriteType = {
+		name = GFX_portrait_JAP_mur2
+		texturefile = "gfx/leaders/JAP/mur2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_JAP_mur2_small
+		texturefile = "gfx/interface/ideas/portrait_mur2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_JAP_yaju2
+		texturefile = "gfx/leaders/JAP/yaju2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_JAP_yaju2_small
+		texturefile = "gfx/interface/ideas/portrait_yaju2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_JAP_kmr2
+		texturefile = "gfx/leaders/JAP/kmr2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_JAP_kmr2_small
+		texturefile = "gfx/interface/ideas/portrait_kmr2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_JAP_murkakka
+		texturefile = "gfx/leaders/JAP/murkakka.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_JAP_murkakka_small
+		texturefile = "gfx/interface/ideas/portrait_murkakka.dds"
+	}
+	
+#####	POR
+
+	spriteType = {
+		name = GFX_portrait_POR_ndk2
+		texturefile = "gfx/leaders/POR/ndk2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_POR_ndk2_small
+		texturefile = "gfx/interface/ideas/portrait_ndk2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_POR_BRRG
+		texturefile = "gfx/leaders/POR/brrg.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_POR_BRRG_small
+		texturefile = "gfx/interface/ideas/portrait_brrg.dds"
+	}
+#####	RAJ
+
+	spriteType = {
+		name = GFX_portrait_RAJ_ymnkai1
+		texturefile = "gfx/leaders/RAJ/ymnkai.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_RAJ_ymnkai1_small
+		texturefile = "gfx/interface/ideas/portrait_ymnkai.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_RAJ_ymnkai2
+		texturefile = "gfx/leaders/RAJ/ymnkai2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_RAJ_ymnkai2_small
+		texturefile = "gfx/interface/ideas/portrait_ymnkai2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_RAJ_ymnkai3
+		texturefile = "gfx/leaders/RAJ/ymnkai3.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_RAJ_ymnkai3_small
+		texturefile = "gfx/interface/ideas/portrait_ymnkai3.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_RAJ_ymnkai4
+		texturefile = "gfx/leaders/RAJ/ymnkai4.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_RAJ_ymnkai4_small
+		texturefile = "gfx/interface/ideas/portrait_ymnkai4.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_RAJ_gyuunyuu
+		texturefile = "gfx/leaders/RAJ/gyuunyuu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_RAJ_gyuunyuu_small
+		texturefile = "gfx/interface/ideas/portrait_gyuunyuu.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_RAJ_komugiko
+		texturefile = "gfx/leaders/RAJ/komugiko.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_RAJ_komugiko_small
+		texturefile = "gfx/interface/ideas/portrait_komugiko.dds"
+	}
+#####	SIA
+
+	spriteType = {
+		name = GFX_portrait_SIA_z_alice
+		texturefile = "gfx/leaders/SIA/z_alice.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SIA_z_alice_small
+		texturefile = "gfx/interface/ideas/portrait_z_alice.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_SIA_z_dene
+		texturefile = "gfx/leaders/SIA/z_dene.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SIA_z_dene_small
+		texturefile = "gfx/interface/ideas/portrait_z_dene.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_SIA_z_misa
+		texturefile = "gfx/leaders/SIA/z_misa.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SIA_z_misa_small
+		texturefile = "gfx/interface/ideas/portrait_z_misa.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_SIA_syamu2
+		texturefile = "gfx/leaders/SIA/syamu2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SIA_syamu2_small
+		texturefile = "gfx/interface/ideas/portrait_syamu2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_SIA_seina2
+		texturefile = "gfx/leaders/SIA/seina2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SIA_seina2_small
+		texturefile = "gfx/interface/ideas/portrait_seina2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_SIA_sbt2
+		texturefile = "gfx/leaders/SIA/sbt2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SIA_sbt2_small
+		texturefile = "gfx/interface/ideas/portrait_sbt2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_SIA_nbt
+		texturefile = "gfx/leaders/SIA/nbt.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SIA_nbt_small
+		texturefile = "gfx/interface/ideas/portrait_nbt.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_SIA_krmk
+		texturefile = "gfx/leaders/SIA/krmk.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SIA_krmk_small
+		texturefile = "gfx/interface/ideas/portrait_krmk.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_SIA_HZM
+		texturefile = "gfx/leaders/SIA/HZM.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SIA_HZM_small
+		texturefile = "gfx/interface/ideas/portrait_HZM.dds"
+	}
+#####	SPR
+
+	spriteType = {
+		name = GFX_portrait_SPR_hrn
+		texturefile = "gfx/leaders/SPR/hrn.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SPR_hrn_small
+		texturefile = "gfx/interface/ideas/portrait_hrn.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_SPR_kbtit
+		texturefile = "gfx/leaders/SPR/kbtit.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SPR_kbtit_small
+		texturefile = "gfx/interface/ideas/portrait_kbtit.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_SPR_satoshi
+		texturefile = "gfx/leaders/SPR/satoshi.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SPR_satoshi_small
+		texturefile = "gfx/interface/ideas/portrait_satoshi.dds"
+	}
+#####	TAN
+
+	spriteType = {
+		name = GFX_portrait_TAN_trnk
+		texturefile = "gfx/leaders/TAN/trnk.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_trnk_small
+		texturefile = "gfx/interface/ideas/portrait_trnk.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_manya
+		texturefile = "gfx/leaders/TAN/manya.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_manya_small
+		texturefile = "gfx/interface/ideas/portrait_manya.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_dspsr
+		texturefile = "gfx/leaders/TAN/dspsr.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_dspsr_small
+		texturefile = "gfx/interface/ideas/portrait_dspsr.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_sd
+		texturefile = "gfx/leaders/TAN/sd.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_sd_small
+		texturefile = "gfx/interface/ideas/portrait_sd.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_zm
+		texturefile = "gfx/leaders/TAN/zm.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_zm_small
+		texturefile = "gfx/interface/ideas/portrait_zm.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_rian
+		texturefile = "gfx/leaders/TAN/rian.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_rian_small
+		texturefile = "gfx/interface/ideas/portrait_rian.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_szk
+		texturefile = "gfx/leaders/TAN/szk.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_szk_small
+		texturefile = "gfx/interface/ideas/portrait_szk.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_tm
+		texturefile = "gfx/leaders/TAN/tm.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_tm_small
+		texturefile = "gfx/interface/ideas/portrait_tm.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_oregi
+		texturefile = "gfx/leaders/TAN/oregi.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_oregi_small
+		texturefile = "gfx/interface/ideas/portrait_oregi.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_rrsa
+		texturefile = "gfx/leaders/TAN/rrsa.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_rrsa_small
+		texturefile = "gfx/interface/ideas/portrait_rrsa.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_smrtra
+		texturefile = "gfx/leaders/TAN/smrtra.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_smrtra_small
+		texturefile = "gfx/interface/ideas/portrait_smrtra.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_mnbrk
+		texturefile = "gfx/leaders/TAN/mnbrk.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_mnbrk_small
+		texturefile = "gfx/interface/ideas/portrait_mnbrk.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_mmtru
+		texturefile = "gfx/leaders/TAN/mmtru.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_mmtru_small
+		texturefile = "gfx/interface/ideas/portrait_mmtru.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_jube
+		texturefile = "gfx/leaders/TAN/jube.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_jube_small
+		texturefile = "gfx/interface/ideas/portrait_jube.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_TAN_tan
+		texturefile = "gfx/leaders/TAN/tan.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_TAN_tan_small
+		texturefile = "gfx/interface/ideas/portrait_tan.dds"
+	}
+#####	SOV
+
+	spriteType = {
+		name = GFX_portrait_SOV_knn3
+		texturefile = "gfx/leaders/SOV/knn3.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_SOV_knn3_small
+		texturefile = "gfx/interface/ideas/portrait_knn3.dds"
+	}
+#####	MEX
+
+	spriteType = {
+		name = GFX_portrait_MEX_astk
+		texturefile = "gfx/leaders/MEX/astk.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MEX_astk_small
+		texturefile = "gfx/interface/ideas/portrait_astk.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MEX_astk3
+		texturefile = "gfx/leaders/MEX/astk3.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MEX_astk3_small
+		texturefile = "gfx/interface/ideas/portrait_astk3.dds"
+	}
+#####	CHI
+
+	spriteType = {
+		name = GFX_portrait_CHI_junko
+		texturefile = "gfx/leaders/CHI/junko.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_CHI_junko_small
+		texturefile = "gfx/interface/ideas/portrait_junko.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_CHI_junko3
+		texturefile = "gfx/leaders/CHI/junko3.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_CHI_junko3_small
+		texturefile = "gfx/interface/ideas/portrait_junko3.dds"
+	}
+#####	GRE
+
+	spriteType = {
+		name = GFX_portrait_GRE_hent
+		texturefile = "gfx/leaders/GRE/hent.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_GRE_hent_small
+		texturefile = "gfx/interface/ideas/portrait_hent.dds"
+	}
+#####	USA
+
+	spriteType = {
+		name = GFX_portrait_USA_peace
+		texturefile = "gfx/leaders/USA/peace.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_USA_peace_small
+		texturefile = "gfx/interface/ideas/portrait_peace.dds"
+	}
+	
+#####	水着
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_bnkrg
+		texturefile = "gfx/leaders/mizugi/BNK/bnkrg.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_bnkrg_small
+		texturefile = "gfx/interface/ideas/portrait_bnkrg.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_kusoinu
+		texturefile = "gfx/leaders/mizugi/ARG/kusoinu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_kusoinu_small
+		texturefile = "gfx/interface/ideas/portrait_kusoinu.dds"
+	}
+
+	spriteType = {
+		name = GFX_portrait_MIZUGI_joker
+		texturefile = "gfx/leaders/mizugi/BRA/joker.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_joker_small
+		texturefile = "gfx/interface/ideas/portrait_joker.dds"
+	}
+
+	spriteType = {
+		name = GFX_portrait_MIZUGI_tis
+		texturefile = "gfx/leaders/mizugi/ENG/tis.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_tis_small
+		texturefile = "gfx/interface/ideas/portrait_tis.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_trkt
+		texturefile = "gfx/leaders/mizugi/ENG/trkt.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_trkt_small
+		texturefile = "gfx/interface/ideas/portrait_trkt.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_hsi
+		texturefile = "gfx/leaders/mizugi/FRA/hsi.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_hsi_small
+		texturefile = "gfx/interface/ideas/portrait_hsi.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_nise
+		texturefile = "gfx/leaders/mizugi/FRA/nise.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_nise_small
+		texturefile = "gfx/interface/ideas/portrait_nise.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_ri
+		texturefile = "gfx/leaders/mizugi/FRA/ri.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_ri_small
+		texturefile = "gfx/interface/ideas/portrait_ri.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_rrm
+		texturefile = "gfx/leaders/mizugi/FRA/rrm.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_rrm_small
+		texturefile = "gfx/interface/ideas/portrait_rrm.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_udk
+		texturefile = "gfx/leaders/mizugi/GER/udk.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_udk_small
+		texturefile = "gfx/interface/ideas/portrait_udk.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_mz
+		texturefile = "gfx/leaders/mizugi/GER/mz.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_mz_small
+		texturefile = "gfx/interface/ideas/portrait_mz.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_azs
+		texturefile = "gfx/leaders/mizugi/GER/azs.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_azs_small
+		texturefile = "gfx/interface/ideas/portrait_azs.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_mgr
+		texturefile = "gfx/leaders/mizugi/GER/mgr.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_mgr_small
+		texturefile = "gfx/interface/ideas/portrait_mgr.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_yuh
+		texturefile = "gfx/leaders/mizugi/GER/yuh.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_yuh_small
+		texturefile = "gfx/interface/ideas/portrait_yuh.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_ryuga
+		texturefile = "gfx/leaders/mizugi/IRE/ryuga.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_ryuga_small
+		texturefile = "gfx/interface/ideas/portrait_ryuga.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_alc
+		texturefile = "gfx/leaders/mizugi/ITA/alc.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_alc_small
+		texturefile = "gfx/interface/ideas/portrait_alc.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_icg
+		texturefile = "gfx/leaders/mizugi/ITA/icg.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_icg_small
+		texturefile = "gfx/interface/ideas/portrait_icg.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_skrnbu
+		texturefile = "gfx/leaders/mizugi/ITA/skrnbu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_skrnbu_small
+		texturefile = "gfx/interface/ideas/portrait_skrnbu.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_nyn
+		texturefile = "gfx/leaders/mizugi/ITA/nyn.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_nyn_small
+		texturefile = "gfx/interface/ideas/portrait_nyn.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_jgn
+		texturefile = "gfx/leaders/mizugi/ITA/jgn.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_jgn_small
+		texturefile = "gfx/interface/ideas/portrait_jgn.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_rma
+		texturefile = "gfx/leaders/mizugi/LUX/rma.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_rma_small
+		texturefile = "gfx/interface/ideas/portrait_rma.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_diyusi
+		texturefile = "gfx/leaders/mizugi/MAL/diyusi.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_diyusi_small
+		texturefile = "gfx/interface/ideas/portrait_diyusi.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_diyusi
+		texturefile = "gfx/leaders/mizugi/MAL/siyudi.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_diyusi_small
+		texturefile = "gfx/interface/ideas/portrait_siyudi.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_ndk
+		texturefile = "gfx/leaders/mizugi/POR/ndk.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_ndk_small
+		texturefile = "gfx/interface/ideas/portrait_ndk.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_vvan
+		texturefile = "gfx/leaders/mizugi/PRC/vvan.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_vvan_small
+		texturefile = "gfx/interface/ideas/portrait_vvan.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_ymn
+		texturefile = "gfx/leaders/mizugi/RAJ/ymn.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_ymn_small
+		texturefile = "gfx/interface/ideas/portrait_ymn.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_komugiko
+		texturefile = "gfx/leaders/mizugi/RAJ/komugiko.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_komugiko_small
+		texturefile = "gfx/interface/ideas/portrait_komugiko.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_kmt
+		texturefile = "gfx/leaders/mizugi/RAJ/kmt.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_kmt_small
+		texturefile = "gfx/interface/ideas/portrait_kmc.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_gyuunyuu
+		texturefile = "gfx/leaders/mizugi/RAJ/gyuunyuu.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_gyuunyuu_small
+		texturefile = "gfx/interface/ideas/portrait_gyuunyuu.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_knn
+		texturefile = "gfx/leaders/mizugi/SOV/knn.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_knn_small
+		texturefile = "gfx/interface/ideas/portrait_knn.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_ru
+		texturefile = "gfx/leaders/mizugi/SOV/ru.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_ru_small
+		texturefile = "gfx/interface/ideas/portrait_ru.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_snnn
+		texturefile = "gfx/leaders/mizugi/SOV/snnn.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_snnn_small
+		texturefile = "gfx/interface/ideas/portrait_snnn.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_sww
+		texturefile = "gfx/leaders/mizugi/TUR/sww.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_sww_small
+		texturefile = "gfx/interface/ideas/portrait_swk.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_MIZUGI_aniki
+		texturefile = "gfx/leaders/mizugi/USA/aniki.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_MIZUGI_aniki_small
+		texturefile = "gfx/interface/ideas/portrait_aniki.dds"
+	}
+	
+	
+	
+	
+	
+	
+	
+#####	SPY
+
+	spriteType = {
+		name = GFX_portrait_icg
+		texturefile = "gfx/leaders/ITA/icg2.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_jgn
+		texturefile = "gfx/leaders/ITA/jgn.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_joker3
+		texturefile = "gfx/leaders/BRA/joker3.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_joker9
+		texturefile = "gfx/leaders/BRA/joker9.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_joker10
+		texturefile = "gfx/leaders/BRA/joker10.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_joker11
+		texturefile = "gfx/leaders/BRA/joker11.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_joker12
+		texturefile = "gfx/leaders/BRA/joker12.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_mz
+		texturefile = "gfx/leaders/GER/mz.dds"
+	}
+	
+	spriteType = {
+		name = GFX_portrait_mao
+		texturefile = "gfx/leaders/PRC/mao.dds"
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+
+}

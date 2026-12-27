@@ -1,0 +1,278 @@
+﻿division_template = {
+				name = "儚き願い" 
+
+				regiments = {
+					ger_inf = { x = 0 y = 0 }
+					ger_inf = { x = 0 y = 1 }
+					ger_inf = { x = 0 y = 2 }
+					ger_inf = { x = 0 y = 3 }
+					ger_inf = { x = 0 y = 4 }
+					
+					ger_inf = { x = 1 y = 0 }
+					ger_inf = { x = 1 y = 1 }
+					ger_inf = { x = 1 y = 2 }
+					ger_inf = { x = 1 y = 3 }
+					ger_inf = { x = 1 y = 4 }
+					
+					ger_inf = { x = 2 y = 0 }
+					ger_inf = { x = 2 y = 1 }
+					ger_inf = { x = 2 y = 2 }
+					ger_inf = { x = 2 y = 3 }
+					ger_inf = { x = 2 y = 4 }
+					
+					ger_inf = { x = 3 y = 0 }
+					ger_inf = { x = 3 y = 1 }
+					ger_inf = { x = 3 y = 2 }
+					ger_inf = { x = 3 y = 3 }
+					ger_inf = { x = 3 y = 4 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+
+units = {
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "儚き願い"
+		location = 8049
+		division_template = "儚き願い"
+		start_experience_factor = 5
+	}
+	
+}

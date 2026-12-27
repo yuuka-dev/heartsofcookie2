@@ -1,0 +1,2826 @@
+#### COMBAT TACTICS ###########################################################
+#
+# NOTE: tactics must start with "tactic_" in their name to work with techs.
+###############################################################################
+
+phases = { # phase = no is the standard phase
+	close_combat
+	tactical_withdrawal
+	seize_bridge
+	hold_bridge
+}
+
+tactic_basic_attack = {
+
+	is_attacker = yes
+	trigger = { # combined scope for both country and combatant
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+
+	base =  { factor = 4 }
+	picture = attack
+	
+	countered_by = tactic_counterattack
+
+	attacker = 0.05
+}
+
+tactic_basic_defend = {
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	
+	base =  { factor = 4 }
+	picture = defend
+	
+	defender = 0.05
+}
+
+tactic_counterattack = { # counters basic attack, assault
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		skill_advantage > 0
+		phase = no
+	}
+	
+	active = yes
+	
+	base =  {
+		factor = 4
+		modifier = {
+			add = 4
+			has_trait = unyielding_defender
+		}
+	}
+	picture = counterattack
+	
+	defender = 0.25
+}
+
+
+tactic_assault = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	base =  {
+		factor = 2
+		modifier = {
+			add = 2
+
+			has_trait = aggressive_assaulter
+		}
+
+		modifier = {
+			factor = 0.2
+
+			NOT = { is_fighting_in_terrain = urban }
+		}
+
+	} #Revisit ideally this should be more common in urban terrain
+	
+	picture = assault
+	countered_by = tactic_counterattack
+	
+	phase = close_combat #changes phase to close combat
+	
+	attacker = 0.25			#attacker gets a bonus to doing damage
+}
+###close combat tactics here
+tactic_cc_attack = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = close_combat
+	}
+	
+	active = yes
+	
+	base =  { factor = 4 }
+	picture = cc_attack
+	display_phase = close_combat
+
+	attacker = 0.1			#attacker gets a bonus to doing damage
+	defender = 0.05
+}
+tactic_cc_defend = { 
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = close_combat
+	}
+	
+	active = yes
+	
+	base =  { factor = 4 }
+	picture = cc_defend
+	display_phase = close_combat
+
+	attacker = 0.05
+	defender = 0.1			#defender gets a bonus to doing damage
+}
+tactic_cc_storm = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = close_combat
+	}
+	
+	active = yes
+	
+	base =  { factor = 2 }
+	picture = cc_storm
+	display_phase = close_combat
+
+	attacker = 0.2			#attacker gets a bonus to doing damage
+	defender = 0.2
+}
+tactic_cc_local_strong_point = { 
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = close_combat
+	}
+	
+	active = yes
+	display_phase = close_combat
+
+	base =  { factor = 2 }
+	picture = cc_local_strong_point
+	
+	attacker = -0.2			#attacker gets a penalty to doing damage
+}
+tactic_cc_withdraw = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = close_combat
+	}
+	
+	active = yes
+	
+	base =  { factor = 1 }
+	picture = cc_withdraw
+	display_phase = close_combat
+
+	phase = no #changes phase to no
+	
+	attacker = -0.05
+	defender = -0.05
+}
+
+
+tactic_encirclement = {
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+		frontage_full = yes
+		has_reserves = yes
+		OR = {
+			skill_advantage > 0
+			has_trait = panzer_leader
+			has_trait = trickster
+		}
+	}
+	
+	active = yes
+	
+	base =  { 
+		factor = 4
+		modifier = {
+			add = 4
+			OR = {
+				has_trait = panzer_expert
+				has_trait = combined_arms_expert
+			}
+		}
+	}
+	
+	picture = encircle
+	countered_by = tactic_tactical_withdrawal
+
+	combat_width = 0.5		#increased combat_width
+	attacker = 0.25
+	defender = 0.05
+}
+
+tactic_delay = {
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+	}
+	
+	active = no
+	
+	base =  {
+		factor = 4
+	}
+	picture = delay
+	countered_by = tactic_shock
+	
+	attacker_movement_speed = -0.25		#
+	attacker = -0.25
+	defender = -0.15
+}
+
+tactic_shock = { #counters delay
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	base =  {
+		factor = 4
+		modifier = {
+			add = 4
+			has_trait = aggressive_assaulter
+		}
+	}
+	picture = shock
+	countered_by = tactic_ambush
+	
+	defender = -0.25
+}
+
+tactic_tactical_withdrawal = { #counters encirclement
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+		OR = {
+			skill_advantage > 0
+			has_trait = trickster
+		}
+	}
+	
+	active = no
+	
+	base =  {
+		factor = 4
+	}
+	picture = withdraw
+	
+	phase = tactical_withdrawal
+	
+	combat_width = -0.25
+	attacker = -0.25
+	defender = -0.05
+}
+###tactical withdrawal tactics
+tactic_tw_attack = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = tactical_withdrawal
+	}
+	
+	base =  { factor = 4 }
+	picture = tw_attack
+	display_phase = tactical_withdrawal
+	
+	combat_width = -0.25	
+	attacker = -0.25
+	defender = -0.1
+}
+tactic_tw_defend = { 
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = tactical_withdrawal
+	}
+	
+	base =  { factor = 4 }
+	picture = tw_defend
+	display_phase = tactical_withdrawal
+	
+	combat_width = -0.25		
+	attacker = -0.3
+	defender = -0.05
+}
+tactic_tw_chase = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = tactical_withdrawal
+	}
+	
+	base =  { factor = 4 }
+	picture = tw_chase
+	display_phase = tactical_withdrawal
+	
+	
+	combat_width = -0.25		
+	attacker = -0.15
+	defender = -0.05
+}
+tactic_tw_evade = { 
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = tactical_withdrawal
+	}
+	
+	base =  { factor = 4 }
+	picture = tw_evade
+	display_phase = tactical_withdrawal
+	
+	
+	combat_width = -0.25		
+	attacker = -0.4
+	defender = -0.1
+}
+tactic_tw_intercept = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = tactical_withdrawal
+	}
+	
+	base =  { factor = 4 }
+	picture = tw_intercept
+	display_phase = tactical_withdrawal
+	
+	phase = no
+		
+	attacker = -0.05
+	defender = -0.1
+}
+
+
+
+tactic_breakthrough = { #counters ambush
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+		OR = {
+			hardness > 0.5
+			skill_advantage > 1
+		}
+	}
+	
+	active = no
+	
+	base =  { factor = 4 }
+	picture = breakthrough
+	
+	countered_by = tactic_backhand_blow
+	
+	attacker_movement_speed = 0.5
+	attacker = 0.25
+	defender = -0.15
+}
+
+tactic_ambush = { #counters shock
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+		OR = {
+			skill_advantage > 1
+			skill > 2
+			has_trait = trickster
+		}
+	}
+	
+	active = yes
+	
+	base =  { factor = 4 }
+	picture = ambush
+	countered_by = tactic_breakthrough
+	
+	attacker = -0.25
+}
+
+tactic_blitz = {
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		hardness > 0.5
+		phase = no
+		OR = {
+			skill > 2
+			has_trait = panzer_leader
+			skill_advantage > 1
+		}
+		OWNER = { NOT = { has_tech = masterful_blitz } } #Soviet improved version of blitz will replace this
+	}
+	
+	active = no
+	
+	base =  { 
+		factor = 4
+		modifier = {
+			add = 4
+			OR = {
+				has_trait = panzer_expert
+				has_trait = combined_arms_expert
+			}
+		}
+	}
+	
+	picture = blitz
+	countered_by = tactic_elastic_defense
+	
+	attacker_movement_speed = 0.5
+	attacker = 0.15
+	defender = -0.15
+}
+
+
+tactic_elastic_defense = { #counters blitz
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+		OR = {
+			has_trait = defensive_doctrine
+			skill > 2
+		}
+	}
+	
+	active = no
+	
+	base =  {
+		factor = 4
+	}
+	picture = elastic_defence
+	
+	attacker_movement_speed = -0.25
+	attacker = -0.15
+	defender = 0.10
+}
+
+tactic_backhand_blow = { #counters breakthrough
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+		OR = {
+			skill > 4
+			AND = {
+				has_trait = defensive_doctrine
+				skill > 3
+			}
+		}
+	}
+	
+	active = no
+	
+	base =  { factor = 4 }
+	picture = backhand_blow
+	
+	attacker_movement_speed = -0.3
+	attacker = -0.2
+	defender = 0.25
+}
+
+tactic_seize_bridge = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		has_combat_modifier = river_crossing
+		phase = no
+		OR = {
+			skill > 3
+			AND = {
+				has_trait = offensive_doctrine
+				skill > 2
+			}
+		}
+	}
+	
+	base =  {
+		factor = 2
+	}
+	picture = seize_bridge
+	
+	phase = seize_bridge
+	
+	attacker_movement_speed = 0.1
+	combat_width = -0.25
+	attacker = 0.2
+	defender = -0.05
+}
+tactic_attacker_sb_hold = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = seize_bridge
+	}
+	
+	base =  { factor = 4 }
+	picture = attacker_sb_hold
+	display_phase = seize_bridge
+	
+	combat_width = -0.25
+	attacker = 0.2
+}
+tactic_attacker_sb_skillful_defence = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = seize_bridge
+		skill > 4
+	}
+	
+	base =  { factor = 4 }
+	picture = attacker_sb_skillful_defence
+	display_phase = seize_bridge
+
+	combat_width = -0.25
+	attacker = 0.2
+	defender = -0.1
+}
+tactic_defender_sb_assault = { 
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = seize_bridge
+	}
+	
+	base =  { factor = 4 }
+	picture = defender_sb_assault
+	display_phase = seize_bridge
+
+	combat_width = -0.25
+	defender = -0.05
+}
+tactic_defender_sb_reckless_assault = { 
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = seize_bridge
+		skill < 3
+	}
+	
+	base =  { factor = 4 }
+	picture = defender_sb_reckless_assault
+	display_phase = seize_bridge
+
+	combat_width = -0.25
+	attacker = 0.25
+	defender = -0.1
+}
+tactic_defender_sb_retake_bridge = { 
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = seize_bridge
+		OR = {
+			skill > 2
+			has_trait = trickster
+		}
+	}
+	
+	countered_by = tactic_attacker_sb_skillful_defence
+	phase = hold_bridge
+	
+	base =  { factor = 4 }
+	picture = defender_sb_retake_bridge
+	display_phase = seize_bridge
+
+	combat_width = -0.25
+	attacker = 0.1
+	defender = -0.05
+}
+
+tactic_hold_bridge = { 
+	is_attacker = no
+	trigger = {
+		has_combat_modifier = river_crossing
+		is_attacker = no
+		phase = no
+		OR = {
+			skill > 2
+			has_trait = defensive_doctrine
+		}
+	}
+	
+	base =  { factor = 2 }
+	picture = tactic_hold_bridge
+	
+	phase = hold_bridge
+	
+	attacker_movement_speed = 0.1
+	combat_width = -0.25
+	attacker = 0.2
+	defender = -0.05
+}
+tactic_attacker_hb_attack = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = hold_bridge
+	}
+	
+	base =  { factor = 4 }
+	picture = attacker_hb_attack
+	display_phase = hold_bridge
+
+	combat_width = -0.25
+	attacker = 0.1
+}
+tactic_attacker_hb_rush = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = hold_bridge
+		skill > 4
+	}
+	
+	base =  { factor = 4 }
+	picture = attacker_hb_rush
+	display_phase = hold_bridge
+
+	combat_width = -0.25
+	attacker = 0.2
+}
+tactic_attacker_hb_storm = { 
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = hold_bridge
+	}
+	
+	base =  { factor = 2 }
+	picture = attacker_hb_storm
+	display_phase = hold_bridge
+
+	countered_by = tactic_defender_hb_skillful_defence
+	
+	phase = seize_bridge
+	
+	combat_width = -0.25
+	attacker = 0.2
+	defender = 0.05
+}
+tactic_defender_hb_hold = { 
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = hold_bridge
+		skill < 3
+	}
+	
+	base =  { factor = 2 }
+	picture = defender_hb_hold
+	display_phase = hold_bridge
+
+	combat_width = -0.25
+	attacker = 0.2
+	defender = -0.1
+}
+tactic_defender_hb_skillful_defence = { 
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = hold_bridge
+		OR = {
+			skill > 2
+			has_trait = trickster
+		}
+	}
+	
+	base =  { factor = 2 }
+	picture = defender_hb_skillful_defence
+	display_phase = hold_bridge
+	
+	combat_width = -0.25
+	attacker = 0.1
+	defender = 0.05
+}
+
+tactic_guerrilla_tactics = { #People's army defender tactic. also for German volksturm branch.
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+		OR = {
+			skill > 2
+			has_trait = trickster
+		}
+	}
+	
+	active = no
+	
+	base =  {
+		factor = 4
+	}
+	picture = tactic_guerrilla_tactics
+	
+	combat_width = -0.5
+	attacker = -0.7
+	defender = -0.6
+}
+
+tactic_human_wave_tactics = { #People's army attacker tactic
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+		frontage_full = yes
+		has_reserves = yes
+	}
+	
+	active = no
+	
+	base =  {
+		factor = 4
+	}
+	picture = tactic_human_wave_tactics
+	
+	combat_width = 0.5
+	attacker = 0.1 
+	defender = 0.1
+}
+
+tactic_banzai_charge = { #Special Japan attacker tactic
+	is_attacker = yes
+	trigger = {
+		tag = JAP
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	countered_by = tactic_overwhelming_fire
+	
+	base =  { factor = 4 }
+	picture = tactic_banzai_charge
+	
+	attacker_movement_speed = 0.1
+	attacker = 0.25 
+	defender = 0.1
+}
+
+tactic_infantry_charge = { #GBP -> Infantry attacker tactic
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = no
+	
+	base =  {
+		factor = 4
+	}
+	picture = tactic_infantry_charge
+	
+	attacker = 0.1 
+	defender = -0.05
+}
+
+tactic_planned_attack = { #GBP -> Armor attacker tactic
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = no
+	
+	base =  {
+		factor = 4
+	}
+	picture = tactic_planned_attack
+	
+	attacker = 0.15 
+}
+
+tactic_relentless_assault = { #Deep battle attacker tactic
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = no
+	
+	base =  {
+		factor = 4
+	}
+	picture = tactic_relentless_assault
+	
+	attacker_movement_speed = 0.15
+	attacker = 0.2
+	defender = 0.05	
+}
+
+tactic_unexpected_thrust = { #Mobile warfare attacker tactic
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = no
+	
+	base =  {
+		factor = 4
+	}
+	picture = tactic_unexpected_thrust
+	
+	attacker_movement_speed = 0.15
+	attacker = 0.15 
+}
+
+tactic_overwhelming_fire = { # Counters Banzai charge
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+	}
+	
+	active = no
+	
+	base =  {
+		factor = 2
+	}
+	picture = tactic_overwhelming_fire
+	
+	attacker = -0.1
+	defender = 0.1
+}
+
+tactic_barrage = { #Superior firepower attacker tactic
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = no
+	
+	base =  {
+		factor = 4
+	}
+	picture = tactic_barrage
+	
+	attacker = 0.1
+	defender = -0.2	
+}
+
+tactic_masterful_blitz = { #Improved version of Blitz for Soviets
+	only_show_for = SOV
+	
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		hardness > 0.5
+		phase = no
+		OR = {
+			skill > 2
+			has_trait = panzer_leader
+			skill_advantage > 1
+		}
+	}
+	
+	active = no
+	
+	base =  { 
+		factor = 4
+		modifier = {
+			add = 4
+			OR = {
+				has_trait = panzer_expert
+				has_trait = combined_arms_expert
+			}
+		}
+	}
+	
+	picture = SOV_tank_desant_blitz
+	countered_by = tactic_elastic_defense
+	
+	attacker_movement_speed = 0.5
+	combat_width = 0.1
+	attacker = 0.2
+	defender = -0.2
+}
+
+tactic_master_spark = { #マスタースパーク
+	is_attacker = yes
+	trigger = {
+		tag = GER
+		is_attacker = yes
+		phase = no
+		GER = { has_completed_focus = GER_azs_mz1 }
+	}
+	
+	active = yes
+	
+	countered_by = tactic_motherlove
+	countered_by = tactic_master_spark_swi
+	countered_by = tactic_magic_counter
+	base = { factor = 6 }
+	picture = tactic_master_spark
+	
+	attacker_movement_speed = -0.1
+	attacker = 1.25
+	defender = -0.2
+}
+
+
+
+tactic_master_spark2 = { #マスタースパーク
+	is_attacker = yes
+	trigger = {
+		tag = GER
+		is_attacker = yes
+		phase = no
+		GER = { has_completed_focus = GER_azs_mz4 }
+	}
+	
+	active = yes
+	
+	countered_by = tactic_motherlove
+	countered_by = tactic_master_spark_swi
+	countered_by = tactic_magic_counter
+	base = { factor = 8 }
+	picture = tactic_master_spark
+	
+	attacker = 2
+	defender = -0.5
+}
+
+
+
+tactic_master_spark3 = { #marinaスパーク
+	is_attacker = yes
+	trigger = {
+		tag = GER
+		is_attacker = yes
+		phase = no
+		GER = { has_completed_focus = GER_newmarina1 }
+	}
+	
+	active = yes
+	
+	#countered_by = tactic_motherlove
+	#countered_by = tactic_master_spark_swi
+	countered_by = tactic_magic_counter
+	base = { factor = 8 }
+	picture = tactic_master_spark
+	
+	attacker = 3
+	defender = -0.1
+}
+
+tactic_stardust = { #スターダストレヴァリエ
+	is_attacker = no
+	trigger = {
+		tag = GER
+		GER = { has_completed_focus = GER_jyunbi5 }
+		is_attacker = no
+		skill >10
+		phase = no
+	}
+	
+	active = yes
+	
+	countered_by = tactic_hsifire_atk
+	base = { factor = 8 }
+	picture = tactic_stardust
+	
+	attacker_movement_speed = -0.2
+	attacker = -0.2
+	defender = 0.6
+}
+
+tactic_marina_koutai = { #後退攻撃
+	is_attacker = no
+	trigger = {
+		tag = GER
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	
+	#countered_by = tactic_hsifire_atk
+	base = { factor = 8 }
+	picture = tw_defend
+	
+	attacker_movement_speed = -0.2
+	attacker = -0.50
+	defender = 0.8
+}
+
+
+tactic_alc_help = { #ALC降臨
+	is_attacker = yes
+	trigger = {
+		tag = GER
+		NOT = { GER = {has_war_with = ITA} }
+		is_attacker = yes
+		phase = no
+		GER = {has_war_together_with = ITA}
+	}
+	
+	active = yes
+	
+	
+	base = { factor = 7 }
+	picture = tactic_alc_help
+	
+	attacker = 2
+	defender = -0.5
+}
+
+tactic_master_spark_swi = { #マスタースパーク
+	is_attacker = no
+	trigger = {
+		tag = SWI
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	
+	countered_by = tactic_alc_help
+	base = { factor = 8 }
+	picture = tactic_swi_master_spark
+	countered_by = tactic_alc_iatu
+	attacker_movement_speed = -0.1
+	attacker = -0.5
+	defender = 0.85
+}
+
+tactic_tis_airsup = { #圧倒的地上支援攻撃
+	is_attacker = yes
+	trigger = {
+		tag=ENG
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	base = {factor = 7 }
+	picture = tactic_tis_airsup
+	countered_by = tactic_alc_iatu
+	attacker_movement_speed = 0.2
+	attacker = 0.55
+	defender = -0.3
+	combat_width = -0.25
+}
+
+
+tactic_tis_firelow = { #ファイアロー
+	is_attacker = yes
+	trigger = {
+		tag=ENG
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	base = {factor = 7 }
+	picture = tactic_tis_firelow
+	#countered_by = tactic_alc_iatu
+	attacker_movement_speed = 0.75
+	attacker = 1
+	defender = 0
+	combat_width = -0.25
+}
+
+
+tactic_tis_hensyuu = { #編集
+	is_attacker = no
+	trigger = {
+		tag = ENG
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	
+	
+	base = { factor = 7 }
+	picture = tactic_tis_hensyuu
+	countered_by = tactic_alc_iatu
+	attacker = -0.70
+	defender = 0.60
+}
+
+
+tactic_tis_kikaku = { #企画
+	is_attacker = yes
+	trigger = {
+		tag = ENG
+		is_attacker = yes
+		phase = close_combat
+	}
+	
+	active = yes
+	
+	base = { factor = 7 }
+	picture = tactic_tis_kikaku
+	countered_by = tactic_alc_help
+	display_phase = close_combat
+	attacker_movement_speed = 0.2
+	attacker = 2.5
+	defender = -0.55
+	combat_width = -0.5
+}
+
+tactic_abadons_hands = { #アバドンハンズ
+	is_attacker = yes
+	trigger = {
+		tag=ENG
+		ENG = { has_completed_focus = abadon_hans }
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	base = {factor = 7 }
+	picture = tactic_abadons_hands
+	#countered_by = tactic_alc_iatu
+	attacker_movement_speed = 0.75
+	attacker = 2
+	defender = -0.50
+	attacker_movement_speed = 2
+}
+
+tactic_hsi_finish = { #総攻撃フィニッシュ
+	is_attacker = yes
+	trigger = {
+		tag = FRA
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	countered_by = tactic_elastic_defense
+	base = { factor = 6 }
+	picture = tactic_hsi_finish
+	countered_by = tactic_jyunko_3
+	attacker_movement_speed = 0.6
+	attacker = 0.85
+}
+
+tactic_hsifire_def = { #火を噴くHSI姉貴def
+	is_attacker = no
+	trigger = {
+		tag = FRA
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	
+	
+	base = { factor = 8 }
+	picture = tactic_hsifire_def
+	countered_by = tactic_jyunko_2
+	attacker_movement_speed = -0.15
+	attacker = -0.25
+	defender = 0.65
+}
+
+tactic_hsifire_atk = { #火を噴くHSI姉貴atk
+	is_attacker = yes
+	trigger = {
+		tag = FRA
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+
+	
+	base = { factor = 7 }
+	picture = tactic_hsifire_atk
+	countered_by = tactic_jyunko_3
+	countered_by = tactic_magic_counter
+	attacker_movement_speed = 0.3
+	attacker = 0.85
+	defender = -0.25
+}
+
+tactic_pile_bunker = { #ぶっパイル
+	is_attacker = yes
+	trigger = {
+		tag = FRA
+		FRA = { has_completed_focus = hsi_main_hsi43 }
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+
+	
+	base = { factor = 7 }
+	picture = tactic_pile_bunker
+	attacker = 1.35
+	defender = -0.50
+}
+
+tactic_haiku = { #HAIKU
+	is_attacker = no
+	trigger = {
+		tag = FRA
+		FRA = { has_completed_focus = hsi_main_hsi45 }
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	
+
+	
+	base = { factor = 7 }
+	picture = tactic_haiku
+	attacker = -0.50
+	defender = 1.35
+}
+
+tactic_alc_chage = { #ラガーチャージ
+	is_attacker = yes
+	trigger = {
+		tag = ITA
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	countered_by = tactic_stardust
+	base = { factor = 8 }
+	picture = tactic_alc_chage
+	
+	attacker_movement_speed = 1
+	attacker = 0.75
+}
+
+tactic_alc_finish = { #瞬獄殺
+	is_attacker = yes
+	trigger = {
+		tag = ITA
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	countered_by = tactic_stardust
+	base = { factor = 6 }
+	picture = tactic_alc_finish
+	
+	attacker_movement_speed = -0.85
+	attacker = 1.25
+}
+
+tactic_alc_killyou = { #死んでくれる？
+	is_attacker = yes
+	trigger = {
+		tag = ITA
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	base = { factor = 4 }
+	picture = tactic_alc_killyou
+	countered_by = tactic_magic_counter
+	attacker_movement_speed = 0.5
+	attacker = 7
+}
+
+tactic_alc_hauau = { #はうあう
+	is_attacker = yes
+	trigger = {
+		tag = ITA
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	base = { factor = 8 }
+	picture = tactic_alc_hauau
+	
+	attacker_movement_speed = 0.25
+	attacker = 1.5
+}
+
+tactic_alc_iatu = { #威圧
+	is_attacker = no
+	trigger = {
+		tag = ITA
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	
+	base = { factor = 7 }
+	picture = tactic_alc_iatu
+	
+	attacker_movement_speed = -0.25
+	attacker = -0.75
+}
+
+tactic_alc_ikemen = { #絶望の衝動
+	is_attacker = no
+	trigger = {
+		tag = ITA
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	
+	base = { factor = 8 }
+	picture = tactic_alc_ikemen
+	countered_by = tactic_magic_counter
+	attacker_movement_speed = -0.25
+	attacker = -0.45
+	defender = 0.80
+}
+
+tactic_alc_rei = { #ALC鶴翼迅斬
+	is_attacker = yes
+	trigger = {
+		tag = ITA
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	base = { factor = 8 }
+	picture = tactic_alc_rei
+	
+	attacker_movement_speed = 1.5
+	attacker = 0.55
+	defender = 0
+}
+
+tactic_alc_mumyou = { #無明逆流れ
+	is_attacker = no
+	trigger = {
+		tag = ITA
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	
+	base = { factor = 8 }
+	picture = tactic_alc_mumyou
+	
+	attacker_movement_speed = 0
+	attacker = 0
+	defender = 1.5
+}
+
+tactic_alc_tetsuzankou = { #鉄山靠
+	is_attacker = no
+	trigger = {
+		tag = ITA
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	
+	base = { factor = 8 }
+	picture = tactic_alc_tetsuzankou
+	
+	attacker_movement_speed = 0
+	attacker = 0
+	defender = 0.50
+}
+
+tactic_banzai_charge2 = { #Special Japan attacker tactic
+	is_attacker = yes
+	trigger = {
+		OR = {
+		tag = JAP
+		tag = ISR
+		tag = TUR
+		}
+		is_attacker = yes
+		date > 1939.1.1
+		phase = no
+	}
+	
+	active = yes
+	
+	
+	base = { factor = 6 }
+	picture = tactic_banzai_charge2
+	
+	attacker_movement_speed = 0.1
+	attacker = 4
+	defender = 2
+}
+
+tactic_musouhuin = { #夢想封印
+	is_attacker = yes
+	trigger = {
+		tag = SOV
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	
+	countered_by = tactic_stardust
+	countered_by = tactic_magic_counter
+	base = { factor = 6 }
+	picture = tactic_musouhuin
+	
+	attacker_movement_speed = 0.4
+	attacker = 0.6
+	defender = -0.25
+}
+
+tactic_humajin = { #封魔陣
+	is_attacker = no
+	trigger = {
+		tag = SOV
+		is_attacker = no
+		skill >10
+		phase = no
+	}
+	
+	active = yes
+	
+	countered_by = tactic_banzai_charge
+	base = { factor = 6 }
+	picture = tactic_humajin
+	
+	defender = 0.8
+}
+
+tactic_motherlove = { #フェニックス
+	is_attacker = no
+	trigger = {
+		tag = SOV
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	countered_by = tactic_alc_killyou
+	countered_by = tactic_magic_counter
+	base = { factor = 7 }
+	picture = tactic_motherlove
+	attacker_movement_speed = -0.4
+	attacker = -0.45
+	defender = 1
+}
+
+
+tactic_imouto_bomber = { #天から降り注ぐ妹が世界を滅ぼす
+	is_attacker = yes
+	trigger = {
+		tag = SIA
+		SIA = { has_completed_focus = sia2_9_3 }
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	#countered_by = tactic_imouto_bomber
+	base = { factor = 7 }
+	picture = tactic_imouto_bomber
+	attacker_movement_speed = 0.2
+	attacker = 2
+	defender = 0
+}
+
+
+tactic_zonbi = { #死者の行進
+	is_attacker = yes
+	trigger = {
+		tag = SIA
+		SIA = { has_completed_focus = sia2_8_3 }
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	#countered_by = tactic_imouto_bomber
+	base = { factor = 7 }
+	picture = tactic_zonbi
+	attacker_movement_speed = -0.2
+	attacker = 0.3
+	defender = -0.75
+}
+
+
+tactic_abarenna = { #やわらかスマホ
+	is_attacker = yes
+	trigger = {
+		tag = JAP
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	#countered_by = tactic_imouto_bomber
+	base = { factor = 7 }
+	picture = tactic_abarenna
+	attacker = 0.50
+	defender = -0.25
+}
+
+
+tactic_inyume_nameten = { #なめてんじゃねーぞ
+	is_attacker = no
+	trigger = {
+		tag = POL
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	#countered_by = tactic_imouto_bomber
+	base = { factor = 8 }
+	picture = tactic_inyume_nameten
+	attacker = -0.50
+	defender = 0.85
+}
+
+
+tactic_inyume_final = { #やわらかスマホ
+	is_attacker = yes
+	trigger = {
+		tag = POL
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	#countered_by = tactic_imouto_bomber
+	base = { factor = 7 }
+	picture = tactic_inyume_final
+	attacker = 2.5
+	defender = 0.75
+}
+
+
+tactic_ndk_nuke = { #新時代の太陽
+	is_attacker = yes
+	trigger = {
+		tag = POR
+		POR = { has_completed_focus = por_2_22 }
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	#countered_by = tactic_ndk_nuke
+	base = { factor = 7 }
+	picture = tactic_ndk_nuke
+	attacker = 5
+	defender = 0
+}
+
+tactic_shinjirumono = { #信じる者達……
+	is_attacker = yes
+	trigger = {
+		tag = ISR
+		ISR = { has_completed_focus = happy_2_8 }
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	countered_by = tactic_tur_god2
+	base = { factor = 9 }
+	picture = tactic_shinjirumono
+	attacker = 6
+	defender = 2
+}
+
+
+
+tactic_tur_god = { #ミシャグジさま
+	is_attacker = yes
+	trigger = {
+		tag = TUR
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	#countered_by = tactic_ndk_nuke
+	base = { factor = 9 }
+	picture = tactic_tur_god
+	attacker = 1
+	defender = -0.5
+}
+
+
+tactic_tur_god2 = { #手長足長様
+	is_attacker = no
+	trigger = {
+		tag = TUR
+		TUR = { has_completed_focus = swk_god2_8 }
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	#countered_by = tactic_ndk_nuke
+	base = { factor = 9 }
+	picture = tactic_tur_god2
+	attacker = 0
+	defender = 0.5
+}
+
+
+tactic_bra_dare = { #誰？
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	countered_by = tactic_ndk_nuke
+	base = { factor = 9 }
+	picture = tactic_bra_dare
+	attacker = -0.50
+	defender = 0.15
+}
+
+tactic_darkspark1 = { #妖器「ダークスパーク」
+	is_attacker = no
+	trigger = {
+		tag = ROM
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	base = { factor = 8 }
+	picture = tactic_darkspark1
+	attacker = -0.15
+	defender = 0.75
+}
+
+tactic_darkspark2 = { #妖器「ダークスパーク」
+	is_attacker = yes
+	trigger = {
+		tag = ROM
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	base = { factor = 8 }
+	countered_by = tactic_magic_counter
+	picture = tactic_darkspark2
+	attacker = 0.75
+	defender = -0.15
+}
+
+tactic_lux_Comintern = { #コミンテルン
+	is_attacker = no
+	trigger = {
+		tag = LUX
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	countered_by = tactic_master_spark
+	base = { factor = 9 }
+	picture = tactic_comin
+	attacker = -0.85
+	defender = 1.25
+}
+
+tactic_lux_jinshin = { #人心掌握
+	is_attacker = no
+	trigger = {
+		tag = LUX
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	base = { factor = 9 }
+	picture = tactic_jinshin
+	attacker = 1.50
+	defender = -0.95
+}
+
+#BOSS
+tactic_jyunko_1 = { #掌の純光
+	is_attacker = yes
+	trigger = {
+		tag = CHI
+		has_global_flag = jyunko_flag2
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	countered_by = tactic_magic_counter
+	base = { factor = 10 }
+	picture = tactic_jyunko_1
+	attacker = 1.5
+	defender = -0.25
+}
+
+tactic_jyunko_2 = { #殺意の百合
+	is_attacker = yes
+	trigger = {
+		tag = CHI
+		has_global_flag = jyunko_flag2
+		is_attacker = yes
+		phase = no
+	}
+	
+	active = yes
+	countered_by = tactic_magic_counter
+	base = { factor = 8 }
+	picture = tactic_jyunko_2
+	attacker = 2
+	defender = -0.25
+}
+
+tactic_jyunko_3 = { #殺意の百合
+	is_attacker = no
+	trigger = {
+		tag = CHI
+		has_global_flag = jyunko_flag2
+		is_attacker = no
+		phase = no
+	}
+	
+	active = yes
+	#countered_by = tactic_magic_counter
+	base = { factor = 8 }
+	picture = tactic_jyunko_4
+	attacker = -0.25
+	defender = 1.50
+}
+
+tactic_koinobiyaku = { #恋の媚薬混ぜ混ぜよ～
+	is_attacker = yes
+	trigger = {
+		tag = RAJ
+		RAJ = { has_completed_focus = ymn_n33 }
+		is_attacker = yes
+		phase = no
+	}
+	active = no
+	base = { factor = 6 }
+	picture = tactic_koinobiyaku
+	#countered_by = tactic_overwhelming_fire
+	attacker = 1
+	defender = -0.75
+}
+
+tactic_joker_death = { #ジョーカーデス
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 10 }
+	picture = tactic_joker_death
+	#countered_by = tactic_overwhelming_fire
+	attacker = 10
+	defender = -1
+}
+tactic_joker_death_def = { #ジョーカーデス
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 10 }
+	picture = tactic_joker_death
+	#countered_by = tactic_overwhelming_fire
+	attacker = -1
+	defender = 10
+}
+
+
+
+
+tactic_joker_miss1 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss1
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.15
+	defender = -0.05
+}
+tactic_joker_miss1_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss1
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.05
+	defender = 0.15
+}
+
+
+
+
+tactic_joker_miss2 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss2
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.15
+	defender = -0.05
+}
+tactic_joker_miss2_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss2
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.05
+	defender = 0.15
+}
+
+
+
+
+tactic_joker_miss3 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss3
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.15
+	defender = -0.05
+}
+tactic_joker_miss3_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss3
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.05
+	defender = 0.15
+}
+
+
+
+
+tactic_joker_miss4 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss4
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.15
+	defender = -0.05
+}
+tactic_joker_miss4_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss4
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.05
+	defender = 0.15
+}
+
+
+
+
+tactic_joker_miss5 = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss5
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.15
+	defender = -0.05
+}
+tactic_joker_miss5_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss5
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.05
+	defender = 0.15
+}
+
+
+
+
+tactic_joker_miss6 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss6
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.15
+	defender = -0.05
+}
+tactic_joker_miss6_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss6
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.05
+	defender = 0.15
+}
+
+
+
+
+tactic_joker_miss7 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss7
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.15
+	defender = -0.05
+}
+tactic_joker_miss7_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss7
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.05
+	defender = 0.15
+}
+
+
+
+
+tactic_joker_miss8 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss8
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.15
+	defender = -0.05
+}
+tactic_joker_miss8_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_miss8
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.05
+	defender = 0.15
+}
+
+
+
+
+tactic_joker_bell1 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_bell1
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.30
+	defender = -0.15
+}
+tactic_joker_bell1_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_bell1
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.15
+	defender = 0.30
+}
+
+
+
+
+tactic_joker_bell2 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_bell2
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.30
+	defender = -0.15
+}
+tactic_joker_bell2_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_bell2
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.15
+	defender = 0.30
+}
+
+
+
+
+tactic_joker_bell3 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_bell3
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.30
+	defender = -0.15
+}
+tactic_joker_bell3_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_bell3
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.15
+	defender = 0.30
+}
+
+
+
+
+tactic_joker_bell4 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_bell4
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.30
+	defender = -0.15
+}
+tactic_joker_bell4_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 20 }
+	picture = tactic_joker_bell4
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.15
+	defender = 0.30
+}
+
+
+
+
+
+tactic_joker_atari1 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 15 }
+	picture = tactic_joker_atari1
+	#countered_by = tactic_overwhelming_fire
+	attacker = 1
+	defender = -0.50
+}
+tactic_joker_atari1_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 15 }
+	picture = tactic_joker_atari1
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.50
+	defender = 1
+}
+
+
+
+
+
+tactic_joker_atari2 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 15 }
+	picture = tactic_joker_atari2
+	#countered_by = tactic_overwhelming_fire
+	attacker = 1
+	defender = -0.50
+}
+tactic_joker_atari2_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 15 }
+	picture = tactic_joker_atari2
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.50
+	defender = 1
+}
+
+
+
+
+tactic_joker_atari3 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 15 }
+	picture = tactic_joker_atari3
+	#countered_by = tactic_overwhelming_fire
+	attacker = 1
+	defender = -0.50
+}
+tactic_joker_atari3_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 15 }
+	picture = tactic_joker_atari3
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.50
+	defender = 1
+}
+
+
+
+
+tactic_joker_atari4 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 15 }
+	picture = tactic_joker_atari4
+	#countered_by = tactic_overwhelming_fire
+	attacker = 3
+	defender = -0.50
+}
+tactic_joker_atari4_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 15 }
+	picture = tactic_joker_atari4
+	#countered_by = tactic_overwhelming_fire
+	attacker = -0.50
+	defender = 3
+}
+
+
+
+
+tactic_joker_atari5 = { #正体不明の攻撃
+	is_attacker = yes
+	trigger = {
+		tag = BRA
+		is_attacker = yes
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 15 }
+	picture = tactic_joker_atari5
+	#countered_by = tactic_overwhelming_fire
+	attacker = 2
+	defender = -1
+}
+tactic_joker_atari5_def = { #正体不明の攻撃
+	is_attacker = no
+	trigger = {
+		tag = BRA
+		is_attacker = no
+		OR = {
+			phase = close_combat
+			phase = no
+			phase = tactical_withdrawal
+			phase = seize_bridge
+			phase = hold_bridge
+		}
+	}
+	active = yes
+	base = { factor = 15 }
+	picture = tactic_joker_atari5
+	#countered_by = tactic_overwhelming_fire
+	attacker = -1
+	defender = 2
+}
+#######################################新ドクトリン戦術
+
+
+
+
+
+tactic_meteo = { #メテオ
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+		skill > 60
+	}
+	
+	active = no
+	countered_by = tactic_banzai_charge
+	countered_by = tactic_infantry_charge
+	base = { factor = 9 }
+	picture = tactic_meteo
+	attacker = -0.2
+	defender = 0.85
+}
+
+
+
+tactic_magic_counter = { #魔法カウンター
+	trigger = {
+		is_attacker = no
+		phase = no
+		skill > 70
+	}
+	
+	active = no
+	countered_by = tactic_banzai_charge
+	countered_by = tactic_infantry_charge
+	base = { factor = 9 }
+	picture = tactic_magic_counter
+	attacker = -0.25
+	defender = 0.50
+}
+
+
+
+tactic_arutema = { #アルテマ
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+		skill > 80
+	}
+	
+	active = no
+	base = { factor = 7 }
+	picture = tactic_arutema
+	attacker = 4
+	defender = -0.5
+}
+
+tactic_hakushin_punch = { #聖拳「月」
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+		skill > 80
+	}
+	
+	active = no
+	base = { factor = 7 }
+	picture = tactic_hakushin_punch
+	attacker = 2.5
+	defender = 0.5
+}
+
+
+tactic_wrestling_nage = { #ファイヤーマンズキャリー
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+		skill > 65
+	}
+	
+	active = no
+	base = { factor = 7 }
+	picture = tactic_wrestling_nage
+	attacker = 0.1
+	defender = 1
+}
+
+tactic_phalanx = { #ファランクス
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+		skill < 60
+	}
+	
+	active = no
+	base = { factor = 5 }
+	picture = tactic_phalanx
+	countered_by = tactic_basic_defend
+	#countered_by = tactic_human_wave_tactics
+	#countered_by = tactic_tis_airsup
+	#countered_by = tactic_assault
+	#countered_by = tactic_overwhelming_fire
+	attacker = 0.85
+	attacker_movement_speed = -0.75
+	combat_width = 0.25
+	defender = 0
+}
+
+
+tactic_legion = { #レギオン
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+		skill > 60
+	}
+	
+	active = no
+	base = { factor = 5 }
+	picture = tactic_phalanx
+	countered_by = tactic_uma_kougeki2
+	attacker = 0.85
+	attacker_movement_speed = -0.50
+	defender = 0
+}
+
+
+
+tactic_kurumagakari = { #車懸りの陣
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+		skill > 65
+	}
+	
+	active = no
+	base = { factor = 7 }
+	picture = tactic_kurumagakari
+	attacker = 1
+	attacker_movement_speed = 0.25
+	combat_width = -0.33
+	defender = -0.25
+}
+
+tactic_uma_kougeki2 = { #パルティアンショット
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+		skill > 65
+	}
+	
+	active = no
+	base = { factor = 7 }
+	picture = tactic_uma_kougeki2
+	attacker = -0.30
+	defender = 0.75
+}
+
+
+tactic_senretsuhohei = { #戦列歩兵戦術
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+		skill < 60
+	}
+	active = no
+	base = { factor = 6 }
+	picture = tactic_senretsuhohei
+	countered_by = tactic_overwhelming_fire
+	attacker = 1
+	attacker_movement_speed = 1
+	combat_width = 0.33
+	defender = 2
+}
+
+
+tactic_letro_doron = { #無人攻撃機展開
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+	}
+	active = no
+	base = { factor = 6 }
+	picture = tactic_letro_doron
+	#countered_by = tactic_overwhelming_fire
+	attacker = 1
+	attacker_movement_speed = 0.25
+	defender = -0.25
+}
+
+
+
+tactic_lavos = { #Destruction rains from the heavens
+	is_attacker = yes
+	trigger = {
+		is_attacker = yes
+		phase = no
+		skill > 75
+	}
+	active = no
+	base = { factor = 6 }
+	picture = tactic_lavos
+	#countered_by = tactic_overwhelming_fire
+	attacker = 2
+}
+
+
+tactic_missing = { #Destruction rains from the heavens
+	is_attacker = no
+	trigger = {
+		is_attacker = no
+		phase = no
+		skill > 75
+	}
+	active = no
+	base = { factor = 6 }
+	picture = tactic_missing
+	#countered_by = tactic_overwhelming_fire
+	defender = 2
+}
+

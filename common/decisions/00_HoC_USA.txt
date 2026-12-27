@@ -1,0 +1,880 @@
+hoc_dicision_usa = {
+
+
+	usa_ger_bougai = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = GER
+				GER = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_ger_bougai1
+				country_exists = GER
+				GER = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			GER = { country_event = { id = h_usa.7 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	usa_ger_bougai2 = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = GER
+				GER = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_ger_bougai2
+				country_exists = GER
+				GER = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			GER = { country_event = { id = h_usa.8 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	
+	
+	
+	usa_sov_bougai = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = SOV
+				SOV = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_sov_bougai1
+				country_exists = SOV
+				SOV = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			SOV = { country_event = { id = h_usa.7 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	usa_sov_bougai2 = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = SOV
+				SOV = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_sov_bougai2
+				country_exists = SOV
+				SOV = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			SOV = { country_event = { id = h_usa.8 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	
+	usa_eng_bougai = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = ENG
+				ENG = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_eng_bougai1
+				country_exists = ENG
+				ENG = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			ENG = { country_event = { id = h_usa.7 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	usa_eng_bougai2 = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = ENG
+				ENG = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_eng_bougai2
+				country_exists = ENG
+				ENG = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			ENG = { country_event = { id = h_usa.8 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	
+	
+	
+	
+	usa_fra_bougai = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = FRA
+				FRA = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_fra_bougai1
+				country_exists = FRA
+				FRA = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			FRA = { country_event = { id = h_usa.7 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	usa_fra_bougai2 = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = FRA
+				FRA = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_fra_bougai2
+				country_exists = FRA
+				FRA = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			FRA = { country_event = { id = h_usa.8 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	
+	
+	
+	usa_jap_bougai = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = JAP
+				JAP = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_jap_bougai1
+				country_exists = JAP
+				JAP = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			JAP = { country_event = { id = h_usa.7 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	usa_jap_bougai2 = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = JAP
+				JAP = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_jap_bougai2
+				country_exists = JAP
+				JAP = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			JAP = { country_event = { id = h_usa.8 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	
+	
+	
+	usa_chi_bougai = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = CHI
+				CHI = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_chi_bougai1
+				country_exists = CHI
+				CHI = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			CHI = { country_event = { id = h_usa.7 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	usa_chi_bougai2 = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				country_exists = CHI
+				CHI = { NOT = { is_in_faction_with = USA } }
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_country_flag = usa_chi_bougai2
+				country_exists = CHI
+				CHI = { NOT = { is_in_faction_with = USA } }
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+		days_remove = 90
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			CHI = { country_event = { id = h_usa.8 } }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}
+
+
+
+
+
+
+hoc_dicision = {
+
+
+	usa_sien = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				NOT = { has_war_with = USA }
+				has_war = no
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				NOT = { has_war_with = USA }
+				has_country_flag = usa_sien
+		}
+		
+		fire_only_once = no
+		
+		cost = 100
+		days_remove = 60
+		days_re_enable = 30
+		
+		modifier = {
+			industrial_capacity_factory = 0.25
+			industrial_capacity_dockyard = 0.2
+			consumer_goods_factor = -0.05
+			production_factory_efficiency_gain_factor = 0.05
+			production_factory_start_efficiency_factor = 0.05
+			production_speed_buildings_factor = 0.1
+			
+		}
+		
+		complete_effect = {
+			USA = { 
+				add_political_power = 150
+				add_stability = 0.05
+				}
+			if = { limit = { USA = { is_ai = no } }
+				sound_effect = USA_infantry_idle
+				sound_effect = complete_focus
+				}
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+
+	
+	
+	usa_sien2 = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				NOT = { has_war_with = USA }
+				has_war = yes
+				
+		}
+
+		visible = {#ディシジョンが見える条件
+				NOT = { has_war_with = USA }
+				has_country_flag = usa_sien2
+		}
+		
+		fire_only_once = no
+		
+		cost = 100
+		days_remove = 60
+		days_re_enable = 30
+		
+		modifier = {
+			army_attack_factor = 1
+			army_defence_factor = 1
+			army_speed_factor = 0.05
+			navy_capital_ship_attack_factor = 0.20
+			navy_capital_ship_defence_factor = 0.20
+			navy_submarine_attack_factor = 0.2
+			navy_submarine_defence_factor = 0.2
+			navy_screen_attack_factor = 0.15
+			navy_screen_defence_factor = 0.15
+			air_cas_present_factor = 0.35
+			
+		}
+		
+		complete_effect = {
+			USA = { 
+				add_political_power = 150
+				add_war_support = 0.05
+				}
+			if = { limit = { USA = { is_ai = no } }
+				sound_effect = USA_infantry_idle
+				sound_effect = complete_focus
+				}
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	
+	
+	usa_senkyo = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				date > 1937.12.31	
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				date > 1937.12.31
+				NOT = { has_global_flag = peace_flag }
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 365
+		
+		complete_effect = {
+			country_event = { id = h_usa.9 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	
+	usa_eng_hosyou = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				NOT = { has_war_with = ENG }
+				ENG = { has_war = no }
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				NOT = { has_war_with = ENG }
+				ENG = { has_war = no }
+				is_ai = no
+				has_completed_focus = usa_boueki6
+		}
+		
+		fire_only_once = yes
+		
+		cost = 500
+
+		
+		complete_effect = {
+			ENG = { country_event = { id = h_usa.13 } }
+			add_threat = 10
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	usa_chi_hosyou = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				NOT = { has_war_with = CHI }
+				CHI = { has_war = no }
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				NOT = { has_war_with = CHI }
+				CHI = { has_war = no }
+				is_ai = no
+				has_completed_focus = usa_boueki12
+		}
+		
+		fire_only_once = yes
+		
+		cost = 500
+
+		
+		complete_effect = {
+			CHI = { country_event = { id = h_usa.14 } }
+			add_threat = 10
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	usa_ger_hosyou = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				NOT = { has_war_with = GER }
+				GER = { has_war = no }
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				NOT = { has_war_with = GER }
+				GER = { has_war = no }
+				is_ai = no
+				has_completed_focus = usa_boueki2
+		}
+		
+		fire_only_once = yes
+		
+		cost = 500
+
+		
+		complete_effect = {
+			GER = { country_event = { id = h_usa.15 } }
+			add_threat = 10
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	usa_jap_hosyou = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				NOT = { has_war_with = JAP }
+				JAP = { has_war = no }
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				NOT = { has_war_with = JAP }
+				JAP = { has_war = no }
+				is_ai = no
+				has_completed_focus = usa_boueki10
+		}
+		
+		fire_only_once = yes
+		
+		cost = 500
+
+		
+		complete_effect = {
+			JAP = { country_event = { id = h_usa.16 } }
+			add_threat = 10
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	usa_bra_jyama = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				NOT = { has_war_with = BRA }
+				USA = { has_war = no }
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				NOT = { has_war_with = ENG }
+				USA = { has_war = no }
+				has_global_flag = nanbei_arasoi
+				is_ai = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 500
+
+		
+		complete_effect = {
+			BRA = { add_to_variable = { var = bra_point value = -500 } }
+			add_threat = 10
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	usa_ririku = {#
+
+		icon = generic_army_support
+		
+		available = {#使用するための条件
+				tag = USA
+				has_war = no
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = USA
+				has_war = no
+				threat > 0.5
+		}
+		
+		fire_only_once = yes
+		
+		cost = 500
+		days_remove = 90
+		
+		modifier = {
+			political_power_factor = 1
+			consumer_goods_factor = -0.25
+			industrial_capacity_factory = 1
+			industry_repair_factor = 1
+			local_resources_factor = 2
+			production_speed_buildings_factor = 2
+			research_speed_factor = 0.35
+		}
+
+		
+		complete_effect = {
+			add_threat = 15
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+

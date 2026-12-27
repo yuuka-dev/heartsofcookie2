@@ -1,0 +1,204 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		okina_pol_kill_name = {#爆殺「アンチ・ニコニコ・フェスティバル」	名前だけ表記する用
+			picture = pol_nuke_inyume
+		}
+		okina_jnk_kill_name = {#「裏・チャイナクラッシュブロッサム」	名前だけ表記する用
+			picture = jyunko3
+		}
+		okina_hent_kill_name = {#「裏・ウェルカムリシッドカオス」	名前だけ表記する用
+			picture = hent2
+		}
+		okina_peace_kill_name = {#「裏・クレイジーフリーダウン」	名前だけ表記する用
+			picture = peace
+		}
+		
+		
+		
+		
+		okina_haru = {#春
+			picture = okina
+			
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.05
+				army_defence_factor = 0.50
+				army_attack_factor = 0.50
+				heat_attrition_factor = 0.5
+				winter_attrition_factor = 0.5
+				supply_consumption_factor = 0.20
+			}
+			
+		}
+		
+		
+		okina_natsu = {#夏
+			picture = okina
+			
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = -0.05
+				heat_attrition_factor = -0.5
+				winter_attrition_factor = 0.75
+				attrition = 0.33
+				consumer_goods_factor = -0.05
+				army_morale_factor = -0.30
+			}
+			
+		}
+		
+		
+		okina_aki = {#秋
+			picture = okina
+			
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.50
+				industrial_capacity_dockyard = 0.70
+				production_speed_buildings_factor = 0.25
+				min_export = 0.15
+				army_attack_factor = -0.50
+				army_defence_factor = -0.75
+			}
+			
+		}
+		
+		
+		okina_huyu = {#冬
+			picture = okina
+			
+			removal_cost = -1
+			modifier = {
+				army_org_Factor = -0.25
+				max_planning = 0.25
+				planning_speed = -0.50
+				army_defence_factor = 0.50
+				army_attack_factor = -0.75
+				winter_attrition_factor = -0.5
+			}
+			
+		}
+		
+		
+		satomai_1 = {#弾舞「二つ目の台風」
+			picture = chi_war_of_resistance
+			
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.80
+				army_defence_factor = 0.80
+				land_reinforce_rate = 0.3
+				planning_speed = 1
+				army_speed_factor = 0.50
+				political_power_gain = 5
+			}
+			
+		}
+		
+		
+		satomai_2 = {#狂舞「クレイジーバックダンス」
+			picture = chi_war_of_resistance3
+			
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 1.60
+				army_defence_factor = 1.60
+				land_reinforce_rate = 0.5
+				planning_speed = 2
+				army_speed_factor = 1
+			}
+			
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+
+}	
+	
+	
+hidden_ideas = {
+
+
+	okina_tarit = {#隠岐奈の国家元首能力
+			picture = kaijyousyugi
+			
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 1.5
+				army_defence_factor = 1.5
+				army_core_attack_factor = 3
+				army_core_defence_factor = 3
+				army_speed_factor = -0.10
+				land_reinforce_rate = 0.50
+				army_morale_factor = 35
+				#army_org_Factor = 50
+				attrition = -0.77
+				
+			}
+			
+		}
+
+
+	okina_pol_kill = {#爆殺「アンチ・ニコニコ・フェスティバル」
+			picture = kaijyousyugi
+			
+			removal_cost = -1
+			targeted_modifier = {tag = POL attack_bonus_against = 8}
+			targeted_modifier = {tag = POL defense_bonus_against = 15}
+			
+		}
+		
+		
+	okina_jnk_kill = {#「裏・チャイナクラッシュブロッサム」
+			picture = kaijyousyugi
+			
+			removal_cost = -1
+			targeted_modifier = {tag = CHI attack_bonus_against = 2}
+			targeted_modifier = {tag = CHI defense_bonus_against = 2}
+			
+		}
+		
+	okina_hent_kill = {#「裏・パーフェクトサマーアイス」
+			picture = kaijyousyugi
+			
+			removal_cost = -1
+			targeted_modifier = {tag = GRE attack_bonus_against = 2}
+			targeted_modifier = {tag = GRE defense_bonus_against = 2}
+			
+		}
+		
+	okina_peace_kill = {#「裏・クレイジーフリーダウン」
+			picture = kaijyousyugi
+			
+			removal_cost = -1
+			targeted_modifier = {tag = USA attack_bonus_against = 2}
+			targeted_modifier = {tag = USA defense_bonus_against = 2}
+			
+		}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}

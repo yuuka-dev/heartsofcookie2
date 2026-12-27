@@ -1,0 +1,21 @@
+
+state={
+	id=353
+	name="STATE_353"
+	manpower = 923537
+	state_category = town
+
+	history={
+		owner = TUR
+		buildings = {
+			infrastructure = 3
+			arms_factory = 2
+		}
+		add_core_of = TUR
+	}
+
+	provinces={
+		876 9858 9860 9868 9954 10399 11797
+	}
+	local_supplies=0.0
+}

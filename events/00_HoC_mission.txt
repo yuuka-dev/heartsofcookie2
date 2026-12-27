@@ -1,0 +1,72 @@
+﻿add_namespace = h_mission
+
+
+
+##############アフリカ防衛成功############
+country_event = {
+	id = h_mission.1
+	title = h_mission.1.t
+	desc = h_mission.1.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_mission.1.a
+			add_timed_idea = {idea = africa_win days = 90}
+			}
+}
+
+
+
+##############アフリカ防衛失敗############
+country_event = {
+	id = h_mission.2
+	title = h_mission.2.t
+	desc = h_mission.2.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_mission.2.a
+			add_timed_idea = {idea = africa_lose days = 90}
+			}
+}
+
+
+
+##############アフリカ襲撃成功############
+country_event = {
+	id = h_mission.3
+	title = h_mission.3.t
+	desc = h_mission.3.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_mission.3.a
+			add_timed_idea = {idea = africa_win days = 90}
+			}
+}
+
+
+##############アフリカ襲撃失敗############
+country_event = {
+	id = h_mission.4
+	title = h_mission.4.t
+	desc = h_mission.4.d
+	picture = GFX_report_event_military_planning
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_mission.4.a
+			add_timed_idea = {idea = africa_lose days = 90}
+			}
+}

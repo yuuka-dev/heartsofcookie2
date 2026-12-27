@@ -1,0 +1,214 @@
+TUR_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = TUR
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = TUR_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = TUR_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		gilty_1
+		swk_1
+		swk_left1
+		swk_left2
+		swk_left3
+		swk_down1
+		swk_down3
+		swk_god1
+		swk_god2
+		swk_god2_1
+		swk_god2_2
+		swk_god2_5
+		swk_god2_8
+		swk_god2_11
+		swk_god2_12
+		swk_god2_14
+		swk_god2_15
+		swk_ghard1		#聖戦
+		swk_ghard2
+		swk_ghard3
+		swk_ghard4
+		swk_ghard5
+		swk_ghard6
+		swk_ghard7
+		swk_ghard8
+		swk_ghard9
+		swk_ghard10
+		swk_ghard14
+		swk_ghard11
+		swk_ghard12
+		swk_ghard13
+	}
+}
+
+
+TUR_JAP_AI = {#民主
+	name = "日本へコンニチハ！"
+	desc = "笑いたまへ、貴様ら日本の滅びの命運、私が助けてやろう"
+
+	enable = {
+		original_tag = TUR
+		OR = {
+			has_country_flag = TUR_JAP_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = TUR_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = TUR_JAP		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		gilty_1
+		swk_1
+		swk_left1
+		swk_left2
+		swk_left3
+		swk_down1
+		swk_down3
+		swk_god1
+		swk_god3
+		swk_god3_1
+		swk_god3_2
+		swk_god3_6
+		swk_god3_9
+		swk_god3_11
+		swk_god3_13
+		swk_god3_14
+		swk_god3_15
+		swk_ghard1		#聖戦
+		swk_ghard2
+		swk_ghard3
+		swk_ghard4
+		swk_ghard5
+		swk_ghard6
+		swk_ghard7
+		swk_ghard8
+		swk_ghard9
+		swk_ghard10
+		swk_ghard14
+		swk_ghard11
+		swk_ghard12
+		swk_ghard13
+	}
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "JAP"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "BRA"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "GER"			
+		value = 70
+	}	
+	
+	
+}
+
+
+TUR_GER_AI = {#民主
+	name = "守谷布教電撃戦！"
+	desc = "笑え、キミも笑えば守谷教の素晴らしさが理解できる"
+
+	enable = {
+		original_tag = TUR
+		OR = {
+			has_country_flag = TUR_GER_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = TUR_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = TUR_GER		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		gilty_1
+		swk_1
+		swk_left1
+		swk_left2
+		swk_left3
+		swk_down1
+		swk_down3
+		swk_god1
+		swk_god3
+		swk_god3_1
+		swk_god3_3
+		swk_god3_5
+		swk_god3_8
+		swk_god3_11
+		swk_god3_13
+		swk_god3_14
+		swk_god3_15
+		swk_ghard1		#聖戦
+		swk_ghard2
+		swk_ghard3
+		swk_ghard4
+		swk_ghard5
+		swk_ghard6
+		swk_ghard7
+		swk_ghard8
+		swk_ghard9
+		swk_ghard10
+		swk_ghard14
+		swk_ghard11
+		swk_ghard12
+		swk_ghard13
+	}
+	
+	
+	ai_strategy = {
+		type = alliance
+		id = "GER"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "GER"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "BRA"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "JAP"			
+		value = 70
+	}	
+	
+	
+}

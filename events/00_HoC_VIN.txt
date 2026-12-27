@@ -1,0 +1,272 @@
+﻿add_namespace = vin
+
+
+
+##############横取り作戦############
+country_event = {
+	id = vin.1
+	title = vin.1.t
+	desc = vin.1.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = VIN
+		RAJ	= {has_war_with = YUN}
+		country_exists = YUN
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	
+	option = { # OptionA
+		name = vin.1.a
+		ai_chance = { factor = 0 }
+			VIN = { 
+			declare_war_on = {
+			target = YUN
+			type = annex_everything}
+			}
+			599 = { add_claim_by = VIN }
+			594 = { add_claim_by = VIN }
+			592 = { add_claim_by = VIN }
+			593 = { add_claim_by = VIN }
+			591 = { add_claim_by = VIN }
+		}
+		
+	option = { # OptionA
+		name = vin.1.b
+		ai_chance = { factor = 100 }
+		}
+	}
+	
+	
+	
+##############横取り作戦2############
+country_event = {
+	id = vin.2
+	title = vin.2.t
+	desc = vin.2.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = VIN
+		GXC = { is_in_faction = no }
+		date > 1936.4.1
+		country_exists = GXC
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = vin.2.a
+		ai_chance = { factor = 0 }
+			VIN = { 
+			declare_war_on = {
+			target = GXC
+			type = annex_everything}
+		}
+		GXC = { add_timed_idea = {
+		idea = downpower2
+		days = 200 }
+			}
+		set_global_flag = vin_flag2
+			}
+
+		
+	option = { # OptionA
+		name = vin.2.b
+		ai_chance = { factor = 100 }
+		}
+	}
+	
+##############横取り作戦フランス3############
+country_event = {
+	id = vin.3
+	title = vin.3.t
+	desc = vin.3.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = VIN
+		GXC = { is_in_faction = no }
+		date > 1936.4.1
+		has_global_flag = vin_flag2
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = vin.3.a
+		ai_chance = { factor = 99 }
+			hidden_effect = {
+			set_global_flag = vin_flag1
+		}
+			}
+
+		
+	option = { # OptionA
+		name = vin.2.b
+		ai_chance = { factor = 1 }
+		}
+	}	
+	
+	
+	
+	
+##############横取り作戦フランス側############
+country_event = {
+	id = vin.4
+	title = vin.4.t
+	desc = vin.4.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = FRA
+		has_global_flag = vin_flag1
+		date > 1936.4.1
+		
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = vin.4.a
+		ai_chance = { factor = 70 }
+			VIN = { set_state_owner = 670
+					set_state_owner = 741 }
+			VIN = {country_event = { id = vin.5 days = 0 }}
+			}
+
+		
+	option = { # OptionA
+		name = vin.4.b
+		ai_chance = { factor = 30 }
+		VIN = {country_event = { id = vin.6 days = 0 }}
+		FRA = { add_timed_idea = {
+		idea = downpower
+		days = 200 }
+			}
+		}
+	}
+
+
+
+##############横取り作戦成功！############
+country_event = {
+	id = vin.5
+	title = vin.5.t
+	desc = vin.5.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only	= yes
+
+	
+	option = { # OptionA
+		name = vin.5.a
+			VIN = { set_state_owner = 670
+					set_state_owner = 741 }
+			set_global_flag = vin_flag3
+			}
+	}
+
+
+
+
+
+
+##############横取り作戦失敗############
+country_event = {
+	id = vin.6
+	title = vin.6.t
+	desc = vin.6.d
+	picture = GFX_event_test
+	
+	
+	is_triggered_only	= yes
+	option = { # OptionA
+		name = vin.6.a
+			FRA = { add_timed_idea = {
+		idea = downpower
+		days = 200 }
+			}
+	}
+}	
+
+	
+##############便乗日中戦争############
+country_event = {
+	id = vin.8
+	title = vin.8.t
+	desc = vin.8.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = VIN
+		RAJ = { has_war_with = CHI}
+		JAP = { has_war_with = CHI }
+		NOT = { is_in_faction_with = SIA }
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = vin.8.a
+		ai_chance = { factor = 40 }
+			VIN = { 
+			declare_war_on = {
+			target = JAP
+			type = annex_everything
+			generator = { 1 }	}
+		}
+			VIN = { 
+			declare_war_on = {
+			target = RAJ
+			type = annex_everything
+			generator = { 1 }	}
+		}
+			}
+
+		
+	option = { # OptionA
+		name = vin.8.b
+		ai_chance = { factor = 40 }
+			VIN = { 
+			declare_war_on = {
+			target = CHI
+			type = annex_everything
+			generator = { 1 }	}
+		}
+	}
+	option = { # OptionA
+		name = vin.8.c
+		ai_chance = { factor = 20 }
+		}
+		
+		
+	}

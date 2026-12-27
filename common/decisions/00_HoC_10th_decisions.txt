@@ -1,0 +1,1443 @@
+hoc_10th = {
+	mission1 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			always = no
+		}
+		
+		
+		available = {#使用するための条件
+			num_of_military_factories > 29
+		}
+
+		visible = {#ディシジョンが見える条件
+			is_ai = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_political_power = 150
+			
+			hidden_effect = {
+				set_country_flag = mission4_flag
+				}
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission2 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			always = no
+		}
+		
+		
+		available = {#使用するための条件
+			num_of_factories > 49
+		}
+
+		visible = {#ディシジョンが見える条件
+			is_ai = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			set_equipment_fraction = 1.10
+			
+			hidden_effect = {
+				set_country_flag = mission5_flag
+				}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission3 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			always = no
+		}
+		
+		
+		available = {#使用するための条件
+			OR = {
+				is_in_faction = yes
+				is_major = yes
+				is_faction_leader = yes
+				}
+		}
+
+		visible = {#ディシジョンが見える条件
+			is_ai = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			custom_effect_tooltip = gatya_10th_tt
+			hidden_effect = {
+				country_event = { id = h_gatya.102 days = 0 }
+			}
+			hidden_effect = {
+				set_country_flag = mission6_flag
+				}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission4 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			OR = {
+				num_of_controlled_states > 4
+				num_occupied_states > 4
+				}
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission4_flag
+			has_country_flag = mission5_flag
+			has_country_flag = mission6_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_political_power = 200
+			
+			hidden_effect = {
+				set_country_flag = mission7_flag
+				}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	mission5 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			has_political_power > 299
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission4_flag
+			has_country_flag = mission5_flag
+			has_country_flag = mission6_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_research_slot = 1
+			
+			hidden_effect = {
+				set_country_flag = mission8_flag
+				}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission6 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			OR = {
+				has_war_support > 0.49
+				has_stability > 0.49
+				}
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission4_flag
+			has_country_flag = mission5_flag
+			has_country_flag = mission6_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = hard_work_sp
+				days = 90
+			}
+			
+			hidden_effect = {
+				set_country_flag = mission9_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission7 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			num_of_naval_factories > 24
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission7_flag
+			has_country_flag = mission8_flag
+			has_country_flag = mission9_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+			
+			hidden_effect = {
+				set_country_flag = mission10_flag1
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission8 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			land_doctrine_level > 1
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission7_flag
+			has_country_flag = mission8_flag
+			has_country_flag = mission9_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+			}
+			
+			hidden_effect = {
+				set_country_flag = mission10_flag2
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission9 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			is_puppet = no
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission7_flag
+			has_country_flag = mission8_flag
+			has_country_flag = mission9_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			every_owned_state = {add_extra_state_shared_building_slots = 3}
+			
+			hidden_effect = {
+				set_country_flag = mission10_flag3
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	mission10 = {
+
+	
+		icon = GFX_cookie_10th_icon2
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			has_political_power > 399
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission10_flag1
+			has_country_flag = mission10_flag2
+			has_country_flag = mission10_flag3
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			custom_effect_tooltip = gatya_10th2_tt
+			hidden_effect = {
+				country_event = { id = h_gatya_god.1 days = 0 }
+			}
+			
+			hidden_effect = {
+				set_country_flag = mission11_flag
+				set_country_flag = mission12_flag
+				set_country_flag = mission13_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	mission11 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			num_of_factories > 149
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission11_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			hidden_effect = {
+				country_event = { id = cookie_order.53  days = 0 }
+					}
+					custom_effect_tooltip = training_army_TT_10th
+			
+			hidden_effect = {
+				set_country_flag = mission14_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission12 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			amount_research_slots > 3
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission12_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			hidden_effect = {
+				country_event = { id = cookie_order.40  days = 20 }
+					}
+					custom_effect_tooltip = spy5_TT_10th
+			
+			hidden_effect = {
+				set_country_flag = mission15_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission13 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			has_manpower > 4999999
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission13_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = hard_work_sp2
+				days = 90
+			}
+			
+			hidden_effect = {
+				set_country_flag = mission16_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission14 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			has_army_experience > 299
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission14_flag
+			has_country_flag = mission15_flag
+			has_country_flag = mission16_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_ideas = mission14_idea
+			
+			hidden_effect = {
+				set_country_flag = mission17_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	mission15 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			has_navy_experience > 299
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission14_flag
+			has_country_flag = mission15_flag
+			has_country_flag = mission16_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_ideas = mission15_idea
+			
+			hidden_effect = {
+				set_country_flag = mission18_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	mission16 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			has_air_experience > 299
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission14_flag
+			has_country_flag = mission15_flag
+			has_country_flag = mission16_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_ideas = mission16_idea
+			
+			hidden_effect = {
+				set_country_flag = mission19_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	mission17 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			OR = {
+				has_war_support > 0.99
+				has_stability > 0.99
+				}
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission17_flag
+			has_country_flag = mission18_flag
+			has_country_flag = mission19_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}
+			
+			hidden_effect = {
+				set_country_flag = mission20_flag1
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission18 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			OR = {
+				fascism > 0.99
+				communism > 0.99
+				democratic > 0.99
+				}
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission17_flag
+			has_country_flag = mission18_flag
+			has_country_flag = mission19_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+			
+			hidden_effect = {
+				set_country_flag = mission20_flag2
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission19 = {
+
+	
+		icon = GFX_cookie_10th_icon1
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			threat > 0.84
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission17_flag
+			has_country_flag = mission18_flag
+			has_country_flag = mission19_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 2
+				uses = 2
+				category = electronics
+			}
+			
+			hidden_effect = {
+				set_country_flag = mission20_flag3
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission20 = {
+
+	
+		icon = GFX_cookie_10th_icon2
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			OR = {
+				num_divisions > 299
+				has_political_power > 1249
+				num_of_factories > 349
+				}
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission20_flag1
+			has_country_flag = mission20_flag2
+			has_country_flag = mission20_flag3
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = hard_work_sp3
+				days = 125
+			}
+			add_timed_idea = {
+				idea = kenkyuu
+				days = 70
+			}
+			
+			hidden_effect = {
+				set_country_flag = mission21_flag
+				set_country_flag = mission22_flag
+				set_country_flag = mission23_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	
+	mission21 = {
+
+	
+		icon = GFX_cookie_10th_icon3
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			has_army_experience > 799
+			has_navy_experience > 799
+			has_air_experience > 799
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission21_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			custom_effect_tooltip = gatya_10th3_tt
+			hidden_effect = {
+				country_event = { id = h_gatya.1 days = 0 }
+			}
+			
+			hidden_effect = {
+				set_country_flag = mission24_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission22 = {
+
+	
+		icon = GFX_cookie_10th_icon3
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			OR = {
+				has_tech = hohei_infantry10
+				has_tech = sensya_infantry12
+				}
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission22_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_timed_idea = {idea = hard_work_god days = 120}
+			
+			hidden_effect = {
+				set_country_flag = mission25_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	mission23 = {
+
+	
+		icon = GFX_cookie_10th_icon3
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			num_subjects > 9
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission23_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_research_slot = 2
+			
+			hidden_effect = {
+				set_country_flag = mission26_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	mission24 = {
+
+	
+		icon = GFX_cookie_10th_icon3
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			num_of_nukes > 1
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission24_flag
+			has_country_flag = mission25_flag
+			has_country_flag = mission26_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			custom_effect_tooltip = gatya_10th2_tt
+			hidden_effect = {
+				country_event = { id = h_gatya_god.1 days = 0 }
+			}
+			
+			hidden_effect = {
+				set_country_flag = mission27_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission25 = {
+
+	
+		icon = GFX_cookie_10th_icon3
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			political_power_daily > 14.9
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission24_flag
+			has_country_flag = mission25_flag
+			has_country_flag = mission26_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_ideas = mission25_idea
+			
+			hidden_effect = {
+				set_country_flag = mission28_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	mission26 = {
+
+	
+		icon = GFX_cookie_10th_icon3
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			land_doctrine_level > 7
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission24_flag
+			has_country_flag = mission25_flag
+			has_country_flag = mission26_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_ideas = mission26_idea
+			
+			hidden_effect = {
+				set_country_flag = mission29_flag
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission27 = {
+
+	
+		icon = GFX_cookie_10th_icon3
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			has_manpower > 24999999
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission27_flag
+			has_country_flag = mission28_flag
+			has_country_flag = mission29_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_timed_idea = {idea = ger_mission3_sp days = 120}
+			
+			hidden_effect = {
+				set_country_flag = mission30_flag1
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission28 = {
+
+	
+		icon = GFX_cookie_10th_icon3
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			OR = {
+				num_of_controlled_states > 29
+				num_occupied_states > 29
+				}
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission27_flag
+			has_country_flag = mission28_flag
+			has_country_flag = mission29_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_timed_idea = {idea = sov_mission2_sp days = 120}
+			
+			hidden_effect = {
+				set_country_flag = mission30_flag2
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	
+	mission29 = {
+
+	
+		icon = GFX_cookie_10th_icon3
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			num_divisions > 999
+			
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission27_flag
+			has_country_flag = mission28_flag
+			has_country_flag = mission29_flag
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = final_order
+				days = 120
+			}
+			hidden_effect = {
+				set_country_flag = mission30_flag3
+			}
+				
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	mission30 = {
+
+	
+		icon = GFX_cookie_10th_icon2
+
+		allowed = {#ディシジョンの条件・許可
+			#always = no
+		}
+		
+		
+		available = {#使用するための条件
+			has_country_flag = udk_fes_tt
+			has_country_flag = tis_fes_tt
+			has_country_flag = joker_fes_tt
+			has_country_flag = hsi_fes_tt
+			has_country_flag = bnkrg_fes_tt	
+		}
+
+		visible = {#ディシジョンが見える条件
+			has_country_flag = mission30_flag1
+			has_country_flag = mission30_flag2
+			has_country_flag = mission30_flag3
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		
+		complete_effect = {
+			#custom_effect_tooltip = mission_complete_tt
+			add_ideas = mission30_idea
+			
+			hidden_effect = {
+				create_field_marshal = {
+				name = "ZUN(神)"
+				portrait_path = "gfx/leaders/GAT/fes_zun.dds"
+				traits = {}
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 90
+					}
+				set_country_flag = mission_comp
+			}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	
+	zun1 = {#ビール！ビール！ 
+
+		icon = GFX_cookie_10th_icon3
+
+		
+		available = {#使用するための条件
+				has_country_flag = mission_comp
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = mission_comp
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+		
+		}
+
+		days_remove = 60
+		days_re_enable = 30
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+			add_political_power = 3000
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	zun2 = {#布都切りてぇ… 
+
+		icon = GFX_cookie_10th_icon3
+
+		
+		available = {#使用するための条件
+				has_country_flag = mission_comp
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_country_flag = mission_comp
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+		
+		}
+
+		days_remove = 120
+		days_re_enable = 60
+
+		cost = 0
+
+		complete_effect = {
+		custom_effect_tooltip = syougun_tt
+			add_timed_idea = {
+				idea = jyunko_9
+				days = 120
+			}
+			add_timed_idea = {
+				idea = peace_boss
+				days = 120
+			}
+			add_timed_idea = {
+				idea = hent_jigoku
+				days = 120
+			}
+			add_timed_idea = {
+				idea = satomai_2
+				days = 120
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+
+}
+
+

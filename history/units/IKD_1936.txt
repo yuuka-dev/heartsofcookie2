@@ -1,0 +1,279 @@
+﻿division_template = {
+	name = "学会員"
+	
+	regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 0 y = 4 }
+					
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 1 y = 3 }
+					infantry = { x = 1 y = 4 }
+					
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					infantry = { x = 2 y = 2 }
+					infantry = { x = 2 y = 3 }
+					infantry = { x = 2 y = 4 }
+					
+					artillery_brigade = { x = 3 y = 0 }
+					artillery_brigade = { x = 3 y = 1 }
+					infantry = { x = 3 y = 2 }
+					infantry = { x = 3 y = 3 }
+				}
+		support = {
+		artillery = { x = 0 y = 0 }  # US Hvy Field Arty consisted of 2 Bns, 155mm howitzers
+		engineer = { x = 0 y = 1 }   # US Eng Rgt consisted of 2 Bns
+	}
+				
+				
+	}
+division_template = {
+	name = "学会員"  
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 0 y = 4 }
+					
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 1 y = 3 }
+					infantry = { x = 1 y = 4 }
+					
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					infantry = { x = 2 y = 2 }
+					infantry = { x = 2 y = 3 }
+					
+					artillery_brigade = { x = 3 y = 0 }
+					artillery_brigade = { x = 3 y = 1 }
+					artillery_brigade = { x = 3 y = 2 }
+					artillery_brigade = { x = 3 y = 3 }
+	}
+	
+	support = {
+		artillery = { x = 0 y = 0 }  # US Hvy Field Arty consisted of 2 Bns, 155mm howitzers
+		engineer = { x = 0 y = 1 }   # US Eng Rgt consisted of 2 Bns
+	}
+}
+
+
+units = {
+	##### Ejército de Cuba #####
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+
+	
+	
+	division= {	
+		name = "学会員"
+		location = 4111 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 4111 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+
+	
+	
+	division= {	
+		name = "学会員"
+		location = 4111 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 4111 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}division= {	
+		name = "学会員"
+		location = 792 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 792 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}division= {	
+		name = "学会員"
+		location = 792 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 792 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 7184 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}division= {	
+		name = "学会員"
+		location = 792 # Havana
+		division_template = "学会員"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "学会員"
+		location = 792 # Havana
+		division_template = "学会員" 
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+}

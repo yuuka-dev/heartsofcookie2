@@ -1,0 +1,471 @@
+hoc_dicision = {
+	daitosyokan = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			NOT = { has_idea = daitosyokan1 }
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		
+		modifier = {
+		}
+		complete_effect = {
+		add_ideas = daitosyokan1
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	
+	
+	daitosyokan2 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			has_idea = daitosyokan1
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		modifier = {
+		}
+		complete_effect = {
+		add_ideas = daitosyokan2
+		remove_ideas = daitosyokan1
+
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	daitosyokan3 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			has_idea = daitosyokan2
+		}
+		
+		fire_only_once = yes
+		
+		cost = 150
+		
+		modifier = {
+		}
+		complete_effect = {
+		add_ideas = daitosyokan3
+		remove_ideas = daitosyokan2
+
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	
+	
+	daitosyokan4 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			has_idea = daitosyokan3
+		}
+		
+		fire_only_once = yes
+		
+		cost = 200
+		
+		modifier = {
+		}
+		complete_effect = {
+		add_ideas = daitosyokan4
+		remove_ideas = daitosyokan3
+
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	
+	
+	daitosyokan5 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			has_idea = daitosyokan4
+		}
+		
+		fire_only_once = yes
+		
+		cost = 250
+		
+		modifier = {
+		}
+		complete_effect = {
+		add_ideas = daitosyokan5
+		remove_ideas = daitosyokan4
+
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	
+	
+	daitosyokan6 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			has_idea = daitosyokan5
+		}
+		
+		fire_only_once = yes
+		
+		cost = 300
+		
+		modifier = {
+		}
+		complete_effect = {
+		add_ideas = daitosyokan6
+		remove_ideas = daitosyokan5
+
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	
+	daitosyokan7 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			has_idea = daitosyokan6
+		}
+		
+		fire_only_once = yes
+		
+		cost = 350
+		
+		modifier = {
+		}
+		complete_effect = {
+		add_ideas = daitosyokan7
+		remove_ideas = daitosyokan6
+
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	daitosyokan8 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			has_idea = daitosyokan7
+		}
+		
+		fire_only_once = yes
+		
+		cost = 400
+		
+		modifier = {
+		}
+		complete_effect = {
+		add_ideas = daitosyokan8
+		remove_ideas = daitosyokan7
+
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	daitosyokan9 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			has_idea = daitosyokan8
+		}
+		
+		fire_only_once = yes
+		
+		cost = 450
+		
+		modifier = {
+		}
+		complete_effect = {
+		add_ideas = daitosyokan9
+		remove_ideas = daitosyokan8
+
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	
+	daitosyokan10 = {
+
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			has_idea = daitosyokan9
+		}
+		
+		fire_only_once = yes
+		
+		cost = 500
+		
+		modifier = {
+		}
+		complete_effect = {
+		add_ideas = daitosyokan10
+		remove_ideas = daitosyokan9
+
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	
+	
+	style_change = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+			NOT = { has_completed_focus = ENG_1_new }
+			NOT = { has_completed_focus = ENG_newnf_tis16 }
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			NOT = { has_completed_focus = ENG_1_new }
+			NOT = { has_completed_focus = ENG_newnf_tis16 }
+			is_ai = no
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 0
+		days_remove = 30
+		
+		modifier = {
+		}
+		complete_effect = {
+			country_event = { id = new_ENG.19 days = 0 }
+		}
+		
+		ai_will_do = {
+			factor = 5
+			
+			modifier = {
+				factor = 0
+				difficulty > 3
+				}
+				
+			modifier = {
+				factor = 50
+				has_war = yes
+				}
+			
+			
+		}
+	}
+	
+	
+	
+	
+	hensyuusya_project2 = {
+
+	
+		icon = generic_prepare_civil_war
+
+		allowed = {#ディシジョンの条件・許可
+				original_tag = ENG
+		}
+		
+		
+		available = {#使用するための条件
+			tag = ENG
+			threat > 0.50
+			num_of_factories > 300
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = ENG
+			is_ai = no
+		}
+		
+		fire_only_once = yes
+		fixed_random_seed = no
+		cost = 0
+		days_remove = 0
+		
+		modifier = {
+		}
+		complete_effect = {
+			set_technology = {
+				hensyuusya_infantry2 = 1
+			}
+		}
+		
+		ai_will_do = {
+			factor = 100
+		}
+	}
+	
+	
+	
+	
+
+	
+}

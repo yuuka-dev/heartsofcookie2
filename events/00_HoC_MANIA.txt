@@ -1,0 +1,1434 @@
+﻿add_namespace = h_mania
+
+
+
+##########################
+country_event = {
+	id = h_mania.1
+	title = h_mania.1.t
+	desc = h_mania.1.d
+	picture = GFX_event_test
+	
+	
+	fire_only_once = yes
+	hidden = yes
+	is_triggered_only = yes
+
+	
+	option = { # OptionA
+		name = h_mania.1.a
+			every_country = {
+				if = { limit = { is_ai = yes}
+				add_ideas = mania1
+					}
+				else = {
+				add_ideas = mania_player		
+					}
+				}
+		}
+	
+
+
+	
+}
+
+
+
+country_event = {#時間経過1
+	id = h_mania.2
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		date > 1936.1.20
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania1
+					add_ideas = mania2
+					remove_ideas = mania_player_com
+					}
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+				sound_effect = "failed"
+			}
+	}
+	
+}
+
+
+
+
+country_event = {#時間経過2
+	id = h_mania.3
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		date > 1936.6.1
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania1
+					add_ideas = mania2
+					add_ideas = mania3
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+				}
+				sound_effect = "failed"
+			}
+	}
+	
+}
+
+
+
+
+
+country_event = {#時間経過3
+	id = h_mania.4
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		date > 1937.1.1
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania1
+					add_ideas = mania2
+					add_ideas = mania3
+					add_ideas = mania4
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+				}
+				sound_effect = "failed"
+			}
+	}
+	
+}
+
+
+
+
+country_event = {#時間経過4
+	id = h_mania.5
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		date > 1937.6.1
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania1
+					add_ideas = mania2
+					add_ideas = mania3
+					add_ideas = mania4
+					add_ideas = mania5
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+				}
+				sound_effect = "failed"
+			}
+	}
+	
+}
+
+
+
+
+country_event = {#時間経過5
+	id = h_mania.6
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		date > 1937.12.1
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania1
+					add_ideas = mania2
+					add_ideas = mania3
+					add_ideas = mania4
+					add_ideas = mania5
+					add_ideas = mania6
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+				}
+				sound_effect = "failed"
+			}
+	}
+	
+}
+
+
+
+country_event = {#時間経過6
+	id = h_mania.7
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		date > 1938.6.1
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania1
+					add_ideas = mania2
+					add_ideas = mania3
+					add_ideas = mania4
+					add_ideas = mania5
+					add_ideas = mania6
+					add_ideas = mania7
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+
+
+country_event = {#時間経過7
+	id = h_mania.8
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		date > 1938.12.1
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania1
+					add_ideas = mania2
+					add_ideas = mania3
+					add_ideas = mania4
+					add_ideas = mania5
+					add_ideas = mania6
+					add_ideas = mania7
+					add_ideas = mania8
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+
+country_event = {#時間経過8
+	id = h_mania.9
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		date > 1939.6.1
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania1
+					add_ideas = mania2
+					add_ideas = mania3
+					add_ideas = mania4
+					add_ideas = mania5
+					add_ideas = mania6
+					add_ideas = mania7
+					add_ideas = mania8
+					add_ideas = mania9
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+country_event = {#時間経過9
+	id = h_mania.10
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		date > 1940.1.1
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania1
+					add_ideas = mania2
+					add_ideas = mania3
+					add_ideas = mania4
+					add_ideas = mania5
+					add_ideas = mania6
+					add_ideas = mania7
+					add_ideas = mania8
+					add_ideas = mania9
+					add_ideas = mania10
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+
+
+
+country_event = {#時間経過貼り直し
+	id = h_mania.11
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	hidden = yes
+
+	fire_only_once = no
+	
+	trigger = {
+		is_ironman = yes
+		date > 1940.1.30
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 90
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania1
+					add_ideas = mania2
+					add_ideas = mania3
+					add_ideas = mania4
+					add_ideas = mania5
+					add_ideas = mania6
+					add_ideas = mania7
+					add_ideas = mania8
+					add_ideas = mania9
+					add_ideas = mania10
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+				}
+			}
+		}
+	
+
+
+
+
+
+
+
+##################################################
+
+country_event = {#フランス降伏強化
+	id = h_mania.21
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		OR = {
+		FRA = { exists = no }
+		FRA = { has_capitulated = yes }
+		FRA = { is_puppet = yes }
+			}
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania_fra_down
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+		
+		
+		
+		
+country_event = {#BRA降伏強化
+	id = h_mania.12
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		OR = {
+		BRA = { exists = no }
+		BRA = { has_capitulated = yes }
+		BRA = { is_puppet = yes }
+			}
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania_bra_down
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+		
+		
+		
+country_event = {#CHI降伏強化
+	id = h_mania.13
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		OR = {
+		CHI = { exists = no }
+		CHI = { has_capitulated = yes }
+		CHI = { is_puppet = yes }
+			}
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania_chi_down
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+		
+		
+country_event = {#BNK降伏強化
+	id = h_mania.14
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		OR = {
+		BNK = { exists = no }
+		BNK = { has_capitulated = yes }
+		BNK = { is_puppet = yes }
+			}
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania_bnk_down
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+country_event = {#JAP降伏強化
+	id = h_mania.15
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		OR = {
+		JAP = { exists = no }
+		JAP = { has_capitulated = yes }
+		JAP = { is_puppet = yes }
+			}
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania_jap_down
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+
+
+country_event = {#ITA降伏強化
+	id = h_mania.16
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		OR = {
+		ITA = { exists = no }
+		ITA = { has_capitulated = yes }
+		ITA = { is_puppet = yes }
+			}
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania_ita_down
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+
+
+
+country_event = {#USA降伏強化
+	id = h_mania.17
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		OR = {
+		USA = { exists = no }
+		USA = { has_capitulated = yes }
+		USA = { is_puppet = yes }
+			}
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania_usa_down
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+
+
+
+
+country_event = {#GER降伏強化
+	id = h_mania.18
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		OR = {
+		GER = { exists = no }
+		GER = { has_capitulated = yes }
+		GER = { is_puppet = yes }
+			}
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania_ger_down
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+
+
+country_event = {#SOV降伏強化
+	id = h_mania.19
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		OR = {
+		SOV = { exists = no }
+		SOV = { has_capitulated = yes }
+		SOV = { is_puppet = yes }
+			}
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania_sov_down
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}
+
+
+
+
+country_event = {#ENG降伏強化
+	id = h_mania.20
+	title = h_mania.2.t
+	desc = h_mania.2.d
+	picture = GFX_report_event_soviet_soldiers_tank
+	
+
+	
+	#major = yes
+	#hidden = yes
+
+	fire_only_once = yes
+	
+	trigger = {
+		is_ironman = yes
+		OR = {
+		ENG = { exists = no }
+		ENG = { has_capitulated = yes }
+		ENG = { is_puppet = yes }
+			}
+		is_ai = no
+		}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = { # OptionA
+		name = h_mania.2.a
+			hidden_effect = {
+			every_country ={ 
+				limit = { is_ai = yes }
+					add_ideas = mania_eng_down
+					remove_ideas = mania_player_com
+					}
+					if = { limit = { is_ai = no }
+					every_country = { limit = { is_in_faction_with = ROOT }
+						remove_ideas = mania1 
+						remove_ideas = mania2
+						remove_ideas = mania3
+						remove_ideas = mania4
+						remove_ideas = mania5
+						remove_ideas = mania6
+						remove_ideas = mania7
+						remove_ideas = mania8
+						remove_ideas = mania9
+						remove_ideas = mania10
+						remove_ideas = mania_bra_down
+						remove_ideas = mania_chi_down
+						remove_ideas = mania_bnk_down
+						remove_ideas = mania_jap_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_usa_down
+						remove_ideas = mania_ger_down
+						remove_ideas = mania_sov_down
+						remove_ideas = mania_eng_down
+						remove_ideas = mania_ita_down
+						remove_ideas = mania_fra_down
+						add_ideas = mania_player_com
+						}
+					}
+					sound_effect = "failed"
+				}
+			}
+		}		

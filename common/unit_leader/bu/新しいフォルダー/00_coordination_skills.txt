@@ -1,0 +1,804 @@
+leader_coordination_skills = {
+
+	### NAVY ###
+
+	1 = {
+		cost = 10
+		type = navy
+		modifier = {
+			naval_coordination = 0.01
+		}
+	}
+
+	2 = {
+		cost = 20
+		type = navy
+		modifier = {
+			naval_coordination = 0.02
+		}
+	}
+
+	3 = {
+		cost = 30
+		type = navy
+		modifier = {
+			naval_coordination = 0.03
+		}
+	}
+
+	4 = {
+		cost = 40
+		type = navy
+		modifier = {
+			naval_coordination = 0.04
+		}
+	}
+
+	5 = {
+		cost = 50
+		type = navy
+		modifier = {
+			naval_coordination = 0.05
+		}
+	}
+
+	6 = {
+		cost = 60
+		type = navy
+		modifier = {
+			naval_coordination = 0.06
+		}
+	}
+
+	7 = {
+		cost = 70
+		type = navy
+		modifier = {
+			naval_coordination = 0.07
+		}
+	}
+
+	8 = {
+		cost = 80
+		type = navy
+		modifier = {
+			naval_coordination = 0.08
+		}
+	}
+
+	9 = {
+		cost = 90
+		type = navy
+		modifier = {
+			naval_coordination = 0.09
+		}
+	}
+
+	10 = {
+		cost = 100
+		type = navy
+		modifier = {
+			naval_coordination = 0.1
+		}
+	}
+
+	11 = {
+		cost = 150
+		type = navy
+		modifier = {
+			naval_coordination = 0.11
+		}
+	}
+
+	12 = {
+		cost = 200
+		type = navy
+		modifier = {
+			naval_coordination = 0.12
+		}
+	}
+
+	13 = {
+		cost = 250
+		type = navy
+		modifier = {
+			naval_coordination = 0.13
+		}
+	}
+
+	14 = {
+		cost = 300
+		type = navy
+		modifier = {
+			naval_coordination = 0.14
+		}
+	}
+
+	15 = {
+		cost = 350
+		type = navy
+		modifier = {
+			naval_coordination = 0.15
+		}
+	}
+
+	16 = {
+		cost = 400
+		type = navy
+		modifier = {
+			naval_coordination = 0.16
+		}
+	}
+
+	17 = {
+		cost = 450
+		type = navy
+		modifier = {
+			naval_coordination = 0.17
+		}
+	}
+
+	18 = {
+		cost = 500
+		type = navy
+		modifier = {
+			naval_coordination = 0.18
+		}
+	}
+
+	19 = {
+		cost = 550
+		type = navy
+		modifier = {
+			naval_coordination = 0.19
+		}
+	}
+
+	20 = {
+		cost = 600
+		type = navy
+		modifier = {
+			naval_coordination = 0.20
+		}
+	}
+
+	21 = {
+		cost = 700
+		type = navy
+		modifier = {
+			naval_coordination = 0.21
+		}
+	}
+
+	22 = {
+		cost = 800
+		type = navy
+		modifier = {
+			naval_coordination = 0.22
+		}
+	}
+
+	23 = {
+		cost = 900
+		type = navy
+		modifier = {
+			naval_coordination = 0.23
+		}
+	}
+
+	24 = {
+		cost = 1000
+		type = navy
+		modifier = {
+			naval_coordination = 0.24
+		}
+	}
+
+	25 = {
+		cost = 1100
+		type = navy
+		modifier = {
+			naval_coordination = 0.25
+		}
+	}
+	
+	26 = {
+		cost = 1200
+		type = navy
+		modifier = {
+			naval_coordination = 0.26
+		}
+	}
+	
+	27 = {
+		cost = 1300
+		type = navy
+		modifier = {
+			naval_coordination = 0.27
+		}
+	}
+	
+	28 = {
+		cost = 1400
+		type = navy
+		modifier = {
+			naval_coordination = 0.28
+		}
+	}
+	
+	29 = {
+		cost = 1500
+		type = navy
+		modifier = {
+			naval_coordination = 0.29
+		}
+	}
+	
+	30 = {
+		cost = 1600
+		type = navy
+		modifier = {
+			naval_coordination = 0.3
+		}
+	}
+	
+	31 = {
+		cost = 2000
+		type = navy
+		modifier = {
+			naval_coordination = 0.31
+		}
+	}
+	
+	32 = {
+		cost = 2400
+		type = navy
+		modifier = {
+			naval_coordination = 0.32
+		}
+	}
+	
+	33 = {
+		cost = 2800
+		type = navy
+		modifier = {
+			naval_coordination = 0.33
+		}
+	}
+	
+	34 = {
+		cost = 3200
+		type = navy
+		modifier = {
+			naval_coordination = 0.34
+		}
+	}
+	
+	35 = {
+		cost = 3600
+		type = navy
+		modifier = {
+			naval_coordination = 0.35
+		}
+	}
+	
+	36 = {
+		cost = 4000
+		type = navy
+		modifier = {
+			naval_coordination = 0.36
+		}
+	}
+	
+	37 = {
+		cost = 4400
+		type = navy
+		modifier = {
+			naval_coordination = 0.37
+		}
+	}
+	
+	38 = {
+		cost = 4800
+		type = navy
+		modifier = {
+			naval_coordination = 0.38
+		}
+	}
+	
+	39 = {
+		cost = 5200
+		type = navy
+		modifier = {
+			naval_coordination = 0.39
+		}
+	}
+	
+	40 = {
+		cost = 5600
+		type = navy
+		modifier = {
+			naval_coordination = 0.4
+		}
+	}
+	
+	41 = {
+		cost = 6000
+		type = navy
+		modifier = {
+			naval_coordination = 0.41
+		}
+	}
+	
+	42 = {
+		cost = 6500
+		type = navy
+		modifier = {
+			naval_coordination = 0.42
+		}
+	}
+	
+	43 = {
+		cost = 7000
+		type = navy
+		modifier = {
+			naval_coordination = 0.43
+		}
+	}
+	
+	44 = {
+		cost = 7500
+		type = navy
+		modifier = {
+			naval_coordination = 0.44
+		}
+	}
+	
+	45 = {
+		cost = 8000
+		type = navy
+		modifier = {
+			naval_coordination = 0.45
+		}
+	}
+	
+	46 = {
+		cost = 8500
+		type = navy
+		modifier = {
+			naval_coordination = 0.46
+		}
+	}
+	
+	47 = {
+		cost = 9000
+		type = navy
+		modifier = {
+			naval_coordination = 0.47
+		}
+	}
+	
+	48 = {
+		cost = 9500
+		type = navy
+		modifier = {
+			naval_coordination = 0.48
+		}
+	}
+	
+	49 = {
+		cost = 10000
+		type = navy
+		modifier = {
+			naval_coordination = 0.49
+		}
+	}
+	
+	50 = {
+		cost = 10500
+		type = navy
+		modifier = {
+			naval_coordination = 0.50
+		}
+	}
+	
+	51 = {
+		cost = 11000
+		type = navy
+		modifier = {
+			naval_coordination = 0.51
+		}
+	}
+	
+	52 = {
+		cost = 11500
+		type = navy
+		modifier = {
+			naval_coordination = 0.52
+		}
+	}
+	
+	53 = {
+		cost = 12000
+		type = navy
+		modifier = {
+			naval_coordination = 0.53
+		}
+	}
+	
+	54 = {
+		cost = 12500
+		type = navy
+		modifier = {
+			naval_coordination = 0.54
+		}
+	}
+	
+	55 = {
+		cost = 13000
+		type = navy
+		modifier = {
+			naval_coordination = 0.55
+		}
+	}
+	
+	56 = {
+		cost = 13500
+		type = navy
+		modifier = {
+			naval_coordination = 0.56
+		}
+	}
+	
+	57 = {
+		cost = 14000
+		type = navy
+		modifier = {
+			naval_coordination = 0.57
+		}
+	}
+	
+	58 = {
+		cost = 14500
+		type = navy
+		modifier = {
+			naval_coordination = 0.58
+		}
+	}
+	
+	59 = {
+		cost = 15000
+		type = navy
+		modifier = {
+			naval_coordination = 0.59
+		}
+	}
+	
+	60 = {
+		cost = 15500
+		type = navy
+		modifier = {
+			naval_coordination = 0.60
+		}
+	}
+	
+	61 = {
+		cost = 20000
+		type = navy
+		modifier = {
+			naval_coordination = 0.61
+		}
+	}
+	
+	62 = {
+		cost = 20800
+		type = navy
+		modifier = {
+			naval_coordination = 0.62
+		}
+	}
+	
+	63 = {
+		cost = 21600
+		type = navy
+		modifier = {
+			naval_coordination = 0.63
+		}
+	}
+	
+	64 = {
+		cost = 22400
+		type = navy
+		modifier = {
+			naval_coordination = 0.64
+		}
+	}
+	
+	65 = {
+		cost = 23200
+		type = navy
+		modifier = {
+			naval_coordination = 0.65
+		}
+	}
+	
+	66 = {
+		cost = 24000
+		type = navy
+		modifier = {
+			naval_coordination = 0.66
+		}
+	}
+	
+	67 = {
+		cost = 24800
+		type = navy
+		modifier = {
+			naval_coordination = 0.67
+		}
+	}
+	
+	68 = {
+		cost = 25600
+		type = navy
+		modifier = {
+			naval_coordination = 0.68
+		}
+	}
+	
+	69 = {
+		cost = 26400
+		type = navy
+		modifier = {
+			naval_coordination = 0.69
+		}
+	}
+	
+	70 = {
+		cost = 28000
+		type = navy
+		modifier = {
+			naval_coordination = 0.70
+		}
+	}
+	
+	71 = {
+		cost = 30000
+		type = navy
+		modifier = {
+			naval_coordination = 0.71
+		}
+	}
+	
+	72 = {
+		cost = 32000
+		type = navy
+		modifier = {
+			naval_coordination = 0.72
+		}
+	}
+	
+	73 = {
+		cost = 35000
+		type = navy
+		modifier = {
+			naval_coordination = 0.73
+		}
+	}
+	
+	74 = {
+		cost = 39000
+		type = navy
+		modifier = {
+			naval_coordination = 0.74
+		}
+	}
+	
+	75 = {
+		cost = 44000
+		type = navy
+		modifier = {
+			naval_coordination = 0.75
+		}
+	}
+	
+	76 = {
+		cost = 50000
+		type = navy
+		modifier = {
+			naval_coordination = 0.76
+		}
+	}
+	
+	77 = {
+		cost = 57000
+		type = navy
+		modifier = {
+			naval_coordination = 0.77
+		}
+	}
+	
+	78 = {
+		cost = 64000
+		type = navy
+		modifier = {
+			naval_coordination = 0.78
+		}
+	}
+	
+	79 = {
+		cost = 73000
+		type = navy
+		modifier = {
+			naval_coordination = 0.79
+		}
+	}
+	
+	80 = {
+		cost = 80000
+		type = navy
+		modifier = {
+			naval_coordination = 0.80
+		}
+	}
+	
+	81 = {
+		cost = 88000
+		type = navy
+		modifier = {
+			naval_coordination = 0.81
+		}
+	}
+	
+	82 = {
+		cost = 96000
+		type = navy
+		modifier = {
+			naval_coordination = 0.82
+		}
+	}
+	
+	83 = {
+		cost = 104000
+		type = navy
+		modifier = {
+			naval_coordination = 0.83
+		}
+	}
+	
+	84 = {
+		cost = 112000
+		type = navy
+		modifier = {
+			naval_coordination = 0.84
+		}
+	}
+	
+	85 = {
+		cost = 120000
+		type = navy
+		modifier = {
+			naval_coordination = 0.85
+		}
+	}
+	
+	86 = {
+		cost = 128000
+		type = navy
+		modifier = {
+			naval_coordination = 0.86
+		}
+	}
+	
+	87 = {
+		cost = 136000
+		type = navy
+		modifier = {
+			naval_coordination = 0.87
+		}
+	}
+	
+	88 = {
+		cost = 150000
+		type = navy
+		modifier = {
+			naval_coordination = 0.88
+		}
+	}
+	
+	89 = {
+		cost = 160000
+		type = navy
+		modifier = {
+			naval_coordination = 0.89
+		}
+	}
+	
+	90 = {
+		cost = 200000
+		type = navy
+		modifier = {
+			naval_coordination = 0.9
+		}
+	}
+	
+	91 = {
+		cost = 220000
+		type = navy
+		modifier = {
+			naval_coordination = 0.91
+		}
+	}
+	
+	92 = {
+		cost = 240000
+		type = navy
+		modifier = {
+			naval_coordination = 0.92
+		}
+	}
+	
+	93 = {
+		cost = 260000
+		type = navy
+		modifier = {
+			naval_coordination = 0.93
+		}
+	}
+	
+	94 = {
+		cost = 280000
+		type = navy
+		modifier = {
+			naval_coordination = 0.94
+		}
+	}
+	
+	95 = {
+		cost = 300000
+		type = navy
+		modifier = {
+			naval_coordination = 0.95
+		}
+	}
+	
+	96 = {
+		cost = 320000
+		type = navy
+		modifier = {
+			naval_coordination = 0.96
+		}
+	}
+	
+	97 = {
+		cost = 340000
+		type = navy
+		modifier = {
+			naval_coordination = 0.97
+		}
+	}
+	
+	98 = {
+		cost = 360000
+		type = navy
+		modifier = {
+			naval_coordination = 0.98
+		}
+	}
+	
+	99 = {
+		cost = 380000
+		type = navy
+		modifier = {
+			naval_coordination = 0.99
+		}
+	}
+	
+	100 = {
+		cost = 400000
+		type = navy
+		modifier = {
+			naval_coordination = 1
+		}
+	}
+}

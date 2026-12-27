@@ -1,0 +1,24 @@
+
+#ホンシャ戦は他の国と敵対しないように設定しませう
+vin_gxc = {
+	enable = {
+		original_tag = VIN
+		has_war = YES
+		has_war_with = GXC
+	}
+	abort = {
+	OR = {
+	GXC = { is_puppet = yes }
+	NOT = { country_exists = GXC }
+	NOT = { has_war_with = GXC }
+	}
+
+	}
+
+	ai_strategy = {
+		type = invade
+		id = "GXC"			
+		value = 20000
+	}
+
+}

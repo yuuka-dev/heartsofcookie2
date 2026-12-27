@@ -1,0 +1,38 @@
+
+state={
+	id=448
+	name="STATE_448"
+	manpower = 7158000
+	
+	state_category = megalopolis3
+	
+	resources={
+		steel=14 # was: 40
+		aluminium=11 # was: 28
+		oil = 22
+	}
+	
+
+	history={
+		owner = LBA
+		
+		victory_points = {
+			1149 10 
+		}
+		buildings = {
+			infrastructure = 10
+			arms_factory = 15
+			industrial_complex = 15
+			air_base = 1
+			1149 = {
+				naval_base = 5
+			}
+		}
+		add_core_of = LBA
+	}
+
+	provinces={
+		1118 1149 1189 4194 7066 7209 9980 12039 
+	}
+	local_supplies=0.0
+}

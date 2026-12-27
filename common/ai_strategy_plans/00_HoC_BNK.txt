@@ -1,0 +1,159 @@
+BNK_historical_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = BNK
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = BNK_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = BNK_DEFAULT
+	}
+	abort = {
+			SOV = {
+				NOT = {
+					has_government = communism
+				}
+			}
+	}
+
+	ai_national_focuses = {
+		bnk_nknb_1
+		bnk_nknb_2
+		bnk_nknb_4
+		bnk_nknb_9
+		bnk_nknb_10
+		bnk_fas_1
+		bnk_newfas_1
+		bnk_newfas_6
+		bnk_newfas_8
+		bnk_newfas_12
+		bnk_newfas_13
+		bnk_newfas_14
+		bnk_nknb_12
+		bnk_nknb_13
+		bnk_nknb_11
+		bnk_nknb_14
+		bnk_nknb_15
+		bnk_nknb_16
+		bnk_nknb_17
+		bnk_nknb_6
+		bnk_nknb_18
+		bnk_nknb_20
+		bnk_nknb_25
+		bnk_nknb_19
+		bnk_nknb_7
+		bnk_nknb_22
+		bnk_nknb_28
+		bnk_nknb_8
+		bnk_nknb_29
+		bnk_nknb_30
+		bnk_nknb_23
+		bnk_newfas_15
+		bnk_newfas_16
+		bnk_newfas_17
+		bnk_newfas_4
+		bnk_newfas_18
+		bnk_newfas_19
+		bnk_newfas_20
+		bnk_newfas_26
+		bnk_newfas_29
+		bnk_kougyou_1
+		bnk_kougyou_2
+		bnk_kougyou_4
+		bnk_kougyou_3
+		bnk_kougyou_9
+		bnk_kougyou_10
+		bnk_kougyou_11
+	}
+}
+
+
+BNK_COM_AI = {
+	name = "KNNお母さん"
+	desc = "めんどくさいからソ連との喧嘩はやめておくわ"
+
+	enable = {
+		original_tag = BNK
+		OR = {
+			has_country_flag = BNK_COM_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = BNK_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = BNK_COM		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		bnk_nknb_1
+		bnk_nknb_2
+		bnk_nknb_5
+		bnk_nknb_31
+		bnk_nknb_32
+		bnk_fas_1
+		bnk_newfas_1
+		bnk_newfas_6
+		bnk_newfas_8
+		bnk_newfas_12
+		bnk_newfas_13
+		bnk_newfas_14
+		bnk_nknb_6
+		bnk_nknb_7
+		bnk_nknb_34
+		bnk_nknb_36
+		bnk_nknb_37
+		bnk_nknb_38
+		bnk_nknb_8
+		bnk_nknb_39
+		bnk_nknb_33
+		bnk_nknb_45
+		bnk_nknb_46
+		bnk_nknb_47
+		bnk_nknb_48
+		bnk_nknb_49
+		bnk_nknb_50
+		bnk_nknb_51
+		bnk_nknb_35
+		bnk_nknb_44
+		bnk_nknb_41
+		bnk_nknb_40
+		bnk_newfas_15
+		bnk_newfas_16
+		bnk_newfas_17
+		bnk_newfas_4
+		bnk_newfas_18
+		bnk_newfas_19
+		bnk_newfas_20
+		bnk_newfas_26
+		bnk_newfas_29
+		bnk_kougyou_1
+		bnk_kougyou_2
+		bnk_kougyou_4
+		bnk_kougyou_3
+		bnk_kougyou_9
+		bnk_kougyou_10
+		bnk_kougyou_11
+	}
+
+	
+	ai_strategy = {
+		type = alliance
+		id = "SOV"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "SOV"
+		value = 100
+	}	
+	
+	
+}

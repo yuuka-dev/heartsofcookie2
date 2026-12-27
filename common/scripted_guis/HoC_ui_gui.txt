@@ -1,0 +1,53 @@
+scripted_gui = {
+	
+	#######################################################
+	#	ARMY CONFIG
+	#######################################################
+
+	
+#	junko_cutin2 = {#JNKカットイン背景
+#		context_type = player_context
+#
+#		window_name = "HoC_cutin_window2"
+#
+#		visible = {
+#			has_global_flag = JNK_cutin_true
+#		}
+#
+#		effects = {
+#		}
+#
+#		triggers = {
+#		}
+#	}
+	
+	
+	
+	
+	
+	HoC_biim_window = {#JNKカットイン
+		context_type = player_context
+
+		window_name = "HoC_biim_window"
+
+		visible = {
+			has_global_flag = biim_result
+		}
+
+		effects = {
+			biim_b_click = {
+				clr_global_flag = biim_result
+			}
+		}
+
+		triggers = {
+		}
+	}
+
+	
+	
+	
+	
+	
+	
+}

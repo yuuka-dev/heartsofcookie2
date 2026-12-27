@@ -1,0 +1,215 @@
+hoc_dicision = {
+	chi_bukkorosu = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				OR = {
+				tag = JAP
+				tag = RAJ
+				}
+				has_war = yes
+				OR = { 
+				has_war_with = CHI
+				has_war_with = PRC
+						}
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				OR = {
+				tag = JAP
+				tag = RAJ
+				}
+				has_war = yes
+				OR = { 
+				has_war_with = CHI
+				has_war_with = PRC
+						}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		days_remove = 120
+		days_re_enable = 120
+		
+		modifier = {
+			army_attack_factor = 0.35
+			army_defence_factor = 0.35
+			training_time_army_factor = -0.20
+			army_morale_factor = 0.25	
+		}
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	
+	
+	
+	jap_mur_kakka = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = JAP
+				has_war = yes
+				has_war_with = CHI
+				has_completed_focus = JAP_intervene_in_china_yaju
+				has_government = fascism
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = JAP
+				has_war = yes
+				has_war_with = CHI
+				has_completed_focus = JAP_intervene_in_china_yaju
+				has_government = fascism
+		}
+		
+		fire_only_once = yes
+		
+		cost = 0
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {	
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+				remove_unit_leader = 1301
+			}
+			create_field_marshal = {
+				name = "JAP_MURKAKKA"
+				portrait_path = GFX_portrait_JAP_murkakka
+				traits = { 
+					offensive_doctrine
+					JAP_samurai_lineage   # hakushaku
+					politically_connected
+				}
+				skill = 96
+				attack_skill = 95
+				defense_skill = 97
+				planning_skill = 91
+				logistics_skill = 95
+			}
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	
+}	
+	
+hoc_jap_karate = {
+	
+	jap_karate = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+			tag = JAP
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = JAP
+		}
+		
+		fire_only_once = no
+		
+		cost = 0
+		days_remove = 120
+		days_re_enable = 0
+		
+		modifier = {
+			consumer_goods_factor = 0.02
+		}
+		
+		complete_effect = {
+			every_unit_leader = {
+				if = { limit = { skill < 100 }
+				add_skill_level = 1
+				}
+				if = { limit = { attack_skill_level < 100 }
+				add_attack = 1
+				}
+				if = { limit = { defense_skill_level < 100 }
+				add_defense = 1
+				}
+				if = { limit = { planning_skill_level < 100 }
+				add_planning = 1
+				}
+				if = { limit = { logistics_skill_level < 100 }
+				add_logistics = 1
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	
+	
+	
+	jap_unit_buff = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		allowed = { always = no }
+		
+		available = {#使用するための条件
+			tag = JAP
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+			tag = JAP
+		}
+		
+		fire_only_once = no
+		
+		cost = jap_cost
+		days_remove = 0
+		days_re_enable = 0
+		
+		modifier = {
+		}
+		
+		complete_effect = {
+			if = { limit = { has_idea = jap_unit_idea }
+				swap_ideas = {
+					remove_idea = jap_unit_idea
+					add_idea = jap_unit_idea_2
+				}
+			}
+			else_if = { limit = { has_idea = jap_unit_idea_2 }
+				swap_ideas = {
+					remove_idea = jap_unit_idea_2
+					add_idea = jap_unit_idea_3
+				}
+			}
+			
+			add_to_variable = { var = jap_cost value = 100 }
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	
+	
+	
+}

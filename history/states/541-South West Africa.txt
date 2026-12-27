@@ -1,0 +1,25 @@
+
+state={
+	id=541
+	name="STATE_541"
+	manpower = 4672000
+	
+	state_category = wasteland
+
+	history={
+		owner = SAF
+		buildings = {
+			infrastructure = 9
+		}
+		victory_points = {
+			4879 1
+		}
+		add_core_of = SAF
+		add_core_of = NMB
+	}
+
+	provinces={
+		2207 4879 7770 
+	}
+	local_supplies=0.0
+}

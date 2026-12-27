@@ -1,0 +1,1507 @@
+﻿add_namespace = hoc_lastboss
+
+
+
+
+
+#初期配置
+
+country_event = {
+	id = hoc_lastboss.1
+	title = hoc_lastboss.1.t
+	desc = hoc_lastboss.1.d
+	
+	is_triggered_only	= yes
+	hidden = yes
+	fire_only_once = yes
+
+	option = {
+	name = "hoc_lastboss.1.a"
+		transfer_state = 199
+		transfer_state = 201
+		transfer_state = 198
+		transfer_state = 192
+		transfer_state = 197
+		transfer_state = 203
+		transfer_state = 202
+		transfer_state = 193
+		transfer_state = 259
+		transfer_state = 225
+		transfer_state = 221
+		transfer_state = 226
+		transfer_state = 200
+		transfer_state = 196
+		transfer_state = 227
+		transfer_state = 228
+		transfer_state = 221
+		
+		news_event = { id = news2.88 }
+		
+	set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	interwar_antiair = 1
+	basic_medium_tank = 1 
+	gwtank = 1
+	basic_light_tank = 1
+	#improved_light_tank = 1  # PLACEHOLDER
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	early_fighter = 1
+	cv_early_fighter = 1
+	cv_naval_bomber1 = 1
+	naval_bomber1 = 1
+	early_bomber = 1
+	CAS1 = 1
+	early_submarine = 1
+	early_destroyer = 1
+	basic_destroyer = 1
+	early_light_cruiser = 1
+	early_heavy_cruiser = 1
+	early_battleship = 1
+	early_battlecruiser = 1
+	early_carrier = 1
+	trench_warfare = 1
+
+	transport = 1
+	fleet_in_being = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	
+	
+	mobile_warfare = 1
+delay = 1
+elastic_defence = 1
+            # Option 1 - Branch focuses on infantry, included Motorised and Mechanised.
+            mobile_infantry = 1 
+            mass_motorization = 1
+            mechanised_offensive = 1
+            # Option 2 - Branch focused on Tanks 
+            armored_spearhead = 1 
+            schwerpunk = 1
+            blitzkrieg = 1
+kampfgruppe = 1    
+            # Option 1 - Branch focused on mobile warfares
+            firebrigades = 1 
+            backhand_blow = 1
+            modern_blitzkrieg = 1
+            # Option 2 - Guerrilas
+            volkssturm = 1
+            nd_conscription = 1
+            werwolf_guerillas = 1
+			
+superior_firepower = 1
+sup_delay = 1
+mobile_defence = 1
+    	# Option 1 - This Branch is focused on boosting stuff in the support column 
+    	intergrated_support = 1 
+    	regimental_combat_teams = 1
+    	# Option 2 - Branch is focused on support units as part of the regular brigades
+    	dispersed_support = 1 
+    	overwhelming_firepower = 1
+sup_mechanized_offensive = 1
+    	# Option 1 - air land battle
+    	concentrated_fire_plans = 1
+    	combined_arms = 1
+    	tactical_control = 1
+    	air_land_battle = 1
+    	# Option 2 - shock and awe
+    	centralized_fire_control = 1
+    	forward_observers = 1
+    	advanced_firebases = 1
+    	shock_and_awe = 1
+	basic_heavy_tank = 1 #Grosstraktor
+    basic_heavy_td = 1
+    basic_heavy_art = 1
+    basic_heavy_spaa = 1
+    improved_heavy_tank = 1 #Tiger
+    improved_heavy_td = 1
+    improved_heavy_art = 1
+    improved_heavy_spaa = 1
+    advanced_heavy_tank = 1 #King Tiger
+    advanced_heavy_td = 1
+    advanced_heavy_art = 1
+    advanced_heavy_spaa = 1
+    super_heavy_tank = 1 #Maus
+    super_heavy_td = 1
+    super_heavy_art = 1
+    super_heavy_spaa = 1
+	
+	 gw_artillery = 1
+    interwar_artillery = 1
+    artillery1 = 1
+    artillery2 = 1
+    artillery3 = 1
+    artillery4 = 1
+    artillery5 = 1
+    rocket_artillery = 1
+    rocket_artillery2 = 1
+    rocket_artillery3 = 1
+    rocket_artillery4 = 1
+    interwar_antiair = 1
+    antiair1 = 1
+    antiair2 = 1
+    antiair3 = 1
+    antiair4 = 1
+    antiair5 = 1
+    interwar_antitank = 1
+    antitank1 = 1
+    antitank2 = 1
+    antitank3 = 1
+    antitank4 = 1
+    antitank5 = 1
+	
+	
+ infantry_weapons = 1
+    infantry_weapons1 = 1
+    infantry_weapons2 = 1
+    improved_infantry_weapons = 1
+    improved_infantry_weapons_2 = 1
+    infantry_at = 1
+    infantry_at2 = 1
+    advanced_infantry_weapons = 1
+    advanced_infantry_weapons2 = 1
+    paratroopers = 1
+    paratroopers2 = 1
+    paratroopers3 = 1
+    marines = 1
+    marines2 = 1
+    marines3 = 1
+    tech_mountaineers = 1
+    tech_mountaineers2 = 1
+    tech_mountaineers3 = 1
+    night_vision = 1
+    night_vision2 = 1
+    support_weapons = 1
+    support_weapons2 = 1
+    support_weapons3 = 1
+    support_weapons4 = 1
+    motorised_infantry = 1
+    motorized_rocket_unit = 1
+    mechanised_infantry = 1
+    mechanised_infantry2 = 1
+    mechanised_infantry3 = 1
+	
+	atomic_research = 1
+    nuclear_reactor = 1
+    nukes = 1
+	
+	last_battle = 1
+	last_battle_gekikou = 1
+	last_battle_lavos = 1
+	last_battle_missing = 1
+	last_battle_jyunko = 1
+	last_battle_support = 1
+	last_battle_udk = 1
+	last_battle_support2 = 1
+	last_battle_swk = 1
+	main_battle_tank = 1
+			mechanised_infantry = 1
+			mechanised_infantry2 = 1
+			mechanised_infantry3 = 1
+			super_heavy_tank = 1 #Maus
+			super_heavy_td = 1
+			super_heavy_art = 1
+			super_heavy_spaa = 1
+			early_fighter = 1
+			cv_early_fighter = 1
+			fighter1 = 1
+			cv_fighter1 = 1
+			fighter2 = 1
+			cv_fighter2 = 1
+			fighter3 = 1
+			cv_fighter3 = 1
+			jet_fighter1 = 1
+			jet_fighter2 = 1
+			CAS1 = 1
+			cv_CAS1 = 1
+			CAS2 = 1
+			cv_CAS2 = 1
+			CAS3 = 1
+			cv_CAS3 = 1
+			naval_bomber1 = 1
+			cv_naval_bomber1 = 1
+			naval_bomber2 = 1
+			cv_naval_bomber2 = 1
+			naval_bomber3 = 1
+			cv_naval_bomber3 = 1
+			early_bomber = 1
+			heavy_fighter1 = 1
+			heavy_fighter2 = 1
+			heavy_fighter3 = 1
+			tactical_bomber1 = 1
+			tactical_bomber2 = 1
+			tactical_bomber3 = 1
+			jet_tactical_bomber1 = 1
+			jet_tactical_bomber2 = 1
+			strategic_bomber1 = 1
+			strategic_bomber2 = 1
+			strategic_bomber3 = 1
+			jet_strategic_bomber1 = 1
+			suicide_craft = 1
+	
+	
+	
+	ger_infantry = 1
+	alcpene2_infantry = 1
+	sov_infantry2 = 1
+	jap_infantry2 = 1
+	eng_infantry = 1
+	fra_infantry3 = 1
+	hent_infantry = 1
+	jnk_infantry = 1
+	
+			}
+				add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+				random_owned_state = { add_resource = { type = chromium amount = 500 }}
+				random_owned_state = { add_resource = { type = aluminium amount = 500 }}
+				random_owned_state = { add_resource = { type = oil amount = 500 }}
+				random_owned_state = { add_resource = { type = steel amount = 500 }}
+				random_owned_state = { add_resource = { type = tungsten amount = 500 }}
+				random_owned_state = { add_resource = { type = rubber amount = 500 }}
+			
+				set_cosmetic_tag = OKN
+				create_faction = "OKN_faction"
+				
+				add_ideas = jyunko_4
+				remove_ideas = POL_enemydown
+				
+				add_ideas = okina_pol_kill
+				add_ideas = okina_jnk_kill
+				add_ideas = okina_hent_kill
+				add_ideas = okina_peace_kill
+				add_ideas = okina_pol_kill_name
+				add_ideas = okina_jnk_kill_name
+				add_ideas = okina_hent_kill_name
+				add_ideas = okina_peace_kill_name
+				add_ideas = okina_tarit
+				
+				set_politics = {
+					ruling_party = fascism
+				}
+			set_popularities = {
+					fascism = 100
+					}
+				set_party_name = {
+					ideology = neutrality
+					long_name = "???"
+					name = "???"
+						}
+				set_party_name = {
+					ideology = democratic
+					long_name = "???"
+					name = "???"
+						}
+				set_party_name = {
+					ideology = fascism
+					long_name = "???"
+					name = "???"
+						}
+				set_party_name = {
+					ideology = communism
+					long_name = "???"
+					name = "???"
+						}
+				load_oob = lastboss1
+				load_oob = lastboss2
+				load_oob = lastboss3
+				load_oob = lastboss4
+				load_oob = lastboss5
+				load_oob = lastboss6
+				load_oob = lastboss7
+				load_oob = lastboss8
+			
+			
+				every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = arms_factory
+						level = 15
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = industrial_complex
+						level = 15
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = dockyard
+						level = 25
+						instant_build = yes
+						}
+					}
+
+
+				create_country_leader = { name = "秘神 隠岐奈" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "okn2.dds" expire = "1965.1.1" ideology = socialism traits = { boss_okina } }
+				create_country_leader = { name = "秘神 隠岐奈" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "okn2.dds" expire = "1965.1.1" ideology = stalinism traits = { boss_okina } }
+				create_country_leader = { name = "秘神 隠岐奈" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "okn2.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { boss_okina } }
+				create_country_leader = { name = "秘神 隠岐奈" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "okn2.dds" expire = "1965.1.1" ideology = despotism traits = { boss_okina } }
+			
+			
+			
+			create_field_marshal = {
+				name = "秘神隠岐奈"
+				picture = "okn2.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "秘神隠岐奈"
+				picture = "okn2.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			
+			create_field_marshal = {
+				name = "秘神隠岐奈"
+				picture = "okn2.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "秘神隠岐奈"
+				picture = "okn2.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+
+			
+			create_field_marshal = {
+				name = "Winston Churchill(幻影)"
+				picture = "Portrait_Britain_Winston_Churchill.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 99
+				defense_skill = 99
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Winston Churchill(幻影)"
+				picture = "Portrait_Britain_Winston_Churchill.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 99
+				defense_skill = 99
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Winston Churchill(幻影)"
+				picture = "Portrait_Britain_Winston_Churchill.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 99
+				defense_skill = 99
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Winston Churchill(幻影)"
+				picture = "Portrait_Britain_Winston_Churchill.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 99
+				defense_skill = 99
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Winston Churchill(幻影)"
+				picture = "Portrait_Britain_Winston_Churchill.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 99
+				defense_skill = 99
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			
+			create_field_marshal = {
+				name = "Chiang Kai Shek(幻影)"
+				picture = "Portrait_China_Chiang_Kai_Shek.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 95
+				defense_skill = 95
+				planning_skill = 90
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "Chiang Kai Shek(幻影)"
+				picture = "Portrait_China_Chiang_Kai_Shek.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 95
+				defense_skill = 95
+				planning_skill = 90
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "Chiang Kai Shek(幻影)"
+				picture = "Portrait_China_Chiang_Kai_Shek.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 95
+				defense_skill = 95
+				planning_skill = 90
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "Chiang Kai Shek(幻影)"
+				picture = "Portrait_China_Chiang_Kai_Shek.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 95
+				defense_skill = 95
+				planning_skill = 90
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "Chiang Kai Shek(幻影)"
+				picture = "Portrait_China_Chiang_Kai_Shek.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 95
+				defense_skill = 95
+				planning_skill = 90
+				logistics_skill = 90
+			}
+			
+			create_field_marshal = {
+				name = "Mao Zedong(幻影)"
+				picture = "Portrait_China_Mao_Zedong.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "Mao Zedong(幻影)"
+				picture = "Portrait_China_Mao_Zedong.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "Mao Zedong(幻影)"
+				picture = "Portrait_China_Mao_Zedong.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "Mao Zedong(幻影)"
+				picture = "Portrait_China_Mao_Zedong.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "Mao Zedong(幻影)"
+				picture = "Portrait_China_Mao_Zedong.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 90
+			}
+			
+			create_field_marshal = {
+				name = "Adolf Hitler(幻影)"
+				picture = "Portrait_Germany_Adolf_Hitler.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Adolf Hitler(幻影)"
+				picture = "Portrait_Germany_Adolf_Hitler.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Adolf Hitler(幻影)"
+				picture = "Portrait_Germany_Adolf_Hitler.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Adolf Hitler(幻影)"
+				picture = "Portrait_Germany_Adolf_Hitler.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Adolf Hitler(幻影)"
+				picture = "Portrait_Germany_Adolf_Hitler.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			
+			create_field_marshal = {
+				name = "Hirohito(幻影)"
+				picture = "Portrait_Japan_Hirohito.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Hirohito(幻影)"
+				picture = "Portrait_Japan_Hirohito.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Hirohito(幻影)"
+				picture = "Portrait_Japan_Hirohito.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Hirohito(幻影)"
+				picture = "Portrait_Japan_Hirohito.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Hirohito(幻影)"
+				picture = "Portrait_Japan_Hirohito.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			
+			create_field_marshal = {
+				name = "Joseph Stalin(幻影)"
+				picture = "Portrait_Soviet_Joseph_Stalin.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Joseph Stalin(幻影)"
+				picture = "Portrait_Soviet_Joseph_Stalin.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Joseph Stalin(幻影)"
+				picture = "Portrait_Soviet_Joseph_Stalin.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Joseph Stalin(幻影)"
+				picture = "Portrait_Soviet_Joseph_Stalin.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Joseph Stalin(幻影)"
+				picture = "Portrait_Soviet_Joseph_Stalin.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			
+			create_field_marshal = {
+				name = "Franklin Roosevelt(幻影)"
+				picture = "Portrait_USA_Franklin_Roosevelt.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Franklin Roosevelt(幻影)"
+				picture = "Portrait_USA_Franklin_Roosevelt.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Franklin Roosevelt(幻影)"
+				picture = "Portrait_USA_Franklin_Roosevelt.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Franklin Roosevelt(幻影)"
+				picture = "Portrait_USA_Franklin_Roosevelt.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Franklin Roosevelt(幻影)"
+				picture = "Portrait_USA_Franklin_Roosevelt.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			
+			create_field_marshal = {
+				name = "Josip Broz Tito(幻影)"
+				picture = "Portrait_Yugoslavia_Josip_Broz_Tito.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Josip Broz Tito(幻影)"
+				picture = "Portrait_Yugoslavia_Josip_Broz_Tito.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Josip Broz Tito(幻影)"
+				picture = "Portrait_Yugoslavia_Josip_Broz_Tito.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Josip Broz Tito(幻影)"
+				picture = "Portrait_Yugoslavia_Josip_Broz_Tito.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			create_field_marshal = {
+				name = "Josip Broz Tito(幻影)"
+				picture = "Portrait_Yugoslavia_Josip_Broz_Tito.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 100
+				attack_skill = 100
+				defense_skill = 100
+				planning_skill = 100
+				logistics_skill = 100
+			}
+			
+			if = { limit = { country_exists = POL }
+				declare_war_on = {type = annex_everything target = POL}
+				POL = { remove_ideas = POL_boss }
+				POL = { remove_ideas = POL_boss2 }
+				POL = { add_ideas = POL_boss3 }
+				set_global_flag = honsya_shidou
+				}
+			
+			set_global_flag = okina_flag
+			remove_ideas = keiryouka_lv1
+			clr_country_flag = keiryouka_flag
+			#set_convoys = 5000
+			
+			every_country = { if = { limit = { NOT = { tag = UKR tag = PRC } }
+					add_ai_strategy = {
+						type = antagonize
+						id = UKR
+						value = 200
+						}
+					}
+				}
+			
+			
+			
+			
+			
+	}	
+}
+
+
+
+##############秘儀「無縁の芸能者」############
+country_event = {
+	id = hoc_lastboss.2
+	title = hoc_lastboss.2.t
+	desc = hoc_lastboss.2.d
+	picture = GFX_event_okina2
+	
+	
+	is_triggered_only = yes
+	#hidden = yes
+	
+	option = { # OptionA
+		name = hoc_lastboss.2.a
+		every_owned_state = {
+					set_building_level = {
+						type = bunker
+						level = 1
+						province = {
+							all_provinces = yes
+							limit_to_border = no
+							level > 1
+						}
+				}
+			}
+		add_timed_idea = {idea = spy1_sp days = 90}
+		add_timed_idea = {idea = spy2_sp days = 90}
+		add_timed_idea = {idea = spy3_sp days = 120}
+		hidden_effect = { 
+			remove_ideas = ger_mission3_sp
+			remove_ideas = sov_mission2_sp
+			remove_ideas = final_order
+			remove_ideas = ita_mission2_sp
+			remove_ideas = ita_mission3_sp
+			remove_ideas = jap_mission2_sp
+			remove_ideas = jap_mission3_sp
+			remove_ideas = usa_mission2_sp
+			remove_ideas = hard_work_sp
+			remove_ideas = hard_work_sp2
+			remove_ideas = hard_work_sp3
+		}
+		clr_global_flag = OKINA_cutin_true2			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_muen		#スペカネーム画像
+		set_global_flag = cutin_anime_true
+		}
+		
+}
+
+
+
+
+##############秘儀「裏切りの後方射撃」############
+country_event = {
+	id = hoc_lastboss.3
+	title = hoc_lastboss.3.t
+	desc = hoc_lastboss.3.d
+	picture = GFX_event_okina2
+	
+	
+	is_triggered_only = yes
+	#hidden = yes
+	
+	option = { # OptionA
+		name = hoc_lastboss.3.a
+		start_civil_war = { ideology = fascism size = 0.5 }
+		hidden_effect = {
+		UKR = {
+			annex_country = {
+				target = D01
+				transfer_troops = yes
+			}
+			annex_country = {
+				target = D02
+				transfer_troops = yes
+			}
+			annex_country = {
+				target = D03
+				transfer_troops = yes
+				}
+			}
+		}
+		clr_global_flag = OKINA_cutin_true3			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_uragiri		#スペカネーム画像
+		set_global_flag = cutin_anime_true
+		}
+		
+}
+
+
+
+
+##############「裏・ブリージーチェリーブロッサム」############
+country_event = {
+	id = hoc_lastboss.4
+	title = hoc_lastboss.4.t
+	desc = hoc_lastboss.4.d
+	picture = GFX_event_haru
+	
+	
+	is_triggered_only = yes
+	#hidden = yes
+	
+	option = { # OptionA
+		name = hoc_lastboss.4.a
+		
+		add_timed_idea = {idea = okina_haru days = 60}
+		
+		clr_global_flag = OKINA_cutin_true4			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_buro		#スペカネーム画像
+		set_global_flag = cutin_anime_true
+		}
+		
+}
+
+
+
+##############「裏・パーフェクトサマーアイス」############
+country_event = {
+	id = hoc_lastboss.5
+	title = hoc_lastboss.5.t
+	desc = hoc_lastboss.5.d
+	picture = GFX_event_natsu
+	
+	
+	is_triggered_only = yes
+	#hidden = yes
+	
+	option = { # OptionA
+		name = hoc_lastboss.5.a
+		
+		add_timed_idea = {idea = okina_natsu days = 60}
+		
+		clr_global_flag = OKINA_cutin_true5			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_summer 	#スペカネーム画像
+		set_global_flag = cutin_anime_true
+		}
+		
+}
+
+
+##############「裏・クレイジーフォールウィンド」############
+country_event = {
+	id = hoc_lastboss.6
+	title = hoc_lastboss.6.t
+	desc = hoc_lastboss.6.d
+	picture = GFX_event_aki
+	
+	
+	is_triggered_only = yes
+	#hidden = yes
+	
+	option = { # OptionA
+		name = hoc_lastboss.6.a
+		
+		add_timed_idea = {idea = okina_aki days = 60}
+		
+		clr_global_flag = OKINA_cutin_true6			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_aki 	#スペカネーム画像
+		set_global_flag = cutin_anime_true
+		}
+		
+}
+
+
+
+##############「裏・エクストリームウィンター」############
+country_event = {
+	id = hoc_lastboss.7
+	title = hoc_lastboss.7.t
+	desc = hoc_lastboss.7.d
+	picture = GFX_event_huyu
+	
+	
+	is_triggered_only = yes
+	#hidden = yes
+	
+	option = { # OptionA
+		name = hoc_lastboss.7.a
+		
+		add_timed_idea = {idea = okina_huyu days = 60}
+		
+		clr_global_flag = OKINA_cutin_true7			#スペカキャラ本体
+		clr_global_flag = OKINA_cutin_true_huyu 	#スペカネーム画像
+		set_global_flag = cutin_anime_true
+		}
+		
+}
+
+
+
+##############中共の保護############
+country_event = {
+	id = hoc_lastboss.8
+	title = hoc_lastboss.8.t
+	desc = hoc_lastboss.8.d
+	picture = GFX_event_okina2
+	
+	
+	is_triggered_only = yes
+	#hidden = yes
+	
+	option = { # OptionA
+		name = hoc_lastboss.8.a
+		ai_chance = { factor = 100 }
+		PRC = { country_event = { id = hoc_lastboss.9 days = 0 } }
+		}
+		
+	option = { # OptionA
+		name = hoc_lastboss.8.b
+		ai_chance = { factor = 0 }
+		
+		
+		}
+		
+}
+
+
+
+##############中共の保護2############
+country_event = {
+	id = hoc_lastboss.9
+	title = hoc_lastboss.9.t
+	desc = hoc_lastboss.9.d
+	picture = GFX_event_okina2
+	
+	
+	is_triggered_only = yes
+	#hidden = yes
+	
+	option = { # OptionA
+		name = hoc_lastboss.9.a
+		ai_chance = { factor = 100 }
+		set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antitank = 1
+	interwar_antiair = 1
+	basic_medium_tank = 1 
+	gwtank = 1
+	basic_light_tank = 1
+	#improved_light_tank = 1  # PLACEHOLDER
+	#basic_heavy_tank = 1  # PLACEHOLDER
+	#basic_medium_tank = 1 # PLACEHOLDER
+	early_fighter = 1
+	cv_early_fighter = 1
+	cv_naval_bomber1 = 1
+	naval_bomber1 = 1
+	early_bomber = 1
+	CAS1 = 1
+	early_submarine = 1
+	early_destroyer = 1
+	basic_destroyer = 1
+	early_light_cruiser = 1
+	early_heavy_cruiser = 1
+	early_battleship = 1
+	early_battlecruiser = 1
+	early_carrier = 1
+	trench_warfare = 1
+
+	transport = 1
+	fleet_in_being = 1
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	
+	
+	mobile_warfare = 1
+delay = 1
+elastic_defence = 1
+            # Option 1 - Branch focuses on infantry, included Motorised and Mechanised.
+            mobile_infantry = 1 
+            mass_motorization = 1
+            mechanised_offensive = 1
+            # Option 2 - Branch focused on Tanks 
+            armored_spearhead = 1 
+            schwerpunk = 1
+            blitzkrieg = 1
+kampfgruppe = 1    
+            # Option 1 - Branch focused on mobile warfares
+            firebrigades = 1 
+            backhand_blow = 1
+            modern_blitzkrieg = 1
+            # Option 2 - Guerrilas
+            volkssturm = 1
+            nd_conscription = 1
+            werwolf_guerillas = 1
+			
+superior_firepower = 1
+sup_delay = 1
+mobile_defence = 1
+    	# Option 1 - This Branch is focused on boosting stuff in the support column 
+    	intergrated_support = 1 
+    	regimental_combat_teams = 1
+    	# Option 2 - Branch is focused on support units as part of the regular brigades
+    	dispersed_support = 1 
+    	overwhelming_firepower = 1
+sup_mechanized_offensive = 1
+    	# Option 1 - air land battle
+    	concentrated_fire_plans = 1
+    	combined_arms = 1
+    	tactical_control = 1
+    	air_land_battle = 1
+    	# Option 2 - shock and awe
+    	centralized_fire_control = 1
+    	forward_observers = 1
+    	advanced_firebases = 1
+    	shock_and_awe = 1
+	basic_heavy_tank = 1 #Grosstraktor
+    basic_heavy_td = 1
+    basic_heavy_art = 1
+    basic_heavy_spaa = 1
+    improved_heavy_tank = 1 #Tiger
+    improved_heavy_td = 1
+    improved_heavy_art = 1
+    improved_heavy_spaa = 1
+    advanced_heavy_tank = 1 #King Tiger
+    advanced_heavy_td = 1
+    advanced_heavy_art = 1
+    advanced_heavy_spaa = 1
+    super_heavy_tank = 1 #Maus
+    super_heavy_td = 1
+    super_heavy_art = 1
+    super_heavy_spaa = 1
+	
+	 gw_artillery = 1
+    interwar_artillery = 1
+    artillery1 = 1
+    artillery2 = 1
+    artillery3 = 1
+    artillery4 = 1
+    artillery5 = 1
+    rocket_artillery = 1
+    rocket_artillery2 = 1
+    rocket_artillery3 = 1
+    rocket_artillery4 = 1
+    interwar_antiair = 1
+    antiair1 = 1
+    antiair2 = 1
+    antiair3 = 1
+    antiair4 = 1
+    antiair5 = 1
+    interwar_antitank = 1
+    antitank1 = 1
+    antitank2 = 1
+    antitank3 = 1
+    antitank4 = 1
+    antitank5 = 1
+	
+	
+ infantry_weapons = 1
+    infantry_weapons1 = 1
+    infantry_weapons2 = 1
+    improved_infantry_weapons = 1
+    improved_infantry_weapons_2 = 1
+    infantry_at = 1
+    infantry_at2 = 1
+    advanced_infantry_weapons = 1
+    advanced_infantry_weapons2 = 1
+    paratroopers = 1
+    paratroopers2 = 1
+    paratroopers3 = 1
+    marines = 1
+    marines2 = 1
+    marines3 = 1
+    tech_mountaineers = 1
+    tech_mountaineers2 = 1
+    tech_mountaineers3 = 1
+    night_vision = 1
+    night_vision2 = 1
+    support_weapons = 1
+    support_weapons2 = 1
+    support_weapons3 = 1
+    support_weapons4 = 1
+    motorised_infantry = 1
+    motorized_rocket_unit = 1
+    mechanised_infantry = 1
+    mechanised_infantry2 = 1
+    mechanised_infantry3 = 1
+	
+	atomic_research = 1
+    nuclear_reactor = 1
+    nukes = 1
+	
+	last_battle = 1
+	last_battle_gekikou = 1
+	last_battle_lavos = 1
+	last_battle_missing = 1
+	last_battle_jyunko = 1
+	last_battle_support = 1
+	last_battle_udk = 1
+	last_battle_support2 = 1
+	last_battle_swk = 1
+	main_battle_tank = 1
+			mechanised_infantry = 1
+			mechanised_infantry2 = 1
+			mechanised_infantry3 = 1
+			super_heavy_tank = 1 #Maus
+			super_heavy_td = 1
+			super_heavy_art = 1
+			super_heavy_spaa = 1
+			early_fighter = 1
+			cv_early_fighter = 1
+			fighter1 = 1
+			cv_fighter1 = 1
+			fighter2 = 1
+			cv_fighter2 = 1
+			fighter3 = 1
+			cv_fighter3 = 1
+			jet_fighter1 = 1
+			jet_fighter2 = 1
+			CAS1 = 1
+			cv_CAS1 = 1
+			CAS2 = 1
+			cv_CAS2 = 1
+			CAS3 = 1
+			cv_CAS3 = 1
+			naval_bomber1 = 1
+			cv_naval_bomber1 = 1
+			naval_bomber2 = 1
+			cv_naval_bomber2 = 1
+			naval_bomber3 = 1
+			cv_naval_bomber3 = 1
+			early_bomber = 1
+			heavy_fighter1 = 1
+			heavy_fighter2 = 1
+			heavy_fighter3 = 1
+			tactical_bomber1 = 1
+			tactical_bomber2 = 1
+			tactical_bomber3 = 1
+			jet_tactical_bomber1 = 1
+			jet_tactical_bomber2 = 1
+			strategic_bomber1 = 1
+			strategic_bomber2 = 1
+			strategic_bomber3 = 1
+			jet_strategic_bomber1 = 1
+			suicide_craft = 1
+	
+	
+	
+	ger_infantry = 1
+	alcpene2_infantry = 1
+	sov_infantry2 = 1
+	jap_infantry2 = 1
+	eng_infantry = 1
+	fra_infantry3 = 1
+	hent_infantry = 1
+	jnk_infantry = 1
+	
+			}
+				add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 50000}
+				random_owned_state = { add_resource = { type = chromium amount = 500 }}
+				random_owned_state = { add_resource = { type = aluminium amount = 500 }}
+				random_owned_state = { add_resource = { type = oil amount = 500 }}
+				random_owned_state = { add_resource = { type = steel amount = 500 }}
+				random_owned_state = { add_resource = { type = tungsten amount = 500 }}
+				random_owned_state = { add_resource = { type = rubber amount = 500 }}
+			
+				set_cosmetic_tag = STMI
+				UKR = { add_to_faction = PRC }
+				
+				add_ideas = jyunko_4
+				remove_ideas = POL_enemydown
+				
+				remove_ideas = niku
+				remove_ideas = mgmg
+				#add_ideas = okina_tarit
+				
+				set_politics = {
+					ruling_party = fascism
+				}
+			set_popularities = {
+					fascism = 100
+					}
+				set_party_name = {
+					ideology = neutrality
+					long_name = "???"
+					name = "???"
+						}
+				set_party_name = {
+					ideology = democratic
+					long_name = "???"
+					name = "???"
+						}
+				set_party_name = {
+					ideology = fascism
+					long_name = "???"
+					name = "???"
+						}
+				set_party_name = {
+					ideology = communism
+					long_name = "???"
+					name = "???"
+						}
+				load_oob = lastboss1_b
+				load_oob = lastboss2_b
+				load_oob = lastboss3_b
+				load_oob = lastboss4_b
+				load_oob = lastboss5_b
+				load_oob = lastboss6_b
+				load_oob = lastboss7_b
+				load_oob = lastboss8_b
+				load_oob = lastboss1_b
+				load_oob = lastboss2_b
+				load_oob = lastboss3_b
+				load_oob = lastboss4_b
+				load_oob = lastboss5_b
+				load_oob = lastboss6_b
+				#load_oob = lastboss7_b
+				#load_oob = lastboss8_b
+			
+			
+				every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = arms_factory
+						level = 15
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 25
+					add_building_construction = {
+						type = industrial_complex
+						level = 15
+						instant_build = yes
+						}
+					}
+				every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = dockyard
+						level = 25
+						instant_build = yes
+						}
+					}
+
+
+				create_country_leader = { name = "丁礼田舞&爾子田里乃" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "stmi.dds" expire = "1965.1.1" ideology = socialism traits = {  } }
+				create_country_leader = { name = "丁礼田舞&爾子田里乃" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "stmi.dds" expire = "1965.1.1" ideology = stalinism traits = {  } }
+				create_country_leader = { name = "丁礼田舞&爾子田里乃" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "stmi.dds" expire = "1965.1.1" ideology = fascism_ideology traits = {  } }
+				create_country_leader = { name = "丁礼田舞&爾子田里乃" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "stmi.dds" expire = "1965.1.1" ideology = despotism traits = {  } }
+			
+			
+			create_field_marshal = {
+				name = "丁礼田舞&爾子田里乃"
+				picture = "stmi.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 90
+				attack_skill = 85
+				defense_skill = 90
+				planning_skill = 99
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "丁礼田舞&爾子田里乃"
+				picture = "stmi.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 90
+				attack_skill = 85
+				defense_skill = 90
+				planning_skill = 99
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "丁礼田舞&爾子田里乃"
+				picture = "stmi.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 90
+				attack_skill = 85
+				defense_skill = 90
+				planning_skill = 99
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "丁礼田舞&爾子田里乃"
+				picture = "stmi.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 90
+				attack_skill = 85
+				defense_skill = 90
+				planning_skill = 99
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "丁礼田舞&爾子田里乃"
+				picture = "stmi.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 90
+				attack_skill = 85
+				defense_skill = 90
+				planning_skill = 99
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "丁礼田舞&爾子田里乃"
+				picture = "stmi.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 90
+				attack_skill = 85
+				defense_skill = 90
+				planning_skill = 99
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "丁礼田舞&爾子田里乃"
+				picture = "stmi.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 90
+				attack_skill = 85
+				defense_skill = 90
+				planning_skill = 99
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "丁礼田舞&爾子田里乃"
+				picture = "stmi.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 90
+				attack_skill = 85
+				defense_skill = 90
+				planning_skill = 99
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "丁礼田舞&爾子田里乃"
+				picture = "stmi.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 90
+				attack_skill = 85
+				defense_skill = 90
+				planning_skill = 99
+				logistics_skill = 90
+			}
+			create_field_marshal = {
+				name = "丁礼田舞&爾子田里乃"
+				picture = "stmi.dds"
+				traits = { logistics_wizard offensive_doctrine media_personality trait_cautious inflexible_strategist organizer }
+				skill = 90
+				attack_skill = 85
+				defense_skill = 90
+				planning_skill = 99
+				logistics_skill = 90
+			}
+			
+			UKR = { declare_war_on = {type = annex_everything target = CHI } }
+			set_global_flag = STMI_flag
+			remove_ideas = keiryouka_lv1
+			clr_country_flag = keiryouka_flag
+			news_event = { hours = 1 id = news2.83 }
+			#country_event = { id = hoc_lastboss.10 days = 150 }
+			
+			PRC = { add_ai_strategy = {
+						type = alliance
+						id = UKR
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = UKR
+						value = 200
+						}
+				}
+			
+		}
+		
+	option = { # OptionA
+		name = hoc_lastboss.9.b
+		ai_chance = { factor = 0 }
+		
+		
+		}
+		
+}

@@ -1,0 +1,308 @@
+hoc_war_dicision = {
+	
+	war_cp_trade_pp = {
+
+		icon = generic_civil_support
+
+		
+		available = {#使用するための条件
+				has_war = yes
+				has_political_power > 500
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_war = yes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			command_power_gain_mult = 0.75
+		}
+		days_remove = 90
+		days_re_enable = 120
+
+		cost = 0
+
+		complete_effect = {
+			add_political_power = -500
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	war_army_trade_pp = {
+
+		icon = generic_civil_support
+
+		
+		available = {#使用するための条件
+				has_war = yes
+				has_army_experience > 2500
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_war = yes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			
+		}
+
+		days_re_enable = 180
+
+		cost = 0
+
+		complete_effect = {
+			add_political_power = 450
+			army_experience = -2500
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	war_navy_trade_pp = {
+
+		icon = generic_civil_support
+
+		
+		available = {#使用するための条件
+				has_war = yes
+				has_navy_experience > 2500
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_war = yes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			
+		}
+
+		days_re_enable = 180
+
+		cost = 0
+
+		complete_effect = {
+			add_political_power = 450
+			navy_experience = -2500
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	war_air_trade_pp = {
+
+		icon = generic_civil_support
+
+		
+		available = {#使用するための条件
+				has_war = yes
+				has_air_experience > 2500
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_war = yes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			
+		}
+
+		days_re_enable = 180
+
+		cost = 0
+
+		complete_effect = {
+			add_political_power = 450
+			air_experience = -2500
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	war_gatya_trade_pp = {
+
+		icon = generic_civil_support
+
+		
+		available = {#使用するための条件
+				has_war = yes
+				check_variable = { gatya_stone_value > 0 }
+				#custom_effect_tooltip = war_gatya_trade_pp__cost_tt
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_war = yes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			
+		}
+
+		days_re_enable = 180
+
+		cost = 0
+
+		complete_effect = {
+			add_political_power = 450
+			custom_effect_tooltip = war_gatya_trade_pp_tt
+			add_to_variable = { var = gatya_stone_value value = -1 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	war_sta_trade_equ = {
+
+		icon = generic_civil_support
+
+		
+		available = {#使用するための条件
+				has_war = yes
+				has_stability > 0.5
+				surrender_progress > 0.1
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_war = yes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			
+		}
+
+		days_re_enable = 180
+
+		cost = 0
+
+		complete_effect = {
+			set_equipment_fraction = 1.25
+			add_manpower = 750000
+			add_stability = -0.33
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	war_final_trade = {
+
+		icon = generic_civil_support
+
+		
+		available = {#使用するための条件
+				has_war = yes
+				OR = {
+					has_stability > 0.5
+					has_war_support > 0.5
+				}
+				surrender_progress > 0.1
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_war = yes
+		}
+		
+		fire_only_once = yes
+		
+		modifier = {
+			stability_weekly = -0.01
+			war_support_weekly = -0.01
+			political_power_factor = 1.50
+			consumer_goods_factor = -0.75
+			industrial_capacity_factory = 1
+			industry_repair_factor = 0.25
+			local_resources_factor = 1
+			production_speed_buildings_factor = 1
+			research_speed_factor = 0.30
+		}
+		days_remove = 90
+		days_re_enable = 180
+
+		cost = 0
+
+		complete_effect = {
+			add_political_power = 500
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	war_gatya_trade = {
+
+		icon = generic_civil_support
+
+		
+		available = {#使用するための条件
+				has_war = yes
+				has_manpower > 750000
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				has_war = yes
+		}
+		
+		fire_only_once = no
+		
+		modifier = {
+			
+		}
+		days_remove = 365
+		days_re_enable = 365
+
+		cost = 0
+
+		complete_effect = {
+			add_manpower = -750000
+			hidden_effect = {
+				country_event = { id = h_gatya.110011 days = 0 }
+			}
+			custom_effect_tooltip = war_gatya_trade_tt
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}

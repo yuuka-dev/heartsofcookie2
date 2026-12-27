@@ -1,0 +1,90 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		ger_load = {
+			picture = housin
+			allowed = {
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+		}
+		
+		ita_load = {
+			picture = housin
+			allowed = {
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+		}
+		
+		sov_load = {
+			picture = housin
+			allowed = {
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+		}
+		
+		fra_load = {
+			picture = housin
+			allowed = {
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+		}
+		
+		eng_load = {
+			picture = housin
+			allowed = {
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+		}
+		
+		jap_load = {
+			picture = housin
+			allowed = {
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+		}
+		
+		usa_load = {
+			picture = housin
+			allowed = {
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+		}
+	}
+
+}

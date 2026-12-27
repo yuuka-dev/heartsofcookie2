@@ -1,0 +1,3523 @@
+focus_tree = {
+	id = italian_focus_alc
+
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = ITA
+		}
+	}
+	
+	default = no
+
+	continuous_focus_position = { x = 50 y = 1100 }
+
+	focus = {
+		id = ITA_ethiopian_war_logistics_alc
+		#text = ITA_ethiopian_war_logistics
+		icon = GFX_goal_generic_position_armies
+		x = 0
+		y = 0
+		cost = 1
+		ai_will_do = {
+			factor = 10
+		}
+
+		available_if_capitulated = yes
+
+		bypass = {
+			550 = { NOT = { is_owned_and_controlled_by = ITA } }
+			# Need province based trigger for this to work
+			#550 = {		
+			#	NOT = { 
+			#		free_building_slots = {
+			#			building = infrastructure
+			#			size > 1
+			#		} 
+			#	}
+			#	NOT = { 
+			#		free_building_slots = {
+			#			building = naval_base
+			#			size > 2
+			#		} 
+			#	}
+			#}
+			559 = { NOT = { is_owned_and_controlled_by = ITA } }
+			# Need province based trigger for this to work
+			#559 = {
+			#	NOT = { 
+			#		free_building_slots = {
+			#			building = infrastructure
+			#			size > 2
+			#		} 
+			#	}
+			#	NOT = { 
+			#		free_building_slots = {
+			#			building = naval_base
+			#			size > 3
+			#		} 
+			#	}
+			#}
+		}
+
+		completion_reward = {
+			if = { limit = { 550 = { is_owned_and_controlled_by = ITA } }
+				550 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 2
+						instant_build = yes
+					}
+				}
+				550 = {
+					add_building_construction = {
+						type = naval_base
+						level = 3
+						province = 12766
+						instant_build = yes
+					}
+				}
+			}
+
+			if = { limit = { 559 = { is_owned_and_controlled_by = ITA } }
+				559 = {
+						add_building_construction = {
+							type = infrastructure
+							level = 3
+							instant_build = yes
+						}
+				}
+      	559 = {
+					add_building_construction = {
+						type = naval_base
+						level = 4
+						province = 12991
+						instant_build = yes
+					}
+				}
+			}
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+
+	focus = {
+		id = ITA_industrial_effort_alc
+		text = ITA_industrial_effort
+		icon = GFX_goal_generic_construct_civ_factory
+		text = industrial_effort
+		prerequisite = { focus = ITA_ethiopian_war_logistics_alc }
+		x = 0
+		y = 1
+		relative_position_id = ITA_ethiopian_war_logistics_alc
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = construction_effort_tt
+				NOT = {
+					any_owned_state = {
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = industrial_complex
+							size > 2
+							include_locked = yes
+						}
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+					is_on_continent = europe
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+					is_on_continent = europe
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						any_owned_state = {
+							free_building_slots = {
+								building = industrial_complex
+								size > 1
+								include_locked = yes
+							}
+							is_on_continent = europe
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}				
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_industrial_effort_2_alc
+		text = ITA_industrial_effort_2
+		icon = GFX_goal_generic_construct_mil_factory
+		text = industrial_effort_2
+		prerequisite = { focus = ITA_industrial_effort_alc }
+		x = 0
+		y = 1
+		relative_position_id = ITA_industrial_effort_alc
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = production_effort_tt
+				NOT = {
+					any_owned_state = {
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = arms_factory
+							size > 2
+							include_locked = yes
+						}
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					arms_factory > 0
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+					is_on_continent = europe
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					arms_factory > 0
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+					is_on_continent = europe
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						any_owned_state = {
+							arms_factory > 0
+							free_building_slots = {
+								building = arms_factory
+								size > 1
+								include_locked = yes
+							}
+							is_on_continent = europe
+						}
+					}					
+				}
+				random_owned_controlled_state = {
+					limit = {
+						arms_factory > 0
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+						is_on_continent = europe
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						arms_factory > 0
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+						is_on_continent = europe
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+				}			
+			}
+			if = {
+				limit = {
+					NOT = {
+						any_owned_state = {
+							free_building_slots = {
+								building = arms_factory
+								size > 1
+								include_locked = yes
+							}
+							is_on_continent = europe
+						}
+					}					
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+				}			
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_fortification_effort_alc
+		text = ITA_fortification_effort
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = ITA_industrial_effort_2_alc }
+		x = 0
+		y = 2
+		relative_position_id = ITA_industrial_effort_2_alc
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {
+			# French border
+			158 = {
+				custom_effect_tooltip = ITA_fortification_effort_forts
+				hidden_effect = {
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 611
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 6780
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 9738
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 11721
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 11891
+						instant_build = yes
+					}
+				}
+			}
+			# Dodecanese
+			164 = {
+				add_building_construction = {
+					type = coastal_bunker
+					level = 3
+					province = 10007
+					instant_build = yes
+				}
+			}
+			# Sardinia
+			114 = {
+				add_building_construction = {
+					type = coastal_bunker
+					level = 3
+					province = 9863
+					instant_build = yes
+				}
+			}
+			# Sicily
+			115 = {
+				add_building_construction = {
+					type = coastal_bunker
+					level = 3
+					province = 4159
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_extra_tech_slot_alc
+		text = ITA_extra_tech_slot
+		icon = GFX_focus_research
+		text = extra_tech_slot
+		prerequisite = { focus = ITA_industrial_effort_2_alc }
+		x = 1
+		y = 1
+		relative_position_id = ITA_industrial_effort_2_alc
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+
+	focus = {
+		id = ITA_italian_highways_alc
+		text = ITA_italian_highways_
+		icon = GFX_goal_generic_construct_infrastructure
+		text = ITA_italian_highways
+		prerequisite = { focus = ITA_extra_tech_slot_alc }
+		x = 0
+		y = 2
+		relative_position_id = ITA_extra_tech_slot_alc
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {
+			2 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			117 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			156 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			157 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			158 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			159 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			160 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			161 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			162 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}									
+			
+		}
+	}	
+	
+	
+	focus = {
+		id = ITA_prospect_for_oil_alc
+		text = ITA_prospect_for_oil
+		icon = GFX_goal_generic_production
+		text = ITA_prospect_for_oil
+		prerequisite = { focus = ITA_italian_highways_alc }
+		available = {
+			ITA = {
+				controls_state = 662
+			}
+		}
+		bypass = {
+			662 = {
+				has_state_flag = sirte_oil_developed
+			}
+		}
+		
+		x = 0
+		y = 1
+		relative_position_id = ITA_italian_highways_alc
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {
+			add_resource = {
+				type = oil
+				amount = 55
+				state = 662
+			}
+			662 = {
+				set_state_flag = sirte_oil_developed
+			}
+		}
+	}
+	
+	focus = {
+		id = ITA_libyan_refineries_alc
+		text = ITA_libyan_refineries
+		icon = GFX_goal_generic_oil_refinery
+		text = ITA_libyan_refineries
+		prerequisite = { focus = ITA_prospect_for_oil_alc }
+		available = {
+			ITA = {
+				controls_state = 450
+			}
+			450 = {
+				NOT = {
+					has_state_flag = benghazi_oil_developed
+				}
+			}
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_prospect_for_oil_alc
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {
+			add_resource = {
+				type = oil
+				amount = 25
+				state = 450
+			}
+			450 = {
+				set_state_flag = benghazi_oil_developed
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 2
+					instant_build = yes
+				}
+			}	
+		
+		}
+	}	
+	
+	
+	focus = {
+		id = ITA_libyan_infrastructure_alc
+		text = ITA_libyan_infrastructure
+		icon = GFX_goal_generic_construct_civilian
+		text = ITA_libyan_infrastructure
+		prerequisite = { focus = ITA_prospect_for_oil_alc }
+		x = 1
+		y = 1
+		relative_position_id = ITA_prospect_for_oil_alc
+		cost = 10
+		ai_will_do = {
+			factor = 1
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			450  = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+			662 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			449 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			451 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			448 = {
+				if = {
+					limit = { is_controlled_by = ROOT }
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			
+		}
+	}		
+
+#############################################################################################################		
+
+
+	
+	focus = {
+		id = ITA_nyn
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_nyn
+		prerequisite = {}
+		available = {
+		}
+		x = 6
+		y = 0
+		#relative_position_id = ITA_prospect_for_oil_alc
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_nyn_idea
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_nyn2
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = {focus = ITA_nyn}
+		available = {
+		}
+		x = -2
+		y = 1
+		relative_position_id = ITA_nyn
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_nyn2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_nyn3
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = {focus = ITA_nyn}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_nyn
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+				}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_nyn4
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = {focus = ITA_nyn}
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_nyn
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = industrial_complex
+					level = 12
+					instant_build = yes
+				}
+				}
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_nyn5
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = {focus = ITA_nyn3 focus = ITA_nyn4}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nyn3
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+				every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_nyn6
+		#text = ENG_old12
+		icon = GFX_goal_generic_propaganda
+		prerequisite = {focus = ITA_nyn2 }
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_nyn2
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+				add_stability = 0.25
+				add_war_support = 0.20
+				add_political_power = 150
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = ITA_nyn7
+		#text = ENG_old12
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = {focus = ITA_nyn2 }
+		available = {
+		}
+		x = 1
+		y = 2
+		relative_position_id = ITA_nyn2
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+				set_equipment_fraction = 1.5
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_nyn8
+		#text = ENG_old12
+		icon = GFX_goal_generic_construction
+		prerequisite = {focus = ITA_nyn5 }
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_nyn5
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_nyn8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_nyn9
+		#text = ENG_old12
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = {focus = ITA_nyn5 }
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_nyn5
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+		
+			if = { limit = { 663 = { is_owned_and_controlled_by = ITA } }
+				663 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+			
+			
+			if = { limit = { 661 = { is_owned_and_controlled_by = ITA } }
+				661 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+			
+			if = { limit = { 448 = { is_owned_and_controlled_by = ITA } }
+				448 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+			
+			
+			if = { limit = { 450 = { is_owned_and_controlled_by = ITA } }
+				450 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+			
+			if = { limit = { 451 = { is_owned_and_controlled_by = ITA } }
+				451 = {
+					add_building_construction = {
+						type = infrastructure
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+
+		
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_nyn10
+		#text = ENG_old12
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = {focus = ITA_nyn8 focus = ITA_nyn9}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nyn8
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			remove_ideas = nyn_okashi
+			add_ideas = nyn2_idea
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_jgn1
+		#text = ENG_old12
+		icon = GFX_goal_jgn
+		#prerequisite = {focus = ITA_nyn5 }
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_nyn7
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			army_experience = 100
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_jgn2
+		#text = ENG_old12
+		icon = GFX_goal_generic_small_arms
+		prerequisite = {focus = ITA_jgn1 }
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_jgn1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 2
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_jgn3
+		#text = ENG_old12
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = {focus = ITA_jgn1 }
+		prerequisite = {focus = ITA_nyn7 }
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_jgn1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				ahead_reduction = 1
+				uses = 3
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_jgn4
+		#text = ENG_old12
+		icon = GFX_goal_continuous_armor_production
+		prerequisite = {focus = ITA_jgn2 }
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_jgn2
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+				add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_jgn5
+		#text = ENG_old12
+		icon = GFX_focus_generic_license_production
+		prerequisite = {focus = ITA_jgn3 }
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_jgn3
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_jgn5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_jgn6
+		#text = ENG_old12
+		icon = GFX_focus_generic_little_entente
+		prerequisite = {focus = ITA_jgn5 }
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_jgn5
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_jgn6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_jgn7
+		#text = ENG_old12
+		icon = GFX_focus_generic_military_mission
+		prerequisite = {focus = ITA_jgn3 }
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_jgn3
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_jgn8
+		#text = ENG_old12
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = {focus = ITA_jgn7 }
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_jgn7
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_jgn8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+
+#################################################################
+
+
+	focus = {
+		id = ITA_icg
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_icg
+		prerequisite = {}
+		available = {
+		}
+		x = 14
+		y = 0
+		#relative_position_id = ITA_prospect_for_oil_alc
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			navy_experience = 150
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_icg2
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = {focus = ITA_icg}
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_icg
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_icg3
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_navy_cruiser
+		prerequisite = {focus = ITA_icg}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_icg
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_icg3
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_icg4
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = {focus = ITA_icg2}
+		prerequisite = {focus = ITA_nyn4}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_icg2
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = dockyard
+					level = 6
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = dockyard
+					level = 6
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = dockyard
+					level = 6
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = ITA_icg5
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_navy_anti_submarine
+		prerequisite = {focus = ITA_icg3}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_icg3
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 1
+				category = ss_tech
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_icg6
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_navy_carrier
+		prerequisite = {focus = ITA_icg3}
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_icg3
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cv_tech
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_icg7
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_CAS
+		prerequisite = {focus = ITA_icg4}
+		prerequisite = {focus = ITA_icg5}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_icg4
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_icg7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_icg8
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_amphibious_assault
+		prerequisite = {focus = ITA_icg6 focus = ITA_icg5}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_icg5
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+				add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				#ahead_reduction = 1
+				uses = 4
+				category = bc_tech
+				category = bb_tech
+			}
+		}
+	}
+	
+	focus = {
+		id = ITA_icg9
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_wolf_pack
+		prerequisite = {focus = ITA_icg8}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_icg8
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_icg9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	
+	focus = {
+		id = ITA_skrnbu
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_skrnbu
+		#prerequisite = {focus = ITA_icg8}
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_icg7
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_political_power = 75
+			army_experience = 100
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = ITA_skrnbu2
+		text = militarism_mob
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = {focus = ITA_skrnbu}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_skrnbu
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+				if = {
+				limit = { has_idea = neutrality_idea }
+				remove_ideas = neutrality_idea
+			}			
+			add_ideas = militarism_focus
+			army_experience = 20
+			set_rule = { can_send_volunteers = yes }
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_skrnbu3
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = {focus = ITA_skrnbu2}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_skrnbu2
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_skrnbu3
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_skrnbu4
+		#text = ITA_libyan_refineries
+		icon = GFX_goal_generic_axis_build_infantry
+		prerequisite = {focus = ITA_skrnbu3}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_skrnbu3
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_skrnbu4
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = ITA_skrnbu5
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_goal_generic_axis_build_infantry
+		prerequisite = {focus = ITA_skrnbu}
+		prerequisite = {focus = ITA_icg9}
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_skrnbu
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_skrnbu5
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_skrnbu6
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_goal_generic_air_production
+		prerequisite = {focus = ITA_skrnbu5}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_skrnbu5
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_skrnbu6
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_skrnbu7
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = {focus = ITA_skrnbu5}
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_skrnbu5
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_skrnbu7
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_skrnbu8
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_goal_generic_special_forces
+		prerequisite = {focus = ITA_skrnbu5}
+		available = {
+		}
+		x = 4
+		y = 1
+		relative_position_id = ITA_skrnbu5
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_skrnbu8
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_skrnbu9
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_focus_generic_diplomatic_treaty
+		prerequisite = {focus = ITA_skrnbu6 focus = ITA_skrnbu7 focus = ITA_skrnbu8}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_skrnbu7
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_skrnbu9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+####################################################
+
+
+
+
+	focus = {
+		id = ITA_alc1
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_goal_nfalc1
+		prerequisite = {}
+		mutually_exclusive = {focus = ITA_nynicg1}
+		available = {
+		}
+		x = 28
+		y = 0
+		#relative_position_id = ITA_skrnbu7
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = ITA_alc2
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_focus_generic_license_production
+		prerequisite = {focus = ITA_alc1}
+		mutually_exclusive = {focus = ITA_alc3}
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_alc1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = SOV_highpower
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_alc3
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_focus_generic_military_academy
+		prerequisite = {focus = ITA_alc1}
+		mutually_exclusive = {focus = ITA_alc2}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_berserker
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_alc4
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = {focus = ITA_alc2 focus = ITA_alc3}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc2
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	focus = {
+		id = ITA_alc5
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_goal_udk
+		prerequisite = {focus = ITA_alc4 }
+		mutually_exclusive = {focus = ITA_alc6}
+		available = {
+			GER = { is_faction_leader = yes }
+			is_in_faction = no
+		}
+		bypass = {
+			is_in_faction_with = GER
+		}
+		x = -2
+		y = 1
+		relative_position_id = ITA_alc4
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			country_event = newevent.63
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	focus = {
+		id = ITA_alc6
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_goal_nfalc2
+		prerequisite = {focus = ITA_alc4 }
+		mutually_exclusive = {focus = ITA_alc5}
+		available = {
+			is_in_faction = no
+			is_puppet = no
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_alc4
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_political_power = 120
+			set_rule = { can_create_factions = yes }
+			create_faction = "italy_empire_faction"
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_alc7
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		prerequisite = {focus = ITA_alc5 focus = ITA_alc6}
+		#mutually_exclusive = {focus = ITA_alc5}
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_alc5
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_political_power = 400
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = ITA_alc8
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = {focus = ITA_alc5 }
+		available = {
+		}
+		x = -2
+		y = 1
+		relative_position_id = ITA_alc5
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			army_experience = 200
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_alc9
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_focus_hol_united_netherlands
+		prerequisite = {focus = ITA_alc6 }
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_alc6
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_alc9
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = ITA_alc10
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = {focus = ITA_alc7 }
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_alc7
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				ahead_reduction = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+		}
+	}
+	
+	focus = {
+		id = ITA_alc11
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_focus_generic_support_the_left_right
+		prerequisite = {focus = ITA_alc7 }
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc7
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_manpower = 1000000
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_alc12
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_goal_nfalc2
+		prerequisite = {focus = ITA_alc10 focus = ITA_alc11}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc10
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = marisa_power
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_alc13
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = {focus = ITA_alc12 }
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_alc12
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+		hidden_effect = {
+		load_oob = itten_ita
+		}
+		custom_effect_tooltip = ITA_alc13_tt
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_alc14
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_focus_wonderweapons
+		prerequisite = {focus = ITA_alc12 }
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc12
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 0.5
+				category = nuclear
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_alc15
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_goal_nfalc2
+		prerequisite = {focus = ITA_alc13 focus = ITA_alc14}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc13
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			remove_ideas = marisa_power
+			add_ideas = marisa_power2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_alc17
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_generic_special_forces
+		prerequisite = {focus = ITA_alc15 }
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_alc15
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ita_special
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+
+	
+	
+	focus = {
+		id = ITA_alc19
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_focus_generic_self_management
+		prerequisite = {focus = ITA_alc8 }
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_alc8
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_stability = 0.75
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_alc20
+		text = extra_tech_slot_mob
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = {focus = ITA_alc8 }
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc8
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	focus = {
+		id = ITA_albania_war_goal_alc
+		text = ITA_albania_war_goal
+		icon = GFX_goal_generic_more_territorial_claims
+		prerequisite = { focus = ITA_alc20 focus = ITA_alc19}
+		will_lead_to_war_with = ALB
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc19
+		
+		available = {
+			country_exists = ALB
+		}
+
+		cost = 10
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				date < 1937.1.1
+			}	
+		}	
+		completion_reward = {
+			ALB = { country_event = { id = h_ita.155 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	
+	focus = {
+		id = ITA_alc21
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_generic_military_deal
+		prerequisite = {focus = ITA_albania_war_goal_alc }
+		available = {
+			GRE = { 
+				exists = yes
+				NOT = { is_in_faction_with = GER }
+				}
+		}
+		x = -3
+		y = 1
+		relative_position_id = ITA_albania_war_goal_alc
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			create_wargoal = {type = annex_everything target = GRE}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_alc22
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_generic_national_unity
+		prerequisite = {focus = ITA_albania_war_goal_alc }
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_albania_war_goal_alc
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_alc23
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_generic_major_war
+		prerequisite = {focus = ITA_alc22 }
+		available = {
+			FRA = { exists = yes }
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_alc22
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			create_wargoal = {type = annex_everything target = FRA}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_alc24
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_generic_major_war
+		prerequisite = {focus = ITA_alc22 }
+		available = {
+			ISR = { exists = yes }
+		}
+		x = -2
+		y = 1
+		relative_position_id = ITA_alc22
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			create_wargoal = {type = annex_everything target = ISR}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_alc25
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = {focus = ITA_alc9 }
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_alc9
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_timed_idea = {idea = hard_work_sp3 days = 90}
+			add_ai_strategy = {
+				type = antagonize
+				id = GER
+				value = 200
+				}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_alc26
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_generic_propaganda
+		prerequisite = {focus = ITA_alc9 }
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc9
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_threat = 30
+			set_equipment_fraction = 1.25
+			add_manpower = 1500000
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_albania_war_goal_alc2
+		text = ITA_albania_war_goal
+		icon = GFX_goal_generic_more_territorial_claims
+		prerequisite = { focus = ITA_alc26 focus = ITA_alc25}
+		will_lead_to_war_with = ALB
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc25
+		
+		available = {
+			country_exists = ALB
+		}
+
+		cost = 10
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				date < 1937.1.1
+			}	
+		}	
+		completion_reward = {
+			ALB = { country_event = { id = italy.3 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	focus = {
+		id = ITA_alc27
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_continuous_air_production
+		prerequisite = {focus = ITA_albania_war_goal_alc2 }
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_albania_war_goal_alc2
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 1
+				ahead_reduction = 1
+				uses = 1
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_alc28
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_continuous_armor_production
+		prerequisite = {focus = ITA_albania_war_goal_alc2 }
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_albania_war_goal_alc2
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_tech_bonus = {
+				name = armor_bonus
+				ahead_reduction = 1
+				bonus = 1
+				uses = 1
+				category = armor
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_alc29
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = {focus = ITA_albania_war_goal_alc2 }
+		available = {
+		}
+		x = 4
+		y = 1
+		relative_position_id = ITA_albania_war_goal_alc2
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				ahead_reduction = 1
+				uses = 1
+				bonus = 1
+				category = infantry_weapons
+				category = artillery
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_alc30
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_nfalc2
+		prerequisite = {focus = ITA_alc28 focus = ITA_alc29}
+		available = {
+			GER = { exists = yes }
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc28
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			create_wargoal = {type = annex_everything target = GER}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = ITA_alc31
+		#text = ITA_focus_generic_japanese_imperial_glory
+		icon = GFX_goal_generic_major_war
+		prerequisite = {focus = ITA_alc27 focus = ITA_alc28}
+		available = {
+			SWI = { exists = yes }
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_alc27
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			create_wargoal = {type = annex_everything target = SWI}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+#########################################################################################################################	
+	
+	focus = {
+		id = ITA_nynicg1
+		#text = ITA_goal_generic_cavalry
+		icon = GFX_goal_nynicg
+		prerequisite = {}
+		mutually_exclusive = {focus = ITA_alc1}
+		available = {
+		}
+		x = 40
+		y = 0
+		#relative_position_id = ITA_skrnbu7
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_political_power = 300
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_nynicg2
+		#text = ITA_goal_icg
+		icon = GFX_goal_icg
+		prerequisite = {focus = ITA_nynicg1 }
+		mutually_exclusive = {focus = ITA_nynicg3}
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_nynicg1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+				create_country_leader = {
+					name = "ITA_ICG"
+					desc = "POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC"
+					picture = "icg2.dds"
+					expire = "1965.1.1"
+					ideology = marxism
+					traits = {
+						icg
+						}
+					}
+			hidden_effect = {
+				add_stability = -0.5
+				add_war_support = -0.5
+				set_popularities = {
+					communism = 100
+					}
+				set_politics = {
+					ruling_party = communism
+						}
+					}
+			}
+		}
+	
+	
+	focus = {
+		id = ITA_nynicg3
+		#text = ITA_goal_icg
+		icon = GFX_goal_nyn
+		prerequisite = {focus = ITA_nynicg1 }
+		mutually_exclusive = {focus = ITA_nynicg2}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nynicg1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+				create_country_leader = {
+					name = "ITA_NYN"
+					desc = "POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC"
+					picture = "nyn.dds"
+					expire = "1965.1.1"
+					ideology = conservatism
+					traits = {
+						nyncon
+						}
+					}
+					
+					
+					set_party_name = { 
+ideology = democratic 
+long_name = NYN人民党 
+name = GER_neutrality_party_kaiserreich 
+}
+			hidden_effect = {
+			add_stability = -0.5
+			add_war_support = -0.5
+				set_popularities = {
+						democratic = 100
+						}
+				set_politics = {
+					ruling_party = democratic
+					}
+				}
+			}
+		}
+	
+	
+	focus = {
+		id = ITA_nynicg4
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_propaganda
+		prerequisite = {focus = ITA_nynicg1 }
+		#mutually_exclusive = {focus = ITA_alc1}
+		available = {
+		}
+		x = 4
+		y = 1
+		relative_position_id = ITA_nynicg1
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_political_power = 250
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	focus = {
+		id = ITA_nynicg5
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_major_alliance
+		prerequisite = {focus = ITA_nynicg4 }
+		#mutually_exclusive = {focus = ITA_alc1}
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_nynicg4
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			custom_effect_tooltip = ita_meiyuu_tt
+			add_political_power = 150
+			add_ai_strategy = {
+				type = alliance
+				id = SWI
+				value = 200
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = SWI
+				value = 200
+				}
+			SWI = {
+				add_ai_strategy = {
+				type = alliance
+				id = ITA
+				value = 500
+				}
+				add_ai_strategy = {
+				type = befriend
+				id = ITA
+				value = 500
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = ITA_nynicg6
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_major_alliance
+		prerequisite = {focus = ITA_nynicg4 }
+		#mutually_exclusive = {focus = ITA_alc1}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nynicg4
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			custom_effect_tooltip = ita_meiyuu_tt
+			add_political_power = 150
+				add_ai_strategy = {
+				type = alliance
+				id = ROM
+				value = 200
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = ROM
+				value = 200
+				}
+			ROM = {
+				add_ai_strategy = {
+				type = alliance
+				id = ITA
+				value = 500
+				}
+				add_ai_strategy = {
+				type = befriend
+				id = ITA
+				value = 500
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	focus = {
+		id = ITA_nynicg7
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_major_alliance
+		prerequisite = {focus = ITA_nynicg5 focus = ITA_nynicg6}
+		#mutually_exclusive = {focus = ITA_alc1}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nynicg5
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			custom_effect_tooltip = ita_meiyuu_tt
+			add_political_power = 150
+			add_ai_strategy = {
+				type = alliance
+				id = FRA
+				value = 200
+				}
+			add_ai_strategy = {
+				type = befriend
+				id = FRA
+				value = 200
+				}
+			FRA = {
+				add_ai_strategy = {
+				type = alliance
+				id = ITA
+				value = 500
+				}
+				add_ai_strategy = {
+				type = befriend
+				id = ITA
+				value = 500
+				}
+			}
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	
+	focus = {
+		id = ITA_nynicg8
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = {focus = ITA_nynicg2 focus = ITA_nynicg3}
+		#mutually_exclusive = {focus = ITA_alc1}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nynicg2
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_stability = 0.25
+			add_war_support = 0.25
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_nynicg9
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = {focus = ITA_nynicg8 }
+		mutually_exclusive = {focus = ITA_nynicg10}
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_nynicg8
+		cost = 12
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			#remove_ideas = portrait_alc
+			remove_ideas = alc_2
+			add_war_support = -0.45
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 51200
+			}
+			else = {
+				remove_unit_leader = 1200
+				}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_nynicg10
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_military_deal
+		prerequisite = {focus = ITA_nynicg8 }
+		mutually_exclusive = {focus = ITA_nynicg9}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nynicg8
+		cost = 2
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_stability = -0.50
+			add_timed_idea = {idea = ita_alc_bomb days = 180}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_nynicg11
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_major_alliance
+		prerequisite = {focus = ITA_nynicg9 focus = ITA_nynicg10}
+		#mutually_exclusive = {focus = ITA_nynicg9}
+		available = {
+			is_puppet = no
+		}
+		x = -2
+		y = 1
+		relative_position_id = ITA_nynicg9
+		cost = 5
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_political_power = 150
+		}
+		search_filters = {FOCUS_FILTER_POLITICAL}
+	}
+	
+	focus = {
+		id = ITA_nynicg12
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = {focus = ITA_nynicg9 focus = ITA_nynicg10}
+		#mutually_exclusive = {focus = ITA_nynicg9}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_nynicg9
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = closed_economy2
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = ITA_nynicg13
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = {focus = ITA_nynicg9 focus = ITA_nynicg10}
+		#mutually_exclusive = {focus = ITA_nynicg9}
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_nynicg9
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_nynicg13
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	focus = {
+		id = ITA_nynicg14
+		#text = ITA_goal_icg
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = {focus = ITA_nynicg11 }
+		mutually_exclusive = {focus = ITA_nynicg15}
+		available = {
+			GER = { has_government = fascism }
+			GER = { NOT = { is_in_faction_with = ENG } }
+			GER = { exists = yes }
+		}
+		x = -2
+		y = 1
+		relative_position_id = ITA_nynicg11
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			GER = { country_event = { id = h_ita.1 days = 2 } }
+		}
+		search_filters = {FOCUS_FILTER_STABILITY}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_nynicg15
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_major_war
+		prerequisite = {focus = ITA_nynicg11 }
+		mutually_exclusive = {focus = ITA_nynicg14}
+		available = {
+			GER = { exists = yes }
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_nynicg11
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			create_wargoal = {type = annex_everything target = GER}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_nynicg16
+		#text = ITA_goal_icg
+		icon = GFX_goal_anschluss
+		prerequisite = {focus = ITA_nynicg12 focus = ITA_nynicg13}
+		#mutually_exclusive = {focus = ITA_nynicg14}
+		available = {
+			is_in_faction = no
+			is_puppet = no
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nynicg12
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			create_faction = "shinsedaidoumei"
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_nynicg17
+		#text = ITA_goal_icg
+		icon = GFX_goal_continuous_suppression
+		prerequisite = {focus = ITA_nynicg16 }
+		mutually_exclusive = {focus = ITA_nynicg18 }
+		available = {
+		}
+		x = -2
+		y = 1
+		relative_position_id = ITA_nynicg16
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_stability = 0.75
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_nynicg18
+		#text = ITA_goal_icg
+		icon = GFX_goal_continuous_suppression
+		prerequisite = {focus = ITA_nynicg16 }
+		mutually_exclusive = {focus = ITA_nynicg17 }
+		available = {
+		}
+		x = 2
+		y = 1
+		relative_position_id = ITA_nynicg16
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_war_support = 0.75
+		}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_nynicg19
+		#text = ITA_goal_icg
+		icon = GFX_focus_hol_abandon_the_gold_standard
+		prerequisite = {focus = ITA_nynicg17 }
+		#mutually_exclusive = {focus = ITA_nynicg14}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_nynicg17
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_nynicg19
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_nynicg20
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = {focus = ITA_nynicg19 }
+		#mutually_exclusive = {focus = ITA_nynicg14}
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_nynicg19
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_nynicg21
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_trade
+		prerequisite = {focus = ITA_nynicg19 }
+		#mutually_exclusive = {focus = ITA_nynicg14}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nynicg19
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_ideas = ITA_nynicg21
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	focus = {
+		id = ITA_nynicg22
+		#text = ITA_goal_icg
+		icon = GFX_focus_eng_organise_the_blackshirts
+		prerequisite = {focus = ITA_nynicg18 }
+		#mutually_exclusive = {focus = ITA_nynicg14}
+		available = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = ITA_nynicg18
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_timed_idea = {idea = kenkyuu days = 150}
+		}
+		search_filters = {FOCUS_FILTER_INDUSTRY}
+	}
+	
+	
+	
+	focus = {
+		id = ITA_nynicg23
+		#text = ITA_goal_icg
+		icon = GFX_focus_eng_move_to_secure_the_dominions
+		prerequisite = {focus = ITA_nynicg22 }
+		#mutually_exclusive = {focus = ITA_nynicg14}
+		available = {
+		}
+		x = -1
+		y = 1
+		relative_position_id = ITA_nynicg22
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			hidden_effect = {
+			load_oob = ita_strovery
+			}
+			custom_effect_tooltip = ITA_ICG17_tt
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_nynicg24
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = {focus = ITA_nynicg22 }
+		#mutually_exclusive = {focus = ITA_nynicg14}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nynicg22
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			add_research_slot = 1
+		}
+		search_filters = {FOCUS_FILTER_RESEARCH}
+	}
+	
+	
+	focus = {
+		id = ITA_nynicg25
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_major_war
+		prerequisite = {focus = ITA_nynicg20 focus = ITA_nynicg21}
+		#mutually_exclusive = {focus = ITA_nynicg14}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nynicg20
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			if = { limit = { NOT = { is_in_faction_with = FRA } }
+				create_wargoal = {type = annex_everything target = FRA}
+				}
+			if = { limit = { NOT = { is_in_faction_with = ROM } }
+				create_wargoal = {type = annex_everything target = ROM}
+				}
+			if = { limit = { NOT = { is_in_faction_with = SWI } }
+				create_wargoal = {type = annex_everything target = SWI}
+				}
+			if = { limit = { NOT = { is_in_faction_with = TUR } }
+				create_wargoal = {type = annex_everything target = TUR}
+				}
+			if = { limit = { NOT = { is_in_faction_with = ISR } }
+				create_wargoal = {type = annex_everything target = ISR}
+				}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	focus = {
+		id = ITA_nynicg26
+		#text = ITA_goal_icg
+		icon = GFX_goal_generic_major_war
+		prerequisite = {focus = ITA_nynicg23 focus = ITA_nynicg24}
+		#mutually_exclusive = {focus = ITA_nynicg14}
+		available = {
+		}
+		x = 1
+		y = 1
+		relative_position_id = ITA_nynicg23
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}	
+		completion_reward = {	
+			if = { limit = { NOT = { is_in_faction_with = FRA } }
+				create_wargoal = {type = annex_everything target = FRA}
+				}
+			if = { limit = { NOT = { is_in_faction_with = ROM } }
+				create_wargoal = {type = annex_everything target = ROM}
+				}
+			if = { limit = { NOT = { is_in_faction_with = SWI } }
+				create_wargoal = {type = annex_everything target = SWI}
+				}
+			if = { limit = { NOT = { is_in_faction_with = TUR } }
+				create_wargoal = {type = annex_everything target = TUR}
+				}
+			if = { limit = { NOT = { is_in_faction_with = ISR } }
+				create_wargoal = {type = annex_everything target = ISR}
+				}
+		}
+		search_filters = {FOCUS_FILTER_ANNEXATION}
+	}
+	
+	
+	
+	#focus = {
+	#	id = ITA_nynicg27
+	#	#text = ITA_goal_icg
+	#	icon = GFX_goal_generic_major_alliance
+	#	prerequisite = {focus = ITA_nynicg12 focus = ITA_nynicg13}
+	#	mutually_exclusive = {focus = ITA_nynicg14}
+	#	available = {
+	#	}
+	#	x = 3
+	#	y = 1
+	#	relative_position_id = ITA_nynicg12
+	#	cost = 10
+	#
+	#	available_if_capitulated = yes
+	#
+	#	ai_will_do = {
+	#		factor = 1
+	#	}	
+	#	completion_reward = {	
+	#	
+	#	}
+	#}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}

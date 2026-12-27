@@ -1,0 +1,484 @@
+scripted_gui = {
+
+	sp_event_window = {
+		window_name = "sp_event_window"
+		context_type = player_context
+
+		visible = {
+			has_global_flag = Super_Event_Visible
+		}
+		
+		triggers = {
+			Super_Event_Image_test_visible = {
+				has_global_flag = GER_WW2
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_alc_marinas_visible = {
+				has_global_flag = ALC_in_marinas
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_Boss_Hekate_visible = {
+				has_global_flag = HoC_Super_Event_Boss_Hekate
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_Boss_Junko_visible = {
+				has_global_flag = HoC_Super_Event_Boss_Junko
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_FinalAttack_BNK_visible = {
+				has_global_flag = HoC_Super_Event_FinalAttack_BNK
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_FinalAttack_BRA_visible = {
+				has_global_flag = HoC_Super_Event_FinalAttack_BRA
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_FinalAttack_GER_visible = {
+				has_global_flag = HoC_Super_Event_FinalAttack_GER
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_FinalAttack_ITA_visible = {
+				has_global_flag = HoC_Super_Event_FinalAttack_ITA
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_FinalAttack_FRA_visible = {
+				has_global_flag = HoC_Super_Event_FinalAttack_FRA
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_FinalAttack_ENG_visible = {
+				has_global_flag = HoC_Super_Event_FinalAttack_ENG
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_FinalAttack_SOV_visible = {
+				has_global_flag = HoC_Super_Event_FinalAttack_SOV
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_FinalAttack_JAP_visible = {
+				has_global_flag = HoC_Super_Event_FinalAttack_JAP
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_FinalAttack_USA_visible = {
+				has_global_flag = HoC_Super_Event_FinalAttack_USA
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_FinalAttack_CHI_visible = {
+				has_global_flag = HoC_Super_Event_FinalAttack_CHI
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_FinalAttack_PRC_visible = {
+				has_global_flag = HoC_Super_Event_FinalAttack_PRC
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_France_add_JNK_visible = {
+				has_global_flag = HoC_Super_Event_France_add_JNK
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_GER_SOV_Faction_visible = {
+				has_global_flag = HoC_Super_Event_GER_SOV_Faction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_ISR_NewFaction_visible = {
+				has_global_flag = HoC_Super_Event_ISR_NewFaction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_ITA_NewFaction_visible = {
+				has_global_flag = HoC_Super_Event_ITA_NewFaction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_ITA_NewFaction2_visible = {
+				has_global_flag = HoC_Super_Event_ITA_NewFaction2
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_JAP_YMN_Faction_visible = {
+				has_global_flag = HoC_Super_Event_JAP_YMN_Faction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_SOV_fascism_visible = {
+				has_global_flag = HoC_Super_Event_SOV_fascism
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_SOV_purge_visible = {
+				has_global_flag = HoC_Super_Event_SOV_purge
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_TAN_rtamode_visible = {
+				has_global_flag = HoC_Super_Event_TAN_rtamode
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_GER_AZS_NewFaction_visible = {
+				has_global_flag = HoC_Super_Event_GER_AZS_NewFaction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_GER_MZ_NewFaction_visible = {
+				has_global_flag = HoC_Super_Event_GER_MZ_NewFactionn
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_GER_NewFaction_visible = {
+				has_global_flag = HoC_Super_Event_GER_NewFaction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_TUR_NewFaction_visible = {
+				has_global_flag = HoC_Super_Event_TUR_NewFaction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_ITA_NewFaction2_visible = {
+				has_global_flag = HoC_Super_Event_ITA_NewFaction2
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_BNK_NewFaction_visible = {
+				has_global_flag = HoC_Super_Event_BNK_NewFaction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_SZ_NewFaction_visible = {
+				has_global_flag = HoC_Super_Event_SZ_NewFaction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_POR_NewFaction_visible = {
+				has_global_flag = HoC_Super_Event_POR_NewFaction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_PRC_NewFaction_visible = {
+				has_global_flag = HoC_Super_Event_PRC_NewFaction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_ENG_NewFaction_visible = {
+				has_global_flag = HoC_Super_Event_ENG_NewFaction
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_GER_VS_SOV_visible = {
+				has_global_flag = HoC_Super_Event_GER_VS_SOV
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_TUR_VS_ISR_visible = {
+				has_global_flag = HoC_Super_Event_TUR_VS_ISR
+			}
+		}
+		
+		
+		
+		
+		
+		
+		effects = {
+			sp_event_close_button_click = {
+				clr_global_flag = Super_Event_Visible
+				
+				if = {
+					limit = {
+						has_global_flag = GER_WW2
+					}
+					clr_global_flag = GER_WW2
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = ALC_in_marinas
+					}
+					clr_global_flag = ALC_in_marinas
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_Boss_Hekate
+					}
+					clr_global_flag = HoC_Super_Event_Boss_Hekate
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_Boss_Junko
+					}
+					clr_global_flag = HoC_Super_Event_Boss_Junko
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_FinalAttack_BNK
+					}
+					clr_global_flag = HoC_Super_Event_FinalAttack_BNK
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_FinalAttack_BRA
+					}
+					clr_global_flag = HoC_Super_Event_FinalAttack_BRA
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_FinalAttack_GER
+					}
+					clr_global_flag = HoC_Super_Event_FinalAttack_GER
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_FinalAttack_ITA
+					}
+					clr_global_flag = HoC_Super_Event_FinalAttack_ITA
+					#clr_global_flag = cutin_ITTEN_ITA_true
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_FinalAttack_FRA
+					}
+					clr_global_flag = HoC_Super_Event_FinalAttack_FRA
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_FinalAttack_ENG
+					}
+					clr_global_flag = HoC_Super_Event_FinalAttack_ENG
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_FinalAttack_SOV
+					}
+					clr_global_flag = HoC_Super_Event_FinalAttack_SOV
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_FinalAttack_JAP
+					}
+					clr_global_flag = HoC_Super_Event_FinalAttack_JAP
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_FinalAttack_USA
+					}
+					clr_global_flag = HoC_Super_Event_FinalAttack_USA
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_FinalAttack_CHI
+					}
+					clr_global_flag = HoC_Super_Event_FinalAttack_CHI
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_FinalAttack_PRC
+					}
+					clr_global_flag = HoC_Super_Event_FinalAttack_PRC
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_France_add_JNK
+					}
+					clr_global_flag = HoC_Super_Event_France_add_JNK
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_GER_SOV_Faction
+					}
+					clr_global_flag = HoC_Super_Event_GER_SOV_Faction
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_ISR_NewFaction
+					}
+					clr_global_flag = HoC_Super_Event_ISR_NewFaction
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_ITA_NewFaction
+					}
+					clr_global_flag = HoC_Super_Event_ITA_NewFaction
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_ITA_NewFaction2
+					}
+					clr_global_flag = HoC_Super_Event_ITA_NewFaction2
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_JAP_YMN_Faction
+					}
+					clr_global_flag = HoC_Super_Event_JAP_YMN_Faction
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_SOV_fascism
+					}
+					clr_global_flag = HoC_Super_Event_SOV_fascism
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_SOV_purge
+					}
+					clr_global_flag = HoC_Super_Event_SOV_purge
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_TAN_rtamode
+					}
+					clr_global_flag = HoC_Super_Event_TAN_rtamode
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_GER_AZS_NewFaction
+					}
+					clr_global_flag = HoC_Super_Event_GER_AZS_NewFaction
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_GER_MZ_NewFactionn
+					}
+					clr_global_flag = HoC_Super_Event_GER_MZ_NewFactionn
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_GER_NewFaction
+					}
+					clr_global_flag = HoC_Super_Event_GER_NewFaction
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_TUR_NewFaction
+					}
+					clr_global_flag = HoC_Super_Event_TUR_NewFaction
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_SZ_NewFaction
+					}
+					clr_global_flag = HoC_Super_Event_SZ_NewFaction
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_POR_NewFaction
+					}
+					clr_global_flag = HoC_Super_Event_POR_NewFaction
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_ENG_NewFaction
+					}
+					clr_global_flag = HoC_Super_Event_ENG_NewFaction
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_PRC_NewFaction
+					}
+					clr_global_flag = HoC_Super_Event_PRC_NewFaction
+				}
+				
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_GER_VS_SOV
+					}
+					clr_global_flag = HoC_Super_Event_GER_VS_SOV
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = HoC_Super_Event_TUR_VS_ISR
+					}
+					clr_global_flag = HoC_Super_Event_TUR_VS_ISR
+				}
+				
+				
+				
+				
+				
+				
+			}
+		}
+	}
+}

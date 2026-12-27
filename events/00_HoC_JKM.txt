@@ -1,0 +1,447 @@
+﻿add_namespace = hocjkm
+
+
+
+
+
+#内乱
+
+country_event = {
+	id = hocjkm.1
+	title = hocjkm.1.t
+	desc = hocjkm.1.d
+	picture = GFX_event_jkm1
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = no
+
+	option = {
+	name = "hocjkm.1.a"
+	ai_chance = { factor = 0 }
+		#FMRIM
+		if = { limit = { has_government = neutrality }
+			if = { limit = { fascism > 0.49 }
+				set_politics = { ruling_party = fascism elections_allowed = no }
+				set_political_party = { ideology = fascism popularity = 100 }
+				
+				
+				JKM = {
+					add_ideas = {
+						specialarmy
+						jkm_1
+						kodoku2
+					}
+				}
+			}
+			else_if = { limit = { communism > 0.49 }
+				set_politics = { ruling_party = communism elections_allowed = no }
+				set_political_party = { ideology = communism popularity = 100 }
+				
+				JKM = {
+					add_ideas = {
+						specialarmy
+						jkm_3
+						kodoku2
+					}
+				}
+			}
+			else = {
+				set_politics = { ruling_party = democratic elections_allowed = no }
+				set_political_party = { ideology = democratic popularity = 100 }
+			}
+			
+			
+			
+			
+		}
+		
+		
+		#momoko
+		else_if = { limit = { has_government = communism }
+			if = { limit = { fascism > 0.49 }
+				set_politics = { ruling_party = fascism elections_allowed = no }
+				set_political_party = { ideology = fascism popularity = 100 }
+				
+				JKM = {
+					add_ideas = {
+						specialarmy
+						jkm_1
+						kodoku2
+					}
+				}
+			}
+			else_if = { limit = { neutrality > 0.49 }
+				set_politics = { ruling_party = neutrality elections_allowed = no }
+				set_political_party = { ideology = neutrality popularity = 100 }
+				
+				JKM = {
+					add_ideas = {
+						specialarmy
+						jkm_2
+						kodoku2
+					}
+				}
+			}
+			else = {
+				set_politics = { ruling_party = democratic elections_allowed = no }
+				set_political_party = { ideology = democratic popularity = 100 }
+			}
+			
+		}
+		
+		
+		#gr fascism
+		else = {
+			if = { limit = { neutrality > 0.49 }
+				set_politics = { ruling_party = neutrality elections_allowed = no }
+				set_political_party = { ideology = neutrality popularity = 100 }
+				
+				JKM = {
+					add_ideas = {
+						specialarmy
+						jkm_2
+						kodoku2
+					}
+				}
+			}
+			else_if = { limit = { communism > 0.49 }
+				set_politics = { ruling_party = communism elections_allowed = no }
+				set_political_party = { ideology = communism popularity = 100 }
+				
+				JKM = {
+					add_ideas = {
+						specialarmy
+						jkm_3
+						kodoku2
+					}
+				}
+			}
+			else = {
+				set_politics = { ruling_party = democratic elections_allowed = no }
+				set_political_party = { ideology = democratic popularity = 100 }
+			}
+			
+		}
+		
+		
+		hidden_effect = {
+				create_country_leader = {
+					name = "FMRIM"
+					desc = "POLITICS_WLADYSLAW_SIKORSKI_DESC"
+					picture = "fmrim.dds"
+					expire = "1965.1.1"
+					ideology = oligarchism
+					traits = {
+						fmrim
+					}
+				}
+
+				create_country_leader = {
+					name = "げるっふとーたぁ姉貴"
+					picture = "gr.dds"
+					expire = "1965.1.1"
+					ideology = nazism
+					traits = {
+						gr_trait
+					}
+				}
+
+				create_country_leader = {
+					name = "こんにゃくゼリー桃子"
+					picture = "siriri.dds"
+					expire = "1965.1.1"
+					ideology = stalinism
+					traits = {
+						momoko
+					}
+				}
+
+				create_country_leader = {
+					name = "クッキー☆厨の八雲紫"
+					picture = "yukari.dds"
+					expire = "1965.1.1"
+					ideology = conservatism
+					traits = {
+						
+					}
+				}
+				
+			}
+		
+		
+		
+	}
+			
+	option = {
+	name = "hocjkm.1.b"
+	ai_chance = { factor = 100 }	
+			add_stability = -0.50
+			add_war_support = -0.50
+			set_political_power = 0
+			
+			if = { limit = { has_government = neutrality }
+				set_political_party = { ideology = neutrality popularity = 100 }
+			}
+			else_if = { limit = { has_government = communism }
+				set_political_party = { ideology = communism popularity = 100 }
+			}
+			else_if = { limit = { has_government = fascism }
+				set_political_party = { ideology = fascism popularity = 100 }
+			}
+			else = {
+				set_political_party = { ideology = democratic popularity = 100 }
+			}
+			
+				
+	}		
+	
+		
+}
+
+
+
+
+
+#覚醒
+
+country_event = {
+	id = hocjkm.2
+	title = hocjkm.2.t
+	desc = hocjkm.2.d
+	picture = GFX_event_jkm1
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = no
+
+	option = {
+	name = "hocjkm.2.a"
+	ai_chance = { factor = 34 }
+		set_politics = { ruling_party = neutrality elections_allowed = no }
+		set_political_party = { ideology = neutrality popularity = 100 }
+		
+		hidden_effect = {
+				create_country_leader = {
+					name = "JKM_FMRIM2"
+					desc = "POLITICS_WLADYSLAW_SIKORSKI_DESC"
+					picture = "fmrim.dds"
+					expire = "1965.1.1"
+					ideology = oligarchism
+					traits = {
+						fmrim_2
+					}
+				}
+
+				create_country_leader = {
+					name = "JKM_GR2"
+					picture = "gr.dds"
+					expire = "1965.1.1"
+					ideology = nazism
+					traits = {
+						gr_trait_2
+					}
+				}
+
+				create_country_leader = {
+					name = "JKM_SIRIRI2"
+					picture = "siriri.dds"
+					expire = "1965.1.1"
+					ideology = stalinism
+					traits = {
+						momoko_2
+					}
+				}
+
+				create_country_leader = {
+					name = "JKM_YUKARI2"
+					picture = "yukari.dds"
+					expire = "1965.1.1"
+					ideology = conservatism
+					traits = {
+						
+					}
+				}
+				
+			}
+			JKM = {
+					add_ideas = {
+						specialarmy
+						jkm_1_2
+						jkm_2_2
+						jkm_3_2
+					}
+				}
+			hidden_effect = {
+						remove_ideas = {
+							jkm_1
+							jkm_2
+							jkm_3
+						}
+					}
+			set_rule = { can_create_factions = yes }
+			create_faction = "自己矛盾☆"
+		
+	}
+			
+	option = {
+	name = "hocjkm.2.b"
+	ai_chance = { factor = 33 }	
+	set_politics = { ruling_party = communism elections_allowed = no }
+	set_political_party = { ideology = communism popularity = 100 }
+		
+		hidden_effect = {
+				create_country_leader = {
+					name = "JKM_FMRIM2"
+					desc = "POLITICS_WLADYSLAW_SIKORSKI_DESC"
+					picture = "fmrim.dds"
+					expire = "1965.1.1"
+					ideology = oligarchism
+					traits = {
+						fmrim_2
+					}
+				}
+
+				create_country_leader = {
+					name = "JKM_GR2"
+					picture = "gr.dds"
+					expire = "1965.1.1"
+					ideology = nazism
+					traits = {
+						gr_trait_2
+					}
+				}
+
+				create_country_leader = {
+					name = "JKM_SIRIRI2"
+					picture = "siriri.dds"
+					expire = "1965.1.1"
+					ideology = stalinism
+					traits = {
+						momoko_2
+					}
+				}
+
+				create_country_leader = {
+					name = "JKM_YUKARI2"
+					picture = "yukari.dds"
+					expire = "1965.1.1"
+					ideology = conservatism
+					traits = {
+						
+					}
+				}
+				
+			}
+			JKM = {
+					add_ideas = {
+						specialarmy
+						jkm_1_2
+						jkm_2_2
+						jkm_3_2
+					}
+				}
+				hidden_effect = {
+						remove_ideas = {
+							jkm_1
+							jkm_2
+							jkm_3
+						}
+					}
+			set_rule = { can_create_factions = yes }
+			create_faction = "自己矛盾☆"
+			
+			if = { limit = { country_exists = JAP NOT = { has_war_with = JAP } }
+			create_wargoal = {type = annex_everything target = JAP}
+			}
+			if = { limit = { country_exists = USA NOT = { has_war_with = USA } }
+			create_wargoal = {type = annex_everything target = USA}
+			}
+			if = { limit = { country_exists = AST NOT = { has_war_with = AST } }
+			create_wargoal = {type = annex_everything target = AST}
+			}
+	
+	}
+
+	option = {
+	name = "hocjkm.2.c"
+	ai_chance = { factor = 33 }
+	set_politics = { ruling_party = fascism elections_allowed = no }
+	set_political_party = { ideology = fascism popularity = 100 }
+		
+		hidden_effect = {
+				create_country_leader = {
+					name = "JKM_FMRIM2"
+					desc = "POLITICS_WLADYSLAW_SIKORSKI_DESC"
+					picture = "fmrim.dds"
+					expire = "1965.1.1"
+					ideology = oligarchism
+					traits = {
+						fmrim_2
+					}
+				}
+
+				create_country_leader = {
+					name = "JKM_GR2"
+					picture = "gr.dds"
+					expire = "1965.1.1"
+					ideology = nazism
+					traits = {
+						gr_trait_2
+					}
+				}
+
+				create_country_leader = {
+					name = "JKM_SIRIRI2"
+					picture = "siriri.dds"
+					expire = "1965.1.1"
+					ideology = stalinism
+					traits = {
+						momoko_2
+					}
+				}
+
+				create_country_leader = {
+					name = "JKM_YUKARI2"
+					picture = "yukari.dds"
+					expire = "1965.1.1"
+					ideology = conservatism
+					traits = {
+						
+					}
+				}
+				
+			}
+			JKM = {
+					add_ideas = {
+						specialarmy
+						jkm_1_2
+						jkm_2_2
+						jkm_3_2
+					}
+					hidden_effect = {
+						remove_ideas = {
+							jkm_1
+							jkm_2
+							jkm_3
+						}
+					}
+				}
+			set_rule = { can_create_factions = yes }
+			create_faction = "自己矛盾☆"	
+
+			if = { limit = { country_exists = PRC NOT = { has_war_with = PRC } }
+			create_wargoal = {type = annex_everything target = PRC}
+			}
+			if = { limit = { country_exists = USA NOT = { has_war_with = USA } }
+			create_wargoal = {type = annex_everything target = USA}
+			}
+			if = { limit = { country_exists = AST NOT = { has_war_with = AST } }
+			create_wargoal = {type = annex_everything target = AST}
+			}
+	
+	}
+	
+		
+}
+

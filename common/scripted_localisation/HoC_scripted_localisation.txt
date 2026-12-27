@@ -1,0 +1,86 @@
+
+defined_text = {
+	name = hoc_bra_amerika_desc
+	
+	text = {
+		trigger = {
+			NOT = {
+				OR = {
+					has_completed_focus = bra_joker_36
+					has_completed_focus = bra_joker_37
+				}
+			}
+		}
+		localization_key = hoc_bra_amerika_text
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_completed_focus = bra_joker_36
+				has_completed_focus = bra_joker_37
+			}
+		}
+		localization_key = hoc_bra_amerika_text_2
+	}
+
+}
+
+defined_text = {
+	name = hoc_azs_kaihatsu_seikouritsu
+	
+	text = {
+		trigger = {
+			check_variable = { ger_azs_kaihatsu < 4 }
+		}
+		localization_key = hoc_azs_kaihatsu_seikouritsu_1
+	}
+	text = {
+		trigger = {
+			check_variable = { ger_azs_kaihatsu < 7 } check_variable = { ger_azs_kaihatsu > 3 }
+		}
+		localization_key = hoc_azs_kaihatsu_seikouritsu_2
+	}
+	text = {
+		trigger = {
+			check_variable = { ger_azs_kaihatsu < 11 } check_variable = { ger_azs_kaihatsu > 6 }
+		}
+		localization_key = hoc_azs_kaihatsu_seikouritsu_3
+	}
+	text = {
+		trigger = {
+			check_variable = { ger_azs_kaihatsu > 10 }
+		}
+		localization_key = hoc_azs_kaihatsu_seikouritsu_4
+	}
+
+}
+
+defined_text = {
+	name = hoc_mz_kaihatsu_seikouritsu
+	
+	text = {
+		trigger = {
+			check_variable = { ger_mz_kaihatsu < 4 }
+		}
+		localization_key = hoc_mz_kaihatsu_seikouritsu_1
+	}
+	text = {
+		trigger = {
+			check_variable = { ger_mz_kaihatsu < 7 } check_variable = { ger_mz_kaihatsu > 3 }
+		}
+		localization_key = hoc_mz_kaihatsu_seikouritsu_2
+	}
+	text = {
+		trigger = {
+			check_variable = { ger_mz_kaihatsu < 11 } check_variable = { ger_mz_kaihatsu > 6 }
+		}
+		localization_key = hoc_mz_kaihatsu_seikouritsu_3
+	}
+	text = {
+		trigger = {
+			check_variable = { ger_mz_kaihatsu > 10 }
+		}
+		localization_key = hoc_mz_kaihatsu_seikouritsu_4
+	}
+
+}

@@ -1,0 +1,201 @@
+﻿division_template = {
+	name = "Brigada de Infanteria"	# Mostly a reserve force with outdated equipment
+	division_names_group = SPAN_INFB_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+		infantry = { x = 1 y = 4 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+}
+
+units = {
+	##### Ejército de Honduras  #####
+	division= {	
+		name = "Ejército de Honduras "
+		location = 12865 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 12865 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 10728 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 10728 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 8017 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 8017 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 12823 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 12823 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 10842 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 10842 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 12865 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 12865 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 10728 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 10728 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 8017 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 8017 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 12823 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 12823 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 10842 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+	division= {	
+		name = "Ejército de Honduras "
+		location = 10842 # Tegucigalpa
+		division_template = "Brigada de Infanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+
+	}
+
+	##### No Notable Naval Forces #####
+}
+
+##### No Notable Air Forces #####
+
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "HON"
+		}
+		requested_factories = 15
+		progress = 0.66
+		efficiency = 100
+	}
+}

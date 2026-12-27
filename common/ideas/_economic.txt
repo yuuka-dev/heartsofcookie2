@@ -1,0 +1,919 @@
+ideas = {
+
+	economy = { 
+		law = yes
+		use_list_view = yes
+		
+		undisturbed_isolation = {
+			
+			
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+		
+			modifier = {
+				consumer_goods_factor = 0.60
+				#production_speed_industrial_complex_factor = -0.5
+				#production_speed_arms_factory_factor = -0.5
+				conversion_cost_civ_to_mil_factor = 0.5
+				conversion_cost_mil_to_civ_factor = 0.5
+				generate_wargoal_tension = 1.00
+				join_faction_tension = 0.20
+				lend_lease_tension = 0.50
+				send_volunteers_tension = 0.20
+				guarantee_tension = 0.75
+			}
+			
+			allowed_to_remove = {
+				OR = {
+					threat > 0.5
+					has_war = yes
+				}
+			}
+			
+			cancel_if_invalid = no
+		}
+		
+		isolation = {
+			
+			
+			
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.55
+				#production_speed_industrial_complex_factor = -0.4
+				#production_speed_arms_factory_factor = -0.4
+				conversion_cost_civ_to_mil_factor= 0.4
+				conversion_cost_mil_to_civ_factor = 0.4
+				generate_wargoal_tension = 1.00
+				join_faction_tension = 0.20
+				send_volunteers_tension = 0.20
+				guarantee_tension = 0.5
+			}
+			allowed_to_remove = {
+				OR = {
+					threat > 0.75
+					has_war = yes					
+				}
+			}
+			
+			cancel_if_invalid = no
+		}
+		
+		civilian_economy = {
+			
+		
+			cost = 150
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.50
+				political_power_factor = 0.15
+				production_speed_arms_factory_factor = -0.20
+				stability_factor = 0.30
+				stability_weekly = 0.01
+				war_support_factor = -0.2
+				political_advisor_cost_factor = -0.20
+				economy_cost_factor = -0.20
+				industrial_capacity_factory = 0.20
+				research_speed_factor = 0.10
+				army_attack_factor = -0.50
+				army_defence_factor = -0.50
+			}
+			
+			default = yes
+			
+			cancel_if_invalid = no
+		}
+		
+		low_economic_mobilisation = {
+			
+			available = {
+				OR = {
+					has_government = fascism
+					has_government = communism
+					has_war = yes
+					threat > 0.05
+				}
+
+				
+				}	
+			
+			cost = 150
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.45
+				political_power_factor = 0.10
+				production_speed_arms_factory_factor = -0.10
+				stability_factor = 0.15
+				war_support_factor = -0.10
+				political_advisor_cost_factor = -0.10
+				economy_cost_factor = -0.10
+				industrial_capacity_factory = 0.15
+				research_speed_factor = 0.05
+				army_attack_factor = -0.30
+				army_defence_factor = -0.30
+			}
+			
+			cancel_if_invalid = no
+
+			ai_will_do = {
+   				factor = 2
+
+   				modifier = {
+					factor = 20
+					
+					is_major = yes
+				}
+   			}
+		}
+		
+		
+		partial_economic_mobilisation = {
+			
+			available = {
+				OR = {
+					has_government = fascism
+					has_government = communism
+					has_war = yes
+					threat > 0.15
+						}
+
+				}
+
+			cost = 150
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.40
+				political_power_factor = 0.05
+				war_support_factor = 0.15
+				production_speed_arms_factory_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+			}
+			
+			cancel_if_invalid = no
+
+			ai_will_do = {
+   				factor = 2
+
+   				modifier = {
+					factor = 20
+					
+					is_major = yes
+				}
+   			}
+		}
+		
+		war_economy = {
+			
+			
+			available = {
+				threat > 0.15
+				OR = {
+					has_government = fascism
+					has_government = communism
+					custom_trigger_tooltip = { tooltip = or_clarification_tooltip always = no }
+					AND = {
+						has_war = yes
+						any_enemy_country = {
+							ic_ratio = { 
+								tag = ROOT 
+								ratio > 0.4
+							}
+						}
+					}
+					#NOT = { has_idea = new_economy4 }
+					#NOT = { has_idea = new_economy5 }
+					#NOT = { has_idea = new_economy6 }
+					#NOT = { has_idea = new_economy7 }
+					#NOT = { has_idea = new_economy8 }
+					#NOT = { has_idea = new_economy9 }
+					
+					
+					
+				}
+
+			}
+		
+			cost = 150
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.35
+				war_support_factor = 0.30
+				war_support_weekly = 0.01
+				production_speed_arms_factory_factor = 0.25
+				industrial_capacity_factory = 0.2
+				industrial_capacity_dockyard = 0.2
+				army_attack_factor = 0.25
+				army_defence_factor = 0.25
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 5
+
+				modifier = {
+					#High prio on production
+					factor = 8
+					manpower_per_military_factory >  1000
+				}
+				
+   			}
+		}
+		
+		tot_economic_mobilisation = {
+			
+			
+			available = {
+				has_war = yes
+				threat > 0.2
+				any_enemy_country = {
+					ic_ratio = { 
+						tag = ROOT 
+						ratio > 0.5
+					}
+				}
+
+			}
+
+			ai_will_do = {
+   				factor = 1
+
+				modifier = {
+					factor = 25
+					#Prio this if nation has a lot of manpower compared to MIC
+					manpower_per_military_factory >  10000
+				}
+
+				modifier = {
+					#Block  unless nation has a lot of manpower
+					factor = 0
+					manpower_per_military_factory <  3000
+				}
+
+				
+				modifier = {
+					# never take this if we are on low conscription laws for safety
+					factor = 0
+					OR = {
+						has_idea = volunteer_only
+						has_idea = limited_conscription
+					}
+				}				
+   			}
+			
+			cost = 150
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.20
+				conscription = -0.03
+				production_speed_arms_factory_factor = 0.30
+				industrial_capacity_factory = 0.25
+				industrial_capacity_dockyard = 0.25
+				political_power_factor = -0.05
+				production_factory_max_efficiency_factor = 0.1
+				army_attack_factor = 0.50
+				army_defence_factor = 0.50
+			}
+			
+			cancel_if_invalid = no
+		}
+		
+		
+		
+		
+		war_economy_jap = {
+			picture = warrior_traditions_idea
+			
+			allowed = {
+				tag = JAP
+			}
+			
+			available = {
+				tag = JAP
+			}
+		
+			cost = 150
+			removal_cost = 3000
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+				war_support_factor = 0.30
+				war_support_weekly = 0.01
+				production_speed_arms_factory_factor = 0.50
+				industrial_capacity_factory = 0.5
+				local_resources_factor = -0.20
+				army_attack_factor = 0.50
+				army_defence_factor = -0.25
+				production_speed_industrial_complex_factor = -0.50
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 5
+
+				modifier = {
+					#High prio on production
+					factor = 8
+					manpower_per_military_factory >  1000
+				}
+				
+   			}
+		}
+		
+		
+		
+###########################################
+undisturbed_isolationakys = {
+			picture = undisturbed_isolation
+			
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+		
+			modifier = {
+				political_power_gain = -1
+				consumer_goods_factor = 0.40
+				production_speed_industrial_complex_factor = -0.5
+				production_speed_arms_factory_factor = -0.5
+				conversion_cost_civ_to_mil_factor = 0.5
+				conversion_cost_mil_to_civ_factor = 0.5
+				join_faction_tension = 1
+				lend_lease_tension = 1
+				send_volunteers_tension = 1
+				economy_cost_factor = 0.5
+			}
+			
+			allowed_to_remove = {
+				OR = {
+					FIN = {has_war_with = SOV}
+					FIN = {has_war_with = GER}
+					FIN = {has_war_with = ITA}
+					FIN = {has_war_with = FRA}
+					FIN = {has_war_with = ENG}
+				}
+			}
+			
+			cancel_if_invalid = no
+		}		
+		
+		
+		
+		
+		
+		
+		
+		
+###########################################################	
+		
+		
+		
+	}
+	
+	
+	
+	
+	
+	
+	trade_laws = { 
+		law = yes
+		use_list_view = yes
+
+		trade_laws_usa = { 
+		picture = great_depression
+
+		allowed = {
+				tag = USA
+			}
+			
+			
+			
+			available = {
+					tag = USA
+					has_war = no	
+			}
+			cost = 150
+			removal_cost = -1
+			
+			
+			allowed_to_remove = {
+				OR = {
+					has_war = yes
+				}
+			}
+			
+			ai_will_do = {
+   				factor = 0
+				}
+			
+			modifier = {
+				min_export = 0
+				mobilization_speed = -0.85
+				local_resources_factor = -0.90
+				industrial_capacity_factory = -0.50
+				industrial_capacity_dockyard = -0.50
+				production_speed_buildings_factor = -0.99
+				research_speed_factor = -0.10
+			}
+			
+			cancel_if_invalid = no
+		}
+		
+		
+		free_trade = {
+			
+			
+			cost = 150
+			removal_cost = -1
+			
+			modifier = {
+				min_export = 0.8
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_speed_buildings_factor = 0.15
+				research_speed_factor = 0.10
+				civilian_intel_to_others = 40.0
+				navy_intel_to_others = 20.0
+			}
+			
+			cancel_if_invalid = no
+		}
+		
+		export_focus = {
+			
+			
+			cost = 150
+			removal_cost = -1
+			
+			modifier = {
+				min_export = 0.5
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_speed_buildings_factor = 0.1
+				research_speed_factor = 0.05
+				civilian_intel_to_others = 20.0
+				navy_intel_to_others = 10.0
+			}
+			
+			default = yes
+			
+			cancel_if_invalid = no
+		}
+		
+		limited_exports = {
+			
+			
+			available = {
+				OR = {
+					AND = {
+						has_government = democratic
+						has_war = yes
+						any_enemy_country = {
+							ic_ratio = { 
+								tag = ROOT 
+								ratio > 0.2
+							}
+						}
+					}
+					AND = {
+						NOT = { has_government = democratic }
+						OR = {
+							has_idea = partial_economic_mobilisation
+							has_idea = war_economy
+							has_idea = tot_economic_mobilisation
+						}
+					}
+				}
+			}
+		
+			cost = 150
+			removal_cost = -1
+			
+			modifier = {
+				min_export = 0.25
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				production_speed_buildings_factor = 0.05
+				research_speed_factor = 0.01
+				civilian_intel_to_others = 10.0
+				navy_intel_to_others = 5
+			}
+			
+			cancel_if_invalid = no
+
+			ai_will_do = {
+   				factor = 1
+
+   				modifier = {
+					factor = 0
+					
+					is_major = no
+					is_in_faction = yes
+					has_war = yes
+				}
+				
+				modifier = {
+					factor = 0
+					
+					tag = SWI
+				}
+				
+				modifier = {
+					factor = 0
+					
+					tag = SOV
+				}
+				
+				modifier = {
+					factor = 0
+					
+					tag = JAP
+				}
+				
+				modifier = {
+					factor = 0
+					
+					tag = GER
+				}
+				
+				
+   			}
+		}
+		
+		closed_economy = {
+			
+			
+			available = {
+				has_war = yes
+				OR = { 
+					has_government = fascism
+					has_government = communism
+				}
+				OR = {
+					has_idea = war_economy
+					has_idea = tot_economic_mobilisation
+				}
+				OR = {
+					NOT = {	tag = SOV }
+					NOT = { has_opinion_modifier = MR_pact }
+				}
+			}
+			
+			cost = 150
+			removal_cost = -1
+			
+			
+			modifier = {
+				min_export = 0
+			}
+			
+			on_add = {
+				custom_effect_tooltip = closed_economy_TT
+			}
+			
+			cancel_if_invalid = no
+
+			ai_will_do = {
+   				factor = 0
+
+   				modifier = {
+					factor = 0
+					
+					is_major = no
+					is_in_faction = yes
+					has_war = yes
+				}
+				
+				
+				modifier = {
+					factor = 0
+					
+					tag = GER
+				}
+				
+				
+   			}
+		}
+		
+		
+		
+		closed_economy2 = {
+			picture = itten
+			
+			allowed = {
+				has_political_power> 1500
+			}
+
+			
+			cost = 1500
+			removal_cost = 10000
+			
+			available = {
+					AND = {
+					num_of_factories> 200
+					has_army_manpower = {size> 800000}
+					num_divisions> 120
+
+						}
+					
+			}
+			
+			
+			
+			
+			modifier = {
+				min_export = 0
+				local_resources_factor = 0.25
+				opinion_gain_monthly_factor = -1
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_speed_buildings_factor = 0.15
+				research_speed_factor = 0.10
+				
+			}
+			
+	
+			on_add = {
+				custom_effect_tooltip = closed_economy2_TT
+			}
+	
+			cancel_if_invalid = no
+
+			ai_will_do = {
+   				factor = 200
+   			}
+		}
+		
+		
+#########################################	
+		closed_economyudk = {
+			picture = marisa
+			
+			
+			allowed = {
+				tag = GER
+			}
+			
+			
+			
+			available = {
+					tag = GER
+					AND = {
+					num_of_factories> 150
+					has_army_manpower = {size> 800000}
+						}
+					OR = {
+					GER = {has_war_with = SOV}
+					GER = {has_war_with = ENG}
+					GER = {has_war_with = FRA}
+					}
+					
+			}
+			
+			cost = 150
+			removal_cost = 50
+			
+			
+			modifier = {
+				min_export = 0.15
+				army_speed_factor = 0.05
+				army_morale_factor = 0.1
+				training_time_army_factor = -0.15
+				
+				local_resources_factor = 0.25
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_speed_buildings_factor = 0.05
+				research_speed_factor = 0.05
+			}
+			
+			
+			cancel_if_invalid = no
+
+			ai_will_do = {
+   				factor = 100
+
+   			}
+		}
+		
+		
+		
+				
+#########################################	
+		closed_economyknn = {
+			picture = generic_communism_drift_bonus
+			
+			
+			allowed = {
+				tag = SOV
+			}
+			
+			
+			available = {
+					tag = SOV
+					OR = {
+				num_of_factories> 300
+				num_divisions> 200
+					}
+			}
+			
+			cost = 150
+			removal_cost = 50
+			
+			
+			modifier = {
+				min_export = 0.3
+				army_org = 10
+				production_factory_efficiency_gain_factor = 0.1
+				army_attack_factor = 0.1
+				army_defence_factor = 0.05
+				
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_speed_buildings_factor = 0.1
+				research_speed_factor = 0.08
+				intel_network_gain_factor = 0.35
+				intelligence_agency_defense = 0.10
+				operative_slot = 2
+			}
+			
+			
+			cancel_if_invalid = no
+
+			ai_will_do = {
+   				factor = 100
+
+   			
+   			}
+		}
+		
+		
+					
+#########################################	
+		closed_economyalc = {
+			picture = alccosed
+			
+			
+			allowed = {
+				tag = ITA
+			}
+			
+			
+			
+			
+			available = {
+			AND = {
+				tag = ITA
+				ITA = {has_war_together_with = GER}
+				num_of_factories> 100
+					}
+				}
+			
+			cost = 150
+			removal_cost = 50
+			
+			
+			modifier = {
+				min_export = 0
+				attrition = -0.05
+				planning_speed = 0.25
+				max_planning = 0.25
+				production_speed_dockyard_factor = 0.2
+				
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				production_speed_buildings_factor = 0.05
+				research_speed_factor = 0.05
+			}
+			
+			on_add = {
+				custom_effect_tooltip = closed_economy3_TT
+			}
+			cancel_if_invalid = no
+
+			ai_will_do = {
+   				factor = 100
+
+ 
+				
+   			}
+		}
+		
+			
+						
+#########################################	
+		closed_economyyaju = {
+			picture = houkou
+			
+			
+			allowed = {
+				tag = JAP
+			}
+			
+			
+			available = {
+				tag = JAP
+				OR = {
+				num_of_factories> 150
+				has_army_manpower = {size> 800000}
+					}
+			}
+			
+			cost = 150
+			removal_cost = 50
+			
+			
+			modifier = {
+				min_export = 0
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				political_power_factor = 0.15
+				
+				industrial_capacity_factory = 0.10
+				industrial_capacity_dockyard = 0.05
+				production_speed_buildings_factor = 0.1
+				research_speed_factor = 0.03
+			}
+			
+			on_add = {
+				custom_effect_tooltip = closed_economy3_TT
+			}
+			cancel_if_invalid = no
+
+			ai_will_do = {
+   				factor = 100
+
+   				
+   			}
+		}	
+		
+		
+					
+						
+#########################################	
+		closed_economytis = {
+			picture = pclclo
+			
+			
+			allowed = {
+				tag = ENG
+			}
+			
+			
+			
+			available = {
+					tag = ENG
+					OR = {
+					num_of_factories> 140
+					has_country_leader = { name = "TIS姉貴" }
+				}
+			}
+			
+			cost = 150
+			removal_cost = 50
+			
+			
+			modifier = {
+				min_export = 0.25
+				consumer_goods_factor = -0.05
+				local_resources_factor = 0.15
+				navy_capital_ship_attack_factor = 0.1
+				navy_capital_ship_defence_factor = 0.1
+				
+				
+				industrial_capacity_factory = 0.10
+				industrial_capacity_dockyard = 0.1
+				production_speed_buildings_factor = 0.05
+				research_speed_factor = 0.08
+				intel_network_gain_factor = 0.10
+				intelligence_agency_defense = 0.50
+				operative_slot = 1
+			}
+			
+			cancel_if_invalid = no
+
+			ai_will_do = {
+   				factor = 100
+
+   				
+   			}
+		}	
+		
+###############################################
+
+
+	}
+}

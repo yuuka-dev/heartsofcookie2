@@ -1,0 +1,816 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		usa_kaihatu11 = {
+			picture = civilian_economy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_max_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.25
+				industrial_capacity_dockyard = 0.25
+				consumer_goods_factor = -0.05
+				political_power_gain = 2.5
+			}
+			
+		}
+		
+		
+		
+		usa_kaihatu12 = {
+			picture = chi_wargaming_division
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.25
+				stability_weekly = 0.005
+				war_support_weekly = 0.005
+				opinion_gain_monthly_same_ideology_factor = -0.25
+			}
+			
+		}
+		
+		
+		
+		usa_kaihatu17 = {
+			picture = man_five_year_plan_tank
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.45
+				army_artillery_attack_factor = 1
+				army_armor_attack_factor = 0.20
+				consumer_goods_factor = 0.05
+			}
+			
+		}
+		
+		
+		
+		usa_kaihatu27 = {
+			picture = jap_duplicate_research
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.20
+				production_factory_start_efficiency_factor = 0.20
+				industrial_capacity_factory = 0.50
+				industrial_capacity_dockyard = 0.50
+				production_factory_max_efficiency_factor = 0.20
+				line_change_production_efficiency_factor = 0.2
+			}
+			
+		}
+		
+		
+		usa_kaihatu28 = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				defensive_war_stability_factor = 0.4
+				offensive_war_stability_factor = 0.4
+				stability_factor = 0.50
+				war_support_factor = 0.50
+				political_power_factor = 0.50
+			}
+			
+		}
+		
+		usa_kaihatu29 = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription = 0.05
+				army_attack_factor = 0.70
+				army_defence_factor = 0.70
+			}
+			
+		}
+		
+		
+		
+		usa_power = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 50
+				production_speed_arms_factory_factor = 1
+				consumer_goods_factor = -0.20
+			}
+			
+		}
+		
+		
+		
+		usa_kougeki = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.20
+				army_defence_factor = 0.20
+				army_speed_factor = 0.05
+				production_speed_arms_factory_factor = 0.35
+			}
+			
+		}
+		
+		
+		
+		usa_seisan = {
+			picture = generic_manpower_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = 0.50
+				industrial_capacity_dockyard = 0.75
+				production_speed_buildings_factor = 0.80
+				production_factory_efficiency_gain_factor = 0.10
+				production_factory_start_efficiency_factor = 0.15
+				production_factory_max_efficiency_factor = 0.25
+			}
+			
+		}
+		
+		
+		
+		usa_mamoru = {
+			picture = eng_service_overseas
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				attrition = -0.1
+				heat_attrition_factor = -0.5
+				winter_attrition_factor = -0.5
+				#terrain_penalty_reduction  = 0.5
+			}
+			
+		}
+		
+		
+		usa_kani = {
+			picture = generic_the_london_naval_treaty
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				navy_capital_ship_attack_factor = 0.15
+				navy_screen_attack_factor = 0.20
+			}
+			
+		}
+		
+		
+		usa_aniki4 = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_arms_factory_factor = 0.25
+				production_speed_industrial_complex_factor = 0.25
+				industrial_capacity_factory = 0.1
+			}
+			
+		}
+		
+		
+		usa_aniki7 = {
+			picture = new_deal
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				attrition = -0.15
+				supply_consumption_factor = -0.20
+				out_of_supply_factor = -0.5
+			}
+			
+		}
+		
+		
+		usa_aniki8 = {
+			picture = generic_artillery_regiments
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_artillery_attack_factor = 1
+				army_artillery_defence_factor = 0.85
+			}
+			
+		}
+		
+		
+		huujin = {
+			picture = hol_expand_the_colonial_army
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				motorized_attack_factor = 1
+				motorized_defence_factor = 1
+				army_armor_attack_factor = -0.5
+				army_armor_defence_factor = -0.5
+			}
+			
+		}
+		
+		
+		raijin = {
+			picture = hol_expand_the_colonial_army
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 1
+				army_armor_defence_factor = 1
+				motorized_attack_factor = -0.5
+				motorized_defence_factor = -0.5
+			}
+			
+		}
+		
+		
+		usa_aniki10 = {
+			picture = hol_liberation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_paradrop_attack_factor = 0.35
+				air_paradrop_defence_factor = 0.35
+				air_close_air_support_attack_factor = 0.20
+				air_close_air_support_defence_factor = 0.20
+			}
+			
+		}
+		
+		
+		usa_aniki11 = {
+			picture = generic_sea_focused_navy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				naval_speed_factor = 0.30
+				naval_coordination = 0.08
+				naval_hit_chance = 0.20
+				sortie_efficiency = 0.30
+			}
+			
+		}
+		
+		
+		usa_aniki12 = {
+			picture = generic_coastal_defense_ships
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				navy_capital_ship_defence_factor = 0.15
+				navy_submarine_defence_factor = 0.40
+				navy_screen_defence_factor = 0.20
+			}
+			
+		}
+		
+		
+		
+		baikiruto = {
+			picture = generic_purge
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 1
+			}
+			
+		}
+		
+		usa_aniki19 = {
+			picture = generic_air_research
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+				small_plane_airframe = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				cv_small_plane_airframe = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				jet_fighter_equipment = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				cv_small_plane_cas_airframe = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				small_plane_cas_airframe = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				small_plane_naval_bomber_airframe = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				cv_small_plane_naval_bomber_airframe = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				rocket_interceptor_equipment = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				medium_plane_airframe = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				jet_tac_bomber_equipment = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				jet_strat_bomber_equipment = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				medium_plane_fighter_airframe = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				large_plane_airframe = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				transport_plane_equipment = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				guided_missile_equipment = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+			}
+			
+		}
+		
+		
+		
+		usa_aniki20 = {
+			picture = generic_air_research
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				experience_gain_air_factor = 0.50
+				experience_gain_air = 0.25
+			}
+			
+		}
+		
+		
+		usa_aniki21 = {
+			picture = generic_air_research
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				naval_strike_attack_factor = 0.08
+				naval_strike_targetting_factor = 0.08
+				naval_strike_agility_factor = 0.08
+				air_interception_attack_factor = 0.10
+				air_interception_defence_factor = 0.10
+				air_interception_agility_factor = 0.10
+				air_air_superiority_attack_factor = 0.15
+				air_air_superiority_defence_factor = 0.15
+				air_air_superiority_agility_factor = 0.15
+				air_close_air_support_attack_factor = 0.15
+				air_close_air_support_defence_factor = 0.15
+				air_close_air_support_agility_factor = 0.15
+				air_strategic_bomber_attack_factor = 0.10
+				air_strategic_bomber_defence_factor = 0.10
+				air_strategic_bomber_agility_factor = 0.10
+				air_strategic_bomber_bombing_factor = 0.20
+				air_cas_present_factor = 0.25
+			}
+			
+		}
+		
+		
+		
+		usa_aniki22 = {
+			picture = man_five_year_plan_tank
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+
+				ARTILLERY = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.20 instant = yes
+				}
+				light_tank_chassis = {
+					build_cost_ic = -0.2 instant = yes
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.2 instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.2 instant = yes
+				}
+			}
+			
+		}
+		
+		
+		usa_aniki23 = {
+			picture = mex_politicised_army
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+				infantry_equipment = {
+					reliability = 0.2
+					hard_attack = 3
+					ap_attack = 0.80
+				}
+			}
+			
+		}
+		
+		
+		usa_aniki24 = {
+			picture = mex_politicised_army_2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				land_reinforce_rate = 0.3
+				army_speed_factor = 0.15
+				amphibious_invasion = 0.50
+			}
+			
+		}
+		
+		
+		usa_ger_kougeki = {
+			picture = hol_the_foundations_of_defense
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			targeted_modifier = { tag = GER attack_bonus_against = 2 }
+			targeted_modifier = {tag = GER defense_bonus_against = 2}
+			
+		}
+		
+		usa_jap_kougeki = {
+			picture = hol_the_foundations_of_defense
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			targeted_modifier = { tag = JAP attack_bonus_against = 2 }
+			targeted_modifier = {tag = JAP defense_bonus_against = 2}
+			
+		}
+		
+		usa_eng_kougeki = {
+			picture = hol_the_foundations_of_defense
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			targeted_modifier = { tag = ENG attack_bonus_against = 2 }
+			targeted_modifier = {tag = ENG defense_bonus_against = 2}
+			
+		}
+		
+		usa_sov_kougeki = {
+			picture = hol_the_foundations_of_defense
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			targeted_modifier = { tag = SOV attack_bonus_against = 2 }
+			targeted_modifier = {tag = SOV defense_bonus_against = 2}
+			
+		}
+		
+		
+		usa_aniki37 = {
+			picture = usa_desegregation_1
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.75
+				army_core_attack_factor = 0.75
+				army_core_defence_factor = 0.75
+				army_org = 50
+				army_attack_factor = 0.75
+				army_defence_factor = 0.75
+			}
+			
+		}
+		
+		usa_ohomu1 = {
+			picture = usa_desegregation_1
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.35
+				army_defence_factor = -0.15
+			}
+			
+		}
+		
+		usa_ohomu2 = {
+			picture = usa_desegregation_1
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_dockyard = 0.2
+				navy_fuel_consumption_factor = -0.20
+				production_speed_radar_station_factor = 0.30
+				#partisan_effect = 0.70
+				##enemy_partisan_effect = -0.40
+			}
+			
+		}
+		
+		
+		usa_pcl1 = {
+			picture = civilian_economy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+			
+		}
+		
+		
+		
+		
+		
+		
+	}
+	
+	
+	hidden_ideas = {
+		wakega = {
+			picture = generic_political_support
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_ace_generation_chance_factor = 0.30
+				enemy_army_bonus_air_superiority_factor = -0.20
+				army_bonus_air_superiority_factor = 0.20
+				air_accidents_factor = -0.50
+			}
+			
+		}
+	
+	
+		
+	}
+	
+}
+		

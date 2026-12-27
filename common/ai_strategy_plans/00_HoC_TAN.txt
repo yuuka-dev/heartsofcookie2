@@ -1,0 +1,261 @@
+TAN_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = TAN
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = TAN_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = TAN_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		tan_biim
+		tan_biim3
+		tan_tam
+		tan_kaihatsu
+		tan_kaihatsu2
+		tan_kaihatsu5
+		tan_kaihatsu8
+		tan_kaihatsu13
+		tan_biim4
+		tan_biim6
+		tan_biim21
+		#tan_biim40
+		tan_nougyou
+		tan_nougyou2
+		tan_nougyou3
+		tan_nougyou4
+		tan_nougyou5
+		tan_nougyou10
+		tan_nougyou11
+		tan_nougyou12
+		tan_nougyou13
+		tan_nougyou6
+		tan_nougyou8
+		tan_nougyou9
+		tan_nougyou7
+		tan_nougyou14
+		tan_nougyou15
+		tan_biim10
+		tan_biim11
+		tan_biim13
+		tan_biim14
+		tan_biim16
+		tan_biim18
+		tan_biim22
+		tan_biim24
+		tan_biim35
+		tan_biim36
+		tan_biim38
+		#tan_biim41
+		
+	}
+}
+
+
+tan_dokuritsu_ai = {#民主
+	name = "孤軍奮闘!!"
+	desc = "biim兄貴はKNN姉貴から離れ新たな陣営を立ち上げます"
+
+	enable = {
+		original_tag = TAN
+		OR = {
+			has_country_flag = TAN_AI_RANDOM_DOKURITSU	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = TAN_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = DOKURITSU		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		tan_biim
+		tan_biim3
+		tan_tam
+		tan_kaihatsu
+		tan_kaihatsu2
+		tan_kaihatsu5
+		tan_kaihatsu8
+		tan_kaihatsu13
+		tan_biim4
+		tan_biim5
+		tan_biim20
+		tan_biim23
+		tan_biim25
+		tan_biim26
+		tan_biim28
+		tan_biim30
+		tan_biim24
+		tan_biim35
+		tan_biim15
+		tan_biim10
+		tan_biim11
+		tan_biim13
+		tan_biim31
+		tan_biim32
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "CHI"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "CHI"
+		value = 100
+	}
+
+	ai_strategy = {
+		type = alliance
+		id = "PRC"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "PRC"
+		value = 100
+	}		
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SOV"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SOV"			
+		value = 70
+	}	
+	
+
+}
+
+
+
+
+
+
+tan_rta_ai = {#民主
+	name = "世界征服RTA!!"
+	desc = "biim兄貴はこの世界をどれだけ早く征服できるかに興味があります"
+
+	enable = {
+		original_tag = TAN
+		OR = {
+			has_country_flag = TAN_AI_RANDOM_RTA	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = TAN_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = RTA		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		tan_biim_rta
+		tan_biim_rta35
+		tan_biim_rta26
+		tan_tam
+		tan_kaihatsu
+		tan_biim_rta25
+		tan_biim_rta27
+		tan_biim_rta20
+		tan_biim_rta7
+		tan_biim_rta8
+		tan_biim_rta31
+		tan_biim_rta40
+		tan_biim_rta2
+		tan_biim_rta39
+		tan_biim_rta36
+		tan_biim_rta18
+		tan_biim_rta3
+		tan_biim_rta19
+		tan_biim_rta4
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "CHI"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "CHI"
+		value = 100
+	}
+
+	ai_strategy = {
+		type = antagonize
+		id = "PRC"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "JAP"
+		value = 100
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "GER"
+		value = 100
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ITA"
+		value = 100
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ENG"
+		value = 100
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "FRA"
+		value = 100
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "USA"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "RAJ"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SOV"			
+		value = 70
+	}	
+	
+
+}
+

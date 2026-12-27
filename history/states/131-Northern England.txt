@@ -1,0 +1,40 @@
+
+state={
+	id=131
+	name="STATE_131"
+	manpower = 2128860
+	
+	state_category = megalopolis2
+	resources={
+		steel=99
+		aluminium=86
+	}
+
+	history={
+		owner = ENG
+		add_core_of = ENG
+		victory_points = {
+			351 8 
+		}
+		buildings = {
+			infrastructure = 6 #was: 6
+			industrial_complex = 4
+			dockyard = 4
+			air_base = 6
+			351 = {
+				naval_base = 6
+			}
+		}
+		1939.1.1 = {
+			buildings = {
+				dockyard = 5
+				industrial_complex = 2
+			}
+		}
+	}
+
+	provinces={
+		351 11270 11299 
+	}
+	local_supplies=0.0
+}

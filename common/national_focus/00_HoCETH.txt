@@ -1,0 +1,124 @@
+focus_tree = {
+	id = hoc_eth_focus
+	
+	country = {
+		factor = 0
+		
+		#modifier = {
+		#	add = 99
+		#	tag = ETH
+		#}
+	}
+	
+	default = no
+
+	
+	focus = {
+		id = eth_kougyou_1
+		icon = GFX_goal_generic_neutrality_focus
+		#prerequisite = { focus = GER_jyunbi2 }
+		#relative_position_id = GER_jyunbi2
+		available = {
+			
+		}
+		bypass = {
+		
+		}
+		x = 5
+		y = 0
+		cost = 10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+		
+		}
+	}
+	
+	
+	focus = {
+		id = eth_kougyou_2
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = eth_kougyou_1 }
+		mutually_exclusive = { focus = eth_kougyou_3 }
+		relative_position_id = eth_kougyou_1
+		available = {
+			
+		}
+		bypass = {
+		
+		}
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+		
+		}
+	}
+	
+	
+	focus = {
+		id = eth_kougyou_3
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = eth_kougyou_1 }
+		mutually_exclusive = { focus = eth_kougyou_2 }
+		relative_position_id = eth_kougyou_1
+		available = {
+			
+		}
+		bypass = {
+		
+		}
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = {
+			factor = 10			
+		}	
+		completion_reward = {
+		
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}

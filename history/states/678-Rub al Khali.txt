@@ -1,0 +1,23 @@
+
+state={
+	id=678
+	name="STATE_678"
+	manpower=42
+	state_category = megalopolis3
+
+	history={
+		owner = SAU
+		buildings = {
+			infrastructure = 9
+			arms_factory = 12
+			industrial_complex =12
+		}
+		add_core_of = SAU
+		add_core_of = ISR
+	}
+
+	provinces={
+		4932 5081 8118 12740 
+	}
+	local_supplies=0.0
+}

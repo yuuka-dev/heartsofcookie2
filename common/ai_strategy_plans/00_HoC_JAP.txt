@@ -1,0 +1,295 @@
+JAP_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = JAP
+		or = {
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = JAP_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			#has_country_flag = JAP_DEFAULT
+			has_country_flag = JAP_AI_RANDOM_FASCIST
+			has_game_rule = {
+				rule = JAP_ai_behavior
+				option = FASCIST
+			}
+		}
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		jap_oudou
+		JAP_liaison_conference_yaju
+		jap_oudou5
+		jap_oudou1
+		jap_oudou2
+		extra_tech_slot_yaju2
+		jap_oudou3
+		JAP_imperial_arsenals_yaju
+		jap_newoudou4
+		jap_newoudou11
+		jap_newoudou5
+		jap_newoudou6
+		JAP_intervene_in_china_yaju#13個目　GERと合わせる
+		jap_newoudou5
+		jap_newoudou6
+		JAP_national_defense_state_yaju
+		JAP_spiritual_mobilization_yaju
+		JAP_warrior_spirit_yaju
+		JAP_strengthen_the_divine_wind_yaju
+		yaju_old12
+		JAP_strike_south_doctrine_yaju
+		JAP_alliance_with_siam_yaju
+		JAP_non_aggression_pact_with_the_soviet_union_yaju
+		JAP_secure_the_philippines_yaju
+		JAP_strike_on_the_southern_resource_area_yaju
+		jap_newoudou18
+		jap_newoudou13
+		jap_newoudou21
+		jap_newoudou22
+		jap_newoudou23
+		jap_newoudou14
+		jap_newoudou15
+		jap_newoudou20
+	}
+}
+
+
+JAP_UDK_AI = {
+	name = "ドイツ協調ファシズム"
+	desc = "タドルフヤジュラーとして日本を導きます"
+
+	enable = {
+		original_tag = JAP
+		OR = {
+			has_country_flag = JAP_UDK_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = JAP_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = JAP_UDK		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		jap_oudou
+		JAP_liaison_conference_yaju
+		jap_oudou4
+		jap_oudou1
+		jap_oudou2
+		extra_tech_slot_yaju2
+		jap_oudou3
+		JAP_imperial_arsenals_yaju
+		jap_newoudou8
+		jap_newoudou11
+		JAP_intervene_in_china_yaju
+		jap_newoudou9
+		JAP_national_defense_state_yaju
+		JAP_spiritual_mobilization_yaju
+		JAP_warrior_spirit_yaju
+		JAP_strengthen_the_divine_wind_yaju
+		yaju_old12
+		JAP_strike_south_doctrine_yaju
+		JAP_alliance_with_siam_yaju
+		JAP_non_aggression_pact_with_the_soviet_union_yaju
+		JAP_secure_the_philippines_yaju
+		JAP_strike_on_the_southern_resource_area_yaju
+		jap_newoudou18
+		jap_newoudou13
+		jap_newoudou21
+		jap_newoudou22
+		jap_newoudou23
+		jap_newoudou14
+		jap_newoudou15
+		jap_newoudou20
+	}
+
+}
+
+
+JAP_UDK_AI = {
+	name = "奇跡の共闘"
+	desc = "ビリー兄貴と共闘する為に野獣先輩は進みます"
+
+	enable = {
+		original_tag = JAP
+		OR = {
+			has_country_flag = JAP_USA_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = JAP_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = JAP_USA		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		jap_oudou
+		JAP_liaison_conference_yaju
+		jap_oudou6
+		jap_oudou7
+		jap_oudou8
+		jap_oudou9
+		jap_newoudou24
+		jap_newoudou10
+		jap_oudou1
+		jap_oudou2
+		extra_tech_slot_yaju2
+		jap_oudou3
+		JAP_imperial_arsenals_yaju
+		jap_newoudou11
+		JAP_intervene_in_china_yaju
+		JAP_national_defense_state_yaju
+		JAP_spiritual_mobilization_yaju
+		JAP_warrior_spirit_yaju
+		JAP_strengthen_the_divine_wind_yaju
+		yaju_old12
+		JAP_strike_south_doctrine_yaju
+		JAP_alliance_with_siam_yaju
+		JAP_non_aggression_pact_with_the_soviet_union_yaju
+		JAP_secure_the_philippines_yaju
+		JAP_strike_on_the_southern_resource_area_yaju
+		jap_newoudou18
+		jap_newoudou13
+		jap_newoudou21
+		jap_newoudou22
+		jap_newoudou23
+		jap_newoudou14
+		jap_newoudou15
+		jap_newoudou20
+	}
+
+}
+
+
+JAP_COM_YAJU_AI = {
+	name = "共産主義的王道"
+	desc = "やっぱ共産主義が一番だって、はっきりわかんだね"
+
+	enable = {
+		original_tag = JAP
+		OR = {
+			has_country_flag = JAP_COM_YAJU_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = JAP_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = JAP_COM_YAJU		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		jap_kyousan
+		jap_kyousan3
+		jap_kyousanyaju1
+		jap_kyousanyaju2
+		jap_kyousanyaju3
+		jap_kyousanyaju4
+		jap_kyousan9
+		jap_eikou
+		jap_eikou2
+		jap_comu2
+		jap_comu3
+		jap_comu_right2
+		jap_comu_right4
+		jap_comu_right5
+		jap_comu_center1
+		jap_comu_center2
+		jap_comu_center3
+	}
+
+}
+
+
+JAP_COM_MUR_AI = {
+	name = "MUR大先輩の歩み"
+	desc = "(俺の導き)見たけりゃ、見せてやるよ"
+
+	enable = {
+		original_tag = JAP
+		OR = {
+			has_country_flag = JAP_COM_MUR_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = JAP_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = JAP_COM_MUR		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		jap_kyousan
+		jap_kyousan2
+		jap_kyousan4
+		jap_kyousan5
+		jap_kyousan6
+		jap_kyousan7
+		jap_comu1
+		jap_comu3
+		jap_comu_left1
+		jap_comu_left2
+		jap_comu_left3
+		jap_comu_left4
+		jap_comu_left6
+		jap_comu_left9
+		jap_comu_left8
+		jap_comu_center1
+		jap_comu_center2
+		jap_comu_center3
+	}
+
+}
+
+
+JAP_DEMOCRATIC_AI = {
+	name = "新たな主義の創造です"
+	desc = "国家を導くのは、ナオキです…"
+
+	enable = {
+		original_tag = JAP
+		OR = {
+			has_country_flag = JAP_DEMOCRATIC_AI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = JAP_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = DEMOCRATIC		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		jap_kmr
+		jap_kmr2
+		jap_kmr3
+		jap_kmr10
+		jap_kmr11
+		jap_kmr12
+		jap_kmr13
+		jap_kmr14
+		jap_kmr15
+		jap_kmr4
+		jap_kmr5
+		jap_kmr6
+		jap_kmr7
+		jap_kmr8
+		jap_kmr9
+		jap_kmr16
+	}
+
+}

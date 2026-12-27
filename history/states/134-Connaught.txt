@@ -1,0 +1,26 @@
+
+state=
+{
+	id=134
+	name="STATE_134"
+	manpower = 10667100
+	
+	state_category = megalopolis3
+
+	history=
+	{
+		owner = IRE
+		buildings = {
+			dockyard = 15
+			infrastructure = 10
+			arms_factory = 15
+			industrial_complex = 15
+		}
+		add_core_of = IRE
+	}
+
+	provinces=
+	{
+337 3396 9255 9303 9321 9369 11238 11287 11371 	}
+local_supplies=0.0
+}

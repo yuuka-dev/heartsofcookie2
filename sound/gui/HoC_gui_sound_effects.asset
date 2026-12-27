@@ -1,0 +1,407 @@
+#################################################################
+####################### cookie ##############################
+#################################################################
+soundeffect =
+{
+	name = nyn1
+	sounds = {
+		sound = nyn1
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = nyn2
+	sounds = {
+		sound = nyn2
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = nyn3
+	sounds = {
+		sound = nyn3
+		sound = nyn4
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = nyn4
+	sounds = {
+		sound = nyn5
+		sound = nyn6
+		sound = nyn7
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = akys1
+	sounds = {
+		sound = akys1
+	}
+}
+soundeffect =
+{
+	name = SOV_sup
+	sounds = {
+		sound = ru_Positive_003
+		sound = ru_Positive_005
+		sound = ru_Retreat_005
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = GER_sup
+	sounds = {
+		sound = udk1
+		sound = udk2
+		sound = udk3
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = ITA_sup
+	sounds = {
+		sound = it_Positive_002
+		sound = it_Positive_012
+		sound = it_Idle_007
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = ENG_sup
+	sounds = {
+		sound = uk_Neutral_003
+		sound = uk_Neutral_004
+		sound = uk_Idle_006
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = JAP_sup
+	sounds = {
+		sound = jp_Neutral_001
+		sound = jp_Neutral_003
+		sound = jp_Positive_004
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = sov_down
+	sounds = {
+		sound = sov_down
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = ger_down
+	sounds = {
+		sound = ger_down
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = ita_down
+	sounds = {
+		sound = ita_down
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = jap_down
+	sounds = {
+		sound = jap_down
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = fra_down
+	sounds = {
+		sound = fra_down
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = eng_down
+	sounds = {
+		sound = eng_down
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = usa_down
+	sounds = {
+		sound = usa_down
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = pol_aragae
+	sounds = {
+		sound = pol_aragae
+	}
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = pityuun
+	sounds = {
+		sound = pityuun
+	}
+	volume = 0.5
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = spell_card
+	sounds = {
+		sound = spell_card
+	}
+	volume = 0.5
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = failed
+	sounds = {
+		sound = failed
+	}
+	volume = 0.5
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = trumpet2
+	sounds = {
+		sound = trumpet2
+	}
+	volume = 0.5
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = trumpet1
+	sounds = {
+		sound = trumpet1
+	}
+	volume = 0.5
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = fr_Neutral_003
+	sounds = {
+		sound = fr_Neutral_003
+	}
+	volume = 0.5
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = uwaaa
+	sounds = {
+		sound = uwaaa
+	}
+	volume = 1.5
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = sz_voice
+	sounds = {
+		sound = sz1
+		sound = sz2
+		sound = sz3
+		sound = sz4
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = explosion
+	sounds = {
+		sound = explosion
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = pol_aragae2
+	sounds = {
+		sound = pol_aragae2
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = pol_ame
+	sounds = {
+		sound = pol_ame
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = pol_omoshiroi
+	sounds = {
+		sound = pol_omoshiroi
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = pol_warai
+	sounds = {
+		sound = pol_warai
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = magic-worp1
+	sounds = {
+		sound = magic-worp1
+	}
+	volume = 0.65
+}
+soundeffect =
+{
+	name = pol_kurae
+	sounds = {
+		sound = pol_kurae
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = pol_muda
+	sounds = {
+		sound = pol_muda
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = itetsuku
+	sounds = {
+		sound = itetsuku
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = ndk
+	sounds = {
+		sound = ndk
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = magic-status-cure1
+	sounds = {
+		sound = magic-status-cure1
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = punch-high2
+	sounds = {
+		sound = punch-high2
+	}
+	volume = 2
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = sword-clash3
+	sounds = {
+		sound = sword-clash3
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = aura2
+	sounds = {
+		sound = aura2
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}
+soundeffect =
+{
+	name = kamo-n
+	sounds = {
+		sound = kamo-n
+	}
+	volume = 1
+	max_audible = 1
+	max_audible_behaviour = fail
+}

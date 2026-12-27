@@ -1,0 +1,179 @@
+﻿add_namespace = new_RAJ
+
+
+
+
+
+#########ヤミン、日本に加入するか################
+country_event = {
+	id = new_RAJ.1
+	title = new_RAJ.1.t
+	desc = new_RAJ.1.d
+	picture = GFX_news_event_destroyers
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_RAJ.1.a
+		ai_chance = { factor = 100}
+			JAP = {add_to_faction = RAJ }
+			news_event = { hours = 1 id = news2.73 }
+			hidden_effect = {
+				RAJ = { remove_ideas = kodoku2 }
+			}
+		}	
+			
+			
+	option = { # OptionA
+		name = new_RAJ.1.b
+		ai_chance = { factor = 0 }
+			RAJ = { country_event = { id = new_RAJ.2 days = 2 } }
+		}		
+			
+			
+			
+	}
+
+
+country_event = {
+	id = new_RAJ.2
+	title = new_RAJ.2.t
+	desc = new_RAJ.2.d
+	picture = GFX_news_event_marina_01
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_RAJ.2.a
+		remove_ideas = kodoku2
+		}				
+	}
+
+
+
+
+
+#########ぎゅうこむ内閣！################
+country_event = {
+	id = new_RAJ.3
+	title = new_RAJ.3.t
+	desc = new_RAJ.3.d
+	picture = GFX_news_event_destroyers
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_RAJ.3.a
+		ai_chance = { factor = 50}
+				create_country_leader = { name = "RAJ_GYUUNYUU" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "gyuunyuu.dds" expire = "1965.1.1" ideology = socialism traits = { gyuunyuu } }
+				create_country_leader = { name = "RAJ_GYUUNYUU" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "gyuunyuu.dds" expire = "1965.1.1" ideology = stalinism traits = { gyuunyuu } }
+				create_country_leader = { name = "RAJ_GYUUNYUU" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "gyuunyuu.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { gyuunyuu } }
+				create_country_leader = { name = "RAJ_GYUUNYUU" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "gyuunyuu.dds" expire = "1965.1.1" ideology = despotism traits = { gyuunyuu } }
+				
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 51652
+			}
+			else = {
+				remove_unit_leader = 1652
+				}
+			create_field_marshal = {name = "RAJ_GYUUNYUU" portrait_path = GFX_portrait_RAJ_gyuunyuu traits = {defensive_doctrine} skill = 77
+			attack_skill = 80
+			defense_skill = 75
+			planning_skill = 77
+			logistics_skill = 79}
+			news_event = { hours = 1 id = news2.74 }	
+				
+		}	
+			
+			
+	option = { # OptionA
+		name = new_RAJ.3.b
+		ai_chance = { factor = 50 }
+				create_country_leader = { name = "RAJ_KOMUGIKO" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "komugiko2.dds" expire = "1965.1.1" ideology = socialism traits = { komugiko } }
+				create_country_leader = { name = "RAJ_KOMUGIKO" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "komugiko2.dds" expire = "1965.1.1" ideology = stalinism traits = { komugiko } }
+				create_country_leader = { name = "RAJ_KOMUGIKO" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "komugiko2.dds" expire = "1965.1.1" ideology = fascism_ideology traits = { komugiko } }
+				create_country_leader = { name = "RAJ_KOMUGIKO" desc = "POLITICS_ÉDOUARD_DALADIER_DESC" picture = "komugiko2.dds" expire = "1965.1.1" ideology = despotism traits = { komugiko } }
+			
+
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = MIZUGI_MODE
+						option = YES
+						}
+					}
+			remove_unit_leader = 51651
+			}
+			else = {
+				remove_unit_leader = 1651
+				}
+			create_field_marshal = {name = "RAJ_KOMUGIKO" portrait_path = GFX_portrait_RAJ_komugiko traits = {panzer_leader} skill = 78
+			attack_skill = 81
+			defense_skill = 80
+			planning_skill = 77
+			logistics_skill = 80}
+				
+			news_event = { hours = 1 id = news2.74 }	
+		}		
+			
+			
+			
+	}
+	
+	
+	
+#########ぎゅうこむ内閣！################
+country_event = {
+	id = new_RAJ.4
+	title = new_RAJ.4.t
+	desc = new_RAJ.4.d
+	picture = GFX_news_event_destroyers
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_RAJ.4.a
+		ai_chance = { factor = 33}
+			set_politics = {
+					ruling_party = democratic
+					}
+				set_popularities = {
+					democratic = 100
+				}
+		}	
+			
+			
+	option = { # OptionA
+		name = new_RAJ.4.b
+		ai_chance = { factor = 33 }
+			set_politics = {
+					ruling_party = fascism
+					}
+				set_popularities = {
+					fascism = 100
+				}
+		}
+
+
+	option = { # OptionA
+		name = new_RAJ.4.c
+		ai_chance = { factor = 33 }
+			set_politics = {
+					ruling_party = communism
+					}
+				set_popularities = {
+					communism = 100
+				}
+		}
+			
+			
+			
+	}
+
+

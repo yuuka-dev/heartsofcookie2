@@ -1,0 +1,275 @@
+﻿division_template = {
+				name = "伯封蘇願" 
+
+				regiments = {
+					jnk_inf = { x = 0 y = 0 }
+					jnk_inf = { x = 0 y = 1 }
+					jnk_inf = { x = 0 y = 2 }
+					jnk_inf = { x = 0 y = 3 }
+					jnk_inf = { x = 0 y = 4 }
+					
+					jnk_inf = { x = 1 y = 0 }
+					jnk_inf = { x = 1 y = 1 }
+					jnk_inf = { x = 1 y = 2 }
+					jnk_inf = { x = 1 y = 3 }
+					jnk_inf = { x = 1 y = 4 }
+					
+					jnk_inf = { x = 2 y = 0 }
+					jnk_inf = { x = 2 y = 1 }
+					jnk_inf = { x = 2 y = 2 }
+					jnk_inf = { x = 2 y = 3 }
+					jnk_inf = { x = 2 y = 4 }
+					
+					jnk_inf = { x = 3 y = 0 }
+					jnk_inf = { x = 3 y = 1 }
+					jnk_inf = { x = 3 y = 2 }
+					
+					jnk_inf = { x = 4 y = 0 }
+					jnk_inf = { x = 4 y = 1 }
+				}
+				support = {	
+							}
+			}
+
+units = {
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "伯封蘇願"
+		location = 8049
+		division_template = "伯封蘇願"
+		start_experience_factor = 5
+	}
+}

@@ -1,0 +1,104 @@
+﻿l_japanese:
+  sp_event_Second_World_War:0 "ドイツがフランスに侵攻!!!"
+  sp_event_Second_World_War_QUOTE:0 "大衆の多くは無知で愚かである。大衆は理性で判断するよりも、感情や情緒で反応するのずぇ…。並外れた天才は、凡人に対して配慮する必要はないぜ！\n　　　　　　　　　　　　　　　　　　　　　- UDK姉貴"
+  sp_event_Second_World_War_REMARK:0 "たまげたなぁ………"
+  
+  sp_event_ALC_in_marinas:0 "ALCがマリナーズに加入(勝手に)"
+  sp_event_ALC_in_marinas_QUOTE:0 "魔理沙が大好きだもん、天秤にかけるほどでかいんだもん、国家と同じくらいでかいんだもん、アハハハハハハハ！！！！\n　　　　　　　　　　　　　　　　　　　　　- HNS姉貴"
+  sp_event_ALC_in_marinas_REMARK:0 "魔女め………"
+  
+  sp_event_HoC_Super_Event_Boss_Hekate:0 "ヘカーティア降臨!!!"
+  sp_event_HoC_Super_Event_Boss_Hekate_QUOTE:0 "ようやく、嫦娥の奴に復讐出来るのね？腕が鳴るわー。…よーし、可愛いからちょっと遊んでやろう。本来なら、人間など相手にしないんだけど、『この世界は私に汚いモノを見せた』！\nそれだけの理由で世界を地獄へ堕とす。ただそれだけの理由だ！死んでも悔しがれ！\n　　　　　　　　　　　　　　- ヘカーティア・ラピスラズリ"
+  sp_event_HoC_Super_Event_Boss_Hekate_REMARK:0 "なんだこのTシャツ！？"
+  
+  sp_event_HoC_Super_Event_Boss_Junko:0 "純狐降臨!!!"
+  sp_event_HoC_Super_Event_Boss_Junko_QUOTE:0 "私の名は純狐。月の民に仇なす仙霊である。ここまでやってきた貴方を持て成してやろう。それが礼儀ってものでしょう。\n見せよ！　命を賭した地上人の可能性を！そして見よ！　生死を拒絶した純粋なる霊力を！\n　　　　　　　　　　　　　　　　　　　　　　　　- 純狐"
+  sp_event_HoC_Super_Event_Boss_Junko_REMARK:0 "しわしわ……"
+  
+  sp_event_HoC_Super_Event_GER_SOV_Faction:0 "独ソ同盟発足!!"
+  sp_event_HoC_Super_Event_GER_SOV_Faction_QUOTE:0 "ハァ？意味がわからないわ。どうしてこんな事が起きるのかしら？理解出来ないわ。でもこれが真に平和になるのなら、しょうがないのね！\n　　　　　　　　　　　　　　　　　　　　　- HNS姉貴"
+  sp_event_HoC_Super_Event_GER_SOV_Faction_REMARK:0 "これがこの世界の答えか…"
+  
+  sp_event_HoC_Super_Event_ISR_NewFaction:0 "神の休戦地が誕生"
+  sp_event_HoC_Super_Event_ISR_NewFaction_QUOTE:0 "GOとSWKの戦いは終わった。いや、戦いではなかったのだ。これは神々が行う1つの戯れ…。悲しいかな。この戯れによって多くの人間の血が流れてしまった。だが暫くの間はこの地は神々の休戦地として安息が訪れるだろう。"
+  sp_event_HoC_Super_Event_ISR_NewFaction_REMARK:0 "新たな国家が発足した"
+  
+  sp_event_HoC_Super_Event_SOV_purge:0 "ソ連内部で粛清が発生!!"
+  sp_event_HoC_Super_Event_SOV_purge_QUOTE:0 "ソビエト連邦のKNN姉貴は「真なる一つの国家となるための仕方のない犠牲だ」と述べ将校の粛清を開始した。犠牲となった将校の血をKNN姉貴は使うらしいが\nこれは禁忌の行いでありソビエト連邦がもはや正義の国家となることはないというだけは判明している。近隣国家はこの行動に大きく警戒したほうがいいだろう"
+  sp_event_HoC_Super_Event_SOV_purge_REMARK:0 "………。"
+  
+  sp_event_HoC_Super_Event_ITA_NewFaction2:0 "マーリアーリー大帝国、誕生！!"
+  sp_event_HoC_Super_Event_ITA_NewFaction2_QUOTE:0 "ドイツは完全にイタリアに吸収された。魔理沙種はALCによる闇を打ち払えなかった。ドイツという国家はもはや過去のものになりこれからはイタリアによる支配が始まるだろう"
+  sp_event_HoC_Super_Event_ITA_NewFaction2_REMARK:0 "時代が動いた瞬間だ"
+  
+  sp_event_HoC_Super_Event_SZ_NewFaction:0 "UDK=ALC=SZ三重帝国、誕生…!"
+  sp_event_HoC_Super_Event_SZ_NewFaction_QUOTE:0 "SZ姉貴による支配が着実に拡がっている…。UDKとALCも彼女の暴走を止められなかった…。今後彼女を止める者は現れるのだろうか。"
+  sp_event_HoC_Super_Event_SZ_NewFaction_REMARK:0 "時代が動いた瞬間だ"
+  
+  sp_event_HoC_Super_Event_POR_NewFaction:0 "なでこ帝国、誕生!!!"
+  sp_event_HoC_Super_Event_POR_NewFaction_QUOTE:0 "平野とKBTITの争いはただただ無意味に自分を滅ぼすきっかけになってしまった。彼等は隣国の脅威に備えなければいけなかったのだ。なでこはこれから着実に力を付けていくだろう。"
+  sp_event_HoC_Super_Event_POR_NewFaction_REMARK:0 "時代が動いた瞬間だ"
+  
+  sp_event_HoC_Super_Event_PRC_NewFaction:0 "中華人民共和国、爆誕!!!"
+  sp_event_HoC_Super_Event_PRC_NewFaction_QUOTE:0 "VVAN姉貴の支配は大陸全土に及んだ。もはや中華民国は過去でありそれらはVVAN姉貴にとってお肉の一切れの存在にも満たないものだ。"
+  sp_event_HoC_Super_Event_PRC_NewFaction_REMARK:0 "時代が動いた瞬間だ"
+  
+  sp_event_HoC_Super_Event_ENG_NewFaction:0 "百合天国、誕生!!!"
+  sp_event_HoC_Super_Event_ENG_NewFaction_QUOTE:0 "TISとHZNが待ち望んでいた理想郷がついに完成した。欧州は彼女の野望を止められなかった。彼女の野望は多くの血の上に成り立ったのだ。"
+  sp_event_HoC_Super_Event_ENG_NewFaction_REMARK:0 "時代が動いた瞬間だ"
+  
+  sp_event_HoC_Super_Event_GER_VS_SOV:0 "独ソ戦勃発!!!!!"
+  sp_event_HoC_Super_Event_GER_VS_SOV_QUOTE:0 "ソ連は土台が腐った納屋だ。扉を一蹴りすれば倒壊するずぇ！\n　　　　　　　　　　　　　　　　　　　　　- UDK姉貴\nお前はこの大いなる不死鳥と広大な大地が腐って見えるんか？\n　　　　　　　　　　　　　　　　　　　　　- KNN姉貴"
+  sp_event_HoC_Super_Event_GER_VS_SOV_REMARK:0 "メインディッシュの時間だアッー！"
+  
+  sp_event_HoC_Super_Event_TUR_VS_ISR:0 "聖戦勃発!!!"
+  sp_event_HoC_Super_Event_TUR_VS_ISR_QUOTE:0 "この戦いは宗教的に神聖とみなされる、正義のための戦争を意味する語である。もはや互いに帰る場所などはないのだ。"
+  sp_event_HoC_Super_Event_TUR_VS_ISR_REMARK:0 "時代が動いた瞬間だ"
+  
+  sp_event_HoC_Super_Event_TAN_rtamode:0 "RTA開始!!"
+  sp_event_HoC_Super_Event_TAN_rtamode_QUOTE:0 "待った事により、一年ほどロスが発生しましたが・・・どうせタイムが絶望的だからね。\nもうどうでもいいや(RTA走者の屑)\n\nなんで等速に戻す必要があるんですか？\n　　　　　　　　　　　　　　　　　　　　- biim兄貴"
+  sp_event_HoC_Super_Event_TAN_rtamode_REMARK:0 "風が………来る！"
+  
+  sp_event_HoC_Super_Event_FinalAttack_ITA:0 "[ITA.GetNameDef]の一転攻勢!!"
+  sp_event_HoC_Super_Event_FinalAttack_ITA_QUOTE:0 "追いつめられた[ITA.GetNameDef]は一転攻勢の精神を発起した。敵対国はどのようにこれから攻めるのだろうか。\n窮鼠猫を嚙むとなるか、ネズミを警戒する獅子はいないと変わらず粉砕するか…\n少なくともこれから戦局は大きく動くだろう"
+  sp_event_HoC_Super_Event_FinalAttack_ITA_REMARK:0 "面白い展開だ。"
+  
+  sp_event_HoC_Super_Event_FinalAttack_GER:0 "[GER.GetNameDef]の一転攻勢!!"
+  sp_event_HoC_Super_Event_FinalAttack_GER_QUOTE:0 "追いつめられた[GER.GetNameDef]は一転攻勢の精神を発起した。敵対国はどのようにこれから攻めるのだろうか。\n窮鼠猫を嚙むとなるか、ネズミを警戒する獅子はいないと変わらず粉砕するか…\n少なくともこれから戦局は大きく動くだろう"
+  sp_event_HoC_Super_Event_FinalAttack_GER_REMARK:0 "面白い展開だ。"
+  
+  sp_event_HoC_Super_Event_FinalAttack_ENG:0 "[ENG.GetNameDef]の一転攻勢!!"
+  sp_event_HoC_Super_Event_FinalAttack_ENG_QUOTE:0 "追いつめられた[ENG.GetNameDef]は一転攻勢の精神を発起した。敵対国はどのようにこれから攻めるのだろうか。\n窮鼠猫を嚙むとなるか、ネズミを警戒する獅子はいないと変わらず粉砕するか…\n少なくともこれから戦局は大きく動くだろう"
+  sp_event_HoC_Super_Event_FinalAttack_ENG_REMARK:0 "面白い展開だ。"
+  
+  sp_event_HoC_Super_Event_FinalAttack_FRA:0 "[FRA.GetNameDef]の一転攻勢!!"
+  sp_event_HoC_Super_Event_FinalAttack_FRA_QUOTE:0 "追いつめられた[FRA.GetNameDef]は一転攻勢の精神を発起した。敵対国はどのようにこれから攻めるのだろうか。\n窮鼠猫を嚙むとなるか、ネズミを警戒する獅子はいないと変わらず粉砕するか…\n少なくともこれから戦局は大きく動くだろう"
+  sp_event_HoC_Super_Event_FinalAttack_FRA_REMARK:0 "面白い展開だ。"
+  
+  sp_event_HoC_Super_Event_FinalAttack_SOV:0 "[SOV.GetNameDef]の一転攻勢!!"
+  sp_event_HoC_Super_Event_FinalAttack_SOV_QUOTE:0 "追いつめられた[SOV.GetNameDef]は一転攻勢の精神を発起した。敵対国はどのようにこれから攻めるのだろうか。\n窮鼠猫を嚙むとなるか、ネズミを警戒する獅子はいないと変わらず粉砕するか…\n少なくともこれから戦局は大きく動くだろう"
+  sp_event_HoC_Super_Event_FinalAttack_SOV_REMARK:0 "面白い展開だ。"
+  
+  sp_event_HoC_Super_Event_FinalAttack_JAP:0 "[JAP.GetNameDef]の一転攻勢!!"
+  sp_event_HoC_Super_Event_FinalAttack_JAP_QUOTE:0 "追いつめられた[JAP.GetNameDef]は一転攻勢の精神を発起した。敵対国はどのようにこれから攻めるのだろうか。\n窮鼠猫を嚙むとなるか、ネズミを警戒する獅子はいないと変わらず粉砕するか…\n少なくともこれから戦局は大きく動くだろう"
+  sp_event_HoC_Super_Event_FinalAttack_JAP_REMARK:0 "面白い展開だ。"
+  
+  sp_event_HoC_Super_Event_FinalAttack_USA:0 "[USA.GetNameDef]の一転攻勢!!"
+  sp_event_HoC_Super_Event_FinalAttack_USA_QUOTE:0 "追いつめられた[USA.GetNameDef]は一転攻勢の精神を発起した。敵対国はどのようにこれから攻めるのだろうか。\n窮鼠猫を嚙むとなるか、ネズミを警戒する獅子はいないと変わらず粉砕するか…\n少なくともこれから戦局は大きく動くだろう"
+  sp_event_HoC_Super_Event_FinalAttack_USA_REMARK:0 "面白い展開だ。"
+  
+  sp_event_HoC_Super_Event_FinalAttack_BRA:0 "[BRA.GetNameDef]の一転攻勢!!"
+  sp_event_HoC_Super_Event_FinalAttack_BRA_QUOTE:0 "追いつめられた[BRA.GetNameDef]は一転攻勢の精神を発起した。敵対国はどのようにこれから攻めるのだろうか。\n窮鼠猫を嚙むとなるか、ネズミを警戒する獅子はいないと変わらず粉砕するか…\n少なくともこれから戦局は大きく動くだろう"
+  sp_event_HoC_Super_Event_FinalAttack_BRA_REMARK:0 "面白い展開だ。"
+  
+  sp_event_HoC_Super_Event_FinalAttack_BNK:0 "[BNK.GetNameDef]の一転攻勢!!"
+  sp_event_HoC_Super_Event_FinalAttack_BNK_QUOTE:0 "追いつめられた[BNK.GetNameDef]は一転攻勢の精神を発起した。敵対国はどのようにこれから攻めるのだろうか。\n窮鼠猫を嚙むとなるか、ネズミを警戒する獅子はいないと変わらず粉砕するか…\n少なくともこれから戦局は大きく動くだろう"
+  sp_event_HoC_Super_Event_FinalAttack_BNK_REMARK:0 "面白い展開だ。"
+  
+  sp_event_HoC_Super_Event_FinalAttack_CHI:0 "[CHI.GetNameDef]の一転攻勢!!"
+  sp_event_HoC_Super_Event_FinalAttack_CHI_QUOTE:0 "追いつめられた[CHI.GetNameDef]は一転攻勢の精神を発起した。敵対国はどのようにこれから攻めるのだろうか。\n窮鼠猫を嚙むとなるか、ネズミを警戒する獅子はいないと変わらず粉砕するか…\n少なくともこれから戦局は大きく動くだろう"
+  sp_event_HoC_Super_Event_FinalAttack_CHI_REMARK:0 "面白い展開だ。"
+  
+  sp_event_HoC_Super_Event_FinalAttack_PRC:0 "[PRC.GetNameDef]の一転攻勢!!"
+  sp_event_HoC_Super_Event_FinalAttack_PRC_QUOTE:0 "追いつめられた[PRC.GetNameDef]は一転攻勢の精神を発起した。敵対国はどのようにこれから攻めるのだろうか。\n窮鼠猫を嚙むとなるか、ネズミを警戒する獅子はいないと変わらず粉砕するか…\n少なくともこれから戦局は大きく動くだろう"
+  sp_event_HoC_Super_Event_FinalAttack_PRC_REMARK:0 "面白い展開だ。"

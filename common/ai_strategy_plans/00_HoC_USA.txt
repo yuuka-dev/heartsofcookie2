@@ -1,0 +1,417 @@
+USA_historical = {
+	name = "デフォルト"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = USA
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = USA_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = USA_DEFAULT
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		usa_boueki38
+		usa_kaihatu1
+		usa_kaihatu5
+		usa_kaihatu21
+		usa_kaihatu24
+		usa_kaihatu25
+		usa_kaihatu27
+		usa_kaihatu28
+		usa_kaihatu29
+		usa_kaihatu30
+		usa_boueki1
+		usa_boueki6
+		usa_boueki22
+		usa_boueki23
+		usa_kaihatu4
+		usa_kaihatu12
+		usa_kaihatu13
+		usa_aniki1
+		usa_aniki2
+		usa_kaihatu13
+		usa_kaihatu14
+		usa_kaihatu15
+		usa_kaihatu16
+		usa_kaihatu17
+		usa_kaihatu18
+		usa_boueki8
+		usa_boueki26
+		usa_boueki27
+		usa_aniki17
+		usa_aniki18
+		usa_aniki4
+		usa_aniki15
+		usa_aniki16
+		usa_aniki7
+		usa_aniki8
+		usa_aniki9
+		usa_aniki10
+		usa_aniki22
+		usa_aniki23
+		usa_aniki24
+		usa_aniki26
+		usa_aniki30
+		usa_aniki34
+		usa_aniki37
+		usa_aniki20
+		usa_aniki21
+		usa_aniki25
+		usa_aniki29
+		usa_aniki33
+	}
+}
+
+
+usa_fascism_ai = {#民主
+	name = "マリナーズ・日本ペイント支援"
+	desc = "兄貴達は何を思ったのかファシストを支援します"
+
+	enable = {
+		original_tag = USA
+		OR = {
+			has_country_flag = USA_AI_RANDOM_FASCISM	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = USA_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = FASCISM		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		usa_boueki38
+		usa_kaihatu1
+		usa_kaihatu5
+		usa_kaihatu21
+		usa_kaihatu24
+		usa_kaihatu25
+		usa_kaihatu27
+		usa_kaihatu28
+		usa_kaihatu29
+		usa_kaihatu30
+		usa_boueki1
+		usa_boueki2
+		usa_boueki14
+		usa_boueki15
+		usa_boueki10
+		usa_boueki30
+		usa_boueki31
+		usa_kaihatu4
+		usa_kaihatu12
+		usa_kaihatu13
+		usa_aniki1
+		usa_aniki2
+		usa_kaihatu13
+		usa_kaihatu14
+		usa_kaihatu15
+		usa_kaihatu16
+		usa_kaihatu17
+		usa_kaihatu18
+		usa_aniki17
+		usa_aniki18
+		usa_aniki4
+		usa_aniki15
+		usa_aniki16
+		usa_aniki7
+		usa_aniki8
+		usa_aniki9
+		usa_aniki10
+		usa_aniki22
+		usa_aniki23
+		usa_aniki24
+		usa_aniki27
+		usa_aniki31
+		usa_aniki35
+		usa_aniki37
+		usa_aniki20
+		usa_aniki21
+		usa_aniki28
+		usa_aniki32
+		usa_aniki36
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "GER"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "GER"
+		value = 100
+	}
+
+	ai_strategy = {
+		type = alliance
+		id = "JAP"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"
+		value = 100
+	}		
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ENG"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "FRA"			
+		value = 70
+	}	
+	
+
+}
+
+
+
+
+usa_democratic_ai = {#民主
+	name = "ヴォイスドラマキカク支援・ドイツ・日本妨害"
+	desc = "兄貴達は通常のAIに加えドイツと日本に妨害をするようになります"
+
+	enable = {
+		original_tag = USA
+		OR = {
+			has_country_flag = USA_AI_RANDOM_DEMOCRATIC	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = USA_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = DEMOCRATIC		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		usa_boueki38
+		usa_kaihatu1
+		usa_kaihatu5
+		usa_kaihatu21
+		usa_kaihatu24
+		usa_kaihatu25
+		usa_kaihatu27
+		usa_kaihatu28
+		usa_kaihatu29
+		usa_kaihatu30
+		usa_boueki1
+		usa_boueki6
+		usa_boueki22
+		usa_boueki23
+		usa_boueki8
+		usa_boueki26
+		usa_boueki27
+		usa_boueki3
+		usa_boueki16
+		usa_boueki17
+		usa_boueki11
+		usa_boueki32
+		usa_boueki33
+		usa_kaihatu4
+		usa_kaihatu12
+		usa_kaihatu13
+		usa_aniki1
+		usa_aniki2
+		usa_kaihatu13
+		usa_kaihatu14
+		usa_kaihatu15
+		usa_kaihatu16
+		usa_kaihatu17
+		usa_kaihatu18
+		usa_aniki17
+		usa_aniki18
+		usa_aniki4
+		usa_aniki15
+		usa_aniki16
+		usa_aniki7
+		usa_aniki8
+		usa_aniki9
+		usa_aniki10
+		usa_aniki22
+		usa_aniki23
+		usa_aniki24
+		usa_aniki26
+		usa_aniki30
+		usa_aniki34
+		usa_aniki37
+		usa_aniki20
+		usa_aniki21
+		usa_aniki25
+		usa_aniki29
+		usa_aniki33
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "ENG"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "ENG"
+		value = 100
+	}
+
+	ai_strategy = {
+		type = alliance
+		id = "FRA"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "FRA"
+		value = 100
+	}		
+	
+	ai_strategy = {
+		type = antagonize
+		id = "GER"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "JAP"			
+		value = 70
+	}	
+	
+
+}
+
+
+
+
+
+usa_fascismplus_ai = {#民主
+	name = "マリナーズ・日本ペイント支援、イギリス・フランス妨害"
+	desc = "兄貴達は狂ったのか日本とドイツを支援し、イギリスとフランスを妨害するようになります"
+
+	enable = {
+		original_tag = USA
+		OR = {
+			has_country_flag = USA_AI_RANDOM_FASCISMPLUS	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = USA_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = FASCISMPLUS		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		usa_boueki38
+		usa_kaihatu1
+		usa_kaihatu5
+		usa_kaihatu21
+		usa_kaihatu24
+		usa_kaihatu25
+		usa_kaihatu27
+		usa_kaihatu28
+		usa_kaihatu29
+		usa_kaihatu30
+		usa_boueki1
+		usa_boueki2
+		usa_boueki14
+		usa_boueki15
+		usa_boueki10
+		usa_boueki30
+		usa_boueki31
+		usa_boueki7
+		usa_boueki24
+		usa_boueki25
+		usa_boueki9
+		usa_boueki28
+		usa_boueki29
+		usa_kaihatu4
+		usa_kaihatu12
+		usa_kaihatu13
+		usa_aniki1
+		usa_aniki2
+		usa_kaihatu13
+		usa_kaihatu14
+		usa_kaihatu15
+		usa_kaihatu16
+		usa_kaihatu17
+		usa_kaihatu18
+		usa_aniki17
+		usa_aniki18
+		usa_aniki4
+		usa_aniki15
+		usa_aniki16
+		usa_aniki7
+		usa_aniki8
+		usa_aniki9
+		usa_aniki10
+		usa_aniki22
+		usa_aniki23
+		usa_aniki24
+		usa_aniki27
+		usa_aniki31
+		usa_aniki35
+		usa_aniki37
+		usa_aniki20
+		usa_aniki21
+		usa_aniki28
+		usa_aniki32
+		usa_aniki36
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "GER"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "GER"
+		value = 100
+	}
+
+	ai_strategy = {
+		type = alliance
+		id = "JAP"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"
+		value = 100
+	}		
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ENG"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "FRA"			
+		value = 70
+	}	
+	
+
+}

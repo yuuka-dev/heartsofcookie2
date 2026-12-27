@@ -1,0 +1,640 @@
+hoc_ita_alc = {
+
+	ita_alc_cooking = {
+
+	
+		icon = scorched_earth
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+			check_variable = { ita_food_value > 0 }
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		#cost = 400
+		days_remove = 3
+		
+		modifier = {
+			political_power_factor = 0.25
+		}
+		
+		
+		
+		complete_effect = {
+			country_event = h_ita.15
+		}
+		
+		ai_will_do = {
+			factor = 15
+		}
+	}
+	
+	
+	
+	
+	ita_alc_cooking_syokuzai = {
+
+	
+		icon = GFX_decision_category_cooking
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+			#check_variable = { ita_food_value > 0 }
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 0
+		days_remove = 60
+		
+		
+		modifier = {
+			political_power_gain = 0.5
+		}
+		
+		
+		complete_effect = {
+			country_event = h_ita.14
+		}
+		
+		ai_will_do = {
+			factor = 500
+		}
+	}
+	
+	
+	
+	ita_alc_cooking_pre = {
+
+	
+		icon = generic_military
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+			check_variable = { ita_food_value > 1 }
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 0
+		days_remove = 7
+		
+		
+		
+		
+		
+		complete_effect = {
+			add_to_variable = { var = ita_food_value value = -2 }
+			if = { limit = { check_variable = { ita_cooking_level < 1000 } }
+				country_event = h_ita.21
+			 }
+			else_if = {  limit = { check_variable = { ita_cooking_level > 999 } }
+				country_event = h_ita.136
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				factor = 50
+				check_variable = { ita_food_value > 450 }
+			
+			}
+		}
+	}
+
+
+
+
+
+
+}
+
+
+
+
+
+hoc_nyn_shop_2 = {
+
+	
+	
+	
+	ita_nynicg_shop_buy = {
+
+	
+		icon = GFX_decision_category_cooking
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			NOT = { has_country_flag = nyn_shop_kaisou }
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 250
+		days_remove = 1
+		
+		
+		
+		
+		
+		complete_effect = {
+			add_to_variable = { var = ita_food_value value = 3 }
+			custom_effect_tooltip = ita_nynicg_shop_buy_tt
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	ita_nynicg_shop_renovation = {
+
+	
+		icon = generic_construction
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+		}
+		
+		
+		
+		fire_only_once = yes
+		fixed_random_seed = no
+		cost = 2000
+		days_remove = 0
+		
+		
+		
+		
+		
+		complete_effect = {
+			set_country_flag = nyn_shop_kaisou
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	
+	ita_nynicg_shop_buy2 = {
+
+	
+		icon = GFX_decision_category_cooking
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			has_country_flag = nyn_shop_kaisou
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 150
+		days_remove = 1
+		
+		
+		
+		
+		
+		complete_effect = {
+			add_to_variable = { var = ita_food_value value = 5 }
+			custom_effect_tooltip = ita_nynicg_shop_buy2_tt
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	ita_nynicg_shop_buy3 = {
+
+	
+		icon = GFX_decision_category_cooking
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			has_country_flag = nyn_shop_kaisou
+			NOT = { has_completed_focus = ITA_nynicg9 }
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 500
+		days_remove = 1
+		
+		
+		
+		
+		
+		complete_effect = {
+			add_to_variable = { var = ita_food2_value value = 1 }
+			custom_effect_tooltip = ita_nynicg_shop_buy3_tt
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	ita_nynicg_shop_buy4 = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			#has_country_flag = nyn_shop_kaisou
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 200
+		days_remove = 1
+		
+		
+		
+		
+		
+		complete_effect = {
+			add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 10000}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	ita_nynicg_shop_buy5 = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			has_country_flag = nyn_shop_kaisou
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 100
+		days_remove = 1
+		
+		
+		
+		
+		
+		complete_effect = {
+			add_equipment_to_stockpile = {type = support_equipment_1 amount = 1000}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	ita_nynicg_shop_buy6 = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			has_country_flag = nyn_shop_kaisou
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 200
+		days_remove = 1
+		
+		
+		
+		
+		
+		complete_effect = {
+			add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 1000}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	ita_nynicg_shop_buy7 = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			has_country_flag = nyn_shop_kaisou
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 200
+		days_remove = 1
+		
+		
+		
+		
+		
+		complete_effect = {
+			add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 1000}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	ita_nynicg_shop_buy8 = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			has_country_flag = nyn_shop_kaisou
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 200
+		days_remove = 1
+		
+		
+		
+		
+		
+		complete_effect = {
+			add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 1000}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	
+	
+	
+	ita_nynicg_shop_buy9 = {
+
+	
+		icon = generic_prepare_civil_war
+		
+		
+		
+		allowed = {
+			
+		}
+		
+		
+		
+		available = {#使用するための条件
+			tag = ITA
+		}
+		
+		
+		visible = {#ディシジョンが見える条件
+			tag = ITA
+			has_country_flag = nyn_shop_kaisou
+		}
+		
+		
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		cost = 500
+		days_remove = 1
+		
+		
+		
+		
+		
+		complete_effect = {
+			add_equipment_to_stockpile = {type = convoy_1 amount = 200}
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+
+
+
+
+
+}

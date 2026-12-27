@@ -1,0 +1,351 @@
+
+
+
+
+HoC_AI2 = {#対裏ボスAI
+	enable = {
+		has_global_flag = jnk_shidou
+		has_global_flag = niconico_del
+	}
+	abort = {
+		NOT = { country_exists = CHI }
+		CHI = { is_puppet = yes }
+	}
+	
+	
+	#ホンシャをぶちのめす
+	ai_strategy = {
+		type = invade
+		id = "CHI"			
+		value = 20000
+	}
+
+	
+	#守らせる場所を設定するよ！
+	ai_strategy = {
+		type = protect
+		id = "SOV"			
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = protect
+		id = "RAJ"			
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = protect
+		id = "MEN"			
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = protect
+		id = "MON"			
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = protect
+		id = "MAN"			
+		value = 20000
+	}
+	
+	#戦争させないために仲良くさせるよ！
+	ai_strategy = {
+		type = befriend
+		id = "ENG"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ITA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "SOV"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "TUR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ISR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "RAJ"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "USA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "FRA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "BEL"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "HOL"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "LUX"
+		value = 20000
+	}
+	
+	
+	ai_strategy = {
+		type = befriend
+		id = "POR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "SWI"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "BRA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "CUB"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "MEX"
+		value = 20000
+	}
+	
+	
+
+}
+
+
+
+
+HoC_AI_1 = {#民需建てすぎ死ね
+	enable = {
+		OR = {
+			tag = GER
+			tag = JAP
+			tag = SOV
+			tag = USA
+			tag = ITA
+			tag = BNK
+			tag = BRA
+			tag = PRC
+			tag = ENG
+			tag = CUB
+		}
+	}
+	abort = {
+		always = no
+	}
+	
+	
+	ai_strategy = {
+		type = added_military_to_civilian_factory_ratio
+		value = 30
+	}
+	
+	ai_strategy = {
+		type = dockyard_to_military_factory_ratio
+		value = -5000
+	}
+	
+	ai_strategy = {
+		type = force_build_armies
+		value = 200
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = destroyer
+		value = -800
+	}
+	
+
+
+}
+
+
+
+HoC_AI_2 = {#
+
+
+	enable = {
+		always = yes
+	}
+	abort = {
+		always = no
+	}
+	
+	
+	ai_strategy = {
+		type = pp_spend_priority
+		id = relation
+		value = -5000
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = SIK
+		value = 1000
+	}
+	
+	
+
+
+}
+
+
+HoC_AI_3 = {#
+
+
+	enable = {
+		NOT = { tag = POL }
+	}
+	abort = {
+		date > 1939.12.31
+	}
+	
+	
+	ai_strategy = {
+		type = ignore
+		id = "POL"			
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = ignore_army_incompetence
+		id = "POL"			
+		value = 20000
+	}
+	
+	
+
+
+}
+
+
+
+
+
+
+
+
+
+HoC_AI_keiryouka = {#軽量化AI
+	enable = {
+		has_country_flag = keiryouka_flag
+	}
+	abort = {
+		always = no
+	}
+	
+	
+	ai_strategy = {
+		type = building_target
+		id = arms_factory
+		value = -1000
+	}
+	
+	ai_strategy = {
+		type = building_target
+		id = industrial_complex
+		value = -1000
+	}
+	
+	ai_strategy = {
+		type = building_target
+		id = dockyard
+		value = -1000
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = -100
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = garrison
+		value = -100
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = suppression
+		value = -100
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = -100
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = mountaineers
+		value = -100
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = marines
+		value = -100
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = paratrooper
+		value = -100
+	}
+	
+	
+	
+	
+
+}

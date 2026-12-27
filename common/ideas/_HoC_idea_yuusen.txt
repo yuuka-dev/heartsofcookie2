@@ -1,0 +1,34 @@
+ideas = {
+
+	country = {
+		law = yes
+
+		kabo1 = {
+		
+			picture = kabo1
+			
+			modifier = {
+
+			}
+		}
+		
+		kabo2 = {
+		
+			picture = kabo2
+			
+			modifier = {
+
+			}
+		}
+		
+
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+}

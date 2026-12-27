@@ -1,0 +1,29 @@
+state={
+	id=322
+	name="STATE_322"
+	resources={
+		steel=15 # was: 40
+		aluminium=5 # was: 28
+	}
+
+	history={
+		owner = TIB
+		buildings = {
+			infrastructure = 10
+			industrial_complex = 7
+			arms_factory = 10
+
+		}
+		add_core_of = TIB
+
+	}
+
+	provinces={
+		2010 2093 4994 5011 7926 8068 10755 10918 
+	}
+	manpower=30722000
+	buildings_max_level_factor=1.000
+	state_category=megalopolis2
+	
+	local_supplies=0.0
+}

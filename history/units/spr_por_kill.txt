@@ -1,0 +1,303 @@
+﻿division_template = {
+				name = "怒りの調教師" 
+
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 0 y = 4 }
+					
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 1 y = 3 }
+					infantry = { x = 1 y = 4 }
+					
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					infantry = { x = 2 y = 2 }
+					infantry = { x = 2 y = 3 }
+					infantry = { x = 2 y = 4 }
+					
+					artillery_brigade = { x = 3 y = 0 }
+					artillery_brigade = { x = 3 y = 1 }
+					infantry = { x = 3 y = 2 }
+					infantry = { x = 3 y = 3 }
+				}
+				support = {	
+							}
+			}
+
+units = {
+	division = {
+		name = "怒りの調教師"
+		location = 12070
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3940
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 11798
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 11851
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 6902
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 9877
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 9839
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 9770
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 874
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 6907
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 920
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3725
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 11840
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 11675
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 9686
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 6734
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 12070
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3940
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 11798
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 11851
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 6902
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 9877
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 9839
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 9770
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 874
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 6907
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 920
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3725
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 11840
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 11675
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 9686
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 6734
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+	division = {
+		name = "怒りの調教師"
+		location = 3938
+		division_template = "怒りの調教師"
+		start_experience_factor = 5
+	}
+}

@@ -1,0 +1,116 @@
+﻿add_namespace = new_POR
+
+
+
+
+
+#########なでこがマリな陣営に加盟するか？################
+country_event = {
+	id = new_POR.1
+	title = new_POR.1.t
+	desc = new_POR.1.d
+	picture = GFX_news_event_marina_01
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_POR.1.a
+		ai_chance = { factor = 100}
+			GER = {add_to_faction = POR }
+			news_event = { hours = 1 id = news2.43 }
+		}	
+			
+			
+	option = { # OptionA
+		name = new_POR.1.b
+		ai_chance = { factor = 0 }
+			POR = { country_event = { id = new_POR.2 days = 2 } }
+		}		
+			
+			
+			
+	}
+
+
+country_event = {
+	id = new_POR.2
+	title = new_POR.2.t
+	desc = new_POR.2.d
+	picture = GFX_news_event_marina_01
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_POR.2.a
+		}				
+	}
+
+
+
+
+
+country_event = {
+	id = new_POR.3
+	title = new_POR.3.t
+	desc = new_POR.3.d
+	picture = GFX_news_event_marina_01
+
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = new_POR.3.a
+		ai_chance = { factor = 33}
+			set_popularities = {
+					fascism = 100
+				}
+			set_politics = {				
+				ruling_party = fascism
+				}
+		}	
+
+		
+			
+	option = { # OptionA
+		name = new_POR.3.b
+		ai_chance = { factor = 33}
+			set_popularities = {
+					communism = 100
+				}
+			set_politics = {
+				ruling_party = communism
+				}
+		}
+
+	option = { # OptionA
+		name = new_POR.3.c
+		ai_chance = { factor = 33}
+			set_popularities = {
+				democratic = 100
+			}
+			set_politics = {				
+				ruling_party = democratic
+				}
+		}
+			
+			
+			
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

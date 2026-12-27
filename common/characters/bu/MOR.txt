@@ -1,0 +1,155 @@
+characters = {
+	MOR_HGKM = {
+		name = MOR_HGKM
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MOR/hgkm.dds"
+			}
+			army = {
+				large = "gfx/leaders/MOR/hgkm.dds"
+				small="gfx/interface/ideas/portrait_hgkm.dds"
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			traits = { ikiteru }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = political_advisor
+			idea_token = MOR_HGKM
+			
+			available = {
+			}
+			
+			traits = { compassionate_gentleman army_chief_drill_3 army_chief_morale_3 }
+
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		field_marshal={
+			traits = { defensive_doctrine trait_cautious career_officer }
+			skill = 74
+			attack_skill = 71
+			defense_skill = 70
+			planning_skill = 90
+			logistics_skill = 75
+		}
+		navy_leader={
+			traits = { blockade_runner superior_tactician }
+			skill = 98
+			attack_skill = 98
+			defense_skill = 90
+			maneuvering_skill = 88
+			coordination_skill = 88
+		}
+	}
+	MOR_AKBT = {
+		name = MOR_AKBT
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MOR/akabuta.dds"
+			}
+			army = {
+				large = "gfx/leaders/MOR/akabuta.dds"
+				small="gfx/interface/ideas/portrait_akabuta.dds"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { akabuta }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = air_chief
+			idea_token = MOR_AKBT
+			
+			available = {
+			}
+			
+			traits = { air_naval_strike_2 air_air_superiority_2 }
+
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			traits = { hill_fighter }
+			skill = 68
+			attack_skill = 67
+			defense_skill = 65
+			planning_skill = 64
+			logistics_skill = 61
+		}
+	}
+	MOR_SRBT = {
+		name = MOR_SRBT
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MOR/sirobuta.dds"
+			}
+			army = {
+				large = "gfx/leaders/MOR/sirobuta.dds"
+				small="gfx/interface/ideas/portrait_shirobuta.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { serusio }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		
+		advisor={
+			slot = navy_chief
+			idea_token = MOR_SRBT
+			
+			available = {
+			}
+			
+			traits = { navy_chief_commerce_raiding_2 navy_chief_decisive_battle_2 }
+
+			ai_will_do  = {
+				factor  = 15.000
+			}
+		}
+		
+		corps_commander={
+			traits = { hill_fighter }
+			skill = 65
+			attack_skill = 60
+			defense_skill = 62
+			planning_skill = 62
+			logistics_skill = 64
+		}
+	}
+	MOR_WANWAN = {
+		name = MOR_WANWAN
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MOR/wanwan.dds"
+			}
+			army = {
+				large = "gfx/leaders/MOR/wanwan.dds"
+				small="gfx/interface/ideas/portrait_wanwan.dds"
+			}
+		}
+		
+		corps_commander={
+			traits = { trait_cautious armor_officer }
+			skill = 67
+			attack_skill = 71
+			defense_skill = 70
+			planning_skill = 58
+			logistics_skill = 60
+		}
+	}
+}
+	

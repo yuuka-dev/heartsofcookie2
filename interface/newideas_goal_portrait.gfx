@@ -1,0 +1,3178 @@
+spriteTypes = {	
+
+
+
+
+	spriteType = {
+		name = "GFX_idea_kahun"
+		texturefile = "gfx/interface/ideas/idea_kahun.dds"
+	}
+
+	### new tfv nat spirit icons
+	
+	####ここから追加
+	spriteType = {
+		name = "GFX_idea_happy_kiss"
+		texturefile = "gfx/interface/ideas/happy_kiss.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_papet_stalin"
+		texturefile = "gfx/interface/ideas/Portrait_Soviet_Joseph_Stalin.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_alison_life1"
+		texturefile = "gfx/interface/ideas/idea_generic_communist_army.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_alison_life2"
+		texturefile = "gfx/interface/ideas/idea_generic_communist_army.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_italy_poseidon"
+		texturefile = "gfx/interface/ideas/generic_navy_bonus.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_SWI_boss"
+		texturefile = "gfx/interface/ideas/idea_all_adults_serve.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_tis"
+		texturefile = "gfx/interface/ideas/tis.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_biim_idea"
+		texturefile = "gfx/interface/ideas/biim_idea.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_biim_idea2"
+		texturefile = "gfx/interface/ideas/biim_idea2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_biim_idea3"
+		texturefile = "gfx/interface/ideas/biim_idea3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_biim_idea4"
+		texturefile = "gfx/interface/ideas/biim_idea4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_biim_idea5"
+		texturefile = "gfx/interface/ideas/biim_idea5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_nyn"
+		texturefile = "gfx/interface/ideas/nyn.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_itten"
+		texturefile = "gfx/interface/ideas/itten.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ittenudk"
+		texturefile = "gfx/interface/ideas/ittenudk.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ittenalc"
+		texturefile = "gfx/interface/ideas/ittenalc.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ittenjpn"
+		texturefile = "gfx/interface/ideas/ittenjpn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ittensov"
+		texturefile = "gfx/interface/ideas/ittensov.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_itteneng"
+		texturefile = "gfx/interface/ideas/itteneng.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ittenusa"
+		texturefile = "gfx/interface/ideas/ittenusa.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ittenfra"
+		texturefile = "gfx/interface/ideas/ittenfra.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ittenbra"
+		texturefile = "gfx/interface/ideas/ittenbra.dds"
+	}
+	
+	
+	spriteType = {
+		name = "GFX_idea_alcboss"
+		texturefile = "gfx/interface/ideas/alcboss.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_marisa"
+		texturefile = "gfx/interface/ideas/marisa.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_moriya"
+		texturefile = "gfx/interface/ideas/moriya.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ixabata"
+		texturefile = "gfx/interface/ideas/ixabata.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_pnk"
+		texturefile = "gfx/interface/ideas/pnk.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ndknuka"
+		texturefile = "gfx/interface/ideas/ndknuka.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_melt"
+		texturefile = "gfx/interface/ideas/melt.dds"
+	}spriteType = {
+		name = "GFX_idea_melt2"
+		texturefile = "gfx/interface/ideas/melt2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_astkidea"
+		texturefile = "gfx/interface/ideas/astkidea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_niku"
+		texturefile = "gfx/interface/ideas/niku.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_alison"
+		texturefile = "gfx/interface/ideas/alison.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_alison2"
+		texturefile = "gfx/interface/ideas/alison2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_alison3"
+		texturefile = "gfx/interface/ideas/alison3.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_syamu1"
+		texturefile = "gfx/interface/ideas/syamu1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_syamu2"
+		texturefile = "gfx/interface/ideas/syamu2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_syamu3"
+		texturefile = "gfx/interface/ideas/syamu3.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ymn1"
+		texturefile = "gfx/interface/ideas/ymn1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ymn2"
+		texturefile = "gfx/interface/ideas/ymn2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_koumakan"
+		texturefile = "gfx/interface/ideas/koumakan.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ika"
+		texturefile = "gfx/interface/ideas/ika.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_houkou"
+		texturefile = "gfx/interface/ideas/houkou.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_tsuyoshi"
+		texturefile = "gfx/interface/ideas/tsuyoshi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_nippe"
+		texturefile = "gfx/interface/ideas/nippe.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_bbstar"
+		texturefile = "gfx/interface/ideas/bbstar.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hsihtr"
+		texturefile = "gfx/interface/ideas/idea_portraithsi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_gunhsi"
+		texturefile = "gfx/interface/ideas/gunhsi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_mtlhsi"
+		texturefile = "gfx/interface/ideas/mtlhsi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hsiwo"
+		texturefile = "gfx/interface/ideas/hsiwo.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_alccosed"
+		texturefile = "gfx/interface/ideas/alccosed.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_pclclo"
+		texturefile = "gfx/interface/ideas/pclclo.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_9ban"
+		texturefile = "gfx/interface/ideas/9ban.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_huwahuwa"
+		texturefile = "gfx/interface/ideas/huwahuwa.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_yuyuko"
+		texturefile = "gfx/interface/ideas/yuyuko.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_fruit_orange"
+		texturefile = "gfx/interface/ideas/fruit_orange.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_kmrst"
+		texturefile = "gfx/interface/ideas/kmrst.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ernst"
+		texturefile = "gfx/interface/ideas/ernst.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_alc_btl"
+		texturefile = "gfx/interface/ideas/alc_btl.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_animal"
+		texturefile = "gfx/interface/ideas/animal.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_jyouro"
+		texturefile = "gfx/interface/ideas/jyouro.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_bme"
+		texturefile = "gfx/interface/ideas/bme.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_newsol"
+		texturefile = "gfx/interface/ideas/newsol.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_nonke"
+		texturefile = "gfx/interface/ideas/nonke.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ymnst"
+		texturefile = "gfx/interface/ideas/ymnst.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_okaruto"
+		texturefile = "gfx/interface/ideas/okaruto.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_kmrpower"
+		texturefile = "gfx/interface/ideas/kmrpower.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ndkmanpower"
+		texturefile = "gfx/interface/ideas/ndkmanpower.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_idea_icgking"
+		texturefile = "gfx/interface/ideas/idea_icgking.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_kill_master"
+		texturefile = "gfx/interface/ideas/kill_master.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ger_sup"
+		texturefile = "gfx/interface/ideas/ger_sup.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sov_sup"
+		texturefile = "gfx/interface/ideas/sov_sup.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_eng_sup"
+		texturefile = "gfx/interface/ideas/eng_sup.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_peoples_army"
+		texturefile = "gfx/interface/ideas/idea_peoples_army.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_grand_assault"
+		texturefile = "gfx/interface/ideas/idea_grand_assault.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_guerilla_warfare"
+		texturefile = "gfx/interface/ideas/idea_guerilla_warfare.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_idea_bnkrg"
+		texturefile = "gfx/interface/ideas/idea_bnkrg.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_state_shintoism2"
+		texturefile = "gfx/interface/ideas/state_shintoism2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_modern_blitzkrieg"
+		texturefile = "gfx/interface/ideas/idea_modern_blitzkrieg.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_kampfgruppe"
+		texturefile = "gfx/interface/ideas/kampfgruppe.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_concentrated_industry5"
+		texturefile = "gfx/interface/ideas/concentrated_industry5.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_nisenyn"
+		texturefile = "gfx/interface/ideas/nisenyn.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_heiten"
+		texturefile = "gfx/interface/ideas/heiten.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_van"
+		texturefile = "gfx/interface/ideas/van.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_udk_yousei"
+		texturefile = "gfx/interface/ideas/udk_yousei.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_imariari"
+		texturefile = "gfx/interface/ideas/imariari.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_van"
+		texturefile = "gfx/interface/ideas/van.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_GERmz"
+		texturefile = "gfx/interface/ideas/GERmz.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_GERazs"
+		texturefile = "gfx/interface/ideas/GERazs.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_breakthrough_priority"
+		texturefile = "gfx/interface/ideas/breakthrough_priority.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_attritional_containment"
+		texturefile = "gfx/interface/ideas/attritional_containment.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_deep_operations"
+		texturefile = "gfx/interface/ideas/deep_operations.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_direct_ground_support"
+		texturefile = "gfx/interface/ideas/direct_ground_support.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_grand_assault"
+		texturefile = "gfx/interface/ideas/grand_assault.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_infantry_offensive"
+		texturefile = "gfx/interface/ideas/infantry_offensive.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_trench_warfare"
+		texturefile = "gfx/interface/ideas/trench_warfare.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_infiltration_in_depth"
+		texturefile = "gfx/interface/ideas/infiltration_in_depth.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_alc_2"
+		texturefile = "gfx/interface/ideas/alc_2.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_nabe1"
+		texturefile = "gfx/interface/ideas/nabe1.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_nabe2"
+		texturefile = "gfx/interface/ideas/nabe2.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_mgyu"
+		texturefile = "gfx/interface/ideas/mgyu.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_tis2"
+		texturefile = "gfx/interface/ideas/tis2.dds"
+		}	
+	spriteType = {
+		name = "GFX_idea_betonamu"
+		texturefile = "gfx/interface/ideas/betonamu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_POL_boss"
+		texturefile = "gfx/interface/ideas/POL_boss.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_POL_enemydown"
+		texturefile = "gfx/interface/ideas/POL_enemydown.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_POL_enemychage"
+		texturefile = "gfx/interface/ideas/POL_enemychage.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_kowaiyukuri"
+		texturefile = "gfx/interface/ideas/kowaiyukuri.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_rikkyoutorai"
+		texturefile = "gfx/interface/ideas/rikkyoutorai.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_seigyobou"
+		texturefile = "gfx/interface/ideas/seigyobou.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_chusha"
+		texturefile = "gfx/interface/ideas/chusha.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_chusha_dty"
+		texturefile = "gfx/interface/ideas/chusha_dty.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_mukou"
+		texturefile = "gfx/interface/ideas/mukou.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_cristal"
+		texturefile = "gfx/interface/ideas/cristal.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hrn_1"
+		texturefile = "gfx/interface/ideas/idea_hrn_1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_kbtit_1"
+		texturefile = "gfx/interface/ideas/idea_kbtit_1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_kazamidori"
+		texturefile = "gfx/interface/ideas/idea_kazamidori.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_jyunko"
+		texturefile = "gfx/interface/ideas/idea_jyunko.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_jyunko2"
+		texturefile = "gfx/interface/ideas/idea_jyunko2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_jyunko3"
+		texturefile = "gfx/interface/ideas/idea_jyunko3.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_jyunko4"
+		texturefile = "gfx/interface/ideas/idea_jyunko4.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ri_outa1"
+		texturefile = "gfx/interface/ideas/idea_ri_outa1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ri_outa2"
+		texturefile = "gfx/interface/ideas/idea_ri_outa2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ri_outa3"
+		texturefile = "gfx/interface/ideas/idea_ri_outa3.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hksm"
+		texturefile = "gfx/interface/ideas/idea_hksm.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_pol_nuke_inyume"
+		texturefile = "gfx/interface/ideas/pol_nuke_inyume.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_valentine"
+		texturefile = "gfx/interface/ideas/idea_valentine.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_tur_kami"
+		texturefile = "gfx/interface/ideas/idea_tur_kami.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_tur_kuzu"
+		texturefile = "gfx/interface/ideas/idea_tur_kuzu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_shigeki"
+		texturefile = "gfx/interface/ideas/idea_shigeki.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bnkrg_1"
+		texturefile = "gfx/interface/ideas/idea_bnkrg_1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kouken1"
+		texturefile = "gfx/interface/ideas/idea_kouken1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kouken2"
+		texturefile = "gfx/interface/ideas/idea_kouken2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kouken3"
+		texturefile = "gfx/interface/ideas/idea_kouken3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kouken4"
+		texturefile = "gfx/interface/ideas/idea_kouken4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kouken5"
+		texturefile = "gfx/interface/ideas/idea_kouken5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kouken6"
+		texturefile = "gfx/interface/ideas/idea_kouken6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kouken7"
+		texturefile = "gfx/interface/ideas/idea_kouken7.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kouken8"
+		texturefile = "gfx/interface/ideas/idea_kouken8.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kouken9"
+		texturefile = "gfx/interface/ideas/idea_kouken9.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kouken10"
+		texturefile = "gfx/interface/ideas/idea_kouken10.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kouken5"
+		texturefile = "gfx/interface/ideas/idea_kouken5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_szkill"
+		texturefile = "gfx/interface/ideas/idea_szkill.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_weapon_no"
+		texturefile = "gfx/interface/ideas/idea_weapon_no.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_cookie_m"
+		texturefile = "gfx/interface/ideas/idea_cookie_m.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_joker_st"
+		texturefile = "gfx/interface/ideas/joker_st.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_sz_st"
+		texturefile = "gfx/interface/ideas/sz_st.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_mahoujin"
+		texturefile = "gfx/interface/ideas/idea_mahoujin.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_mahoujin2"
+		texturefile = "gfx/interface/ideas/idea_mahoujin2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_shigemi"
+		texturefile = "gfx/interface/ideas/shigemi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_gingamari"
+		texturefile = "gfx/interface/ideas/idea_gingamari.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_moon_inyume"
+		texturefile = "gfx/interface/ideas/idea_moon_inyume.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_sun_inyume"
+		texturefile = "gfx/interface/ideas/idea_sun_inyume.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_carrier_battlegroups"
+		texturefile = "gfx/interface/ideas/carrier_battlegroups.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_akuma"
+		texturefile = "gfx/interface/ideas/idea_akuma.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_manse"
+		texturefile = "gfx/interface/ideas/idea_manse.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_hae"
+		texturefile = "gfx/interface/ideas/idea_hae.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bed"
+		texturefile = "gfx/interface/ideas/idea_bed.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_yamada"
+		texturefile = "gfx/interface/ideas/idea_yamada.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kansai"
+		texturefile = "gfx/interface/ideas/idea_kansai.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_horie"
+		texturefile = "gfx/interface/ideas/idea_horie.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_gomi"
+		texturefile = "gfx/interface/ideas/idea_gomi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_udojun"
+		texturefile = "gfx/interface/ideas/idea_udojun.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_hent"
+		texturefile = "gfx/interface/ideas/idea_hent.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_hent2"
+		texturefile = "gfx/interface/ideas/idea_hent2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_peace"
+		texturefile = "gfx/interface/ideas/idea_peace.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_peace2"
+		texturefile = "gfx/interface/ideas/idea_peace2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bom"
+		texturefile = "gfx/interface/ideas/idea_bom.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_toire"
+		texturefile = "gfx/interface/ideas/idea_toire.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_mutagutisyugi"
+		texturefile = "gfx/interface/ideas/idea_mutagutisyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_outrange"
+		texturefile = "gfx/interface/ideas/idea_outrange.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_powersyugi"
+		texturefile = "gfx/interface/ideas/idea_powersyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_koukuusyugi"
+		texturefile = "gfx/interface/ideas/idea_koukuusyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_syousuusyugi"
+		texturefile = "gfx/interface/ideas/idea_syousuusyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_tairyousyugi"
+		texturefile = "gfx/interface/ideas/idea_tairyousyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_tokusyusyugi"
+		texturefile = "gfx/interface/ideas/idea_tokusyusyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_gerirasyugi"
+		texturefile = "gfx/interface/ideas/idea_gerirasyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_killzonesyugi"
+		texturefile = "gfx/interface/ideas/idea_killzonesyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_rikujyousyugi"
+		texturefile = "gfx/interface/ideas/idea_rikujyousyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kaijyousyugi"
+		texturefile = "gfx/interface/ideas/idea_kaijyousyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_totugekisyugi"
+		texturefile = "gfx/interface/ideas/idea_totugekisyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_mamorisyugi"
+		texturefile = "gfx/interface/ideas/idea_mamorisyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_mahou1"
+		texturefile = "gfx/interface/ideas/idea_mahou1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_mahou2"
+		texturefile = "gfx/interface/ideas/idea_mahou2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_mahou3"
+		texturefile = "gfx/interface/ideas/idea_mahou3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_mahou4"
+		texturefile = "gfx/interface/ideas/idea_mahou4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_gasusyugi"
+		texturefile = "gfx/interface/ideas/idea_gasusyugi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_housin"
+		texturefile = "gfx/interface/ideas/idea_housin.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_taiyou"
+		texturefile = "gfx/interface/ideas/idea_taiyou.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_yogaframe"
+		texturefile = "gfx/interface/ideas/idea_yogaframe.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_midoriganai"
+		texturefile = "gfx/interface/ideas/idea_midoriganai.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_blackhsi"
+		texturefile = "gfx/interface/ideas/idea_blackhsi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_okina"
+		texturefile = "gfx/interface/ideas/idea_okina.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kabo1"
+		texturefile = "gfx/interface/ideas/idea_kabo1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kabo2"
+		texturefile = "gfx/interface/ideas/idea_kabo2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_nenagashi"
+		texturefile = "gfx/interface/ideas/idea_nenagashi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_iwananaikaku"
+		texturefile = "gfx/interface/ideas/idea_iwananaikaku.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_nor1"
+		texturefile = "gfx/interface/ideas/idea_nor1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_tib1"
+		texturefile = "gfx/interface/ideas/idea_tib1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_syuukyou_katsudou"
+		texturefile = "gfx/interface/ideas/idea_syuukyou_katsudou.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bilibili1"
+		texturefile = "gfx/interface/ideas/idea_bilibili1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bilibili2"
+		texturefile = "gfx/interface/ideas/idea_bilibili2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bilibili3"
+		texturefile = "gfx/interface/ideas/idea_bilibili3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_jikomujyun_manpower"
+		texturefile = "gfx/interface/ideas/idea_jikomujyun_manpower.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_jkm_1"
+		texturefile = "gfx/interface/ideas/idea_jkm_1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_jkm_2"
+		texturefile = "gfx/interface/ideas/idea_jkm_2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_jkm_3"
+		texturefile = "gfx/interface/ideas/idea_jkm_3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_hzn_st"
+		texturefile = "gfx/interface/ideas/idea_hzn_st.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_alctis_st"
+		texturefile = "gfx/interface/ideas/idea_alctis_st.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_mask"
+		texturefile = "gfx/interface/ideas/idea_mask.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_karintou"
+		texturefile = "gfx/interface/ideas/idea_karintou.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_hsk"
+		texturefile = "gfx/interface/ideas/idea_hsk.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_taiyaki"
+		texturefile = "gfx/interface/ideas/idea_taiyaki.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_gorugon"
+		texturefile = "gfx/interface/ideas/idea_gorugon.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_den_1"
+		texturefile = "gfx/interface/ideas/idea_den_1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_akugyaku"
+		texturefile = "gfx/interface/ideas/idea_akugyaku.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kaigun1"
+		texturefile = "gfx/interface/ideas/idea_kaigun1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kaigun2"
+		texturefile = "gfx/interface/ideas/idea_kaigun2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kaigun3"
+		texturefile = "gfx/interface/ideas/idea_kaigun3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kaigun4"
+		texturefile = "gfx/interface/ideas/idea_kaigun4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kaigun5"
+		texturefile = "gfx/interface/ideas/idea_kaigun5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kaigun6"
+		texturefile = "gfx/interface/ideas/idea_kaigun6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kuugun1"
+		texturefile = "gfx/interface/ideas/idea_kuugun1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kuugun2"
+		texturefile = "gfx/interface/ideas/idea_kuugun2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kuugun3"
+		texturefile = "gfx/interface/ideas/idea_kuugun3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kuugun4"
+		texturefile = "gfx/interface/ideas/idea_kuugun4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kuugun5"
+		texturefile = "gfx/interface/ideas/idea_kuugun5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_kuugun6"
+		texturefile = "gfx/interface/ideas/idea_kuugun6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_soudayo"
+		texturefile = "gfx/interface/ideas/idea_soudayo.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_gedou"
+		texturefile = "gfx/interface/ideas/idea_gedou.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_mogura"
+		texturefile = "gfx/interface/ideas/idea_mogura.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_rrm"
+		texturefile = "gfx/interface/ideas/idea_rrm.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_gyuunyuu"
+		texturefile = "gfx/interface/ideas/idea_gyuunyuu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_batmn_joker"
+		texturefile = "gfx/interface/ideas/idea_batmn_joker.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_shigemi"
+		texturefile = "gfx/interface/ideas/idea_shigemi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_annyui"
+		texturefile = "gfx/interface/ideas/idea_annyui.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_yukipo"
+		texturefile = "gfx/interface/ideas/idea_yukipo.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_batmn_joker2"
+		texturefile = "gfx/interface/ideas/idea_batmn_joker2.dds"
+	}
+	
+	
+	######
+	
+	spriteType = {
+		name = "GFX_idea_buki1"
+		texturefile = "gfx/interface/ideas/idea_buki1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_buki2"
+		texturefile = "gfx/interface/ideas/idea_buki2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_buki3"
+		texturefile = "gfx/interface/ideas/idea_buki3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_buki4"
+		texturefile = "gfx/interface/ideas/idea_buki4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_buki5"
+		texturefile = "gfx/interface/ideas/idea_buki5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_buki6"
+		texturefile = "gfx/interface/ideas/idea_buki6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_buki7"
+		texturefile = "gfx/interface/ideas/idea_buki7.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_buki8"
+		texturefile = "gfx/interface/ideas/idea_buki8.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_buki9"
+		texturefile = "gfx/interface/ideas/idea_buki9.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_buki10"
+		texturefile = "gfx/interface/ideas/idea_buki10.dds"
+	}
+	
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_idea_kiken"
+		texturefile = "gfx//interface//HoCAnime//idea_kiken.dds"
+		noOfFrames = 30
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_idea_zehhutyou"
+		texturefile = "gfx//interface//HoCAnime//idea_zehhutyou.dds"
+		noOfFrames = 5
+		animation_rate_fps = 5
+		looping = yes
+		play_on_show = yes
+		pause_on_loop = 0.0
+		allwaystransparent = no
+		effectFile = "gfx/FX/buttonstate_blendframes.lua"
+	}
+	
+	
+	#####
+	
+	
+	spriteType = {
+		name = "GFX_idea_bougu1"
+		texturefile = "gfx/interface/ideas/idea_bougu1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bougu2"
+		texturefile = "gfx/interface/ideas/idea_bougu2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bougu3"
+		texturefile = "gfx/interface/ideas/idea_bougu3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bougu4"
+		texturefile = "gfx/interface/ideas/idea_bougu4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bougu5"
+		texturefile = "gfx/interface/ideas/idea_bougu5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bougu6"
+		texturefile = "gfx/interface/ideas/idea_bougu6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bougu7"
+		texturefile = "gfx/interface/ideas/idea_bougu7.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bougu8"
+		texturefile = "gfx/interface/ideas/idea_bougu8.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bougu9"
+		texturefile = "gfx/interface/ideas/idea_bougu9.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bougu10"
+		texturefile = "gfx/interface/ideas/idea_bougu10.dds"
+	}
+	
+	
+	
+	
+	#####
+	
+	
+	spriteType = {
+		name = "GFX_idea_axe1"
+		texturefile = "gfx/interface/ideas/idea_axe1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_axe2"
+		texturefile = "gfx/interface/ideas/idea_axe2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_axe3"
+		texturefile = "gfx/interface/ideas/idea_axe3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_axe4"
+		texturefile = "gfx/interface/ideas/idea_axe4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_axe5"
+		texturefile = "gfx/interface/ideas/idea_axe5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_axe6"
+		texturefile = "gfx/interface/ideas/idea_axe6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_axe7"
+		texturefile = "gfx/interface/ideas/idea_axe7.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_axe8"
+		texturefile = "gfx/interface/ideas/idea_axe8.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_axe9"
+		texturefile = "gfx/interface/ideas/idea_axe9.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_axe10"
+		texturefile = "gfx/interface/ideas/idea_axe10.dds"
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_idea_nynshop_buki"
+		texturefile = "gfx/interface/ideas/idea_nynshop_buki.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_nynshop_bougu"
+		texturefile = "gfx/interface/ideas/idea_nynshop_bougu.dds"
+	}
+	
+	
+	
+	##########################################
+	spriteType = {
+		name = "GFX_idea_portrait_aik"
+		texturefile = "gfx/interface/ideas/portrait_aik.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_azs"
+		texturefile = "gfx/interface/ideas/portrait_azs.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_hzn"
+		texturefile = "gfx/interface/ideas/portrait_hzn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_jgn"
+		texturefile = "gfx/interface/ideas/portrait_jgn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_kmr"
+		texturefile = "gfx/interface/ideas/portrait_kmr.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_kzy"
+		texturefile = "gfx/interface/ideas/portrait_kzy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_mgr"
+		texturefile = "gfx/interface/ideas/portrait_mgr.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_mur"
+		texturefile = "gfx/interface/ideas/portrait_mur.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_mz"
+		texturefile = "gfx/interface/ideas/portrait_mz.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_nise"
+		texturefile = "gfx/interface/ideas/portrait_nise.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_ri"
+		texturefile = "gfx/interface/ideas/portrait_ri.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_rn"
+		texturefile = "gfx/interface/ideas/portrait_rn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_rrm"
+		texturefile = "gfx/interface/ideas/portrait_rrm.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_sudou"
+		texturefile = "gfx/interface/ideas/portrait_sudou.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_tis"
+		texturefile = "gfx/interface/ideas/portrait_tis.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_van"
+		texturefile = "gfx/interface/ideas/portrait_van.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_icg"
+		texturefile = "gfx/interface/ideas/portrait_icg.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_nyn"
+		texturefile = "gfx/interface/ideas/portrait_nyn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_skrnbu"
+		texturefile = "gfx/interface/ideas/portrait_skrnbu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_snnn"
+		texturefile = "gfx/interface/ideas/portrait_snnn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_srmy"
+		texturefile = "gfx/interface/ideas/portrait_srmy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_ru"
+		texturefile = "gfx/interface/ideas/portrait_ru.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_mrr"
+		texturefile = "gfx/interface/ideas/portrait_mrr.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_krkntn"
+		texturefile = "gfx/interface/ideas/portrait_krkntn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_annyui"
+		texturefile = "gfx/interface/ideas/portrait_annyui.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_btr"
+		texturefile = "gfx/interface/ideas/portrait_btr.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_sbt"
+		texturefile = "gfx/interface/ideas/portrait_sbt.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_seina"
+		texturefile = "gfx/interface/ideas/portrait_seina.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_aknm"
+		texturefile = "gfx/interface/ideas/portrait_aknm.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_osni"
+		texturefile = "gfx/interface/ideas/portrait_osni.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_ssrhm"
+		texturefile = "gfx/interface/ideas/portrait_ssrhm.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_hykt2"
+		texturefile = "gfx/interface/ideas/portrait_hykt2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_tyouhykt"
+		texturefile = "gfx/interface/ideas/portrait_tyouhykt.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_wrgt"
+		texturefile = "gfx/interface/ideas/portrait_wrgt.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_alc"
+		texturefile = "gfx/interface/ideas/portrait_alc.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_joker"
+		texturefile = "gfx/interface/ideas/portrait_joker.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_sww"
+		texturefile = "gfx/interface/ideas/portrait_sww.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_sne"
+		texturefile = "gfx/interface/ideas/portrait_sne.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_knk"
+		texturefile = "gfx/interface/ideas/portrait_knk.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_alison"
+		texturefile = "gfx/interface/ideas/portrait_alison.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_nsdr"
+		texturefile = "gfx/interface/ideas/portrait_nsdr.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_ytr"
+		texturefile = "gfx/interface/ideas/portrait_ytr.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_udk"
+		texturefile = "gfx/interface/ideas/portrait_udk.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_hsi"
+		texturefile = "gfx/interface/ideas/portrait_hsi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_ymn"
+		texturefile = "gfx/interface/ideas/portrait_ymn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_komugiko"
+		texturefile = "gfx/interface/ideas/portrait_komugiko.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_gyuunyuu"
+		texturefile = "gfx/interface/ideas/portrait_gyuunyuu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_kmc"
+		texturefile = "gfx/interface/ideas/portrait_kmc.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_bnkrg"
+		texturefile = "gfx/interface/ideas/portrait_bnkrg.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_dpsr"
+		texturefile = "gfx/interface/ideas/portrait_dpsr.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_amra"
+		texturefile = "gfx/interface/ideas/portrait_amra.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_sz"
+		texturefile = "gfx/interface/ideas/portrait_sz.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_rrn"
+		texturefile = "gfx/interface/ideas/portrait_rrn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_mrn"
+		texturefile = "gfx/interface/ideas/portrait_mrn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_shinki"
+		texturefile = "gfx/interface/ideas/portrait_shinki.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_vvan"
+		texturefile = "gfx/interface/ideas/portrait_vvan.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_biim"
+		texturefile = "gfx/interface/ideas/portrait_biim.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_szk"
+		texturefile = "gfx/interface/ideas/portrait_szk.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_trnk"
+		texturefile = "gfx/interface/ideas/portrait_trnk.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_yzy"
+		texturefile = "gfx/interface/ideas/portrait_yzy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_haga"
+		texturefile = "gfx/interface/ideas/portrait_haga.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_msta"
+		texturefile = "gfx/interface/ideas/portrait_msta.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_kofji"
+		texturefile = "gfx/interface/ideas/portrait_kofji.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_web"
+		texturefile = "gfx/interface/ideas/portrait_web.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_maru"
+		texturefile = "gfx/interface/ideas/portrait_maru.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_hit"
+		texturefile = "gfx/interface/ideas/portrait_hit.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_sta"
+		texturefile = "gfx/interface/ideas/portrait_sta.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_yaju"
+		texturefile = "gfx/interface/ideas/portrait_yaju.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_mrn2"
+		texturefile = "gfx/interface/ideas/portrait_mrn2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_knn"
+		texturefile = "gfx/interface/ideas/portrait_knn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_tnok"
+		texturefile = "gfx/interface/ideas/portrait_tnok.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_tkd"
+		texturefile = "gfx/interface/ideas/portrait_tkd.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_inigi"
+		texturefile = "gfx/interface/ideas/portrait_inigi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_dotinpira"
+		texturefile = "gfx/interface/ideas/portrait_dotinpira.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_kuso"
+		texturefile = "gfx/interface/ideas/portrait_kuso.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_kusomusume"
+		texturefile = "gfx/interface/ideas/portrait_kusomusume.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_uto"
+		texturefile = "gfx/interface/ideas/portrait_uto.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_junpei"
+		texturefile = "gfx/interface/ideas/portrait_junpei.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_hrtor"
+		texturefile = "gfx/interface/ideas/portrait_hrtor.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_gjin"
+		texturefile = "gfx/interface/ideas/portrait_gjin.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_hide"
+		texturefile = "gfx/interface/ideas/portrait_hide.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_skr"
+		texturefile = "gfx/interface/ideas/portrait_skr.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_tdn"
+		texturefile = "gfx/interface/ideas/portrait_tdn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_db"
+		texturefile = "gfx/interface/ideas/portrait_db.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_htn"
+		texturefile = "gfx/interface/ideas/portrait_htn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_akys"
+		texturefile = "gfx/interface/ideas/portrait_akys.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_4003"
+		texturefile = "gfx/interface/ideas/portrait_4003.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_niku"
+		texturefile = "gfx/interface/ideas/portrait_niku.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_hgkm"
+		texturefile = "gfx/interface/ideas/portrait_hgkm.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_akabuta"
+		texturefile = "gfx/interface/ideas/portrait_akabuta.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_shirobuta"
+		texturefile = "gfx/interface/ideas/portrait_shirobuta.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_ryuga"
+		texturefile = "gfx/interface/ideas/portrait_ryuga.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_tknut"
+		texturefile = "gfx/interface/ideas/portrait_tknut.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_kim"
+		texturefile = "gfx/interface/ideas/portrait_kim.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_syouwa"
+		texturefile = "gfx/interface/ideas/portrait_syouwa.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_tanaka"
+		texturefile = "gfx/interface/ideas/portrait_tanaka.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_ixa"
+		texturefile = "gfx/interface/ideas/portrait_ixa.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_rboil"
+		texturefile = "gfx/interface/ideas/portrait_rboil.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_yajutt"
+		texturefile = "gfx/interface/ideas/portrait_yajutt.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_snj"
+		texturefile = "gfx/interface/ideas/portrait_snj.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_snjotut"
+		texturefile = "gfx/interface/ideas/portrait_snjotut.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_pnk"
+		texturefile = "gfx/interface/ideas/portrait_pnk.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_syabura"
+		texturefile = "gfx/interface/ideas/portrait_syabura.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_mrkm"
+		texturefile = "gfx/interface/ideas/portrait_mrkm.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_ondisk"
+		texturefile = "gfx/interface/ideas/portrait_ondisk.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_gt"
+		texturefile = "gfx/interface/ideas/portrait_gt.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_mnr"
+		texturefile = "gfx/interface/ideas/portrait_mnr.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_yusk"
+		texturefile = "gfx/interface/ideas/portrait_yusk.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_roman"
+		texturefile = "gfx/interface/ideas/portrait_roman.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_ton"
+		texturefile = "gfx/interface/ideas/portrait_ton.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_badmn"
+		texturefile = "gfx/interface/ideas/portrait_ton.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_drvs"
+		texturefile = "gfx/interface/ideas/portrait_drvs.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_knsi"
+		texturefile = "gfx/interface/ideas/portrait_knsi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_jony"
+		texturefile = "gfx/interface/ideas/portrait_jony.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_fmrim"
+		texturefile = "gfx/interface/ideas/portrait_fmrim.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_gr"
+		texturefile = "gfx/interface/ideas/portrait_gr.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_momoko"
+		texturefile = "gfx/interface/ideas/portrait_momoko.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_riranyoukyuu"
+		texturefile = "gfx/interface/ideas/portrait_riranyoukyuu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_siririsaikyou"
+		texturefile = "gfx/interface/ideas/portrait_siririsaikyou.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_syunga"
+		texturefile = "gfx/interface/ideas/portrait_syunga.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_rudel"
+		texturefile = "gfx/interface/ideas/portrait_rudel.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_remmuh"
+		texturefile = "gfx/interface/ideas/portrait_remmuh.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_aniki"
+		texturefile = "gfx/interface/ideas/portrait_aniki.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_yukari"
+		texturefile = "gfx/interface/ideas/portrait_yukari.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_finhae"
+		texturefile = "gfx/interface/ideas/portrait_finhae.dds"
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_idea_portrait_spy"
+		texturefile = "gfx/interface/ideas/portrait_spy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_portrait_spy_2"
+		texturefile = "gfx/interface/ideas/portrait_spy.dds"
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	############
+	spriteType = {
+		name = "GFX_idea_slot_cookie_idea"
+		texturefile = "gfx/interface/idea_slot_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_slot_cookie_idea2"
+		texturefile = "gfx/interface/idea_slot_political_advisor.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_slot_cookie_idea3"
+		texturefile = "gfx/interface/idea_slot_high_command.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_slot_cookiemanpower"
+		texturefile = "gfx/interface/cookiemanpower.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_slot_buki_idea_tag"
+		texturefile = "gfx/interface/idea_buki.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_slot_bougu_idea_tag"
+		texturefile = "gfx/interface/idea_bougu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_slot_axe_idea_tag"
+		texturefile = "gfx/interface/idea_axe.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_slot_hohei_idea"
+		texturefile = "gfx/interface/idea_hohei.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_slot_sensya_idea"
+		texturefile = "gfx/interface/idea_sensya.dds"
+	}
+	#spriteType = {
+	#	name = "GFX_idea_slot_ex_unit_idea"
+	#	texturefile = "gfx/interface/idea_ex_unit.dds"
+	#}
+	#######
+	#				アイデア兵科画像
+	spriteType = {
+		name = "GFX_idea_redcoat"
+		texturefile = "gfx/interface/ideas/redcoat.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_1"
+		texturefile = "gfx/interface/ideas/hohei_1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_2"
+		texturefile = "gfx/interface/ideas/hohei_2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_3"
+		texturefile = "gfx/interface/ideas/hohei_3.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_4"
+		texturefile = "gfx/interface/ideas/hohei_4.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_5"
+		texturefile = "gfx/interface/ideas/hohei_5.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_6"
+		texturefile = "gfx/interface/ideas/hohei_6.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_7"
+		texturefile = "gfx/interface/ideas/hohei_7.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_8"
+		texturefile = "gfx/interface/ideas/hohei_8.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_9"
+		texturefile = "gfx/interface/ideas/hohei_9.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_10"
+		texturefile = "gfx/interface/ideas/hohei_10.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_11"
+		texturefile = "gfx/interface/ideas/hohei_11.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_hohei_12"
+		texturefile = "gfx/interface/ideas/hohei_12.dds"
+	}
+	
+	#########	アイデア兵科　戦車
+	
+	spriteType = {
+		name = "GFX_idea_sensya_1"
+		texturefile = "gfx/interface/ideas/sensya_1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sensya_2"
+		texturefile = "gfx/interface/ideas/sensya_2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sensya_3"
+		texturefile = "gfx/interface/ideas/sensya_3.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sensya_4"
+		texturefile = "gfx/interface/ideas/sensya_4.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sensya_5"
+		texturefile = "gfx/interface/ideas/sensya_5.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sensya_6"
+		texturefile = "gfx/interface/ideas/sensya_6.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sensya_7"
+		texturefile = "gfx/interface/ideas/sensya_7.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sensya_8"
+		texturefile = "gfx/interface/ideas/sensya_8.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sensya_9"
+		texturefile = "gfx/interface/ideas/sensya_9.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sensya_10"
+		texturefile = "gfx/interface/ideas/sensya_10.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sensya_11"
+		texturefile = "gfx/interface/ideas/sensya_11.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sensya_12"
+		texturefile = "gfx/interface/ideas/sensya_12.dds"
+	}
+	
+	################
+	spriteType = {
+		name = "GFX_idea_idea_joker"
+		texturefile = "gfx/interface/ideas/idea_joker.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_daikon"
+		texturefile = "gfx/interface/ideas/daikon.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_mgmg"
+		texturefile = "gfx/interface/ideas/idea_mgmg.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_biim_ss"
+		texturefile = "gfx/interface/ideas/idea_biim_ss.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_tan_nene"
+		texturefile = "gfx/interface/ideas/idea_tan_nene.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sd"
+		texturefile = "gfx/interface/ideas/idea_tan_sd.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_zoma"
+		texturefile = "gfx/interface/ideas/idea_tan_zoma.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_pisaro"
+		texturefile = "gfx/interface/ideas/idea_tan_pisaro.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_warusou"
+		texturefile = "gfx/interface/ideas/idea_warusou.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_prc_vvan"
+		texturefile = "gfx/interface/ideas/idea_prc_vvan.dds"
+	}
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	spriteType = {
+		name = "GFX_trait_akys_style"
+		texturefile = "gfx/interface/trait_akys_style.dds"
+	}
+
+	#########################
+	spriteType = {
+		name = "GFX_idea_idea_portraitskrnbu"
+		texturefile = "gfx/interface/ideas/idea_portraitskrnbu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_idea_portraiticg"
+		texturefile = "gfx/interface/ideas/idea_portraiticg.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_idea_portraitnyn"
+		texturefile = "gfx/interface/ideas/idea_portraitnyn.dds"
+	}
+#########################################################
+	spriteType = {
+		name = "GFX_idea_kfji"
+		texturefile = "gfx/interface/goals/kfji.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_swk_seisen"
+		texturefile = "gfx/interface/goals/swk_seisen.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_gmariari"
+		texturefile = "gfx/interface/goals/goal_gmariari.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_nfalc1"
+		texturefile = "gfx/interface/goals/goal_nfalc1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_nfalc2"
+		texturefile = "gfx/interface/goals/goal_nfalc2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_enghzn"
+		texturefile = "gfx/interface/goals/goal_enghzn.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_engtis"
+		texturefile = "gfx/interface/goals/goal_engtis.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_engtis_mz"
+		texturefile = "gfx/interface/goals/goal_engtis_mz.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia1"
+		texturefile = "gfx/interface/goals/goal_sia1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia2"
+		texturefile = "gfx/interface/goals/goal_sia2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp10"
+		texturefile = "gfx/interface/goals/goal_sia_yp10.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp30"
+		texturefile = "gfx/interface/goals/goal_sia_yp30.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp50"
+		texturefile = "gfx/interface/goals/goal_sia_yp50.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp75"
+		texturefile = "gfx/interface/goals/goal_sia_yp75.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp100"
+		texturefile = "gfx/interface/goals/goal_sia_yp100.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp125"
+		texturefile = "gfx/interface/goals/goal_sia_yp125.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp150"
+		texturefile = "gfx/interface/goals/goal_sia_yp150.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp175"
+		texturefile = "gfx/interface/goals/goal_sia_yp175.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp250"
+		texturefile = "gfx/interface/goals/goal_sia_yp250.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp300"
+		texturefile = "gfx/interface/goals/goal_sia_yp300.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp350"
+		texturefile = "gfx/interface/goals/goal_sia_yp350.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp500"
+		texturefile = "gfx/interface/goals/goal_sia_yp500.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp750"
+		texturefile = "gfx/interface/goals/goal_sia_yp750.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sia_yp1000"
+		texturefile = "gfx/interface/goals/goal_sia_yp1000.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sovknn"
+		texturefile = "gfx/interface/goals/goal_sovknn.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_kbtit"
+		texturefile = "gfx/interface/goals/goal_kbtit.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_kbtit2"
+		texturefile = "gfx/interface/goals/goal_kbtit2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_hrn"
+		texturefile = "gfx/interface/goals/goal_hrn.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ndk"
+		texturefile = "gfx/interface/goals/goal_ndk.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ndk2"
+		texturefile = "gfx/interface/goals/goal_ndk2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_mur"
+		texturefile = "gfx/interface/goals/goal_mur.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_kmr"
+		texturefile = "gfx/interface/goals/goal_kmr.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_yaju"
+		texturefile = "gfx/interface/goals/goal_yaju.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_generic_support_communism"
+		texturefile = "gfx/interface/goals/goal_generic_support_communism.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_annyui"
+		texturefile = "gfx/interface/goals/goal_annyui.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_por_ndk"
+		texturefile = "gfx/interface/goals/goal_por_ndk.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ingo"
+		texturefile = "gfx/interface/goals/goal_ingo.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_go"
+		texturefile = "gfx/interface/goals/goal_go.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_alison"
+		texturefile = "gfx/interface/goals/goal_alison.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ghard"
+		texturefile = "gfx/interface/goals/goal_ghard.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_swk1"
+		texturefile = "gfx/interface/goals/goal_swk1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_eng_ast"
+		texturefile = "gfx/interface/goals/goal_eng_ast.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_eng_diyusi"
+		texturefile = "gfx/interface/goals/goal_eng_diyusi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_eng_yzy"
+		texturefile = "gfx/interface/goals/goal_eng_yzy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_szlv1"
+		texturefile = "gfx/interface/goals/goal_szlv1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_szlv2"
+		texturefile = "gfx/interface/goals/goal_szlv2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_szlv2b"
+		texturefile = "gfx/interface/goals/goal_szlv2b.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_szlv3"
+		texturefile = "gfx/interface/goals/goal_szlv3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_szlv3b"
+		texturefile = "gfx/interface/goals/goal_szlv3b.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sz"
+		texturefile = "gfx/interface/goals/goal_sz.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_rrn"
+		texturefile = "gfx/interface/goals/goal_rrn.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_udk"
+		texturefile = "gfx/interface/goals/goal_udk.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_mz"
+		texturefile = "gfx/interface/goals/goal_mz.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_azs"
+		texturefile = "gfx/interface/goals/goal_azs.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_mgryuh"
+		texturefile = "gfx/interface/goals/goal_mgryuh.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_icg"
+		texturefile = "gfx/interface/goals/goal_icg.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_nyn"
+		texturefile = "gfx/interface/goals/goal_nyn.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_jgn"
+		texturefile = "gfx/interface/goals/goal_jgn.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_skrnbu"
+		texturefile = "gfx/interface/goals/goal_skrnbu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_nynicg"
+		texturefile = "gfx/interface/goals/goal_nynicg.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_aniki"
+		texturefile = "gfx/interface/goals/goal_aniki.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_yukipo"
+		texturefile = "gfx/interface/goals/goal_yukipo.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ohomu"
+		texturefile = "gfx/interface/goals/goal_ohomu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_pcl_u"
+		texturefile = "gfx/interface/goals/goal_pcl_u.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_maitekue"
+		texturefile = "gfx/interface/goals/goal_maitekue.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_kani"
+		texturefile = "gfx/interface/goals/goal_kani.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ru"
+		texturefile = "gfx/interface/goals/goal_ru.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_snnn"
+		texturefile = "gfx/interface/goals/goal_snnn.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_knn"
+		texturefile = "gfx/interface/goals/goal_knn.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_srmy"
+		texturefile = "gfx/interface/goals/goal_srmy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_trnk"
+		texturefile = "gfx/interface/goals/goal_trnk.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_biim"
+		texturefile = "gfx/interface/goals/goal_biim.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_biim2"
+		texturefile = "gfx/interface/goals/goal_biim2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_tam"
+		texturefile = "gfx/interface/goals/goal_tam.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_manya"
+		texturefile = "gfx/interface/goals/goal_manya.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_pisaro"
+		texturefile = "gfx/interface/goals/goal_pisaro.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_sd"
+		texturefile = "gfx/interface/goals/goal_sd.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_zoma"
+		texturefile = "gfx/interface/goals/goal_zoma.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_rian"
+		texturefile = "gfx/interface/goals/goal_rian.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_szk"
+		texturefile = "gfx/interface/goals/goal_szk.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_nougyou"
+		texturefile = "gfx/interface/goals/goal_nougyou.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_szk2"
+		texturefile = "gfx/interface/goals/goal_szk2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_tam2"
+		texturefile = "gfx/interface/goals/goal_tam2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_oregi"
+		texturefile = "gfx/interface/goals/goal_oregi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_mm2"
+		texturefile = "gfx/interface/goals/goal_mm2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_dq2"
+		texturefile = "gfx/interface/goals/goal_dq2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker1"
+		texturefile = "gfx/interface/goals/goal_joker1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker2"
+		texturefile = "gfx/interface/goals/goal_joker2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker3"
+		texturefile = "gfx/interface/goals/goal_joker3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker4"
+		texturefile = "gfx/interface/goals/goal_joker4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker5"
+		texturefile = "gfx/interface/goals/goal_joker5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker6"
+		texturefile = "gfx/interface/goals/goal_joker6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker7"
+		texturefile = "gfx/interface/goals/goal_joker7.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker8"
+		texturefile = "gfx/interface/goals/goal_joker8.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker9"
+		texturefile = "gfx/interface/goals/goal_joker9.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker10"
+		texturefile = "gfx/interface/goals/goal_joker10.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker11"
+		texturefile = "gfx/interface/goals/goal_joker11.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker12"
+		texturefile = "gfx/interface/goals/goal_joker12.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_joker13"
+		texturefile = "gfx/interface/goals/goal_joker13.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ymn"
+		texturefile = "gfx/interface/goals/goal_ymn.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ymn2"
+		texturefile = "gfx/interface/goals/goal_ymn2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ymn3"
+		texturefile = "gfx/interface/goals/goal_ymn3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ymn4"
+		texturefile = "gfx/interface/goals/goal_ymn4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_gyuunyuu"
+		texturefile = "gfx/interface/goals/goal_gyuunyuu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_komugiko"
+		texturefile = "gfx/interface/goals/goal_komugiko.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_shisou"
+		texturefile = "gfx/interface/goals/goal_shisou.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_hsi"
+		texturefile = "gfx/interface/goals/goal_hsi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_hsi2"
+		texturefile = "gfx/interface/goals/goal_hsi2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_rrm"
+		texturefile = "gfx/interface/goals/goal_rrm.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ri"
+		texturefile = "gfx/interface/goals/goal_ri.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_mtlhsi"
+		texturefile = "gfx/interface/goals/goal_mtlhsi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_mtlhsi2"
+		texturefile = "gfx/interface/goals/goal_mtlhsi2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_nise"
+		texturefile = "gfx/interface/goals/goal_nise.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_vvan_war_jap"
+		texturefile = "gfx/interface/goals/goal_vvan_war_jap.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_vvan_war_chi"
+		texturefile = "gfx/interface/goals/goal_vvan_war_chi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_vvan_war_soviet"
+		texturefile = "gfx/interface/goals/goal_vvan_war_soviet.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_vvan_war_eng"
+		texturefile = "gfx/interface/goals/goal_vvan_war_eng.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_vvan_1"
+		texturefile = "gfx/interface/goals/goal_vvan_1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_vvan_2"
+		texturefile = "gfx/interface/goals/goal_vvan_2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_jnpi_1"
+		texturefile = "gfx/interface/goals/goal_jnpi_1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_jnpi_kuso1"
+		texturefile = "gfx/interface/goals/goal_jnpi_kuso1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_jnpi_kuso2"
+		texturefile = "gfx/interface/goals/goal_jnpi_kuso2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_jnpi_kuso3"
+		texturefile = "gfx/interface/goals/goal_jnpi_kuso3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_jnpi_kuso4"
+		texturefile = "gfx/interface/goals/goal_jnpi_kuso4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_junko1"
+		texturefile = "gfx/interface/goals/goal_junko1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_junko2"
+		texturefile = "gfx/interface/goals/goal_junko2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_abadon"
+		texturefile = "gfx/interface/goals/goal_abadon.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_maelstrom"
+		texturefile = "gfx/interface/goals/goal_maelstrom.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_fin_niku"
+		texturefile = "gfx/interface/goals/goal_fin_niku.dds"
+	}
+	
+	
+	spriteType = {
+		name = "GFX_goal_kisuke"
+		texturefile = "gfx/interface/goals/goal_kisuke.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_aobee"
+		texturefile = "gfx/interface/goals/goal_aobee.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_akane"
+		texturefile = "gfx/interface/goals/goal_akane.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_kazuma"
+		texturefile = "gfx/interface/goals/goal_kazuma.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_ojaru"
+		texturefile = "gfx/interface/goals/goal_ojaru.dds"
+	}
+	
+	
+##################官僚・長官######################
+	spriteType = {
+		name = "GFX_idea_azsaneki"
+		texturefile = "gfx/interface/ideas/azsaneki.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_mz_aneki"
+		texturefile = "gfx/interface/ideas/mz_aneki.dds"
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+################技術系###################################
+	SpriteType = {
+		name = "GFX_magic_power_medium"
+		texturefile = "gfx/interface/technologies/magic_power.dds"
+		alwaystransparent = yes
+	}
+	
+	
+	SpriteType = {
+		name = "GFX_magic_gun_medium"
+		texturefile = "gfx/interface/technologies/magic_gun.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_guard_medium"
+		texturefile = "gfx/interface/technologies/magic_guard.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_meteo_medium"
+		texturefile = "gfx/interface/technologies/magic_meteo.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_tank_gun_medium"
+		texturefile = "gfx/interface/technologies/magic_tank_gun.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_support_medium"
+		texturefile = "gfx/interface/technologies/magic_support.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_main_medium"
+		texturefile = "gfx/interface/technologies/magic_main.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_shock_and_awe_medium"
+		texturefile = "gfx/interface/technologies/magic_shock_and_awe.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_modern_blitzkrieg_medium"
+		texturefile = "gfx/interface/technologies/magic_modern_blitzkrieg.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_c3i_theory_medium"
+		texturefile = "gfx/interface/technologies/magic_c3i_theory.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_continuous_offensive_medium"
+		texturefile = "gfx/interface/technologies/magic_continuous_offensive.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_counter_medium"
+		texturefile = "gfx/interface/technologies/magic_counter.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_chage_gun_medium"
+		texturefile = "gfx/interface/technologies/magic_chage_gun.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_sea_hunter_medium"
+		texturefile = "gfx/interface/technologies/magic_sea_hunter.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_magic_good_bye_world_medium"
+		texturefile = "gfx/interface/technologies/magic_good_bye_world.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_world_hero_medium"
+		texturefile = "gfx/interface/technologies/world_hero.dds"
+		alwaystransparent = yes
+	}
+	
+	
+	SpriteType = {
+		name = "GFX_world_muscle_medium"
+		texturefile = "gfx/interface/technologies/world_muscle.dds"
+		alwaystransparent = yes
+	}
+	
+	
+	SpriteType = {
+		name = "GFX_world_stans_medium"
+		texturefile = "gfx/interface/technologies/world_stans.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_world_dance_medium"
+		texturefile = "gfx/interface/technologies/world_dance.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_hakushin_karate_medium"
+		texturefile = "gfx/interface/technologies/hakushin_karate.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_wrestling_medium"
+		texturefile = "gfx/interface/technologies/wrestling.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_hakushin_kiai_medium"
+		texturefile = "gfx/interface/technologies/hakushin_kiai.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_hakushin_kick_medium"
+		texturefile = "gfx/interface/technologies/hakushin_kick.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_hakushin_punch_medium"
+		texturefile = "gfx/interface/technologies/hakushin_punch.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_hakushin_kiwami_medium"
+		texturefile = "gfx/interface/technologies/hakushin_kiwami.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_wrestling_kiai_medium"
+		texturefile = "gfx/interface/technologies/wrestling_kiai.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_wrestling_nage_medium"
+		texturefile = "gfx/interface/technologies/wrestling_nage.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_wrestling_worrier_medium"
+		texturefile = "gfx/interface/technologies/wrestling_worrier.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_wrestling_kiwami_medium"
+		texturefile = "gfx/interface/technologies/wrestling_kiwami.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_world_support_medium"
+		texturefile = "gfx/interface/technologies/world_support.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_world_support2_medium"
+		texturefile = "gfx/interface/technologies/world_support2.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_world_support3_medium"
+		texturefile = "gfx/interface/technologies/world_support3.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_world_support4_medium"
+		texturefile = "gfx/interface/technologies/world_support4.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_letro_battle_medium"
+		texturefile = "gfx/interface/technologies/letro_battle.dds"
+		alwaystransparent = yes
+	}
+	
+	
+	SpriteType = {
+		name = "GFX_letro_uma_kougeki_medium"
+		texturefile = "gfx/interface/technologies/letro_uma_kougeki.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_letro_uma_yumi_medium"
+		texturefile = "gfx/interface/technologies/letro_uma_yumi.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_letro_artillery_medium"
+		texturefile = "gfx/interface/technologies/letro_artillery.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_letro_uma_kougeki2_medium"
+		texturefile = "gfx/interface/technologies/letro_uma_kougeki2.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_letro_artillery2_medium"
+		texturefile = "gfx/interface/technologies/letro_artillery2.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_letro_kurumagakari_medium"
+		texturefile = "gfx/interface/technologies/letro_kurumagakari.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_letro_senretsuhohei_medium"
+		texturefile = "gfx/interface/technologies/letro_senretsuhohei.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_letro_tank_medium"
+		texturefile = "gfx/interface/technologies/letro_tank.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_letro_tank2_medium"
+		texturefile = "gfx/interface/technologies/letro_tank2.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_letro_doron_medium"
+		texturefile = "gfx/interface/technologies/letro_doron.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_letro_stealth_medium"
+		texturefile = "gfx/interface/technologies/letro_stealth.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_medium"
+		texturefile = "gfx/interface/technologies/last_battle.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_gekikou_medium"
+		texturefile = "gfx/interface/technologies/last_battle_gekikou.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_lavos_medium"
+		texturefile = "gfx/interface/technologies/last_battle_lavos.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_missing_medium"
+		texturefile = "gfx/interface/technologies/last_battle_missing.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_niconico_medium"
+		texturefile = "gfx/interface/technologies/last_battle_niconico.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_jyunko_medium"
+		texturefile = "gfx/interface/technologies/last_battle_jyunko.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_support_medium"
+		texturefile = "gfx/interface/technologies/last_battle_support.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_yaju_medium"
+		texturefile = "gfx/interface/technologies/last_battle_yaju.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_udk_medium"
+		texturefile = "gfx/interface/technologies/last_battle_udk.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_support2_medium"
+		texturefile = "gfx/interface/technologies/last_battle_support2.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_go_medium"
+		texturefile = "gfx/interface/technologies/last_battle_go.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_swk_medium"
+		texturefile = "gfx/interface/technologies/last_battle_swk.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_last_battle_final_medium"
+		texturefile = "gfx/interface/technologies/last_battle_final.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_HoC_unit_tec_medium"
+		texturefile = "gfx/interface/technologies/HoC_unit_tec.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_HoC_unit_tec2_medium"
+		texturefile = "gfx/interface/technologies/HoC_unit_tec2.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_HoC_unit_tec3_medium"
+		texturefile = "gfx/interface/technologies/HoC_unit_tec3.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_HoC_unit_tec4_medium"
+		texturefile = "gfx/interface/technologies/HoC_unit_tec4.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_HoC_unit_tec5_medium"
+		texturefile = "gfx/interface/technologies/HoC_unit_tec5.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_HoC_unit_tec6_medium"
+		texturefile = "gfx/interface/technologies/HoC_unit_tec6.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_HoC_unit_tec7_medium"
+		texturefile = "gfx/interface/technologies/HoC_unit_tec7.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_HoC_unit_tec8_medium"
+		texturefile = "gfx/interface/technologies/HoC_unit_tec8.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_HoC_unit_tec9_medium"
+		texturefile = "gfx/interface/technologies/HoC_unit_tec9.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_HoC_unit_tec10_medium"
+		texturefile = "gfx/interface/technologies/HoC_unit_tec10.dds"
+		alwaystransparent = yes
+	}
+	
+	SpriteType = {
+		name = "GFX_infantry_at3_medium"
+		texturefile = "gfx/interface/technologies/infantry_at3.dds"
+		alwaystransparent = yes
+	}
+	
+	
+	
+	
+	
+}

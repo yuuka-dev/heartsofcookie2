@@ -1,0 +1,1356 @@
+ideas = {
+	country = {
+		######ここから追加
+		
+		GER_jyunbi5 = {
+			picture = udk_yousei
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				training_time_army_factor = -0.15
+				army_defence_factor = 0.10
+				army_attack_factor = 0.15
+				industrial_capacity_factory = 0.2
+			}
+			
+		}
+		
+		
+		GER_kodoku2 = {
+			picture = combined_bomber_offensive
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.25
+				planning_speed = 0.35
+				max_planning = 0.25
+				supply_consumption_factor = 0.05
+			}
+			
+		}
+		
+		
+		GER_kodoku10 = {
+			picture = combined_bomber_offensive
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.25
+				planning_speed = 0.25
+				max_planning = 0.25
+				production_factory_max_efficiency_factor = 0.35
+				production_speed_buildings_factor = 0.35
+			}
+			
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		GER_tisroot = {
+			picture = generic_deal_with_the_devil
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				democratic_drift = 5.0
+			}
+			
+		}
+
+		
+		
+		
+		
+		van = {
+			picture = van
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.25
+				war_support_factor = 0.25
+			}
+			
+		}
+		
+		
+		
+	GERmz = {
+			picture = GERmz
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_artillery_attack_factor = 0.15
+				army_artillery_defence_factor = 0.10
+				production_speed_arms_factory_factor = 0.15
+			}
+			
+		}	
+		
+		
+		
+	GERazs = {
+			picture = GERazs
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_speed_factor = 0.05
+				army_armor_attack_factor = 0.1
+				army_armor_defence_factor = 0.05
+				production_speed_industrial_complex_factor = 0.15
+			}
+			
+		}
+
+
+	GER_mz6 = {
+			picture = generic_closed_economy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+			
+		}
+		
+		
+	GER_zaisan = {
+			picture = generic_central_management
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 1.5
+			}
+			
+		}	
+		
+		
+	GER_mz10 = {
+			picture = generic_build_infrastructure
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_start_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.1
+			}
+			
+		}
+		
+		
+	GER_mz11 = {
+			picture = generic_limited_exports
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				min_export = -0.10
+				local_resources_factor = 0.20
+			}
+			
+		}
+		
+	GER_kaihatu2 = {
+			picture = generic_build_infrastructure
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_start_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.1
+				production_speed_bunker_factor = 0.3
+				production_speed_coastal_bunker_factor = 0.3
+				production_speed_infrastructure_factor = 0.2
+			}
+			
+		}	
+		
+	mz_power = {
+			picture = jap_supremacy_of_will
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.05
+				production_factory_max_efficiency_factor = 0.1
+				global_building_slots_factor = 0.10
+				production_speed_arms_factory_factor = 0.25
+				production_speed_industrial_complex_factor = 0.25
+				production_factory_efficiency_gain_factor = 0.05
+				industrial_capacity_factory = 0.25
+				production_speed_buildings_factor = 0.1
+			}
+			
+		}
+
+
+	GER_azs2 = {
+			picture = generic_wall_line
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_defence_factor = 0.1
+			}
+			
+		}	
+		
+		
+		
+	GER_azs3 = {
+			picture = generic_intel_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.1
+			}
+			
+		}	
+		
+	GER_mikan = {
+			picture = fruit_orange
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				attrition = -0.1
+				army_morale_factor = 0.2
+				army_org = 10
+			}
+			
+		}	
+		
+		
+	GER_azs5 = {
+			picture = generic_air_research
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_close_air_support_attack_factor = 0.1
+				air_close_air_support_defence_factor = 0.1
+				air_close_air_support_agility_factor = 0.2
+			}
+			
+		}
+
+
+	GER_kikou = {
+			picture = generic_acquire_tanks
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.20
+				army_armor_defence_factor = 0.10
+			}
+			
+		}
+
+
+
+	GER_azs11 = {
+			picture = generic_acquire_tanks
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.35
+				army_armor_defence_factor = 0.75
+				army_armor_speed_factor = 0.15
+			}
+			
+		}
+		
+		
+	GER_azs_mz2 = {
+			picture = generic_spy_intel
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				special_forces_attack_factor = 0.15
+				special_forces_defence_factor = 0.1
+				special_forces_min = 2500
+			}
+			
+		}
+		
+		
+	GER_azs_mz3 = {
+			picture = tfv_can_conscription_crisis
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_infantry_attack_factor = 0.35
+				army_infantry_defence_factor = 0.20
+			}
+			
+		}
+		
+		
+	GER_azs_mz5 = {
+			picture = extensive_conscription
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_org = 25
+				army_morale_factor = 0.25
+				
+			}
+			
+		}
+		
+		
+	GER_mgryuh4 = {
+			picture = generic_navy_carrier_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				naval_strike_attack_factor = 0.08
+				naval_strike_targetting_factor = 0.10
+				naval_hit_chance = 0.15
+				naval_coordination = 0.10
+				spotting_chance = 0.1
+				
+			}
+			
+		}
+		
+		
+		
+	GER_mgryuh5 = {
+			picture = generic_coastal_defense_ships2
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				navy_capital_ship_defence_factor = 0.1
+				navy_capital_ship_attack_factor = 0.10
+				navy_submarine_attack_factor = 0.2
+				navy_submarine_defence_factor = 0.2
+				
+			}
+			
+		}
+		
+		
+	GER_mgryuh7 = {
+			picture = generic_deal_with_the_devil
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				navy_carrier_air_attack_factor = 0.20
+				navy_carrier_air_targetting_factor 0.15
+				navy_carrier_air_agility_factor = 0.10
+				navy_capital_ship_defence_factor = 0.15
+				navy_capital_ship_attack_factor = 0.15
+				navy_submarine_attack_factor = 0.1
+				navy_submarine_defence_factor = 0.1
+				naval_torpedo_screen_penetration_factor = 0.50
+				
+			}
+			
+		}
+		
+		
+		
+	GER_mariari_idea = {
+			picture = generic_secret_police
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				special_forces_attack_factor = 0.25
+				special_forces_defence_factor = 0.15
+				##terrain_penalty_reduction  = 0.25
+				acclimatization_cold_climate_gain_factor = 0.2
+				acclimatization_hot_climate_gain_factor = 0.2
+				heat_attrition_factor = -0.5
+				winter_attrition_factor = -0.5
+			}
+			
+		}
+		
+	GER_kyousyuu = {
+			picture = generic_the_london_naval_treaty
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				invasion_preparation = -0.3
+				amphibious_invasion = 0.35
+			}
+			
+		}
+
+	GER_bra_debaff = {
+			picture = generic_war_preparation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = -0.45
+				army_defence_factor = -0.35
+				army_speed_factor = -0.05
+				political_power_factor = -0.10
+			}
+			
+		}
+
+	GER_mz_tis3 = {
+			picture = generic_license_production
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_attack_factor = 0.15
+				army_armor_defence_factor = 0.10
+				supply_consumption_factor = -0.20
+				attrition = -0.15
+			}
+			
+		}
+
+	GER_mz_tis4 = {
+			picture = generic_build_infrastructure
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_bunker_factor = 0.3
+				production_speed_coastal_bunker_factor = 0.3
+				production_speed_infrastructure_factor = 0.2
+				industry_free_repair_factor = 1
+				industry_air_damage_factor = -0.25
+			}
+			
+		}
+		
+		
+	GER_tis_idea = {
+			picture = generic_navy_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				convoy_escort_efficiency = 0.25
+				ships_at_battle_start = 0.25
+				spotting_chance = 0.1
+				navy_capital_ship_attack_factor = 0.10
+				navy_capital_ship_defence_factor = 0.05
+			}
+			
+		}
+		
+		
+	GER_mz_tis7 = {
+			picture = german_advisors
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				opinion_gain_monthly_same_ideology_factor = 0.5
+				fascism_acceptance = -50
+				political_power_gain = 1
+			}
+			
+		}
+		
+		
+		
+	GER_mz_tis24 = {
+			picture = generic_bomber_production_diverted
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_bonus_air_superiority_factor = 0.20
+				air_air_superiority_attack_factor = 0.12
+				air_air_superiority_defence_factor = 0.10
+				air_air_superiority_agility_factor = 0.10
+				air_interception_attack_factor = 0.10
+				air_interception_defence_factor = 0.10
+			}
+			
+		}
+		
+		
+	GER_mz_tis25 = {
+			picture = 6renaiA
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription = 0.05
+				war_support_factor = -0.10
+			}
+			
+		}
+		
+		
+	GER_udk_ru5 = {
+			picture = ast_naval_auxiliary_patrol
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				dig_in_speed_factor = 0.50
+				max_dig_in_factor = 1
+			}
+			
+		}
+		
+		
+	last_ger_attack = {
+			picture = ittenudk
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.75
+				army_defence_factor = 1
+				army_speed_factor = 0.20
+				land_reinforce_rate = 0.5
+				army_morale_factor = 0.75
+				army_org = 25
+				army_armor_attack_factor = 0.60
+				army_armor_defence_factor = 0.60
+			}
+			
+		}
+
+		GER_marina9 = {
+			picture = generic_closed_economy
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+			
+		}
+		
+		
+		GER_marina10 = {
+			picture = chi_hyper_inflation3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_max_efficiency_factor = 0.15
+				line_change_production_efficiency_factor = 0.2
+				industrial_capacity_factory = 0.25
+				industrial_capacity_dockyard = 0.2
+				production_factory_efficiency_gain_factor = 0.10
+				production_factory_start_efficiency_factor = 0.10
+				global_building_slots_factor = 0.25
+			}
+			
+		}
+		
+		
+		
+		GER_marina13 = {
+			picture = generic_agrarian_reform
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription = 0.05
+				political_power_factor = 0.25
+				opinion_gain_monthly_same_ideology_factor = -0.5
+			}
+			
+		}
+		
+		
+		
+		GER_marina16 = {
+			picture = man_five_year_plan_tank
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			equipment_bonus = {
+				light_tank_destroyer_chassis = {
+					build_cost_ic = -0.25
+				}
+				medium_tank_destroyer_chassis = {
+					build_cost_ic = -0.25
+				}
+				heavy_tank_destroyer_chassis = {
+					build_cost_ic = -0.25
+				}
+			}
+			
+		}
+		
+		
+		
+		GER_marina29 = {
+			picture = sour_loser
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.5
+				army_defence_factor = 0.25
+				army_core_defence_factor = 0.25
+			}
+			
+		}
+		
+		
+		
+		marina_alice_kunren = {
+			picture = alc_btl
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription = 0.015
+				army_org = 10
+				army_attack_factor = 0.20
+				army_defence_factor = 0.15
+				special_forces_attack_factor = 0.15
+				special_forces_defence_factor = 0.1
+			}
+			
+		}
+		
+		
+		mariari_power = {
+			picture = generic_intel_bonus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_ace_generation_chance_factor = 0.25
+				enemy_army_bonus_air_superiority_factor = -0.10
+				training_time_factor = -0.1
+				training_time_army_factor = -0.1
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				political_power_factor = 0.25
+			}
+			
+		}
+		
+		
+		GER_newmarina9 = {
+			picture = generic_foreign_capital
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_core_attack_factor = 0.25
+				army_core_defence_factor = 0.20
+				max_planning = 0.25
+				planning_speed = 0.20
+				army_speed_factor = 0.05
+			}
+			
+		}
+		
+		
+		GER_newmarina13 = {
+			picture = generic_naval_manufacturer_1
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				navy_anti_air_attack_factor = 0.1
+				naval_retreat_chance = 0.2
+				navy_capital_ship_attack_factor = 0.15
+				navy_capital_ship_defence_factor = 0.05
+				navy_submarine_attack_factor = 0.50
+			}
+			
+		}
+		
+		
+		
+		GER_newmarina15 = {
+			picture = FRA_matignon_agreements
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				#political_advisor_cost_factor = -0.25
+				#trade_laws_cost_factor = -0.25
+				#mobilization_laws_cost_factor = -0.25
+				#economy_cost_factor = -0.25
+				consumer_goods_factor = -0.05
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_start_efficiency_factor = 0.15
+			}
+			
+		}
+		
+		
+		
+		GER_newmarina16 = {
+			picture = generic_free_trade
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = 0.33
+				industrial_capacity_dockyard = 0.33
+				production_factory_max_efficiency_factor = 0.1
+				line_change_production_efficiency_factor = 0.2
+				local_resources_factor = 0.25
+				min_export = 0.05
+				consumer_goods_factor = 0.05
+			}
+			
+		}
+		
+		
+		
+		GER_newmarina24 = {
+			picture = generic_acquire_tanks
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+			}
+			
+			equipment_bonus = {
+				light_tank_chassis = {
+					hard_attack = 0.25
+					soft_attack = 0.25
+					defense = 0.20
+				}
+				medium_tank_chassis = {
+					hard_attack = 0.25
+					soft_attack = 0.25
+					defense = 0.20
+				}
+				heavy_tank_chassis = {
+					hard_attack = 0.25
+					soft_attack = 0.25
+					defense = 0.20
+				}
+			}
+			
+		}
+		
+		
+		
+		GER_newmarina25 = {
+			picture = generic_artillery_regiments
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_artillery_attack_factor = 0.65
+				army_artillery_defence_factor = 0.25
+			}
+			
+		}
+		
+		
+		GER_newmarina26 = {
+			picture = chi_war_of_resistance3
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_armor_speed_factor = 0.10
+				army_armor_attack_factor = 0.75
+				army_armor_defence_factor = 0.50
+				army_infantry_attack_factor = -0.50
+				army_infantry_defence_factor = -0.50
+			}
+			
+		}
+		
+		
+		
+		GER_newmarina30 = {
+			picture = tot_economic_mobilisation
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+			}
+			
+			equipment_bonus = {
+				light_tank_chassis = {
+					build_cost_ic = -0.25
+				}
+				medium_tank_chassis = {
+					build_cost_ic = -0.25
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.25
+				}
+			}
+			
+		}
+		
+		
+		GER_newmarina31 = {
+			picture = generic_license_production
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+			}
+			
+			equipment_bonus = {
+				light_tank_chassis = {
+					breakthrough = 0.25
+					armor_value = 0.30
+					#hardness = 0.30
+				}
+				medium_tank_chassis = {
+					breakthrough = 0.25
+					armor_value = 0.30
+					#hardness = 0.30
+				}
+				heavy_tank_chassis = {
+					breakthrough = 0.25
+					armor_value = 0.30
+					#hardness = 0.30
+				}
+			}
+			
+		}
+		
+		
+		GER_newmarina32 = {
+			picture = air_support_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				naval_strike_attack_factor = 0.10
+				naval_strike_targetting_factor = 0.10
+				naval_strike_agility_factor = 0.10
+				navy_submarine_detection_factor = 0.75
+				spotting_chance = 0.25
+			}
+			
+		}
+		
+		
+		GER_newmarina34 = {
+			picture = FRA_scw_intervention_nationalists_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_speed_factor = 0.10
+				army_attack_factor = 0.50
+			}
+			
+		}
+		
+		
+		GER_newmarina36 = {
+			picture = FRA_motorized_focus
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_speed_factor = 0.02
+				army_armor_speed_factor = 0.10
+			}
+			
+		}
+		
+		
+		GER_newmarina41 = {
+			picture = generic_air_payment
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_interception_attack_factor = 0.06
+				air_interception_defence_factor = 0.06
+				air_interception_agility_factor = 0.06
+				air_air_superiority_attack_factor = 0.06
+				air_air_superiority_defence_factor = 0.06
+				air_air_superiority_agility_factor = 0.06
+			}
+			
+		}
+		
+		
+		GER_newmarina45 = {
+			picture = usa_magic
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.15
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				industry_air_damage_factor = -0.25
+				production_speed_buildings_factor = 0.1
+				conscription = 0.02
+			}
+			
+		}
+		
+		
+		
+		GER_newmarina53 = {
+			picture = sour_loser
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.15
+				conscription = 0.10
+				army_core_attack_factor = 0.75
+				army_core_defence_factor = 0.75
+				mobilization_speed = 1
+				political_power_factor = 0.25
+			}
+			
+		}
+	
+		
+		
+		
+		
+		
+	}
+	
+}
+		

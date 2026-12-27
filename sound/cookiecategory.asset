@@ -1,0 +1,59 @@
+######################################
+category = {
+ name = "Effects"
+ soundeffects = {
+	####### NOTIFICATIONS
+	akys1
+	nyn1
+	nyn2
+	nyn3
+	nyn4
+	ENG_sup
+	GER_sup
+	SOV_sup
+	ITA_sup
+	JAP_sup
+	sov_down
+	ger_down
+	ita_down
+	jap_down
+	eng_down
+	usa_down
+	fra_down
+	pol_aragae
+	pityuun
+	spell_card
+	failed
+	trumpet2
+	trumpet1
+	fr_Neutral_003
+	uwaaa
+	sz_voice
+	explosion
+	pol_ame
+	pol_aragae2
+	pol_omoshiroi
+	pol_warai
+	magic-worp1
+	pol_kurae
+	pol_muda
+	itetsuku
+	ndk
+	magic-status-cure1
+	punch-high2
+	sword-clash3
+	aura2
+	kamo-n
+ }
+ 
+ compressor = 
+ {
+	enabled = yes
+	pregain = 3.0
+	postgain = 0.0
+	ratio = 10.0
+	threshold = -15.0
+	attacktime = 0.030
+	releasetime = 1.2
+ }
+}

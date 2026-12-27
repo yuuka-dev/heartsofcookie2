@@ -1,0 +1,2772 @@
+﻿
+
+
+add_namespace = news2
+
+###ALISON兄貴がコミンテルン加入#######
+news_event = {
+	id = news2.1
+	title = news2.1.t
+	desc = news2.1.d
+	picture = GFX_news_event_worker_protests
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = { has_government = fascism }
+		name = news2.1.a
+	}	
+	option = {
+		trigger = { has_government = communism }
+		name = news2.1.b
+	}	
+	option = {
+		trigger = {
+			NOT = { has_government = fascism }
+			NOT = { has_government = communism }
+			NOT = { tag = ISR }
+		}
+		name = news2.1.c
+	}	
+	option = {
+		trigger = { tag = ISR }
+		name = news2.1.e
+	}
+}
+
+###########goisgod##############
+news_event = {
+	id = news2.2
+	title = news2.2.t
+	desc = news2.2.d
+	picture = GFX_news_event_worker_protests
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = {
+			NOT = { tag = ISR }
+		}
+		name = news2.1.a
+	}	
+	option = {
+		trigger = { tag = ISR }
+		name = news2.1.b
+	}
+}
+
+##############UDK初手攻め#####################
+news_event = {
+	id = news2.3
+	title = news2.3.t
+	desc = news2.3.d
+	picture = GFX_news_marina
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = { has_government = fascism }
+		name = news2.3.a
+	}	
+	option = {
+		trigger = { has_government = communism }
+		name = news2.3.b
+	}	
+	option = {
+		trigger = {
+			NOT = { has_government = fascism }
+			NOT = { has_government = communism }
+			NOT = { tag = ISR }
+		}
+		name = news2.3.c
+	}	
+	option = {
+		trigger = { tag = ITA }
+		name = news2.3.e
+	}
+}
+
+##############大マリナ帝国樹立#####################
+news_event = {
+	id = news2.4
+	title = news2.4.t
+	desc = news2.4.d
+	picture = GFX_news_marina
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = { has_government = fascism }
+		name = news2.4.a
+	}	
+	option = {
+		trigger = { has_government = communism }
+		name = news2.4.b
+	}	
+	option = {
+		trigger = {
+			NOT = { has_government = fascism }
+			NOT = { has_government = communism }
+			NOT = { tag = ISR }
+		}
+		name = news2.4.c
+	}	
+	option = {
+		trigger = { tag = GER }
+		name = news2.4.d
+	}
+}
+
+##############ドイツ一転攻勢#####################
+news_event = {
+	id = news2.5
+	title = news2.5.t
+	desc = news2.5.d
+	picture = GFX_news_event_ittenger
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		name = news2.5.a
+	}	
+}
+
+##############イタリア一転攻勢#####################
+news_event = {
+	id = news2.6
+	title = news2.6.t
+	desc = news2.6.d
+	picture = GFX_news_event_ittenita
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		name = news2.5.a
+	}	
+}
+
+##############日本一転攻勢#####################
+news_event = {
+	id = news2.7
+	title = news2.7.t
+	desc = news2.7.d
+	picture = GFX_news_event_ittenjap
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		name = news2.5.a
+	}	
+}
+
+##############ソ連一転攻勢#####################
+news_event = {
+	id = news2.8
+	title = news2.8.t
+	desc = news2.8.d
+	picture = GFX_news_event_ittensov
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		name = news2.5.a
+	}	
+}
+
+##############イギリス一転攻勢#####################
+news_event = {
+	id = news2.9
+	title = news2.9.t
+	desc = news2.9.d
+	picture = GFX_news_event_itteneng
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		name = news2.5.a
+	}	
+}
+
+##############アメリカ一転攻勢#####################
+news_event = {
+	id = news2.10
+	title = news2.10.t
+	desc = news2.10.d
+	picture = GFX_news_event_ittenusa
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		name = news2.5.a
+	}	
+}
+
+
+##############フランス一転攻勢#####################
+news_event = {
+	id = news2.38
+	title = news2.38.t
+	desc = news2.38.d
+	picture = GFX_news_event_ittenfra
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		name = news2.5.a
+	}	
+}
+
+
+##############ソ連がバルト三国併合#####################
+news_event = {
+	id = news2.11
+	title = news2.11.t
+	desc = news2.11.d
+	picture = GFX_news_event_military_planning
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = {
+		NOT = { tag = SOV }
+			}
+		name = news2.11.a
+	}	
+	
+	option = {
+		trigger = {
+			tag = SOV
+		}
+		name = news2.11.b
+	}	
+}
+
+
+##############USAがパナマ割譲#####################
+news_event = {
+	id = news2.12
+	title = news2.12.t
+	desc = news2.12.d
+	picture = GFX_news_event_military_planning
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = {
+		NOT = { tag = USA }
+			}
+		name = news2.12.a
+	}	
+	
+	option = {
+		trigger = {
+			tag = USA
+		}
+		name = news2.12.b
+	}	
+}
+
+
+
+
+###バットマンコミンテルン加入#######
+news_event = {
+	id = news2.13
+	title = news2.13.t
+	desc = news2.13.d
+	picture = GFX_news_event_worker_protests
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = { has_government = fascism }
+		name = news2.13.a
+	}	
+	option = {
+		trigger = { has_government = communism }
+		name = news2.13.b
+	}	
+	option = {
+		trigger = {
+			NOT = { has_government = fascism }
+			NOT = { has_government = communism }
+			NOT = { tag = CUB }
+		}
+		name = news2.13.c
+	}	
+	option = {
+		trigger = { tag = CUB }
+		name = news2.13.e
+	}
+}
+
+###########バットマン陣営立ち上げ##############
+news_event = {
+	id = news2.14
+	title = news2.14.t
+	desc = news2.14.d
+	picture = GFX_news_event_worker_protests
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = {
+			NOT = { tag = CUB }
+		}
+		name = news2.14.a
+	}	
+	option = {
+		trigger = { tag = CUB }
+		name = news2.14.b
+	}
+}
+
+
+
+###########偽りの宣戦##############
+news_event = {
+	id = news2.15
+	title = news2.15.t
+	desc = news2.15.d
+	picture = GFX_news_event_worker_protests
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = {
+			NOT = { tag = CUB }
+		}
+		name = news2.15.a
+	}	
+	option = {
+		trigger = { tag = CUB }
+		name = news2.15.b
+	}
+	option = {
+		trigger = { tag = USA }
+		name = news2.15.c
+	}
+}
+
+
+
+###########NDK汚染##############
+news_event = {
+	id = news2.16
+	title = news2.16.t
+	desc = news2.16.d
+	picture = GFX_ndk_news
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = {
+			NOT = { tag = POR }
+		}
+		name = news2.16.a
+	}	
+	option = {
+		trigger = { tag = POR }
+		name = news2.16.b
+	}
+}
+
+###ymnイギリスに#######
+news_event = {
+	id = news2.17
+	title = news2.17.t
+	desc = news2.17.d
+	picture = GFX_news_event_sik1
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = { has_government = fascism }
+		name = news2.17.a
+	}	
+	option = {
+		trigger = { has_government = communism }
+		name = news2.17.b
+	}	
+	option = {
+		trigger = {
+			NOT = { has_government = fascism }
+			NOT = { has_government = communism }
+			NOT = { tag = RAJ }
+		}
+		name = news2.17.c
+	}	
+	option = {
+		trigger = { tag = RAJ }
+		name = news2.17.e
+	}
+}
+
+###ymn日本に#######
+news_event = {
+	id = news2.18
+	title = news2.18.t
+	desc = news2.18.d
+	picture = GFX_news_event_sik2
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	option = {
+		trigger = { has_government = fascism }
+		name = news2.18.a
+	}	
+	option = {
+		trigger = { has_government = communism }
+		name = news2.18.b
+	}	
+	option = {
+		trigger = {
+			NOT = { has_government = fascism }
+			NOT = { has_government = communism }
+			NOT = { tag = RAJ }
+		}
+		name = news2.18.c
+	}	
+	option = {
+		trigger = { tag = RAJ }
+		name = news2.18.e
+	}
+}
+
+
+
+###HSIparadise#######
+news_event = {
+	id = news2.19
+	title = news2.19.t
+	desc = news2.19.d
+	picture = GFX_news_event_worker_protests
+	
+	major = yes
+
+	is_triggered_only = yes
+	
+	
+	option = {
+		trigger = {
+			NOT = { tag = FRA }
+		}
+		name = news2.19.a
+	}	
+	option = {
+		trigger = { tag = FRA }
+		name = news2.19.b
+	}
+}
+
+
+#########ニコニコホンシャの不穏な動き##################
+news_event = {
+	id = news2.20
+	title = news2.20.t
+	desc = news2.20.d
+	picture = GFX_news_inyume1
+	
+	
+	major = yes
+	is_triggered_only = yes
+
+	
+	option = {
+		name = news2.20.a
+	}
+}
+
+
+
+#########平和条約対ポーランド##################
+news_event = {
+	id = news2.22
+	title = news2.22.t
+	desc = news2.22.d
+	picture = GFX_news_event_hitler_handshake
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = news2.22.a
+	}
+}
+
+#########ポーランドOPニュース##################
+news_event = {
+	id = news2.21
+	title = news2.21.t
+	desc = news2.21.d
+	picture = GFX_news_inyume2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+	option = {
+		name = news2.21.a
+	}
+}
+
+
+
+#########SZがマリナーズ加盟##################
+news_event = {
+	id = news2.23
+	title = news2.23.t
+	desc = news2.23.d
+	picture = GFX_news_sz1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { tag = ITA }
+		name = news2.23.a
+		}	
+	option = {
+		trigger = { tag = GER }
+		name = news2.23.b
+	}
+	option = {
+		trigger = { NOT = { tag = GER } 
+					NOT = { tag = ITA }}
+		name = news2.23.c
+	}
+}
+
+
+
+
+#########兄貴参戦のニュース##################
+news_event = {
+	id = news2.24
+	title = news2.24.t
+	desc = news2.24.d
+	picture = GFX_news_re1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = USA }
+		}
+		name = news2.24.a
+	}	
+	option = {
+		trigger = { tag = USA }
+		name = news2.24.b
+	}
+}
+
+
+
+#########チェコ独立のニュース##################
+news_event = {
+	id = news2.25
+	title = news2.25.t
+	desc = news2.25.d
+	picture = GFX_news_cze1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = CZE }
+		}
+		name = news2.25.a
+	}	
+	option = {
+		trigger = { tag = CZE }
+		name = news2.25.b
+	}
+}
+
+
+#########ホンシャ弱体化##################
+news_event = {
+	id = news2.26
+	title = news2.26.t
+	desc = news2.26.d
+	picture = GFX_news_inyume3
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { is_in_faction_with = POL }
+		}
+		name = news2.26.a
+	}	
+	option = {
+		trigger = { is_in_faction_with = POL }
+		name = news2.26.b
+	}
+}
+
+
+#########レ淫棒##################
+news_event = {
+	id = news2.27
+	title = news2.27.t
+	desc = news2.27.d
+	picture = GFX_news_rein
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = USA } NOT = { tag = JAP }
+		}
+		name = news2.27.a
+	}	
+	option = {
+		trigger = { tag = USA tag = JAP}
+		name = news2.27.b
+	}
+	option = {
+		trigger = { tag = JAP}
+		name = news2.27.b
+	}
+}
+
+
+#########ポーランド侵食活動##################
+news_event = {
+	id = news2.28
+	title = news2.28.t
+	desc = news2.28.d
+	picture = GFX_news_inyume1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = POL }
+		}
+		name = news2.27.a
+	}	
+	option = {
+		trigger = { tag = POL}
+		name = news2.27.b
+		}
+}
+
+
+
+
+
+#########早口おばさん参戦のニュース##################
+news_event = {
+	id = news2.29
+	title = news2.29.t
+	desc = news2.29.d
+	picture = GFX_news_swi1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = SWI }
+		}
+		name = news2.24.a
+	}	
+	option = {
+		trigger = { tag = SWI }
+		name = news2.29.b
+	}
+}
+
+#########世界同盟##################
+news_event = {
+	id = news2.30
+	title = news2.30.t
+	desc = news2.30.d
+	picture = GFX_news_event_world_vs_por
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = POL }
+		}
+		name = news2.30.a
+	}	
+	option = {
+		trigger = { tag = POL }
+		name = news2.30.b
+	}
+}
+
+
+
+#########早口おばさんイタリアに加入##################
+news_event = {
+	id = news2.31
+	title = news2.31.t
+	desc = news2.31.d
+	picture = GFX_news_event_hitler_handshake
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = ITA }
+		}
+		name = news2.31.a
+	}	
+	option = {
+		trigger = { tag = ITA }
+		name = news2.31.b
+	}
+	option = {
+		trigger = { tag = SWI }
+		name = news2.31.c
+	}
+}
+
+
+
+#########SZ姉貴イタリアに加入##################
+news_event = {
+	id = news2.32
+	title = news2.32.t
+	desc = news2.32.d
+	picture = GFX_news_ita1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = ITA }
+		}
+		name = news2.32.a
+	}	
+	option = {
+		trigger = { tag = ITA }
+		name = news2.32.b
+	}
+	option = {
+		trigger = { tag = ROM }
+		name = news2.32.c
+	}
+}
+
+
+#########UDK姉貴イタリアに加入##################
+news_event = {
+	id = news2.33
+	title = news2.33.t
+	desc = news2.33.d
+	picture = GFX_news_event_generic_read_write
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = ITA }
+		}
+		name = news2.32.a
+	}	
+	option = {
+		trigger = { tag = ITA }
+		name = news2.32.b
+	}
+	option = {
+		trigger = { tag = ROM }
+		name = news2.33.c
+	}
+}
+
+
+#########UDK姉貴イタリアに加入##################
+news_event = {
+	id = news2.34
+	title = news2.34.t
+	desc = news2.34.d
+	picture = GFX_news_event_generic_read_write
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = GER }
+		}
+		name = news2.34.a
+	}	
+	option = {
+		trigger = { tag = GER }
+		name = news2.34.b
+	}
+	option = {
+		trigger = { tag = ENG }
+		name = news2.34.c
+	}
+}
+
+#########ドイツ、ソ連協定##################
+news_event = {
+	id = news2.35
+	title = news2.35.t
+	desc = news2.35.d
+	picture = GFX_news_event_destroyers
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = GER }  NOT = { tag = SOV }
+		}
+		name = news2.35.a
+	}	
+	option = {
+		trigger = { tag = GER }
+		name = news2.35.b
+	}
+	option = {
+		trigger = { tag = SOV }
+		name = news2.35.c
+	}
+}
+
+
+
+#########フィンランド、ネコナベに加入##################
+news_event = {#翻訳はnf_bnkの方にあるよ！
+	id = news2.36
+	title = news2.36.t
+	desc = news2.36.d
+	picture = GFX_news_event_destroyers
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { NOT = { tag = BNK }  NOT = { tag = FIN }
+		}
+		name = news2.36.a
+	}	
+	option = {
+		trigger = { tag = BNK }
+		name = news2.36.b
+	}
+	option = {
+		trigger = { tag = FIN }
+		name = news2.36.c
+	}
+}
+
+#########統一戦線作成##################
+news_event = {#翻訳はHoC_CHI_PRCにありまするるるるるるるれええ
+	id = news2.37
+	title = news2.37.t
+	desc = news2.37.d
+	picture = GFX_news_event_destroyers
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { tag = JAP
+		}
+		name = news2.37.a
+	}	
+	option = {
+		trigger = { OR = { tag = CHI tag = PRC }}
+		name = news2.37.b
+	}
+	option = {
+		trigger = { NOT = { tag = CHI } }
+		name = 了承
+	}
+}
+
+#########日本がイギリス陣営に加盟##################
+news_event = {#翻訳は日本のnfところ
+	id = news2.39
+	title = news2.39.t
+	desc = news2.39.d
+	picture = GFX_news_event_destroyers
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { tag = JAP
+		}
+		name = news2.39.a
+	}	
+	option = {
+		trigger = { tag = ENG }
+		name = news2.39.b
+	}
+	option = {
+		trigger = { NOT = { tag = JAP } NOT = { tag = ENG } }
+		name = news2.39.c
+	}
+}
+
+#########日本がUSA陣営に加盟##################
+news_event = {#翻訳は日本のnfところ
+	id = news2.40
+	title = news2.40.t
+	desc = news2.40.d
+	picture = GFX_news_event_destroyers
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { tag = JAP
+		}
+		name = news2.40.a
+	}	
+	option = {
+		trigger = { tag = USA }
+		name = news2.40.b
+	}
+	option = {
+		trigger = { NOT = { tag = JAP } NOT = { tag = USA } }
+		name = news2.40.c
+	}
+}
+
+
+
+#########sprがeng陣営に加盟##################
+news_event = {#翻訳はSPRのnfところ
+	id = news2.41
+	title = news2.41.t
+	desc = news2.41.d
+	picture = GFX_news_event_military_planning
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { tag = SPR
+		}
+		name = news2.41.a
+	}	
+	option = {
+		trigger = { tag = ENG }
+		name = news2.41.b
+	}
+	option = {
+		trigger = { NOT = { tag = SPR } NOT = { tag = ENG } }
+		name = news2.41.c
+	}
+}
+
+
+#########sprがeng陣営に加盟##################
+news_event = {#翻訳SPRのnfところ
+	id = news2.42
+	title = news2.42.t
+	desc = news2.42.d
+	picture = GFX_news_event_military_planning
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { tag = SPR
+		}
+		name = news2.42.a
+	}	
+	option = {
+		trigger = { tag = SOV }
+		name = news2.42.b
+	}
+	option = {
+		trigger = { NOT = { tag = SPR } NOT = { tag = SOV } }
+		name = news2.42.c
+	}
+}
+
+
+#########porがger陣営に加盟##################
+news_event = {#翻訳nfところ
+	id = news2.43
+	title = news2.43.t
+	desc = news2.43.d
+	picture = GFX_news_event_military_planning
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		trigger = { tag = POR
+		}
+		name = news2.43.a
+	}	
+	option = {
+		trigger = { tag = GER }
+		name = news2.43.b
+	}
+	option = {
+		trigger = { NOT = { tag = POR } NOT = { tag = GER } }
+		name = news2.43.c
+	}
+}
+
+#########じゅんこフラグたった##################
+news_event = {#翻訳nfところ
+	id = news2.44
+	title = news2.44.t
+	desc = news2.44.d
+	picture = GFX_news_event_jyunko
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.44.a
+	}
+}
+
+
+
+#########じゅんこフラグけした##################
+news_event = {#翻訳nfところ
+	id = news2.45
+	title = news2.45.t
+	desc = news2.45.d
+	picture = GFX_news_event_jyunko
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.45.a
+	}
+}
+
+
+
+#########じゅんこ始動##################
+news_event = {#翻訳nfところ
+	id = news2.46
+	title = news2.46.t
+	desc = news2.46.d
+	picture = GFX_news_event_jyunko2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.46.a
+	}
+}
+
+
+#########じゅんこデバフ##################
+news_event = {#翻訳nfところ
+	id = news2.47
+	title = news2.47.t
+	desc = news2.47.d
+	picture = GFX_news_event_jyunko
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.47.a
+		trigger = { tag = CHI }
+	}
+	
+	option = {
+		name = news2.47.b
+		trigger = { NOT = { tag = CHI } }
+	}
+	
+	
+}
+
+
+#########じゅんこデバフ##################
+news_event = {#翻訳nfところ
+	id = news2.48
+	title = news2.48.t
+	desc = news2.48.d
+	picture = GFX_news_event_jyunko2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.48.a
+		trigger = { tag = CHI }
+	}
+	
+	option = {
+		name = news2.48.b
+		trigger = { NOT = { tag = CHI } }
+	}
+}
+
+
+
+#########じゅんこround2##################
+news_event = {#翻訳nfところ
+	id = news2.49
+	title = news2.49.t
+	desc = news2.49.d
+	picture = GFX_news_event_jyunko2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.49.a
+		trigger = { tag = CHI }
+	}
+	
+	option = {
+		name = news2.49.b
+		trigger = { NOT = { tag = CHI } }
+	}
+}
+
+
+#########じゅんこ結界かいじょ##################
+news_event = {#翻訳nfところ
+	id = news2.50
+	title = news2.50.t
+	desc = news2.50.d
+	picture = GFX_news_event_jyunko2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.50.a
+		trigger = { tag = CHI }
+	}
+	
+	option = {
+		name = news2.50.b
+		trigger = { NOT = { tag = CHI } }
+	}
+}
+
+
+#########じゅんこ結界一転攻勢##################
+news_event = {#翻訳nfところ
+	id = news2.51
+	title = news2.51.t
+	desc = news2.51.d
+	picture = GFX_news_event_jyunko3
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.51.a
+		trigger = { tag = CHI }
+	}
+	
+	option = {
+		name = news2.51.b
+		trigger = { NOT = { tag = CHI } }
+	}
+}
+
+
+#########SZ二軍連盟加入##################
+news_event = {#翻訳nfところ
+	id = news2.52
+	title = news2.52.t
+	desc = news2.52.d
+	picture = GFX_news_event_szjoker
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.52.a
+		trigger = { tag = BRA }
+	}
+	
+	option = {
+		name = news2.52.b
+		trigger = { NOT = { tag = BRA } NOT = { tag = ROM } }
+	}
+	
+	option = {
+		name = news2.52.c
+		trigger = { tag = ROM }
+	}
+}
+
+
+
+#########大粛清##################
+news_event = {#翻訳nfところ
+	id = news2.53
+	title = news2.53.t
+	desc = news2.53.d
+	picture = GFX_news_event_ger_civil_war
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.53.a
+		trigger = { tag = SOV }
+	}
+	
+	option = {
+		name = news2.53.b
+		trigger = { NOT = { tag = SOV } }
+	}
+}
+
+
+
+#########アンシュルス##################
+news_event = {#
+	id = news2.54
+	title = news2.54.t
+	desc = news2.54.d
+	picture = GFX_news_marina
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.54.a
+		trigger = { tag = GER }
+	}
+	
+	option = {
+		name = news2.54.b
+		trigger = { NOT = { tag = GER } }
+	}
+	
+	option = {
+		name = news2.54.c
+		trigger = { tag = ENG }
+	}
+}
+
+
+
+#########GERvsFRA##################
+news_event = {#
+	id = news2.55
+	title = news2.55.t
+	desc = news2.55.d
+	picture = GFX_news_marina
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	
+
+	option = {
+		name = news2.55.a
+		trigger = { tag = GER }
+	}
+	
+	option = {
+		name = news2.55.b
+		trigger = { NOT = { tag = GER tag = FRA } }
+	}
+	
+	option = {
+		name = news2.55.c
+		trigger = { tag = FRA }
+	}
+}
+
+
+
+#########SZ姉貴独立##################
+news_event = {#
+	id = news2.56
+	title = news2.56.t
+	desc = news2.56.d
+	picture = GFX_news_event_szjinei
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.56.a
+		trigger = { tag = ROM }
+	}
+	
+	option = {
+		name = news2.56.b
+		trigger = { NOT = { tag = ROM } }
+	}
+
+}
+
+
+
+
+#########GERvsSOV##################
+news_event = {#
+	id = news2.57
+	title = news2.57.t
+	desc = news2.57.d
+	picture = GFX_news_event_GERvsSOV
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.57.a
+		trigger = { tag = GER }
+	}
+	
+	option = {
+		name = news2.57.b
+		trigger = { NOT = { tag = GER tag = SOV } }
+	}
+	
+	option = {
+		name = news2.57.c
+		trigger = { tag = SOV }
+	}
+}
+
+
+
+#########TURvsISR##################
+news_event = {#
+	id = news2.58
+	title = news2.58.t
+	desc = news2.58.d
+	picture = GFX_news_event_TURvsISR
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.58.a
+		trigger = { tag = TUR }
+	}
+	
+	option = {
+		name = news2.58.b
+		trigger = { NOT = { tag = TUR tag = ISR} }
+	}
+	
+	option = {
+		name = news2.58.c
+		trigger = { tag = ISR }
+	}
+}
+
+
+
+
+#########リラン国家誕生##################
+news_event = {#
+	id = news2.59
+	title = news2.59.t
+	desc = news2.59.d
+	picture = GFX_news_event_romrrn
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.59.a
+		trigger = { tag = ROM }
+	}
+	
+	option = {
+		name = news2.59.b
+		trigger = { NOT = { tag = ROM } }
+	}
+
+}
+
+
+
+#########日本、共産##################
+news_event = {#
+	id = news2.60
+	title = news2.60.t
+	desc = news2.60.d
+	picture = GFX_news_event_jap1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.60.a
+		trigger = { tag = JAP }
+	}
+	
+	option = {
+		name = news2.60.b
+		trigger = { NOT = { tag = JAP } }
+	}
+
+}
+
+
+
+#########日本、民主##################
+news_event = {#
+	id = news2.61
+	title = news2.61.t
+	desc = news2.61.d
+	picture = GFX_news_event_jap1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.61.a
+		trigger = { tag = JAP }
+	}
+	
+	option = {
+		name = news2.61.b
+		trigger = { NOT = { tag = JAP } }
+	}
+
+}
+
+
+
+#########チェコス併合##################
+news_event = {#
+	id = news2.62
+	title = news2.62.t
+	desc = news2.62.d
+	picture = GFX_news_marina
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.62.a
+		trigger = { tag = GER }
+	}
+	
+	option = {
+		name = news2.62.b
+		trigger = { NOT = { tag = GER } }
+	}
+	
+	option = {
+		name = news2.62.c
+		trigger = { tag = ENG }
+	}
+}
+
+
+#########中東project設立##################
+news_event = {#
+	id = news2.63
+	title = news2.63.t
+	desc = news2.63.d
+	picture = GFX_news_event_bnkrg1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.63.a
+		trigger = { tag = BNK }
+	}
+	
+	option = {
+		name = news2.63.b
+		trigger = { NOT = { tag = BNK } }
+	}
+}
+
+
+
+
+#########中東project設立##################
+news_event = {#
+	id = news2.64
+	title = news2.64.t
+	desc = news2.64.d
+	picture = GFX_news_event_uso
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = "おほー！"
+	}
+
+}
+
+
+
+#########うどじゅん同盟##################
+news_event = {#
+	id = news2.65
+	title = news2.65.t
+	desc = news2.65.d
+	picture = GFX_news_event_jyunko4
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.65.a
+		trigger = { tag = FRA }
+	}
+	
+	option = {
+		name = news2.65.b
+		trigger = { tag = CHI }
+	}
+	
+	option = {
+		name = news2.65.c
+		trigger = { NOT = { OR = { tag = CHI tag = FRA } } }
+	}
+
+}
+
+
+
+#########ピース出現##################
+news_event = {#
+	id = news2.66
+	title = news2.66.t
+	desc = news2.66.d
+	picture = GFX_news_event_peace
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.66.a
+		trigger = { tag = USA }
+	}
+	
+	option = {
+		name = news2.66.b
+		trigger = { tag = CHI }
+	}
+	
+	option = {
+		name = news2.66.c
+		trigger = { NOT = { OR = { tag = USA tag = CHI } } }
+	}
+
+}
+
+
+
+
+#########ヘカーティア出現##################
+news_event = {#
+	id = news2.67
+	title = news2.67.t
+	desc = news2.67.d
+	picture = GFX_news_event_hent
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.67.a
+		trigger = { tag = GRE }
+	}
+	
+	option = {
+		name = news2.67.b
+		trigger = { tag = CHI }
+	}
+	
+	option = {
+		name = news2.67.c
+		trigger = { NOT = { OR = { tag = GRE tag = CHI } } }
+	}
+
+}
+
+
+
+
+#########biim独立##################
+news_event = {#
+	id = news2.68
+	title = news2.68.t
+	desc = news2.68.d
+	picture = GFX_news_event_biim
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.68.a
+		trigger = { tag = TAN }
+	}
+	
+	option = {
+		name = news2.68.b
+		trigger = { tag = SOV }
+	}
+	
+	option = {
+		name = news2.68.c
+		trigger = { NOT = { OR = { tag = TAN tag = SOV } } }
+	}
+
+}
+
+
+
+
+#########ブラジルとアメリカ同盟##################
+news_event = {#
+	id = news2.69
+	title = news2.69.t
+	desc = news2.69.d
+	picture = GFX_news_event_bra_usa1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.69.a
+		trigger = { tag = BRA }
+	}
+	
+	option = {
+		name = news2.69.b
+		trigger = { tag = USA }
+	}
+	
+	option = {
+		name = news2.69.c
+		trigger = { NOT = { OR = { tag = BRA tag = USA } } }
+	}
+
+}
+
+
+
+
+#########ブラジル、勝手にSZの陣営に入る##################
+news_event = {#
+	id = news2.70
+	title = news2.70.t
+	desc = news2.70.d
+	picture = GFX_news_event_szjoker
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.70.a
+		trigger = { tag = BRA }
+	}
+	
+	option = {
+		name = news2.70.b
+		trigger = { tag = ROM }
+	}
+	
+	option = {
+		name = news2.70.c
+		trigger = { NOT = { OR = { tag = BRA tag = ROM } } }
+	}
+
+}
+
+
+#########メキシコ、二軍連盟入り##################
+news_event = {#
+	id = news2.71
+	title = news2.71.t
+	desc = news2.71.d
+	picture = GFX_news_event_024
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.71.a
+		trigger = { tag = BRA }
+	}
+	
+	option = {
+		name = news2.71.b
+		trigger = { tag = MEX }
+	}
+	
+	option = {
+		name = news2.71.c
+		trigger = { NOT = { OR = { tag = BRA tag = MEX } } }
+	}
+
+}
+
+
+
+#########ブラジル一転攻勢##################
+news_event = {#
+	id = news2.72
+	title = news2.72.t
+	desc = news2.72.d
+	picture = GFX_news_event_ittenbra
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = news2.72.a
+	}
+
+}
+
+
+
+#########ヤミン、日本に加入##################
+news_event = {#
+	id = news2.73
+	title = news2.73.t
+	desc = news2.73.d
+	picture = GFX_news_event_sik1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.73.a
+		trigger = { tag = RAJ }
+	}
+	
+	option = {
+		name = news2.73.b
+		trigger = { tag = JAP }
+	}
+	
+	option = {
+		name = news2.73.c
+		trigger = { NOT = { OR = { tag = RAJ tag = RAJ } } }
+	}
+
+}
+
+
+
+#########ぎゅうこむ内閣発足！##################
+news_event = {#
+	id = news2.74
+	title = news2.74.t
+	desc = news2.74.d
+	picture = GFX_news_event_gyuukomu
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.74.a
+		trigger = { tag = RAJ }
+	}
+
+	option = {
+		name = news2.74.b
+		trigger = { NOT = { tag = RAJ } }
+	}
+
+}
+
+
+
+#########RRM姉貴独自陣営##################
+news_event = {#
+	id = news2.75
+	title = news2.75.t
+	desc = news2.75.d
+	picture = GFX_news_event_rrm1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.75.a
+		trigger = { tag = FRA }
+	}
+
+	option = {
+		name = news2.75.b
+		trigger = { NOT = { tag = FRA } }
+	}
+
+}
+
+
+
+#########RRM姉貴、ソ連陣営加入##################
+news_event = {#
+	id = news2.76
+	title = news2.76.t
+	desc = news2.76.d
+	picture = GFX_news_event_rrm2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.76.a
+		trigger = { tag = FRA }
+	}
+
+	option = {
+		name = news2.76.b
+		trigger = { tag = SOV }
+	}
+	
+	option = {
+		name = news2.76.c
+		trigger = { NOT = { OR = { tag = FRA tag = SOV } } }
+	}
+
+}
+
+
+
+#########RI姉貴独自陣営##################
+news_event = {#
+	id = news2.77
+	title = news2.77.t
+	desc = news2.77.d
+	picture = GFX_news_event_ri2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.77.a
+		trigger = { tag = FRA }
+	}
+
+	option = {
+		name = news2.77.b
+		trigger = { NOT = { tag = FRA } }
+	}
+
+}
+
+
+
+#########RI姉貴、GER陣営加入##################
+news_event = {#
+	id = news2.78
+	title = news2.78.t
+	desc = news2.78.d
+	picture = GFX_news_event_ri1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.78.a
+		trigger = { tag = FRA }
+	}
+
+	option = {
+		name = news2.78.b
+		trigger = { tag = GER }
+	}
+	
+	option = {
+		name = news2.78.c
+		trigger = { NOT = { OR = { tag = FRA tag = GER } } }
+	}
+
+}
+
+
+
+#########純狐登場##################
+news_event = {#
+	id = news2.79
+	title = news2.79.t
+	desc = news2.79.d
+	picture = GFX_news_event_jyunko1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.79.a
+		trigger = { tag = CHI }
+	}
+
+	option = {
+		name = news2.79.b
+		trigger = { NOT = { tag = CHI } }
+	}
+	
+
+}
+
+
+
+#########ブラジル革命成功##################
+news_event = {#
+	id = news2.80
+	title = news2.80.t
+	desc = news2.80.d
+	picture = GFX_news_event_joker1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.80.a
+		trigger = { tag = BRA }
+	}
+
+	option = {
+		name = news2.80.b
+		trigger = { tag = USA }
+	}
+	
+	option = {
+		name = news2.80.c
+		trigger = { NOT = { OR = { tag = BRA tag = USA } } }
+	}
+
+}
+
+
+
+#########ブラジル革命失敗##################
+news_event = {#
+	id = news2.81
+	title = news2.81.t
+	desc = news2.81.d
+	picture = GFX_news_event_usa1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.81.a
+		trigger = { tag = BRA }
+	}
+
+	option = {
+		name = news2.81.b
+		trigger = { tag = USA }
+	}
+	
+	option = {
+		name = news2.81.c
+		trigger = { NOT = { OR = { tag = BRA tag = USA } } }
+	}
+
+}
+
+
+#########タンヌ、モンゴル併合##################
+news_event = {#
+	id = news2.82
+	title = news2.82.t
+	desc = news2.82.d
+	picture = GFX_news_event_biim
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.82.a
+		trigger = { tag = TAN }
+	}
+
+	option = {
+		name = news2.82.b
+		trigger = { NOT = { tag = TAN } }
+	}
+	
+
+}
+
+
+#########隠岐奈VS純狐##################
+news_event = {#
+	id = news2.83
+	title = news2.83.t
+	desc = news2.83.d
+	picture = GFX_news_event_okina2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.83.a
+		trigger = { tag = UKR }
+	}
+
+	option = {
+		name = news2.83.b
+		trigger = { tag = CHI }
+	}
+	
+	option = {
+		name = news2.83.c
+		trigger = { tag = PRC }
+	}
+	
+	option = {
+		name = news2.83.e
+		trigger = { NOT = { tag = CHI tag = PRC tag = UKR } }
+	}
+	
+
+}
+
+
+
+
+
+
+
+#########マリナ降臨##################
+news_event = {#
+	id = news2.85
+	title = news2.85.t
+	desc = news2.85.d
+	picture = GFX_news_event_marina
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.85.a
+		trigger = { tag = GER }
+	}
+
+	option = {
+		name = news2.85.b
+		trigger = { tag = ITA }
+	}
+	
+	option = {
+		name = news2.85.c
+		trigger = { NOT = { tag = GER tag = ITA } }
+	}
+	
+
+}
+
+
+#########マリナ降臨##################
+news_event = {#
+	id = news2.86
+	title = news2.86.t
+	desc = news2.86.d
+	picture = GFX_news_event_marina2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.86.a
+		trigger = { tag = GER }
+	}
+
+	option = {
+		name = news2.86.b
+		trigger = { NOT = { tag = GER } }
+	}
+
+}
+
+
+
+#########ホンシャ純狐と対決##################
+news_event = {#
+	id = news2.87
+	title = news2.87.t
+	desc = news2.87.d
+	picture = GFX_news_news_inyume2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.87.a
+		trigger = { tag = CHI }
+	}
+
+	option = {
+		name = news2.87.b
+		trigger = { NOT = { tag = CHI } }
+	}
+
+}
+
+
+#########隠岐奈登場##################
+news_event = {#
+	id = news2.88
+	title = news2.88.t
+	desc = news2.88.d
+	picture = GFX_news_event_okina3
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.88.a
+		trigger = { tag = UKR }
+	}
+
+	option = {
+		name = news2.88.b
+		trigger = { NOT = { tag = UKR } }
+	}
+
+}
+
+
+#########中華小競り合い1##################
+news_event = {#
+	id = news2.90
+	title = news2.90.t
+	desc = news2.90.d
+	picture = GFX_news_event_chivsprc
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.90.a
+		trigger = { tag = CHI }
+	}
+
+	option = {
+		name = news2.90.b
+		trigger = { tag = PRC }
+	}
+	
+	option = {
+		name = news2.90.c
+		trigger = { NOT = { tag = PRC } NOT = { tag = CHI } }
+	}
+
+}
+
+
+
+#########中華小競り合い2##################
+news_event = {#
+	id = news2.91
+	title = news2.91.t
+	desc = news2.91.d
+	picture = GFX_news_event_chivsprc
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.91.a
+		trigger = { tag = CHI }
+	}
+
+	option = {
+		name = news2.91.b
+		trigger = { tag = PRC }
+	}
+	
+	option = {
+		name = news2.91.c
+		trigger = { NOT = { tag = PRC } NOT = { tag = CHI } }
+	}
+
+}
+
+
+
+#########中華小競り合い3##################
+news_event = {#
+	id = news2.92
+	title = news2.92.t
+	desc = news2.92.d
+	picture = GFX_news_event_chivsprc2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.92.a
+		trigger = { tag = CHI }
+	}
+
+	option = {
+		name = news2.92.b
+		trigger = { tag = PRC }
+	}
+	
+	option = {
+		name = news2.92.c
+		trigger = { NOT = { tag = PRC } NOT = { tag = CHI } }
+	}
+
+}
+
+
+
+#########中華民国一転攻勢##################
+news_event = {#
+	id = news2.93
+	title = news2.93.t
+	desc = news2.93.d
+	picture = GFX_news_event_ittenchi
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = news2.5.a
+	}
+
+}
+
+
+#########中国共産党一転攻勢##################
+news_event = {#
+	id = news2.94
+	title = news2.94.t
+	desc = news2.94.d
+	picture = GFX_news_event_ittenprc
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = news2.5.a
+	}
+
+}
+
+
+#########ネコナベ一転攻勢##################
+news_event = {#
+	id = news2.95
+	title = news2.95.t
+	desc = news2.95.d
+	picture = GFX_news_event_ittenbnk
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = news2.5.a
+	}
+
+}
+
+
+
+#########HZN復活！！##################
+news_event = {#
+	id = news2.96
+	title = news2.96.t
+	desc = news2.96.d
+	picture = GFX_news_event_hzn1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.96.a
+		trigger = { tag = ENG }
+	}
+	
+	option = {
+		name = news2.96.b
+		trigger = { tag = ITA }
+	}
+
+	option = {
+		name = news2.96.c
+		trigger = { NOT = { tag = ENG } NOT = { tag = ITA } }
+	}
+
+}
+
+
+
+#########ソロのネクロマンサー##################
+news_event = {#翻訳nfところ
+	id = news2.97
+	title = news2.44.t
+	desc = news2.44.d
+	picture = GFX_news_event_den_1
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.44.a
+	}
+}
+
+
+#########ソロのネクロマンサー##################
+news_event = {#
+	id = news2.98
+	title = news2.98.t
+	desc = news2.98.d
+	picture = GFX_news_event_den_2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.98.a
+		trigger = { tag = DEN }
+	}
+	
+	option = {
+		name = news2.98.b
+		trigger = { NOT = { tag = DEN } }
+	}
+
+}
+
+
+
+#########ガバ物理ブースター##################
+news_event = {#
+	id = news2.99
+	title = news2.99.t
+	desc = news2.99.d
+	picture = GFX_news_event_gaba
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.99.a
+		trigger = { tag = ENG }
+	}
+	
+	option = {
+		name = news2.99.b
+		trigger = { tag = ITA }
+	}
+	
+	option = {
+		name = news2.99.c
+		trigger = { tag = ROM }
+	}
+	
+	option = {
+		name = news2.99.e
+		trigger = { NOT = { tag = ITA tag = ENG tag = ROM } }
+		
+	}
+
+}
+
+
+
+
+#########ネコソ戦開幕##################
+news_event = {#
+	id = news2.100
+	title = news2.100.t
+	desc = news2.100.d
+	picture = GFX_news_event_bnkrg2
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.100.a
+		trigger = { tag = SOV }
+	}
+	
+	option = {
+		name = news2.100.b
+		trigger = { tag = BNK }
+	}
+	
+	option = {
+		name = news2.100.c
+		trigger = { NOT = { tag = SOV tag = BNK } }
+		
+	}
+
+}
+
+
+
+#########ASTKがタンヌトゥバに##################
+news_event = {#
+	id = news2.101
+	title = news2.101.t
+	desc = news2.101.d
+	picture = GFX_news_event_tan_astk
+	
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	
+
+	option = {
+		name = news2.101.a
+		trigger = { tag = TAN }
+	}
+	
+	option = {
+		name = news2.101.b
+		trigger = { NOT = { tag = TAN } }
+	}
+
+}

@@ -1,0 +1,1078 @@
+﻿division_template = {
+				name = "死者の群れ" 
+
+				regiments = {
+					den_inf = { x = 0 y = 0 }
+					den_inf = { x = 0 y = 1 }
+					den_inf = { x = 0 y = 2 }
+					den_inf = { x = 0 y = 3 }
+					den_inf = { x = 0 y = 4 }
+					
+					den_inf = { x = 1 y = 0 }
+					den_inf = { x = 1 y = 1 }
+					den_inf = { x = 1 y = 2 }
+					den_inf = { x = 1 y = 3 }
+					den_inf = { x = 1 y = 4 }
+					
+					den_inf = { x = 2 y = 0 }
+					den_inf = { x = 2 y = 1 }
+					den_inf = { x = 2 y = 2 }
+					den_inf = { x = 2 y = 3 }
+					den_inf = { x = 2 y = 4 }
+					
+					den_inf = { x = 3 y = 0 }
+					den_inf = { x = 3 y = 1 }
+					den_inf = { x = 3 y = 2 }
+					den_inf = { x = 3 y = 3 }
+					den_inf = { x = 3 y = 4 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+}
+
+units = {
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =  "死者の群れ"
+		location = 6287  # Copenhagen
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "2. Sjællandske Division"
+		name =  "死者の群れ"
+		location = 3325  # Odense
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { # "1. Jyske Division"
+		name =  "死者の群れ"
+		location = 394  # Aalborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = { 
+		name =   "死者の群れ"
+		location = 11251  # Sonderborg
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division = {
+		name = "死者の群れ"
+		location = 6364  # Aarhus
+		division_template = "死者の群れ"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+
+}

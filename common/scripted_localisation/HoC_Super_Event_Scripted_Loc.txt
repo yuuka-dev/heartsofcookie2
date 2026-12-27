@@ -1,0 +1,632 @@
+#Titles
+defined_text = {
+    name = get_super_event_title
+	
+    text = {
+        trigger = {
+            has_global_flag = GER_WW2
+        }
+        localization_key = "sp_event_Second_World_War"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = ALC_in_marinas
+        }
+        localization_key = "sp_event_ALC_in_marinas"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_Boss_Hekate
+        }
+        localization_key = "sp_event_HoC_Super_Event_Boss_Hekate"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_Boss_Junko
+        }
+        localization_key = "sp_event_HoC_Super_Event_Boss_Junko"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_ITA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_ITA"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_GER
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_GER"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_ENG
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_ENG"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_FRA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_FRA"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_SOV
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_SOV"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_JAP
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_JAP"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_USA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_USA"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_BRA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_BRA"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_BNK
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_BNK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_CHI
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_CHI"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_PRC
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_PRC"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_GER_SOV_Faction
+        }
+        localization_key = "sp_event_HoC_Super_Event_GER_SOV_Faction"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ISR_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_ISR_NewFaction"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ITA_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_ITA_NewFaction"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_JAP_YMN_Faction
+        }
+        localization_key = "sp_event_HoC_Super_Event_JAP_YMN_Faction"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_SOV_fascism
+        }
+        localization_key = "sp_event_HoC_Super_Event_SOV_fascism"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_SOV_purge
+        }
+        localization_key = "sp_event_HoC_Super_Event_SOV_purge"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_TAN_rtamode
+        }
+        localization_key = "sp_event_HoC_Super_Event_TAN_rtamode"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ITA_NewFaction2
+        }
+        localization_key = "sp_event_HoC_Super_Event_ITA_NewFaction2"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_SZ_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_SZ_NewFaction"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_POR_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_POR_NewFaction"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_PRC_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_PRC_NewFaction"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_GER_VS_SOV
+        }
+        localization_key = "sp_event_HoC_Super_Event_GER_VS_SOV"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_TUR_VS_ISR
+        }
+        localization_key = "sp_event_HoC_Super_Event_TUR_VS_ISR"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ENG_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_ENG_NewFaction"
+    }
+
+}
+
+
+
+
+#Quotes
+defined_text = {
+    name = get_super_event_quote
+    
+    text = {
+        trigger = {
+            has_global_flag = GER_WW2
+        }
+        localization_key = "sp_event_Second_World_War_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = ALC_in_marinas
+        }
+        localization_key = "sp_event_ALC_in_marinas_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_Boss_Hekate
+        }
+        localization_key = "sp_event_HoC_Super_Event_Boss_Hekate_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_Boss_Junko
+        }
+        localization_key = "sp_event_HoC_Super_Event_Boss_Junko_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_ITA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_ITA_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_GER
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_GER_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_ENG
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_ENG_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_FRA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_FRA_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_SOV
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_SOV_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_JAP
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_JAP_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_USA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_USA_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_BRA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_BRA_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_BNK
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_BNK_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_CHI
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_CHI_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_PRC
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_PRC_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_GER_SOV_Faction
+        }
+        localization_key = "sp_event_HoC_Super_Event_GER_SOV_Faction_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ISR_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_ISR_NewFaction_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ITA_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_ITA_NewFaction_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_JAP_YMN_Faction
+        }
+        localization_key = "sp_event_HoC_Super_Event_JAP_YMN_Faction_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_SOV_fascism
+        }
+        localization_key = "sp_event_HoC_Super_Event_SOV_fascism_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_SOV_purge
+        }
+        localization_key = "sp_event_HoC_Super_Event_SOV_purge_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_TAN_rtamode
+        }
+        localization_key = "sp_event_HoC_Super_Event_TAN_rtamode_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ITA_NewFaction2
+        }
+        localization_key = "sp_event_HoC_Super_Event_ITA_NewFaction2_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_SZ_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_SZ_NewFaction_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_POR_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_POR_NewFaction_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_PRC_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_PRC_NewFaction_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_GER_VS_SOV
+        }
+        localization_key = "sp_event_HoC_Super_Event_GER_VS_SOV_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_TUR_VS_ISR
+        }
+        localization_key = "sp_event_HoC_Super_Event_TUR_VS_ISR_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ENG_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_ENG_NewFaction_QUOTE"
+    }
+	
+}
+
+#Remarks
+defined_text = {
+    name = get_super_event_remark
+    
+    text = { 
+        trigger = {
+            has_global_flag = GER_WW2
+        }
+        localization_key = "sp_event_Second_World_War_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = ALC_in_marinas
+        }
+        localization_key = "sp_event_ALC_in_marinas_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_Boss_Hekate
+        }
+        localization_key = "sp_event_HoC_Super_Event_Boss_Hekate_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_Boss_Junko
+        }
+        localization_key = "sp_event_HoC_Super_Event_Boss_Junko_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_ITA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_ITA_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_GER
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_GER_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_ENG
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_ENG_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_FRA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_FRA_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_SOV
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_SOV_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_JAP
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_JAP_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_USA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_USA_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_BRA
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_BRA_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_BNK
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_BNK_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_CHI
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_CHI_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_FinalAttack_PRC
+        }
+        localization_key = "sp_event_HoC_Super_Event_FinalAttack_PRC_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_GER_SOV_Faction
+        }
+        localization_key = "sp_event_HoC_Super_Event_GER_SOV_Faction_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ISR_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_ISR_NewFaction_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ITA_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_ITA_NewFaction_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_JAP_YMN_Faction
+        }
+        localization_key = "sp_event_HoC_Super_Event_JAP_YMN_Faction_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_SOV_fascism
+        }
+        localization_key = "sp_event_HoC_Super_Event_SOV_fascism_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_SOV_purge
+        }
+        localization_key = "sp_event_HoC_Super_Event_SOV_purge_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_TAN_rtamode
+        }
+        localization_key = "sp_event_HoC_Super_Event_TAN_rtamode_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ITA_NewFaction2
+        }
+        localization_key = "sp_event_HoC_Super_Event_ITA_NewFaction2_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_SZ_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_SZ_NewFaction_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_POR_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_POR_NewFaction_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_PRC_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_PRC_NewFaction_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_GER_VS_SOV
+        }
+        localization_key = "sp_event_HoC_Super_Event_GER_VS_SOV_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_TUR_VS_ISR
+        }
+        localization_key = "sp_event_HoC_Super_Event_TUR_VS_ISR_REMARK"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = HoC_Super_Event_ENG_NewFaction
+        }
+        localization_key = "sp_event_HoC_Super_Event_ENG_NewFaction_REMARK"
+    }
+	
+	
+	
+	
+}

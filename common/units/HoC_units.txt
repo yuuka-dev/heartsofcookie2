@@ -1,0 +1,7823 @@
+sub_units = {
+
+	hensyuusya = {#ENG
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = yes
+		marines = yes
+		
+		priority = 1000
+		ai_priority = 1000
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 225	#old 17
+		max_organisation = 250	#old 50
+		default_morale = 2.50	#old 0.25
+		defense = 0.20
+		hard_attack = 2
+		soft_attack = 1.75
+		experience_loss_factor = -0.01
+		ap_attack = 1
+		recon = 0.10
+		manpower = 1250
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.50
+	
+		need = {
+			infantry_equipment = 200
+		}
+
+		marsh = {
+			attack = 0.5
+			defence = 0.5
+			movement = 0.5
+		}
+		river = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		amphibious = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		ocean = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		lakes = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.25
+			movement = 0.25
+		}
+	}
+	
+	
+	
+	
+	hensyuusya2 = {#ENG
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = yes
+		marines = yes
+		
+		priority = 1000
+		ai_priority = 1000
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 300	#old 17
+		max_organisation = 300	#old 50
+		default_morale = 2.0	#old 0.25
+		defense = 0.75
+		hard_attack = 3
+		soft_attack = 3
+		ap_attack = 3
+		experience_loss_factor = -0.01
+		recon = 0.25
+		manpower = 1250
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.85
+	
+		need = {
+			infantry_equipment = 200
+		}
+
+		marsh = {
+			attack = 0.5
+			defence = 0.5
+			movement = 0.5
+		}
+		river = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		amphibious = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		ocean = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		lakes = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.25
+			movement = 0.25
+		}
+	}
+	
+	
+	
+	eng_art = {#ENG
+		sprite = artillery
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 1000
+		ai_priority = 1000
+		active = no
+
+		type = {
+			infantry
+			artillery
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_army
+			category_line_artillery
+			category_artillery
+			category_hoc_unit
+		}
+		
+		combat_width = 3
+		
+		#Size Definitions
+		max_strength = 60	#old 0.6
+		max_organisation = 90	#old 15
+		default_morale = 0.60	#old 0.1
+		defense = 0.20
+		hard_attack = 4.5
+		soft_attack = 0.75
+		breakthrough = -0.10
+		armor_value = 1
+		hardness = 0.5
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 110
+		ap_attack = 6
+		weight = 0.5
+	
+		need = {
+			artillery_equipment = 60
+		}
+		
+		marsh = {
+			attack = 0.5
+			defence = 0.5
+			movement = 0.5
+		}
+		river = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		amphibious = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		ocean = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		lakes = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.25
+			movement = 0.25
+		}
+		
+	}
+	
+	
+	
+	alcpene = {#ITA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = yes
+		marines = yes
+		
+		priority = 1000
+		ai_priority = 1000
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 150	#old 20
+		max_organisation = 450	#old 60
+		default_morale = 2.00
+		defense = 0.33
+		hard_attack = 3
+		soft_attack = 3.50
+		air_attack = 0.25
+		ap_attack = 3
+		manpower = 1200
+		maximum_speed = 0.10
+
+		#Misc Abilities
+		training_time = 120
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.15
+	
+		need = {
+			infantry_equipment = 200
+		}
+
+		marsh = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		river = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		amphibious = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		
+		ocean = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		lakes = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		marsh = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		
+		forest = {
+			attack = 1
+			defence = 1
+		}
+		mountain = {
+			attack = 1.25
+			defence = 1.25
+		}
+		jungle = {
+			attack = 0.80
+			defence = 0.80
+		}
+		marsh = {
+			attack = 0.75
+			defence = 0.75
+		}
+		urban = {
+			attack = 0.50
+			defence = 0.25
+		}
+
+		hardness = 0.25
+		armor_value = 1
+	}
+	
+	
+	ita_antiair = {#ITA
+		sprite = light_armor
+		map_icon_category = armored
+		priority = 3000
+		ai_priority = 3000
+		active = no
+		training_time = 180
+
+		type = {
+			armor
+			anti_air
+		}
+		
+		group = armor
+		
+		categories = {
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 2
+
+		need = {
+			light_tank_chassis = 15
+			infantry_equipment = 150
+			light_tank_aa_chassis = 5
+		}
+
+		manpower = 500
+		max_organisation = 85	#old 13
+		default_morale = 0.7	#old 0.1
+		max_strength = 70	#old 0.6
+		training_time = 105
+		maximum_speed = -0.50
+		weight = 1
+		
+		supply_consumption = 0.1
+
+		#Tanks are awesome
+		soft_attack = 0.50
+		air_attack = 0
+		hard_attack = 0.55
+		breakthrough = 0.15
+
+		forest = {
+		    attack = -0.2
+			movement = -0.4
+		}
+		mountain = 	{
+		    attack = -0.1
+		}
+		jungle = {
+		    attack = -0.1
+			movement = -0.2
+		}
+		marsh = {
+		    attack = -0.1 
+			movement = -0.1
+		}
+		urban = {
+			attack = -0.1
+			defence = -0.1
+		}
+		river = { 
+			attack = -0.2 
+			movement = -0.2
+		}
+		amphibious = { 
+			attack = -0.15
+		}
+	}
+	
+	
+	
+	ita_art = {#ITA
+		sprite = artillery
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 1000
+		ai_priority = 1000
+		active = no
+
+		type = {
+			infantry
+			artillery
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_army
+			category_line_artillery
+			category_artillery
+			category_hoc_unit
+		}
+		
+		combat_width = 3
+		
+		#Size Definitions
+		max_strength = 60	#old 0.6
+		max_organisation = 4	#old 1
+		default_morale = 1.80	#old 0.3
+		defense = 0.50
+		hard_attack = 0.50
+		soft_attack = 0.60
+		ap_attack = 2
+		manpower = 350
+
+		#Misc Abilities
+		training_time = 99
+		#suppression = 1
+		weight = 0.5
+	
+		need = {
+			artillery_equipment = 15
+			anti_tank_equipment = 15
+		}
+		
+		marsh = {
+			attack = -0.25
+		}
+		river = {
+			attack = -0.25
+		}
+		amphibious = {
+			attack = -0.25
+		}
+		
+		forest = {
+			attack = 1
+		}
+		mountain = {
+			attack = 1.25
+		}
+		jungle = {
+			attack = 0.80
+		}
+		marsh = {
+			attack = 0.75
+		}
+		urban = {
+			attack = 0.50
+			defence = 0.25
+		}
+		
+		
+		
+	}
+	
+	
+
+
+
+
+
+	iwana = {#GER
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 3000
+		ai_priority = 3000
+		active = no
+		training_time = 180
+
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 2
+
+		need = {
+			heavy_tank_chassis = 15
+			infantry_equipment = 150
+		}
+
+		manpower = 1000
+		max_organisation = 250	#old 35
+		default_morale = 1.50	#old 0.15
+		max_strength = 200	#old 2
+		maximum_speed = -0.10
+		soft_attack = 0.75
+		hard_attack = 0.95
+		ap_attack = 0.90
+		breakthrough = 0.50
+		armor_value = 1
+		defense = 0.75
+		weight = 1.5
+		
+		supply_consumption = 0.75
+
+		
+	}
+	
+	
+	
+	
+	motorized_ger = {#GER
+		sprite = motorized
+		map_icon_category = infantry
+
+		priority = 1000
+		ai_priority = 1000
+		active = no
+
+		type = {
+			motorized
+		}
+		
+		group = mobile
+		
+		categories = {
+			category_front_line
+			category_all_infantry
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 320	#old 35
+		max_organisation = 350	#old 75
+		default_morale = 1.50	#old 0.25
+		manpower = 1500
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.75
+		supply_consumption = 0.11
+		soft_attack = 1.50
+		hard_attack = 1.75
+		ap_attack = 1.75
+		breakthrough = 0.80
+		armor_value = 1
+		defense = 0.60
+	
+		# this is what moves us and sets speed
+		transport = motorized_equipment
+	
+		need = {
+			infantry_equipment = 100
+			motorized_equipment = 25
+		}
+
+	}
+	
+	
+	
+	
+	motorized_ger2 = {#GER
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 301
+		ai_priority = 100
+		active = no
+		training_time = 180
+		
+		type = {
+			armor
+			anti_air
+		}
+		
+		group = armor
+		
+		categories = {
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 1
+
+		need = {
+			heavy_tank_aa_chassis = 15
+			anti_tank_equipment = 5
+		}
+		manpower = 500
+		max_organisation = 240
+		default_morale = 0.6	#old 0.1
+		max_strength = 240	#old 0.6
+		weight = 1.5
+		supply_consumption = 0.1
+		maximum_speed = 1.50
+
+		#Tanks are awesome
+		soft_attack = 0.75
+		hard_attack = 0.30
+		armor_value = 0.75
+		defense = 0.80
+		
+	}
+	
+	azs_inf = {#GER
+		sprite = motorized
+		map_icon_category = infantry
+
+		priority = 1000
+		ai_priority = 1000
+		active = no
+
+		type = {
+			motorized
+		}
+		
+		group = mobile
+		
+		categories = {
+			category_front_line
+			category_all_infantry
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 300	#old 35
+		max_organisation = 400	#old 75
+		default_morale = 1	#old 0.25
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.75
+		supply_consumption = 0.11
+		soft_attack = 0.80
+		hard_attack = 5
+		ap_attack = 1.50
+		breakthrough = 0.75
+		armor_value = 1
+		defense = 0.50
+	
+		# this is what moves us and sets speed
+		transport = motorized_equipment
+	
+		need = {
+			infantry_equipment = 250
+			motorized_equipment = 25
+		}
+
+	}
+	
+	
+	azs_inf2 = {#GER
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 3000
+		ai_priority = 3000
+		active = no
+		training_time = 180
+
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 2
+
+		need = {
+			heavy_tank_chassis = 25
+			infantry_equipment = 175
+		}
+
+		manpower = 1000
+		max_organisation = 500	#old 35
+		default_morale = 2	#old 0.15
+		max_strength = 150	#old 2
+		maximum_speed = -0.10
+		soft_attack = 1
+		hard_attack = 1
+		ap_attack = 1.50
+		breakthrough = 2
+		armor_value = 4
+		defense = 0.80
+		weight = 1.5
+		
+		supply_consumption = 0.75
+
+		
+	}
+	
+	
+######	SOV
+	
+	shagohod = {#SOV
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 2503
+		ai_priority = 2503
+		active = no
+		training_time = 700
+
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 55
+
+		need = {
+			heavy_tank_chassis = 600
+			motorized_rocket_equipment = 500
+			rocket_artillery_equipment = 200
+			infantry_equipment = 20000
+		}
+
+		manpower = 75000
+		max_organisation = 4000	#old 200
+		default_morale = 0.3
+		max_strength = 3000	#old 100
+		maximum_speed = -0.50
+		soft_attack = 25
+		hard_attack = 100
+		ap_attack = 30
+		breakthrough = 5
+		armor_value = 10
+		defense = 25
+		weight = 50
+		
+		supply_consumption = 20
+
+		
+	}
+	
+	
+	
+	
+	kouhuku = {#SOV
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 333	#old 30
+		max_organisation = 350	#old 70
+		default_morale = 2	#old 0.40
+		defense = 0.55
+		hard_attack = 15
+		soft_attack = 0.85
+		air_attack = 1
+		ap_attack = 1.50
+		manpower = 500
+
+		#Misc Abilities
+		training_time = 120
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.85
+	
+		need = {
+			infantry_equipment = 250
+		}
+
+		marsh = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		forest = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		hills = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		mountain = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		jungle = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		marsh = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		plains = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		desert = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		river = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		urban = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		fort = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+
+		hardness = 0.25
+		armor_value = 0.00
+	}
+	
+	
+	
+	sov_inf = {#SOV
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 1
+		
+		#Size Definitions
+		max_strength = 300	#old 20
+		max_organisation = 500	#old 65
+		default_morale = 2.55	#old 0.70
+		defense = 0.66
+		hard_attack = 0.5
+		soft_attack = 1.15
+		air_attack = 0.22
+		ap_attack = 0.50
+		manpower = 2000
+
+		#Misc Abilities
+		training_time = 65
+		suppression = 1
+		weight = 0.5
+		breakthrough = 0.20
+	
+		need = {
+			infantry_equipment = 15
+		}
+		hardness = 0.15
+		armor_value = 0.00
+	}
+	
+	
+	
+	sov_amphibious_tank = {
+		sprite = amphibious_armor
+		map_icon_category = armored
+		priority = 2501
+		ai_priority = 2000
+		active = no
+		special_forces = no
+		marines = yes
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+			category_special_forces
+		}
+
+
+		combat_width = 2
+
+		need = {
+			amphibious_tank_chassis = 25
+		}
+		manpower = 750
+		max_organisation = 100
+		default_morale = 1.2
+		training_time = 180
+		max_strength = 40
+		weight = 1
+		defense = 0.50
+		hard_attack = 3
+		soft_attack = 0.40
+		supply_consumption = 0.2
+		ap_attack = 5
+		hardness = 0.50
+		armor_value = 6
+
+		marsh = {
+			attack = 0.2
+		}
+		river = {
+			attack = 0.3
+		}
+		amphibious = {
+			attack = 0.5
+		}	
+	}
+	
+	
+	
+	
+	
+	chi_inf = {#CHI PRC
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 250	#old 40
+		max_organisation = 280	#old 70
+		default_morale = 2.40	#old 0.50
+		defense = 0.30
+		hard_attack = 0.55
+		soft_attack = 0.85
+		manpower = 2500
+
+		#Misc Abilities
+		training_time = 70
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 100
+		}
+	}
+	
+	
+	
+	chi_inf2 = {#CHI
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 400	#old 40
+		max_organisation = 400	#old 70
+		default_morale = 2.00	#old 0.50
+		defense = 0.15
+		hard_attack = 5
+		soft_attack = 2.50
+		manpower = 5000
+
+		#Misc Abilities
+		training_time = 115
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 135
+		}
+	}
+	
+	
+	
+	prc_inf = {#PRC
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 350	#old 35
+		max_organisation = 300	#old 77
+		default_morale = 2.40	#old 0.50
+		defense = 0.50
+		hard_attack = 3
+		soft_attack = 1.25
+		manpower = 2500
+
+		#Misc Abilities
+		training_time = 135
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 200
+		}
+	}
+	
+	
+	
+	prc_inf2 = {#PRC
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 110	#old 35
+		max_organisation = 180	#old 77
+		default_morale = 0.60	#old 0.50
+		hard_attack = -0.40
+		soft_attack = 3.377
+		manpower = 1500
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		breakthrough = 1
+		ap_attack = 5
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 100
+		}
+	}
+	
+	
+	
+	
+	jap_inf = {#JAP
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 165	#old 20
+		max_organisation = 240	#old 60
+		default_morale = 1.75
+		defense = 0.50
+		hard_attack = 4
+		soft_attack = 3
+		air_attack = 1
+		ap_attack = 1
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 105
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.15
+	
+		need = {
+			infantry_equipment = 150
+		}
+
+		marsh = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		river = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		amphibious = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		
+		forest = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.20
+		}
+		mountain = {
+			attack = 0.60
+			defence = 0.35
+			movement = 0.10
+		}
+		jungle = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		marsh = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		urban = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		fort = {
+			attack = -0.35
+			defence = -0.35
+		}
+		urban = {
+			attack = -0.10
+			defence = -0.10
+		}
+		night = {
+			attack = 0.75
+			defence = 0.75
+		}
+
+		hardness = 0.10
+		armor_value = 0.00
+	}
+	
+	
+	
+	jap_cav = {#JAP
+		sprite = cavalry
+		map_icon_category = other
+		priority = 599
+		ai_priority = 200
+		active = no
+		cavalry = yes
+
+		type = {
+			infantry
+		}
+		
+		group = mobile
+		
+		categories = {
+			category_front_line
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 400	#old 35
+		max_organisation = 460	#old 65
+		default_morale = 2.85
+		suppression = 5
+		defense = 0.35
+		hard_attack = 5
+		soft_attack = 3.55
+		air_attack = 1
+		ap_attack = 1
+		manpower = 1500
+
+		maximum_speed = -0.20
+		training_time = 120		
+		weight = 0.5
+	
+		need = {
+			infantry_equipment = 150
+		}
+
+	}
+	
+	
+	jap_tank = {
+		sprite = light_armor
+		map_icon_category = armored
+		priority = 2501
+		ai_priority = 2000
+		active = no
+		
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+
+		combat_width = 2
+
+		need = {
+			light_tank_chassis = 20
+		}
+		manpower = 750
+		max_organisation = 120	#old 10
+		default_morale = 2.80	#old 0.3
+		training_time = 180
+		max_strength = 140	#old 2
+		weight = 1
+		supply_consumption = 0.2
+
+		suppression = 5
+		defense = 0.35
+		hard_attack = 2
+		soft_attack = 2
+		air_attack = 1
+		ap_attack = 1
+
+		maximum_speed = -0.20
+
+		
+	}
+	
+	
+	
+	
+	fra_inf = {#FRA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 100	#old 15
+		max_organisation = 240	#old 60
+		default_morale = 0.65
+		maximum_speed = 0.15
+		defense = 0.15
+		hard_attack = 2
+		soft_attack = 0.80
+		ap_attack = 6
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 75
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.10
+	
+		need = {
+			infantry_equipment = 125
+		}
+		
+		fort = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.25
+		}
+		urban = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.25
+		}
+
+		hardness = 0.10
+		armor_value = 0.00
+	}
+	
+	
+	
+	fra_art = {#FRA
+		sprite = artillery
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+			artillery
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_army
+			category_line_artillery
+			category_artillery
+			category_hoc_unit
+		}
+		
+		combat_width = 1
+		
+		#Size Definitions
+		max_strength = 60	#old 0.6
+		max_organisation = 40	#old 1
+		default_morale = 0.15
+		defense = -0.75
+		hard_attack = -0.50
+		soft_attack = -0.35
+		ap_attack = -0.55
+		manpower = 250
+
+		#Misc Abilities
+		training_time = 110
+		#suppression = 1
+		weight = 0.5
+	
+		need = {
+			artillery_equipment = 10
+			anti_tank_equipment = 10
+			anti_air_equipment = 10
+		}
+		
+		fort = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.25
+		}
+		urban = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.25
+		}
+		
+		
+		
+	}
+	
+	
+	
+	
+	fra_inf2 = {#FRA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 80	#old 15
+		max_organisation = 300	#old 60
+		#maximum_speed = 0.15
+		default_morale = 3
+		defense = 0.25
+		hard_attack = 0
+		soft_attack = 0
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 95
+		suppression = 1
+		weight = 0.5
+		experience_loss_factor = -0.03
+		casualty_trickleback = 0.02
+		reliability_factor = 0.05
+		recon = 0.5
+		breakthrough = 0.10
+	
+		need = {
+			infantry_equipment = 125
+		}
+		
+		fort = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.25
+		}
+		urban = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.25
+		}
+		
+		
+
+		hardness = 0.10
+		armor_value = 0.00
+		
+	}
+	
+	
+	
+	ymn_inf = {#YMN
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 400	#old 30
+		max_organisation = 400	#old 25
+		default_morale = 2.10	#old 0.35
+		defense = 1
+		soft_attack = 3
+		ap_attack = 1
+		manpower = 2000
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.5
+	
+		need = {
+			infantry_equipment = 100
+		}
+		
+		
+		forest = {
+			attack = 0.75
+			movement = 0.25
+		}
+		mountain = {
+			attack = 1
+			movement = 0.25
+		}
+		jungle = {
+			attack = 0.35
+			movement = 0.25
+		}
+		marsh = {
+			attack = 0.35
+			movement = 0.25
+		}
+		urban = {
+			attack = 0.35
+			movement = 0.25
+		}
+		
+	}
+	
+	
+	
+	ymn_inf2 = {#YMN
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 80	#old 1
+		max_organisation = 95	#old 50
+		default_morale = 2.10	#old 0.35
+		defense = 0.75
+		hard_attack = 2.50
+		soft_attack = 0.40
+		ap_attack = 3
+		hardness = 0.85
+		maximum_speed = -0.47
+		
+		manpower = 1750
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.5
+		supply_consumption = -1
+		armor_value = 2
+	
+		need = {
+			infantry_equipment = 150
+			light_tank_chassis = 5
+		}
+		
+		
+		forest = {
+			attack = 0.75
+		}
+		mountain = {
+			attack = 1
+		}
+		jungle = {
+			attack = 0.35
+		}
+		marsh = {
+			attack = 0.35
+		}
+		urban = {
+			attack = 0.35
+		}
+		
+	}
+	
+	
+	
+	can_inf = {#CAN
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 200	#old 40
+		max_organisation = 140	#old 35
+		#maximum_speed = -0.50
+		#movement = -0.50 
+		default_morale = 0.90	#old 0.15
+		defense = 0.50
+		hard_attack = 0.50
+		soft_attack = 0.50
+		manpower = 1200
+		breakthrough = -0.20
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 150
+		}
+		
+	}
+	
+	
+	mal_inf = {#MAL
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 200	#old 40
+		max_organisation = 250	#old 62
+		maximum_speed = 0.10
+		#movement = -0.50 
+		default_morale = 0.90	#old 0.15
+		defense = -0.15
+		hard_attack = 1
+		soft_attack = 1
+		manpower = 900
+		breakthrough = 0.20
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 150
+		}
+		
+	}
+	
+	
+	aus_inf = {#AUS
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 145	#old 25
+		max_organisation = 180	#old 45
+		default_morale = 2.40	#old 0.40
+		defense = -0.10
+		hard_attack = 12
+		soft_attack = -0.50
+		manpower = 1200
+		breakthrough = 0.20
+		ap_attack = 5
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 150
+		}
+		
+		mountain = {
+			attack = 0.25
+			defence = 0.25
+		}
+		jungle = {
+			attack = 0.25
+			defence = 0.25
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.25
+		}
+		
+		
+		
+	}
+	
+	
+	usa_inf = {#USA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 450	#old 35
+		max_organisation = 350	#old 60
+		default_morale = 2.40	#old 0.50
+		defense = 1.75
+		hard_attack = 4
+		soft_attack = 5
+		ap_attack = 8
+		manpower = 1400
+		breakthrough = 0.40
+
+		#Misc Abilities
+		training_time = 135
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 300
+		}
+		
+	}
+	
+	
+	usa_art = {#USA
+		sprite = artillery
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+			artillery
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_army
+			category_line_artillery
+			category_artillery
+			category_hoc_unit
+		}
+		
+		combat_width = 3
+		
+		#Size Definitions
+		max_strength = 240	#old 0.6
+		default_morale = 1.20	#old 0.20
+		defense = 0.30
+		hard_attack = 2
+		soft_attack = 2.5
+		ap_attack = 20
+		manpower = 1100
+
+		#Misc Abilities
+		training_time = 110
+		#suppression = 1
+		weight = 0.5
+	
+		need = {
+			artillery_equipment = 120
+		}
+	}
+	
+	
+	riba = {#USA
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 2503
+		ai_priority = 2503
+		active = no
+		training_time = 800
+
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 120
+
+		need = {
+			heavy_tank_chassis = 1000
+			light_tank_chassis = 1000
+			infantry_equipment = 50000
+		}
+
+		manpower = 10000
+		max_organisation = 4000	#old 255
+		default_morale = 4.10
+		max_strength = 12500	#old 200
+		maximum_speed = -0.48
+		soft_attack = 250
+		hard_attack = 200
+		ap_attack = 70
+		breakthrough = 15
+		armor_value = 20
+		defense = 120
+		weight = 5
+		
+		supply_consumption = 5
+
+		
+	}
+	
+	
+	
+	
+	usa_inf2 = {#USA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 650	#old 35
+		max_organisation = 600	#old 60
+		default_morale = 2.40	#old 0.50
+		defense = 1.05
+		hard_attack = 5
+		soft_attack = 3
+		manpower = 1750
+		breakthrough = 0.85
+		recon = 0.05
+		casualty_trickleback = 0.02
+		experience_loss_factor = 0.02
+		initiative = 0.02
+
+		#Misc Abilities
+		training_time = 135
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 150
+		}
+		
+	}
+	
+	
+	
+	usa_inf3 = {
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 2501
+		ai_priority = 2000
+		active = no
+		
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+
+		combat_width = 2
+
+		need = {
+			heavy_tank_chassis = 40
+			anti_air_equipment = 15
+		}
+		manpower = 1500
+		max_organisation = 250	#old 10
+		default_morale = 1.50	#old 0.3
+		training_time = 100
+		max_strength = 300	#old 2
+		weight = 1
+		supply_consumption = 0.2
+		maximum_speed = 1
+
+		 soft_attack = 3
+		 hard_attack = 4
+		 air_attack = 1.5
+		 defense = 1.75
+		 breakthrough = 0.65
+		 hardness = 2
+		 armor_value = 2
+		 
+
+	}
+	
+	
+	
+	bnk_inf = {#BNK
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 200	#old 25
+		max_organisation = 240	#old 60
+		default_morale = 1.50
+		defense = 0.15
+		hard_attack = 4
+		soft_attack = 3
+		manpower = 1250
+		ap_attack = 1
+		breakthrough = 0.85
+		maximum_speed = 0.50
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 200
+		}
+		
+		
+		fort = {
+			attack = 0.35
+			defence = 0.30
+			movement = 0.20
+		}
+		night = {
+			attack = 0.35
+			defence = 0.30
+			movement = 0.20
+		}
+		urban = {
+			attack = 0.35
+			defence = 0.30
+			movement = 0.20
+		}
+		river = {
+			attack = -0.15
+			defence = -0.30
+			movement = -0.30
+		}
+		marsh = {
+			attack = -0.15
+			defence = -0.30
+			movement = -0.30
+		}
+		amphibious = {
+			attack = -0.15
+			defence = -0.30
+			movement = -0.30
+		}
+		
+	}
+	
+	
+	
+	bnk_inf2 = {#BNK
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 300	#old 40
+		max_organisation = 350	#old 77
+		default_morale = 4.80	#old 0.80
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 90
+		weight = 0.5
+		supply_consumption = 0.00
+		defense = 0.50
+		hard_attack = -0.15
+		soft_attack = -0.15
+		ap_attack = 4
+		breakthrough = 0.85
+		maximum_speed = 0.50
+		
+		casualty_trickleback = 0.025
+		experience_loss_factor = -0.025
+	
+		need = {
+			infantry_equipment = 150
+			support_equipment = 15
+		}
+		
+	}
+	
+	
+	bnk_inf3 = {#BNK
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 145	#old 40
+		max_organisation = 180	#old 77
+		default_morale = 1.80	#old 0.80
+		manpower = 750
+		maximum_speed = 0.50
+
+		#Misc Abilities
+		training_time = 166
+		weight = 0.5
+		supply_consumption = 0.00
+		defense = 0.33
+		hard_attack = 7
+		soft_attack = 4
+		recon = 0.025
+		breakthrough = 0.35
+		ap_attack = 11
+	
+		need = {
+			infantry_equipment = 300
+		}
+		
+	}
+	
+	
+	
+	bra_inf = {#BRA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 160	#old 20
+		max_organisation = 200	#old 45
+		default_morale = 2.10	#old 0.35
+		defense = -0.33
+		hard_attack = -0.99
+		soft_attack = 0.50
+		air_attack = 1
+		manpower = 1300
+		breakthrough = 1.25
+		maximum_speed = 0.35
+		air_attack = 0.50
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 150
+			artillery_equipment = 50
+		}
+		
+	}
+	
+	
+	bra_inf2 = {#BRA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 180	#old 30
+		max_organisation = 180	#old 45
+		default_morale = 2.10	#old 0.35
+		defense = -0.15
+		hard_attack = 0.55
+		soft_attack = -0.99
+		manpower = 1300
+		breakthrough = 0.50
+		maximum_speed = 0.35
+		air_attack = 0.50
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 150
+			anti_tank_equipment = 10
+		}
+		
+	}
+	
+	
+	
+	
+	bra_inf3 = {#FRA
+		sprite = artillery
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+			artillery
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_army
+			category_line_artillery
+			category_artillery
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 150	#old 0.6
+		max_organisation = 125	#old 1
+		default_morale = 0.50
+		defense = -0.25
+		hard_attack = -0.15
+		soft_attack = -0.20
+		ap_attack = -0.15
+		manpower = 500
+
+		#Misc Abilities
+		training_time = 110
+		#suppression = 1
+		weight = 0.5
+	
+		need = {
+			artillery_equipment = 25
+			anti_tank_equipment = 25
+			anti_air_equipment = 25
+		}
+		
+		
+	}
+	
+	
+	amazon_inf = {#BRA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 120	#old 20
+		max_organisation = 260	#old 45
+		default_morale = 2.40	#old 0.35
+		defense = 0.25
+		hard_attack = 1.25
+		soft_attack = 3.50
+		air_attack = -0.75
+		manpower = 600
+		breakthrough = 0.70
+		maximum_speed = 0.55
+		air_attack = -0.50
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 250
+		}
+		
+		
+		forest = {
+			attack = 0.50
+			defence = 0.50
+		}
+		mountain = {
+			attack = 0.25
+			defence = 0.25
+		}
+		jungle = {
+			attack = 0.80
+			defence = 0.80
+		}
+		
+	}
+	
+	
+	
+	rom_inf = {#ROM
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 100	#old 15
+		max_organisation = 140	#old 35
+		default_morale = 2.10	#old 0.35
+		defense = -0.25
+		hard_attack = 9
+		soft_attack = 6
+		manpower = 1000
+		breakthrough = 0.85
+		maximum_speed = 0.20
+		ap_attack = 2
+
+		#Misc Abilities
+		training_time = 150
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 250
+		}
+		
+	}
+	
+	
+	
+	rom_inf2 = {#ROM
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 130	#old 15
+		max_organisation = 170	#old 35
+		default_morale = 1.75	#old 0.35
+		defense = 0.25
+		hard_attack = 1
+		soft_attack = 8
+		manpower = 1500
+		breakthrough = 0.75
+		ap_attack = 1
+
+		#Misc Abilities
+		training_time = 180
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 200
+		}
+		
+	}
+	
+	
+	por_inf = {#POR
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 85	#old 
+		max_organisation = 175	#old 25
+		default_morale = 1.80	#old 0.30
+		defense = -0.20
+		hard_attack = -0.20
+		soft_attack = -0.20
+		manpower = 1000
+		breakthrough = 0.20
+		build_cost_ic = 0.4
+		ap_attack = 0.10
+
+		#Misc Abilities
+		training_time = 100
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 120
+			anti_tank_equipment = 15
+			artillery_equipment = 15
+		}
+		
+	}
+	
+	
+	
+	sia_inf = {#SIA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 160	#old 40
+		max_organisation = 240	#old 35
+		#maximum_speed = -0.50
+		#movement = -0.50 
+		default_morale = 2.40	#old 0.50
+		defense = 0.30
+		hard_attack = 1
+		soft_attack = 0.40
+		manpower = 1400
+		breakthrough = 0.50
+
+		#Misc Abilities
+		training_time = 125
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 150
+		}
+		
+	}
+	
+	
+	
+	
+	sia_inf2 = {#SIA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 90	#old 40
+		max_organisation = 120	#old 35
+		#maximum_speed = -0.50
+		#movement = -0.50 
+		default_morale = 1.80	#old 0.30
+		defense = 0.00
+		hard_attack = -0.10
+		soft_attack = -0.15
+		manpower = 500
+
+		#Misc Abilities
+		training_time = 85
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 50
+		}
+		
+	}
+	
+	
+	
+	
+	tan_inf = {#TAN
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 145	#old 40
+		max_organisation = 240	#old 35
+		maximum_speed = 0.50
+		default_morale = 1.80	#old 0.30
+		defense = -0.30
+		hard_attack = 5
+		soft_attack = 2
+		manpower = 1000
+		breakthrough = 0.77
+
+		#Misc Abilities
+		training_time = 99
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 200
+		}
+		
+	}
+	
+	
+	
+	karate = {#KARATE
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 190	#old 40
+		max_organisation = 280	#old 35
+		default_morale = 2.10	#old 0.35
+		defense = 0.30
+		hard_attack = 0
+		soft_attack = 4
+		ap_attack = 3
+		manpower = 800
+		breakthrough = 0.25
+
+		#Misc Abilities
+		training_time = 200
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 25
+		}
+		
+	}
+	
+	
+	karate_2 = {#KARATE
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 360	#old 40
+		max_organisation = 560	#old 35
+		default_morale = 4.10	#old 0.35
+		defense = 0.90
+		hard_attack = 8
+		soft_attack = 8
+		ap_attack = 6
+		manpower = 800
+		breakthrough = 1
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 15
+		}
+		
+	}
+	
+	
+	tur_inf = {#TUR
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = yes
+		marines = yes
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 222	#old 20
+		max_organisation = 300	#old 60
+		default_morale = 2.40	#old 0.44
+		defense = 0.90
+		hard_attack = 1
+		soft_attack = 1.50
+		air_attack = 0.85
+		ap_attack = 0.50
+		manpower = 500
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.01
+		breakthrough = 0.10
+	
+		need = {
+			infantry_equipment = 150
+		}
+
+		forest = {
+			attack = 0.20
+		}
+		mountain = {
+			attack = 0.20
+		}
+		jungle = {
+			attack = 0.20
+		}
+		marsh = {
+			attack = 0.20
+		}
+		urban = {
+			attack = 0.20
+			defence = 0.20
+		}
+
+		hardness = 0.25
+		armor_value = 1
+	}
+	
+	
+	tur_inf2 = {#TUR
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = yes
+		marines = yes
+		
+		priority = 1000
+		ai_priority = 1000
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 175	#old 20
+		max_organisation = 220	#old 60
+		default_morale = 2.00
+		defense = 0.35
+		hard_attack = 0.25
+		soft_attack = 7
+		air_attack = 0.25
+		ap_attack = 3
+		manpower = 1200
+		maximum_speed = 0.10
+
+		#Misc Abilities
+		training_time = 120
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.15
+	
+		need = {
+			infantry_equipment = 250
+		}
+
+		
+		river = {
+			attack = 0.75
+			defence = 0.75
+			movement = 0.75
+		}
+		amphibious = {
+			attack = 0.75
+			defence = 0.25
+			movement = 0.50
+		}
+
+		jungle = {
+			attack = 0.50
+			defence = 0.50
+		}
+		marsh = {
+			attack = -0.25
+			defence = -0.25
+		}
+		urban = {
+			attack = 0.50
+			defence = 0.25
+		}
+
+		hardness = 0.25
+		armor_value = 1
+	}
+	
+	
+	tur_inf3 = {#TUR
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 275	#old 20
+		max_organisation = 220	#old 60
+		default_morale = 3.80
+		defense = 0.05
+		hard_attack = 2
+		soft_attack = 2
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 105
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.15
+		experience_loss_factor = -0.015
+		casualty_trickleback = 0.01
+		reliability_factor = 0.02
+	
+		need = {
+			infantry_equipment = 150
+		}
+
+		marsh = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		river = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		amphibious = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		
+		forest = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.20
+		}
+		mountain = {
+			attack = 0.60
+			defence = 0.35
+			movement = 0.10
+		}
+		jungle = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		marsh = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		urban = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		fort = {
+			attack = -0.35
+			defence = -0.35
+		}
+		urban = {
+			attack = -0.10
+			defence = -0.10
+		}
+		night = {
+			attack = 0.75
+			defence = 0.75
+		}
+
+		hardness = 0.10
+		armor_value = 0.00
+	}
+	
+	
+	
+	
+	tur_cav = {#TUR
+		sprite = cavalry
+		map_icon_category = other
+		priority = 599
+		ai_priority = 200
+		active = no
+		cavalry = yes
+
+		type = {
+			infantry
+		}
+		
+		group = mobile
+		
+		categories = {
+			category_front_line
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 300	#old 35
+		max_organisation = 275	#old 65
+		default_morale = 2.00	#old 0.44
+		defense = 0.85
+		hard_attack = 1
+		soft_attack = 2
+		air_attack = 0.25
+		ap_attack = 0.50
+		manpower = 1000
+
+		maximum_speed = 0.25
+		training_time = 100		
+		weight = 0.5
+		suppression = 2.25
+	
+		need = {
+			infantry_equipment = 110
+		}
+		
+		
+		forest = {
+			attack = 0.20
+		}
+		mountain = {
+			attack = 0.20
+		}
+		jungle = {
+			attack = 0.20
+		}
+		marsh = {
+			attack = 0.20
+		}
+		urban = {
+			attack = 0.20
+		}
+
+	}
+	
+	
+	
+	
+	
+	isr_inf = {#ISR
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 120	#old 40
+		max_organisation = 150	#old 35
+		default_morale = 0.50	#old 0.80
+		defense = -0.75
+		hard_attack = 12.5
+		soft_attack = 5.55	
+		manpower = 1000
+		breakthrough = 1.25
+		ap_attack = 2.50
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 100
+		}
+		
+	}
+	
+	
+	
+	isr_inf2 = {#ISR
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 400	#old 40
+		max_organisation = 450	#old 35
+		default_morale = 4.50	#old 0.80
+		defense = 0.80
+		hard_attack = 2
+		soft_attack = 3
+		manpower = 500
+		breakthrough = 0.50
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 150
+		}
+		
+	}
+	
+	
+	isr_inf3 = {#ISR
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 750	#old 40
+		max_organisation = 700	#old 35
+		default_morale = 6.50	#old 0.80
+		defense = 1.50
+		hard_attack = 2
+		soft_attack = 3
+		manpower = 1250
+		breakthrough = 2
+
+		#Misc Abilities
+		training_time = 999
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 50
+		}
+		
+	}
+	
+	
+	
+	
+	swe_inf = {#SWE
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 175	#old 40
+		max_organisation = 40	#old 35
+		default_morale = 2.50	#old 0.80
+		defense = 0.35
+		hard_attack = -0.85
+		soft_attack = 6
+		manpower = 1500
+		breakthrough = 0.40
+
+		#Misc Abilities
+		training_time = 60
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 150
+		}
+		
+	}
+	
+	
+	
+	motorized_swe = {#SWE
+		sprite = motorized
+		map_icon_category = infantry
+
+		priority = 599
+		ai_priority = 200
+		active = no
+
+		type = {
+			motorized
+		}
+		
+		group = mobile
+		
+		categories = {
+			category_front_line
+			category_all_infantry
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 150	#old 35
+		max_organisation = 200	#old 75
+		default_morale = 2.10	#old 0.25
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.75
+		supply_consumption = 0.11
+		soft_attack = 2
+		hard_attack = 6
+		ap_attack = 1.8
+		breakthrough = 0.50
+		armor_value = 1
+		defense = 0.35
+		maximum_speed = 0.25
+	
+		# this is what moves us and sets speed
+		transport = motorized_equipment
+	
+		need = {
+			infantry_equipment = 50
+			motorized_equipment = 55
+		}
+
+	}
+	
+	
+	remi_inf = {#HOL BEL VEN
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 140	#old 15
+		max_organisation = 200	#old 60
+		maximum_speed = 0.15
+		defense = 0.10
+		hard_attack = 0.33
+		soft_attack = 0.33
+		manpower = 1400
+
+		#Misc Abilities
+		training_time = 115
+		#suppression = 1
+		weight = 0.5
+		#experience_loss_factor = -0.03
+		#casualty_trickleback = 0.02
+		#reliability_factor = 0.05
+		#recon = 0.5
+	
+		need = {
+			infantry_equipment = 200
+		}
+		
+		marsh = {
+			attack = 0.10
+		}
+		river = {
+			attack = 0.10
+		}
+		amphibious = {
+			attack = 0.10
+		}
+		
+		forest = {
+			attack = 0.10
+		}
+		mountain = {
+			attack = 0.10
+		}
+		jungle = {
+			attack = 0.10
+		}
+		marsh = {
+			attack = 0.10
+		}
+		urban = {
+			attack = 0.10
+		}
+		
+		
+	}
+	
+	
+	hol_art = {#HOL
+		sprite = artillery
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+			artillery
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_army
+			category_line_artillery
+			category_artillery
+			category_hoc_unit
+		}
+		
+		combat_width = 3
+		
+		#Size Definitions
+		max_strength = 60	#old 0.6
+		max_organisation = 40	#old 1
+		default_morale = 0.15
+		defense = -0.20
+		hard_attack = -0.20
+		soft_attack = 0
+		ap_attack = 0.10
+		manpower = 300
+
+		#Misc Abilities
+		training_time = 110
+		#suppression = 1
+		weight = 0.5
+	
+		need = {
+			artillery_equipment = 12
+			anti_tank_equipment = 12
+			anti_air_equipment = 12
+		}
+	}
+	
+	
+	
+	
+	
+	
+	ven_inf = {# VEN
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+			artillery
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 100	#old 15
+		max_organisation = 270	#old 60
+		default_morale = 1
+		maximum_speed = 0.15
+		defense = 0.25
+		hard_attack = 3
+		soft_attack = 0.50
+		manpower = 1250
+
+		#Misc Abilities
+		training_time = 160
+		suppression = 1
+		weight = 0.5
+		#experience_loss_factor = -0.03
+		#casualty_trickleback = 0.02
+		#reliability_factor = 0.05
+		#recon = 0.1
+	
+		need = {
+			infantry_equipment = 225
+			artillery_equipment = 30
+		}
+		
+		amphibious = {
+			attack = -0.10
+		}
+		
+		forest = {
+			attack = -0.10
+		}
+		mountain = {
+			attack = -0.10
+		}
+		urban = {
+			attack = -0.10
+		}
+		
+		
+	}
+	
+	
+	
+	
+	sky_inf = {# 
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 125	#old 15
+		max_organisation = 220	#old 60
+		maximum_speed = 1.5
+		defense = -0.15
+		hard_attack = 0.75
+		soft_attack = 0.75
+		manpower = 1250
+
+		#Misc Abilities
+		training_time = 300
+		suppression = 1
+		weight = 0.5
+		#experience_loss_factor = -0.03
+		#casualty_trickleback = 0.02
+		#reliability_factor = 0.05
+		#recon = 0.1
+	
+		need = {
+			infantry_equipment = 150
+		}		
+	}
+	
+	
+	
+	
+	bel_inf = {#BEL
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 280	#old 15
+		max_organisation = 250	#old 60
+		defense = -0.25
+		hard_attack = 12
+		soft_attack = 3
+		manpower = 1500
+
+		#Misc Abilities
+		training_time = 120
+		suppression = 1
+		weight = 0.5
+		#experience_loss_factor = -0.03
+		#casualty_trickleback = 0.02
+		#reliability_factor = 0.05
+		#recon = 0.1
+	
+		need = {
+			infantry_equipment = 150
+		}		
+	}
+	
+	
+	
+	
+	
+	cze_inf = {#CZE
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 125	#old 15
+		max_organisation = 200	#old 60
+		defense = 0.50
+		hard_attack = 0.50
+		soft_attack = 0.35
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 0.75
+		weight = 0.5
+		#experience_loss_factor = -0.03
+		#casualty_trickleback = 0.02
+		#reliability_factor = 0.05
+		recon = 0.8
+	
+		need = {
+			infantry_equipment = 150
+		}		
+	}
+	
+	
+	
+	
+	
+	mex_inf = {#MEX
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 285	#old 15
+		max_organisation = 300	#old 60
+		defense = 0.05
+		hard_attack = 2.50
+		soft_attack = 1.50
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 70
+		suppression = 0.75
+		weight = 0.5
+		#experience_loss_factor = -0.03
+		#casualty_trickleback = 0.02
+		#reliability_factor = 0.05
+		#recon = 0.8
+		breakthrough = 0.30
+	
+		need = {
+			infantry_equipment = 50
+		}	
+
+
+		amphibious = {
+			attack = -0.33
+			defence = -0.50
+		}
+		
+		forest = {
+			attack = 0.35
+			defence = 0.25
+		}
+		mountain = {
+			attack = 0.35
+			defence = 0.25
+		}
+		urban = {
+			attack = 0.35
+			defence = 0.25
+		}
+		
+	}
+	
+	mex_inf2 = {#MEX
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 3000
+		ai_priority = 3000
+		active = no
+		training_time = 180
+
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 4
+
+		need = {
+			support_equipment = 30
+			infantry_equipment = 250
+		}
+
+		manpower = 5000
+		max_organisation = 750	#old 35
+		default_morale = 1.50	#old 0.15
+		max_strength = 1000	#old 2
+		maximum_speed = 0.25
+		soft_attack = 8
+		hard_attack = 10
+		ap_attack = 8
+		breakthrough = 3
+		armor_value = 1
+		defense = 3
+		weight = 1.5
+		
+		supply_consumption = 0.75
+		
+		amphibious = {
+			attack = -0.33
+			defence = -0.50
+		}
+		
+		forest = {
+			attack = -0.05
+			defence = 0.10
+		}
+		mountain = {
+			attack = -0.10
+			defence = -0.10
+		}
+		urban = {
+			attack = 0.35
+			defence = 0.25
+		}
+
+		
+	}
+	
+	
+	
+	
+	swi_inf = {#SWI
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 300	#old 15
+		max_organisation = 500	#old 60
+		default_morale = 1.20
+		defense = 0.85
+		hard_attack = 15
+		soft_attack = 6
+		manpower = 3000
+
+		#Misc Abilities
+		training_time = 200
+		suppression = 0.75
+		weight = 0.5
+		#experience_loss_factor = -0.03
+		#casualty_trickleback = 0.02
+		#reliability_factor = 0.05
+		#recon = 0.8
+		breakthrough = 4
+		ap_attack = 50
+		maximum_speed = 1
+	
+		need = {
+			infantry_equipment = 125
+		}	
+
+		
+		forest = {
+			attack = 0.35
+			defence = 0.25
+		}
+		mountain = {
+			attack = 0.35
+			defence = 0.25
+		}
+		urban = {
+			attack = 0.35
+			defence = 0.25
+		}
+		
+	}
+	
+	
+	
+	vin_inf = {#VIN
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = yes
+		marines = yes
+		
+		priority = 1000
+		ai_priority = 1000
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 110	#old 20
+		max_organisation = 300	#old 60
+		default_morale = 2.40
+		defense = 0.50
+		hard_attack = 3
+		soft_attack = 1
+		air_attack = 0.25
+		ap_attack = 1.5
+		manpower = 1200
+		maximum_speed = 0.05
+
+		#Misc Abilities
+		training_time = 120
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.25
+	
+		need = {
+			infantry_equipment = 200
+		}
+
+		marsh = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		river = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+
+		marsh = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		
+		forest = {
+			attack = 0.65
+			defence = 0.65
+		}
+		mountain = {
+			attack = 0.65
+			defence = 0.65
+		}
+		jungle = {
+			attack = 1
+			defence = 1
+		}
+
+		hardness = 0.25
+		armor_value = 1
+	}
+	
+	lux_inf = {#LUX
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 1
+		
+		#Size Definitions
+		max_strength = 300	#old 20
+		max_organisation = 500	#old 65
+		default_morale = 2.55	#old 0.70
+		defense = 0.66
+		hard_attack = 0.5
+		soft_attack = 1.15
+		air_attack = 0.22
+		ap_attack = 0.50
+		manpower = 250
+		maximum_speed = 1
+
+		#Misc Abilities
+		training_time = 65
+		suppression = 1
+		weight = 0.5
+		breakthrough = 0.20
+	
+		need = {
+			infantry_equipment = 15
+		}
+		hardness = 0.15
+		armor_value = 0.00
+	}
+	
+	
+	
+	
+	
+############################	BOSS	################################	
+	
+	
+	jnk_inf = {#JNK
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 500
+		max_organisation = 500	
+		default_morale = 2
+		defense = 2
+		hard_attack = 20
+		soft_attack = 5
+		manpower = 5000
+		maximum_speed = 0.75
+		breakthrough = 2.5
+		ap_attack = 10
+
+		#Misc Abilities
+		training_time = 180
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 1000
+		}
+		
+	}
+	
+	
+	
+	jnk_arm = {#JNK
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 2503
+		ai_priority = 2503
+		active = no
+		training_time = 180
+
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 2
+
+		need = {
+			heavy_tank_chassis = 250
+			infantry_equipment = 1250
+			super_heavy_tank_aa_chassis = 15
+		}
+
+		manpower = 10000
+		max_organisation = 300	#old 35
+		default_morale = 3
+		max_strength = 150	#old 2
+		maximum_speed = 0.25
+		soft_attack = 0.50
+		hard_attack = 0.50
+		ap_attack = 6
+		air_attack = 0.50
+		breakthrough = 3
+		armor_value = 10
+		defense = 3
+		weight = 1.5
+		
+		supply_consumption = 0.00
+
+		
+	}
+	
+	
+	
+	
+######	GRE(HENT)	
+	hent_inf = {#HENT
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 300
+		max_organisation = 300	
+		default_morale = 3
+		defense = 2.4
+		hard_attack = 16
+		soft_attack = 6
+		air_attack = 1
+		manpower = 5000
+		breakthrough = 3
+		ap_attack = 10
+
+		#Misc Abilities
+		training_time = 180
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 1000
+		}
+		
+	}
+	
+	
+	
+	hent_inf2 = {#HENT
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 2503
+		ai_priority = 2503
+		active = no
+		training_time = 180
+
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 2
+
+		need = {
+			heavy_tank_chassis = 250
+			infantry_equipment = 1250
+			super_heavy_tank_aa_chassis = 15
+		}
+
+		manpower = 1000
+		max_organisation = 240	#old 35
+		default_morale = 3
+		max_strength = 150	#old 2
+		soft_attack = 0.60
+		hard_attack = 0.25
+		ap_attack = 5
+		air_attack = 10
+		breakthrough = 3
+		armor_value = 10
+		defense = 2
+		weight = 1.5
+		
+		supply_consumption = 0.00
+
+		
+	}
+	
+
+	
+######	CROWN(USA)	
+	crown_inf = {#crown
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 120
+		max_organisation = 260	
+		default_morale = 3
+		defense = 0.50
+		hard_attack = 9
+		soft_attack = 6
+		air_attack = 18
+		manpower = 5000
+		maximum_speed = 1
+		breakthrough = 3
+
+		#Misc Abilities
+		training_time = 180
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 1000
+		}
+		
+		amphibious = {
+			attack = -0.85
+			movement = -0.98
+		}
+		
+		forest = {
+			attack = -0.85
+			movement = -0.98
+		}
+		urban = {
+			attack = -0.85
+			movement = -0.98
+		}
+		
+	}
+	
+	
+	
+	crown_inf2 = {#CROWN
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 2503
+		ai_priority = 2503
+		active = no
+		training_time = 180
+
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 2
+
+		need = {
+			heavy_tank_chassis = 250
+			infantry_equipment = 1250
+			super_heavy_tank_aa_chassis = 15
+		}
+
+		manpower = 10000
+		max_organisation = 300	#old 35
+		default_morale = 3
+		max_strength = 185	#old 2
+		maximum_speed = 1
+		soft_attack = 0.50
+		hard_attack = 0.80
+		ap_attack = 4
+		air_attack = 2
+		breakthrough = 3
+		armor_value = 10
+		defense = 2
+		weight = 1.5
+		
+		supply_consumption = 0.00
+
+		amphibious = {
+			attack = -0.85
+			movement = -0.98
+		}
+		
+		forest = {
+			attack = -0.85
+			movement = -0.98
+		}
+		mountain = {
+			attack = -0.85
+			movement = -0.98
+		}
+		jungle = {
+			attack = -0.85
+			movement = -0.98
+		}
+		
+		
+		
+	}
+	
+		
+	
+
+	
+######	POL	
+	pol_inf = {#POL
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 350
+		max_organisation = 500	
+		default_morale = 2
+		defense = 1.5
+		hard_attack = 7
+		soft_attack = 4
+		air_attack = 5
+		manpower = 5000
+		maximum_speed = -1
+		breakthrough = 1.5
+		casualty_trickleback = 0.03
+		experience_loss_factor = -0.03
+
+		#Misc Abilities
+		training_time = 180
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 1000
+		}
+		
+	}
+	
+	
+	
+	pol_inf2 = {#POL
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 200
+		max_organisation = 350	
+		default_morale = 1
+		defense = 1
+		hard_attack = 12
+		soft_attack = 1
+		air_attack = 0
+		manpower = 5000
+		breakthrough = 1.5
+		maximum_speed = -1
+		casualty_trickleback = 0.03
+		experience_loss_factor = -0.03
+
+		#Misc Abilities
+		training_time = 180
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 1000
+		}
+		
+	}
+	
+	
+	
+	pol_inf3 = {#POL
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 100
+		max_organisation = 240	
+		default_morale = 0.35
+		defense = 1
+		hard_attack = 0.50
+		soft_attack = 0.40
+		air_attack = 0
+		manpower = 7500
+		breakthrough = 1
+		maximum_speed = -1
+		casualty_trickleback = 0.03
+		experience_loss_factor = -0.03
+
+		#Misc Abilities
+		training_time = 180
+		weight = 0.5
+		supply_consumption = 0.00
+	
+		need = {
+			infantry_equipment = 750
+			heavy_tank_chassis = 100
+		}
+		
+	}
+	
+	
+	
+	
+	
+#####	DEN		
+	den_inf = {#DEN
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 1
+		
+		#Size Definitions
+		max_strength = 5	#old 40
+		max_organisation = 9999	#old 77
+		default_morale = 30	#old 0.80
+		manpower = 50000
+		maximum_speed = 1
+
+		#Misc Abilities
+		training_time = 166
+		weight = 0.5
+		supply_consumption = 0.00
+		defense = 2
+		hard_attack = 20
+		soft_attack = 5
+		breakthrough = 20
+		ap_attack = 30
+	
+		need = {
+			infantry_equipment = 1
+		}
+		
+	}		
+	
+	
+	
+	
+	
+	
+	
+######	GER
+	ger_inf = {#GER
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 200	#old 40
+		max_organisation = 350	#old 35
+		default_morale = 3	#old 0.80
+		maximum_speed = 0.65
+		defense = 0.95
+		hard_attack = 4
+		soft_attack = 5
+		manpower = 6000
+		breakthrough = 0.95
+		ap_attack = 5
+		entrenchment = 0.50
+		hardness = 1.11
+
+		#Misc Abilities
+		training_time = 999
+		armor_value = 4
+		suppression = 1
+		weight = 0.5
+		supply_consumption = -1.00
+	
+		need = {
+			infantry_equipment = 300
+			heavy_tank_chassis = 25
+		}
+		
+		
+		marsh = {
+			attack = 0.50
+		}
+		river = {
+			attack = 0.50
+		}
+		amphibious = {
+			attack = 0.50
+		}
+		
+		forest = {
+			attack = 0.50
+		}
+		mountain = {
+			attack = 0.50
+		}
+		jungle = {
+			attack = 0.50
+		}
+		marsh = {
+			attack = 0.50
+		}
+		urban = {
+			attack = 0.50
+		}
+		
+	}
+	
+	
+	
+	ger_inf2 = {#GER_player
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 120	#old 40
+		max_organisation = 170	#old 35
+		default_morale = 1.20	#old 0.80
+		maximum_speed = 0.25
+		defense = 0
+		hard_attack = 0.50
+		soft_attack = 0.25
+		manpower = 2000
+		breakthrough = 0.33
+		ap_attack = 0.30
+		entrenchment = 0.25
+		hardness = 0.25
+
+		#Misc Abilities
+		training_time = 255
+		armor_value = 2
+		suppression = 1
+		weight = 0.5
+		supply_consumption = -1.00
+	
+		need = {
+			infantry_equipment = 300
+			heavy_tank_chassis = 25
+		}
+		
+		
+		marsh = {
+			attack = 0.25
+		}
+		river = {
+			attack = 0.25
+		}
+		amphibious = {
+			attack = 0.25
+		}
+		
+		forest = {
+			attack = 0.25
+		}
+		mountain = {
+			attack = 0.25
+		}
+		jungle = {
+			attack = 0.25
+		}
+		marsh = {
+			attack = 0.25
+		}
+		urban = {
+			attack = 0.25
+		}
+		
+	}
+	
+	
+	
+######	ITA	
+	alcpene2 = {#ITA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = yes
+		marines = yes
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 444	#old 20
+		max_organisation = 444	#old 60
+		default_morale = 1.5
+		defense = 0.75
+		hard_attack = 27
+		soft_attack = 10
+		air_attack = 8
+		ap_attack = 10
+		manpower = 2500
+
+		#Misc Abilities
+		training_time = 999
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 9
+	
+		need = {
+			infantry_equipment = 300
+		}
+
+		marsh = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		river = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		amphibious = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		
+		ocean = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		lakes = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		marsh = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		
+		forest = {
+			attack = 1
+			defence = 1
+		}
+		mountain = {
+			attack = 1.25
+			defence = 1.25
+		}
+		jungle = {
+			attack = 0.80
+			defence = 0.80
+		}
+		marsh = {
+			attack = 0.75
+			defence = 0.75
+		}
+		urban = {
+			attack = 0.50
+			defence = 0.25
+		}
+
+		hardness = 3
+		armor_value = 1
+	}
+	
+	
+	
+	
+######	SOV
+	sov_inf2 = {#SOV
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 250	#old 40
+		max_organisation = 300	#old 35
+		default_morale = 2	#old 0.80
+		maximum_speed = 1
+		defense = 0.33
+		hard_attack = 4
+		soft_attack = 3
+		manpower = 3000
+		breakthrough = 5
+		ap_attack = 8
+		entrenchment = 0.50
+		hardness = 0.5
+
+		#Misc Abilities
+		training_time = 999
+		armor_value = 2
+		suppression = 1
+		weight = 0.5
+		supply_consumption = -1.00
+	
+		need = {
+			infantry_equipment = 300
+			artillery_equipment = 12
+			anti_tank_equipment = 12
+		}
+		
+		marsh = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		forest = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		hills = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		mountain = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		jungle = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		marsh = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		plains = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		desert = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		river = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		urban = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		fort = {
+			attack = 0.30
+			defence = 0.30
+			#movement = -0.15
+		}
+		
+	}
+	
+	
+	
+	
+	
+######	JAP
+	jap_inf2 = {#JAP
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 500	#old 40
+		max_organisation = 700	#old 35
+		default_morale = 3	#old 0.80
+		maximum_speed = 1
+		defense = 0.80
+		hard_attack = 18
+		soft_attack = 18
+		manpower = 3000
+		breakthrough = 4
+		ap_attack = 3
+		entrenchment = 0.50
+		hardness = 1
+		ap_attack = 25
+
+		#Misc Abilities
+		training_time = 999
+		armor_value = 2
+		suppression = 1
+		weight = 0.5
+		supply_consumption = -1.00
+	
+		need = {
+			infantry_equipment = 300
+		}
+		
+		
+		marsh = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		river = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		amphibious = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		
+		forest = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.20
+		}
+		mountain = {
+			attack = 0.60
+			defence = 0.35
+			movement = 0.10
+		}
+		jungle = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		marsh = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		urban = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		fort = {
+			attack = -0.35
+			defence = -0.35
+		}
+		urban = {
+			attack = -0.10
+			defence = -0.10
+		}
+		night = {
+			attack = 0.25
+			defence = 0.25
+		}
+		
+	}
+	
+	
+	
+	
+	
+######	ENG	
+	eng_inf = {#ENG
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = yes
+		marines = yes
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 250	#old 17
+		max_organisation = 300	#old 50
+		default_morale = 3	#old 0.25
+		defense = 1
+		hard_attack = 12
+		soft_attack = 9
+		air_attack = 1
+		ap_attack = 3
+		experience_loss_factor = -0.01
+		recon = 0.10
+		manpower = 1250
+
+		#Misc Abilities
+		training_time = 999
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 2
+	
+		need = {
+			infantry_equipment = 200
+			anti_air_equipment = 12
+		}
+
+		marsh = {
+			attack = 0.5
+			defence = 0.5
+			movement = 0.5
+		}
+		river = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		amphibious = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		ocean = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		lakes = {
+			attack = 0.50
+			defence = 0.5
+			movement = 0.5
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.25
+			movement = 0.25
+		}
+	}
+	
+	
+	
+######	FRA	
+	fra_inf3 = {#FRA
+		sprite = cavalry
+		map_icon_category = other
+		priority = 599
+		ai_priority = 200
+		active = no
+		cavalry = yes
+
+		type = {
+			infantry
+		}
+		
+		group = mobile
+		
+		categories = {
+			category_front_line
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 333	#old 35
+		max_organisation = 500	#old 65
+		default_morale = 2	#old 0.25
+		defense = 0.85
+		hard_attack = 8
+		soft_attack = 8
+		air_attack = 4
+		ap_attack = 1
+		manpower = 1500
+
+		maximum_speed = 1
+		training_time = 999		
+		weight = 0.5
+	
+		need = {
+			infantry_equipment = 150
+			anti_tank_equipment = 10
+		}
+
+	}
+	
+	
+	
+######	USA
+	usa_inf4 = {#USA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 600	#old 40
+		max_organisation = 820	#old 35
+		default_morale = 3	#old 0.80
+		maximum_speed = 1
+		defense = 3
+		hard_attack = 25
+		soft_attack = 10
+		manpower = 3000
+		breakthrough = 4
+		ap_attack = 1.5
+		ap_attack = 5
+
+		#Misc Abilities
+		training_time = 999
+		armor_value = 2
+		suppression = 1
+		weight = 0.5
+		supply_consumption = -1.00
+	
+		need = {
+			infantry_equipment = 300
+		}
+	}
+	
+	
+	
+	usa_inf5 = {#USA
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 400	#old 40
+		max_organisation = 500	#old 35
+		default_morale = 3	#old 0.80
+		maximum_speed = 1
+		defense = 0.50
+		hard_attack = 20
+		soft_attack = 15
+		manpower = 3000
+		breakthrough = 4
+		ap_attack = 1.5
+		ap_attack = 5
+
+		#Misc Abilities
+		training_time = 999
+		armor_value = 2
+		suppression = 1
+		weight = 0.5
+		supply_consumption = -1.00
+	
+		need = {
+			infantry_equipment = 300
+		}
+	}
+	
+		
+	
+######	CHI PRC
+	chi_inf3 = {#CHI PRC
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 500	#old 40
+		max_organisation = 700	#old 35
+		default_morale = 3	#old 0.80
+		maximum_speed = 1
+		defense = 2
+		hard_attack = 11
+		soft_attack = 16
+		manpower = 7000
+		breakthrough = 3
+		ap_attack = 3
+		entrenchment = 0.50
+		hardness = 1
+		ap_attack = 6
+
+		#Misc Abilities
+		training_time = 999
+		armor_value = 2
+		suppression = 1
+		weight = 0.5
+		supply_consumption = -1.00
+	
+		need = {
+			infantry_equipment = 300
+		}
+		
+		
+		
+		forest = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.20
+		}
+		mountain = {
+			attack = 0.60
+			defence = 0.35
+			movement = 0.10
+		}
+		jungle = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		marsh = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.20
+		}
+		
+	}
+	
+	
+#####	BNK		
+	bnk_inf4 = {#BNK
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 350	#old 40
+		max_organisation = 444	#old 77
+		default_morale = 3	#old 0.80
+		manpower = 1500
+		maximum_speed = 0.80
+
+		#Misc Abilities
+		training_time = 166
+		weight = 0.5
+		supply_consumption = 0.00
+		defense = 0.20
+		hard_attack = 14
+		soft_attack = 12
+		recon = 0.075
+		breakthrough = 2
+		ap_attack = 30
+	
+		need = {
+			infantry_equipment = 250
+		}
+		
+	}	
+	
+	
+	
+############################	generic		################################
+	
+	
+	hohei_inf = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 240	#old 17
+		max_organisation = 270	#old 50
+		default_morale = 1.50	#old 0.25
+		defense = 0
+		hard_attack = 1.85
+		soft_attack = 1.45
+		#experience_loss_factor = -0.01
+		#recon = 0.10
+		manpower = 1250
+
+		#Misc Abilities
+		training_time = 175
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.10
+	
+		need = {
+			infantry_equipment = 200
+		}
+
+		marsh = {
+			attack = 0.25
+			defence = 0.20
+			movement = 0.15
+		}
+		river = {
+			attack = 0.25
+			defence = 0.20
+			movement = 0.15
+		}
+		amphibious = {
+			attack = 0.25
+			defence = 0.20
+			movement = 0.15
+		}
+	}
+	
+	
+	
+	hohei_inf2 = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 220	#old 17
+		max_organisation = 320	#old 50
+		default_morale = 1.80	#old 0.25
+		defense = 0
+		hard_attack = 4.5
+		soft_attack = 2.50
+		#experience_loss_factor = -0.01
+		#recon = 0.10
+		manpower = 1250
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.35
+	
+		need = {
+			infantry_equipment = 250
+		}
+
+		marsh = {
+		
+		}
+		river = {
+		
+		}
+		amphibious = {
+		
+		}
+	}
+	
+	
+	
+	hohei_inf3 = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 300	#old 17
+		max_organisation = 350	#old 50
+		default_morale = 1.80	#old 0.25
+		defense = 1
+		hard_attack = 5
+		soft_attack = 1.65
+		#experience_loss_factor = -0.01
+		#recon = 0.10
+		manpower = 1500
+
+		#Misc Abilities
+		training_time = 130
+		suppression = 0.50
+		weight = 0.5
+		supply_consumption = 0.06
+		suppression = 4
+		breakthrough = -0.35
+	
+		need = {
+			infantry_equipment = 200
+		}
+
+		marsh = {
+			attack = -0.10
+			defence = -0.10
+			movement = -0.15
+		}
+		forest = {
+			attack = -0.10
+			defence = -0.10
+			movement = -0.15
+		}
+		hills = {
+			attack = -0.10
+			defence = -0.10
+			movement = -0.15
+		}
+		mountain = {
+			attack = -0.10
+			defence = -0.10
+			movement = -0.15
+		}
+		jungle = {
+			attack = -0.10
+			defence = -0.10
+			movement = -0.15
+		}
+		marsh = {
+			attack = -0.10
+			defence = -0.10
+			movement = -0.15
+		}
+		plains = {
+			#movement = 0.1
+		}
+		desert = {
+			attack = -0.10
+			defence = -0.10
+			movement = -0.15
+		}
+		river = {
+			attack = -0.15
+			defence = -0.15
+			movement = -0.15
+		}
+		urban = {
+			attack = 0.40
+			defence = 0.40
+			movement = 0.40
+		}
+		fort = {
+			attack = 0.35
+			defence = 0.35
+			movement = 0.35
+		}
+		amphibious = {
+			attack = -0.75
+			defence = -0.75
+			movement = -0.75
+		}
+	}
+	
+	
+	
+	hohei_inf4 = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 500	#old 17
+		max_organisation = 400	#old 50
+		default_morale = 0.60	#old 0.25
+		defense = 1.95
+		hard_attack = 5
+		soft_attack = 0.70
+		#experience_loss_factor = -0.01
+		#recon = 0.10
+		manpower = 1250
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 3
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = -0.33
+	
+		need = {
+			infantry_equipment = 300
+		}
+
+		marsh = {
+			movement = -0.50
+		}
+		river = {
+			movement = -0.50
+		}
+		amphibious = {
+			movement = -0.50
+		}
+	}
+	
+	
+	
+	hohei_inf5 = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 130	#old 17
+		max_organisation = 150	#old 50
+		default_morale = 1.50	#old 0.25
+		defense = -0.60
+		hard_attack = 7
+		soft_attack = 2.50
+		ap_attack = 2
+		#experience_loss_factor = -0.01
+		#recon = 0.10
+		manpower = 600
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.25
+		supply_consumption = 0.06
+		breakthrough = 0.20
+	
+		need = {
+			infantry_equipment = 100
+			support_equipment = 50
+		}
+
+		night = {
+			attack = 0.65
+			defence = 0.50
+		}
+	}
+	
+	
+	
+	hohei_inf6 = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 400	#old 17
+		max_organisation = 400	#old 50
+		default_morale = 0.20	#old 0.25
+		#defense = 0.50
+		hard_attack = 13
+		soft_attack = 1.35
+		#experience_loss_factor = -0.01
+		recon = 0.05
+		manpower = 900
+
+		#Misc Abilities
+		training_time = 200
+		suppression = 1
+		weight = 1
+		supply_consumption = 0.06
+		breakthrough = 0.50
+		#armor_value = 1
+		#hardness = 0.5
+	
+		need = {
+			infantry_equipment = 300
+			support_equipment = 30
+		}
+
+		marsh = {
+			attack = -0.50
+			defence = -0.25
+			movement = -0.25
+		}
+		river = {
+			attack = -0.50
+			defence = -0.25
+			movement = -0.25
+		}
+		ocean = {
+			attack = -0.50
+			defence = -0.25
+			movement = -0.25
+		}
+	}
+	
+	
+	
+	hohei_inf7 = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 190	#old 17
+		max_organisation = 250	#old 50
+		default_morale = 3	#old 0.25
+		defense = -0.44
+		hard_attack = 16
+		soft_attack = 3
+		ap_attack = 3
+		#experience_loss_factor = -0.01
+		#recon = 0.05
+		manpower = 900
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 1
+		supply_consumption = 0.06
+		breakthrough = 0.50
+	
+		need = {
+			infantry_equipment = 100
+			support_equipment = 30
+		}
+
+	}
+	
+	
+	
+	hohei_inf8 = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 75	#old 17
+		max_organisation = 75	#old 50
+		default_morale = 0.15	#old 0.25
+		maximum_speed = 0.33
+		defense = -0.99
+		hard_attack = 33
+		soft_attack = 5
+		ap_attack = 6
+		#experience_loss_factor = -0.01
+		#recon = 0.05
+		manpower = 200
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 1
+		supply_consumption = 0.06
+		breakthrough = 3
+	
+		need = {
+			infantry_equipment = 20
+			support_equipment = 75
+		}
+
+	}
+	
+	
+	
+	hohei_inf9 = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 550	#old 17
+		max_organisation = 500	#old 50
+		default_morale = 1.80	#old 0.25
+		defense = 0.80
+		hard_attack = -1.50
+		soft_attack = 6.5
+		ap_attack = -1
+		maximum_speed = 0.35
+		#experience_loss_factor = -0.01
+		#recon = 0.05
+		manpower = 2000
+
+		#Misc Abilities
+		training_time = 140
+		suppression = 1
+		weight = 1.50
+		supply_consumption = 0.06
+		breakthrough = -0.25
+	
+		need = {
+			infantry_equipment = 150
+		}
+		
+		
+		river = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		
+		ocean = {
+			attack = -0.25
+			defence = -0.25
+			movement = -0.25
+		}
+		marsh = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.50
+		}
+		
+		mountain = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.50
+		}
+		desert = {
+			attack = 0.25
+			defence = 0.25
+		}
+
+	}
+	
+	
+	
+	
+	hohei_inf10 = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 450	#old 17
+		max_organisation = 450	#old 50
+		default_morale = 1.50	#old 0.25
+		defense = 1
+		hard_attack = 12
+		soft_attack = 3
+		ap_attack = -0.50
+		#experience_loss_factor = -0.01
+		#recon = 0.05
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 300
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.30
+	
+		need = {
+			infantry_equipment = 100
+		}
+
+	}
+	
+	
+	
+	hohei_inf11 = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 3
+		
+		#Size Definitions
+		max_strength = 240	#old 17
+		max_organisation = 400	#old 50
+		default_morale = 1.80	#old 0.25
+		defense = 0.25
+		hard_attack = 0.50
+		soft_attack = 0.75
+		#experience_loss_factor = -0.01
+		#recon = 0.05
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.30
+	
+		need = {
+			infantry_equipment = 200
+		}
+		
+		amphibious = {
+			attack = 1
+			defence = 1
+		}
+		ocean = {
+			attack = 1
+			defence = 1
+		}
+
+	}
+	
+	
+	
+	hohei_inf12 = {
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 250	#old 17
+		max_organisation = 300	#old 50
+		default_morale = 1.50	#old 0.25
+		defense = 0.15
+		hard_attack = 0.60
+		soft_attack = 0.60
+		#experience_loss_factor = -0.01
+		#recon = 0.05
+		manpower = 1100
+
+		#Misc Abilities
+		training_time = 250
+		suppression = 1
+		weight = 0.5
+		supply_consumption = 0.06
+		breakthrough = 0.15
+	
+		need = {
+			infantry_equipment = 125
+		}
+		
+		
+		forest = {
+			movement = 0.1
+		}
+		hills = {
+			movement = 0.1
+		}
+		mountain = {
+			movement = 0.1
+		}
+		jungle = {
+			movement = 0.1
+		}
+		marsh = {
+			movement = 0.1
+		}
+		plains = {
+			movement = 0.1
+		}
+		desert = {
+			movement = 0.1
+		}
+		river = {
+			movement = 0.1
+		}
+
+	}
+	
+	
+	
+	
+	
+	
+	sensya_inf = {
+		sprite = light_armor
+		map_icon_category = armored
+		priority = 2501
+		ai_priority = 2000
+		active = no
+		
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+
+		combat_width = 2
+
+		need = {
+			light_tank_chassis = 40
+		}
+		manpower = 750
+		max_organisation = 50	#old 10
+		default_morale = 1.80	#old 0.3
+		training_time = 180
+		max_strength = 25	#old 2
+		weight = 1
+		supply_consumption = 0.2
+
+		 soft_attack = 0.15
+
+		forest = {
+		    attack = -0.1
+			movement = -0.2
+		}
+		jungle = {
+		    attack = -0.1
+			movement = -0.2
+		}
+		urban = {
+			attack = -0.2
+			defence = -0.1
+		}
+		river = { 
+			attack = -0.1
+			movement = -0.1
+		}
+		amphibious = { 
+			attack = -0.4
+		}	
+	}
+	
+	
+	
+	
+	sensya_inf2 = {
+		sprite = light_armor
+		map_icon_category = armored
+		priority = 2501
+		ai_priority = 2000
+		active = no
+		
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+
+		combat_width = 2
+
+		need = {
+			light_tank_chassis = 40
+		}
+		manpower = 750
+		max_organisation = 50	#old 10
+		default_morale = 1.80	#old 0.3
+		training_time = 180
+		max_strength = 22	#old 2
+		weight = 1
+		supply_consumption = 0.2
+
+		 soft_attack = -0.15
+		 hard_attack = 0.85
+
+		forest = {
+		    attack = -0.2
+			movement = -0.4
+		}
+		mountain = 	{
+		    attack = -0.1
+		}
+		jungle = {
+		    attack = -0.3
+			movement = -0.4
+		}
+		marsh = {
+		    attack = -0.1 
+			movement = -0.1
+		}
+		urban = {
+			attack = -0.4
+			defence = -0.1
+		}
+		river = { 
+			attack = -0.2 
+			movement = -0.2
+		}
+		amphibious = { 
+			attack = -0.4
+		}	
+	}
+	
+	
+	
+	sensya_inf3 = {
+		sprite = light_armor
+		map_icon_category = armored
+		priority = 2501
+		ai_priority = 2000
+		active = no
+		
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+
+		combat_width = 2
+
+		need = {
+			light_tank_chassis = 40
+		}
+		manpower = 250
+		max_organisation = 60	#old 10
+		default_morale = 1.50	#old 0.3
+		training_time = 100
+		max_strength = 30	#old 2
+		weight = 1
+		supply_consumption = 0.2
+
+		 soft_attack = 0.40
+		 hard_attack = 0.40
+		 defense = -0.05
+		 breakthrough = 0.50
+		 hardness = -0.40
+		 armor_value = -0.50
+		 
+
+	}
+	
+	
+	
+	sensya_inf4 = {
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 2503
+		ai_priority = 2503
+		active = no
+		training_time = 180
+
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+
+		forest = {
+		    attack = -0.40
+			movement = -0.40
+		}
+		hills = {
+		    attack = -0.20
+		}
+		mountain = 	{
+		    attack = -0.3
+		}
+		jungle = {
+		    attack = -0.6
+			movement = -0.4
+		}
+		marsh = {
+		    attack = -0.4 
+			movement = -0.2
+		}
+		urban = {
+			attack = -0.5
+			defence = -0.2
+		}
+		river = { 
+			attack = -0.4 
+			movement = -0.4
+		}
+		amphibious = { 
+			attack = -0.8 
+		}
+		fort = {
+			attack = 0.1
+		}
+
+		combat_width = 2
+
+		need = {
+			heavy_tank_chassis = 35
+		}
+
+		manpower = 1000
+		max_organisation = 100	#old 10
+		default_morale = 1.80	#old 0.3
+		max_strength = 30	#old 2
+		weight = 1.75
+		
+		supply_consumption = 0.3
+
+		maximum_speed = -0.25
+		soft_attack = 0.20
+		hard_attack = 0.20
+		hardness = 0.05
+		defense = 0.50
+		armor_value = 0.05
+		
+	}
+	
+	
+	
+	sensya_inf5 = {
+		sprite = "medium_armor"
+		map_icon_category = armored
+		priority = 2502
+		ai_priority = 3500
+		active = no
+		
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 2
+
+		need = {
+			medium_tank_chassis = 50
+		}
+		manpower = 500
+		max_organisation = 90	#old 10
+		max_strength = 70	#old 2
+		default_morale = 1.80	#old 0.3
+		training_time = 125
+		weight = 1
+		supply_consumption = 0.22
+
+		#Tanks are awesome
+		 soft_attack = 0.35
+		 hard_attack = 0.50
+		 defense = -0.15
+		 ap_attack = 0.25
+		 air_attack = 0.15
+
+		forest = {
+		    attack = 0.3
+			movement = 0.3
+		}
+		hills = 	{
+		    attack = 0.15
+		}
+		mountain = 	{
+		    attack = 0.2
+			defence = 0.25
+		}
+		jungle = {
+		    attack = -0.4
+			movement = -0.4
+		}
+		marsh = {
+		    attack = -0.1 
+			movement = -0.1
+		}
+		urban = {
+			attack = -0.4
+			defence = -0.2
+		}
+		river = { 
+			attack = -0.5
+			movement = -0.5
+		}
+		amphibious = { 
+			attack = -0.7
+		}
+	}
+	
+	
+	
+	sensya_inf6 = {
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 2503
+		ai_priority = 2503
+		active = no
+		training_time = 200
+
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+
+		forest = {
+		    attack = -0.40
+			movement = -0.40
+		}
+		jungle = {
+		    attack = -0.6
+			movement = -0.4
+		}
+		marsh = {
+		    attack = 0.4 
+			movement = 0.2
+		}
+		urban = {
+			attack = -0.5
+			defence = -0.2
+		}
+		river = { 
+			attack = -0.4 
+			movement = -0.4
+		}
+		amphibious = { 
+			attack = -0.4
+		}
+		desert = {
+			attack = 0.65
+			defence = 0.75
+			movement = 0.50
+		}
+
+		combat_width = 2
+
+		need = {
+			heavy_tank_chassis = 65
+		}
+
+		manpower = 750
+		max_organisation = 120	#old 10
+		default_morale = 1.80	#old 0.3
+		max_strength = 95	#old 2
+		weight = 3
+		
+		supply_consumption = 0.5
+
+		soft_attack = 0.50
+		hard_attack = 0.50
+		ap_attack = 0.50
+		hardness = 0.15
+		armor_value = 0.25
+		
+		
+	}
+	
+	
+	
+	
+	sensya_inf7 = {
+		sprite = "medium_armor"
+		map_icon_category = armored
+		priority = 2502
+		ai_priority = 3500
+		active = no
+		
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 2
+
+		need = {
+			medium_tank_chassis = 50
+		}
+		manpower = 1000
+		max_organisation = 100	#old 10
+		max_strength = 100	#old 2
+		default_morale = 1	#old 0.3
+		training_time = 180
+		weight = 1.50
+		supply_consumption = 0.22
+
+		#Tanks are awesome
+		 soft_attack = 0.85
+		 hard_attack = 0.5
+		 defense = 0.50
+		 ap_attack = 0.40
+		 air_attack = 0.50
+
+		forest = {
+		    attack = -0.3
+			movement = -0.4
+		}
+		hills = 	{
+		    attack = -0.1
+		}
+		mountain = 	{
+		    attack = 0.25
+			defence = 0.30
+			movement = 0.25
+		}
+		fort = {
+		    attack = 0.4
+			movement = 0.4
+		}
+		marsh = {
+		    attack = -0.1 
+			movement = -0.1
+		}
+		urban = {
+			attack = -0.4
+			defence = -0.1
+		}
+		river = { 
+			attack = -0.2 
+			movement = -0.2
+		}
+		amphibious = { 
+			attack = 0.30
+			defence = 0.25
+		}
+	}
+	
+	
+	
+	
+	sensya_inf8 = {
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 2503
+		ai_priority = 2503
+		active = no
+		training_time = 180
+
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+
+		forest = {
+		    attack = -0.40
+			movement = -0.40
+		}
+		hills = {
+		    attack = -0.20
+		}
+		mountain = 	{
+		    attack = -0.3
+		}
+		jungle = {
+		    attack = -0.6
+			movement = -0.4
+		}
+		marsh = {
+		    attack = -0.4 
+			movement = -0.2
+		}
+		urban = {
+			attack = -0.5
+			defence = -0.2
+		}
+		river = { 
+			attack = -0.4 
+			movement = -0.4
+		}
+		amphibious = { 
+			attack = -0.8 
+		}
+		fort = {
+			attack = 0.1
+		}
+
+		combat_width = 2
+
+		need = {
+			heavy_tank_chassis = 100
+		}
+
+		manpower = 1500
+		max_organisation = 150	#old 10
+		default_morale = 1.50	#old 0.3
+		max_strength = 125	#old 2
+		weight = 3
+		maximum_speed = -0.50
+		
+		supply_consumption = 0.3
+
+		soft_attack = 0.85
+		hard_attack = 1
+		ap_attack = 0.35
+		armor_value = 0.50
+		hardness = 0.50
+		
+	}
+	
+	
+	
+	sensya_inf9 = {
+		sprite = amphibious_armor
+		map_icon_category = armored
+		priority = 2501
+		ai_priority = 2000
+		active = no
+		special_forces = yes
+		marines = yes
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+
+		combat_width = 3
+
+		need = {
+			amphibious_tank_chassis = 75
+		}
+		manpower = 500
+		max_organisation = 80	#old 10
+		default_morale = 1.80	#old 0.3
+		training_time = 180
+		max_strength = 40	#old 2
+		weight = 1
+		supply_consumption = 0.2
+		
+		soft_attack = 0.75
+		hard_attack = 1
+		defense = 0.25
+
+		forest = {
+		    attack = -0.3
+			movement = -0.5
+		}
+		mountain = 	{
+		    attack = -0.3
+			defence = -0.15
+		}
+		plains = {
+			attack = -0.1
+			movement = -0.1
+		}
+		jungle = {
+		    attack = -0.3
+			movement = -0.4
+		}
+		urban = {
+			attack = -0.4
+			defence = -0.1
+		}
+		marsh = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.50
+		}
+		river = {
+			attack = 0.50
+			defence = 0.50
+			movement = 0.50
+		}
+		amphibious = {
+			attack = 1
+			defence = 1
+			movement = 0.50
+		}	
+	}
+	
+	
+	
+	sensya_inf10 = {
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 2520
+		ai_priority = 2520
+		active = no
+
+		type = {
+			armor
+		}
+		
+		group = armor
+
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+
+		combat_width = 4
+
+		need = {
+			super_heavy_tank_chassis = 50
+		}
+
+		manpower = 2000
+		max_organisation = 300	#old 10
+		default_morale = 1.80	#old 0.3
+		max_strength = 200	#old 2
+		training_time = 400
+		weight = 10
+		
+		supply_consumption = 2
+
+		soft_attack = 0.50
+		hard_attack = 0.85
+		defense = 4
+		maximum_speed = -1
+		breakthrough = -0.99
+
+		forest = {
+		    attack = -0.5
+			movement = -0.4
+		}
+		hills = {
+		    attack = -0.3
+		}
+		mountain = 	{
+		    attack = -0.4
+		}
+		jungle = {
+		    attack = -0.7
+			movement = -0.4
+		}
+		marsh = {
+		    attack = -0.5 
+			movement = -0.2
+		}
+		urban = {
+			attack = -0.6
+			defence = -0.2
+		}
+		river = { 
+			attack = -0.5
+			movement = -0.5
+		}
+		amphibious = { 
+			attack = -1.0
+		}
+		fort = {
+			attack = 0.5
+		}
+	}
+	
+	
+	
+	
+	sensya_inf11 = {
+		sprite = "medium_armor"
+		map_icon_category = armored
+		priority = 2510
+		ai_priority = 3510
+		active = no
+		
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+		
+		
+
+		combat_width = 2
+
+		need = {
+			modern_tank_chassis = 75
+		}
+		manpower = 500
+		max_organisation = 120	#old 10
+		max_strength = 100	#old 2
+		default_morale = 1.80	#old 0.3
+		training_time = 200
+		weight = 0.5
+		
+		supply_consumption = 0.25
+
+		soft_attack = -0.10
+		hard_attack = -0.10
+		ap_attack = -0.10
+		defense = -0.10
+
+	}
+	
+	
+	
+	sensya_inf12 = {
+		sprite = "medium_armor"
+		map_icon_category = armored
+		priority = 2510
+		ai_priority = 3510
+		active = no
+		
+		type = {
+			armor
+		}
+		
+		group = armor
+		
+		categories = {
+			category_tanks
+			category_front_line
+			category_all_armor
+			category_army
+			category_hoc_unit
+		}
+		
+		
+
+		combat_width = 2
+
+		need = {
+			modern_tank_chassis = 100
+		}
+		manpower = 2500
+		max_organisation = 200	#old 10
+		max_strength = 200	#old 2
+		default_morale = 0.15	#old 0.3
+		training_time = 255
+		weight = 2.5
+		
+		supply_consumption = 0.50
+
+		soft_attack = 0.75
+		hard_attack = 0.75
+		ap_attack = 0.75
+		defense = 0.75
+		
+		
+		forest = {
+		    attack = -0.3
+			movement = -0.4
+		}
+		hills = 	{
+		    attack = -0.1
+		}
+		mountain = 	{
+		    attack = -0.2
+		}
+		jungle = {
+		    attack = -0.4
+			movement = -0.4
+		}
+		marsh = {
+		    attack = -0.1 
+			movement = -0.1
+		}
+		urban = {
+			attack = -0.4
+			defence = -0.1
+		}
+		river = { 
+			attack = -0.2 
+			movement = -0.2
+		}
+		amphibious = { 
+			attack = -0.7
+		}
+
+	}
+	
+	
+	
+	
+	
+	inm_inf = {
+		sprite = infantry
+		map_icon_category = infantry
+		
+		priority = 50
+		ai_priority = 200
+		active = yes
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 250	#old 25
+		max_organisation = 240	#old 60
+		default_morale = 1.80	#old 0.3
+		manpower = 1200
+		hard_attack = -0.25
+		soft_attack = 0.50
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 0.5
+		
+		supply_consumption = 0.07
+	
+		need = {
+			infantry_equipment = 100
+		}
+	}
+	
+	
+	
+	
+	inm_inf2 = {
+		sprite = infantry
+		map_icon_category = infantry
+		
+		priority = 50
+		ai_priority = 200
+		active = yes
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 250	#old 25
+		max_organisation = 240	#old 60
+		default_morale = 1.80	#old 0.3
+		manpower = 1200
+		hard_attack = 2
+		soft_attack = -0.25
+		ap_attack = 1
+		breakthrough = 0.25
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 0.5
+		
+		supply_consumption = 0.07
+	
+		need = {
+			infantry_equipment = 100
+		}
+	}
+	
+	
+	
+	inm_inf3 = {
+		sprite = infantry
+		map_icon_category = infantry
+		
+		priority = 50
+		ai_priority = 200
+		active = yes
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 250	#old 25
+		max_organisation = 240	#old 60
+		default_morale = 1.80	#old 0.3
+		manpower = 1200
+		hard_attack = -0.50
+		soft_attack = 0.60
+		
+
+		#Misc Abilities
+		training_time = 100
+		suppression = 1
+		weight = 0.5
+		
+		supply_consumption = 0.07
+	
+		need = {
+			infantry_equipment = 100
+		}
+	}
+	
+	
+	
+	inm_inf4 = {
+		sprite = infantry
+		map_icon_category = infantry
+		
+		priority = 50
+		ai_priority = 200
+		active = yes
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 150	#old 25
+		max_organisation = 180	#old 60
+		default_morale = 1.80	#old 0.3
+		manpower = 1000
+		hard_attack = 1
+		soft_attack = 0.50
+		defense = -0.30
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.5
+		
+		supply_consumption = 0.07
+	
+		need = {
+			infantry_equipment = 100
+		}
+	}
+	
+	
+	
+	
+	inm_inf5 = {
+		sprite = infantry
+		map_icon_category = infantry
+		
+		priority = 50
+		ai_priority = 200
+		active = yes
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 150	#old 25
+		max_organisation = 180	#old 60
+		default_morale = 1.80	#old 0.3
+		manpower = 1000
+		hard_attack = 5
+		soft_attack = -0.30
+		ap_attack = 1
+		defense = -0.30
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.5
+		
+		supply_consumption = 0.07
+	
+		need = {
+			infantry_equipment = 100
+		}
+	}
+	
+	
+	
+	inm_inf6 = {
+		sprite = infantry
+		map_icon_category = infantry
+		
+		priority = 50
+		ai_priority = 200
+		active = yes
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_hoc_unit
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 150	#old 25
+		max_organisation = 180	#old 60
+		default_morale = 1.80	#old 0.3
+		manpower = 1000
+		hard_attack = -0.25
+		soft_attack = 1
+		defense = -0.30
+
+		#Misc Abilities
+		training_time = 90
+		suppression = 1
+		weight = 0.5
+		
+		supply_consumption = 0.07
+	
+		need = {
+			infantry_equipment = 100
+		}
+	}
+	
+	
+	
+#####################################################################
+	oshiro = {#defence_boss
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		marines = no
+		
+		priority = 601
+		ai_priority = 200
+		active = no
+
+		type = {
+			infantry
+		}
+		
+		group = infantry
+		
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			#category_special_forces
+		}
+		
+		combat_width = 2
+		
+		#Size Definitions
+		max_strength = 2000	#old 400
+		max_organisation = 1000	#old 500
+		default_morale = 0
+		manpower = 10000
+
+		#Misc Abilities
+		training_time = 99999
+		weight = 10000000
+		supply_consumption = 0.00
+		defense = 500
+		hard_attack = 200
+		soft_attack = 200
+		armor_value = 10
+	
+		need = {
+		}
+		
+	}
+	
+	
+}

@@ -1,0 +1,67 @@
+guiTypes = {
+	
+	
+	
+	containerWindowType = {
+		name = "HoC_biim_window"
+		size = { width=1360 height=750 }
+		Orientation = center
+		origo = center
+		clipping = yes
+		moveable = yes
+		
+		
+		
+		instantTextBoxType = {
+			name = "title"
+			position = { x = 1005 y = 412 }
+			textureFile = ""
+			font = "vic_36s"
+			borderSize = {x = 20 y = 0}
+			text = "BIIM_RUSULT_TT"
+			maxWidth = 340
+			maxHeight = 100	
+			format = centre
+			
+		}
+		
+		
+		instantTextBoxType = {
+			name = "time"
+			position = { x = 745 y = 572 }
+			textureFile = ""
+			font = "vic_36s"
+			borderSize = {x = 20 y = 0}
+			text = "BIIM_TIME_TT"
+			maxWidth = 340
+			maxHeight = 100	
+			format = centre
+			
+		}
+		
+		buttonType  = {
+			name = "biim_b"
+			quadTextureSprite ="button_right"
+			position = { x = 1180 y =600 }
+			scale = 5
+			clicksound = click_checkbox
+			}
+		
+		background = {
+			name = "HoC_biim_window_bg"
+			quadTextureSprite ="GFX_biim_result"
+			#fullscreen = yes
+		}
+			
+			
+			
+	}
+		
+		
+	
+	
+	
+	
+	
+}
+

@@ -1,0 +1,187 @@
+
+
+
+#ホンシャ戦は他の国と敵対しないように設定しませう
+por_niconico = {
+	enable = {
+		original_tag = POR
+		date > 1940.1.1
+		has_war = YES
+		has_war_with = POL
+	}
+	abort = {
+	OR = {
+	POL = { is_puppet = yes }
+	NOT = { country_exists = POL }
+	NOT = { has_war_with = POL }
+	}
+
+	}
+	
+	#ホンシャをぶちのめす
+	ai_strategy = {
+		type = invade
+		id = "POL"			
+		value = 2000
+	}
+
+	
+	#守らせる場所を設定するよ！
+	ai_strategy = {
+		type = protect
+		id = "GER"			
+		value = 20000
+	}
+	
+	#戦争させないために仲良くさせるよ！
+	ai_strategy = {
+		type = befriend
+		id = "GER"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ITA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "SOV"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "FRA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ISR"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "RAJ"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "USA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "ENG"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "FRA"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "BEL"
+		value = 20000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "HOL"
+		value = 20000
+	}
+	
+	
+}
+
+
+
+
+
+por_sup = {
+	enable = {
+		NOT = { tag = POR }
+		has_government = fascism
+		OR = {
+			POR = { has_war_with = SPR }
+			POR = { has_war_with = D01 }
+			}
+	}
+	abort = {
+		date > 1937.3.1
+	}
+	
+	ai_strategy = {
+		type = support
+		id = "POR"			
+		value = 2000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "POR"			
+		value = 2000
+	}
+	
+	ai_strategy = {
+		type = contain
+		id = "POR"			
+		value = 2000
+	}
+
+	
+}	
+
+
+
+
+	
+spr_sup = {
+	enable = {
+		NOT = { tag = SPR }
+		NOT = { tag = USA }
+		NOT = { has_government = fascism }
+		OR = {
+		has_government = democratic
+		has_government = communism
+		}
+		SPR = { has_war_with = POR }
+	}
+	abort = {
+		date > 1937.3.1
+	}
+	
+	ai_strategy = {
+		type = support
+		id = "SPR"			
+		value = 2000
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = "SPR"			
+		value = 2000
+	}
+	
+	ai_strategy = {
+		type = contain
+		id = "SPR"			
+		value = 2000
+	}
+
+}

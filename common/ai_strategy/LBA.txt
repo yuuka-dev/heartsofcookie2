@@ -1,0 +1,96 @@
+
+#エチオピア倒す
+tnk_eth = {
+	enable = {
+		tag = LBA
+		date > 1938.2.1
+		country_exists = ETH
+	}
+	
+	abort = {
+		NOT = { country_exists = ETH }
+	}
+	
+	ai_strategy = {
+		type = declare_war
+		id = "ETH"
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ETH"			
+		value = 5000
+	}	
+	
+	ai_strategy = {
+		type = invade
+		id = "ETH"			
+		value = 5000
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "ETH"
+		value = 5000
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "ETH"
+		value = 5000
+	}
+	
+
+	
+}
+
+tnk_eth2 = {
+	enable = {
+		tag = LBA
+		date < 1938.2.1
+		country_exists = ETH
+	}
+	
+	abort = {
+		NOT = { country_exists = ETH }
+	}
+	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ETH"			
+		value = 100
+	}	
+	
+
+	
+}
+
+
+tnk_jap_friend = {
+
+	enable = {
+		tag = LBA
+	}
+	
+	abort = {
+		always = no
+	}
+	
+	
+	ai_strategy = {
+		type = befriend
+		id = "JAP"			
+		value = 500
+	}	
+	
+	ai_strategy = {
+		type = alliance
+		id = "JAP"			
+		value = 500
+	}
+	
+
+	
+}

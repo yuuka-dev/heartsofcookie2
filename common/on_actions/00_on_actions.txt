@@ -1,0 +1,2318 @@
+on_actions = {
+	# country 
+	on_new_term_election = {
+		random_events = {
+		}
+	}
+
+	# Ace pilots
+	# country, FROM = ace
+	on_ace_promoted = {
+		random_events = {
+			1 = ace_promoted.1
+			99 = newevent.78
+		}
+	}
+
+	# country, FROM = ace, PREV = enemy ace
+	# This event fires twice, once for each ace.
+	on_aces_killed_each_other = {
+		random_events = {
+			100 = aces_killed_each_other.1
+		}
+	}
+
+	# country, FROM = our ace,
+	# PREV = enemy ace, has killed FROM
+	on_ace_killed_by_ace = {
+		random_events = {
+			100 = ace_killed_by_ace.1
+		}
+	}
+
+	# country, FROM = our ace,
+	# PREV = enemy ace, killed by FROM
+	on_ace_killed_other_ace = {
+		random_events = {
+			100 = ace_killed_other_ace.1
+		}
+	}
+
+	# our ace is killed by no name
+	# country, FROM = ace
+	on_ace_killed = {
+		random_events = {
+			100 = ace_died.1
+		}
+	}
+
+	# our ace died in accident
+	# country, FROM = ace
+	on_ace_killed_on_accident = {
+
+	}
+
+	# enemy ace is killed by our non name
+	# country, FROM = enemy ace
+	on_non_ace_killed_other_ace = {
+
+	}
+
+
+	# During justifying wargoals
+	# triggered daily, so make sure there is a sink somewhere not firing events
+	# country, FROM = target nation
+	on_justifying_wargoal_pulse = {
+
+		random_events = {
+			100 = war_justification.1
+			100 = war_justification.2
+			100 = war_justification.3
+			100 = war_justification.4
+			100 = war_justification.5
+			100 = war_justification.6
+			100 = war_justification.7
+			100 = war_justification.8
+			100 = war_justification.9
+			100 = war_justification.10
+			100 = war_justification.11
+			100 = war_justification.12
+			100 = war_justification.13
+			100 = war_justification.14
+			100 = war_justification.15
+			100 = war_justification.16
+			100 = war_justification.17
+			100 = war_justification.18
+			100 = war_justification.19
+			17000 = 0
+			#Soviet demands
+			#1000 = soviet.30
+			#1000 = soviet.31
+			#1000 = soviet.32
+			#1000 = soviet.33
+			#1000 = soviet.34
+		}
+	}
+
+	on_wargoal_expire = {
+		random_events = {
+			100 = war_justification.301
+		}
+	}
+
+	on_nuke_drop = {
+
+		effect = {
+			set_global_flag = first_nuke_dropped
+			if = {
+				limit = { NOT = { has_global_flag = first_nuke_dropped } }
+				country_event = { id = generic.8 }
+			}
+			if = {
+				limit = { has_idea = race_for_the_bomb_outclassed }
+				remove_ideas = race_for_the_bomb_outclassed
+			}
+			if = {
+				limit = { NOT = { has_country_flag = achievement_has_dropped_nuke } }
+				goto_state = FROM
+				set_country_flag = achievement_has_dropped_nuke
+			}
+			if = {
+				limit = {
+					FROM = { state = 378 }					
+				}
+				set_country_flag = achievement_has_nuked_california
+			}
+			if = {
+				limit = {
+					FROM = { is_core_of = AST }					
+				}
+				set_country_flag = achievement_AST_nuke_self
+			}
+			if = {
+				limit = {
+					tag = SWE
+					FROM = {
+						is_owned_by = DEN
+						is_core_of = DEN
+					}
+				}
+				set_country_flag = achievement_med_plutonium
+			}
+			if = {
+				limit = {
+					FROM = {
+						is_core_of = JAP
+					}
+					has_global_flag = JAP_nuke_1
+					NOT = {
+						has_global_flag = JAP_nuke_2
+					}
+				}
+				set_global_flag = JAP_nuke_2
+			}
+			if = {
+				limit = {
+					FROM = {
+						is_core_of = JAP
+					}
+					NOT = {
+						has_global_flag = JAP_nuke_1
+					}
+				}
+				set_global_flag = JAP_nuke_1
+			}
+			
+			if = {
+				limit = {
+					FROM = {
+						is_owned_by = POL
+					}
+				}
+				POL = {add_timed_idea = {
+						idea = pol4
+						days = 45
+								}
+						add_stability = -0.10
+						add_war_support = -0.10
+							}
+				sound_effect = "uwaaa"
+			}
+			
+			if = {
+				limit = {
+					tag = POR
+					POR = { has_completed_focus = por_2_35 }
+				}
+				sound_effect = "ndk"
+				FROM = {
+					owner = {
+						add_timed_idea = {
+							idea = ndk_nuke
+							days = 60
+							}
+						add_manpower = -70000
+						}
+					}
+			}
+			
+			
+			
+			news_event = { id = nuke_dropped.2 days = 1}
+			news_event = { id = nuke_dropped.3 days = 1}
+			news_event = { id = nuke_dropped.4 days = 1}
+			news_event = { id = nuke_dropped.5 days = 1}
+			news_event = { id = nuke_dropped.6 days = 1}
+			news_event = { id = nuke_dropped.7 days = 1}
+			news_event = { id = nuke_dropped.8 days = 1}
+			news_event = { id = nuke_dropped.9 days = 1}
+			news_event = { id = nuke_dropped.10 days = 1}
+			news_event = { id = nuke_dropped.11 days = 1}
+			news_event = { id = nuke_dropped.12 days = 1}
+			news_event = { id = nuke_dropped.13 days = 1}
+		}
+		random_events = {
+			100 = nuke_dropped.0
+		}
+	}
+
+	# country random events
+	#on_bi_yearly_pulse = {
+	#
+	#}
+
+	#on_five_year_pulse = {
+	#
+	#}
+
+	on_border_war_lost = {
+		effect = {
+			owner = {
+				country_event = { id = china.14 }
+				country_event = { id = china.16 }
+			}
+		}
+	}
+	
+	on_leave_faction = {
+		effect = {
+			if = {
+				limit = { 
+					AND = {
+						tag = CAN 	
+						NOT = { has_dlc = "Together for Victory" }
+					}
+				}
+				drop_cosmetic_tag = yes
+			}
+			FROM = {
+				add_opinion_modifier = {
+					modifier = faction_traitor
+					target = ROOT
+					days = 365
+				}
+			
+				add_opinion_modifier = {
+					modifier = faction_traitor_trade
+					target = ROOT
+					days = 365
+				}
+			}
+		}
+	}
+
+	#FROM is the one that joins the faction
+	on_create_faction = {
+		effect = {
+			# Sunset invasion check
+			if = {
+				limit = {
+					FROM = { is_puppet = no }
+					OR = {
+						AND = {
+							tag = MEX
+							FROM = {
+								capital_scope = {
+									NOT = { is_on_continent = south_america }
+								}
+							}
+						}
+						AND = {
+							FROM = {
+								tag = MEX
+							}
+							capital_scope = {
+								NOT = { is_on_continent = south_america }
+							}
+						}
+					}
+				}
+				set_country_flag = achievement_failed_sunset_invasion
+			}
+		}
+	}
+
+	#FROM is country getting invited.
+	on_offer_join_faction = {
+		effect = {
+			#Give achievement to nation joining a faction, but not in one from game start
+			if = {
+				limit = {
+					date > 1936.01.02
+				}
+				FROM = {
+					if = {
+						limit = {
+							is_faction_leader = no
+						}
+						set_country_flag = achievement_has_joined_faction
+					}
+				}
+			}
+			#Remove anti_soviet_pact if joining commie Soviet in faction
+			if = {
+				limit = {
+					original_tag = SOV
+					has_government = communism
+					FROM = {
+						has_idea = anti_soviet_pact 
+					}
+				}
+				FROM = {
+					remove_ideas = anti_soviet_pact
+				}
+			}
+	
+			# Sunset invasion check
+			if = {
+				limit = {
+					is_puppet = no
+					OR = {
+						AND = {
+							tag = MEX
+							FROM = {
+								capital_scope = {
+									NOT = { is_on_continent = south_america }
+								}
+							}
+						}
+						AND = {
+							FROM = {
+								tag = MEX
+							}
+							capital_scope = {
+								NOT = { is_on_continent = south_america }
+							}
+						}
+					}
+				}
+				set_country_flag = achievement_failed_sunset_invasion
+			}			
+		}
+	}
+
+	#FROM is faction leader on join faction requests. THIS DOES NOT FIRE ON ADD_TO_FACTION EFFECT! USE ON_OFFER_JOIN_FACTION!
+	on_join_faction = {
+		effect = {
+			set_country_flag = achievement_has_joined_faction
+			#Remove anti_soviet_pact if joining commie Soviet in faction
+			if = {
+				limit = {
+					has_idea = anti_soviet_pact 
+					FROM = {
+						original_tag = SOV
+						has_government = communism
+					}
+				}
+				remove_ideas = anti_soviet_pact
+			}
+
+			# Sunset invasion check
+			if = {
+				limit = {
+					is_puppet = no
+					OR = {
+						AND = {
+							tag = MEX
+							FROM = {
+								capital_scope = {
+									NOT = { is_on_continent = south_america }
+								}
+							}
+						}
+						AND = {
+							FROM = {
+								tag = MEX
+							}
+							capital_scope = {
+								NOT = { is_on_continent = south_america }
+							}
+						}
+					}
+				}
+				set_country_flag = achievement_failed_sunset_invasion
+			}
+
+			# Romania shouldn't declare war on Bulgaria on historical mode, if both are going to join the Axis
+			if = {
+				limit = {
+					original_tag = BUL
+					FROM = { original_tag = GER }
+					is_historical_focus_on = yes
+				}
+				ROM = {
+					add_ai_strategy = {
+						type = befriend
+						id = "BUL"
+						value = 200
+					}
+				}
+			}
+		}
+	}
+
+	#FROM is war target
+	on_declare_war = {
+		effect = {
+		}
+	}
+	
+	# When a new faction is formed
+	on_faction_formed = {
+		effect = {
+			news_event = { id = news.159 }
+		}
+	}
+	
+	# ROOT is capitulated country, FROM is winner#消したら殺す
+	
+
+	on_coup_succeeded = {
+		effect = {
+			#Turn elections on for democracies created from coup
+			random_other_country = {
+				limit = {
+					has_government = democratic
+					original_tag = ROOT
+				}
+				set_politics = {
+					elections_allowed = yes
+				}
+			}
+		}
+	}
+
+	#ROOT is winner #FROM gets annexed - This will also fire on_annex
+	on_civil_war_end = {
+		effect = {
+
+			#End of SCW
+			if = {
+				limit = {
+					FROM = {
+						original_tag = SPR
+					}
+					ROOT = {
+						original_tag = SPR
+						has_government = fascism
+					}
+				}
+				add_timed_idea = { idea = SPA_recovering_from_civil_war days = 1825 }
+			}
+			#End of SCW
+			if = {
+				limit = {
+					FROM = {
+						original_tag = SPR
+					}
+				}
+				ROOT = {
+					set_country_flag = achievement_won_spanish_civil_war
+				}
+			}
+			#if = {
+			#	limit = {
+			#		has_government = democratic			
+			#	}
+			#	set_politics = {
+			#		elections_allowed = yes
+			#	}
+			#}
+			#End of German Civil War
+			if = {
+				limit = {
+					FROM = {
+						original_tag = GER
+						has_government = fascism
+					}
+					original_tag = GER
+					has_government = neutrality
+					NOT = { is_subject_of = HOL }
+				}
+				set_global_flag = { flag = civil_war_olympics value = 1 days = 30 }
+				country_event = { id = wtt_germany.18 days = 1 }
+			}
+			#End of US civil war
+			if = {
+				limit = {
+					original_tag = USA
+					OR = {
+						has_government = neutrality
+						has_government = fascism
+					}
+				}
+				news_event = { id = mtg_news.7 days = 4 random = 5 }
+			}
+			#End of ideology Civil War
+			if = {
+				limit = {
+					has_country_flag = ideology_civil_war
+				}
+				clr_country_flag = ideology_civil_war
+				set_country_flag = { flag = won_ideology_civil_war value = 1 days = 365 }
+				country_event = { id = generic.11 days = 1 }
+			}
+		}
+	}
+
+	#used when puppeting in a peace conference
+	#ROOT = nation being puppeted, FROM = overlord
+	
+	on_puppet = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						original_tag = DDR
+						original_tag = WGR
+						original_tag = GER
+					}
+					has_government = communism
+					has_country_leader = { name = "Wilhelm Pieck" }
+					FROM = {
+						original_tag = SOV
+						has_government = communism
+						has_country_leader = { name = "Joseph Stalin" } # Would look silly if Trotsky released Stalin's Puppet
+					}
+				}
+				add_country_leader_trait = stalins_puppet
+			}
+		}
+	}
+	
+	#used when puppeting through the occupied territories menu during peace time (or when releasing from non-core but owned territory, f.e. Britain releasing Egypt)
+	#ROOT = nation being released, FROM = overlord
+	
+	on_release_as_puppet = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						original_tag = DDR
+						original_tag = WGR
+						original_tag = GER
+					}
+					has_government = communism
+					has_country_leader = { name = "Wilhelm Pieck" }
+					FROM = {
+						original_tag = SOV
+						has_government = communism
+						has_country_leader = { name = "Joseph Stalin" } # Would look silly if Trotsky released Stalin's Puppet
+					}
+				}
+				add_country_leader_trait = stalins_puppet
+			}
+		}
+	}
+	
+	#ROOT is winner #FROM gets annexed - For civil wars on_civil_war_end is also fired
+	on_annex = {
+		effect = {
+			
+		}
+	}
+
+	#Not run on a specific country.
+	on_startup = {
+		effect = {
+		
+			if = { limit = { has_start_date > 1936.1.10 has_start_date < 1937.1.2}#S2処理
+				set_global_flag = S2_FLAG
+			}
+		
+		
+			POL = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = POL_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						50 = { POL = { set_country_flag = POL_DEFAULT } }
+						50 = { POL = { set_country_flag = POL_JUNKOKILL_AI } }
+					}
+				}
+			}
+			GER = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = GER_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						20 = { GER = { set_country_flag = GER_AI_RANDOM_FASCIST } }
+						20 = { GER = { set_country_flag = GER_AI_RANDOM_DEMOCRATIC } }
+						20 = { GER = { set_country_flag = GER_AI_RANDOM_KODOKU } }
+						20 = { GER = { set_country_flag = GER_AI_RANDOM_REIMARI } }
+						20 = { GER = { set_country_flag = GER_AI_RANDOM_KAISER } }
+					}
+				}
+			}
+			ITA = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = ITA_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						25 = { ITA = { set_country_flag = ITA_AI_RANDOM_FASCIST_HISTORICAL } }
+						25 = { ITA = { set_country_flag = ALC_AI_MINAGOROSHI } }
+						25 = { ITA = { set_country_flag = NYN_AI } }
+						25 = { ITA = { set_country_flag = ICG_AI } }
+					}
+				}
+			}
+			ENG = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = ENG_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						50 = { ENG = { set_country_flag = ENG_DEFAULT_OLD } }
+						50 = { ENG = { set_country_flag = ENG_AI_HZN_OLD } }
+					}
+				}
+			}
+			TUR = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = TUR_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						34 = { TUR = { set_country_flag = TUR_DEFAULT } }
+						33 = { TUR = { set_country_flag = TUR_JAP_AI } }
+						33 = { TUR = { set_country_flag = TUR_GER_AI } }
+					}
+				}
+			}
+			BNK = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = BNK_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						50 = { BNK = { set_country_flag = BNK_DEFAULT } }
+						50 = { BNK = { set_country_flag = BNK_COM_AI } }
+					}
+				}
+			}
+			FRA = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = FRA_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						25 = { FRA = { set_country_flag = FRA_DEFAULT } }
+						25 = { FRA = { set_country_flag = FRA_AI_RRM } }
+						25 = { FRA = { set_country_flag = FRA_AI_RI } }
+						25 = { FRA = { set_country_flag = FRA_AI_HSI } }
+					}
+				}
+			}
+			ISR = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = ISR_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						50 = { ISR = { set_country_flag = ISR_DEFAULT } }
+						50 = { ISR = { set_country_flag = ISR_GO_ai } }
+					}
+				}
+			}
+			JAP = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = JAP_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						20 = { JAP = { set_country_flag = JAP_DEFAULT } }
+						15 = { JAP = { set_country_flag = JAP_UDK_AI } }
+						15 = { JAP = { set_country_flag = JAP_USA_AI } }
+						20 = { JAP = { set_country_flag = JAP_COM_YAJU_AI } }
+						15 = { JAP = { set_country_flag = JAP_COM_MUR_AI } }
+						15 = { JAP = { set_country_flag = JAP_DEMOCRATIC_AI } }
+					}
+				}
+			}
+			SOV = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = SOV_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						25 = { SOV = { set_country_flag = SOV_DEFAULT } }
+						25 = { SOV = { set_country_flag = SOV_PURGE } }
+						25 = { SOV = { set_country_flag = SOV_SNNN_AI } }
+						25 = { SOV = { set_country_flag = SOV_RU_AI } }
+					}
+				}
+			}
+			POR = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = POR_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						34 = { POR = { set_country_flag = POR_DEFAULT } }
+						33 = { POR = { set_country_flag = POR_ANNYUI_AI } }
+						33 = { POR = { set_country_flag = POR_ONRU_AI } }
+					}
+				}
+			}
+			ROM = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = ROM_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						25 = { ROM = { set_country_flag = ROM_DEFAULT } }
+						25 = { ROM = { set_country_flag = ROM_POR_AI } }
+						25 = { ROM = { set_country_flag = ROM_BRA_AI } }
+						25 = { ROM = { set_country_flag = ROM_RRN_AI } }
+					}
+				}
+			}
+			SIA = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = SIA_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						50 = { SIA = { set_country_flag = SIA_DEFAULT } }
+						50 = { SIA = { set_country_flag = SIA_SEINA_AI } }
+					}
+				}
+			}
+			SPR = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = SPR_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						50 = { SPR = { set_country_flag = SPR_DEFAULT } }
+						#25 = { SPR = { set_country_flag = HRN } }
+						#25 = { SPR = { set_country_flag = KBTIT } }
+						50 = { SPR = { set_country_flag = SPR_HRN_KBTIT_AI } }
+					}
+				}
+			}
+			USA = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = USA_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						25 = { USA = { set_country_flag = USA_DEFAULT } }
+						25 = { USA = { set_country_flag = USA_AI_RANDOM_FASCISM } }
+						25 = { USA = { set_country_flag = USA_AI_RANDOM_DEMOCRATIC } }
+						25 = { USA = { set_country_flag = USA_AI_RANDOM_FASCISMPLUS } }
+					}
+				}
+			}
+			TAN = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = TAN_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						25 = { TAN = { set_country_flag = TAN_DEFAULT } }
+						25 = { TAN = { set_country_flag = TAN_AI_RANDOM_DOKURITSU } }
+						25 = { TAN = { set_country_flag = TAN_AI_RANDOM_RTA } }
+						25 = { TAN = { set_country_flag = TAN_AI_RANDOM_DOKURITSU } }
+					}
+				}
+			}
+			BRA = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = BRA_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						34 = { BRA = { set_country_flag = BRA_DEFAULT } }
+						33 = { BRA = { set_country_flag = BRA_HOL_AI } }
+						33 = { BRA = { set_country_flag = BRA_MYOURENJI_AI } }
+					}
+				}
+			}
+			RAJ = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = RAJ_ai_behavior
+							option = RANDOM
+						}
+					}
+					random_list = {
+						34 = { RAJ = { set_country_flag = RAJ_DEFAULT } }
+						33 = { RAJ = { set_country_flag = RAJ_AI_RANDOM_DOKURITSU } }
+						33 = { RAJ = { set_country_flag = RAJ_AI_RANDOM_GYUUKOMU } }
+					}
+				}
+			}
+			
+			
+			
+			
+			
+			
+			
+			
+		POL = {#ニコニコホンシャ不在の場合
+				if = {
+					limit = {
+						POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = NO
+						}
+					}
+						POL = { country_event = newevent.1000 }
+				}
+				else_if = {
+					limit = {
+						POL = { is_ai = no }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = NO
+						}
+					}
+						POL = { country_event = newevent.1001 }
+				}
+			}
+		POL = {#ニコニコホンシャ存在の場合
+				if = {
+					limit = {
+						#POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = YES
+						}
+					}
+						POL = { country_event = newevent.1001 }
+				}
+			}
+		#POL = {#裏ボスフラグ「ソロのネクロマンサー」
+		#		if = {
+		#			limit = {
+		#				POL = { is_ai = yes }
+		#				has_game_rule = {
+		#					rule = NICONICO_DEL
+		#					option = NECRO
+		#				}
+		#			}
+		#				POL = { country_event = newevent.1000 }
+		#				POL = { country_event = h_boss.1000 }
+		#				
+		#		}
+		#		else_if = {
+		#			limit = {
+		##				POL = { is_ai = no }
+		#				has_game_rule = {
+		#					rule = NICONICO_DEL
+		#					option = NECRO
+		#				}
+		#			}
+		#				POL = { country_event = newevent.1001 }
+		#		}
+		#	}
+		POL = {#裏ボスフラグ
+				if = {
+					limit = {
+						POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = JYUNKO
+						}
+					}
+						POL = { country_event = newevent.1000 }
+						POL = { country_event = h_boss.1 }
+						
+				}
+				else_if = {
+					limit = {
+						POL = { is_ai = no }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = JYUNKO
+						}
+					}
+						POL = { country_event = newevent.1001 }
+				}
+			}
+		POL = {#裏ボスフラグ・愉快な仲間たち
+				if = {
+					limit = {
+						POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = HEKAJUNPEACE
+						}
+					}
+						set_global_flag = hekajunpeace
+						POL = { country_event = newevent.1000 }
+						POL = { country_event = h_boss.1 }
+						
+				}
+				else_if = {
+					limit = {
+						POL = { is_ai = no }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = HEKAJUNPEACE
+						}
+					}
+						POL = { country_event = newevent.1001 }
+				}
+			}
+		#POL = {#裏ボスフラグクッキー厨の八雲紫
+		#		if = {
+		#			limit = {
+		#				POL = { is_ai = yes }
+		#				has_game_rule = {
+		#					rule = NICONICO_DEL
+		#					option = YUKARI
+		#				}
+		#			}
+		#				POL = { country_event = newevent.1000 }
+		#				POL = { country_event = h_boss.1100 }
+		#				
+		#		}
+		#		else_if = {
+		#			limit = {
+		#				POL = { is_ai = no }
+		#				has_game_rule = {
+		#					rule = NICONICO_DEL
+		#					option = YUKARI
+		#				}
+		#			}
+		#				POL = { country_event = newevent.1001 }
+		#		}
+		#	}
+		POL = {#真・ホンシャ
+				if = {
+					limit = {
+						#POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHINHONSYA
+						}
+					}
+						POL = { country_event = newevent.1002 }
+				}
+			}
+		POL = {#裏ボスフラグ・真純狐
+				if = {
+					limit = {
+						POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO
+						}
+					}
+						POL = { country_event = newevent.1000 }
+						POL = { country_event = h_boss.1 }
+						
+				}
+				else_if = {
+					limit = {
+						POL = { is_ai = no }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO
+						}
+					}
+						POL = { country_event = newevent.1001 }
+				}
+			}
+		POL = {#裏ボスフラグ「ヘカーティア」
+				if = {
+					limit = {
+						POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = HENT
+						}
+					}
+						POL = { country_event = newevent.1000 }
+						POL = { country_event = h_boss.100 }
+						
+				}
+				else_if = {
+					limit = {
+						POL = { is_ai = no }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = HENT
+						}
+					}
+						POL = { country_event = newevent.1001 }
+				}
+			}
+			
+			
+		POL = {#裏ボスフラグ「クラウンピース」
+				if = {
+					limit = {
+						POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = CROWNPEACE
+						}
+					}
+						POL = { country_event = newevent.1000 }
+						POL = { country_event = h_boss.200 }
+						
+				}
+				else_if = {
+					limit = {
+						POL = { is_ai = no }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = CROWNPEACE
+						}
+					}
+						POL = { country_event = newevent.1001 }
+				}
+			}
+		POL = {#ホンシャ+純狐
+				if = {
+					limit = {
+						#POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = HONSYAJUNKO
+						}
+					}
+						POL = { country_event = newevent.1001 }
+						POL = { country_event = h_boss.1 }
+						
+				}
+			}
+		POL = {#ホンシャ+純狐+愉快な仲間たち
+				if = {
+					limit = {
+						#POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = NIGHTMARE
+						}
+					}
+						set_global_flag = hekajunpeace
+						POL = { country_event = newevent.1001 }
+						POL = { country_event = h_boss.1 }
+						
+				}
+			}
+		POL = {#真・ホンシャ+真・純狐
+				if = {
+					limit = {
+						#POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA
+						}
+					}
+						#set_global_flag = hekajunpeace
+						POL = { country_event = newevent.1002 }
+						POL = { country_event = h_boss.1 }
+						
+				}
+			}
+		POL = {#真・ホンシャ+真・純狐+愉快な仲間たち
+				if = {
+					limit = {
+						#POL = { is_ai = yes }
+						has_game_rule = {
+							rule = NICONICO_DEL
+							option = SHIN_JYUNKO_HONSYA_NIGHTMARE
+						}
+						has_start_date < 1936.1.10	#S1
+					}
+						set_global_flag = hekajunpeace
+						POL = { country_event = newevent.1002 }
+						POL = { country_event = h_boss.1 }
+						
+				}
+			}
+		#UKR = {#創造秘神
+		#		if = {
+		#			limit = {
+		#				#POL = { is_ai = yes }
+		#				has_game_rule = {
+		#					rule = NICONICO_DEL
+		#					option = OKINA
+		#				}
+		#				has_start_date < 1936.1.10	#S1
+		#			}
+		#				UKR = { country_event = hoc_lastboss.1 }
+		#				
+		#		}
+		#	}
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		every_country = {#装備禁止システム
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = WEAPON_USE
+							option = NO
+						}
+					}
+					set_global_flag = weapon_no
+				}
+			}
+		every_country = {#ハイパーモード
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = HYPER_MODE
+							option = YES
+						}
+					}
+					country_event = newevent.72
+				}
+			}
+
+
+		every_country = {#水着
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = MIZUGI_MODE
+							option = YES
+						}
+						difficulty < 4
+						has_start_date < 1936.1.10	#S1
+					}
+					country_event = mizugi.1
+				}
+			}
+			
+			
+		ENG = {#NFの選択処理
+					if = {
+						limit = {
+							has_game_rule = {
+							rule = ENG_ai_behavior
+							option = DEFAULT_2
+								}
+							}
+						load_focus_tree = newengland_focus_2
+						}
+		}
+		ENG = {#NFの選択処理
+					if = {
+						limit = {
+							has_game_rule = {
+							rule = ENG_ai_behavior
+							option = HZN_2
+								}
+							}
+						load_focus_tree = newengland_focus_2
+						}
+		}
+				
+		#ベリーハード時の変更
+		every_country ={ 
+		limit = { difficulty > 3 }
+		country_event = HoC_VeryHard.1 }
+		
+		#マニアモード
+		every_country ={ 
+		limit = { is_ironman = yes }
+		country_event = h_mania.1 }
+		
+		
+		#ハード初期に師団を渡す
+		every_country ={ 
+		limit = { difficulty > 2
+				difficulty < 4 
+				}
+		country_event = HoC_VeryHard.3 }
+		#ベリーハード初期に師団を渡す
+		every_country ={ 
+		limit = { difficulty > 3 
+				}
+		country_event = HoC_VeryHard.4 }
+		
+		#アルゼンチンにディシジョンを追加させる(へんてこりんだなぁ…)
+		ARG = { country_event = newevent.66 }
+		
+		
+		#USA肉体選挙
+		USA ={
+		if = {
+		limit = { USA = { is_ai = no } }
+		USA = { country_event = h_usa.9 } 
+				}
+			}
+			
+			
+		
+		
+		
+
+		
+		every_country ={#ビリビリ動画のコスト設定
+			set_variable = { var = bilibili_cost value = 5 }
+			set_variable = { var = bilibili_manpower value = 100 }
+			set_variable = { var = bilibili_ic value = 0 }
+		}
+		SWI = {
+			every_owned_state = {add_extra_state_shared_building_slots = 100
+			add_building_construction = {
+				type = arms_factory
+				level = 50
+				instant_build = yes
+				}
+			add_building_construction = {
+				type = industrial_complex
+				level = 50
+				instant_build = yes
+				}
+			}
+		}
+		JAP = {
+			set_variable = { ver = jap_cost value = 50 }
+		}
+		GER = {#ドイツ、AZSとMZ姉貴の開発レベル設定
+			set_variable = { var = ger_azs_kaihatsu value = 1 }#AZS姉貴の開発レベル
+			set_variable = { var = ger_mz_kaihatsu value = 1 }#MZ姉貴の開発レベル
+			set_variable = { var = azs_cost value = 100 }#AZS姉貴の開発費投入コスト
+			set_variable = { var = mz_cost value = 100 }#MZ姉貴の開発費投入コスト
+		}
+		ITA = {#イタリア、ALCの料理レベル、食材数
+			set_variable = { var = ita_cooking_level value = 1 }#料理レベル
+			set_variable = { var = ita_food_value value = 0 }#食材数
+			set_variable = { var = ita_food2_value value = 0 }#レア食材
+			set_variable = { var = ita_food_syokuzai value = 0 }#食材探索数
+		}
+		ENG = {#イギリス、金
+			set_variable = { var = eng_money value = 10000 }
+		}
+		
+		#ガチャ石初期　こっち使う
+		every_country ={
+			if = { 
+				limit = { 
+					is_ironman = no
+					OR = {
+						has_game_rule = {
+							rule = GATYA_RULE
+							option = YES
+						}
+						has_game_rule = {
+							rule = GATYA_RULE
+							option = CPU
+						}
+					}
+				}
+			if = {
+				limit = {
+					has_game_rule = {
+							rule = GATYA_STONE_PLUS
+							option = add0
+						}
+					}
+				set_variable = { var = gatya_stone_value value = 5 }
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+							rule = GATYA_STONE_PLUS
+							option = add20
+						}
+					}
+				set_variable = { var = gatya_stone_value value = 20 }
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+							rule = GATYA_STONE_PLUS
+							option = add50
+						}
+					}
+				set_variable = { var = gatya_stone_value value = 50 }
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+							rule = GATYA_STONE_PLUS
+							option = add500
+						}
+					}
+				set_variable = { var = gatya_stone_value value = 500 }
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+							rule = GATYA_STONE_PLUS
+							option = add10000
+						}
+					}
+				set_variable = { var = gatya_stone_value value = 10000 }
+			}
+			set_variable = { var = gatya_stone_present_value value = 1 }
+			if = { limit = { tag = FRA }
+				country_event = { id = h_gatya.7777 days = 30 }
+			}
+			else = {
+				country_event = { id = h_gatya.100000 days = 30 }
+			}
+		}
+		}
+		
+		
+		
+		
+		#ガチャのコストを設定：ノーマル 使わない
+		every_country ={
+		limit = { difficulty < 3 }
+		set_variable = { var = gatya_cost value = 125 }
+		set_variable = { var = gatya_cost_navy value = 125 }
+		}
+		#ガチャのコストを設定ハード　使わない
+		every_country ={
+		limit = { difficulty > 2
+				difficulty < 4 }
+		set_variable = { var = gatya_cost value = 300 }
+		set_variable = { var = gatya_cost_navy value = 300 }
+		}
+		#ガチャのコストを設定ベリーハード　使わない
+		every_country ={
+		limit = { difficulty > 3 }
+		set_variable = { var = gatya_cost value = 400 }
+		set_variable = { var = gatya_cost_navy value = 400 }
+		}
+		
+		
+		#特別命令の呼び出し時間設定
+		every_country ={
+			set_variable = { var = gyokusai_vv value = 10 }				#玉砕精神
+			set_variable = { var = sisyu_vv value = 10 }				#死守
+			set_variable = { var = kyouseityou_vv value = 10 }			#強制徴兵
+			set_variable = { var = spy1_s_vv value = 60 }				#スパイ活動「武器庫破壊」2
+			set_variable = { var = spy2_S_vv value = 60 }				#スパイ活動「経済崩壊」2
+			set_variable = { var = spy3_s_vv value = 60 }				#スパイ活動「工場破壊」2
+			set_variable = { var = spy1_vv value = 60 }					#スパイ活動「武器庫破壊」
+			set_variable = { var = spy2_vv value = 60 }					#スパイ活動「経済崩壊」
+			set_variable = { var = spy3_vv value = 60 }					#スパイ活動「工場破壊」
+			set_variable = { var = c_lobbying_vv value = 60 }			#ロビー活動
+			set_variable = { var = spy4_vv value = 7 }					#資源の採掘
+			set_variable = { var = spy5_vv value = 20 }					#資源の採掘上級
+			set_variable = { var = slotplus_vv value = 30 }				#建築物の配置転換
+			set_variable = { var = training_army_idea_vv value = 5 }	#訓練の実行！
+			set_variable = { var = training_army_idea2_vv value = 15 }	#過酷な訓練の実行！
+			set_variable = { var = hard_work_vv value = 30 }			#第一次強制労働
+			set_variable = { var = hard_work2_vv value = 30 }			#第二次強制労働
+			set_variable = { var = hard_work3_vv value = 30 }			#第三次強制労働
+			set_variable = { var = hard_work4_vv value = 40 }			#定期的強制労働
+			set_variable = { var = slotplus2_vv value = 120 }			#研究機関の拡張
+			set_variable = { var = puppet_action1_vv value = 20 }		#傀儡国に対する圧力
+			set_variable = { var = puppet_action2_vv value = 20 }		#自立への努力
+			#
+			if = { limit = { OR = { tag = ENG tag = SOV tag = BNK tag = PRC } }
+				set_variable = { var = spy1_vv value = 40 }					#スパイ活動「武器庫破壊」
+				set_variable = { var = spy2_vv value = 40 }					#スパイ活動「経済崩壊」
+				set_variable = { var = spy3_vv value = 40 }					#スパイ活動「工場破壊」
+				set_variable = { var = spy1_s_vv value = 40 }				#スパイ活動「武器庫破壊」2
+				set_variable = { var = spy2_S_vv value = 40 }				#スパイ活動「経済崩壊」2
+				set_variable = { var = spy3_s_vv value = 40 }				#スパイ活動「工場破壊」2
+			}
+		}
+		
+		#固有師団呼び出し命令のコスト設定
+			#SOV = { set_variable = { var = sov_mission1_vv value = 300 } }
+			#GER = { set_variable = { var = ger_mission1_vv value = 400 } }
+			#ENG = { set_variable = { var = eng_mission2_vv value = 200 } }
+			#FRA = { set_variable = { var = fra_mission1_vv value = 50 } }
+			#ITA = { set_variable = { var = ita_mission1_vv value = 250 } }
+			#JAP = { set_variable = { var = jap_mission1_vv value = 400 } }
+		
+		
+
+		#季節限定
+		#every_country ={
+		#limit = { is_ai = no }
+		#add_ideas = event_idea
+		#}
+		
+		#経験値システム
+		#every_country ={
+		#add_ideas = exp_idea
+		#}
+		
+		#経験値付与・政治力付与
+		every_country ={
+			army_experience = 100
+			navy_experience = 100
+			air_experience = 100
+			set_political_power = 300
+		}
+		USA ={
+			army_experience = 300
+			navy_experience = 300
+			air_experience = 300
+			set_political_power = 1000
+		}
+		
+		
+		#イギリス・カナダがAI時カナダ弱体化
+		#CAN ={
+		#if = { limit = { CAN = { is_ai = yes } ENG = { is_ai = yes } }
+		#	CAN = {
+		#		every_owned_state = {add_extra_state_shared_building_slots = -10
+		#			remove_building = {
+		#				type = arms_factory
+		#				level = 10
+		#				}
+		#		}
+		#	every_owned_state = {add_extra_state_shared_building_slots = -10
+		#			remove_building = {
+		#				type = industrial_complex
+		#				level = 10
+		#				}
+		#		}
+		#	}
+		#}
+		
+		
+		#タンヌRTAのAI
+		TAN ={
+		if = {
+			limit = {
+				TAN = { is_ai = yes }
+				has_game_rule = {
+					rule = TAN_AI_BEHAVIOR
+					option = RTA
+						}
+					}
+			add_ideas = ittentan
+			load_oob = TAN_RTA
+			load_oob = TAN_RTA
+			load_oob = TAN_RTA
+			add_manpower = 5000000
+			TAN = { add_equipment_to_stockpile = {type = infantry_equipment_1 amount = 1000000 producer = TAN }}
+			TAN = { add_equipment_to_stockpile = {type = support_equipment_1 amount = 80000 producer = TAN }}
+			TAN = { add_equipment_to_stockpile = {type = motorized_equipment_1 amount = 80000 producer = TAN }}
+			TAN = { add_equipment_to_stockpile = {type = artillery_equipment_1 amount = 50000 producer = TAN }}
+			TAN = { add_equipment_to_stockpile = {type = anti_tank_equipment_1 amount = 50000 producer = TAN }}
+			TAN = { add_equipment_to_stockpile = {type = anti_air_equipment_1 amount = 50000 producer = TAN }}
+			TAN = { add_equipment_to_stockpile = {type = light_tank_equipment_1 amount = 50000 producer = TAN }}
+			TAN = { add_equipment_to_stockpile = {type = medium_tank_equipment_1 amount = 50000 producer = TAN }}
+			TAN = { add_equipment_to_stockpile = {type = heavy_tank_equipment_1 amount = 50000 producer = TAN }}
+			army_experience = 5000
+			navy_experience = 5000
+			air_experience = 5000
+			set_technology = {
+					infantry_weapons = 1
+					infantry_weapons1 = 1
+					tech_support = 1		
+					tech_engineers = 1
+					tech_recon = 1
+					motorised_infantry = 1
+					gw_artillery = 1
+					interwar_antitank = 1
+					interwar_antiair = 1
+					basic_medium_tank = 1 
+					gwtank = 1
+					basic_light_tank = 1
+					#improved_light_tank = 1  # PLACEHOLDER
+					#basic_heavy_tank = 1  # PLACEHOLDER
+					#basic_medium_tank = 1 # PLACEHOLDER
+					early_fighter = 1
+					cv_early_fighter = 1
+					cv_naval_bomber1 = 1
+					naval_bomber1 = 1
+					early_bomber = 1
+					CAS1 = 1
+					early_submarine = 1
+					early_destroyer = 1
+					basic_destroyer = 1
+					early_light_cruiser = 1
+					early_heavy_cruiser = 1
+					early_battleship = 1
+					early_battlecruiser = 1
+					early_carrier = 1
+					trench_warfare = 1
+					transport = 1
+					fleet_in_being = 1
+					electronic_mechanical_engineering = 1
+					radio = 1
+					radio_detection = 1
+					mobile_warfare = 1
+					delay = 1
+					elastic_defence = 1
+				# Option 1 - Branch focuses on infantry, included Motorised and Mechanised.
+					mobile_infantry = 1 
+					mass_motorization = 1
+					mechanised_offensive = 1
+				# Option 2 - Branch focused on Tanks 
+					armored_spearhead = 1 
+					schwerpunk = 1
+					blitzkrieg = 1
+				kampfgruppe = 1    
+				# Option 1 - Branch focused on mobile warfares
+					firebrigades = 1 
+					backhand_blow = 1
+					modern_blitzkrieg = 1
+				# Option 2 - Guerrilas
+					volkssturm = 1
+					nd_conscription = 1
+					werwolf_guerillas = 1
+					superior_firepower = 1
+					sup_delay = 1
+					mobile_defence = 1
+					# Option 1 - This Branch is focused on boosting stuff in the support column 
+					intergrated_support = 1 
+					regimental_combat_teams = 1
+					# Option 2 - Branch is focused on support units as part of the regular brigades
+					dispersed_support = 1 
+					overwhelming_firepower = 1
+					sup_mechanized_offensive = 1
+					# Option 1 - air land battle
+					concentrated_fire_plans = 1
+					combined_arms = 1
+					tactical_control = 1
+					air_land_battle = 1
+					# Option 2 - shock and awe
+					centralized_fire_control = 1
+					forward_observers = 1
+					advanced_firebases = 1
+					shock_and_awe = 1
+					basic_heavy_tank = 1 #Grosstraktor
+					basic_heavy_td = 1
+					basic_heavy_art = 1
+					basic_heavy_spaa = 1
+					improved_heavy_tank = 1 #Tiger
+					improved_heavy_td = 1
+					improved_heavy_art = 1
+					improved_heavy_spaa = 1
+					advanced_heavy_tank = 1 #King Tiger
+					advanced_heavy_td = 1
+					advanced_heavy_art = 1
+					advanced_heavy_spaa = 1
+					super_heavy_tank = 1 #Maus
+					super_heavy_td = 1
+					super_heavy_art = 1
+					super_heavy_spaa = 1
+					gw_artillery = 1
+					interwar_artillery = 1
+					artillery1 = 1
+					artillery2 = 1
+					artillery3 = 1
+					artillery4 = 1
+					artillery5 = 1
+					rocket_artillery = 1
+					rocket_artillery2 = 1
+					rocket_artillery3 = 1
+					rocket_artillery4 = 1
+					interwar_antiair = 1
+					antiair1 = 1
+					antiair2 = 1
+					antiair3 = 1
+					antiair4 = 1
+					antiair5 = 1
+					interwar_antitank = 1
+					antitank1 = 1
+					antitank2 = 1
+					antitank3 = 1
+					antitank4 = 1
+					antitank5 = 1
+					infantry_weapons = 1
+					infantry_weapons1 = 1
+					infantry_weapons2 = 1
+					improved_infantry_weapons = 1
+					improved_infantry_weapons_2 = 1
+					infantry_at = 1
+					infantry_at2 = 1
+					advanced_infantry_weapons = 1
+					advanced_infantry_weapons2 = 1
+					paratroopers = 1
+					paratroopers2 = 1
+					paratroopers3 = 1
+					marines = 1
+					marines2 = 1
+					marines3 = 1
+					tech_mountaineers = 1
+					tech_mountaineers2 = 1
+					tech_mountaineers3 = 1
+					night_vision = 1
+					night_vision2 = 1
+					support_weapons = 1
+					support_weapons2 = 1
+					support_weapons3 = 1
+					support_weapons4 = 1
+					motorised_infantry = 1
+					motorized_rocket_unit = 1
+					mechanised_infantry = 1
+					mechanised_infantry2 = 1
+					mechanised_infantry3 = 1
+					atomic_research = 1
+					nuclear_reactor = 1
+					nukes = 1
+					last_battle = 1
+					last_battle_gekikou = 1
+					last_battle_lavos = 1
+					last_battle_missing = 1
+					last_battle_jyunko = 1
+					last_battle_support = 1
+					last_battle_udk = 1
+					last_battle_support2 = 1
+					last_battle_swk = 1
+					construction1 = 1
+					construction2 = 1
+					construction3 = 1
+					construction4 = 1
+					construction5 = 1
+					excavation1 = 1
+					excavation2 = 1
+					excavation3 = 1
+					excavation4 = 1
+					excavation5 = 1
+					fuel_silos = 1
+					fuel_refining = 1
+					fuel_refining2 = 1
+					fuel_refining3 = 1
+					fuel_refining4 = 1
+					fuel_refining5 = 1
+					}
+					every_owned_state = {add_extra_state_shared_building_slots = 100
+						add_building_construction = {
+							type = fuel_silo
+							level = 5
+							instant_build = yes
+							}
+					}
+					every_owned_state = {add_extra_state_shared_building_slots = 100
+						add_building_construction = {
+							type = arms_factory
+							level = 100
+							instant_build = yes
+						}
+					}
+					every_owned_state = {add_extra_state_shared_building_slots = 100
+						add_building_construction = {
+							type = industrial_complex
+							level = 100
+							instant_build = yes
+						}
+					}
+				}
+		}
+		
+		#ジコムジュン初期設定
+		#JKM = {
+		#	if = { limit = { JKM = { is_ai = no } }
+		#	give_guarantee = NZL
+		#	give_guarantee = GER
+		#	give_guarantee = BRA
+		#	give_guarantee = ENG
+		#	}
+		#}
+		
+		
+		#ブラジル初期の南米信頼度設定
+		if = { limit = { BRA = { is_ai = yes } USA = { is_ai = yes } }
+			random_list = {
+				34 = { BRA = { set_variable = { var = bra_point value = 777 } } }
+				33 = { BRA = { set_variable = { var = bra_point value = 555 } } }
+				33 = { BRA = { set_variable = { var = bra_point value = 333 } } }
+				}
+			}
+			
+		#SOVユニットテンプレ追加
+		#SOV = {
+		#if = {
+		#	limit = {
+		#		has_game_rule = {
+		#			rule = DIVISION_DOWN
+		#			option = ON
+		#				}
+		#		is_ai = yes
+		#	}
+		#load_oob = "SOV_1936_AI_2"
+		#}
+		#if = {
+		#	limit = {
+		#		has_game_rule = {
+		#			rule = DIVISION_DOWN
+		#			option = OFF
+		#				}
+		#	is_ai = yes
+		#		}
+		#load_oob = "SOV_1936_AI"
+		#	}
+		#}
+		
+		#if = { 
+		#	limit = { SOV = { is_ai = yes } }
+		#		create_equipment_variant = { 
+		#			name = "SVT-38/40 A" 
+		#			type = infantry_equipment_1 
+		#			upgrades = { 
+		#				INF_SA_upgrade = 10 
+		#				INF_HA_upgrade = 33 
+		#				INF_defence_upgrade = 20 
+		#				INF_reliability_upgrade = 44 
+		#			}				
+		#		}
+		#	}
+		
+		#ドイツユニットテンプレ
+		#if = { 
+		#	limit = { GER = { is_ai = yes } }
+		#		GER = {load_oob = "GER_1936_AI"
+		#		}
+		#	else = {
+		#		GER = {load_oob = "GER_1936" }
+		#		}
+		#	}
+		#	
+		#日本ユニットテンプレ
+		#if = { 
+		#	limit = { JAP = { is_ai = yes } }
+		#		JAP = {load_oob = "JAP_1936_AI"
+		#		}
+		#	else = {
+		#		JAP = {load_oob = "JAP_1936" }
+		#		}
+		#	}
+		#
+		#イギリスユニットテンプレ
+		#ENG = {
+		#if = {
+		#	limit = {
+		#		has_game_rule = {
+		#			rule = DIVISION_DOWN
+		#			option = ON
+		#				}
+		#		is_ai = yes
+		#	}
+		#load_oob = "ENG_1936_AI_2"
+		#}
+		#if = {
+		#	limit = {
+		#		has_game_rule = {
+		#			rule = DIVISION_DOWN
+		#			option = OFF
+		#				}
+		#	is_ai = yes
+		#}
+		#load_oob = "ENG_1936_AI"
+		#}
+		#}
+		
+			
+		#カットイン用フラグ
+		set_global_flag = cutin_anime_true
+		
+		
+		#マスク
+		#every_country ={ 
+		#	if = { limit = { is_ai = no }
+		#	add_ideas = mask_idea
+		#	}
+		#}
+		
+		#every_country = {
+		#	if = { limit = { is_ai = yes }
+		#		every_unit_leader = {
+		#			add_unit_leader_trait = AI_obakasan
+		#		}
+		#	}
+		#}
+		
+		
+		
+		
+		
+		
+		
+		#軽量化処理
+	every_country = {
+		if = {
+			limit = {
+				has_game_rule = {
+					rule = KEIRYOUKA_FLAG
+					option = DEFAULT
+					}
+				}
+			if = {
+				limit = {
+					NOT = {
+						tag = GER
+						tag = ITA
+						tag = ENG
+						tag = FRA
+						tag = SOV
+						tag = JAP
+						tag = USA
+						tag = BNK
+						tag = BRA
+						tag = RAJ
+						tag = TAN
+						tag = CAN
+						tag = AUS
+						tag = VIN
+						tag = POR
+						tag = MEX
+						tag = POL
+						tag = PRC
+						tag = CHI
+						tag = ROM
+						tag = CUB
+						tag = TUR
+						tag = ISR
+						tag = SWI
+						tag = MAN
+						tag = MEN
+						tag = JKM
+						tag = LBA
+						tag = ETH
+						tag = MOR
+						tag = ARG
+						tag = VEN
+						tag = PRU
+						}
+						is_ai = yes
+					}
+					set_country_flag = keiryouka_flag
+					add_ideas = keiryouka_lv1
+					every_owned_state = { add_extra_state_shared_building_slots = -5 }
+					
+					every_owned_state = {
+					remove_building = {
+						type = arms_factory
+						level = 30
+					}
+					remove_building = {
+						type = industrial_complex
+						level = 30
+					}
+							}
+				
+				}
+			}
+		}
+	every_country = {
+		if = {
+			limit = {
+				has_game_rule = {
+					rule = KEIRYOUKA_FLAG
+					option = LV2
+					}
+				}
+			if = {
+				limit = {
+					NOT = {
+						tag = GER
+						tag = ITA
+						tag = ENG
+						tag = FRA
+						tag = SOV
+						tag = JAP
+						tag = USA
+						tag = BNK
+						tag = BRA
+						tag = RAJ
+						tag = POL
+						tag = PRC
+						tag = CHI
+						#
+						tag = TUR
+						tag = ISR
+						tag = SWI
+						tag = JKM
+						}
+						is_ai = yes
+					}
+					set_country_flag = keiryouka_flag
+					add_ideas = keiryouka_lv1
+					every_owned_state = { add_extra_state_shared_building_slots = -5 }
+					
+					every_owned_state = {
+					remove_building = {
+						type = arms_factory
+						level = 30
+					}
+					remove_building = {
+						type = industrial_complex
+						level = 30
+					}
+							}
+				
+				}
+				add_ideas = keiryouka_main
+			}
+		}
+	every_country = {
+		if = {
+			limit = {
+				has_game_rule = {
+					rule = KEIRYOUKA_FLAG
+					option = LV3
+					}
+				}
+			if = {
+				limit = {
+					NOT = {
+						tag = GER
+						tag = ITA
+						tag = ENG
+						tag = FRA
+						tag = SOV
+						tag = JAP
+						tag = USA
+						tag = BNK
+						tag = BRA
+						tag = POL
+						tag = SWI
+						tag = CHI
+						tag = PRC
+						tag = JKM
+						}
+						is_ai = yes
+					}
+					set_country_flag = keiryouka_flag
+					add_ideas = keiryouka_lv1
+					every_owned_state = { add_extra_state_shared_building_slots = -5 }
+					
+					every_owned_state = {
+					remove_building = {
+						type = arms_factory
+						level = 30
+					}
+					remove_building = {
+						type = industrial_complex
+						level = 30
+					}
+							}
+				
+				}
+				add_ideas = keiryouka_lv3
+			}
+		}
+		
+		
+		
+		
+	#初期研究枠の追加処理	
+	every_country = {
+		if = {
+			limit = {
+				has_game_rule = {
+					rule = RESEACHI_SLOT_PLUS
+					option = add1
+					}
+				}
+			add_research_slot = 1	
+		}
+		else_if = {
+			limit = {
+				has_game_rule = {
+					rule = RESEACHI_SLOT_PLUS
+					option = add2
+					}
+				}
+			add_research_slot = 2	
+		}
+		else_if = {
+			limit = {
+				has_game_rule = {
+					rule = RESEACHI_SLOT_PLUS
+					option = add3
+					}
+				}
+			add_research_slot = 3	
+		}
+		else_if = {
+			limit = {
+				has_game_rule = {
+					rule = RESEACHI_SLOT_PLUS
+					option = add5
+					}
+				}
+			add_research_slot = 5	
+		}
+		else_if = {
+			limit = {
+				has_game_rule = {
+					rule = RESEACHI_SLOT_PLUS
+					option = add10
+					}
+				}
+			add_research_slot = 10	
+		}
+		else_if = {
+			limit = {
+				has_game_rule = {
+					rule = RESEACHI_SLOT_PLUS
+					option = add187
+					}
+				}
+			add_research_slot = 187	
+		}
+	}
+	
+	
+	
+	#スーパーイベント発生時のSEフラグ
+	every_country = {
+			limit = {
+				has_game_rule = {
+					rule = SUPEREVENT_SE
+					option = NO
+					}
+				}
+			set_global_flag = SUPEREVENT_SE_NO_FLAG	
+	}
+	every_country = {
+			limit = {
+				has_game_rule = {
+					rule = SUPEREVENT_SE
+					option = FA_ONLY
+					}
+				}
+			set_global_flag = SUPEREVENT_SE_FAONLY_FLAG	
+	}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	#軽量化処理_師団数編集
+	#GER = {
+	#	if = {
+	#		limit = {
+	#			has_game_rule = {
+	#				rule = DIVISION_DOWN
+	#				option = ON
+	#					}
+	#		}
+	#	load_oob = "GER_1936_2"
+	#	}
+	#	if = {
+	#		limit = {
+	#			has_game_rule = {
+	#				rule = DIVISION_DOWN
+	#				option = OFF
+	#					}
+	#	}
+	#	load_oob = "GER_1936_nsb"
+	#	}
+	#	
+	#}
+
+
+		
+		
+		
+		
+		
+		
+		
+		
+		
+				
+	}
+}
+	
+	on_unit_leader_created = {
+		effect = {
+		}
+	}
+
+	#ROOT is new controller #FROM is old controller #FROM.FROM is state ID
+	on_state_control_changed = {
+		effect = {
+			#if = {
+			#	limit = {
+			#		tag = GER
+			#		divisions_in_state = { state = FROM.FROM size > 0 }
+			#		FROM = {
+			#			original_tag = GER
+			#			has_government = fascism
+			#			has_civil_war = yes
+			#		}
+			#	}
+			#	FROM.FROM = { 
+			#		set_state_flag = nazi_state_withdrawn
+			#		random_list = {
+			#			20 = {
+			#				set_state_flag = nazi_state_withdrawn1
+			#			}
+			#			20 = {
+			#				set_state_flag = nazi_state_withdrawn2
+			#			}
+			#			20 = {
+			#				set_state_flag = nazi_state_withdrawn3
+			#			}
+			#			20 = {
+			#				set_state_flag = nazi_state_withdrawn4
+			#			}
+			#			20 = {
+			#				set_state_flag = nazi_state_withdrawn5
+			#			}
+			#		}
+			#		state_event = { id = wtt_germany.49 trigger_for = controller }
+			#	}
+			#}
+			if = {
+				limit = {
+					tag = GER
+					64 = { is_controlled_by = GER }
+					any_other_country = {
+						original_tag = GER
+						has_government = fascism
+						has_civil_war = yes
+						owns_state = 64
+					}
+					NOT = { has_global_flag = fall_of_berlin_civil_war }
+				}
+				set_global_flag = fall_of_berlin_civil_war
+				country_event = { id = wtt_germany.50 days = 1 random = 3 }
+			}
+			if = {
+				limit = {
+					tag = GER
+					has_country_flag = germany_war_return_kaiser
+					has_government = neutrality
+					FROM = {
+						original_tag = HOL
+						has_country_flag = netherlands_refused_return_kaiser
+					}
+					OR = {
+						7 = { is_controlled_by = GER }
+						HOL = { is_subject_of = GER }
+					}
+				}
+				country_event = { id = wtt_germany.6 }
+			}
+			if = {
+				limit = {
+					tag = CSA
+					has_war = yes
+					FROM = {
+						tag = USA
+					}
+					FROM.FROM = {
+						is_core_of = USA
+						not = { has_state_flag = USA_civil_war_state_cooldown }
+					}
+				}
+				FROM.FROM = {
+					save_event_target_as = CSA_liberated_state
+					set_state_flag = {
+						flag = USA_civil_war_state_cooldown
+						days = 180
+						value = 1
+					}
+					state_event = { id = mtg_usa_civil_war_fascists.201 trigger_for = controller }
+				}
+			}
+			if = {
+				limit = {
+					tag = USA
+					has_war_with = CSA
+					FROM = {
+						tag = CSA
+					}
+					FROM.FROM = {
+						OR = {
+							is_core_of = CSA
+							is_claimed_by = USA
+						}
+						not = { has_state_flag = USA_civil_war_state_cooldown }
+					}
+				}
+				FROM.FROM = {
+					save_event_target_as = USA_liberated_state
+					set_state_flag = {
+						flag = USA_civil_war_state_cooldown
+						days = 180
+						value = 1
+					}
+					state_event = { id = mtg_usa_civil_war_fascists.202 trigger_for = controller }
+				}
+			}
+			if = {
+				limit = {
+					original_tag = USA
+					has_civil_war = yes
+					tag = event_target:USA_civil_war_democrats
+					has_country_flag = citizen_militia_spawned
+					FROM.FROM = {
+						is_core_of = USA
+						has_state_flag = USA_citizen_militia
+						not = { has_state_flag = USA_militia_spawned }
+					}
+				}
+				FROM.FROM = {
+					set_state_flag = USA_militia_spawned
+					state_event = { id = mtg_usa_civil_war_fascists.1000 trigger_for = controller }
+				}
+			}
+		}
+	}
+	
+	on_unit_leader_level_up = {
+		effect = {
+			
+		}
+	}
+	
+	# From is owner country
+	on_army_leader_daily = {
+		effect = {
+		}
+	}
+	
+	# From is owner country
+	on_army_leader_won_combat = {
+		effect = {
+		}
+	}
+	
+	# From is owner country
+	on_army_leader_lost_combat = {
+		effect = {
+		}
+	}
+	
+	
+	on_army_leader_promoted = {
+		effect = {
+			add_timed_unit_leader_trait = {
+				trait = recently_promoted
+				days = 100
+			}
+		}
+	}
+
+	# Scope is the country owner of the PotF, FROM is the country of the killer
+	on_pride_of_the_fleet_sunk = {
+	}
+}

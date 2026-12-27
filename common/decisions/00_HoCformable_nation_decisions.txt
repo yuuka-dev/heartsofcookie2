@@ -1,0 +1,978 @@
+form_tisland_category = {
+
+	
+	form_tisland = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			OR = {
+				original_tag = ENG
+			}
+		}
+
+		available = {
+			is_subject = no
+			has_completed_focus = ENG_2
+			# Germany
+			custom_trigger_tooltip = {
+				tooltip = form_country_germany_required_states_tt
+				controls_state = 51
+				controls_state = 42
+				controls_state = 56
+				controls_state = 57
+				controls_state = 55
+				controls_state = 50
+				controls_state = 59
+				controls_state = 58
+				controls_state = 60
+				controls_state = 54
+				controls_state = 52
+				controls_state = 53
+				controls_state = 61
+				controls_state = 64
+				controls_state = 65
+				controls_state = 62
+				controls_state = 68
+				controls_state = 66
+				controls_state = 67
+				controls_state = 63
+				controls_state = 5
+			}
+			
+			# Italy
+			custom_trigger_tooltip = {
+				tooltip = form_eu_italy_required_states_tt
+				controls_state = 158
+				controls_state = 159
+				controls_state = 39
+				controls_state = 160
+				controls_state = 161
+				controls_state = 162
+				controls_state = 157
+				controls_state = 2
+				controls_state = 117
+				controls_state = 156
+				controls_state = 115
+				controls_state = 114
+				controls_state = 736
+				controls_state = 163
+			}
+			# Netherlands
+			custom_trigger_tooltip = {
+				tooltip = form_eu_netherlands_required_states_tt
+				controls_state = 7
+				controls_state = 35
+				controls_state = 36
+			}
+			# Belgium
+			custom_trigger_tooltip = {
+				tooltip = form_eu_belgium_required_states_tt
+				controls_state = 6
+				controls_state = 34
+			}
+			# France
+			custom_trigger_tooltip = {
+				tooltip = form_eu_france_required_states_tt
+				controls_state = 29
+				controls_state = 18
+				controls_state = 17
+				controls_state = 28
+				controls_state = 15
+				controls_state = 16
+				controls_state = 27
+				controls_state = 14
+				controls_state = 30
+				controls_state = 24
+				controls_state = 23
+				controls_state = 33
+				controls_state = 26
+				controls_state = 20
+				controls_state = 32
+				controls_state = 735
+				controls_state = 25
+				controls_state = 22
+				controls_state = 21
+				controls_state = 19
+				controls_state = 20
+				controls_state = 1
+			}
+			# Austria
+			custom_trigger_tooltip = {
+				tooltip = form_country_austria_required_states_tt
+				controls_state = 153
+				controls_state = 152
+				controls_state = 4
+			}
+			
+			controls_state = 8
+			controls_state = 3
+			controls_state = 151
+			
+			#自国
+			custom_trigger_tooltip = {
+				tooltip = form_jikoku_tt
+				controls_state = 125
+				controls_state = 126
+				controls_state = 127
+				controls_state = 123
+				controls_state = 338
+				controls_state = 122
+				controls_state = 128
+				controls_state = 129
+				controls_state = 130
+				controls_state = 132
+				controls_state = 122
+				controls_state = 131
+				controls_state = 121
+				controls_state = 133
+				controls_state = 136
+				controls_state = 119
+				controls_state = 120
+				}
+			
+			
+		}
+
+		visible = {
+			OR = {
+				original_tag = ENG
+			}
+			NOT = { has_global_flag = form_tis_flag }
+		}
+
+		complete_effect = {
+			set_cosmetic_tag = YRI					
+			custom_effect_tooltip = shihai_tt
+			hidden_effect = {
+				51 = { add_core_of = ROOT }
+				42 = { add_core_of = ROOT }
+				56 = { add_core_of = ROOT }
+				57 = { add_core_of = ROOT }
+				55 = { add_core_of = ROOT }
+				50 = { add_core_of = ROOT }
+				59 = { add_core_of = ROOT }
+				58 = { add_core_of = ROOT }
+				60 = { add_core_of = ROOT }
+				54 = { add_core_of = ROOT }
+				52 = { add_core_of = ROOT }
+				53 = { add_core_of = ROOT }
+				61 = { add_core_of = ROOT }
+				64 = { add_core_of = ROOT }
+				65 = { add_core_of = ROOT }
+				62 = { add_core_of = ROOT }
+				68 = { add_core_of = ROOT }
+				66 = { add_core_of = ROOT }
+				67 = { add_core_of = ROOT }
+				63 = { add_core_of = ROOT }
+				5 = { add_core_of = ROOT }
+				
+				158 = { add_core_of = ROOT }
+				159 = { add_core_of = ROOT }
+				39 = { add_core_of = ROOT }
+				160 = { add_core_of = ROOT }
+				161 = { add_core_of = ROOT }
+				162 = { add_core_of = ROOT }
+				157 = { add_core_of = ROOT }
+				2 = { add_core_of = ROOT }
+				117 = { add_core_of = ROOT }
+				156 = { add_core_of = ROOT }
+				115 = { add_core_of = ROOT }
+				114 = { add_core_of = ROOT }
+				736 = { add_core_of = ROOT }
+				163 = { add_core_of = ROOT }
+				
+				7 = { add_core_of = ROOT }
+				35 = { add_core_of = ROOT }
+				36 = { add_core_of = ROOT }
+				
+				6 = { add_core_of = ROOT }
+				34 = { add_core_of = ROOT }
+				
+				29 = { add_core_of = ROOT }
+				18 = { add_core_of = ROOT }
+				17 = { add_core_of = ROOT }
+				28 = { add_core_of = ROOT }
+				15 = { add_core_of = ROOT }
+				16 = { add_core_of = ROOT }
+				27 = { add_core_of = ROOT }
+				14 = { add_core_of = ROOT }
+				30 = { add_core_of = ROOT }
+				24 = { add_core_of = ROOT }
+				23 = { add_core_of = ROOT }
+				33 = { add_core_of = ROOT }
+				26 = { add_core_of = ROOT }
+				20 = { add_core_of = ROOT }
+				32 = { add_core_of = ROOT }
+				735 = { add_core_of = ROOT }
+				25 = { add_core_of = ROOT }
+				22 = { add_core_of = ROOT }
+				21 = { add_core_of = ROOT }
+				19 = { add_core_of = ROOT }
+				20 = { add_core_of = ROOT }
+				1 = { add_core_of = ROOT }
+				
+				153 = { add_core_of = ROOT }
+				152 = { add_core_of = ROOT }
+				4 = { add_core_of = ROOT }
+				
+				8 = { add_core_of = ROOT }
+				3 = { add_core_of = ROOT }
+				151 = { add_core_of = ROOT }
+				
+			}
+			
+			
+			hidden_effect = {
+			
+				set_global_flag = form_tis_flag
+
+				
+				
+				
+			}
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+}
+
+
+
+
+
+
+
+form_itamariari_category = {
+	
+	form_itamariari = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			OR = {
+				original_tag = ITA
+			}
+		}
+
+		available = {
+			is_subject = no
+			has_government = fascism
+			# Germany
+			custom_trigger_tooltip = {
+				tooltip = form_country_germany_required_states_tt
+				controls_state = 51
+				controls_state = 42
+				controls_state = 56
+				controls_state = 57
+				controls_state = 55
+				controls_state = 50
+				controls_state = 59
+				controls_state = 58
+				controls_state = 60
+				controls_state = 54
+				controls_state = 52
+				controls_state = 53
+				controls_state = 61
+				controls_state = 64
+				controls_state = 65
+				controls_state = 62
+				controls_state = 68
+				controls_state = 66
+				controls_state = 67
+				controls_state = 63
+				controls_state = 5
+			}
+			
+			#自国
+			custom_trigger_tooltip = {
+				tooltip = form_jikoku_tt
+				controls_state = 158
+				controls_state = 159
+				controls_state = 39
+				controls_state = 160
+				controls_state = 161
+				controls_state = 162
+				controls_state = 157
+				controls_state = 2
+				controls_state = 117
+				controls_state = 156
+				controls_state = 115
+				controls_state = 114
+				controls_state = 736
+				controls_state = 163
+				}
+		}
+
+		visible = {
+			OR = {
+				original_tag = ITA
+			}
+			NOT = { has_global_flag = form_ita_flag }
+		}
+
+		complete_effect = {
+			set_cosmetic_tag = ITA_MARIARI
+			custom_effect_tooltip = shihai_tt
+			hidden_effect = {
+				51 = { add_core_of = ROOT }
+				42 = { add_core_of = ROOT }
+				56 = { add_core_of = ROOT }
+				57 = { add_core_of = ROOT }
+				55 = { add_core_of = ROOT }
+				50 = { add_core_of = ROOT }
+				59 = { add_core_of = ROOT }
+				58 = { add_core_of = ROOT }
+				60 = { add_core_of = ROOT }
+				54 = { add_core_of = ROOT }
+				52 = { add_core_of = ROOT }
+				53 = { add_core_of = ROOT }
+				61 = { add_core_of = ROOT }
+				64 = { add_core_of = ROOT }
+				65 = { add_core_of = ROOT }
+				62 = { add_core_of = ROOT }
+				68 = { add_core_of = ROOT }
+				66 = { add_core_of = ROOT }
+				67 = { add_core_of = ROOT }
+				63 = { add_core_of = ROOT }
+				5 = { add_core_of = ROOT }
+				
+				
+			}
+			
+			
+			hidden_effect = {
+			
+				set_global_flag = form_ita_flag
+				country_event = { id = HoC_super.22}
+				
+				
+				
+			}
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+}
+
+
+
+
+
+form_go_swk_category = {
+
+	
+	form_go_swk = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			OR = {
+				original_tag = TUR
+				original_tag = ISR
+			}
+		}
+
+		available = {
+			is_subject = no
+			controls_state = 675
+			controls_state = 676
+			controls_state = 291
+			
+			controls_state = 454
+			controls_state = 455
+			
+			controls_state = 679
+			controls_state = 292
+			controls_state = 678
+			
+			controls_state = 553
+			controls_state = 554
+			controls_state = 677
+			controls_state = 680
+			
+			controls_state = 411
+			controls_state = 413
+			controls_state = 417
+			controls_state = 421
+			controls_state = 419
+			controls_state = 420
+			controls_state = 266
+			
+			controls_state = 341
+			controls_state = 340
+			controls_state = 339
+			controls_state = 342
+			controls_state = 343
+			controls_state = 347
+			controls_state = 49
+			controls_state = 346
+			controls_state = 345
+			controls_state = 356
+			controls_state = 348
+			controls_state = 344
+			controls_state = 355
+			controls_state = 349
+			controls_state = 350
+			controls_state = 354
+			controls_state = 353
+			controls_state = 352
+		}
+
+		visible = {
+			OR = {
+				original_tag = TUR
+				original_tag = ISR
+			}
+			NOT = { has_global_flag = form_swk_flag }
+		}
+
+		complete_effect = {
+			if = { limit = { tag = TUR }
+				set_cosmetic_tag = MRY
+			}
+			else = { 
+				set_cosmetic_tag = ALS
+				}
+			custom_effect_tooltip = shihai_tt
+			hidden_effect = {
+				675 = { add_core_of = ROOT }
+				676 = { add_core_of = ROOT }
+				291 = { add_core_of = ROOT }
+				454 = { add_core_of = ROOT }
+				455 = { add_core_of = ROOT }
+				679 = { add_core_of = ROOT }
+				292 = { add_core_of = ROOT }
+				678 = { add_core_of = ROOT }
+				553 = { add_core_of = ROOT }
+				554 = { add_core_of = ROOT }
+				677 = { add_core_of = ROOT }
+				680 = { add_core_of = ROOT }
+				411 = { add_core_of = ROOT }
+				413 = { add_core_of = ROOT }
+				421 = { add_core_of = ROOT }
+				417 = { add_core_of = ROOT }
+				419 = { add_core_of = ROOT }
+				420 = { add_core_of = ROOT }
+				266 = { add_core_of = ROOT }
+				
+				341 = { add_core_of = ROOT }
+				340 = { add_core_of = ROOT }
+				339 = { add_core_of = ROOT }
+				342 = { add_core_of = ROOT }
+				343 = { add_core_of = ROOT }
+				347 = { add_core_of = ROOT }
+				49 = { add_core_of = ROOT }
+				346 = { add_core_of = ROOT }
+				345 = { add_core_of = ROOT }
+				356 = { add_core_of = ROOT }
+				348 = { add_core_of = ROOT }
+				344 = { add_core_of = ROOT }
+				355 = { add_core_of = ROOT }
+				349 = { add_core_of = ROOT }
+				350 = { add_core_of = ROOT }
+				354 = { add_core_of = ROOT }
+				353 = { add_core_of = ROOT }
+				352 = { add_core_of = ROOT }
+				
+			}
+			
+			
+			hidden_effect = {
+				set_global_flag = form_swk_flag
+				country_event = { id = HoC_super.16}
+			}
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+}
+
+
+
+
+
+form_sz_category = {
+
+	
+	form_sz = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			OR = {
+				original_tag = ROM
+			}
+		}
+
+		available = {
+			is_subject = no
+				controls_state = 51
+				controls_state = 42
+				controls_state = 56
+				controls_state = 57
+				controls_state = 55
+				controls_state = 50
+				controls_state = 59
+				controls_state = 58
+				controls_state = 60
+				controls_state = 54
+				controls_state = 52
+				controls_state = 53
+				controls_state = 61
+				controls_state = 64
+				controls_state = 65
+				controls_state = 62
+				controls_state = 68
+				controls_state = 66
+				controls_state = 67
+				controls_state = 63
+				controls_state = 5
+				
+				controls_state = 152
+				controls_state = 153
+				controls_state = 4
+				
+				controls_state = 664
+				controls_state = 73
+				controls_state = 71
+				controls_state = 70
+				controls_state = 72
+				controls_state = 75
+				controls_state = 74
+				controls_state = 9
+				controls_state = 69
+				
+				controls_state = 158
+				controls_state = 159
+				controls_state = 39
+				controls_state = 160
+				controls_state = 161
+				controls_state = 162
+				controls_state = 157
+				controls_state = 2
+				controls_state = 117
+				controls_state = 156
+				controls_state = 115
+				controls_state = 114
+				controls_state = 736
+				controls_state = 163
+
+				controls_state = 44	
+				
+				#自国
+			custom_trigger_tooltip = {
+				tooltip = form_jikoku_tt
+				controls_state = 106
+				controls_state = 108
+				controls_state = 48
+				controls_state = 212
+				controls_state = 211
+				controls_state = 77
+				controls_state = 46
+				controls_state = 766
+				controls_state = 79
+				controls_state = 80
+				controls_state = 76
+				controls_state = 84
+				controls_state = 81
+				controls_state = 82
+				controls_state = 154
+				controls_state = 43
+				controls_state = 155
+				controls_state = 102
+				controls_state = 103
+				controls_state = 104
+				controls_state = 105
+				controls_state = 107
+				}
+				
+		}
+
+		visible = {
+			OR = {
+				original_tag = ROM
+			}
+			NOT = { has_global_flag = form_sz_flag }
+		}
+
+		complete_effect = {
+				set_cosmetic_tag = SZZ
+			custom_effect_tooltip = shihai_tt
+			hidden_effect = {
+				51 = { add_core_of = ROOT }
+				42 = { add_core_of = ROOT }
+				56 = { add_core_of = ROOT }
+				57 = { add_core_of = ROOT }
+				55 = { add_core_of = ROOT }
+				50 = { add_core_of = ROOT }
+				59 = { add_core_of = ROOT }
+				58 = { add_core_of = ROOT }
+				60 = { add_core_of = ROOT }
+				54 = { add_core_of = ROOT }
+				52 = { add_core_of = ROOT }
+				53 = { add_core_of = ROOT }
+				61 = { add_core_of = ROOT }
+				64 = { add_core_of = ROOT }
+				65 = { add_core_of = ROOT }
+				62 = { add_core_of = ROOT }
+				68 = { add_core_of = ROOT }
+				66 = { add_core_of = ROOT }
+				67 = { add_core_of = ROOT }
+				63 = { add_core_of = ROOT }
+				5 = { add_core_of = ROOT }
+				
+				158 = { add_core_of = ROOT }
+				159 = { add_core_of = ROOT }
+				39 = { add_core_of = ROOT }
+				160 = { add_core_of = ROOT }
+				161 = { add_core_of = ROOT }
+				162 = { add_core_of = ROOT }
+				157 = { add_core_of = ROOT }
+				2 = { add_core_of = ROOT }
+				117 = { add_core_of = ROOT }
+				156 = { add_core_of = ROOT }
+				115 = { add_core_of = ROOT }
+				114 = { add_core_of = ROOT }
+				736 = { add_core_of = ROOT }
+				163 = { add_core_of = ROOT }
+				
+				152 = { add_core_of = ROOT }
+				153 = { add_core_of = ROOT }
+				4 = { add_core_of = ROOT }
+				
+				664 = { add_core_of = ROOT }
+				73 = { add_core_of = ROOT }
+				71 = { add_core_of = ROOT }
+				70 = { add_core_of = ROOT }
+				72 = { add_core_of = ROOT }
+				75 = { add_core_of = ROOT }
+				74 = { add_core_of = ROOT }
+				9 = { add_core_of = ROOT }
+				69 = { add_core_of = ROOT }
+				
+				44 = { add_core_of = ROOT }
+			}
+			
+			
+			hidden_effect = {
+				set_global_flag = form_sz_flag
+				country_event = { id = HoC_super.23}
+			}
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+}
+
+
+form_vvan_category = {
+
+	
+	form_vvan = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			OR = {
+				original_tag = PRC
+			}
+		}
+
+		available = {
+			is_subject = no
+				controls_state = 716
+				controls_state = 717
+				controls_state = 328
+				controls_state = 714
+				controls_state = 761
+				controls_state = 715
+				
+				controls_state = 609
+				
+				controls_state = 611
+				controls_state = 612
+				
+				controls_state = 756
+				controls_state = 760
+				controls_state = 287
+				controls_state = 617
+				controls_state = 618
+				controls_state = 619
+				
+				controls_state = 757
+				controls_state = 758
+				controls_state = 322
+				
+				controls_state = 325
+				controls_state = 747
+				
+				controls_state = 594
+				controls_state = 599
+				controls_state = 592
+				controls_state = 593
+				
+				controls_state = 729
+				
+				controls_state = 326
+				
+				controls_state = 728
+				
+				controls_state = 591
+				
+			custom_trigger_tooltip = {
+				tooltip = form_vvan_tt
+				controls_state = 595
+				controls_state = 596
+				controls_state = 597
+				controls_state = 598
+				controls_state = 600
+				controls_state = 601
+				controls_state = 602
+				controls_state = 603
+				controls_state = 605
+				controls_state = 606
+				controls_state = 607
+				controls_state = 608
+				controls_state = 613
+				controls_state = 614
+				controls_state = 620
+				controls_state = 743
+				controls_state = 744
+				controls_state = 748
+				controls_state = 749
+				controls_state = 750
+				controls_state = 751
+				controls_state = 752
+				}
+			#自国
+			custom_trigger_tooltip = {
+				tooltip = form_jikoku_tt
+				controls_state = 621
+				controls_state = 615
+				controls_state = 622
+				controls_state = 746
+				controls_state = 283
+				controls_state = 616
+				controls_state = 755
+				controls_state = 756
+				controls_state = 604
+				controls_state = 754
+				controls_state = 753
+				}
+							
+		}
+
+		visible = {
+			OR = {
+				original_tag = PRC
+			}
+			NOT = { has_global_flag = form_vvan_flag }
+			has_government = communism
+		}
+
+		complete_effect = {
+				set_cosmetic_tag = PRC_proclaimed
+				hidden_effect = {
+				remove_country_leader_trait = vvan2
+				}
+				add_country_leader_trait = vvan3
+				add_ideas = closed_economy2
+				
+			custom_effect_tooltip = shihai_tt
+			hidden_effect = {
+				716 = { add_core_of = ROOT }
+				717 = { add_core_of = ROOT }
+				328 = { add_core_of = ROOT }
+				714 = { add_core_of = ROOT }
+				761 = { add_core_of = ROOT }
+				716 = { add_core_of = ROOT }
+				
+				609 = { add_core_of = ROOT }
+				
+				611 = { add_core_of = ROOT }
+				612 = { add_core_of = ROOT }
+				
+				756 = { add_core_of = ROOT }
+				760 = { add_core_of = ROOT }
+				287 = { add_core_of = ROOT }
+				617 = { add_core_of = ROOT }
+				618 = { add_core_of = ROOT }
+				619 = { add_core_of = ROOT }
+				
+				757 = { add_core_of = ROOT }
+				758 = { add_core_of = ROOT }
+				322 = { add_core_of = ROOT }
+				
+				325 = { add_core_of = ROOT }
+				747 = { add_core_of = ROOT }
+				
+				592 = { add_core_of = ROOT }
+				593 = { add_core_of = ROOT }
+				594 = { add_core_of = ROOT }
+				599 = { add_core_of = ROOT }
+				
+				729 = { add_core_of = ROOT }
+				
+				326 = { add_core_of = ROOT }
+				
+				728 = { add_core_of = ROOT }
+				
+				591 = { add_core_of = ROOT }
+				
+				595 = { add_core_of = ROOT }
+				596 = { add_core_of = ROOT }
+				597 = { add_core_of = ROOT }
+				598 = { add_core_of = ROOT }
+				600 = { add_core_of = ROOT }
+				601 = { add_core_of = ROOT }
+				602 = { add_core_of = ROOT }
+				603 = { add_core_of = ROOT }
+				605 = { add_core_of = ROOT }
+				606 = { add_core_of = ROOT }
+				607 = { add_core_of = ROOT }
+				608 = { add_core_of = ROOT }
+				613 = { add_core_of = ROOT }
+				614 = { add_core_of = ROOT }
+				620 = { add_core_of = ROOT }
+				743 = { add_core_of = ROOT }
+				744 = { add_core_of = ROOT }
+				748 = { add_core_of = ROOT }
+				749 = { add_core_of = ROOT }
+				750 = { add_core_of = ROOT }
+				751 = { add_core_of = ROOT }
+				752 = { add_core_of = ROOT }
+				
+			}
+			
+			
+			hidden_effect = {
+				set_global_flag = form_vvan_flag
+				country_event = { id = HoC_super.25}
+			}
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+}
+
+
+
+
+form_ndk_category = {
+
+	
+	form_ndk = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			OR = {
+				original_tag = POR
+			}
+		}
+
+		available = {
+			is_subject = no
+				controls_state = 171
+				controls_state = 174
+				controls_state = 176
+				controls_state = 172
+				controls_state = 166
+				controls_state = 165
+				
+				controls_state = 167
+				
+				controls_state = 168
+				
+				controls_state = 173
+				controls_state = 169
+				controls_state = 170
+				controls_state = 175
+				controls_state = 41
+			#自国
+			custom_trigger_tooltip = {
+				tooltip = form_jikoku_tt
+				controls_state = 179
+				controls_state = 112
+				controls_state = 180
+				controls_state = 181
+				}
+							
+		}
+
+		visible = {
+			OR = {
+				original_tag = POR
+			}
+			NOT = { has_global_flag = form_ndk_flag }
+			#has_government = fascism
+		}
+
+		complete_effect = {
+				set_cosmetic_tag = NDK
+				
+				
+			custom_effect_tooltip = shihai_tt
+			hidden_effect = {
+				171 = { add_core_of = ROOT }
+				174 = { add_core_of = ROOT }
+				176 = { add_core_of = ROOT }
+				172 = { add_core_of = ROOT }
+				166 = { add_core_of = ROOT }
+				165 = { add_core_of = ROOT }
+				
+				167 = { add_core_of = ROOT }
+				
+				168 = { add_core_of = ROOT }
+				
+				173 = { add_core_of = ROOT }
+				169 = { add_core_of = ROOT }
+				170 = { add_core_of = ROOT }
+				175 = { add_core_of = ROOT }
+				41 = { add_core_of = ROOT }
+
+				790 = { add_core_of = ROOT }
+				788 = { add_core_of = ROOT }
+				789 = { add_core_of = ROOT }
+				791 = { add_core_of = ROOT }
+				792 = { add_core_of = ROOT }
+				782 = { add_core_of = ROOT }
+				794 = { add_core_of = ROOT }
+				788 = { add_core_of = ROOT }
+				793 = { add_core_of = ROOT }
+			}
+			
+			
+			hidden_effect = {
+				set_global_flag = form_ndk_flag
+				country_event = { id = HoC_super.24}
+				
+				create_corps_commander = {
+					name = "POR_BRRG"
+					portrait_path = GFX_portrait_POR_BRRG
+					traits = { inspirational_leader trickster }
+					skill = 74
+					attack_skill = 89
+					defense_skill = 61
+					planning_skill = 70
+					logistics_skill = 80
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+}

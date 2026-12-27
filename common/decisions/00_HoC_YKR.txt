@@ -1,0 +1,57 @@
+hoc_dicision = {
+
+
+
+
+	ykr_solo_1 = {
+	
+	
+
+		icon = generic_prepare_civil_war
+		
+		available = {#使用するための条件
+				tag = JKM
+				has_global_flag = yukari_flag
+		
+		}
+
+		visible = {#ディシジョンが見える条件
+				tag = JKM
+				has_global_flag = yukari_flag
+		}
+		
+		fire_only_once = no
+		fixed_random_seed = no
+		
+		cost = 0
+		days_remove = 10
+		days_re_enable = 0
+		
+		modifier = {
+			political_power_factor = 0.10
+		}
+		
+		complete_effect = {
+			if = { 
+				limit = { 
+					country_exists = JAP
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = JAP}
+			}
+			if = { 
+				limit = { 
+					country_exists = USA
+				}
+			declare_war_on = {type = puppet_wargoal_focus target = USA}
+			}
+			
+			set_country_flag = yukari_flag_2
+		}
+		
+		ai_will_do = {
+			factor = 9999
+		}
+	}
+	
+	
+}

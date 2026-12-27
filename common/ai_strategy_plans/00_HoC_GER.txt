@@ -1,0 +1,394 @@
+German_historical = {
+	name = "German historical plan"
+	desc = "Essentially historical behaviour for Germany"
+
+	enable = {
+		original_tag = GER
+		or = {
+			AND = {
+				is_historical_focus_on = yes
+				has_game_rule = {
+					rule = GER_ai_behavior
+					option = DEFAULT
+				}	
+			}
+			has_country_flag = GER_AI_RANDOM_FASCIST
+			has_game_rule = {
+				rule = GER_ai_behavior
+				option = FASCIST
+			}
+		}
+	}
+	abort = {
+		OR = {
+			SOV = {
+				NOT = {
+					has_government = communism
+				}
+			}
+			ENG = {
+				NOT = {
+					has_government = democratic
+				}
+			}
+		}
+	}
+
+	ai_national_focuses = {
+		GER_udk
+		GER_jyunbi5
+		GER_udk5
+		GER_jyunbi2
+		GER_mz2
+		GER_mz8
+		GER_mz9
+		GER_mz13
+		GER_mz14
+		GER_mz15
+		GER_mariari2
+		GER_mariari6
+		#GER_mariari7
+		GER_jyunbi3
+		GER_mariari10
+		GER_mariari11#FRA_war 1937.1.0 15個目
+		GER_mariari13
+		GER_mariari14
+		GER_mariari15
+		GER_mariari16
+		GER_azs1
+		GER_azs3
+		GER_azs_mz1
+		GER_azs2
+		GER_azs4
+		GER_azs_mz2
+		GER_azs_mz3
+		GER_azs_mz5
+		GER_azs7
+		GER_azs9
+		GER_azs10
+		GER_azs11
+		GER_mariari17
+		GER_mariari19
+		GER_mariari20
+		GER_mariari21
+		GER_mariari12
+		GER_mariari26
+		GER_mariari29
+	}
+	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "GRE"			
+		value = 70
+	}
+}
+
+
+udk_democratic_ai = {#民主
+	name = "TIS協調ルート"
+	desc = "MZが実権を握ったことでこの国家はTISへと歩み寄ります！あら＾～"
+
+	enable = {
+		original_tag = GER
+		OR = {
+			has_country_flag = GER_AI_RANDOM_DEMOCRATIC	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = GER_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = DEMOCRATIC		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		GER_udk
+		GER_jyunbi5
+		GER_udk6
+		GER_jyunbi2
+		GER_mz2
+		GER_mz8
+		GER_mz9
+		GER_mz13
+		GER_mz14
+		GER_mz15
+		GER_mz_tis7
+		GER_mz_tis8
+		GER_mz_tis9
+		GER_mz_tis12
+		GER_mz_tis14
+		GER_mz_tis17
+		GER_mz_tis18
+		GER_mz_tis20
+		GER_mz_tis21
+		GER_mz_tis22
+		GER_mz_tis23
+		GER_mz_tis2
+		GER_mz_tis5
+		GER_mz_tis1
+		GER_mz_tis3
+	}
+
+	research = {
+		infantry_weapons = 50.0
+		infantry_tech = 15.0
+		artillery = 8.0
+		support_tech = 6.5
+	}
+
+	ideas = {
+		hjalmar_schacht = 10
+		heinrich_himmler = 0
+		martin_bormann = 0
+	}
+
+	traits = {
+		captain_of_industry = 5
+	}
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+
+	focus_factors = {
+		
+	}
+	
+	ai_strategy = {
+		type = alliance
+		id = "ENG"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "ENG"
+		value = 100
+	}
+
+	ai_strategy = {
+		type = alliance
+		id = "FRA"
+		value = 100
+	}	
+	
+	ai_strategy = {
+		type = befriend
+		id = "FRA"
+		value = 100
+	}		
+	
+	ai_strategy = {
+		type = antagonize
+		id = "ITA"			
+		value = 70
+	}	
+	
+	ai_strategy = {
+		type = antagonize
+		id = "SOV"			
+		value = 70
+	}	
+	
+
+}
+
+
+
+udk_kodoku_ai = {#孤独
+	name = "独ソ戦"
+	desc = "来いよソ連！銃なんか捨ててかかって来い！！"
+
+	enable = {
+		original_tag = GER
+		OR = {
+			has_country_flag = GER_AI_RANDOM_KODOKU	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = GER_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = KODOKU		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		GER_udk
+		GER_udk4
+		GER_udk_ru2
+		GER_mariari2
+		GER_mariari6
+		GER_jyunbi2
+		GER_mz2
+		GER_mz8
+		GER_mz9
+		GER_mz13
+		GER_mz14
+		GER_mariari2
+		GER_mariari6
+		#GER_mariari7
+		GER_udk_ru3
+		GER_udk_ru4
+		GER_udk_ru5
+		GER_mariari10
+		GER_mariari11	#VS_FRA
+		GER_mariari13
+		GER_mariari14
+		GER_mariari15
+		GER_mz9
+		GER_mz13
+		GER_mz14
+		GER_mariari16
+		GER_mz15
+		GER_jyunbi3
+		GER_azs2
+		GER_azs4
+		GER_azs1
+		GER_udk_ru6#独ソ戦
+		GER_azs3
+		GER_azs_mz1
+		GER_udk_ru7
+		GER_udk_ru8
+		GER_udk_ru9
+		GER_udk_ru10
+		GER_mariari18
+		GER_mariari23
+		GER_mariari24
+	}
+
+	focus_factors = {
+		
+	}
+
+}
+
+
+
+
+udk_reimari_ai = {#孤独
+	name = "霧雨=博麗枢軸"
+	desc = "奇跡の共闘、フランスは死ぬ"
+
+	enable = {
+		original_tag = GER
+		OR = {
+			has_country_flag = GER_AI_RANDOM_REIMARI	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = GER_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = REIMARI		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		GER_udk
+		GER_udk4
+		GER_udk_ru1
+		GER_udk_ru11
+		GER_udk_ru12
+		GER_udk_ru13
+		GER_udk_ru14
+		GER_udk_ru_new1
+		GER_udk_ru_new2
+		GER_udk_ru16
+		GER_udk_ru18
+		GER_jyunbi2
+		GER_mz2
+		GER_mz8
+		GER_mz9
+		GER_udk_ru15
+		GER_udk_ru17
+		GER_mz13
+		GER_mz14
+		GER_udk_ru19
+		GER_udk_ru21
+		GER_udk_ru20
+		GER_udk_ru22
+		GER_udk_ru24
+		GER_udk_ru23
+		GER_udk_ru25
+		GER_mariari17
+		GER_mariari19
+		GER_mariari20
+		GER_mariari21
+	}
+
+	focus_factors = {
+		
+	}
+
+}
+
+
+
+udk_kaiser_ai = {#孤独
+	name = "カイザーマリナ"
+	desc = "中道ドイツ、コミケと呼ばれる聖地を巡り真のドイツを取り戻すと決意したマリナのルート"
+
+	enable = {
+		original_tag = GER
+		OR = {
+			has_country_flag = GER_AI_RANDOM_KAISER	#ランダム時のフラグ　on_actionで動作を決めている
+			has_game_rule = {
+				rule = GER_ai_behavior	#00_game_rules.txtの大カテゴリの名前
+				option = KAISER		#00_game_rules.txt小カテゴリの名前　多分2つが一致すると動作
+			}
+		}
+	}
+	abort = {
+		
+	}
+
+	ai_national_focuses = {
+		GER_marina
+		GER_marina2
+		GER_newmarina1
+		GER_newmarina3
+		GER_newmarina4
+		GER_newmarina5
+		GER_newmarina7
+		GER_newmarina9
+		GER_newmarina17
+		GER_newmarina18
+		#GER_newmarina20
+		GER_newmarina27
+		GER_newmarina45
+		GER_newmarina46
+		GER_newmarina23
+		GER_newmarina34
+		GER_newmarina36
+		GER_newmarina24
+		GER_newmarina52
+		GER_newmarina54
+		GER_jyunbi2
+		GER_mz2
+		GER_mz8
+		GER_mz9
+		GER_mz13
+		GER_mz14
+		GER_mz15
+		GER_jyunbi3
+		GER_azs2
+		GER_azs4
+		GER_azs_mz1
+		GER_azs_mz2
+		GER_azs_mz3
+		GER_azs_mz5
+		GER_azs7
+		GER_azs9
+		GER_azs10
+		GER_azs11
+	}
+
+}

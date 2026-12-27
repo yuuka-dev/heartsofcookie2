@@ -1,0 +1,3789 @@
+focus_tree = {
+	id = newusa_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 99
+			tag = USA
+		}
+	}
+	
+	default = no
+	
+	
+	
+	focus = {
+		id = usa_kaihatu1#
+		icon = GFX_focus_generic_self_management
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 5
+		y = 0
+		cost = 10
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 300
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+	focus = {
+		id = usa_kaihatu2#
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = usa_kaihatu1 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -5
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+					}
+				}
+			add_political_power = 100
+			add_stability = 0.05
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+	focus = {
+		id = usa_kaihatu3#
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = usa_kaihatu1 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 50
+			air_experience = 50
+			navy_experience = 50
+			}
+		}
+		
+		
+	focus = {
+		id = usa_kaihatu4#
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = { focus = usa_kaihatu1 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 75
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+	focus = {
+		id = usa_kaihatu5#
+		icon = GFX_focus_generic_strike_at_democracy3
+		prerequisite = { focus = usa_kaihatu1 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+			OR = {
+			threat > 0.35
+			has_war = yes 
+				}
+			}
+		bypass = {
+			NOT = { has_idea = undisturbed_isolation }
+			}
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = civilian_economy
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_kaihatu6#
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = usa_kaihatu2 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+					}
+				}
+				add_political_power = 75
+				add_stability = 0.025
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+	focus = {
+		id = usa_kaihatu7#
+		icon = GFX_goal_generic_construct_civilian
+		prerequisite = { focus = usa_kaihatu6 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu6
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 3
+				uses = 1
+				category = industry
+			}
+			add_political_power = 75
+			add_stability = 0.025
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+	focus = {
+		id = usa_kaihatu8#
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = usa_kaihatu3 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu3
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			army_experience = 5
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_political_power = 75
+			add_war_support = 0.05
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu9#
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = { focus = usa_kaihatu8 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu8
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			air_experience = 25			
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_political_power = 75
+			add_war_support = 0.05
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		
+		focus = {
+		id = usa_kaihatu10#
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = usa_kaihatu9 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu9
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+			navy_experience = 25
+			add_political_power = 75
+			add_war_support = 0.05
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu11#
+		icon = GFX_goal_generic_construction
+		prerequisite = { focus = usa_kaihatu7 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+		bypass = { NOT = { has_idea = trade_laws_usa } NOT = { has_idea = undisturbed_isolation } NOT = { has_idea = shigemi } } 
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu7
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {idea = usa_kaihatu11 days = 90}
+			add_political_power = 75
+			add_stability = 0.025
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+			
+		}
+		
+		
+		focus = {
+		id = usa_kaihatu12#
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = usa_kaihatu4 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu4
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {idea = usa_kaihatu12 days = 90}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu13#
+		icon = GFX_focus_usa_guarantee_the_american_dream
+		prerequisite = { focus = usa_kaihatu12 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu12
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+		add_political_power = 150
+		add_stability = 0.15
+		add_war_support = -0.10
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu14#
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		prerequisite = { focus = usa_kaihatu13 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu13
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 600
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu15#
+		icon = GFX_focus_generic_strike_at_democracy3
+		prerequisite = { focus = usa_kaihatu10 focus = usa_kaihatu11 focus = usa_kaihatu14 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+			OR = {
+			threat > 0.35
+			has_war = yes 
+				}
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu10
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_stability = 0.30
+			add_war_support = 0.30
+			}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu16#
+		text = ENG_old12
+		icon = GFX_goal_continuous_non_factory_construct
+		prerequisite = { focus = usa_kaihatu15 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu15
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			}
+			}
+		}
+		
+		
+		focus = {
+		id = usa_kaihatu17#
+		#text = ENG_old12
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = usa_kaihatu15 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu15
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_kaihatu17
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu18#
+		#text = ENG_old12
+		icon = GFX_focus_research2
+		prerequisite = { focus = usa_kaihatu15 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu15
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 3
+			}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+		
+		focus = {
+		id = usa_kaihatu19#
+		#text = ENG_old12
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = usa_kaihatu5 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 12
+				add_building_construction = {
+					type = arms_factory
+					level = 12
+					instant_build = yes
+					}
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu20#
+		#text = ENG_old12
+		icon = GFX_goal_continuous_reduce_training_time
+		prerequisite = { focus = usa_kaihatu5 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 3
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 3
+				category = air_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 3
+				category = naval_doctrine
+			}
+		}
+		
+	}	
+		
+		focus = {
+		id = usa_kaihatu21#
+		#text = ENG_old12
+		icon = GFX_focus_generic_treaty
+		prerequisite = { focus = usa_kaihatu5 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {idea = hard_work_sp3 days = 180}
+			add_timed_idea = {idea = kenkyuu days = 120}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+
+		
+		
+		
+		focus = {
+		id = usa_kaihatu22#
+		#text = ENG_old12
+		icon = GFX_focus_mex_privatisation
+		prerequisite = { focus = usa_kaihatu19 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu19
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 2000
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu23#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_wonderweapons
+		prerequisite = { focus = usa_kaihatu20 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu20
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 5
+				bonus = 3
+				uses = 3
+				category = nuclear
+			}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu24#
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = usa_kaihatu21 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu21
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+			}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu25#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy2
+		prerequisite = { focus = usa_kaihatu22 focus = usa_kaihatu23 focus = usa_kaihatu24 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+			OR = {
+				threat > 0.99
+				has_war = yes
+					}
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 1
+		relative_position_id = usa_kaihatu23
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			remove_ideas = shigemi
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		focus = {
+		id = usa_kaihatu26#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = usa_kaihatu25 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu25
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+			}
+			}
+		}
+		
+		
+		focus = {
+		id = usa_kaihatu27#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_neutrality_focus
+		prerequisite = { focus = usa_kaihatu25 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu25
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_kaihatu27
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = usa_kaihatu28#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_increase_nu
+		prerequisite = { focus = usa_kaihatu25 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu25
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_kaihatu28
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = usa_kaihatu29#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_attack_allies
+		prerequisite = { focus = usa_kaihatu26 focus = usa_kaihatu27 focus = usa_kaihatu28 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu27
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_kaihatu29
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		focus = {
+		id = usa_kaihatu30#
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = usa_kaihatu29 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_kaihatu29
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+			}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+		
+		
+		
+########################################################################################
+
+
+
+
+
+	focus = {
+		id = usa_boueki1#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_improve_relations
+		#prerequisite = { focus = usa_kaihatu29 }
+		#mutually_exclusive = { focus = sekaitenpuku  focus = gishinanki}
+		available = {
+			has_war_support > 0.1
+			has_stability > 0.5
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 25
+		y = 0
+		cost = 2
+		#relative_position_id = usa_kaihatu29
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 300
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki2#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_chi_mission_to_germany
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki3 }
+		available = {
+			country_exists = GER
+			NOT = { has_war_with = GER }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -12
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = GER modifier = tyottonakayoshi }
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki3#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_attack_germany
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki2 }
+		available = {
+			country_exists = GER
+			NOT = { has_war_with = GER }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+	
+		x = -10
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = GER modifier = daikirai }
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki4#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_chi_mission_to_the_soviet_union
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki5 }
+		available = {
+			country_exists = SOV
+			NOT = { has_war_with = SOV }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -8
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = SOV modifier = tyottonakayoshi }
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki5#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_attack_soviet
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki4 }
+		available = {
+			country_exists = SOV
+			NOT = { has_war_with = SOV }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -6
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = SOV modifier = daikirai }
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki6#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_chi_british_cooperation
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki7 }
+		available = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -4
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = ENG modifier = tyottonakayoshi }
+			}
+		}
+		
+		
+	focus = {
+		id = usa_boueki7#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_attack_britain
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki6 }
+		available = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = ENG modifier = daikirai }
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki8#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_chi_reach_out_to_france
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki9 }
+		available = {
+			country_exists = FRA
+			NOT = { has_war_with = FRA }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = FRA modifier = tyottonakayoshi }
+			}
+		}
+		
+		
+	focus = {
+		id = usa_boueki9#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_attack_france
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki8 }
+		available = {
+			country_exists = FRA
+			NOT = { has_war_with = FRA }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = FRA modifier = daikirai }
+			}
+		}
+		
+		
+	focus = {
+		id = usa_boueki10#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_chi_collaboration_with_the_japanese
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki11 }
+		available = {
+			country_exists = JAP
+			NOT = { has_war_with = JAP }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 6
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = JAP modifier = tyottonakayoshi }
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki11#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_attack_japan
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki10 }
+		available = {
+			country_exists = JAP
+			NOT = { has_war_with = JAP }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 8
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = JAP modifier = daikirai }
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki12#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_chi_cooperation_with_the_nationalists
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki13 }
+		available = {
+			country_exists = CHI
+			NOT = { has_war_with = CHI }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 10
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = CHI modifier = tyottonakayoshi }
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki13#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_attack_china
+		prerequisite = { focus = usa_boueki1 }
+		mutually_exclusive = { focus = usa_boueki12 }
+		available = {
+			country_exists = CHI
+			NOT = { has_war_with = CHI }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 12
+		y = 1
+		cost = 4
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_opinion_modifier = { target = CHI modifier = daikirai }
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki14#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = usa_boueki2 }
+		#mutually_exclusive = { focus = usa_boueki12 }
+		available = {
+			country_exists = GER
+			NOT = { has_war_with = GER }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			GER = { country_event = { id = h_usa.2 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki15#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = usa_boueki14 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = GER
+			NOT = { has_war_with = GER }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki14
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			GER = { country_event = { id = h_usa.5 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki16#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = usa_boueki3 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = GER
+			GER = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki3
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_ger_bougai1
+			custom_effect_tooltip = usa_boueki16_tt
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki17#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_restrict_freedom
+		prerequisite = { focus = usa_boueki16 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = GER
+			GER = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki16
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_ger_bougai2
+			custom_effect_tooltip = usa_boueki17_tt
+			}
+		}
+		
+		
+		
+		
+		focus = {
+		id = usa_boueki18#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = usa_boueki4 }
+		#mutually_exclusive = { focus = usa_boueki12 }
+		available = {
+			country_exists = SOV
+			NOT = { has_war_with = SOV }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki4
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			SOV = { country_event = { id = h_usa.2 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki19#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = usa_boueki18 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = SOV
+			NOT = { has_war_with = SOV }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki18
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			SOV = { country_event = { id = h_usa.5 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+		focus = {
+		id = usa_boueki20#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = usa_boueki5 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = SOV
+			SOV = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_sov_bougai1
+			custom_effect_tooltip = usa_boueki20_tt
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki21#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_restrict_freedom
+		prerequisite = { focus = usa_boueki20 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = SOV
+			SOV = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki20
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_sov_bougai2
+			custom_effect_tooltip = usa_boueki21_tt
+			}
+		}
+		
+		
+		
+		focus = {
+		id = usa_boueki22#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = usa_boueki6 }
+		#mutually_exclusive = { focus = usa_boueki12 }
+		available = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki6
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			ENG = { country_event = { id = h_usa.2 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki23#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = usa_boueki22 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki22
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			ENG = { country_event = { id = h_usa.5 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		focus = {
+		id = usa_boueki24#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = usa_boueki7 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = ENG
+			ENG = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki7
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_eng_bougai1
+			custom_effect_tooltip = usa_boueki24_tt
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki25#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_restrict_freedom
+		prerequisite = { focus = usa_boueki24 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = ENG
+			ENG = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki24
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_eng_bougai2#国家タグと数字ミスに気をつけて
+			custom_effect_tooltip = usa_boueki25_tt#数字ミスにきをつけなはれや
+			}
+		}
+		
+		
+		
+		focus = {
+		id = usa_boueki26#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = usa_boueki8 }
+		#mutually_exclusive = { focus = usa_boueki12 }
+		available = {
+			country_exists = FRA
+			NOT = { has_war_with = FRA }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki8
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			FRA = { country_event = { id = h_usa.2 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki27#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = usa_boueki26 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = FRA
+			NOT = { has_war_with = FRA }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki26
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			FRA = { country_event = { id = h_usa.5 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		focus = {
+		id = usa_boueki28#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = usa_boueki9 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = FRA
+			FRA = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki9
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_fra_bougai1#国家タグと数字ミスに気をつけて
+			custom_effect_tooltip = usa_boueki28_tt#数字ミスにきをつけなはれや
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki29#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_restrict_freedom
+		prerequisite = { focus = usa_boueki28 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = FRA
+			FRA = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki28
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_fra_bougai2#国家タグと数字ミスに気をつけて
+			custom_effect_tooltip = usa_boueki29_tt#数字ミスにきをつけなはれや
+			}
+		}
+		
+		
+		focus = {
+		id = usa_boueki30#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = usa_boueki10 }
+		#mutually_exclusive = { focus = usa_boueki12 }
+		available = {
+			country_exists = JAP
+			NOT = { has_war_with = JAP }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki10
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			JAP = { country_event = { id = h_usa.2 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki31#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = usa_boueki30 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = JAP
+			NOT = { has_war_with = JAP }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki30
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			JAP = { country_event = { id = h_usa.5 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+		focus = {
+		id = usa_boueki32#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = usa_boueki11 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = JAP
+			JAP = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki11
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_jap_bougai1#国家タグと数字ミスに気をつけて
+			custom_effect_tooltip = usa_boueki32_tt#数字ミスにきをつけなはれや
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki33#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_restrict_freedom
+		prerequisite = { focus = usa_boueki32 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = JAP
+			JAP = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki32
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_jap_bougai2#国家タグと数字ミスに気をつけて
+			custom_effect_tooltip = usa_boueki33_tt#数字ミスにきをつけなはれや
+			}
+		}
+		
+		
+		
+		focus = {
+		id = usa_boueki34#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_dangerous_deal
+		prerequisite = { focus = usa_boueki12 }
+		#mutually_exclusive = { focus = usa_boueki12 }
+		available = {
+			country_exists = CHI
+			NOT = { has_war_with = CHI }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki12
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			CHI = { country_event = { id = h_usa.2 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_boueki35#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = usa_boueki34 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = CHI
+			NOT = { has_war_with = CHI }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki34
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			CHI = { country_event = { id = h_usa.5 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+		
+		focus = {
+		id = usa_boueki36#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_suppression
+		prerequisite = { focus = usa_boueki13 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = CHI
+			CHI = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki13
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_chi_bougai1#国家タグと数字ミスに気をつけて
+			custom_effect_tooltip = usa_boueki36_tt#数字ミスにきをつけなはれや
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki37#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_restrict_freedom
+		prerequisite = { focus = usa_boueki36 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = CHI
+			CHI = { NOT = { is_in_faction_with = USA } }
+			is_faction_leader = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_boueki36
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			set_country_flag = usa_chi_bougai2#国家タグと数字ミスに気をつけて
+			custom_effect_tooltip = usa_boueki37_tt#数字ミスにきをつけなはれや
+			}
+		}
+		
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki38#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy2
+		prerequisite = { focus = usa_boueki1 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			OR = {
+			threat > 0.99
+			has_war = yes }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 2
+		cost = 1
+		relative_position_id = usa_boueki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {idea = usa_power days = 60}
+			if = { limit = { has_idea = trade_laws_usa }
+			add_ideas = free_trade
+				}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki39#
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = usa_boueki38 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_boueki38
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+			}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_boueki40#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy3
+		prerequisite = { focus = usa_boueki39 }
+		#mutually_exclusive = { focus = usa_boueki41 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -8
+		y = 1
+		cost = 10
+		relative_position_id = usa_boueki39
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_kougeki
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+		focus = {
+		id = usa_boueki41#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy3
+		prerequisite = { focus = usa_boueki39 }
+		#mutually_exclusive = { focus = usa_boueki40 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 8
+		y = 1
+		cost = 10
+		relative_position_id = usa_boueki39
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_seisan
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+####################################################################################################
+
+
+
+
+
+
+		focus = {
+		id = usa_aniki1#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_aniki
+		#prerequisite = { focus = usa_boueki39 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 48
+		y = 0
+		cost = 10
+		#relative_position_id = usa_boueki39
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_political_power = 300
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+		}
+		
+		
+		
+		
+		
+	focus = {
+		id = usa_aniki2#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = usa_aniki1 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -7
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_country = { limit = { is_guaranteed_by = USA }
+				add_political_power = 300
+				add_timed_idea = {idea = sisyu_sp days = 400}
+				add_opinion_modifier = { target = USA modifier = tyottonakayoshi }
+					}
+			USA = { add_ideas = usa_mamoru }
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = usa_aniki3#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_kani
+		prerequisite = { focus = usa_aniki1 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_kani
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = usa_aniki4#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = usa_aniki1 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 4
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki4
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki5#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_usa_guarantee_the_american_dream
+		prerequisite = { focus = usa_aniki2 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			every_owned_state = {
+					set_building_level = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 2
+						}
+					}
+				}
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki6#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_ohomu
+		prerequisite = { focus = usa_aniki5 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 2
+		cost = 10
+		relative_position_id = usa_aniki5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			custom_effect_tooltip = wakegawakaranaiyo
+			hidden_effect = {
+				add_ideas = wakega
+				}
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki7#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_maitekue
+		prerequisite = { focus = usa_aniki2 focus = usa_aniki3 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki7
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki8#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_little_entente
+		prerequisite = { focus = usa_aniki7 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki7
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki8
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = usa_aniki9#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_military_academy
+		prerequisite = { focus = usa_aniki7 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki7
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = huujin
+			add_ideas = raijin
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki10#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = usa_aniki7 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki7
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki10
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki11#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_navy_carrier
+		prerequisite = { focus = usa_aniki3 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki3
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki11
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = usa_aniki12#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = usa_aniki11 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki11
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki12
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = usa_aniki13#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_navy_anti_submarine
+		prerequisite = { focus = usa_aniki12 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki12
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 3
+				ahead_reduction = 1
+				uses = 3
+				category = ss_tech
+			}
+			}
+		}
+		
+		
+		
+		
+		
+		
+	focus = {
+		id = usa_aniki14#
+		text = secret_weapons_mob
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = usa_aniki8 focus = usa_aniki9 focus = usa_aniki10 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki9
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 3
+				uses = 4
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki15#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_yukipo
+		prerequisite = { focus = usa_aniki4 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -1
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki4
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 2
+				ahead_reduction = 1
+				uses = 2
+				category = cas_bomber
+			}
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = air_doctrine
+			}
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 2
+				uses = 2
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+				category = tactical_bomber
+			}
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 2
+				uses = 2
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_aniki16#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_yukipo
+		prerequisite = { focus = usa_aniki4 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki4
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 2
+				uses = 2
+				technology = paratroopers
+				technology = paratroopers2
+				technology = marines
+				technology = marines2
+				technology = tech_mountaineers
+				technology = tech_mountaineers2
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 2
+				uses = 2
+				category = armor
+			}
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 2
+				uses = 2
+				category = infantry_weapons
+				category = artillery
+			}
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki17#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy2
+		prerequisite = { focus = usa_aniki1 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			threat > 0.99
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 1
+		y = 4
+		cost = 10
+		relative_position_id = usa_aniki1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = baikiruto
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_aniki18#
+		text = extra_tech_slot_mob
+		icon = GFX_focus_research
+		prerequisite = { focus = usa_aniki17 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki17
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_research_slot = 1
+			}
+			search_filters = {FOCUS_FILTER_RESEARCH}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki19#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_air_production
+		prerequisite = { focus = usa_aniki15 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki15
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki19
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki20#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = { focus = usa_aniki19 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki19
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			air_experience = 500
+			add_ideas = usa_aniki20
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = usa_aniki21#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = usa_aniki20 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki20
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki21
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_aniki22#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_continuous_armor_production
+		prerequisite = { focus = usa_aniki16 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki16
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki22
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+
+
+
+
+	focus = {
+		id = usa_aniki23#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = usa_aniki22 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki22
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki23
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_aniki24#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_license_production
+		prerequisite = { focus = usa_aniki23 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki23
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki24
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki25#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_udk
+		prerequisite = { focus = usa_aniki18 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -6
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki18
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			GER = { add_opinion_modifier = { target = ROOT modifier = tyoukirai } }
+				add_opinion_modifier = { target = GER modifier = tyoukirai }
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_aniki26#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_yaju
+		prerequisite = { focus = usa_aniki18 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki18
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			JAP = { add_opinion_modifier = { target = ROOT modifier = tyoukirai } }
+				add_opinion_modifier = { target = JAP modifier = tyoukirai }
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_aniki27#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_engtis
+		prerequisite = { focus = usa_aniki18 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki18
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			ENG = { add_opinion_modifier = { target = ROOT modifier = tyoukirai } }
+				add_opinion_modifier = { target = ENG modifier = tyoukirai }
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki28#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_sovknn
+		prerequisite = { focus = usa_aniki18 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 6
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki18
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			SOV = { add_opinion_modifier = { target = ROOT modifier = tyoukirai } }
+				add_opinion_modifier = { target = SOV modifier = tyoukirai }
+			}
+		}
+		
+		
+		
+		
+	focus = {
+		id = usa_aniki29#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = usa_aniki25 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = GER
+			NOT = { has_war_with = GER }
+				}
+		bypass = {
+			has_war_with = GER
+			}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki25
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			GER = { country_event = { id = h_usa.6 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki30#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = usa_aniki26 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = JAP
+			NOT = { has_war_with = JAP }
+				}
+		bypass = {
+			has_war_with = JAP
+			}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki26
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			JAP = { country_event = { id = h_usa.6 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki31#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = usa_aniki27 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = ENG
+			NOT = { has_war_with = ENG }
+				}
+		bypass = {
+			has_war_with = ENG
+			}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki27
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			ENG = { country_event = { id = h_usa.6 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki32#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = usa_aniki28 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = SOV
+			NOT = { has_war_with = SOV }
+				}
+		bypass = {
+			has_war_with = SOV
+			}
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = usa_aniki28
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			SOV = { country_event = { id = h_usa.6 } }
+			}
+			search_filters = {FOCUS_FILTER_STABILITY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki33#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = usa_aniki29 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			has_war_with = GER
+			has_defensive_war = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_aniki29
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {idea = usa_ger_kougeki days = 730 }
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki34#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = usa_aniki30 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			has_war_with = JAP
+			has_defensive_war = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_aniki30
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {idea = usa_jap_kougeki days = 730 }
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki35#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = usa_aniki31 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			has_war_with = ENG
+			has_defensive_war = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_aniki31
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {idea = usa_eng_kougeki days = 730 }
+			add_political_power = 2000
+			}
+			search_filters = {FOCUS_FILTER_POLITICAL}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki36#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_generic_strike_at_democracy1
+		prerequisite = { focus = usa_aniki32 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			has_war_with = SOV
+			has_defensive_war = yes
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 1
+		cost = 2
+		relative_position_id = usa_aniki32
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_timed_idea = {idea = usa_sov_kougeki days = 730 }
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_aniki37#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_aniki
+		prerequisite = { focus = usa_aniki33 focus = usa_aniki34 focus = usa_aniki35 focus = usa_aniki36}
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 0
+		y = 4
+		cost = 20
+		relative_position_id = usa_aniki18
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_aniki37
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+		
+###########################################################################################################
+
+
+
+
+
+
+	focus = {
+		id = usa_ohomu1#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_eng_move_to_secure_the_dominions
+		prerequisite = { focus = usa_boueki40 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = usa_boueki40
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_ohomu1
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+	focus = {
+		id = usa_ohomu2#
+		#text = extra_tech_slot_mob
+		icon = GFX_focus_eng_expose_the_belly_of_the_bear
+		prerequisite = { focus = usa_boueki40 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = usa_boueki40
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_ohomu2
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+		
+#	focus = {
+#		id = usa_ohomu3#
+#		#text = extra_tech_slot_mob
+#		icon = GFX_focus_RAJ_lions_of_the_great_war
+#		prerequisite = { focus = usa_ohomu1 }
+#		#mutually_exclusive = { focus = usa_boueki14 }
+#		available = {
+#				}
+#				
+#		ai_will_do = {
+#			factor = 10
+#		}
+#		
+#		x = -2
+#		y = 1
+#		cost = 10
+#		relative_position_id = usa_ohomu1
+#
+#		available_if_capitulated = yes
+#
+#		completion_reward = {
+#			}
+#		}
+		
+		
+		
+	focus = {
+		id = usa_ohomu4#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_air_naval_bomber
+		prerequisite = { focus = usa_ohomu1 }
+		#mutually_exclusive = { focus = usa_boueki11 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = usa_ohomu1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = the_long_lance
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+		
+		
+	focus = {
+		id = usa_ohomu5#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = usa_ohomu1 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = BRA
+			NOT = { BRA = { is_in_faction_with = USA } }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = usa_ohomu1
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = BRA}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+		
+		
+#	focus = {
+#		id = usa_ohomu6#
+#		#text = extra_tech_slot_mob
+#		icon = GFX_goal_ohomu
+#		prerequisite = { focus = usa_ohomu1 focus = usa_ohomu2 }
+#		#mutually_exclusive = { focus = usa_boueki14 }
+#		available = {
+#				}
+#				
+#		ai_will_do = {
+#			factor = 10
+#		}
+#		
+#		x = 2
+#		y = 1
+#		cost = 10
+#		relative_position_id = usa_ohomu1
+#
+#		available_if_capitulated = yes
+#
+#		completion_reward = {
+#			}
+#		}
+		
+		
+		
+
+		
+
+		
+######################################################################################################		
+		
+	
+	focus = {
+		id = usa_pcl1#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = usa_boueki41 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -3
+		y = 1
+		cost = 10
+		relative_position_id = usa_boueki41
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = usa_pcl1
+			}
+			search_filters = {FOCUS_FILTER_INDUSTRY}
+		}
+
+		
+		
+		
+	focus = {
+		id = usa_pcl2#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = usa_boueki41 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 3
+		y = 1
+		cost = 10
+		relative_position_id = usa_boueki41
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+				every_owned_state = {add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = infrastructure
+				level = 3
+				instant_build = yes
+			}
+			}
+			}
+		}
+		
+		
+	focus = {
+		id = usa_pcl5#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = usa_pcl2 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = -2
+		y = 1
+		cost = 10
+		relative_position_id = usa_pcl2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 4
+					instant_build = yes
+					}
+				}
+			
+			}
+		}
+		
+		
+		
+	focus = {
+		id = usa_pcl6#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = usa_pcl2 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = usa_pcl2
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+					}
+				}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+					}
+				}
+			}
+		}
+		
+		
+		
+		focus = {
+		id = usa_pcl7#
+		#text = extra_tech_slot_mob
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = usa_pcl5 focus = usa_pcl6 }
+		#mutually_exclusive = { focus = usa_boueki14 }
+		available = {
+			country_exists = CUB
+			NOT = { CUB = { is_in_faction_with = USA } }
+				}
+				
+		ai_will_do = {
+			factor = 10
+		}
+		
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = usa_pcl5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			create_wargoal = {type = annex_everything target = CUB}
+			}
+			search_filters = {FOCUS_FILTER_ANNEXATION}
+		}
+		
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		
+		
+}

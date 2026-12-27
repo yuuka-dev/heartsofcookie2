@@ -1,0 +1,788 @@
+﻿add_namespace = h_chi
+
+
+
+##############陣営作成############
+country_event = {
+	id = h_chi.1
+	title = h_chi.1.t
+	desc = h_chi.1.d
+	picture = GFX_report_event_military_planning
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_chi.1.a
+		ai_chance = { factor = 100 }
+		PRC = { country_event = { id = h_chi.2 days = 1 } }
+		
+			}
+		
+	option = { # OptionA
+		name = h_chi.1.b
+		ai_chance = { factor = 0 }
+		}
+	}
+	
+	
+##########################vvan返答###########################
+
+country_event = {
+	id = h_chi.2
+	title = h_chi.2.t
+	desc = h_chi.2.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_chi.2.a
+		ai_chance = { base = 99 }
+			remove_ideas = prc_chi_debuff
+			hidden_effect = {
+			remove_ideas = prc_chi_debuff_2
+			remove_ideas = prc_chi_debuff_3
+			remove_ideas = prc_chi_debuff_4
+			remove_ideas = prc_chi_debuff_5
+			}
+		CHI = { country_event = { id = h_chi.3 days = 1 } }
+		}
+		
+	option = { # OptionA
+		name = h_chi.2.b
+		ai_chance = { base = 1 }
+		remove_ideas = prc_chi_debuff
+		hidden_effect = {
+			remove_ideas = prc_chi_debuff_2
+			remove_ideas = prc_chi_debuff_3
+			remove_ideas = prc_chi_debuff_4
+			remove_ideas = prc_chi_debuff_5
+		}
+		CHI = { country_event = { id = h_chi.4 days = 1 } }
+		}
+	}
+
+
+	
+##########################vvan承諾###########################
+
+country_event = {
+	id = h_chi.3
+	title = h_chi.3.t
+	desc = h_chi.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_chi.3.a
+		CHI = { create_faction = "okutama_hae_sensen" }
+		CHI = { add_to_faction = PRC }
+		CHI = { set_country_flag = okutama_hae_flag }
+		PRC = { set_country_flag = okutama_hae_flag }
+		remove_ideas = prc_chi_debuff
+		hidden_effect = {
+			remove_ideas = prc_chi_debuff_2
+			remove_ideas = prc_chi_debuff_3
+			remove_ideas = prc_chi_debuff_4
+			remove_ideas = prc_chi_debuff_5
+			CHI = { complete_national_focus = chi_prc_main_vvan_jnpi1 }
+			PRC = { complete_national_focus = chi_prc_main_vvan_jnpi1 }
+		}
+		news_event = { hours = 1 id = news2.37 }
+		}
+	}	
+	
+	
+##########################vvan拒否###########################
+
+country_event = {
+	id = h_chi.4
+	title = h_chi.4.t
+	desc = h_chi.4.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_chi.4.a
+		remove_ideas = prc_chi_debuff
+		hidden_effect = {
+			remove_ideas = prc_chi_debuff_2
+			remove_ideas = prc_chi_debuff_3
+			remove_ideas = prc_chi_debuff_4
+			remove_ideas = prc_chi_debuff_5
+		}
+		}
+	}	
+
+
+
+#########	VVAN
+country_event = {
+	id = h_chi.5
+	title = h_chi.5.t
+	desc = h_chi.5.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_chi.5.a
+		ai_chance = { base = 100 }
+		add_ideas = chi_prc_hojo
+		}
+
+	option = { # OptionA
+		name = h_chi.5.b
+		ai_chance = { base = 0 }
+		}
+	}
+	
+	
+	
+#########	VVAN SOV in
+country_event = {
+	id = h_chi.6
+	title = h_chi.6.t
+	desc = h_chi.6.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_chi.6.a
+		ai_chance = { base = 100 }
+			SOV = { add_to_faction = PRC }
+			PRC = { country_event = { id = h_chi.7 days = 1 } }
+		}
+
+	option = { # OptionA
+		name = h_chi.6.b
+		ai_chance = { base = 0 }
+			PRC = { country_event = { id = h_chi.8 days = 1 } }
+		}
+	}
+	
+	
+	
+#########	VVAN SOV in2
+country_event = {
+	id = h_chi.7
+	title = h_chi.7.t
+	desc = h_chi.7.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_chi.7.a
+		remove_ideas = prc_chi_debuff
+		hidden_effect = {
+			remove_ideas = prc_chi_debuff_2
+			remove_ideas = prc_chi_debuff_3
+			remove_ideas = prc_chi_debuff_4
+			remove_ideas = prc_chi_debuff_5
+		}
+		SOV = { add_ai_strategy = {
+						type = alliance
+						id = PRC
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = PRC
+						value = 200
+						}
+				}
+		PRC = { add_ai_strategy = {
+						type = alliance
+						id = SOV
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = SOV
+						value = 200
+						}
+				}
+	}
+}
+	
+	
+#########	VVAN SOV in3
+country_event = {
+	id = h_chi.8
+	title = h_chi.8.t
+	desc = h_chi.8.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_chi.8.a
+		remove_ideas = prc_chi_debuff
+		hidden_effect = {
+			remove_ideas = prc_chi_debuff_2
+			remove_ideas = prc_chi_debuff_3
+			remove_ideas = prc_chi_debuff_4
+			remove_ideas = prc_chi_debuff_5
+		}
+	}
+}
+
+
+
+
+
+#########	JNPI ENG in
+country_event = {
+	id = h_chi.9
+	title = h_chi.9.t
+	desc = h_chi.9.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_chi.9.a
+		ai_chance = { base = 100 }
+			ENG = { add_to_faction = CHI }
+			CHI = { country_event = { id = h_chi.10 days = 1 } }
+		}
+
+	option = { # OptionA
+		name = h_chi.6.b
+		ai_chance = { base = 0 }
+			CHI = { country_event = { id = h_chi.11 days = 1 } }
+		}
+	}
+	
+	
+	
+#########	JNPI ENG in2
+country_event = {
+	id = h_chi.10
+	title = h_chi.10.t
+	desc = h_chi.10.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_chi.10.a
+		remove_ideas = prc_chi_debuff
+		hidden_effect = {
+			remove_ideas = prc_chi_debuff_2
+			remove_ideas = prc_chi_debuff_3
+			remove_ideas = prc_chi_debuff_4
+			remove_ideas = prc_chi_debuff_5
+		}
+		ENG = { add_ai_strategy = {
+						type = alliance
+						id = CHI
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = CHI
+						value = 200
+						}
+				}
+		CHI = { add_ai_strategy = {
+						type = alliance
+						id = ENG
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = ENG
+						value = 200
+						}
+				}
+	}
+}
+	
+	
+#########	JNPI ENG in3
+country_event = {
+	id = h_chi.11
+	title = h_chi.11.t
+	desc = h_chi.11.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	
+	is_triggered_only = yes
+	
+	option = { # OptionA
+		name = h_chi.11.a
+		remove_ideas = prc_chi_debuff
+		hidden_effect = {
+			remove_ideas = prc_chi_debuff_2
+			remove_ideas = prc_chi_debuff_3
+			remove_ideas = prc_chi_debuff_4
+			remove_ideas = prc_chi_debuff_5
+		}
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+#########	中華小競り合い1　PRC勝ち
+country_event = {
+	id = h_chi.12
+	title = h_chi.12.t
+	desc = h_chi.12.d
+	picture = GFX_event_vvan
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = PRC
+		has_war = yes
+		has_country_flag = china_war_1
+		NOT = { has_global_flag = china_war_1_flag }
+		CHI = { surrender_progress > 0.08 }
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.12.a
+		transfer_state = 744
+		transfer_state = 607
+		transfer_state = 605
+		effect_tooltip = {
+			white_peace = CHI
+		}
+		hidden_effect = {
+			CHI = { country_event = { id = h_chi.13 } }
+			}
+		set_global_flag = china_war_1_flag
+	}
+}
+
+
+
+#########	中華小競り合い1　PRC勝ち 中華側
+country_event = {
+	id = h_chi.13
+	title = h_chi.13.t
+	desc = h_chi.13.d
+	picture = GFX_event_vvan
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.13.a
+		effect_tooltip = {
+			PRC = {
+				transfer_state = 744
+				transfer_state = 607
+				transfer_state = 605
+				}
+			}
+		white_peace = PRC
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+#########	中華小競り合い1　CHI勝ち
+country_event = {
+	id = h_chi.14
+	title = h_chi.12.t
+	desc = h_chi.14.d
+	picture = GFX_event_junpei
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CHI
+		has_war = yes
+		has_country_flag = china_war_1
+		NOT = { has_global_flag = china_war_1_flag }
+		PRC = { surrender_progress > 0.08 }
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.14.a
+		transfer_state = 753
+		transfer_state = 754
+		transfer_state = 283
+		effect_tooltip = {
+			white_peace = PRC
+		}
+		hidden_effect = {
+			PRC = { country_event = { id = h_chi.15 } }
+			}
+		set_global_flag = china_war_1_flag
+	}
+}
+
+
+
+#########	中華小競り合い1　CHI勝ち tyuukyou側
+country_event = {
+	id = h_chi.15
+	title = h_chi.13.t
+	desc = h_chi.15.d
+	picture = GFX_event_junpei
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.15.a
+		effect_tooltip = {
+			CHI = {
+				transfer_state = 753
+				transfer_state = 754
+				transfer_state = 283
+				}
+			}
+		white_peace = CHI
+	}
+}
+
+
+
+
+#########	中華小競り合い2　PRC勝ち
+country_event = {
+	id = h_chi.16
+	title = h_chi.12.t
+	desc = h_chi.16.d
+	picture = GFX_event_vvan
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = PRC
+		has_war = yes
+		has_country_flag = china_war_2
+		NOT = { has_global_flag = china_war_2_flag }
+		CHI = { surrender_progress > 0.05 }
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.12.a
+		ESK = {
+				transfer_state = 601
+				transfer_state = 752
+				transfer_state = 751
+				
+				add_state_core = 601
+				add_state_core = 752
+				add_state_core = 751
+				}
+			ESK = {
+				set_capital = { state = 752 }
+				}
+			hidden_effect = {
+				ESK = { load_oob = ESK_1936 }
+				ESK = {
+					every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = arms_factory
+						level = 10
+						instant_build = yes
+						}
+					}
+					every_owned_state = {add_extra_state_shared_building_slots = 10
+					add_building_construction = {
+						type = industrial_complex
+						level = 10
+						instant_build = yes
+						}
+					}
+					add_manpower = 850000
+				}
+			}
+			PRC = { puppet = ESK }
+		effect_tooltip = {
+			white_peace = CHI
+		}
+		hidden_effect = {
+			CHI = { country_event = { id = h_chi.17 } }
+			}
+		set_global_flag = china_war_2_flag
+	}
+}
+
+
+
+#########	中華小競り合い2　PRC勝ち 中華側
+country_event = {
+	id = h_chi.17
+	title = h_chi.13.t
+	desc = h_chi.17.d
+	picture = GFX_event_vvan
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.13.a
+		effect_tooltip = {
+		transfer_state = 601
+		transfer_state = 752
+		transfer_state = 751
+			}
+		white_peace = PRC
+	}
+}
+
+
+
+
+#########	中華小競り合い2　CHI勝ち
+country_event = {
+	id = h_chi.18
+	title = h_chi.12.t
+	desc = h_chi.18.d
+	picture = GFX_event_junpei
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CHI
+		has_war = yes
+		has_country_flag = china_war_2
+		NOT = { has_global_flag = china_war_2_flag }
+		PRC = { surrender_progress > 0.05 }
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.14.a
+		add_political_power = 1500
+		effect_tooltip = {
+			white_peace = PRC
+			PRC = { add_political_power = -1500 }
+		}
+		hidden_effect = {
+			PRC = { country_event = { id = h_chi.19 } }
+			}
+		set_global_flag = china_war_2_flag
+	}
+}
+
+
+
+#########	中華小競り合い2　CHI勝ち tyuukyou側
+country_event = {
+	id = h_chi.19
+	title = h_chi.13.t
+	desc = h_chi.19.d
+	picture = GFX_event_junpei
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.15.a
+		add_political_power = -1500
+		white_peace = CHI
+	}
+}
+
+
+
+
+
+
+#########	中華小競り合い3　PRC勝ち
+country_event = {
+	id = h_chi.20
+	title = h_chi.12.t
+	desc = h_chi.20.d
+	picture = GFX_event_vvan
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = PRC
+		has_war = yes
+		has_country_flag = china_war_3
+		NOT = { has_global_flag = china_war_3_flag }
+		CHI = { surrender_progress > 0.10 }
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.12.a
+		add_political_power = 1500
+		effect_tooltip = {
+			CHI = { add_political_power = -1500 }
+			white_peace = PRC
+		}
+		hidden_effect = {
+			CHI = { country_event = { id = h_chi.21 } }
+			}
+		set_global_flag = china_war_3_flag
+	}
+}
+
+
+
+#########	中華小競り合い3　PRC勝ち 中華側
+country_event = {
+	id = h_chi.21
+	title = h_chi.13.t
+	desc = h_chi.21.d
+	picture = GFX_event_vvan
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.13.a
+		add_political_power = -1500
+		effect_tooltip = {
+			PRC = { add_political_power = 1500 }
+		}
+		white_peace = PRC
+	}
+}
+
+
+
+
+#########	中華小競り合い3　CHI勝ち
+country_event = {
+	id = h_chi.22
+	title = h_chi.12.t
+	desc = h_chi.22.d
+	picture = GFX_event_junpei
+	
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = CHI
+		has_war = yes
+		has_country_flag = china_war_3
+		NOT = { has_global_flag = china_war_3_flag }
+		PRC = { surrender_progress > 0.10 }
+	}
+	
+	mean_time_to_happen = {
+		days = 0
+	}
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.14.a
+		add_timed_idea = {idea = chi_prc_buff days = 150}
+		effect_tooltip = {
+			white_peace = PRC
+			add_timed_idea = {idea = chi_prc_buff2 days = 150}
+		}
+		hidden_effect = {
+			PRC = { country_event = { id = h_chi.23 } }
+			}
+		set_global_flag = china_war_3_flag
+	}
+}
+
+
+
+#########	中華小競り合い3　CHI勝ち tyuukyou側
+country_event = {
+	id = h_chi.23
+	title = h_chi.13.t
+	desc = h_chi.23.d
+	picture = GFX_event_junpei
+	
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	timeout_days = 1
+	
+	option = { # OptionA
+		name = h_chi.15.a
+		add_timed_idea = {idea = chi_prc_buff2 days = 150}
+		effect_tooltip = {
+			white_peace = PRC
+			add_timed_idea = {idea = chi_prc_buff days = 150}
+		}
+		white_peace = CHI
+	}
+}
+
+
+
+

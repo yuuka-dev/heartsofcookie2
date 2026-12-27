@@ -1,0 +1,409 @@
+ideas = {
+	hohei_idea = {
+		law = yes
+		
+		hohei_1 = {
+			picture = hohei_1
+			
+		
+			cost = 100
+			
+			available = {
+				NOT = { has_country_flag = hohei_1_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.1 }
+					}
+				custom_effect_tooltip = hohei_1_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		hohei_2 = {
+			picture = hohei_2
+			
+		
+			cost = 150
+			
+			available = {
+				NOT = { has_country_flag = hohei_2_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.2 }
+					}
+				custom_effect_tooltip = hohei_2_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		hohei_3 = {
+			picture = hohei_3
+			
+		
+			cost = 200
+			
+			available = {
+				NOT = { has_country_flag = hohei_3_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.3 }
+					}
+				custom_effect_tooltip = hohei_3_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		hohei_4 = {
+			picture = hohei_4
+			
+		
+			cost = 200
+			
+			available = {
+				NOT = { has_country_flag = hohei_4_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.4 }
+					}
+				custom_effect_tooltip = hohei_4_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		hohei_11 = {
+			picture = hohei_11
+			
+		
+			cost = 250
+			
+			available = {
+				NOT = { has_country_flag = hohei_11_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.11 }
+					}
+				custom_effect_tooltip = hohei_11_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		hohei_12 = {
+			picture = hohei_12
+			
+		
+			cost = 250
+			
+			available = {
+				NOT = { has_country_flag = hohei_12_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.12 }
+					}
+				custom_effect_tooltip = hohei_12_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		hohei_9 = {
+			picture = hohei_9
+			
+		
+			cost = 500
+			
+			available = {
+				NOT = { has_country_flag = hohei_9_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.9 }
+					}
+				custom_effect_tooltip = hohei_9_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+		
+		hohei_6 = {
+			picture = hohei_6
+			
+		
+			cost = 500
+			
+			available = {
+				NOT = { has_country_flag = hohei_6_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.6 }
+					}
+				custom_effect_tooltip = hohei_6_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		hohei_5 = {
+			picture = hohei_5
+			
+		
+			cost = 500
+			
+			available = {
+				NOT = { has_country_flag = hohei_5_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.5 }
+					}
+				custom_effect_tooltip = hohei_5_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		hohei_7 = {
+			picture = hohei_7
+			
+		
+			cost = 700
+			
+			available = {
+				NOT = { has_country_flag = hohei_7_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.7 }
+					}
+				custom_effect_tooltip = hohei_7_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		hohei_8 = {
+			picture = hohei_8
+			
+		
+			cost = 1000
+			
+			available = {
+				NOT = { has_country_flag = hohei_8_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.8 }
+					}
+				custom_effect_tooltip = hohei_8_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+
+		
+		
+		
+		hohei_10 = {
+			picture = hohei_10
+			
+		
+			cost = 1500
+			
+			available = {
+				NOT = { has_country_flag = hohei_10_tt }
+			}
+			allowed = {
+				NOT = { tag = JKM }
+			}
+			
+			on_add = {
+				hidden_effect = {
+					country_event = { id = heika.10 }
+					}
+				custom_effect_tooltip = hohei_10_d
+			}
+			
+			modifier = {
+				
+			}
+			
+			cancel_if_invalid = no
+			
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
+		
+		
+		
+		
+
+		
+		
+		
+		
+		
+		
+		
+	}
+}

@@ -1,0 +1,580 @@
+﻿add_namespace = hocbnk
+
+
+
+
+
+#日本との不可侵条約
+
+country_event = {
+	id = hocbnk.1
+	title = hocbnk.1.t
+	desc = hocbnk.1.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.1.a"
+	ai_chance = { factor = 100 }
+		diplomatic_relation = {
+			country = BNK
+			relation = non_aggression_pact
+					}
+
+		BNK = { diplomatic_relation = {
+				country = JAP
+				relation = non_aggression_pact
+					}
+				}
+		BNK = { country_event = { id = hocbnk.3 days = 1 } }	
+			}
+			
+	option = {
+	name = "hocbnk.1.b"
+	ai_chance = { factor = 0 }	
+	BNK = { country_event = { id = hocbnk.4 days = 1 } }
+			}		
+	
+		
+}
+
+
+
+#日本陣営に加入
+
+country_event = {
+	id = hocbnk.2
+	title = hocbnk.2.t
+	desc = hocbnk.2.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.1.a"
+	ai_chance = { factor = 100 }
+			JAP = { add_to_faction = BNK }
+			BNK = { country_event = { id = hocbnk.3 days = 1 } }
+	
+			}
+
+	option = {
+	name = "hocbnk.1.b"
+	ai_chance = { factor = 0 }
+			BNK = { country_event = { id = hocbnk.4 days = 1 } }
+			}
+
+			
+		
+}
+
+
+#提案許可BNK側
+
+country_event = {
+	id = hocbnk.3
+	title = hocbnk.3.t
+	desc = hocbnk.3.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.3.a"
+	ai_chance = { factor = 100 }
+			}
+		
+}
+
+
+#提案拒否BNK側
+
+country_event = {
+	id = hocbnk.4
+	title = hocbnk.4.t
+	desc = hocbnk.4.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.4.a"
+	ai_chance = { factor = 100 }
+			}	
+}
+
+
+#akysを陣営に誘う
+
+country_event = {
+	id = hocbnk.5
+	title = hocbnk.5.t
+	desc = hocbnk.5.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.5.a"
+	ai_chance = { factor = 5 }
+			FIN = { remove_ideas = strong_akys }
+			BNK = { add_to_faction = FIN }
+			news_event = { hours = 1 id = news2.36 }
+	
+			}
+
+	option = {
+	name = "hocbnk.5.b"
+	ai_chance = { factor = 95 }
+			BNK = { country_event = { id = hocbnk.4 days = 1 } }
+			}
+
+			
+		
+}
+
+
+#ドイツとの不可侵条約
+
+country_event = {
+	id = hocbnk.6
+	title = hocbnk.1.t
+	desc = hocbnk.1.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.1.a"
+	ai_chance = { factor = 100 }
+		diplomatic_relation = {
+			country = BNK
+			relation = non_aggression_pact
+					}
+
+		BNK = { diplomatic_relation = {
+				country = GER
+				relation = non_aggression_pact
+					}
+				}
+		BNK = { country_event = { id = hocbnk.3 days = 1 } }	
+			}
+			
+	option = {
+	name = "hocbnk.1.b"
+	ai_chance = { factor = 0 }	
+	BNK = { country_event = { id = hocbnk.4 days = 1 } }
+			}		
+	
+		
+}
+
+
+
+#ドイツ陣営に加入
+
+country_event = {
+	id = hocbnk.7
+	title = hocbnk.2.t
+	desc = hocbnk.2.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.1.a"
+	ai_chance = { factor = 100 }
+			GER = { add_to_faction = BNK }
+			BNK = { country_event = { id = hocbnk.3 days = 1 } }
+	
+			}
+
+	option = {
+	name = "hocbnk.1.b"
+	ai_chance = { factor = 0 }
+			BNK = { country_event = { id = hocbnk.4 days = 1 } }
+			}
+
+			
+		
+}
+
+
+
+#sorenn陣営に加入
+
+country_event = {
+	id = hocbnk.8
+	title = hocbnk.2.t
+	desc = hocbnk.2.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.1.a"
+	ai_chance = { factor = 100 }
+			SOV = { add_to_faction = BNK }
+			BNK = { country_event = { id = hocbnk.3 days = 1 } }
+	
+			}
+
+	option = {
+	name = "hocbnk.1.b"
+	ai_chance = { factor = 0 }
+			BNK = { country_event = { id = hocbnk.4 days = 1 } }
+			}
+
+			
+		
+}
+
+
+
+#新バルト三国へ脅迫
+
+country_event = {
+	id = hocbnk.9
+	title = hocbnk.9.t
+	desc = hocbnk.9.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.9.a"
+	ai_chance = { factor = 100 }
+			give_guarantee = BNK
+			BNK = { country_event = { id = hocbnk.10 days = 1 } }
+	
+			}
+
+	option = {
+	name = "hocbnk.9.b"
+	ai_chance = { factor = 0 }
+			BNK = { country_event = { id = hocbnk.11 days = 1 } }
+			}
+
+			
+		
+}
+
+
+
+#バルト同盟
+
+country_event = {
+	id = hocbnk.10
+	title = hocbnk.10.t
+	desc = hocbnk.10.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.10.a"
+	ai_chance = { factor = 100 }
+			give_guarantee = LAT
+			give_guarantee = LIT
+			give_guarantee = EST
+			}
+		
+}
+
+
+country_event = {
+	id = hocbnk.11
+	title = hocbnk.11.t
+	desc = hocbnk.11.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.11.a"
+	ai_chance = { factor = 100 }
+			}
+		
+}
+
+
+
+
+#AKYSと相互独立保障
+
+country_event = {
+	id = hocbnk.12
+	title = hocbnk.12.t
+	desc = hocbnk.12.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.12.a"
+	ai_chance = { factor = 5 }
+			give_guarantee = BNK
+			BNK = { country_event = { id = hocbnk.13 days = 1 } }
+			FIN = { add_ai_strategy = {
+						type = alliance
+						id = BNK
+						value = 200
+						}
+					add_ai_strategy = {
+						type = befriend
+						id = BNK
+						value = 200
+						}
+				}
+	
+			}
+
+	option = {
+	name = "hocbnk.12.b"
+	ai_chance = { factor = 95 }
+			BNK = { country_event = { id = hocbnk.14 days = 1 } }
+			}
+
+			
+		
+}
+
+
+
+#AKYS同盟
+
+country_event = {
+	id = hocbnk.13
+	title = hocbnk.13.t
+	desc = hocbnk.13.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.13.a"
+	ai_chance = { factor = 100 }
+			give_guarantee = FIN
+			set_country_flag = FIN_BNK_friend
+			}
+		
+}
+
+
+
+country_event = {
+	id = hocbnk.14
+	title = hocbnk.14.t
+	desc = hocbnk.14.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.14.a"
+	ai_chance = { factor = 100 }
+			}
+		
+}
+
+
+
+country_event = {
+	id = hocbnk.15
+	title = hocbnk.15.t
+	desc = hocbnk.15.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.15.a"
+	ai_chance = { factor = 100 }
+	add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+	add_tech_bonus = {
+				name = infantry_artillery_bonus
+				ahead_reduction = 1
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+	add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				category = HoC_land_doctrine
+			}
+	BNK = { country_event = { id = hocbnk.16 days = 1 } }
+			}
+		
+}
+
+
+country_event = {
+	id = hocbnk.16
+	title = hocbnk.16.t
+	desc = hocbnk.16.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.16.a"
+	ai_chance = { factor = 100 }
+		add_ideas = BNK_karate
+			}
+		
+}
+
+
+#AKYSと陣営に誘う
+
+country_event = {
+	id = hocbnk.17
+	title = hocbnk.17.t
+	desc = hocbnk.17.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.17.a"
+	ai_chance = { factor = 100 }
+			BNK = { country_event = { id = hocbnk.18 days = 1 } }
+			}
+
+	option = {
+	name = "hocbnk.17.b"
+	ai_chance = { factor = 0 }
+			BNK = { country_event = { id = hocbnk.19 days = 1 } }
+			}
+
+			
+		
+}
+
+
+country_event = {
+	id = hocbnk.18
+	title = hocbnk.18.t
+	desc = hocbnk.18.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.18.a"
+	ai_chance = { factor = 100 }
+		BNK = { add_to_faction = FIN }
+			}
+		
+}
+
+
+
+country_event = {
+	id = hocbnk.19
+	title = hocbnk.19.t
+	desc = hocbnk.19.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.19.a"
+	ai_chance = { factor = 100 }
+			}
+		
+}
+
+
+country_event = {
+	id = hocbnk.20
+	title = hocbnk.20.t
+	desc = hocbnk.20.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.20.a"
+	ai_chance = { factor = 100 }
+		add_ideas = SOV_nknb_ideas
+			}
+		
+}
+
+
+#ソ連独立保障
+
+country_event = {
+	id = hocbnk.21
+	title = hocbnk.21.t
+	desc = hocbnk.21.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.21.a"
+	ai_chance = { factor = 100 }
+			give_guarantee = BNK
+			diplomatic_relation = {
+				country = BNK					#指定するタグ
+				relation = non_aggression_pact	#不可侵
+				}
+			}
+		
+}
+
+
+#ソ連会議
+
+country_event = {
+	id = hocbnk.22
+	title = hocbnk.22.t
+	desc = hocbnk.22.d
+	
+	is_triggered_only	= yes
+	
+	fire_only_once = yes
+
+	option = {
+	name = "hocbnk.22.a"
+	ai_chance = { factor = 100 }
+			add_stability = 0.50
+			add_war_support = 0.50
+			add_timed_idea = {idea = kenkyuu days = 90}
+			}
+		
+}
+
+

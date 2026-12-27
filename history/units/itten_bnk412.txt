@@ -1,0 +1,134 @@
+﻿division_template = {
+				name = "禁忌の火炎術師" 
+				is_locked = yes
+
+				regiments = {
+					bnk_inf4 = { x = 0 y = 0 }
+					bnk_inf4 = { x = 0 y = 1 }
+					bnk_inf4 = { x = 0 y = 2 }
+					bnk_inf4 = { x = 0 y = 3 }
+					bnk_inf4 = { x = 0 y = 4 }
+					
+					bnk_inf4 = { x = 1 y = 0 }
+					bnk_inf4 = { x = 1 y = 1 }
+					bnk_inf4 = { x = 1 y = 2 }
+					bnk_inf4 = { x = 1 y = 3 }
+					bnk_inf4 = { x = 1 y = 4 }
+					
+					bnk_inf4 = { x = 2 y = 0 }
+					bnk_inf4 = { x = 2 y = 1 }
+					bnk_inf4 = { x = 2 y = 2 }
+					bnk_inf4 = { x = 2 y = 3 }
+					bnk_inf4 = { x = 2 y = 4 }
+					
+					bnk_inf4 = { x = 3 y = 0 }
+					bnk_inf4 = { x = 3 y = 1 }
+					bnk_inf4 = { x = 3 y = 2 }
+					bnk_inf4 = { x = 3 y = 3 }
+					bnk_inf4 = { x = 3 y = 4 }
+				}
+				support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }			
+							}
+			}
+
+units = {
+	division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}
+division = {
+		name = "禁忌の火炎術師"
+		location = 12832
+		division_template = "禁忌の火炎術師"
+		start_experience_factor = 5
+	}	
+}
