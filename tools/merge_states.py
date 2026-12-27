@@ -1203,14 +1203,8 @@ def carry_to(theirs_raw, items):
 
 # ---------------------------------------------------------------- 実行
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument('mod')
-    ap.add_argument('base')
-    ap.add_argument('theirs')
-    ap.add_argument('tsv')
-    ap.add_argument('--bucket', default='2c')
-    ap.add_argument('--ours-rev', metavar='REV')
+def add_rule_options(ap):
+    """規則と古い版の指定を足す．同じ指定を使うほかの道具 (states_children.py) と共通．"""
     ap.add_argument('--old', action='append', default=[], metavar='ROOT')
     ap.add_argument('--keep-old', default='', metavar='KEYS')
     ap.add_argument('--take-vanilla', default='', metavar='KEYS')
@@ -1219,6 +1213,23 @@ def main():
     ap.add_argument('--multi', choices=MULTI_MODES, default='hold')
     ap.add_argument('--moved', choices=MOVED_MODES, default='hold')
     ap.add_argument('--ownership', choices=OWNERSHIP_MODES, default='hold')
+
+
+def rules_of(a):
+    """コマンドラインの指定を，resolve に渡す規則にする．"""
+    return dict(stale=a.stale, conflict=a.conflict, multi=a.multi, keep_old=tuple(k for k in a.keep_old.split(',') if k),
+                take_vanilla=tuple(k for k in a.take_vanilla.split(',') if k), moved=a.moved, ownership=a.ownership)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('mod')
+    ap.add_argument('base')
+    ap.add_argument('theirs')
+    ap.add_argument('tsv')
+    ap.add_argument('--bucket', default='2c')
+    ap.add_argument('--ours-rev', metavar='REV')
+    add_rule_options(ap)
     ap.add_argument('--canvas', choices=CANVAS_MODES, default='theirs')
     ap.add_argument('--apply', action='store_true')
     ap.add_argument('--overwrite', action='store_true')
@@ -1250,8 +1261,7 @@ def main():
 
     slots = load_category_slots(a.theirs, a.mod)
     versions = load_old_versions(a.old)
-    rules = dict(stale=a.stale, conflict=a.conflict, multi=a.multi, keep_old=tuple(k for k in a.keep_old.split(',') if k),
-                 take_vanilla=tuple(k for k in a.take_vanilla.split(',') if k), moved=a.moved, ownership=a.ownership)
+    rules = rules_of(a)
     rev = a.verify_against or a.ours_rev
     stat = collections.Counter()
     kinds = collections.Counter()
