@@ -13,10 +13,10 @@ state={
 		}
 		buildings = {
 			infrastructure = 10
-			arms_factory = 10
 			industrial_complex = 15
-			dockyard = 15
 			air_base = 5
+			arms_factory = 10
+			dockyard = 15
 			792 = {
 				naval_base = 3
 			}
@@ -28,5 +28,6 @@ state={
 	provinces={
 		792 1108 11919 
 	}
-	local_supplies=0.0
+
+	local_supplies=0.0 
 }

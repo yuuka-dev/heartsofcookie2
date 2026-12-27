@@ -8,16 +8,19 @@ state={
 	
 	resources={
 		tungsten=21 # was: 3
-		steel=32 # was: 40
-		aluminium=25 # was: 28
+		chromium=2
+		steel=32
+		aluminium = 25
 		oil = 44
+
 	}
 	history={
 		owner = BNK
 		buildings = {
 			infrastructure = 8
 			arms_factory = 12
-			industrial_complex = 8
+			industrial_complex = 8  
+			air_base = 1
 		}
 		victory_points = {
 			10737 5 
@@ -26,8 +29,8 @@ state={
 	}
 
 	provinces={
-		5082 7448 7519 7584 7916 7984 10476 10737 10781 10826 10852 10896 12248 12314 12653 12769 12831 12877 
+		7916 7984 10737 10852 12769 
 	}
-	
-	local_supplies=0.0
+
+	local_supplies=0.0 
 }

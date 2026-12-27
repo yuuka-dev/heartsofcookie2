@@ -9,11 +9,12 @@ state={
 		owner = TUR
 		buildings = {
 			infrastructure = 3
-			11894 = {
+			11881 = {
 				naval_base = 3
 			}
 		}
 		add_core_of = TUR
+		victory_points = { 11881 10 }
 	}
 
 	provinces={

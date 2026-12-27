@@ -10,18 +10,24 @@ state={
 		victory_points = {
 			3942 1
 		}
+		victory_points = {
+			1549 1
+		}
+		victory_points = {
+			6883 1
+		}
 		buildings = {
 			infrastructure = 10
 			arms_factory = 10
 			industrial_complex = 10
 		}
 		add_core_of = IKD
-
 	}
 
 
 	provinces={
 		901 1549 1578 1606 1634 2013 3942 6883 7513 10383 10882 12316 12442 
 	}
-	local_supplies=0.0
+
+	local_supplies=0.0 
 }

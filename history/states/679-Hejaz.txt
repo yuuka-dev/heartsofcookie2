@@ -1,26 +1,31 @@
-state={
-	id=679
-	name="STATE_679"
-	manpower = 1511000
-	
-	state_category = megalopolis2
+state = {
+	id = 679
+	name = "STATE_679"
+	manpower = 511000
 
-	history={
+	history = {
+
 		owner = SAU
+		add_core_of = SAU
+		add_core_of = ISR
+
 		victory_points = {
-			12758 1 
+			12758 2 
 		}
+		
 		buildings = {
 			infrastructure = 9
 			arms_factory = 12
-			industrial_complex =12
+			industrial_complex = 12
 		}
-		add_core_of = ISR
-		add_core_of = SAU
+
 	}
 
-	provinces={
-		2033 4981 5099 7934 10748 10835 12758
+	provinces = {
+		2033 4981 5099 7934 10748 10835 12758 
 	}
-	local_supplies=0.0
+	
+	buildings_max_level_factor = 1.000
+	state_category = megalopolis2
+	local_supplies = 0.000
 }

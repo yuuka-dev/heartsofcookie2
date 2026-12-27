@@ -12,13 +12,9 @@ state={
 			arms_factory = 10
 			industrial_complex = 10
 		}
-		victory_points = {
-			1791 1 #Darkhan
-		}
-		victory_points = {
-			1834 1 #Erdenet
-		}
 		add_core_of = MON
+		victory_points = { 7676 1 }
+		victory_points = { 7717 2 }
 	}
 	manpower=8820000
 	buildings_max_level_factor=1.000

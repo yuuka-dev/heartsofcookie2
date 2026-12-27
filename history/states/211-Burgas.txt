@@ -2,7 +2,7 @@
 state={
 	id=211
 	name="STATE_211"
-	manpower = 1575499
+	manpower = 1358394
 
 
 	state_category = town
@@ -12,6 +12,10 @@ state={
 		victory_points = {
 			9783 5
 		}
+		victory_points = { 6967 3 }
+		victory_points = { 9769 1 }
+		victory_points = { 9888 1 }
+		victory_points = { 9902 3 }
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 2

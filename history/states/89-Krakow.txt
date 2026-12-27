@@ -16,6 +16,7 @@ state={
 		}
 		add_core_of = POL
 		add_core_of = UKR
+		victory_points = { 11411 1 }
 	}
 
 	provinces={
@@ -23,4 +24,5 @@ state={
 	}
 	
 	local_supplies=0.0
+	buildings_max_level_factor = 1.000
 }

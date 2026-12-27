@@ -4,3 +4,20 @@
 # BRA_1936: MOD がテンプレート名を "Divisão de Infanteria" に変えていて，バニラは同じテンプレートに
 # 支援砲兵を足した．結果は「MOD の名前 + バニラの支援砲兵」で正しい (名前が違うので別物に見えただけ)．
 history/units/BRA_1936.txt
+#
+# ステート 13 本: 行単位で取り込んだ後，古い版のバニラと同じ値 (MOD が直していない値) を現行バニラの値に直した．
+# この検査は古い版を知らないので食い違いと見るが，決まりどおりの結果．ステートは tools/merge_states.py の
+# --verify-against で検査する (docs/v1.20-states-merge.md)．
+history/states/104-Bosnia.txt
+history/states/14-Brittany.txt
+history/states/158-Piedmont.txt
+history/states/198-Vinnytsia.txt
+history/states/202-Western Kiev.txt
+history/states/206-Minsk.txt
+history/states/25-Limousin.txt
+history/states/354-Trabzon.txt
+history/states/417-Golestan.txt
+history/states/447-Alexandria.txt
+history/states/500-Rio de Janerio.txt
+history/states/501-Saol Paulo.txt
+history/states/629-Hawaii.txt

@@ -8,17 +8,21 @@ state={
 
 	history={
 		owner = BNK
+		victory_points = {
+			10782 1 
+		}
 		buildings = {
 			infrastructure = 5
 			arms_factory = 10
-			industrial_complex = 12
 			dockyard = 8
+			industrial_complex = 12
 		}
 		add_core_of = BNK
 	}
 
 	provinces={
-		1889 2039 2070 4891 10782 13082 
+		1889 2039 2070 4891 10782 13082 12895
 	}
-	local_supplies=0.0
+
+	local_supplies=0.0 
 }

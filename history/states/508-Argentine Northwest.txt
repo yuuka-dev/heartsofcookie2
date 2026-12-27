@@ -1,26 +1,33 @@
-
-state={
-	id=508
-	name="STATE_508" # Tucuman
+state = {
+	id = 508
+	name = "STATE_508" # Tucuman
 	manpower = 7881311
 	
 	state_category = megalopolis2
 
-	history={
+	history = {
+
 		owner = ARG
+		add_core_of = ARG
+
 		buildings = {
 			infrastructure = 8
 			industrial_complex = 10
 		}
-		add_core_of = ARG
+		
 		victory_points = {
-			8216 1 
+			8216 5 
+		}
+
+		victory_points = {
+			13309 2 
 		}
 
 	}
 
-	provinces={
-		2136 2224 8195 8216 8253 11001 12928 12978 
+	provinces = {
+		8195 8216 13309 13310
 	}
-	local_supplies=0.0
+
+	local_supplies = 0.0 
 }

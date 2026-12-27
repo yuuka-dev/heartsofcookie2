@@ -1,22 +1,15 @@
-state= {
-	id=2
-	name="STATE_2" # Latium
-	manpower =15689921
+state = {
+	id = 2
+	name = "STATE_2" # Latium
+	manpower = 15689921
 	
 	state_category = megalopolis3
 
-
-	resources={
-		#steel=14 # was: 40
-		aluminium=11 # was: 28
-		#oil = 22
-	}
-	
-	history=
-	{
+	history = {
 		owner = ITA
-		victory_points = { 9904 40 }
-		victory_points = { 11846 5 }
+		victory_points = { 9904 40 } #Rome
+		victory_points = { 11846 2 } #Anzio (was 5)
+		victory_points = { 13413 1 } #Ostia
 		buildings = {
 			infrastructure = 8
 			air_base = 8
@@ -29,13 +22,30 @@ state= {
 			11846 = {
 				naval_base = 2
 			}
+			13413 = {
+				naval_base = 1
+			}
+            9904 = {
+                landmark_colosseum = {
+                    level = 1
+                    allowed = {
+                        has_dlc = "Gotterdammerung"
+                    }
+                }
+            }
 		}
 		add_core_of = ITA
+		add_core_of = PAP
 	}
 
-	provinces= {
-		923 6862 9794 9904 11751 11846 11882
+	provinces = {
+		923 6862 9794 9904 11751 11846 11882 13413 
  	}
-	
-	local_supplies=0.0
+
+	local_supplies = 0.0 
+	resources={
+		#steel=14 # was: 40
+		aluminium=11 # was: 28
+		#oil = 22
+	}
 }

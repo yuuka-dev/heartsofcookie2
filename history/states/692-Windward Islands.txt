@@ -6,6 +6,8 @@ state={
 
 	history={
 		owner = CUB
+		add_core_of = BAS
+		victory_points = { 11350 1 }
 		buildings = {
 			infrastructure = 4
 			11350 = {

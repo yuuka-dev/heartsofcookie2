@@ -14,6 +14,7 @@ state={
 			industrial_complex = 4
 		}
 		add_core_of = MEX
+		victory_points = { 1900 3 }
 	}
 
 	provinces={

@@ -17,6 +17,7 @@ state={
 		victory_points = {
 			11833 1 
 		}
+		victory_points = { 6946 1 }
 		buildings = {
 			infrastructure = 8
 			arms_factory = 1
@@ -31,6 +32,7 @@ state={
 			}
 		}
 		add_core_of = ITA
+		add_core_of = TOS
 		1939.1.1 = {
 			buildings = {
 				arms_factory = 2

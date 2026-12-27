@@ -4,7 +4,7 @@ state={
 	name="STATE_541"
 	manpower = 4672000
 	
-	state_category = wasteland
+	state_category = pastoral
 
 	history={
 		owner = SAF
@@ -22,4 +22,5 @@ state={
 		2207 4879 7770 
 	}
 	local_supplies=0.0
+	buildings_max_level_factor = 1.000
 }

@@ -16,6 +16,7 @@ state={
 	
 	history={
 		owner = JKM
+		add_core_of = HAW
 		buildings = {
 			infrastructure = 10
 			air_base = 5
@@ -42,6 +43,7 @@ state={
 		victory_points = {
 			7195 15
 		 }
+		victory_points = { 12021 3 }
 	}
 
 	provinces={

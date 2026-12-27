@@ -2,12 +2,9 @@
 state={
 	id=292
 	name="STATE_292"
-	manpower = 1440000
+	manpower = 1000000
 	
 	state_category = megalopolis3
-	resources={
-		oil=3
-	}
 
 	history={
 		owner = SAU
@@ -28,4 +25,5 @@ state={
 	}
 	
 	local_supplies=0.0
+	buildings_max_level_factor = 1.000
 }

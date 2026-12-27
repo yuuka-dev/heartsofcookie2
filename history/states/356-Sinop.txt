@@ -17,6 +17,8 @@ state={
 			}
 		}
 		add_core_of = TUR
+		victory_points = { 6938 10 }
+		victory_points = { 6995 3 }
 	}
 
 	provinces={

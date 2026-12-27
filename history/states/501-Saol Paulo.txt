@@ -16,11 +16,15 @@ state={
 			arms_factory = 1
 			industrial_complex = 4
 			infrastructure = 8
+			5112 = {
+				naval_base = 4
+			}
 
 		}		
 		victory_points = {
-			10513 14 
+			10513 20 
 		}
+		victory_points = { 5112 1 }
 	}
 
 	provinces={

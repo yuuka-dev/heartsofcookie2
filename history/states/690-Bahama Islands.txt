@@ -22,6 +22,7 @@ state={
 			}
 		}
 		add_core_of = CUB
+		victory_points = { 10254 1 }
 	}
 
 	provinces={

@@ -4,11 +4,12 @@ state={
 	provinces={
 		9833 11829 
 	}
-	local_supplies=0.0
 	manpower = 7042276
 	resources={
-		chromium=77 # was: 84
-		steel = 55 # was: 20
+		chromium = 77
+		steel = 55
+		#chromium=45 # was: 84
+		#steel = 10 # was: 20
 	}
 	
 	state_category = megalopolis3
@@ -19,15 +20,24 @@ state={
 			9833 25
 		}
 		buildings = {
-			infrastructure = 8
+			infrastructure = 8 #was: 5
 			industrial_complex = 15
 			arms_factory = 15
+			dockyard = 1 # Taşkızak Naval Shipyard
 			air_base = 10
 			9833 = {
 				naval_base = 8
+                landmark_hagia_sophia = {
+                    level = 1
+                    allowed = {
+                        has_dlc = "Graveyard of Empires"
+                    }
+                }
 			}
 		}
 		add_core_of = TUR
 		
 	}
+
+	local_supplies=0.0 
 }

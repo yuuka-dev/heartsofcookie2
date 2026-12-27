@@ -1,34 +1,44 @@
 
-state={
-	id=531
-	name="STATE_531" # Kansai
-	manpower = 11015000
+state = {
+	id = 531
+	name = "STATE_531" # Kansai
+	manpower = 12015000 # was 11015000
 	state_category = megalopolis3
-	resources={
-		aluminium=6
+	resources = {
+		aluminium = 6 # was: 6
 	}
 
-	history={
+	history = {
+
 		owner = JAP
 		add_core_of = JAP
+
 		buildings = {
-			infrastructure = 8
+			infrastructure = 8 #was: 8
 			arms_factory = 13
 			industrial_complex = 12
 			dockyard = 15
 			1136 = {
 				naval_base = 6
-
 			}
 			7072 = {
 				naval_base = 3
-
 			}
 
 		}
+
 		victory_points = {
-			7072 40
+			7072 40 # Osaka
 		}
+
+		victory_points = {
+			11960 20 # Kyoto
+		}
+
+		victory_points = {
+			1136 1 # Maizuru
+		}
+
 		1939.1.1 = {
 			buildings = {
 				arms_factory = 3
@@ -38,8 +48,9 @@ state={
 
 	}
 
-	provinces={
+	provinces = {
 		1051 1067 1133 1136 4054 4142 7072 7113 9985 11960 12031 
 	}
-	local_supplies=0.0
+
+	local_supplies = 0.0 
 }

@@ -1,37 +1,40 @@
-
-state={
-	id=540
-	name="STATE_540"
-	manpower = 3225000
-	
+state = {
+	id = 540
+	name = "STATE_540"
+	manpower = 1600000
 	state_category = megalopolis
+
+	history = {
+
+		owner = ANG
+		add_core_of = ANG
+		add_core_of = ANG
+
+		buildings = {
+			infrastructure = 2
+			arms_factory = 6
+			nuclear_reactor = 1
+			8248 = {
+				naval_base = 1
+			}
+		}
+
+		victory_points = {
+			8248 1 # Luanda
+		}
+
+	}
+
+	provinces = {
+		5158 7548 8219 8248 12981 13371 13373
+	}
+
+	buildings_max_level_factor = 1.000
+	
+	local_supplies = 0.000
 	resources={
 		rubber=10
 		oil = 35
 		steel=20
 	}
-	history={
-		owner = ANG
-		buildings = {
-			infrastructure = 2
-			arms_factory = 6
-			nuclear_reactor = 1
-			8248 ={
-				naval_base = 1
-			}
-		}
-		victory_points = {
-			8248 1
-		}
-		victory_points = {
-			10966 1
-		}
-		add_core_of = ANG
-		add_core_of = ANG
-	}
-
-	provinces={
-		5158 7548 8219 8248 12981  
-	}
-	local_supplies=0.0
 }

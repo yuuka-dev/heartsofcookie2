@@ -18,8 +18,10 @@ state={
 		owner = TUR
 		
 		victory_points = {
-			11747 10 
+			11747 15 
 		}
+		victory_points = { 3951 1 }
+		victory_points = { 804 5 }
 		buildings = {
 			infrastructure = 4
 			arms_factory = 13

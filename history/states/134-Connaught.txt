@@ -17,6 +17,8 @@ state=
 			industrial_complex = 15
 		}
 		add_core_of = IRE
+		victory_points = { 11371 1 }
+		victory_points = { 9303 3 }
 	}
 
 	provinces=

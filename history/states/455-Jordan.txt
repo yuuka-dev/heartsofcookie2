@@ -1,27 +1,36 @@
-
-state={
-	id=455
-	name="STATE_455"
+state = {
+	id = 455
+	name = "STATE_455"
 	manpower = 13932000
 	
 	state_category = megalopolis3
 
-	history={
+	history = {
+
 		owner = ISR
+		add_core_of = ISR
+
 		buildings = {
-			arms_factory = 15
-			industrial_complex = 13
 			infrastructure = 10
+			industrial_complex = 13
+			arms_factory = 15
+			4115 = {
+				naval_base = 1
+			}
+		}
+
+		victory_points = {
+			7151 2 # Amman
 		}
 		victory_points = {
-			7151 1 
+			11976 1 # Ma'an
 		}
 
-		add_core_of = ISR
 	}
 
-	provinces={
+	provinces = {
 		1544 4017 4115 4440 4562 4574 4591 4603 7001 7151 7170 10089 11976 
 	}
-	local_supplies=0.0
+
+	local_supplies = 0.0 
 }

@@ -7,12 +7,18 @@ state={
 	state_category = megalopolis2
 
 	history={
+		victory_points = {
+			6593 3
+		}
 		owner = SOV
 		buildings = {
-			infrastructure = 5
+			infrastructure = 5 #was: 5
 			air_base = 3
 			arms_factory = 15
 			industrial_complex = 15
+			6593 = {
+				bunker = 1 # Novograd-Volynsky Fortified Region
+			}
 		}
 		add_core_of = SOV
 		add_core_of = UKR
@@ -21,6 +27,6 @@ state={
 	provinces={
 		441 550 3470 3570 6593 9466 9493 9533 11464 11477 11490 11514 
 	}
-	
-	local_supplies=0.0
+
+	local_supplies=0.0 
 }

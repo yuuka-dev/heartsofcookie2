@@ -25,11 +25,13 @@ state={
 			arms_factory = 12
 			industrial_complex = 8
 			air_base = 3
+			dockyard = 1
 			819 = {
 				naval_base = 6
 			}
 		}
 		add_core_of = ITA
+		add_core_of = TTS
 		1939.1.1 = {
 			buildings = {
 				arms_factory = 2

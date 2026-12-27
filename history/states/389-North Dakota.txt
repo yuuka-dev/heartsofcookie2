@@ -7,6 +7,7 @@ state={
 	resources={
 		steel=170 # was: 24
 		oil=155 # was: 10
+		coal = 12 # initial distribution = with infra 25.2 / 1280 total
 	}
 
 	history={
@@ -25,5 +26,6 @@ state={
 	provinces={
 		1752 1836 1870 3719 4759 4772 6722 7877 10685 10709 12566 12685 
 	}
-	local_supplies=0.0
+
+	local_supplies=0.0 
 }

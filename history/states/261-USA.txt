@@ -4,6 +4,7 @@ state={
 	resources={
 		steel=999 # was: 48.000
 		aluminium=459 # was: 16.000
+		coal = 13 # initial distribution = with infra 46.8 / 1280 total
 	}
 	
 	state_category = megalopolis3
@@ -11,7 +12,7 @@ state={
 	history={
 		owner = USA
 		buildings = {
-			infrastructure = 7
+			infrastructure = 7 #was: 7
 			arms_factory = 15
 			industrial_complex = 15
 
@@ -38,6 +39,6 @@ state={
 	}
 	manpower=16646694
 	buildings_max_level_factor=1.000
-	
-	local_supplies=0.0
+
+	local_supplies=0.0 
 }

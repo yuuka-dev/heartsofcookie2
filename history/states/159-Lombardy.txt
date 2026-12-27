@@ -10,6 +10,7 @@ state={
 		victory_points = {
 			3780 15 
 		}
+		victory_points = { 773 3 }
 		buildings = {
 			infrastructure = 8
 			arms_factory = 7
@@ -18,6 +19,7 @@ state={
 
 		}
 		add_core_of = ITA
+		add_core_of = LBV
 		1939.1.1 = {
 			buildings = {
 				arms_factory = 7

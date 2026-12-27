@@ -17,6 +17,8 @@ state={
 		}
 		add_core_of = ISR
 		add_core_of = PER
+		victory_points = { 2065 1 }
+		victory_points = { 8040 3 }
 	}
 
 	provinces={

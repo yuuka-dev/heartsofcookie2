@@ -13,8 +13,10 @@ state={
 	history={
 		owner = ITA
 		victory_points = {
-			6606 3 
+			6606 5 
 		}
+		victory_points = { 6793 3 }
+		victory_points = { 9752 1 }
 		buildings = {
 			infrastructure = 7
 			industrial_complex = 1
@@ -24,6 +26,7 @@ state={
 			}
 		}
 		add_core_of = ITA
+		add_core_of = PAP
 	}
 
 	provinces={

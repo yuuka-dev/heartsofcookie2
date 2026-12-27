@@ -20,4 +20,5 @@ state={
 		4932 5081 8118 12740 
 	}
 	local_supplies=0.0
+	buildings_max_level_factor = 1.000
 }

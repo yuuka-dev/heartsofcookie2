@@ -4,30 +4,40 @@ state={
 	name="STATE_481" # Durango
 	manpower = 1255094
 	
-	state_category = megalopolis2
-	
-	resources={
-		steel=45 # was: 4
+	resources = {
+		coal = 1 # initial distribution = with infra 1.4 / 4 total - includes Sonora and Chihauha
 		oil = 22
+		steel = 45
 	}
 
+	state_category = megalopolis2
+	
 	history={
 		owner = MEX
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 10
 			dockyard = 5
+			industrial_complex = 10
 			8057 = {
 				naval_base = 3
 			}
 		}
 		add_core_of = MEX
+		victory_points = {
+			7921 10
+		}
+		#victory_points = {
+		#	8057 10
+		#}
+		#victory_points = {
+		#	10895 5
+		#}
 	}
 
 	provinces={
 		1945 4946 7921 8003 8057 10853 10871 10895 12804 
 	}
 	
-	local_supplies=0.0
-	
+
+	local_supplies=0.0 
 }

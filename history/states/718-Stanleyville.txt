@@ -1,28 +1,45 @@
-state={
-	id=718
-	name="STATE_718"
-	
+state = {
+	id = 718
+	name = "STATE_718"
+	manpower = 1656749
 	state_category = megalopolis
 
-	resources={
-		rubber=5 # was: 6.000
-		chromium = 60 # was: 4
-		tungsten = 33 # was: 2
+	resources = {
+		rubber = 3.000
+		chromium = 60
+		tungsten = 33
 	}
 
-	history={
+	history = {
+
 		owner = COG
+
+		IF = {
+			limit = {
+				has_dlc = "Gotterdammerung"
+			}
+			transfer_state_to = COG
+			add_dynamic_modifier = {
+				modifier = COG_state_loyal_to_free_congo_modifier
+			}
+		}
+
 		buildings = {
 			infrastructure = 7
-
 		}
+
+		victory_points = {
+			1950 3 # Stanleyville
+		}
+
 		add_core_of = COG
+
 	}
 
-	provinces={
-		1950 2034 2073 2154 6027 11934 12808 12847  
+	provinces = {
+		1950 2034 2073 2154 6027 11934 12808 12847 
 	}
-	manpower=2366783
-	buildings_max_level_factor=1.000
-	local_supplies=0.0
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0
 }

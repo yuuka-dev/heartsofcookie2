@@ -16,6 +16,7 @@ state={
 			}
 		}
 		add_core_of = MEX
+		victory_points = { 10765 5 }
 	}
 
 	provinces={

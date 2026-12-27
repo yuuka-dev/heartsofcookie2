@@ -8,19 +8,20 @@ state={
 	state_category = megalopolis3
 	
 	resources={
-		oil=999 # was: 580
+		oil=999 # was: 580 #2025-12-12: was: 320
 		aluminium=138 # was: 96
-		chromium=155 # was: 2
+		coal = 11 # initial distribution = with infra 35.2 / 1280 total
+		chromium = 155
 	}
 
 
 	history={
 		owner = USA
 		buildings = {
-			infrastructure = 6
-			arms_factory = 1
+			infrastructure = 6 #was: 6
 			industrial_complex = 10
 			air_base = 3
+			arms_factory = 1
 			10337 = {
 				naval_base = 3
 			}
@@ -44,6 +45,6 @@ state={
 	provinces={
 		805 1500 1915 1927 1954 1998 2019 2042 2055 2082 3875 3960 3972 4577 4884 4955 5001 5022 5038 5061 5085 6785 6798 6968 6987 7628 7836 7981 8064 9773 9829 9908 9920 10337 10504 10740 10778 10861 10894 12301 12341 12369 12410 12486 12728 12782 12848 12875 12893 
 	}
-	
-	local_supplies=0.0
+
+	local_supplies=0.0 
 }

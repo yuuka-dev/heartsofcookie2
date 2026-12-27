@@ -2,7 +2,7 @@
 state={
 	id=547
 	name="STATE_547" #Kenya
-	manpower = 3392000
+	manpower = 1085440
 	
 	state_category = rural
 
@@ -22,4 +22,5 @@ state={
 		1939 2066 5079 10962 13135 
 	}
 	local_supplies=0.0
+	buildings_max_level_factor = 1.000
 }

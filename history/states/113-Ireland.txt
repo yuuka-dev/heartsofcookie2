@@ -6,8 +6,9 @@ state={
 	resources={
 		aluminium=25 # was: 2
 		steel=155 # was: 3
-		oil = 55
+		coal = 1 # initial distribution
 		chromium = 150
+		oil = 55
 	}
 	
 	state_category = megalopolis3
@@ -15,14 +16,20 @@ state={
 	history={
 		owner = IRE
 		victory_points = {
-			11293 5 
+			285 1 #Wexford
+		}
+		victory_points = {
+			303 1 #Tullamore
+		}
+		victory_points = {
+			11293 10 #Dublin
 		}
 		buildings = {
 			infrastructure = 10
-			dockyard = 15
 			arms_factory = 15
 			industrial_complex = 15
 			air_base = 12
+			dockyard = 15
 			11293 = {
 				naval_base = 10
 			}
@@ -33,5 +40,6 @@ state={
 	provinces={
 		285 303 369 3342 3359 7377 11293 11303 
 	}
-	local_supplies=0.0
+
+	local_supplies=0.0 
 }

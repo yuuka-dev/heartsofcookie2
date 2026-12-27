@@ -4,7 +4,6 @@ state={
 	provinces={
 		12029 
 	}
-	local_supplies=0.0
 	manpower = 234379
 	
 	state_category = enclave
@@ -18,5 +17,8 @@ state={
 		buildings = {
 			infrastructure = 7
 		}
+
 	}
+
+	local_supplies=0.0 
 }

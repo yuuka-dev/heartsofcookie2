@@ -1,43 +1,47 @@
-
-state={
-	id=454
-	name="STATE_454" #Palestine
+state = {
+	id = 454
+	name = "STATE_454" #Palestine
 	manpower = 14568760
 	
 	state_category = megalopolis3
 
-	
-	
-	resources={		
-		steel=100				
-		tungsten=10			
-		oil=55				
-		aluminium=55		
+	history = {
 
-		}
-	history={
 		owner = ISR
+		add_core_of = PAL
+		add_core_of = ISR
+
 		buildings = {
-			arms_factory = 15
-			infrastructure = 10
+			infrastructure = 10 #was: 5
 			industrial_complex = 15
 			air_base = 2
+			arms_factory = 15
 			4206 = {
 				naval_base = 10
 			}
 		}
 		victory_points = {
-			1086 1 
+			1086 3 # Jerusalem
 		}
 		victory_points = {
-			4206 1 
+			4206 1 # Tel Aviv
 		}
-		add_core_of = PAL
-		add_core_of = ISR
+		victory_points = {
+			1065 1 # Nazareth
+		}
+		
 	}
 
-	provinces={
+	provinces = {
 		1015 1065 1086 1201 4088 4206 7107 7176 11970 1
 	}
-	local_supplies=0.0
+
+	local_supplies = 0.0 
+	resources={
+		steel=100
+		tungsten=10
+		oil=55
+		aluminium=55
+
+		}
 }

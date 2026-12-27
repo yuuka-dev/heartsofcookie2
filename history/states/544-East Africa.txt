@@ -1,25 +1,27 @@
 
 state={
 	id=544
-	name="STATE_544" #Mozambique
-	manpower = 4125000
-	
-	state_category = megalopolis
-	
+	name="STATE_544"
+	manpower = 1604000
 	history={
 		owner = POR
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 7
+
 		}
 		victory_points = {
 			8245 1 
 		}
 		add_core_of = MZB
+
 	}
 
 	provinces={
 		2193 5177 5212 8245 
 	}
-	local_supplies=0.0
+
+	buildings_max_level_factor=1.000
+	state_category=megalopolis
+	local_supplies=0.000
 }
