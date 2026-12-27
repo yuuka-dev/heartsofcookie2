@@ -1,0 +1,39 @@
+state	bucket	item	mod	vanilla_now	not_added	kept_though_vanilla_removed	owner	mod_owner
+104-Bosnia	2b	history/add_core_of	=ROM	=BOS,=YUG	=BOS	(なし)	MOD が変えた	=ROM
+106-Macedonia	2c	history/add_core_of	=ROM	=MAC,=YUG	=MAC	(なし)	MOD が変えた	=ROM
+272-French Africa	2a	history/add_core_of	=LIB	=SEN	=SEN	(なし)	MOD が変えた	=LIB
+274-British Africa	2c	history/add_core_of	=LIB	=GHA	=GHA	(なし)	MOD が変えた	=LIB
+290-Spanish Africa	2a	history/add_core_of	=MOR,=SPH,=SPR	=MOR,=RIF	=RIF	(なし)	バニラのまま	=SPR
+296-Portugal Africa	2a	history/add_core_of	=LIB	=GNB	=GNB	(なし)	MOD が変えた	=LIB
+308-Britain SA	2a	history/add_core_of	=CUB	=BAS	=BAS	(なし)	MOD が変えた	=CUB
+405-Atyrau	2a	history/add_core_of	=BNK,=SOV	=SOV,=UZB	=UZB	(なし)	MOD が変えた	=BNK
+410-Sistan	2c	history/add_core_of	=BNK	=BLC,=PER	=BLC	(なし)	MOD が変えた	=BNK
+419-Azerbaijan	2c	history/add_core_of	=ISR,=PER	=AZR,=KUR,=PER	=AZR,=KUR	(なし)	バニラのまま	=PER
+420-Gilan	2a	history/add_core_of	=ISR,=PER	=AZR,=PER	=AZR	(なし)	バニラのまま	=PER
+421-Kurdistan	2c	history/add_core_of	=ISR,=PER	=KUR,=PER	=KUR	(なし)	バニラのまま	=PER
+458-Tunisia	2a	history/add_core_of	=MOR	=TUN	=TUN	(なし)	MOD が変えた	=MOR
+459-Western Algeria	2c	history/add_core_of	=MOR	=ALG	=ALG	(なし)	MOD が変えた	=MOR
+460-Eastern Algeria	2a	history/add_core_of	=MOR	=ALG	=ALG	(なし)	MOD が変えた	=MOR
+513-Southern Algeria	2a	history/add_core_of	=MOR	=ALG	=ALG	(なし)	MOD が変えた	=MOR
+514-North Africa	2c	history/add_core_of	=MOR	=ALG	=ALG	(なし)	MOD が変えた	=MOR
+515-Central Africa	2c	history/add_core_of	=LBA	=NGR	=NGR	(なし)	MOD が変えた	=LBA
+556-Mali	2a	history/add_core_of	=LIB	=MLI	=MLI	(なし)	MOD が変えた	=LIB
+557-Mauritania	2a	history/add_core_of	=LIB	=MRT	=MRT	(なし)	MOD が変えた	=LIB
+584-Turkmenistan	2a	history/add_core_of	=BNK,=SOV	=SOV,=TMS	=TMS	(なし)	MOD が変えた	=BNK
+630-Johnston Atoll	2a	history/add_core_of	=JKM	=HAW	=HAW	(なし)	MOD が変えた	=JKM
+631-Midway Island	2a	history/add_core_of	=JKM	=HAW	=HAW	(なし)	MOD が変えた	=JKM
+632-Wake Island	2a	history/add_core_of	=JKM	=GUM	=GUM	(なし)	MOD が変えた	=JKM
+642-Phoenix Island	2a	history/add_core_of	=JKM	=HAW	=HAW	(なし)	MOD が変えた	=JKM
+660-Equatorial Africa	2a	history/add_core_of	=GAB	=CAR	=CAR	(なし)	MOD が変えた	=GAB
+665-Gabes	2a	history/add_core_of	=MOR	=TUN	=TUN	(なし)	MOD が変えた	=MOR
+676-Mosul	2c	history/add_core_of	=IRQ,=ISR	=ASY,=IRQ,=KUR	=ASY,=KUR	(なし)	バニラのまま	=IRQ
+680-Deir-az-Zur	2c	history/add_core_of	=IKD	=KUR,=SYR	=KUR	(なし)	MOD が変えた	=IKD
+686-Puerto Rico	2a	history/add_core_of	=CUB	=PUE	=PUE	(なし)	MOD が変えた	=CUB
+689-Jamaica	2a	history/add_core_of	=CUB	=JAM	=JAM	(なし)	MOD が変えた	=CUB
+690-Bahama Islands	2a	history/add_core_of	=CUB	=BAH	=BAH	(なし)	MOD が変えた	=CUB
+700-Sierra Leone	2a	history/add_core_of	=LIB	=SIE	=SIE	(なし)	MOD が変えた	=LIB
+701-Gambia	2a	history/add_core_of	=LIB	=GAM	=GAM	(なし)	MOD が変えた	=LIB
+727-Line Islands	2a	history/add_core_of	=JKM	=HAW	=HAW	(なし)	MOD が変えた	=JKM
+742-Stalinabad	2c	history/add_core_of	=BNK,=SOV	=BUK,=SOV,=TAJ	=BUK,=TAJ	(なし)	MOD が変えた	=BNK
+764-West Banat	2a	history/add_core_of	=ROM,=SER,=YUG	=SER,=TRA,=YUG	=TRA	(なし)	MOD が変えた	=ROM
+781-Niger	2c	history/add_core_of	=LIB	=NGR,=SOK	=SOK	(なし)	MOD が変えた	=LIB

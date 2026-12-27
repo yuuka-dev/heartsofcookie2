@@ -1,647 +1,113 @@
-## history/states/106-Macedonia.txt (3 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  stale: history/add_claim_by: 基準 =BUL / MOD (なし) / 現行 =BUL (MOD が消した)
-  stale: history/victory_points[3882]: 基準 5 / MOD 1 / 現行 5 (MOD が下げた)
-
-## history/states/107-Kosavo.txt (1 件)
-  stale: local_supplies: 基準 =4 / MOD =0 / 現行 =4 (MOD が下げた)
-
-## history/states/113-Ireland.txt (3 件)
-  stale: history/victory_points[11293]: 基準 10 / MOD 5 / 現行 10 (MOD が下げた)
-  stale: history/victory_points[285]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/victory_points[303]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-
-## history/states/114-Sardinia.txt (2 件)
-  stale: history/add_core_of: 基準 =ITA,=SPM / MOD =ITA / 現行 =ITA,=SPM (MOD が消した)
-  stale: history/victory_points[9772]: 基準 2 / MOD (なし) / 現行 2 (MOD が消した)
-
-## history/states/122-Wales.txt (3 件)
-  stale: history/add_core_of: 基準 =ENG,=WLS / MOD =ENG / 現行 =ENG,=WLS (MOD が消した)
-  stale: history/victory_points[311]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/victory_points[407]: 基準 3 / MOD (なし) / 現行 3 (MOD が消した)
-
-## history/states/123-Cornwall.txt (1 件)
-  stale: history/victory_points[6526]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-
-## history/states/125-East Anglia.txt (1 件)
-  conflict: history/victory_points[271]: 基準 5 / MOD (なし) / 現行 2
-
-## history/states/127-South-east England.txt (2 件)
-  stale: local_supplies: 基準 =16 / MOD =0 / 現行 =16 (MOD が下げた)
-  stale: history/buildings/fuel_silo: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-
-## history/states/129-East Midlands.txt (2 件)
-  stale: history/victory_points[11279]: 基準 3 / MOD (なし) / 現行 3 (MOD が消した)
-  stale: history/victory_points[6237]: 基準 10 / MOD (なし) / 現行 10 (MOD が消した)
-
-## history/states/130-Yorkshire.txt (1 件)
-  stale: history/victory_points[9315]: 基準 15 / MOD (なし) / 現行 15 (MOD が消した)
-
-## history/states/131-Northern England.txt (1 件)
-  stale: local_supplies: 基準 =14 / MOD =0 / 現行 =14 (MOD が下げた)
-
-## history/states/133-Strathclyde.txt (2 件)
-  stale: history/add_core_of: 基準 =ENG,=SCO / MOD =ENG / 現行 =ENG,=SCO (MOD が消した)
-  stale: history/victory_points[11218]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-
-## history/states/135-Munster.txt (2 件)
-  stale: history/victory_points[6313]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/victory_points[7394]: 基準 5 / MOD 1 / 現行 5 (MOD が下げた)
-
-## history/states/137-Crimea.txt (2 件)
-  stale: local_supplies: 基準 =10 / MOD =0 / 現行 =10 (MOD が下げた)
-  stale: history/add_core_of: 基準 =CRI,=SOV / MOD =SOV / 現行 =CRI,=SOV (MOD が消した)
-
-## history/states/154-Southern plain.txt (1 件)
-  stale: local_supplies: 基準 =12 / MOD =0 / 現行 =12 (MOD が下げた)
-
-## history/states/155-Western Hungary.txt (1 件)
-  conflict: resources/aluminium: 基準 =60 / MOD (なし) / 現行 =40
-
-## history/states/16-Ile de France.txt (2 件)
-  stale: history/buildings/anti_air_building: 基準 =3 / MOD =2 / 現行 =3 (MOD が下げた)
-  stale: history/buildings/arms_factory: 基準 =4 / MOD =3 / 現行 =4 (MOD が下げた)
-
-## history/states/163-Dalmatia.txt (4 件)
-  stale: history/add_core_of: 基準 =CRO,=LBV,=YUG / MOD (なし) / 現行 =CRO,=LBV,=YUG (MOD が消した)
-  stale: history/set_compliance: 基準 =70 / MOD (なし) / 現行 =70 (MOD が消した)
-  stale: history/start_resistance: 基準 =CRO / MOD (なし) / 現行 =CRO (MOD が消した)
-  stale: history/victory_points[3943]: 基準 5 / MOD (なし) / 現行 5 (MOD が消した)
-
-## history/states/165-Catalonia.txt (4 件)
-  stale: history/add_core_of: 基準 =CAT,=SPR / MOD =SPR / 現行 =CAT,=SPR (MOD が消した)
-  stale: history/victory_points[6927]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/victory_points[6966]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/victory_points[9764]: 基準 30 / MOD 15 / 現行 30 (MOD が下げた)
+## history/states/106-Macedonia.txt (2 件)
+  引き継がれない MOD のコメント: # was: 116
+  引き継がれない MOD のコメント: # was: 32
 
 ## history/states/180-Porto.txt (2 件)
   引き継がれない MOD のコメント: # was: 28
   引き継がれない MOD のコメント: # was: 40
 
 ## history/states/181-Guarda.txt (1 件)
-  stale: resources/tungsten: 基準 =95 / MOD =65 / 現行 =95 (MOD が下げた)
+  引き継がれない MOD のコメント: # was: 300
 
-## history/states/196-Kherson.txt (2 件)
-  stale: history/add_core_of: 基準 =CRI,=SOV,=UKR / MOD =SOV,=UKR / 現行 =CRI,=SOV,=UKR (MOD が消した)
-  stale: history/victory_points[721]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-
-## history/states/2-Italy.txt (4 件)
-  stale: history/add_core_of: 基準 =ITA,=PAP / MOD =ITA / 現行 =ITA,=PAP (MOD が消した)
-  conflict: history/victory_points[11846]: 基準 1 / MOD 5 / 現行 2
-  stale: history/1939.1.1/buildings/arms_factory: 基準 =2 / MOD (なし) / 現行 =2 (MOD が消した)
-  stale: history/1939.1.1/buildings/industrial_complex: 基準 =5 / MOD (なし) / 現行 =5 (MOD が消した)
-
-## history/states/201-Zhytomyr.txt (2 件)
-  stale: local_supplies: 基準 =7 / MOD =0 / 現行 =7 (MOD が下げた)
-  stale: history/victory_points[6593]: 基準 3 / MOD (なし) / 現行 3 (MOD が消した)
-
-## history/states/212-Plovdiv.txt (5 件)
-  stale: local_supplies: 基準 =5 / MOD =0 / 現行 =5 (MOD が下げた)
-  stale: history/victory_points[6814]: 基準 3 / MOD (なし) / 現行 3 (MOD が消した)
-  stale: history/victory_points[6923]: 基準 10 / MOD 5 / 現行 10 (MOD が下げた)
-  stale: history/victory_points[9862]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: resources/chromium: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-
-## history/states/217-Stalingrad Area.txt (2 件)
-  stale: local_supplies: 基準 =7 / MOD =0 / 現行 =7 (MOD が下げた)
-  conflict: history/buildings/arms_factory: 基準 =1 / MOD =15 / 現行 =2
-
-## history/states/219-Moscow Area.txt (1 件)
-  stale: local_supplies: 基準 =6 / MOD =0 / 現行 =6 (MOD が下げた)
-
-## history/states/26-Bourgogne.txt (1 件)
-  stale: history/add_core_of: 基準 =FRA,=OCC / MOD =FRA / 現行 =FRA,=OCC (MOD が消した)
-
-## history/states/261-USA.txt (1 件)
-  stale: local_supplies: 基準 =11 / MOD =0 / 現行 =11 (MOD が下げた)
-
-## history/states/267-Afghanistan.txt (3 件)
-  conflict: manpower: 基準 =4637140 / MOD =10637140 / 現行 =1976110
-  conflict: history/buildings/industrial_complex: 基準 =2 / MOD =8 / 現行 =1
-  conflict: resources/steel: 基準 (なし) / MOD =32 / 現行 =2
-
-## history/states/274-British Africa.txt (3 件)
-  stale: resources/chromium: 基準 =4 / MOD (なし) / 現行 =4 (MOD が消した)
-  stale: resources/steel: 基準 =8 / MOD (なし) / 現行 =8 (MOD が消した)
-  stale: resources/tungsten: 基準 =8 / MOD (なし) / 現行 =8 (MOD が消した)
+## history/states/267-Afghanistan.txt (2 件)
+  引き継がれない MOD のコメント: # was: 28
+  引き継がれない MOD のコメント: # was: 40
 
 ## history/states/275-South Africa.txt (1 件)
   引き継がれない MOD のコメント: # was: 8
 
-## history/states/282-Japan.txt (1 件)
-  conflict: history/victory_points[9998]: 基準 40 / MOD (なし) / 現行 25
-
-## history/states/283-China.txt (4 件)
-  stale: history/victory_points[2022]: 基準 3 / MOD (なし) / 現行 3 (MOD が消した)
+## history/states/283-China.txt (3 件)
   ownership: history/1936.1.1/if/XIC/transfer_state: 基準 (なし) / MOD (なし) / 現行 =PREV (MOD の所有国は PRC)
   ownership: history/1938.10.25/controller: 基準 (なし) / MOD (なし) / 現行 =CHI (MOD の所有国は PRC)
   ownership: history/1938.10.25/owner: 基準 (なし) / MOD (なし) / 現行 =CHI (MOD の所有国は PRC)
 
-## history/states/285-Austraila.txt (2 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  conflict: manpower: 基準 =2563100 / MOD =10003100 / 現行 =2650000
-
-## history/states/286-Indochina.txt (2 件)
-  conflict: manpower: 基準 =5245000 / MOD =29245000 / 現行 =2045000
-  conflict: history/buildings/industrial_complex: 基準 =1 / MOD =15 / 現行 (なし)
-
-## history/states/291-Iraq.txt (8 件)
-  stale: local_supplies: 基準 =6 / MOD =0 / 現行 =6 (MOD が下げた)
-  conflict: manpower: 基準 =2044165 / MOD =12044165 / 現行 =1044165
-  stale: history/add_claim_by: 基準 =KUR / MOD (なし) / 現行 =KUR (MOD が消した)
-  moved: history/victory_points[2089]: 基準 5 / MOD 1 / 現行 (なし)
-  stale: history/victory_points[2097]: 基準 10 / MOD 5 / 現行 10 (MOD が下げた)
-  stale: history/victory_points[7994]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  conflict: history/buildings/industrial_complex: 基準 =2 / MOD =15 / 現行 =1
+## history/states/291-Iraq.txt (1 件)
   moved: history/buildings/2089/naval_base: 基準 =1 / MOD =5 / 現行 (なし)
-
-## history/states/295-Congo.txt (2 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  stale: local_supplies: 基準 =2 / MOD =0 / 現行 =2 (MOD が下げた)
-
-## history/states/336-Singapore.txt (2 件)
-  conflict: state_category: 基準 =large_town / MOD =megalopolis3 / 現行 =town
-  conflict: history/buildings/industrial_complex: 基準 =1 / MOD =15 / 現行 =2
-
-## history/states/344-Adana.txt (5 件)
-  stale: history/add_claim_by: 基準 =KUR / MOD (なし) / 現行 =KUR (MOD が消した)
-  stale: history/victory_points[11746]: 基準 5 / MOD 1 / 現行 5 (MOD が下げた)
-  stale: history/victory_points[6813]: 基準 3 / MOD (なし) / 現行 3 (MOD が消した)
-  stale: history/victory_points[7620]: 基準 10 / MOD (なし) / 現行 10 (MOD が消した)
-  stale: history/victory_points[9893]: 基準 15 / MOD 3 / 現行 15 (MOD が下げた)
-
-## history/states/347-Izmit.txt (4 件)
-  stale: history/victory_points[11811]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/victory_points[904]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/buildings/industrial_complex: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  stale: resources/steel: 基準 =9 / MOD (なし) / 現行 =9 (MOD が消した)
-
-## history/states/353-Erzurum.txt (8 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  stale: local_supplies: 基準 =9 / MOD =0 / 現行 =9 (MOD が下げた)
-  stale: history/victory_points[876]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/victory_points[9860]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/victory_points[9868]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/if/add_core_of: 基準 =KUR,=KUR,=TUR / MOD (なし) / 現行 =KUR,=KUR,=TUR (MOD が消した)
-  stale: history/if/limit/has_dlc: 基準 ="Battle for the Bosporus" / MOD (なし) / 現行 ="Battle for the Bosporus" (MOD が消した)
-  stale: history/if/limit/not/has_dlc: 基準 ="Battle for the Bosporus" / MOD (なし) / 現行 ="Battle for the Bosporus" (MOD が消した)
 
 ## history/states/360-Pennsylvania.txt (1 件)
   引き継がれない MOD のコメント: # was: 8
 
 ## history/states/362-Virginia.txt (2 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  stale: local_supplies: 基準 =11 / MOD =0 / 現行 =11 (MOD が下げた)
+  引き継がれない MOD のコメント: # was: 580
+  引き継がれない MOD のコメント: # was: 96
 
-## history/states/371-Louisiana.txt (1 件)
-  conflict: resources/oil: 基準 =44 / MOD =440 / 現行 =29
+## history/states/375-Texas.txt (1 件)
+  引き継がれない MOD のコメント: # was: 2
 
-## history/states/373-Missouri.txt (1 件)
-  stale: local_supplies: 基準 =7 / MOD =0 / 現行 =7 (MOD が下げた)
-
-## history/states/374-Oklahoma.txt (1 件)
-  conflict: resources/oil: 基準 =60 / MOD =222 / 現行 =40
-
-## history/states/375-Texas.txt (2 件)
-  stale: local_supplies: 基準 =9 / MOD =0 / 現行 =9 (MOD が下げた)
-  conflict: resources/oil: 基準 =320 / MOD =999 / 現行 =210
-
-## history/states/376-New Mexico.txt (1 件)
-  conflict: resources/oil: 基準 =14 / MOD =140 / 現行 =8
-
-## history/states/378-California.txt (1 件)
-  conflict: resources/oil: 基準 =180 / MOD =444 / 現行 =120
-
-## history/states/382-Colorado.txt (1 件)
-  stale: local_supplies: 基準 =8 / MOD =0 / 現行 =8 (MOD が下げた)
-
-## history/states/383-Kansas.txt (1 件)
-  conflict: resources/oil: 基準 =30 / MOD =51 / 現行 =18
-
-## history/states/389-North Dakota.txt (1 件)
-  stale: local_supplies: 基準 =9 / MOD =0 / 現行 =9 (MOD が下げた)
-
-## history/states/408-Vladivostok.txt (1 件)
-  stale: history/add_core_of: 基準 =FER,=SOV,=VLA / MOD =SOV / 現行 =FER,=SOV,=VLA (MOD が消した)
-
-## history/states/410-Sistan.txt (3 件)
-  stale: local_supplies: 基準 =6 / MOD =0 / 現行 =6 (MOD が下げた)
-  multi: history/add_core_of: 基準 =PER / MOD =BNK / 現行 =BLC,=PER
-  stale: history/victory_points[10782]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-
-## history/states/411-Hormozgan.txt (1 件)
-  stale: history/victory_points[4928]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-
-## history/states/412-Fars.txt (2 件)
-  stale: history/victory_points[12832]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/victory_points[8117]: 基準 3 / MOD 1 / 現行 3 (MOD が下げた)
-
-## history/states/414-Kerman.txt (1 件)
-  conflict: manpower: 基準 =486013 / MOD =2486013 / 現行 =243007
-
-## history/states/415-South Khorasan.txt (3 件)
-  conflict: manpower: 基準 =1632860 / MOD =7632860 / 現行 =1001058
-  conflict: history/buildings/arms_factory: 基準 (なし) / MOD =12 / 現行 =1
-  conflict: history/buildings/industrial_complex: 基準 (なし) / MOD =8 / 現行 =1
-
-## history/states/419-Azerbaijan.txt (4 件)
-  stale: local_supplies: 基準 =4 / MOD =0 / 現行 =4 (MOD が下げた)
-  conflict: history/victory_points[1822]: 基準 1 / MOD (なし) / 現行 2
-  stale: history/victory_points[7604]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  conflict: history/buildings/infrastructure: 基準 =2 / MOD =3 / 現行 =1
-
-## history/states/42-Rhineland.txt (2 件)
-  stale: history/set_demilitarized_zone: 基準 =yes / MOD (なし) / 現行 =yes (MOD が消した)
-  stale: history/1936.3.7/set_demilitarized_zone: 基準 =no / MOD (なし) / 現行 =no (MOD が消した)
-
-## history/states/421-Kurdistan.txt (1 件)
-  conflict: history/buildings/infrastructure: 基準 =2 / MOD =3 / 現行 =1
+## history/states/42-Rhineland.txt (1 件)
+  引き継がれない MOD のコメント: # was: 100
 
 ## history/states/43-Hungary.txt (1 件)
   引き継がれない MOD のコメント: # was: 4
 
-## history/states/430-Bangladesh.txt (2 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  stale: history/add_core_of: 基準 =BAN,=PAK,=RAJ / MOD =PAK,=RAJ / 現行 =BAN,=PAK,=RAJ (MOD が消した)
+## history/states/430-Bangladesh.txt (1 件)
+  引き継がれない MOD のコメント: # East Bengal
 
 ## history/states/431-Calcutta.txt (1 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-
-## history/states/432-Assam.txt (2 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  conflict: history/buildings/infrastructure: 基準 =2 / MOD =3 / 現行 =1
-
-## history/states/434-Arunachal Pradesh.txt (1 件)
-  conflict: resources/tungsten: 基準 (なし) / MOD =54 / 現行 =49
-
-## history/states/435-Bihar.txt (1 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-
-## history/states/439-Delhi.txt (1 件)
-  conflict: state_category: 基準 =city / MOD =megalopolis2 / 現行 =large_city
-
-## history/states/441-Kashmir.txt (3 件)
-  conflict: manpower: 基準 =2123700 / MOD =3539500 / 現行 =2598027
-  multi: history/add_claim_by: 基準 =PAK / MOD (なし) / 現行 =PAK,=RAJ
-  multi: history/add_core_of: 基準 =RAJ / MOD =PAK,=RAJ / 現行 =KAS,=KHL
-
-## history/states/442-Peshawar.txt (3 件)
-  stale: local_supplies: 基準 =5 / MOD =0 / 現行 =5 (MOD が下げた)
-  stale: history/victory_points[12763]: 基準 3 / MOD (なし) / 現行 3 (MOD が消した)
-  conflict: history/buildings/infrastructure: 基準 =2 / MOD =3 / 現行 =1
-
-## history/states/446-Cairo.txt (4 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  moved: history/victory_points[1068]: 基準 (なし) / MOD 3 / 現行 (なし)
-  moved: history/victory_points[3996]: 基準 (なし) / MOD 5 / 現行 (なし)
-  moved: history/victory_points[7011]: 基準 (なし) / MOD 20 / 現行 (なし)
-
-## history/states/454-Israel.txt (2 件)
-  conflict: history/owner: 基準 =ENG / MOD =ISR / 現行 =PAL
-  stale: history/victory_points[1065]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-
-## history/states/455-Jordan.txt (2 件)
-  conflict: history/owner: 基準 =ENG / MOD =ISR / 現行 =JOR
-  stale: history/victory_points[11976]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-
-## history/states/456-Luxor.txt (2 件)
-  stale: history/victory_points[11974]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/victory_points[12071]: 基準 3 / MOD (なし) / 現行 3 (MOD が消した)
+  引き継がれない MOD のコメント: # West Bengal
 
 ## history/states/459-Western Algeria.txt (1 件)
-  stale: resources/steel: 基準 =65 / MOD =26 / 現行 =65 (MOD が下げた)
-
-## history/states/46-Romania.txt (3 件)
-  conflict: manpower: 基準 =4461400 / MOD =18461400 / 現行 =4250000
-  conflict: history/buildings/air_base: 基準 =3 / MOD =10 / 現行 =4
-  conflict: history/buildings/arms_factory: 基準 =4 / MOD =15 / 現行 =3
+  引き継がれない MOD のコメント: # was: 36
 
 ## history/states/461-Northern Morocco.txt (2 件)
   引き継がれない MOD のコメント: # was: 28
   引き継がれない MOD のコメント: #steel=14 # was: 40
 
-## history/states/470-Alberta.txt (1 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
+## history/states/48-Bulgaria.txt (1 件)
+  引き継がれない MOD のコメント: # was: 2
 
-## history/states/473-British Columbia.txt (1 件)
-  stale: local_supplies: 基準 =4 / MOD =0 / 現行 =4 (MOD が下げた)
+## history/states/480-Coahuila.txt (1 件)
+  引き継がれない MOD のコメント: # was: 48
 
-## history/states/474-Yucatan.txt (1 件)
-  stale: history/victory_points[4904]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
+## history/states/481-Sinaloa.txt (1 件)
+  引き継がれない MOD のコメント: # was: 4
 
-## history/states/479-Tamaulipas.txt (3 件)
-  stale: history/victory_points[4956]: 基準 10 / MOD 1 / 現行 10 (MOD が下げた)
-  stale: history/victory_points[5015]: 基準 5 / MOD (なし) / 現行 5 (MOD が消した)
-  stale: resources/oil: 基準 =9 / MOD (なし) / 現行 =9 (MOD が消した)
-
-## history/states/48-Bulgaria.txt (2 件)
-  stale: history/victory_points[9771]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: resources/aluminium: 基準 =2 / MOD =1 / 現行 =2 (MOD が下げた)
-
-## history/states/480-Coahuila.txt (3 件)
-  stale: history/victory_points[10769]: 基準 5 / MOD (なし) / 現行 5 (MOD が消した)
-  stale: history/victory_points[12835]: 基準 10 / MOD 1 / 現行 10 (MOD が下げた)
-  stale: history/buildings/arms_factory: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-
-## history/states/481-Sinaloa.txt (2 件)
-  stale: local_supplies: 基準 =6 / MOD =0 / 現行 =6 (MOD が下げた)
-  stale: history/victory_points[7921]: 基準 10 / MOD (なし) / 現行 10 (MOD が消した)
-
-## history/states/489-Monagas.txt (1 件)
-  stale: local_supplies: 基準 =6 / MOD =0 / 現行 =6 (MOD が下げた)
-
-## history/states/495-Amazonas.txt (1 件)
-  conflict: resources/aluminium: 基準 =4 / MOD =25 / 現行 (なし)
-
-## history/states/496-Para.txt (4 件)
-  conflict: state_category: 基準 =town / MOD =megalopolis2 / 現行 =rural
-  stale: history/victory_points[7476]: 基準 3 / MOD (なし) / 現行 3 (MOD が消した)
-  conflict: history/buildings/industrial_complex: 基準 =2 / MOD =6 / 現行 =1
-  conflict: history/buildings/infrastructure: 基準 =2 / MOD =8 / 現行 =1
-
-## history/states/497-Maranhao.txt (4 件)
-  conflict: state_category: 基準 =rural / MOD =megalopolis3 / 現行 =pastoral
-  conflict: history/buildings/industrial_complex: 基準 =1 / MOD =15 / 現行 (なし)
-  conflict: history/buildings/infrastructure: 基準 =2 / MOD =10 / 現行 =1
+## history/states/497-Maranhao.txt (1 件)
   moved: history/buildings/12853/naval_base: 基準 =2 / MOD =10 / 現行 (なし)
 
-## history/states/498-Rio Grande.txt (2 件)
-  conflict: state_category: 基準 =city / MOD =megalopolis2 / 現行 =town
-  conflict: history/buildings/industrial_complex: 基準 =6 / MOD =5 / 現行 =1
-
-## history/states/50-Baden.txt (6 件)
-  conflict: manpower: 基準 =5086854 / MOD =10086854 / 現行 =3076854
-  conflict: history/1939.1.1/buildings/arms_factory: 基準 =11 / MOD =15 / 現行 =8
-  conflict: history/1939.1.1/buildings/industrial_complex: 基準 =3 / MOD =13 / 現行 =2
-  conflict: history/buildings/air_base: 基準 =3 / MOD =7 / 現行 =2
-  conflict: history/buildings/arms_factory: 基準 =5 / MOD =15 / 現行 =3
-  conflict: history/buildings/infrastructure: 基準 =4 / MOD =8 / 現行 =3
-
-## history/states/503-Santa Catarina.txt (1 件)
-  conflict: history/buildings/infrastructure: 基準 =3 / MOD =8 / 現行 =2
-
-## history/states/508-Argentine Northwest.txt (2 件)
-  conflict: manpower: 基準 =781311 / MOD =7881311 / 現行 =1141311
-  conflict: state_category: 基準 =rural / MOD =megalopolis2 / 現行 =town
-
-## history/states/509-Gran Chaco.txt (4 件)
-  stale: local_supplies: 基準 =6 / MOD =0 / 現行 =6 (MOD が下げた)
-  conflict: state_category: 基準 =town / MOD =megalopolis2 / 現行 =rural
-  conflict: history/buildings/infrastructure: 基準 =2 / MOD =8 / 現行 =1
-  conflict: resources/steel: 基準 =6 / MOD =68 / 現行 =4
-
-## history/states/51-Moselland.txt (3 件)
-  stale: history/set_demilitarized_zone: 基準 =yes / MOD (なし) / 現行 =yes (MOD が消した)
-  stale: history/1936.3.7/set_demilitarized_zone: 基準 =no / MOD (なし) / 現行 =no (MOD が消した)
-  stale: resources/steel: 基準 =35 / MOD =30 / 現行 =35 (MOD が下げた)
-
-## history/states/510-Mesopotamia.txt (3 件)
-  conflict: history/buildings/industrial_complex: 基準 =4 / MOD =7 / 現行 =1
-  conflict: history/buildings/infrastructure: 基準 =3 / MOD =5 / 現行 =1
-  conflict: resources/oil: 基準 =8 / MOD =33 / 現行 =2
-
-## history/states/512-Patagonia.txt (2 件)
-  conflict: history/buildings/infrastructure: 基準 =2 / MOD =8 / 現行 =1
-  conflict: resources/oil: 基準 =5 / MOD =50 / 現行 =3
+## history/states/51-Moselland.txt (1 件)
+  引き継がれない MOD のコメント: # was: 54
 
 ## history/states/517-Victoria.txt (2 件)
-  multi: manpower: 基準 =2219500 / MOD =2219500,=7219500 / 現行 =1850000
-  conflict: resources/steel: 基準 =8 / MOD =80 / 現行 =6
+  引き継がれない MOD のコメント: # was: 12
+  引き継がれない MOD のコメント: # was: 6
 
-## history/states/520-Northern Territory.txt (3 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  conflict: state_category: 基準 =wasteland / MOD =megalopolis / 現行 =pastoral
-  conflict: resources/steel: 基準 =22 / MOD =75 / 現行 =0
+## history/states/520-Northern Territory.txt (1 件)
+  引き継がれない MOD のコメント: # was: 28
 
-## history/states/522-Western Australia.txt (4 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  conflict: manpower: 基準 =317200 / MOD =4367200 / 現行 =310000
-  conflict: state_category: 基準 =rural / MOD =megalopolis / 現行 =pastoral
-  stale: history/victory_points[1652]: 基準 10 / MOD 3 / 現行 10 (MOD が下げた)
+## history/states/538-Cameroun.txt (2 件)
+  引き継がれない MOD のコメント: # Central Congo
+  引き継がれない MOD のコメント: # was: 5
 
-## history/states/523-New Guinea.txt (1 件)
-  conflict: manpower: 基準 =1077000 / MOD =5077000 / 現行 =185000
-
-## history/states/528-Nagasaki.txt (5 件)
-  stale: local_supplies: 基準 =10 / MOD =0 / 現行 =10 (MOD が下げた)
-  conflict: state_category: 基準 =large_city / MOD =megalopolis3 / 現行 =city
-  conflict: history/buildings/dockyard: 基準 =4 / MOD =13 / 現行 =3
-  conflict: history/buildings/industrial_complex: 基準 =2 / MOD =10 / 現行 =1
-  conflict: resources/chromium: 基準 =52 / MOD =88 / 現行 =32
-
-## history/states/531-Osaka.txt (2 件)
-  stale: local_supplies: 基準 =9 / MOD =0 / 現行 =9 (MOD が下げた)
-  stale: history/victory_points[11960]: 基準 20 / MOD (なし) / 現行 20 (MOD が消した)
-
-## history/states/534-Niigata.txt (1 件)
-  stale: history/buildings/fuel_silo: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-
-## history/states/538-Cameroun.txt (3 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  stale: local_supplies: 基準 =1 / MOD =0 / 現行 =1 (MOD が下げた)
-  stale: state_category: 基準 =pastoral / MOD =wasteland / 現行 =pastoral (MOD が下げた: 建設枠 3 -> 2)
-
-## history/states/540-Angola.txt (2 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  moved: history/victory_points[10966]: 基準 (なし) / MOD 1 / 現行 (なし)
-
-## history/states/544-East Africa.txt (3 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  conflict: manpower: 基準 =1226000 / MOD =4125000 / 現行 =1604000
-  stale: history/buildings/8245/naval_base: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-
-## history/states/549-Sudan.txt (1 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-
-## history/states/55-Nassau.txt (1 件)
-  stale: local_supplies: 基準 =15 / MOD =0 / 現行 =15 (MOD が下げた)
-
-## history/states/553-Lebanon.txt (1 件)
-  conflict: history/owner: 基準 =FRA / MOD =IKD / 現行 =LEB
-
-## history/states/554-Syria.txt (3 件)
-  stale: local_supplies: 基準 =2 / MOD =0 / 現行 =2 (MOD が下げた)
-  conflict: history/owner: 基準 =FRA / MOD =IKD / 現行 =SYR
-  stale: history/victory_points[4111]: 基準 5 / MOD 3 / 現行 5 (MOD が下げた)
+## history/states/544-East Africa.txt (1 件)
+  引き継がれない MOD のコメント: #Mozambique
 
 ## history/states/558-Nigeria.txt (1 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
+  引き継がれない MOD のコメント: # was: 3
 
-## history/states/592-Guangzhou.txt (2 件)
-  stale: local_supplies: 基準 =1 / MOD =0 / 現行 =1 (MOD が下げた)
-  conflict: history/victory_points[1047]: 基準 5 / MOD 1 / 現行 10
+## history/states/612-China 11.txt (1 件)
+  引き継がれない MOD のコメント: # Chahar
 
-## history/states/593-Guangdong.txt (1 件)
-  stale: local_supplies: 基準 =1 / MOD =0 / 現行 =1 (MOD が下げた)
-
-## history/states/594-Nanning.txt (1 件)
-  stale: local_supplies: 基準 =1 / MOD =0 / 現行 =1 (MOD が下げた)
-
-## history/states/599-Guanxi.txt (1 件)
-  conflict: history/victory_points[10404]: 基準 3 / MOD 0 / 現行 5
-
-## history/states/60-Sud-Hannover.txt (2 件)
-  stale: history/victory_points[3561]: 基準 5 / MOD (なし) / 現行 5 (MOD が消した)
-  conflict: history/victory_points[425]: 基準 3 / MOD (なし) / 現行 1
-
-## history/states/600-Jiangxi.txt (3 件)
-  conflict: local_supplies: 基準 =3 / MOD =0 / 現行 =2
-  conflict: history/buildings/industrial_complex: 基準 =2 / MOD =9 / 現行 =1
-  conflict: history/buildings/infrastructure: 基準 =2 / MOD =3 / 現行 =1
-
-## history/states/604-China 4.txt (1 件)
-  stale: local_supplies: 基準 =1 / MOD =0 / 現行 =1 (MOD が下げた)
-
-## history/states/611-China 10.txt (2 件)
-  conflict: history/victory_points[11752]: 基準 4 / MOD 3 / 現行 (なし)
-  conflict: history/buildings/infrastructure: 基準 =3 / MOD =7 / 現行 =2
-
-## history/states/612-China 11.txt (2 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  conflict: history/buildings/arms_factory: 基準 (なし) / MOD =12 / 現行 =1
-
-## history/states/613-China 12.txt (2 件)
-  conflict: history/buildings/arms_factory: 基準 (なし) / MOD =9 / 現行 =2
-  conflict: history/buildings/industrial_complex: 基準 =1 / MOD =9 / 現行 (なし)
-
-## history/states/616-China 14.txt (2 件)
-  conflict: history/victory_points[8127]: 基準 2 / MOD (なし) / 現行 3
+## history/states/616-China 14.txt (1 件)
   ownership: history/1936.1.1/if/NXM/transfer_state: 基準 (なし) / MOD (なし) / 現行 =PREV (MOD の所有国は PRC)
 
-## history/states/620-China 17.txt (5 件)
-  stale: local_supplies: 基準 =2 / MOD =0 / 現行 =2 (MOD が下げた)
-  conflict: state_category: 基準 =city / MOD =megalopolis3 / 現行 =town
-  conflict: history/1938.10.25/buildings/infrastructure: 基準 =3 / MOD =6 / 現行 =2
-  conflict: history/buildings/arms_factory: 基準 =3 / MOD =15 / 現行 =1
-  conflict: history/buildings/industrial_complex: 基準 =2 / MOD =10 / 現行 (なし)
+## history/states/67-Oberschlesien.txt (1 件)
+  引き継がれない MOD のコメント: # was: 60
 
-## history/states/621-China 18.txt (2 件)
-  stale: local_supplies: 基準 =4 / MOD =0 / 現行 =4 (MOD が下げた)
-  stale: history/add_core_of: 基準 =CHI,=MEN,=PRC,=SHX / MOD =CHI,=PRC,=SHX / 現行 =CHI,=MEN,=PRC,=SHX (MOD が消した)
+## history/states/718-Stanleyville.txt (3 件)
+  引き継がれない MOD のコメント: # was: 2
+  引き継がれない MOD のコメント: # was: 4
+  引き継がれない MOD のコメント: # was: 6.000
 
-## history/states/622-China 19.txt (3 件)
-  conflict: state_category: 基準 =city / MOD =megalopolis3 / 現行 =town
-  conflict: history/buildings/arms_factory: 基準 =3 / MOD =10 / 現行 =1
-  conflict: history/buildings/industrial_complex: 基準 =3 / MOD =15 / 現行 =1
-
-## history/states/634-Solomon Islands.txt (1 件)
-  stale: history/add_core_of: 基準 =SOL / MOD (なし) / 現行 =SOL (MOD が消した)
-
-## history/states/66-Niederschlesien.txt (2 件)
-  stale: local_supplies: 基準 =10 / MOD =0 / 現行 =10 (MOD が下げた)
-  multi: history/add_core_of: 基準 =GER,=SIL / MOD =GER / 現行 =GER,=PRE,=SIL
-
-## history/states/67-Oberschlesien.txt (2 件)
-  stale: local_supplies: 基準 =4 / MOD =0 / 現行 =4 (MOD が下げた)
-  multi: history/add_core_of: 基準 =GER,=SIL / MOD =GER / 現行 =GER,=PRE,=SIL
-
-## history/states/671-Annam.txt (3 件)
-  conflict: manpower: 基準 =11528000 / MOD =25528000 / 現行 =8528000
-  conflict: resources/chromium: 基準 =6 / MOD =60 / 現行 =2
-  conflict: resources/tungsten: 基準 =27 / MOD =88 / 現行 =20
-
-## history/states/675-Al Hajara.txt (2 件)
-  conflict: manpower: 基準 =122093 / MOD =1220930 / 現行 =222093
-  conflict: history/buildings/infrastructure: 基準 =1 / MOD =10 / 現行 (なし)
-
-## history/states/676-Mosul.txt (4 件)
-  multi: history/add_core_of: 基準 =IRQ,=KUR / MOD =IRQ,=ISR / 現行 =ASY,=IRQ,=KUR
-  stale: history/victory_points[10106]: 基準 5 / MOD 1 / 現行 5 (MOD が下げた)
-  stale: history/victory_points[3916]: 基準 3 / MOD (なし) / 現行 3 (MOD が消した)
-  stale: history/victory_points[6826]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-
-## history/states/677-Aleppo.txt (3 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  stale: local_supplies: 基準 =2 / MOD =0 / 現行 =2 (MOD が下げた)
-  conflict: history/owner: 基準 =FRA / MOD =IKD / 現行 =SYR
-
-## history/states/679-Hejaz.txt (1 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-
-## history/states/680-Deir-az-Zur.txt (4 件)
-  stale: local_supplies: 基準 =4 / MOD =0 / 現行 =4 (MOD が下げた)
-  conflict: history/owner: 基準 =FRA / MOD =IKD / 現行 =SYR
-  stale: history/victory_points[1549]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/victory_points[6883]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-
-## history/states/695-Curacao.txt (5 件)
-  stale: state_category: 基準 =rural / MOD =small_island / 現行 =rural (MOD が下げた: 建設枠 6 -> 4)
-  stale: history/add_core_of: 基準 =CRC / MOD (なし) / 現行 =CRC (MOD が消した)
-  stale: history/victory_points[153]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-  stale: history/buildings/fuel_silo: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  stale: resources/oil: 基準 =35 / MOD (なし) / 現行 =35 (MOD が消した)
-
-## history/states/718-Stanleyville.txt (1 件)
-  stale: local_supplies: 基準 =2 / MOD =0 / 現行 =2 (MOD が下げた)
-
-## history/states/741-Cambodia.txt (2 件)
-  conflict: history/victory_points[7376]: 基準 1 / MOD (なし) / 現行 3
-  stale: history/buildings/infrastructure: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-
-## history/states/742-Stalinabad.txt (1 件)
-  stale: history/victory_points[1384]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
-
-## history/states/746-Ordos.txt (1 件)
-  stale: history/add_core_of: 基準 =CHI,=MEN,=PRC,=SHX / MOD =CHI,=PRC,=SHX / 現行 =CHI,=MEN,=PRC,=SHX (MOD が消した)
-
-## history/states/753-Gannan.txt (4 件)
-  stale: local_supplies: 基準 =1 / MOD =0 / 現行 =1 (MOD が下げた)
+## history/states/753-Gannan.txt (3 件)
   ownership: history/1936.1.1/if/transfer_state_to: 基準 (なし) / MOD (なし) / 現行 =SIC (MOD の所有国は PRC)
   ownership: history/1938.10.25/controller: 基準 (なし) / MOD (なし) / 現行 =CHI (MOD の所有国は PRC)
   ownership: history/1938.10.25/owner: 基準 (なし) / MOD (なし) / 現行 =CHI (MOD の所有国は PRC)
 
-## history/states/754-Golog.txt (1 件)
-  stale: history/victory_points[12732]: 基準 10 / MOD 3 / 現行 10 (MOD が下げた)
-
-## history/states/756-Jiuquan.txt (2 件)
-  conflict: manpower: 基準 =1000000 / MOD =4000000 / 現行 =550000
+## history/states/756-Jiuquan.txt (1 件)
   ownership: history/1936.1.1/if/GSM/transfer_state: 基準 (なし) / MOD (なし) / 現行 =PREV (MOD の所有国は PRC)
 
-## history/states/768-Rwanda.txt (2 件)
-  stale: local_supplies: 基準 =1 / MOD =0 / 現行 =1 (MOD が下げた)
-  stale: resources/tungsten: 基準 =3 / MOD (なし) / 現行 =3 (MOD が消した)
-
-## history/states/77-Dobrogea.txt (2 件)
-  stale: local_supplies: 基準 =1 / MOD =0 / 現行 =1 (MOD が下げた)
-  conflict: manpower: 基準 =378000 / MOD =5378000 / 現行 =404500
-
-## history/states/771-Zambia.txt (2 件)
-  conflict: resources/chromium: 基準 =35 / MOD =95 / 現行 =18
-  conflict: resources/tungsten: 基準 =8 / MOD =108 / 現行 =4
-
-## history/states/772-Middle Congo.txt (1 件)
-  conflict: resources/rubber: 基準 =1 / MOD =15 / 現行 =2
-
-## history/states/775-B.E.T..txt (1 件)
-  stale: local_supplies: 基準 =1 / MOD =0 / 現行 =1 (MOD が下げた)
-
-## history/states/781-Niger.txt (2 件)
-  stale: local_supplies: 基準 =1 / MOD =0 / 現行 =1 (MOD が下げた)
-  multi: history/add_core_of: 基準 =NGR / MOD =LIB / 現行 =NGR,=SOK
-
-## history/states/797-Istanbul.txt (3 件)
-  stale: history/1936.11.9/set_demilitarized_zone: 基準 =no / MOD (なし) / 現行 =no (MOD が消した)
-  stale: history/if/set_demilitarized_zone: 基準 =yes / MOD (なし) / 現行 =yes (MOD が消した)
-  stale: history/if/limit/has_dlc: 基準 ="Battle for the Bosporus" / MOD (なし) / 現行 ="Battle for the Bosporus" (MOD が消した)
-
-## history/states/799-Hatay.txt (3 件)
-  conflict: history/owner: 基準 =FRA / MOD =IKD / 現行 =SYR
-  stale: history/1938.9.30/controller: 基準 =TUR / MOD (なし) / 現行 =TUR (MOD が消した)
-  stale: history/1938.9.30/owner: 基準 =TUR / MOD (なし) / 現行 =TUR (MOD が消した)
-
-## history/states/8-Luxemburg.txt (1 件)
-  conflict: resources/steel: 基準 =5 / MOD =50 / 現行 =14
-
-## history/states/85-Danzig.txt (3 件)
-  stale: history/add_core_of: 基準 =DNZ,=KSH,=POL / MOD =POL / 現行 =DNZ,=KSH,=POL (MOD が消した)
-  stale: history/set_demilitarized_zone: 基準 =yes / MOD (なし) / 現行 =yes (MOD が消した)
-  stale: history/buildings/dockyard: 基準 =3 / MOD =1 / 現行 =3 (MOD が下げた)
-
-## history/states/86-Poznan.txt (1 件)
-  stale: history/victory_points[6558]: 基準 10 / MOD 5 / 現行 10 (MOD が下げた)
-
-## history/states/92-Lublin.txt (3 件)
-  stale: buildings_max_level_factor: 基準 =1 / MOD (なし) / 現行 =1 (MOD が消した)
-  stale: local_supplies: 基準 =9 / MOD =0 / 現行 =9 (MOD が下げた)
-  stale: history/victory_points[11399]: 基準 1 / MOD (なし) / 現行 1 (MOD が消した)
+## history/states/797-Istanbul.txt (2 件)
+  引き継がれない MOD のコメント: # was: 20
+  引き継がれない MOD のコメント: # was: 84
 
