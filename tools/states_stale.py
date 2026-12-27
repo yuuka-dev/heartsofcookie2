@@ -54,7 +54,7 @@ def main():
         vb = ms.kv_view(mo.parse_tree(mo.split_bom(mo.read(bp))[1]))
         vo = ms.kv_view(mo.parse_tree(mo.split_bom(ours_raw)[1]))
         # 現行バニラを基準と同じと見なすと，MOD と基準の違いだけが残る
-        _, todo, issues = ms.resolve(vb, vo, vb, slots, 'hold')
+        _, todo, issues, _ = ms.resolve(vb, vo, vb, slots)
         all_changes[bk] += len(todo) + len(issues)
         n = 0
         for kind, desc, pk in issues:

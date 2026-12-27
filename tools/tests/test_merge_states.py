@@ -465,6 +465,181 @@ class Stale(unittest.TestCase):
         self.assertTrue(ms.verify(BASE, ours, THEIRS, lowered))    # 保留のままなら，どちらの結果も通さない
 
 
+class Olds(unittest.TestCase):
+    """古い版のバニラと同じ値は「MOD が直していない」と見なし，現行バニラに合わせる．どの版とも違う値は MOD の変更．"""
+
+    CORES = ((b'state', b'history'), b'add_core_of')
+
+    def old(self, body, name='1.8.2'):
+        return (name, view(body))
+
+    def issues(self, *a, **kw):
+        return [k for k, _ in merged(*a, **kw).issues]
+
+    def test_value_equal_to_old_vanilla_follows_current(self):
+        old = BASE.replace(b'manpower = 1000', b'manpower = 500')
+        r = merged(old, olds=[self.old(old)])                    # MOD は古い版のまま
+        self.assertEqual((r.issues, r.problems, r.out), ([], [], THEIRS))
+        self.assertEqual(self.issues(old), ['stale'])            # 古い版が無いと，MOD が下げたように見える
+
+    def test_value_not_in_any_version_is_a_mod_change(self):
+        old = BASE.replace(b'manpower = 1000', b'manpower = 500')
+        raised = BASE.replace(b'manpower = 1000', b'manpower = 5000')
+        self.assertEqual(merged(raised, olds=[self.old(old)]).out, THEIRS.replace(b'manpower = 1000', b'manpower = 5000'))
+        lowered = BASE.replace(b'manpower = 1000', b'manpower = 700')
+        self.assertEqual(self.issues(lowered, olds=[self.old(old)]), ['stale'])
+        self.assertEqual(merged(lowered, olds=[self.old(old)], stale='mod').out, THEIRS.replace(b'manpower = 1000', b'manpower = 700'))
+
+    def test_old_value_is_not_a_conflict(self):
+        old = BASE.replace(b'manpower = 1000', b'manpower = 500')
+        theirs = THEIRS.replace(b'manpower = 1000', b'manpower = 800')
+        self.assertEqual(self.issues(old, theirs=theirs), ['conflict'])
+        r = merged(old, theirs=theirs, olds=[self.old(old)])
+        self.assertEqual((r.issues, r.problems, r.out), ([], [], theirs))
+
+    def test_item_missing_in_old_vanilla_and_in_mod(self):
+        old = BASE.replace(b'\t\tvictory_points = { 10 5 } # Capital\n', b'').replace(b'\tlocal_supplies=0.0\n', b'')
+        r = merged(old, olds=[self.old(old)])
+        self.assertEqual((r.issues, r.problems, r.out), ([], [], THEIRS))
+
+    def test_any_of_several_versions_explains(self):
+        v1 = BASE.replace(b'manpower = 1000', b'manpower = 300')
+        v2 = BASE.replace(b'manpower = 1000', b'manpower = 500').replace(b'infrastructure = 3', b'infrastructure = 9')
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 300').replace(b'infrastructure = 3', b'infrastructure = 9')
+        r = merged(ours, olds=[self.old(v2, '1.9.3'), self.old(v1, '1.5.4')])
+        self.assertEqual((r.issues, r.out), ([], THEIRS))
+
+    def test_mod_addition_on_top_of_old_vanilla(self):
+        # 基準の中核州は AAA と SCO．古い版は AAA だけ．MOD は古い版に ISR を足した
+        base = BASE.replace(b'add_core_of = AAA', b'add_core_of = AAA\n\t\tadd_core_of = SCO')
+        theirs = THEIRS.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = AAA\n\t\tadd_core_of = SCO\n')
+        ours = BASE.replace(b'add_core_of = AAA', b'add_core_of = AAA\n\t\tadd_core_of = ISR')
+        olds = [self.old(BASE)]
+        self.assertEqual(self.issues(ours, base, theirs, olds=olds), ['multi'])
+        r = merged(ours, base, theirs, olds=olds, multi='merge')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(sorted(view(r.out)[self.CORES]), [b'=AAA', b'=ISR', b'=SCO'])
+        # 古い版が無いと，SCO を ISR に置き換えたように見える
+        self.assertEqual(sorted(view(merged(ours, base, theirs).out)[self.CORES]), [b'=AAA', b'=ISR'])
+
+    def test_provinces_equal_to_old_vanilla(self):
+        old = BASE.replace(b'10 20 30', b'10 20')
+        self.assertEqual(self.issues(old), ['provinces'])
+        r = merged(old, olds=[self.old(old)])
+        self.assertEqual((r.issues, r.out), ([], THEIRS))
+
+    def test_victory_point_on_moved_province_from_old_vanilla(self):
+        old = BASE.replace(b'victory_points = { 10 5 } # Capital', b'victory_points = { 10 5 }\n\t\tvictory_points = { 30 3 }')
+        theirs = THEIRS.replace(b'10 20 30 40', b'10 20 40')
+        self.assertEqual(self.issues(old, theirs=theirs), ['moved'])
+        r = merged(old, theirs=theirs, olds=[self.old(old)])
+        self.assertEqual((r.issues, r.out), ([], theirs))
+
+    def test_owner_equal_to_old_vanilla_is_not_a_mod_owner(self):
+        old = BASE.replace(b'owner = AAA', b'owner = BBB')
+        theirs = THEIRS.replace(b'add_core_of = CCC', b'ZZZ = { transfer_state = PREV }')
+        self.assertEqual(self.issues(old, theirs=theirs), ['ownership'])
+        r = merged(old, theirs=theirs, olds=[self.old(old)])
+        self.assertEqual((r.issues, r.out), ([], theirs))
+
+    def test_keep_old_keeps_mod_value_for_named_keys(self):
+        old = BASE.replace(b'infrastructure = 3', b'infrastructure = 8').replace(b'manpower = 1000', b'manpower = 500')
+        self.assertEqual(merged(old, olds=[self.old(old)]).out, THEIRS)
+        r = merged(old, olds=[self.old(old)], keep_old=('infrastructure',))
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, THEIRS.replace(b'infrastructure = 3', b'infrastructure = 8'))   # このキーだけ MOD の値を保つ
+        r = merged(BASE.replace(b'victory_points = { 10 5 }', b'victory_points = { 10 9 }'),
+                   olds=[self.old(BASE.replace(b'victory_points = { 10 5 }', b'victory_points = { 10 9 }'))], keep_old=('victory_points',))
+        self.assertEqual(r.out, THEIRS.replace(b'victory_points = { 10 5 }', b'victory_points = { 10 9 }'))
+
+    def test_nearest_version_is_used_and_ties_prefer_base(self):
+        pk = self.CORES
+        o = [b'=AAA', b'=ISR']
+        b = [b'=AAA', b'=SCO']
+        self.assertEqual(ms.effective_base(pk, o, b, [('1.9.3', {pk: [b'=BBB', b'=AAA']}), ('1.8.2', {pk: [b'=AAA']})]), ([b'=AAA'], '1.8.2'))
+        self.assertEqual(ms.effective_base(pk, o, b, [('1.9.3', {pk: [b'=AAA', b'=BBB']})]), (b, None))      # 同点なら基準
+        self.assertEqual(ms.effective_base(pk, o, b, [('1.9.3', {pk: [b'=AAA']}), ('1.8.2', {pk: [b'=AAA']})]), ([b'=AAA'], '1.9.3'))  # 同点なら先に渡した版
+        self.assertEqual(ms.effective_base(pk, o, b, []), (b, None))
+
+    def test_partly_old_block_is_rebuilt_from_mod_changes_only(self):
+        base = b'state={\n\tid=1\n\tmanpower=10\n\tprovinces={ 5 }\n}\n'
+        old = base.replace(b'\tmanpower=10\n', b'\tmanpower=10\n\tresources={\n\t\tsteel=5\n\t}\n')
+        ours = base.replace(b'\tmanpower=10\n', b'\tmanpower=10\n\tresources={\n\t\tsteel=5 # old\n\t\toil=3\n\t}\n')
+        theirs = b'state = {\n\tid = 1\n\tmanpower = 10\n\tprovinces = { 5 6 }\n}\n'
+        r = merged(ours, base, theirs, olds=[('1.8.2', view(old))])
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, theirs.replace(b'\tprovinces = { 5 6 }\n', b'\tprovinces = { 5 6 }\n\tresources = {\n\t\toil = 3\n\t}\n'))
+
+    def test_verify_uses_the_same_versions(self):
+        old = BASE.replace(b'manpower = 1000', b'manpower = 500')
+        self.assertEqual(ms.verify(BASE, old, THEIRS, THEIRS, olds=[self.old(old)]), [])
+        self.assertTrue(ms.verify(BASE, old, THEIRS, THEIRS.replace(b'manpower = 1000', b'manpower = 500'), olds=[self.old(old)]))
+
+
+class Policies(unittest.TestCase):
+    """保留にする代わりに，決めた規則で解く．"""
+
+    CORES = ((b'state', b'history'), b'add_core_of')
+
+    def test_conflict_takes_mod_value_when_asked(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000').replace(b'victory_points = { 10 5 }', b'victory_points = { 10 50 }')
+        theirs = THEIRS.replace(b'manpower = 1000', b'manpower = 800').replace(b'victory_points = { 10 5 }', b'victory_points = { 10 7 }')
+        self.assertIsNone(merged(ours, theirs=theirs).out)
+        r = merged(ours, theirs=theirs, conflict='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, theirs.replace(b'manpower = 800', b'manpower = 5000').replace(b'victory_points = { 10 7 }', b'victory_points = { 10 50 }'))
+
+    def test_conflict_where_vanilla_removed_the_item(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000')
+        theirs = THEIRS.replace(b'\tmanpower = 1000\n', b'')
+        r = merged(ours, theirs=theirs, conflict='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, theirs.replace(b'\tlocal_supplies = 0.0\n', b'\tlocal_supplies = 0.0\n\tmanpower = 5000\n'))
+
+    def test_conflict_where_mod_removed_the_item(self):
+        ours = BASE.replace(b'\tlocal_supplies=0.0\n', b'')
+        theirs = THEIRS.replace(b'local_supplies = 0.0', b'local_supplies = 4.0')
+        r = merged(ours, theirs=theirs, conflict='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, theirs.replace(b'\tlocal_supplies = 4.0\n', b''))
+
+    def test_multi_merge_adds_and_removes_by_value(self):
+        base = BASE.replace(b'add_core_of = AAA', b'add_core_of = AAA\n\t\tadd_core_of = BBB')
+        ours = base.replace(b'\t\tadd_core_of = BBB\n', b'\t\tadd_core_of = ISR\n')                 # BBB を消して ISR を足した
+        theirs = THEIRS.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = AAA\n\t\tadd_core_of = BBB\n\t\tadd_core_of = NEW\n')
+        self.assertEqual([k for k, _ in merged(ours, base, theirs).issues], ['multi'])
+        r = merged(ours, base, theirs, multi='merge')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(sorted(view(r.out)[self.CORES]), [b'=AAA', b'=ISR', b'=NEW'])
+
+    def test_multi_merge_does_not_double_a_value_added_by_both(self):
+        ours = BASE.replace(b'add_core_of = AAA', b'add_core_of = AAA\n\t\tadd_core_of = XXX\n\t\tadd_core_of = ISR')
+        theirs = THEIRS.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = AAA\n\t\tadd_core_of = XXX\n\t\tadd_core_of = YYY\n')
+        r = merged(ours, theirs=theirs, multi='merge')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(sorted(view(r.out)[self.CORES]), [b'=AAA', b'=ISR', b'=XXX', b'=YYY'])
+
+    def test_merge_counts(self):
+        self.assertEqual(ms.merge_counts([b'a', b'b'], [b'a', b'c'], [b'a', b'b', b'd']), [b'a', b'c', b'd'])
+        self.assertEqual(ms.merge_counts([b'a'], [b'a', b'x'], [b'a', b'x']), [b'a', b'x'])
+        self.assertEqual(ms.merge_counts([b'a', b'a'], [b'a'], [b'a', b'a', b'a']), [b'a'])          # 両方が違う個数にしたら MOD の個数
+        self.assertEqual(ms.merge_counts([b'a'], [], [b'a', b'b']), [b'b'])
+
+    def test_verify_follows_the_policies(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000')
+        theirs = THEIRS.replace(b'manpower = 1000', b'manpower = 800')
+        out = theirs.replace(b'manpower = 800', b'manpower = 5000')
+        self.assertEqual(ms.verify(BASE, ours, theirs, out, conflict='mod'), [])
+        self.assertTrue(ms.verify(BASE, ours, theirs, theirs, conflict='mod'))
+        self.assertTrue(ms.verify(BASE, ours, theirs, out))                                         # 保留のままなら通さない
+
+    def test_unknown_rule_is_rejected(self):
+        with self.assertRaises((TypeError, ValueError)):
+            merged(BASE, nonsense='x')
+        with self.assertRaises(ValueError):
+            merged(BASE, conflict='vanilla')
+
+
 class Comments(unittest.TestCase):
     def test_lost_comments(self):
         ours = BASE.replace(b'manpower = 1000', b'manpower = 5000 # \xe5\xa2\x97\xe5\x93\xa1').replace(b'oil=5 # was: 4', b'oil=50 # was: 4')

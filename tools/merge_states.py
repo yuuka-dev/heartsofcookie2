@@ -11,7 +11,8 @@
 
 使い方:
   python -I tools/merge_states.py <MOD> <BASE> <THEIRS> <TSV>
-         [--bucket 2c] [--ours-rev <git の版>] [--stale hold|mod|vanilla]
+         [--bucket 2c] [--ours-rev <git の版>] [--old <古い版のバニラ> ...] [--keep-old <キー,...>]
+         [--stale hold|mod|vanilla] [--conflict hold|mod] [--multi hold|merge]
          [--apply] [--overwrite] [--report <出力 TSV>] [--detail <理由などの出力先>]
          [--out-dir <下見用の出力先>] [--only <パスの前方一致>] [--verify-against <git の版>]
 
@@ -19,23 +20,29 @@
 --ours-rev を付けると，MOD 側の元を作業ツリーではなく git の版から読む (例: v2.7.0)．
 取り込んだ後でも同じ結果を作り直せるので，普段はこれを付ける．
 
+古い版のバニラ (--old):
+  MOD のファイルは基準より古いバニラを元にしていることがある．その場合，バニラが後から変えた項目が，
+  3 者を比べるだけでは「MOD が変えた」ように見える．--old で古い版のバニラのフォルダを渡すと，
+  項目ごとに「MOD の値に最も近い版」を基準として使う (ステートは ID で対応させる)．
+    - MOD の値が，どれかの版のバニラと同じ -> MOD は直していない -> 現行バニラの値にする
+    - どの版とも違う                        -> MOD が直した       -> MOD の値にする
+  --keep-old で名前を挙げたキーは，古い版と同じ値でも MOD の値として扱う
+  (例: infrastructure．MOD が最大レベルを古い版と同じ 10 のままにしている)．
+
 次のどれかに当たるファイルは，規則が要るので書き換えない (保留)．
-  conflict   : 値を 1 つしか持てない項目を，MOD とバニラが別の値にした
-  multi      : 値を複数持てる項目 (中核州など) を，MOD とバニラの両方が変えた
+  conflict   : 値を 1 つしか持てない項目を，MOD とバニラが別の値にした (--conflict mod で MOD の値にする)
+  multi      : 値を複数持てる項目 (中核州など) を，MOD とバニラの両方が変えた (--multi merge で足し引きする)
   moved      : MOD が値を入れた州を，バニラが別のステートへ移した
   ownership  : MOD が所有国を変えたステートに，バニラが別の国への譲渡などを足した
-  stale      : MOD が基準バニラより下げた・消した項目がある (--stale hold のとき)
+  stale      : MOD が基準より下げた・消した項目がある (--stale mod で MOD の値，vanilla で現行バニラの値にする)
   provinces  : MOD が州の一覧を変えた
   unsupported: この道具では安全に書き込めない形だった
 
-stale について: MOD のファイルが基準より古いバニラを元にしていると，その後バニラが足した・増やした
-項目が「MOD が消した・下げた」ように見える．MOD の意図かどうかは 3 者だけでは決められないので，
-既定では保留にする．--stale mod は MOD の値を書き込み，--stale vanilla は現行バニラの値を残す．
 数の書き方だけの違い (5 と 5.000) は，変更として扱わない．
 
-書き込んだ結果は，読み直して「3 者から決まるあるべき値」と項目ごとに突き合わせる (verify)．
+書き込んだ結果は，読み直して「あるべき値」と項目ごとに突き合わせる (verify)．
 --verify-against を付けると，マージはせず，いまの MOD のファイルを同じ方法で検査する．
-MOD 側の元は git の版から取る (例: --verify-against v2.7.0)．
+MOD 側の元は git の版から取る (例: --verify-against v2.7.0)．規則の指定は，取り込んだときと同じにする．
 """
 import argparse
 import collections
@@ -61,6 +68,13 @@ PROV_KEY = ((b'state',), b'provinces')
 TRANSFER_KEYS = {b'owner', b'controller', b'transfer_state_to', b'set_state_owner_to', b'set_state_controller_to'}
 NUMBER_RE = re.compile(rb'^([=<>!]*)(-?\d+(?:\.\d+)?)$')
 STALE_MODES = ('hold', 'mod', 'vanilla')
+CONFLICT_MODES = ('hold', 'mod')
+MULTI_MODES = ('hold', 'merge')
+ID_KEY = ((b'state',), b'id')
+# 規則．stale: 下げた・消した項目，conflict: 双方が別の値にした項目，multi: 値を複数持てる項目を双方が変えた，
+# keep_old: 古い版と同じ値でも MOD の値として扱うキーの名前
+Rules = collections.namedtuple('Rules', 'stale conflict multi keep_old')
+Rules.__new__.__defaults__ = ('hold', 'hold', 'hold', ())
 
 
 def canon(v):
@@ -271,29 +285,89 @@ def stale_reason(key, cb, co, slots):
     return 'MOD が消した' if removed and not added else None
 
 
-def resolve(vb, vo, vt, slots=None, stale='hold'):
-    """項目ごとに結果を決める．戻り値は (あるべき値, MOD から書き込む項目, 保留の理由)．
+def distance(a, b):
+    """値の並び 2 つの違いの大きさ (片方にしか無い値の個数)．"""
+    ca, cb = collections.Counter(a), collections.Counter(b)
+    return sum(((ca - cb) + (cb - ca)).values())
 
-    あるべき値    : {(パス, キー): 比べる形の値の並び}．保留の項目は入らない．
-    書き込む項目  : MOD だけが変えた項目の (パス, キー) のリスト．土台 (現行バニラ) へ書き込む．
-    保留の理由    : (種類, 説明, (パス, キー)) のリスト．1 つでもあれば，そのファイルは書き換えない．
-    stale         : 「MOD が下げた・消した」項目の扱い．hold = 保留，mod = MOD の値，vanilla = 現行バニラの値．
+
+def effective_base(pk, o, b, olds):
+    """MOD の値 o に最も近いバニラの値を，基準 b と古い版の中から選ぶ．戻り値は (値の並び, 版の名前)．
+
+    基準を選んだときの名前は None．同点なら基準を，次に olds で先に渡した版を優先する．
+    olds は (版の名前, その版での項目の見え方) の並び．
     """
-    if stale not in STALE_MODES:
-        raise ValueError(stale)
-    exp, todo, issues = {}, [], []
+    best, name, bd = b, None, distance(o, b)
+    for ver, view in olds:
+        c = cvals(view, pk)
+        d = distance(o, c)
+        if d < bd:
+            best, name, bd = c, ver, d
+    return best, name
+
+
+def merge_counts(b, o, t):
+    """値を複数持てる項目の 3 者マージ．値ごとに個数で決める (MOD が変えていなければ現行，変えていれば MOD)．"""
+    cb, co, ct = collections.Counter(b), collections.Counter(o), collections.Counter(t)
+    res = collections.Counter()
+    for x in set(cb) | set(co) | set(ct):
+        n = ct[x] if co[x] == cb[x] else co[x]
+        if n > 0:
+            res[x] = n
+    return sorted(res.elements())
+
+
+def key_name(key):
+    """--keep-old などで使うキーの名前．勝利点は州によらず victory_points．"""
+    return b'victory_points' if VP_RE.match(key) else key
+
+
+def make_rules(rules):
+    r = Rules(**rules)
+    if r.stale not in STALE_MODES or r.conflict not in CONFLICT_MODES or r.multi not in MULTI_MODES:
+        raise ValueError(f'規則の指定が正しくない: {r}')
+    keep = frozenset(k.encode('utf-8') if isinstance(k, str) else k for k in r.keep_old)
+    return r._replace(keep_old=keep)
+
+
+def resolve(vb, vo, vt, slots=None, olds=(), **rules):
+    """項目ごとに結果を決める．戻り値は (あるべき値, 土台に書き込む項目, 保留の理由, MOD が変えた項目の出どころ)．
+
+    あるべき値      : {(パス, キー): 比べる形の値の並び}．保留の項目は入らない．
+    書き込む項目    : 土台 (現行バニラ) の値を，あるべき値に直す必要がある項目の (パス, キー) のリスト．
+    保留の理由      : (種類, 説明, (パス, キー)) のリスト．1 つでもあれば，そのファイルは書き換えない．
+    出どころ        : {(パス, キー): (版の名前か None, 'old' か 'mod')}．MOD の値が基準と違う項目について，
+                      'old' はその版のバニラと同じ値 (MOD は直していない)，'mod' は MOD が直した値．
+    olds            : (版の名前, その版での同じステートの見え方) の並び．新しい版から順に渡す．
+    rules           : Rules の項目 (stale / conflict / multi / keep_old)．
+    """
+    r = make_rules(rules)
+    exp, todo, issues, origin = {}, [], [], {}
     t_provs = set(vt.get(PROV_KEY, []))
+
+    def base_of(pk):
+        """(項目の基準の値, 版の名前)．MOD の値に最も近い版のバニラを基準にする．"""
+        b0, o = cvals(vb, pk), cvals(vo, pk)
+        if o == b0 or not olds or key_name(pk[1]) in r.keep_old:
+            return b0, None
+        return effective_base(pk, o, b0, olds)
+
     mod_owner = None
-    if cvals(vo, OWNER_KEY) != cvals(vb, OWNER_KEY) and len(vo.get(OWNER_KEY, [])) == 1:
+    if cvals(vo, OWNER_KEY) != base_of(OWNER_KEY)[0] and len(vo.get(OWNER_KEY, [])) == 1:
         mod_owner = vo[OWNER_KEY][0].lstrip(b'=')
     for pk in sorted(set(vb) | set(vo) | set(vt)):
         path, key = pk
-        b, o, t = cvals(vb, pk), cvals(vo, pk), cvals(vt, pk)
-        desc = f'{label(pk)}: 基準 {fmt(b)} / MOD {fmt(o)} / 現行 {fmt(t)}'
-        if o == b:                                        # MOD は変えていない: 現行のまま
+        b0, o, t = cvals(vb, pk), cvals(vo, pk), cvals(vt, pk)
+        b, ver = base_of(pk)
+        desc = f'{label(pk)}: 基準 {fmt(b0)} / MOD {fmt(o)} / 現行 {fmt(t)}'
+        if ver is not None:
+            desc += f' / {ver} では {fmt(b)}'
+        if o != b0:
+            origin[pk] = (ver, 'old' if o == b else 'mod')
+        if o == b:                                        # MOD は直していない: 現行のまま
             exp[pk] = t
-            if mod_owner is not None and t != b:
-                added = list((collections.Counter(t) - collections.Counter(b)).elements())
+            if mod_owner is not None and o == b0 and t != b0:
+                added = list((collections.Counter(t) - collections.Counter(b0)).elements())
                 targets = []
                 if key in TRANSFER_KEYS:
                     targets = [v.lstrip(b'=') for v in added]
@@ -312,30 +386,41 @@ def resolve(vb, vo, vt, slots=None, stale='hold'):
         if pv is not None and o and pv not in t_provs:
             issues.append(('moved', desc, pk))
             continue
-        if t != b:
-            issues.append(('multi' if max(len(b), len(o), len(t)) > 1 else 'conflict', desc, pk))
+        if t != b:                                        # MOD もバニラも変えた
+            if max(len(b), len(o), len(t)) > 1:
+                if r.multi == 'hold':
+                    issues.append(('multi', desc, pk))
+                    continue
+                exp[pk] = merge_counts(b, o, t)
+            else:
+                if r.conflict == 'hold':
+                    issues.append(('conflict', desc, pk))
+                    continue
+                exp[pk] = o
+            if exp[pk] != t:
+                todo.append(pk)
             continue
         why = stale_reason(key, b, o, slots)              # ここから先は MOD だけが変えた項目
-        if why and stale == 'hold':
+        if why and r.stale == 'hold':
             issues.append(('stale', f'{desc} ({why})', pk))
             continue
-        if why and stale == 'vanilla':
+        if why and r.stale == 'vanilla':
             exp[pk] = t
             continue
         exp[pk] = o
         todo.append(pk)
-    return {pk: v for pk, v in exp.items() if v}, todo, issues
+    return {pk: v for pk, v in exp.items() if v}, todo, issues, origin
 
 
-def classify(vb, vo, vt, slots=None, stale='hold'):
+def classify(vb, vo, vt, slots=None, olds=(), **rules):
     """規則が要る項目を (種類, 説明) のリストで返す．空なら，そのまま載せ直せる．"""
-    return [(kind, desc) for kind, desc, _ in resolve(vb, vo, vt, slots, stale)[2]]
+    return [(kind, desc) for kind, desc, _ in resolve(vb, vo, vt, slots, olds, **rules)[2]]
 
 
-def verify(base, ours, theirs, out, slots=None, stale='hold'):
+def verify(base, ours, theirs, out, slots=None, olds=(), **rules):
     """書き込んだ結果 out を検査する．問題の説明のリストを返す (空なら問題なし)．引数は BOM を外した中身．"""
     vb, vo, vt, vm = (kv_view(mo.parse_tree(x)) for x in (base, ours, theirs, out))
-    exp, _, issues = resolve(vb, vo, vt, slots, stale)
+    exp, _, issues, _ = resolve(vb, vo, vt, slots, olds, **rules)
     problems = [f'規則が要る項目 ({kind}): {desc}' for kind, desc, _ in issues]
     skip = {pk for _, _, pk in issues}
     for pk in sorted((set(exp) | set(vm)) - skip):
@@ -345,6 +430,43 @@ def verify(base, ours, theirs, out, slots=None, stale='hold'):
     if mo.brace_balance(out) != mo.brace_balance(theirs):
         problems.append(f'括弧の数が土台と違う (土台 {mo.brace_balance(theirs)} / 結果 {mo.brace_balance(out)})')
     return problems
+
+
+def state_id(view):
+    """見え方からステートの ID を取る．無ければ None．"""
+    vals = view.get(ID_KEY, [])
+    m = NUM_RE.match(vals[0].lstrip(b'=')) if len(vals) == 1 else None
+    return int(m.group(0)) if m else None
+
+
+def load_state_views(root):
+    """バニラのフォルダの history/states を全部読み，{ステートの ID: 見え方} にする．"""
+    d = os.path.join(root, 'history', 'states')
+    views = {}
+    for name in sorted(os.listdir(d)):
+        if name.lower().endswith('.txt'):
+            view = kv_view(mo.parse_tree(mo.split_bom(mo.read(os.path.join(d, name)))[1]))
+            sid = state_id(view)
+            if sid is not None and sid not in views:
+                views[sid] = view
+    return views
+
+
+def version_key(name):
+    """フォルダ名 (1.10.8 など) を，版の順に並べるためのキーにする．"""
+    return [int(x) for x in re.findall(r'\d+', name)]
+
+
+def load_old_versions(roots):
+    """古い版のバニラを読む．戻り値は (版の名前, {ステートの ID: 見え方}) の並び (新しい版から)．"""
+    vers = [(os.path.basename(os.path.normpath(r)), load_state_views(r)) for r in roots]
+    return sorted(vers, key=lambda x: version_key(x[0]), reverse=True)
+
+
+def olds_for(versions, view):
+    """あるステートについて，古い版での見え方を集める．その版に無いステートは飛ばす．"""
+    sid = state_id(view)
+    return [(name, views[sid]) for name, views in versions if sid in views]
 
 
 def comment_texts(body):
@@ -539,11 +661,33 @@ def apply_edits(body, edits):
     return b''.join(out)
 
 
-def plan_edits(body, root, vb, vo, ours, tree_o, todo):
-    """todo の項目 (MOD だけが変えたもの) を土台に書き込む編集を作る．(編集, 操作の数, 書き込めない理由)
+def prune(children, path, keep):
+    """mo.parse_tree の木のうち，keep にある項目だけを残す．戻り値は (残した木, 何かを落としたか)．"""
+    out, dropped = [], False
+    for k, op, v in children:
+        if isinstance(v, list) and not _leaf_block(k, v):
+            sub, d = prune(v, path + (mo.fold_key(k),), keep)
+            dropped = dropped or d or not sub
+            if sub:
+                out.append((k, op, sub))
+            continue
+        if isinstance(v, list):
+            pk = (path, b'provinces') if k == b'provinces' else (path, b'victory_points[' + v[0][2] + b']')
+        else:
+            pk = (path, b'<item>' if k is None else k)
+        if pk in keep:
+            out.append((k, op, v))
+        else:
+            dropped = True
+    return out, dropped
 
-    todo の項目は，土台の値が基準と同じ (比べる形で) であることが前提．値は MOD の書き方のまま書く．
-    土台に無いブロックは，MOD のファイル ours から書き方ごと (コメントも) 写す．
+
+def plan_edits(body, root, vb, vt, vo, ours, tree_o, exp, todo):
+    """todo の項目について，土台の値を「あるべき値」exp に直す編集を作る．(編集, 操作の数, 書き込めない理由)
+
+    土台 (現行バニラ) の値は vt にある．足す値は MOD の書き方のまま書く．
+    土台に無いブロックは，MOD のファイル ours から写す．中身が全部 todo なら書き方ごと (コメントも) 写し，
+    一部だけなら，その項目だけで組み立て直す．
     """
     eol = mo.dominant_eol(body)
     edits, ops, unsupported = [], collections.Counter(), []
@@ -575,7 +719,15 @@ def plan_edits(body, root, vb, vo, ours, tree_o, todo):
 
     for pk in todo:
         path, key = pk
-        b, o = vb.get(pk, []), vo.get(pk, [])             # 元の書き方のまま
+        b, o = vt.get(pk, []), vo.get(pk, [])             # 土台の値と MOD の値．元の書き方のまま
+        want = exp.get(pk, [])                            # あるべき値．比べる形
+        spell = collections.defaultdict(list)             # 比べる形 -> MOD での書き方
+        for x in o:
+            spell[canon(x)].append(x)
+
+        def spelled(c):
+            return spell[c].pop() if spell[c] else c
+
         name = label(pk)
         if key in (b'provinces', b'<item>'):
             unsupported.append(f'この形の変更は書き込めない: {name}')
@@ -585,11 +737,11 @@ def plan_edits(body, root, vb, vo, ours, tree_o, todo):
         if m:
             prov = m.group(1)
             nodes = [n for blk in blocks for n in blk.children if is_vp_node(n) and n.children[0].value == prov]
-            if len(b) > 1 or len(o) > 1 or (b and len(nodes) != 1):
+            if len(b) > 1 or len(want) > 1 or (b and len(nodes) != 1):
                 unsupported.append(f'同じ州の勝利点が複数ある: {name}')
-            elif b and o:
+            elif b and want:
                 vtok = nodes[0].children[1].vtok
-                edits.append((vtok.start, vtok.end, o[0]))
+                edits.append((vtok.start, vtok.end, spelled(want[0])))
                 ops['勝利点の変更'] += 1
             elif b:
                 deleted.add(id(nodes[0]))
@@ -598,22 +750,19 @@ def plan_edits(body, root, vb, vo, ours, tree_o, todo):
             else:
                 blk = need_block(path)
                 if blk is not None:
-                    vp_inserts.append((blk, prov, o[0]))
+                    vp_inserts.append((blk, prov, spelled(want[0])))
                     ops['勝利点の追加'] += 1
             continue
-        cb, co = collections.Counter(canon(x) for x in b), collections.Counter(canon(x) for x in o)
+        cb, co = collections.Counter(canon(x) for x in b), collections.Counter(want)
         removed = sorted((cb - co).elements())            # 比べる形
         added = sorted((co - cb).elements())
-        spell = collections.defaultdict(list)             # 比べる形 -> MOD での書き方
-        for x in o:
-            spell[canon(x)].append(x)
         cands = [n for blk in blocks for n in blk.children if n.key == key and n.children is None]
 
         def pick(old):
             return [n for n in cands if canon(n.op + n.value) == old and id(n) not in deleted and id(n) not in replaced]
 
         while removed and added:                          # 1 つ消して 1 つ足す = その場で値を置き換える
-            old, new = removed.pop(0), spell[added.pop(0)].pop()
+            old, new = removed.pop(0), spelled(added.pop(0))
             nodes = pick(old)
             op_new, val_new = split_op(new)
             if not nodes or nodes[0].vtok is None or op_new != nodes[0].op or not val_new:
@@ -631,7 +780,7 @@ def plan_edits(body, root, vb, vo, ours, tree_o, todo):
             del_nodes.append(nodes[-1])
             ops['行の削除'] += 1
         for c in added:
-            new = spell[c].pop()
+            new = spelled(c)
             if not split_op(new)[1]:
                 unsupported.append(f'値の無い行は足せない: {name}')
                 continue
@@ -675,34 +824,39 @@ def plan_edits(body, root, vb, vo, ours, tree_o, todo):
         srcs = find_blocks(parse_cst(ours), missing)
         if len(srcs) != len(subs):                        # 2 つの読み方で数が合わなければ，組み立て直す
             srcs = [None] * len(subs)
-        for st, src in zip(subs, srcs):
-            pos, text = make_insert(body, parent, anchor, st, eol, block_lines(ours, src) if src is not None else None)
+        keep = set(todo)
+        for (k, op, v), src in zip(subs, srcs):
+            kept, dropped = prune(v, missing, keep)
+            if not kept:
+                continue                                  # このブロックには書き込む項目が無い
+            lines = block_lines(ours, src) if src is not None and not dropped else None
+            pos, text = make_insert(body, parent, anchor, (k, op, kept), eol, lines)
             edits.append((pos, pos, text))
             ops['ブロックの追加'] += 1
     return edits, ops, unsupported
 
 
-def merge_state(base_raw, ours_raw, theirs_raw, slots=None, stale='hold'):
-    """1 本を載せ直す．out が None なら書き換えない (issues に理由)．"""
+def merge_state(base_raw, ours_raw, theirs_raw, slots=None, olds=(), **rules):
+    """1 本を載せ直す．out が None なら書き換えない (issues に理由)．olds と rules は resolve と同じ．"""
     base = mo.split_bom(base_raw)[1]
     ours = mo.split_bom(ours_raw)[1]
     bom, theirs = mo.split_bom(theirs_raw)
     tree_o, tree_t = mo.parse_tree(ours), mo.parse_tree(theirs)
     vb, vo, vt = kv_view(mo.parse_tree(base)), kv_view(tree_o), kv_view(tree_t)
-    _, todo, issues = resolve(vb, vo, vt, slots, stale)
+    exp, todo, issues, _ = resolve(vb, vo, vt, slots, olds, **rules)
     if issues:
         return Result(None, [(k, d) for k, d, _ in issues], [], collections.Counter())
     root = parse_cst(theirs)
     if cst_as_tree(root) != tree_t:
         return Result(None, [('unsupported', '土台の解析結果が 2 つの方法で一致しない')], [], collections.Counter())
-    edits, ops, unsupported = plan_edits(theirs, root, vb, vo, ours, tree_o, todo)
+    edits, ops, unsupported = plan_edits(theirs, root, vb, vt, vo, ours, tree_o, exp, todo)
     if unsupported:
         return Result(None, [('unsupported', u) for u in unsupported], [], ops)
     try:
         out = apply_edits(theirs, edits)
     except EditOverlap as e:
         return Result(None, [('unsupported', str(e))], [], ops)
-    return Result((mo.BOM if bom else b'') + out, [], verify(base, ours, theirs, out, slots, stale), ops)
+    return Result((mo.BOM if bom else b'') + out, [], verify(base, ours, theirs, out, slots, olds, **rules), ops)
 
 
 # ---------------------------------------------------------------- 実行
@@ -715,7 +869,11 @@ def main():
     ap.add_argument('tsv')
     ap.add_argument('--bucket', default='2c')
     ap.add_argument('--ours-rev', metavar='REV')
+    ap.add_argument('--old', action='append', default=[], metavar='ROOT')
+    ap.add_argument('--keep-old', default='', metavar='KEYS')
     ap.add_argument('--stale', choices=STALE_MODES, default='hold')
+    ap.add_argument('--conflict', choices=CONFLICT_MODES, default='hold')
+    ap.add_argument('--multi', choices=MULTI_MODES, default='hold')
     ap.add_argument('--apply', action='store_true')
     ap.add_argument('--overwrite', action='store_true')
     ap.add_argument('--report')
@@ -742,6 +900,8 @@ def main():
             rows.append(r)
 
     slots = load_category_slots(a.theirs, a.mod)
+    versions = load_old_versions(a.old)
+    rules = dict(stale=a.stale, conflict=a.conflict, multi=a.multi, keep_old=tuple(k for k in a.keep_old.split(',') if k))
     rev = a.verify_against or a.ours_rev
     stat = collections.Counter()
     kinds = collections.Counter()
@@ -765,19 +925,20 @@ def main():
             rec['status'] = 'missing'
             stat[f'{rev} に無い'] += 1
             continue
+        olds = olds_for(versions, kv_view(mo.parse_tree(mo.split_bom(ours_raw)[1]))) if versions else ()
         if a.verify_against:
             if ours_raw == work_raw:
                 rec['status'] = 'untouched'
                 stat['まだ取り込んでいない'] += 1
             else:
-                probs = verify(*(mo.split_bom(x)[1] for x in (base_raw, ours_raw, theirs_raw, work_raw)), slots, a.stale)
+                probs = verify(*(mo.split_bom(x)[1] for x in (base_raw, ours_raw, theirs_raw, work_raw)), slots, olds, **rules)
                 rec['status'] = 'ng' if probs else 'ok'
                 rec['note'] = f'{len(probs)} 件' if probs else ''
                 stat['検査に引っかかった' if probs else '検査を通った'] += 1
                 if probs:
                     details.append((rel, probs))
             continue
-        res = merge_state(base_raw, ours_raw, theirs_raw, slots, a.stale)
+        res = merge_state(base_raw, ours_raw, theirs_raw, slots, olds, **rules)
         rec['ops'] = ' '.join(f'{k}:{v}' for k, v in sorted(res.ops.items()))
         if res.out is None:
             ks = collections.Counter(k for k, _ in res.issues)
@@ -842,7 +1003,9 @@ def main():
     else:
         what = ' (書き換えあり)' if a.apply else ' (試算のみ)'
     src = f'，MOD の元は {rev}' if rev else ''
-    print(f'対象 {len(rows)} 本{what}{src}，下げた・消した項目の扱い: {a.stale}')
+    print(f'対象 {len(rows)} 本{what}{src}')
+    print(f'規則: stale={a.stale} conflict={a.conflict} multi={a.multi} keep-old={a.keep_old or "(なし)"}'
+          f' / 古い版: {", ".join(n for n, _ in versions) or "(なし)"}')
     for k, v in sorted(stat.items()):
         print(f'  {v:5d}  {k}')
     if kinds:
