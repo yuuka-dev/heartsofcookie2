@@ -1,0 +1,508 @@
+# -*- coding: utf-8 -*-
+"""merge_states.py の検査．実行: python -I tools/tests/test_merge_states.py"""
+import os
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import merge_overrides as mo  # noqa: E402
+import merge_states as ms  # noqa: E402
+
+BOM = b'\xef\xbb\xbf'
+
+BASE = b'''state={
+	id=1
+	name="STATE_1"
+	manpower = 1000
+	state_category = town
+	resources={
+		oil=5 # was: 4
+	}
+	history={
+		owner = AAA
+		add_core_of = AAA
+		victory_points = { 10 5 } # Capital
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			20 = {
+				naval_base = 1
+			}
+		}
+	}
+	provinces={
+		10 20 30
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.0
+}
+'''
+
+# 現行バニラ: 州 40 を足し，石炭を足し，DLC 条件のブロックを足した．書式も少し違う
+THEIRS = b'''state = {
+	id = 1
+	name = "STATE_1"
+	manpower = 1000
+	state_category = town
+	resources = {
+		oil = 5 # was: 4
+		coal = 7
+	}
+	history = {
+		owner = AAA
+		add_core_of = AAA
+		victory_points = { 10 5 } # Capital
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			20 = {
+				naval_base = 1
+			}
+		}
+		1939.1.1 = {
+			IF = {
+				limit = { has_dlc = "X" }
+				add_core_of = CCC
+			}
+		}
+	}
+	provinces = {
+		10 20 30 40
+	}
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0
+}
+'''
+
+
+def view(body):
+    return ms.kv_view(mo.parse_tree(body))
+
+
+SLOTS = {b'rural': 2, b'town': 4, b'city': 6}
+
+
+def merged(ours, base=BASE, theirs=THEIRS, **kw):
+    return ms.merge_state(base, ours, theirs, **kw)
+
+
+class Scanner(unittest.TestCase):
+    def test_tokens_have_exact_spans(self):
+        src = b'a = { b="x } # y" # c = 1\n  d >= 3 }\n'
+        toks = ms.scan(src)
+        self.assertEqual([t.text for t in toks], [b'a', b'=', b'{', b'b', b'=', b'"x } # y"', b'd', b'>=', b'3', b'}'])
+        for t in toks:
+            self.assertEqual(src[t.start:t.end], t.text)
+
+    def test_cst_matches_parse_tree(self):
+        samples = [BASE, THEIRS, b'', b'}\na = { b = 1\n', b'a = \n}\n= b\nc =', b'color = rgb { 1 2 3 }\nx = y\n{ 1 2 }\n',
+                   b'a = { IF = { limit = { NOT = { x = 1 } } } v < 3 "q" }\n', b'a="unterminated\nb=1\n']
+        for s in samples:
+            self.assertEqual(ms.cst_as_tree(ms.parse_cst(s)), mo.parse_tree(s), s)
+
+    def test_block_spans(self):
+        src = b'a = {\n\tb = 1\n}\nc = 2\n'
+        root = ms.parse_cst(src)
+        a = root.children[0]
+        self.assertEqual(src[a.start:a.end], b'a = {\n\tb = 1\n}')
+        self.assertEqual(src[a.open:a.open + 1], b'{')
+        self.assertEqual(src[a.close:a.close + 1], b'}')
+        b = a.children[0]
+        self.assertEqual(src[b.start:b.end], b'b = 1')
+        self.assertEqual(src[b.vtok.start:b.vtok.end], b'1')
+
+
+class View(unittest.TestCase):
+    def test_victory_points_and_provinces(self):
+        v = view(BASE)
+        self.assertEqual(v[((b'state', b'history'), b'victory_points[10]')], [b'5'])
+        self.assertEqual(sorted(v[((b'state',), b'provinces')]), [b'10', b'20', b'30'])
+        self.assertEqual(v[((b'state', b'history', b'buildings', b'20'), b'naval_base')], [b'=1'])
+
+    def test_keyword_case_is_folded(self):
+        v = view(THEIRS)
+        self.assertEqual(v[((b'state', b'history', b'1939.1.1', b'if'), b'add_core_of')], [b'=CCC'])
+
+
+class Classify(unittest.TestCase):
+    def issues(self, ours, base=BASE, theirs=THEIRS, **kw):
+        return [k for k, _ in ms.classify(view(base), view(ours), view(theirs), **kw)]
+
+    def test_one_sided_changes_are_clean(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000').replace(b'owner = AAA', b'owner = BBB')
+        self.assertEqual(self.issues(ours), [])
+
+    def test_scalar_conflict(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000')
+        theirs = THEIRS.replace(b'manpower = 1000', b'manpower = 800')
+        self.assertEqual(self.issues(ours, theirs=theirs), ['conflict'])
+
+    def test_same_change_on_both_sides_is_clean(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000')
+        theirs = THEIRS.replace(b'manpower = 1000', b'manpower = 5000')
+        self.assertEqual(self.issues(ours, theirs=theirs), [])
+
+    def test_multi_valued_changed_on_both_sides(self):
+        ours = BASE.replace(b'add_core_of = AAA', b'add_core_of = BBB')
+        theirs = THEIRS.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = AAA\n\t\tadd_core_of = DDD\n')
+        self.assertEqual(self.issues(ours, theirs=theirs), ['multi'])
+
+    def test_moved_province(self):
+        # MOD が州 30 の勝利点を足したが，現行では州 30 が別のステートへ移っている
+        ours = BASE.replace(b'victory_points = { 10 5 } # Capital', b'victory_points = { 10 5 }\n\t\tvictory_points = { 30 3 }')
+        theirs = THEIRS.replace(b'10 20 30 40', b'10 20 40')
+        self.assertEqual(self.issues(ours, theirs=theirs), ['moved'])
+        self.assertEqual(self.issues(ours), [])          # 州 30 が残っていれば問題なし
+
+    def test_moved_province_building(self):
+        ours = BASE.replace(b'naval_base = 1', b'naval_base = 5')
+        theirs = THEIRS.replace(b'10 20 30 40', b'10 30 40').replace(b'\t\t\t20 = {\n\t\t\t\tnaval_base = 1\n\t\t\t}\n', b'')
+        self.assertIn('moved', self.issues(ours, theirs=theirs))
+
+    def test_ownership_clash(self):
+        ours = BASE.replace(b'owner = AAA', b'owner = BBB')
+        theirs = THEIRS.replace(b'add_core_of = CCC', b'ZZZ = { transfer_state = PREV }')
+        self.assertEqual(self.issues(ours, theirs=theirs), ['ownership'])
+
+    def test_transfer_to_the_same_owner_is_not_a_clash(self):
+        ours = BASE.replace(b'owner = AAA', b'owner = BBB')
+        theirs = THEIRS.replace(b'add_core_of = CCC', b'transfer_state_to = BBB')
+        self.assertEqual(self.issues(ours, theirs=theirs), [])
+        theirs = THEIRS.replace(b'add_core_of = CCC', b'BBB = { transfer_state = PREV }')
+        self.assertEqual(self.issues(ours, theirs=theirs), [])
+
+    def test_transfer_without_owner_change_is_clean(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000')
+        theirs = THEIRS.replace(b'add_core_of = CCC', b'transfer_state_to = ZZZ')
+        self.assertEqual(self.issues(ours, theirs=theirs), [])
+
+    def test_mod_changing_provinces(self):
+        ours = BASE.replace(b'10 20 30', b'10 20')
+        self.assertEqual(self.issues(ours), ['provinces'])
+
+
+class Merge(unittest.TestCase):
+    def check(self, ours, expected, base=BASE, theirs=THEIRS, **kw):
+        r = merged(ours, base, theirs, **kw)
+        self.assertEqual(r.issues, [])
+        self.assertEqual(r.problems, [])
+        self.assertEqual(r.out, expected)
+        return r
+
+    def test_no_mod_change_returns_canvas_exactly(self):
+        self.check(BASE, THEIRS)
+
+    def test_value_replace_keeps_everything_else(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000').replace(b'oil=5', b'oil=50')
+        self.check(ours, THEIRS.replace(b'manpower = 1000', b'manpower = 5000').replace(b'oil = 5 # was: 4', b'oil = 50 # was: 4'))
+
+    def test_quoted_value_replace(self):
+        ours = BASE.replace(b'name="STATE_1"', b'name="MY STATE"')
+        self.check(ours, THEIRS.replace(b'name = "STATE_1"', b'name = "MY STATE"'))
+
+    def test_insert_scalar_after_last_scalar_sibling(self):
+        ours = BASE.replace(b'industrial_complex = 1\n', b'industrial_complex = 1\n\t\t\tarms_factory = 4\n')
+        self.check(ours, THEIRS.replace(b'\t\t\tindustrial_complex = 1\n', b'\t\t\tindustrial_complex = 1\n\t\t\tarms_factory = 4\n'))
+
+    def test_insert_into_resources_block(self):
+        ours = BASE.replace(b'oil=5 # was: 4\n', b'oil=5 # was: 4\n\t\tsteel=10\n')
+        self.check(ours, THEIRS.replace(b'\t\tcoal = 7\n', b'\t\tcoal = 7\n\t\tsteel = 10\n'))
+
+    def test_insert_into_one_line_and_empty_blocks(self):
+        base = b'state={\n\tid=1\n\tresources={ oil=5 }\n\tprovinces={ 1 }\n}\n'
+        ours = b'state={\n\tid=1\n\tresources={ oil=5 steel=10 }\n\tprovinces={ 1 }\n}\n'
+        theirs = b'state = {\n\tid = 1\n\tresources = { oil = 5 }\n\tprovinces = { 1 2 }\n}\n'
+        self.check(ours, b'state = {\n\tid = 1\n\tresources = { oil = 5 steel = 10 }\n\tprovinces = { 1 2 }\n}\n', base, theirs)
+        base2, ours2 = base.replace(b'{ oil=5 }', b'{}'), ours.replace(b'{ oil=5 steel=10 }', b'{ steel=10 }')
+        self.check(ours2, b'state = {\n\tid = 1\n\tresources = { steel = 10 }\n\tprovinces = { 1 2 }\n}\n',
+                   base2, theirs.replace(b'{ oil = 5 }', b'{}'))
+        self.check(ours2, b'state = {\n\tid = 1\n\tresources = {\n\t\tsteel = 10\n\t}\n\tprovinces = { 1 2 }\n}\n',
+                   base2, theirs.replace(b'{ oil = 5 }', b'{\n\t}'))
+
+    def test_delete_whole_line_with_comment(self):
+        ours = BASE.replace(b'\t\tvictory_points = { 10 5 } # Capital\n', b'').replace(b'\tlocal_supplies=0.0\n', b'')
+        self.check(ours, THEIRS.replace(b'\t\tvictory_points = { 10 5 } # Capital\n', b'').replace(b'\tlocal_supplies = 0.0\n', b''),
+                   stale='mod')
+
+    def test_delete_inside_one_line_block(self):
+        base = b'state={\n\tid=1\n\tresources={ oil=5 steel=3 }\n\tprovinces={ 1 }\n}\n'
+        ours = b'state={\n\tid=1\n\tresources={ steel=3 }\n\tprovinces={ 1 }\n}\n'
+        theirs = b'state = {\n\tid = 1\n\tresources = { oil = 5 steel = 3 coal = 1 }\n\tprovinces = { 1 }\n}\n'
+        self.check(ours, b'state = {\n\tid = 1\n\tresources = { steel = 3 coal = 1 }\n\tprovinces = { 1 }\n}\n', base, theirs,
+                   stale='mod')
+
+    def test_delete_multi_line_statement(self):
+        base = b'state={\n\tid=1\n\thistory={\n\t\towner = A\n\t\tvictory_points = {\n\t\t\t5 1 # x\n\t\t}\n\t}\n\tprovinces={ 5 }\n}\n'
+        ours = base.replace(b'\t\tvictory_points = {\n\t\t\t5 1 # x\n\t\t}\n', b'')
+        theirs = base.replace(b'provinces={ 5 }', b'provinces={ 5 6 }')
+        self.check(ours, theirs.replace(b'\t\tvictory_points = {\n\t\t\t5 1 # x\n\t\t}\n', b''), base, theirs, stale='mod')
+
+    def test_victory_points_change_and_add(self):
+        ours = BASE.replace(b'victory_points = { 10 5 } # Capital', b'victory_points = { 10 20 }\n\t\tvictory_points = { 30 3 }')
+        self.check(ours, THEIRS.replace(b'\t\tvictory_points = { 10 5 } # Capital\n',
+                                        b'\t\tvictory_points = { 10 20 } # Capital\n\t\tvictory_points = { 30 3 }\n'))
+
+    def test_core_replace_add_remove(self):
+        # 1 つ消して 1 つ足す = その場で置き換え．さらに 1 つ足す = 同じキーの最後の行の後ろ
+        ours = BASE.replace(b'add_core_of = AAA', b'add_core_of = BBB\n\t\tadd_core_of = EEE')
+        r = merged(ours)
+        self.assertEqual(r.issues, [])
+        self.assertEqual(r.problems, [])
+        self.assertIn(b'\t\tadd_core_of = BBB\n\t\tadd_core_of = EEE\n\t\tvictory_points', r.out)
+        self.assertNotIn(b'add_core_of = AAA', r.out)
+        self.assertIn(b'add_core_of = CCC', r.out)          # バニラが足した分は残る
+        ours = BASE.replace(b'\t\tadd_core_of = AAA\n', b'')
+        self.check(ours, THEIRS.replace(b'\t\tadd_core_of = AAA\n', b''), stale='mod')
+
+    def test_new_block_is_created_from_mod(self):
+        base = b'state={\n\tid=1\n\tmanpower=10\n\thistory={\n\t\towner = A\n\t}\n\tprovinces={ 5 }\n}\n'
+        ours = base.replace(b'\tmanpower=10\n', b'\tmanpower=10\n\tresources={\n\t\tsteel=4\n\t\toil=2\n\t}\n')
+        theirs = b'state = {\r\n\tid = 1\r\n\tmanpower = 10\r\n\thistory = {\r\n\t\towner = A\r\n\t}\r\n\tprovinces = { 5 6 }\r\n}\r\n'
+        r = merged(ours, base, theirs)
+        self.assertEqual(r.issues, [])
+        self.assertEqual(r.problems, [])
+        self.assertIn(b'\tprovinces = { 5 6 }\r\n\tresources={\r\n\t\tsteel=4\r\n\t\toil=2\r\n\t}\r\n}', r.out)   # MOD の書き方のまま
+        self.assertEqual(r.out.count(b'\n'), r.out.count(b'\r\n'))      # 足した行も土台の改行コード
+
+    def test_new_block_keeps_mod_comments_and_blank_lines(self):
+        base = b'state={\n  id=1\n  manpower=10\n  provinces={ 5 }\n}\n'
+        block = b'  resources={\r\n    steel= 4\t\t# \xe9\x8b\xbc\xe9\x89\x84\r\n\r\n    oil=2   \r\n  } # end\r\n'
+        ours = base.replace(b'\n', b'\r\n').replace(b'  manpower=10\r\n', b'  manpower=10\r\n' + block)
+        theirs = b'state = {\n\tid = 1\n\tmanpower = 10\n\tprovinces = { 5 6 }\n}\n'
+        r = merged(ours, base, theirs)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, b'state = {\n\tid = 1\n\tmanpower = 10\n\tprovinces = { 5 6 }\n'
+                                b'\tresources={\n\t  steel= 4\t\t# \xe9\x8b\xbc\xe9\x89\x84\n\n\t  oil=2\n\t} # end\n}\n')
+        self.assertEqual(ms.lost_comments(base, ours, r.out), [])
+
+    def test_new_block_written_on_one_line_in_mod(self):
+        base = b'state={\n\tid=1\n\tmanpower=10\n\tprovinces={ 5 }\n}\n'
+        ours = base.replace(b'\tmanpower=10\n', b'\tmanpower=10 resources={ steel=4 } # x\n')
+        theirs = b'state = {\n\tid = 1\n\tmanpower = 10\n\tprovinces = { 5 6 }\n}\n'
+        r = merged(ours, base, theirs)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, theirs.replace(b'\tprovinces = { 5 6 }\n', b'\tprovinces = { 5 6 }\n\tresources = {\n\t\tsteel = 4\n\t}\n'))
+
+    def test_new_nested_block_under_existing_parent(self):
+        ours = BASE.replace(b'\t\t\t20 = {\n\t\t\t\tnaval_base = 1\n\t\t\t}\n',
+                            b'\t\t\t20 = {\n\t\t\t\tnaval_base = 1\n\t\t\t}\n\t\t\t30 = {\n\t\t\t\tnaval_base = 3\n\t\t\t\tbunker = 2\n\t\t\t}\n')
+        self.check(ours, THEIRS.replace(b'\t\t\t20 = {\n\t\t\t\tnaval_base = 1\n\t\t\t}\n',
+                                        b'\t\t\t20 = {\n\t\t\t\tnaval_base = 1\n\t\t\t}\n\t\t\t30 = {\n\t\t\t\tnaval_base = 3\n\t\t\t\tbunker = 2\n\t\t\t}\n'))
+
+    def test_change_inside_keyword_block_with_other_case(self):
+        base = BASE.replace(b'\t}\n\tprovinces', b'\t\t1939.1.1 = {\n\t\t\tif = {\n\t\t\t\tlimit = { has_dlc = "X" }\n\t\t\t\tadd_core_of = CCC\n\t\t\t}\n\t\t}\n\t}\n\tprovinces')
+        ours = base.replace(b'add_core_of = CCC', b'add_core_of = QQQ')
+        self.check(ours, THEIRS.replace(b'add_core_of = CCC', b'add_core_of = QQQ'), base)
+
+    def test_bom_and_eol_follow_canvas(self):
+        theirs = BOM + THEIRS.replace(b'\n', b'\r\n')
+        ours = BOM + BASE.replace(b'manpower = 1000', b'manpower = 5000').replace(b'industrial_complex = 1\n', b'industrial_complex = 1\n\t\t\tarms_factory = 4\n')
+        r = merged(ours, BASE, theirs)
+        self.assertEqual(r.issues, [])
+        self.assertEqual(r.out, BOM + THEIRS.replace(b'manpower = 1000', b'manpower = 5000')
+                         .replace(b'\t\t\tindustrial_complex = 1\n', b'\t\t\tindustrial_complex = 1\n\t\t\tarms_factory = 4\n').replace(b'\n', b'\r\n'))
+        r = merged(BOM + BASE.replace(b'manpower = 1000', b'manpower = 5000'), BOM + BASE, THEIRS)   # 土台に BOM が無ければ付けない
+        self.assertFalse(r.out.startswith(BOM))
+
+    def test_insert_at_end_of_file_without_newline(self):
+        base = b'state={\n\tid=1\n\tprovinces={ 5 }\n}'
+        ours = b'state={\n\tid=1\n\tmanpower=3\n\tprovinces={ 5 }\n}'
+        theirs = b'state = {\n\tid = 1\n\tprovinces = { 5 6 }\n}'
+        self.check(ours, b'state = {\n\tid = 1\n\tmanpower = 3\n\tprovinces = { 5 6 }\n}', base, theirs)
+
+    def test_same_change_on_both_sides_is_noop(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000')
+        theirs = THEIRS.replace(b'manpower = 1000', b'manpower = 5000')
+        self.check(ours, theirs, BASE, theirs)
+
+    def test_issue_blocks_output(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000')
+        theirs = THEIRS.replace(b'manpower = 1000', b'manpower = 800')
+        r = merged(ours, BASE, theirs)
+        self.assertIsNone(r.out)
+        self.assertEqual([k for k, _ in r.issues], ['conflict'])
+
+    def test_ambiguous_duplicate_block_is_not_edited(self):
+        theirs = THEIRS.replace(b'\t\t1939.1.1 = {', b'\t\tbuildings = {\n\t\t\tair_base = 1\n\t\t}\n\t\t1939.1.1 = {')
+        ours = BASE.replace(b'industrial_complex = 1\n', b'industrial_complex = 1\n\t\t\tarms_factory = 4\n')
+        r = merged(ours, BASE, theirs)
+        self.assertIsNone(r.out)
+        self.assertEqual([k for k, _ in r.issues], ['unsupported'])
+
+    def test_operator_change_is_not_edited(self):
+        base = BASE.replace(b'local_supplies=0.0', b'local_supplies=0.0\n\tx > 1')
+        ours = base.replace(b'x > 1', b'x < 1')
+        theirs = THEIRS.replace(b'local_supplies = 0.0', b'local_supplies = 0.0\n\tx > 1')
+        r = merged(ours, base, theirs)
+        # 値 (演算子込み) が変わった扱いになる．演算子が違う置き換えはしない
+        self.assertIsNone(r.out)
+        self.assertEqual([k for k, _ in r.issues], ['unsupported'])
+
+    def test_result_view_equals_expected_view(self):
+        ours = (BASE.replace(b'manpower = 1000', b'manpower = 5000').replace(b'state_category = town', b'state_category = megalopolis')
+                .replace(b'owner = AAA', b'owner = BBB').replace(b'infrastructure = 3', b'infrastructure = 8')
+                .replace(b'naval_base = 1', b'naval_base = 5').replace(b'\tbuildings_max_level_factor=1.000\n', b'')
+                .replace(b'oil=5 # was: 4\n', b'oil=50\n\t\tsteel=10\n'))
+        r = merged(ours, stale='mod')
+        self.assertEqual(r.issues, [])
+        self.assertEqual(r.problems, [])
+        got = view(r.out)
+        self.assertEqual(got[((b'state',), b'manpower')], [b'=5000'])
+        self.assertEqual(got[((b'state', b'resources'), b'coal')], [b'=7'])            # バニラの追加
+        self.assertEqual(got[((b'state', b'resources'), b'steel')], [b'=10'])          # MOD の追加
+        self.assertEqual(sorted(got[((b'state',), b'provinces')]), [b'10', b'20', b'30', b'40'])
+        self.assertNotIn(((b'state',), b'buildings_max_level_factor'), got)
+        self.assertEqual(mo.brace_balance(r.out), 0)
+
+
+class Canon(unittest.TestCase):
+    def test_numbers_are_compared_by_value(self):
+        self.assertEqual(ms.canon(b'=0.000'), ms.canon(b'=0.0'))
+        self.assertEqual(ms.canon(b'=16.000'), b'=16')
+        self.assertEqual(ms.canon(b'=1.50'), b'=1.5')
+        self.assertEqual(ms.canon(b'=1000'), b'=1000')
+        self.assertEqual(ms.canon(b'=-0.0'), b'=0')
+        self.assertEqual(ms.canon(b'<3.0'), b'<3')
+        self.assertEqual(ms.canon(b'5'), b'5')
+        self.assertEqual(ms.canon(b'=-2.50'), b'=-2.5')
+
+    def test_other_values_are_left_alone(self):
+        for v in (b'="1.0"', b'=1939.1.1', b'=yes', b'=AAA', b'=', b'=1.', b'=.5', b'=1e3'):
+            self.assertEqual(ms.canon(v), v)
+
+
+class Stale(unittest.TestCase):
+    """MOD がバニラより下げた・消した項目は，古いままなだけかもしれないので，勝手に書き込まない．"""
+
+    def issues(self, ours, base=BASE, theirs=THEIRS, **kw):
+        return [k for k, _ in ms.classify(view(base), view(ours), view(theirs), **kw)]
+
+    def test_number_format_only_is_not_a_change(self):
+        ours = BASE.replace(b'buildings_max_level_factor=1.000', b'buildings_max_level_factor=1.0').replace(b'oil=5 ', b'oil=5.000 ')
+        r = merged(ours)
+        self.assertEqual(r.issues, [])
+        self.assertEqual(r.out, THEIRS)
+        self.assertEqual(sum(r.ops.values()), 0)
+
+    def test_number_format_only_does_not_conflict(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 1000.0')
+        theirs = THEIRS.replace(b'manpower = 1000', b'manpower = 800')
+        r = merged(ours, theirs=theirs)
+        self.assertEqual(r.issues, [])
+        self.assertEqual(r.out, theirs)
+
+    def test_written_value_keeps_mod_spelling(self):
+        ours = BASE.replace(b'local_supplies=0.0', b'local_supplies=2.50')
+        r = merged(ours)
+        self.assertEqual(r.out, THEIRS.replace(b'local_supplies = 0.0', b'local_supplies = 2.50'))
+
+    def test_lowered_value_is_held(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 500')
+        self.assertEqual(self.issues(ours), ['stale'])
+        self.assertIsNone(merged(ours).out)
+        self.assertEqual(merged(ours, stale='mod').out, THEIRS.replace(b'manpower = 1000', b'manpower = 500'))
+        r = merged(ours, stale='vanilla')
+        self.assertEqual((r.issues, r.problems, r.out), ([], [], THEIRS))
+
+    def test_raised_value_is_not_held(self):
+        self.assertEqual(self.issues(BASE.replace(b'manpower = 1000', b'manpower = 1001')), [])
+        self.assertEqual(self.issues(BASE.replace(b'infrastructure = 3', b'infrastructure = 3.5')), [])
+
+    def test_lowered_victory_points_are_held(self):
+        ours = BASE.replace(b'victory_points = { 10 5 }', b'victory_points = { 10 1 }')
+        self.assertEqual(self.issues(ours), ['stale'])
+        self.assertEqual(self.issues(BASE.replace(b'victory_points = { 10 5 }', b'victory_points = { 10 6 }')), [])
+
+    def test_removed_item_is_held(self):
+        for old in (b'\tlocal_supplies=0.0\n', b'\t\tvictory_points = { 10 5 } # Capital\n', b'\t\tadd_core_of = AAA\n',
+                    b'\t\t\t20 = {\n\t\t\t\tnaval_base = 1\n\t\t\t}\n'):
+            ours = BASE.replace(old, b'')
+            self.assertNotEqual(ours, BASE)
+            self.assertEqual(self.issues(ours), ['stale'], old)
+            r = merged(ours, stale='vanilla')
+            self.assertEqual((r.issues, r.problems, r.out), ([], [], THEIRS), old)
+
+    def test_partial_removal_of_multi_valued_is_held(self):
+        base = BASE.replace(b'add_core_of = AAA', b'add_core_of = AAA\n\t\tadd_core_of = BBB')
+        theirs = THEIRS.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = AAA\n\t\tadd_core_of = BBB\n')
+        ours = base.replace(b'\t\tadd_core_of = BBB\n', b'')
+        self.assertEqual(self.issues(ours, base, theirs), ['stale'])
+
+    def test_replacement_and_addition_are_not_held(self):
+        self.assertEqual(self.issues(BASE.replace(b'add_core_of = AAA', b'add_core_of = BBB')), [])
+        self.assertEqual(self.issues(BASE.replace(b'owner = AAA', b'owner = BBB')), [])
+        self.assertEqual(self.issues(BASE.replace(b'add_core_of = AAA', b'add_core_of = AAA\n\t\tadd_core_of = BBB')), [])
+
+    def test_removal_also_done_by_vanilla_is_not_held(self):
+        ours = BASE.replace(b'\tlocal_supplies=0.0\n', b'')
+        theirs = THEIRS.replace(b'\tlocal_supplies = 0.0\n', b'')
+        r = merged(ours, theirs=theirs)
+        self.assertEqual((r.issues, r.out), ([], theirs))
+
+    def test_lower_category_is_held_when_slots_are_known(self):
+        down = BASE.replace(b'state_category = town', b'state_category = rural')
+        up = BASE.replace(b'state_category = town', b'state_category = city')
+        other = BASE.replace(b'state_category = town', b'state_category = my_own')
+        self.assertEqual(self.issues(down, slots=SLOTS), ['stale'])
+        self.assertEqual(self.issues(up, slots=SLOTS), [])
+        self.assertEqual(self.issues(other, slots=SLOTS), [])      # 枠の分からない区分は MOD の変更として扱う
+        self.assertEqual(self.issues(down), [])                    # 枠の表が無ければ向きは分からない
+
+    def test_stale_item_does_not_hide_other_changes(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 500').replace(b'infrastructure = 3', b'infrastructure = 8')
+        r = merged(ours, stale='vanilla')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, THEIRS.replace(b'infrastructure = 3', b'infrastructure = 8'))
+
+    def test_verify_follows_the_same_rule(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 500')
+        lowered = THEIRS.replace(b'manpower = 1000', b'manpower = 500')
+        self.assertEqual(ms.verify(BASE, ours, THEIRS, THEIRS, stale='vanilla'), [])
+        self.assertTrue(ms.verify(BASE, ours, THEIRS, lowered, stale='vanilla'))
+        self.assertEqual(ms.verify(BASE, ours, THEIRS, lowered, stale='mod'), [])
+        self.assertTrue(ms.verify(BASE, ours, THEIRS, THEIRS, stale='mod'))
+        self.assertTrue(ms.verify(BASE, ours, THEIRS, lowered))    # 保留のままなら，どちらの結果も通さない
+
+
+class Comments(unittest.TestCase):
+    def test_lost_comments(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000 # \xe5\xa2\x97\xe5\x93\xa1').replace(b'oil=5 # was: 4', b'oil=50 # was: 4')
+        out = merged(ours).out
+        self.assertEqual(ms.lost_comments(BASE, ours, out), [b'# \xe5\xa2\x97\xe5\x93\xa1'])
+        self.assertEqual(ms.lost_comments(BASE, BASE, THEIRS), [])
+
+    def test_hash_inside_quotes_is_not_a_comment(self):
+        base = b'a = "x # y" # real\n'
+        ours = b'a = "x # z" # real\n'
+        self.assertEqual(ms.lost_comments(base, ours, base), [])
+
+
+class CategorySlots(unittest.TestCase):
+    def test_later_root_wins_by_file_name(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for root, files in (('van', {'town.txt': b'state_categories={\n\ttown = {\n\t\tlocal_building_slots = 4\n\t}\n}\n',
+                                         'isle.txt': b'state_categories = { large_island = { local_building_slots = 3 } }\n'}),
+                                ('mod', {'town.txt': b'\xef\xbb\xbfstate_categories={\n\ttown = {\n\t\tlocal_building_slots = 8\n\t}\n}\n',
+                                         'mega2.txt': b'state_categories={ megalopolis2 = { local_building_slots = 35 color = { 0 1 2 } } }\n'})):
+                d = os.path.join(tmp, root, 'common', 'state_category')
+                os.makedirs(d)
+                for name, body in files.items():
+                    with open(os.path.join(d, name), 'wb') as f:
+                        f.write(body)
+            slots = ms.load_category_slots(os.path.join(tmp, 'van'), os.path.join(tmp, 'mod'), os.path.join(tmp, 'none'))
+            self.assertEqual({k: int(v) for k, v in slots.items()}, {b'town': 8, b'large_island': 3, b'megalopolis2': 35})
+
+
+class Verify(unittest.TestCase):
+    def test_verify_detects_wrong_result(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000')
+        good = THEIRS.replace(b'manpower = 1000', b'manpower = 5000')
+        self.assertEqual(ms.verify(BASE, ours, THEIRS, good), [])
+        self.assertTrue(ms.verify(BASE, ours, THEIRS, THEIRS))                          # MOD の変更が入っていない
+        self.assertTrue(ms.verify(BASE, ours, THEIRS, good.replace(b'coal = 7', b'coal = 8')))   # バニラの値が変わっている
+        self.assertTrue(ms.verify(BASE, ours, THEIRS, good.replace(b'\tlocal_supplies = 0.0\n}', b'\tlocal_supplies = 0.0\n')))  # 括弧
+
+
+if __name__ == '__main__':
+    unittest.main(verbosity=1)
