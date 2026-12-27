@@ -521,6 +521,10 @@ class Olds(unittest.TestCase):
         self.assertEqual(sorted(view(r.out)[self.CORES]), [b'=AAA', b'=ISR', b'=SCO'])
         # 古い版が無いと，SCO を ISR に置き換えたように見える
         self.assertEqual(sorted(view(merged(ours, base, theirs).out)[self.CORES]), [b'=AAA', b'=ISR'])
+        # multi=mod なら，MOD が直した項目は丸ごと MOD の値
+        r = merged(ours, base, theirs, olds=olds, multi='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(sorted(view(r.out)[self.CORES]), [b'=AAA', b'=ISR'])
 
     def test_provinces_equal_to_old_vanilla(self):
         old = BASE.replace(b'10 20 30', b'10 20')
@@ -654,6 +658,55 @@ class Policies(unittest.TestCase):
         self.assertEqual((r.issues, r.problems), ([], []))
         self.assertEqual(sorted(view(r.out)[self.CORES]), [b'=AAA', b'=ISR', b'=NEW'])
 
+    def test_multi_takes_the_mod_value_when_asked(self):
+        base = BASE.replace(b'add_core_of = AAA', b'add_core_of = AAA\n\t\tadd_core_of = BBB')
+        ours = base.replace(b'\t\tadd_core_of = BBB\n', b'\t\tadd_core_of = ISR\n')
+        theirs = THEIRS.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = AAA\n\t\tadd_core_of = BBB\n\t\tadd_core_of = NEW\n')
+        r = merged(ours, base, theirs, multi='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(sorted(view(r.out)[self.CORES]), [b'=AAA', b'=ISR'])         # バニラが足した NEW は入れない
+        self.assertEqual(ms.verify(base, ours, theirs, r.out, multi='mod'), [])
+        self.assertTrue(ms.verify(base, ours, theirs, r.out, multi='merge'))
+
+    def test_block_removed_by_vanilla_is_recreated_for_mod_values(self):
+        theirs = THEIRS.replace(b'\tresources = {\n\t\toil = 5 # was: 4\n\t\tcoal = 7\n\t}\n', b'')
+        self.assertNotEqual(theirs, THEIRS)
+        ours = BASE.replace(b'oil=5 # was: 4', b'oil=50 # boosted')
+        self.assertEqual([k for k, _ in merged(ours, theirs=theirs).issues], ['conflict'])
+        r = merged(ours, theirs=theirs, conflict='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(view(r.out)[((b'state', b'resources'), b'oil')], [b'=50'])
+        self.assertIn(b'oil=50 # boosted', r.out)                                      # MOD の書き方とコメントごと写る
+
+    def test_block_emptied_by_deletion_is_removed(self):
+        port = b'\t\t\t20 = {\n\t\t\t\tnaval_base = 1\n\t\t\t}\n'
+        self.assertIn(port, THEIRS)
+        r = merged(BASE.replace(port, b''), stale='mod')                               # MOD は州 20 の港を消した
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, THEIRS.replace(port, b''))                             # 空の 20 = { } を残さない
+        self.assertEqual(dict(r.ops), {'行の削除': 1, 'ブロックの削除': 1})
+
+    def test_block_with_other_content_stays(self):
+        ours = BASE.replace(b'\tresources={\n\t\toil=5 # was: 4\n\t}\n', b'')
+        r = merged(ours, stale='mod')                                                  # MOD は資源を消したが，バニラが石炭を足している
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, THEIRS.replace(b'\t\toil = 5 # was: 4\n', b''))
+
+    def test_nested_blocks_emptied_by_deletion_are_removed_together(self):
+        blk = b'\t\t1939.1.1 = {\n\t\t\tIF = {\n\t\t\t\tlimit = { has_dlc = "X" }\n\t\t\t\tadd_core_of = CCC\n\t\t\t}\n\t\t}\n'
+        self.assertIn(blk, THEIRS)
+        base = BASE.replace(b'\t\tvictory_points = { 10 5 } # Capital\n', b'\t\tvictory_points = { 10 5 } # Capital\n' + blk)
+        r = merged(BASE, base, THEIRS, stale='mod')                                    # 基準にあった条件つきブロックを MOD が消した
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, THEIRS.replace(blk, b''))                              # 条件だけ・枠だけを残さない
+
+    def test_block_receiving_a_new_line_is_not_removed(self):
+        # 州 20 の港を消し，同じブロックに沿岸砲台を足す
+        ours = BASE.replace(b'\t\t\t\tnaval_base = 1\n', b'\t\t\t\tcoastal_bunker = 2\n')
+        r = merged(ours, stale='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, THEIRS.replace(b'\t\t\t\tnaval_base = 1\n', b'\t\t\t\tcoastal_bunker = 2\n'))
+
     def test_multi_merge_does_not_double_a_value_added_by_both(self):
         ours = BASE.replace(b'add_core_of = AAA', b'add_core_of = AAA\n\t\tadd_core_of = XXX\n\t\tadd_core_of = ISR')
         theirs = THEIRS.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = AAA\n\t\tadd_core_of = XXX\n\t\tadd_core_of = YYY\n')
@@ -680,6 +733,80 @@ class Policies(unittest.TestCase):
             merged(BASE, nonsense='x')
         with self.assertRaises(ValueError):
             merged(BASE, conflict='vanilla')
+
+
+class Canvas(unittest.TestCase):
+    """MOD のファイルを土台にして，あるべき値と違う項目だけを直す (バニラが変えていないファイル向け)．"""
+
+    def test_mod_canvas_changes_only_what_differs(self):
+        # MOD は人口を上げた (MOD の変更)．勝利点は古い版のまま (5 ではなく 3)．現行バニラは基準と同じ
+        old = BASE.replace(b'victory_points = { 10 5 } # Capital', b'victory_points = { 10 3 } # Capital')
+        ours = old.replace(b'manpower = 1000', b'manpower = 9000 # boosted')
+        r = ms.merge_state(BASE, ours, BASE, olds=[('1.5.4', view(old))], canvas_raw=ours)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, ours.replace(b'{ 10 3 }', b'{ 10 5 }'))                # 書式もコメントもそのまま
+        self.assertEqual(dict(r.ops), {'勝利点の変更': 1})
+
+    def test_mod_canvas_is_untouched_when_nothing_differs(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 9000').replace(b'\n', b'\r\n')
+        r = ms.merge_state(BASE, ours, BASE, canvas_raw=ours)
+        self.assertEqual((r.issues, r.problems, r.out, dict(r.ops)), ([], [], ours, {}))
+
+    def test_mod_canvas_keeps_bom_and_crlf(self):
+        old = BASE.replace(b'manpower = 1000', b'manpower = 500')
+        ours = BOM + old.replace(b'\n', b'\r\n')
+        r = ms.merge_state(BASE, ours, BASE, olds=[('1.5.4', view(old))], canvas_raw=ours)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, BOM + BASE.replace(b'\n', b'\r\n'))                  # 人口だけが現行の 1000 になる
+
+    def test_mod_canvas_gets_items_vanilla_added_later(self):
+        # 古い版には buildings_max_level_factor も勝利点も無く，MOD も持っていない
+        old = BASE.replace(b'\tbuildings_max_level_factor=1.000\n', b'').replace(b'\t\tvictory_points = { 10 5 } # Capital\n', b'')
+        ours = old.replace(b'owner = AAA', b'owner = ISR').replace(b'\n', b'\r\n')
+        r = ms.merge_state(BASE, ours, BASE, olds=[('1.5.4', view(old))], canvas_raw=ours)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(view(r.out), view(BASE.replace(b'owner = AAA', b'owner = ISR')))
+        self.assertIn(b'\t\tadd_core_of = AAA\r\n\t\tvictory_points = { 10 5 }\r\n', r.out)
+        self.assertIn(b'\tlocal_supplies=0.0\r\n\tbuildings_max_level_factor = 1.000\r\n', r.out)
+        self.assertNotIn(b'\n', r.out.replace(b'\r\n', b''))                         # 足した行も CRLF
+
+    def test_mod_canvas_takes_blocks_and_provinces_from_vanilla(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 9000')
+        r = ms.merge_state(BASE, ours, THEIRS, canvas_raw=ours)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(view(r.out), view(THEIRS.replace(b'manpower = 1000', b'manpower = 9000')))
+        self.assertIn(b'\tmanpower = 9000\n', r.out)
+        self.assertIn(b'\tresources={\n\t\toil=5 # was: 4\n\t\tcoal = 7\n\t}\n', r.out)   # MOD の書式の中に 1 行だけ足す
+        self.assertIn(b'\t\t1939.1.1 = {\n\t\t\tIF = {\n\t\t\t\tlimit = { has_dlc = "X" }\n', r.out)   # バニラのブロックを丸ごと写す
+        self.assertIn(b'\t\t10 20 30 40\n', r.out)
+
+    def test_mod_canvas_removes_a_province(self):
+        ours = BASE.replace(b'10 20 30', b'10 20 30 99')
+        old = ours
+        r = ms.merge_state(BASE, ours, BASE, olds=[('1.5.4', view(old))], canvas_raw=ours)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, BASE)
+
+    def test_work_canvas_differs_from_the_mod_source(self):
+        # 土台は取り込み済みのファイル (現行バニラの書式)．MOD の元は v2.7.0 のまま渡す
+        old = BASE.replace(b'manpower = 1000', b'manpower = 500')
+        work = THEIRS.replace(b'manpower = 1000', b'manpower = 500')                    # 古い値を MOD の値として書いてしまった
+        r = ms.merge_state(BASE, old, THEIRS, olds=[('1.5.4', view(old))], canvas_raw=work)
+        self.assertEqual((r.issues, r.problems, r.out), ([], [], THEIRS))
+
+    def test_conditional_block_is_not_written_partially(self):
+        # MOD は古い版の条件つきブロックの中身を 1 つ変えた．基準にも現行バニラにも，そのブロックは無い
+        blk_old = b'\t\tif = {\n\t\t\tlimit = { has_dlc = "Y" }\n\t\t\tadd_core_of = DDD\n\t\t}\n'
+        blk_mod = blk_old.replace(b'DDD', b'ISR')
+        old = BASE.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = AAA\n' + blk_old)
+        ours = BASE.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = AAA\n' + blk_mod)
+        r = merged(ours, olds=[('1.5.4', view(old))], multi='mod')
+        self.assertIsNone(r.out)                                                        # 条件を落とした if を書かない
+        self.assertEqual([k for k, _ in r.issues], ['unsupported'])
+        # 条件ごと MOD が足したブロックなら，丸ごと写せる
+        r = merged(ours, multi='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertIn(b'limit = { has_dlc = "Y" }', r.out)
 
 
 class Comments(unittest.TestCase):

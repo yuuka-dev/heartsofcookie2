@@ -12,7 +12,7 @@
 使い方:
   python -I tools/merge_states.py <MOD> <BASE> <THEIRS> <TSV>
          [--bucket 2c] [--ours-rev <git の版>] [--old <古い版のバニラ> ...] [--keep-old <キー,...>]
-         [--stale hold|mod|vanilla] [--conflict hold|mod] [--multi hold|merge]
+         [--stale hold|mod|vanilla] [--conflict hold|mod] [--multi hold|merge|mod] [--canvas theirs|work]
          [--apply] [--overwrite] [--report <出力 TSV>] [--detail <理由などの出力先>]
          [--out-dir <下見用の出力先>] [--only <パスの前方一致>] [--verify-against <git の版>]
 
@@ -34,7 +34,8 @@
 
 次のどれかに当たるファイルは，規則が要るので書き換えない (保留)．
   conflict   : 値を 1 つしか持てない項目を，MOD とバニラが別の値にした (--conflict mod で MOD の値にする)
-  multi      : 値を複数持てる項目 (中核州など) を，MOD とバニラの両方が変えた (--multi merge で足し引きする)
+  multi      : 値を複数持てる項目 (中核州など) を，MOD とバニラの両方が変えた
+               (--multi mod で MOD の値，--multi merge で値ごとの足し引きにする)
   moved      : MOD が値を入れた州を，バニラが別のステートへ移した
   ownership  : MOD が所有国を変えたステートに，バニラが別の国への譲渡などを足した
   stale      : MOD が基準より下げた・消した項目がある (--stale mod で MOD の値，vanilla で現行バニラの値にする)
@@ -43,9 +44,16 @@
 
 数の書き方だけの違い (5 と 5.000) は，変更として扱わない．
 
+土台 (--canvas):
+  theirs (既定): 現行バニラのファイルに，MOD の変更を書き込む．バニラが形を変えたファイル向け．
+  work         : 作業ツリーのファイルを土台にして，あるべき値と違う項目だけを直す．書式とコメントはそのまま残る．
+                 バニラが変えていないファイル (2a) や，行単位で取り込み済みのファイル (2b) 向け．
+                 あるべき値と同じなら，何も書き換えない．
+
 書き込んだ結果は，読み直して「あるべき値」と項目ごとに突き合わせる (verify)．
 --verify-against を付けると，マージはせず，いまの MOD のファイルを同じ方法で検査する．
-MOD 側の元は git の版から取る (例: --verify-against v2.7.0)．規則の指定は，取り込んだときと同じにする．
+MOD 側の元は git の版から取る (例: --verify-against v2.7.0)．規則と古い版の指定は，取り込んだときと同じにする．
+元のままで決まりどおりのファイルは「元のままで足りている」，元のままで決まりと違うファイルは「まだ取り込んでいない」と出る．
 """
 import argparse
 import collections
@@ -60,6 +68,8 @@ import merge_overrides as mo  # noqa: E402
 
 Tok = collections.namedtuple('Tok', 'kind start end text')
 Result = collections.namedtuple('Result', 'out issues problems ops')
+# 値の書き方やブロックを借りる元 (MOD や現行バニラ)．body は BOM を外した中身，tree は mo.parse_tree，view は kv_view
+Donor = collections.namedtuple('Donor', 'body tree view')
 
 _WS = frozenset(b' \t\r\n\x0b\x0c')
 _OPCH = frozenset(b'=<>!')
@@ -74,7 +84,8 @@ ADDITIVE_KEYS = {b'add_core_of', b'add_claim_by', b'remove_core_of', b'remove_cl
 NUMBER_RE = re.compile(rb'^([=<>!]*)(-?\d+(?:\.\d+)?)$')
 STALE_MODES = ('hold', 'mod', 'vanilla')
 CONFLICT_MODES = ('hold', 'mod')
-MULTI_MODES = ('hold', 'merge')
+MULTI_MODES = ('hold', 'merge', 'mod')
+CANVAS_MODES = ('theirs', 'work')
 ID_KEY = ((b'state',), b'id')
 # 規則．stale: 下げた・消した項目，conflict: 双方が別の値にした項目，multi: 値を複数持てる項目を双方が変えた，
 # keep_old: 古い版と同じ値でも MOD の値として扱うキーの名前
@@ -405,7 +416,7 @@ def resolve(vb, vo, vt, slots=None, olds=(), **rules):
                 if r.multi == 'hold':
                     issues.append(('multi', desc, pk))
                     continue
-                exp[pk] = merge_counts(b, o, t)
+                exp[pk] = merge_counts(b, o, t) if r.multi == 'merge' else o
             else:
                 if r.conflict == 'hold':
                     issues.append(('conflict', desc, pk))
@@ -696,21 +707,58 @@ def prune(children, path, keep):
     return out, dropped
 
 
-def plan_edits(body, root, vb, vt, vo, ours, tree_o, exp, todo):
+def has_limit(children):
+    """条件 (limit) を含むブロックか．中の一部だけを書くと，条件が変わってしまう．"""
+    return any(isinstance(v, list) and (mo.fold_key(k) == b'limit' or has_limit(v)) for k, _, v in children)
+
+
+def plan_list_edits(body, node, remove, add):
+    """値の並び (州の一覧) から remove を消し，add を足す編集を作る．(編集, 見つからなかった値の数)
+
+    remove は比べる形，add は書く文字のまま．変えた行は，値の間を空白 1 つにそろえる．
+    """
+    lines = {}                                            # 行の先頭の位置 -> その行にある値
+    for c in node.children:
+        lines.setdefault(line_start(body, c.start), []).append(c)
+    remove = collections.Counter(remove)
+    last = max(lines) if lines else None
+    edits = []
+    for ls in sorted(lines):
+        items, kept = lines[ls], []
+        for c in items:
+            if remove[canon(c.value)] > 0:
+                remove[canon(c.value)] -= 1
+            else:
+                kept.append(c.value)
+        vals = kept + (list(add) if ls == last else [])
+        if len(vals) == len(items) and len(kept) == len(items):
+            continue
+        s, e = items[0].start, items[-1].end
+        le = line_end(body, e)
+        if not vals and body[ls:s].strip() == b'' and body[e:le].strip() == b'':
+            edits.append((ls, le + 1 if le < len(body) else le, b''))      # その行には何も残らない
+        else:
+            edits.append((s, e, b' '.join(vals)))
+    if not lines and add:
+        edits.append((node.open + 1, node.open + 1, b' ' + b' '.join(add) + b' '))
+    return edits, sum(remove.values())
+
+
+def plan_edits(body, root, vc, donors, exp, todo):
     """todo の項目について，土台の値を「あるべき値」exp に直す編集を作る．(編集, 操作の数, 書き込めない理由)
 
-    土台 (現行バニラ) の値は vt にある．足す値は MOD の書き方のまま書く．
-    土台に無いブロックは，MOD のファイル ours から写す．中身が全部 todo なら書き方ごと (コメントも) 写し，
-    一部だけなら，その項目だけで組み立て直す．
+    body, root: 土台と，その位置つきの木．vc: 土台での項目の見え方．
+    donors    : 値の書き方やブロックを借りる元 (Donor) の並び．先のものを優先する．
+    足す値は，donors にある書き方のまま書く．土台に無いブロックは，中身があるべき値と合う donor から写す．
+    中身が全部 todo なら書き方ごと (コメントも) 写し，一部だけなら，その項目だけで組み立て直す．
     """
     eol = mo.dominant_eol(body)
     edits, ops, unsupported = [], collections.Counter(), []
     deleted, replaced, del_nodes = set(), set(), []
     scalar_inserts, vp_inserts, new_roots = [], [], {}
-    base_paths = {p for p, _ in vb}
 
     def need_block(path):
-        """書き込み先のブロック．土台に無ければ「MOD のブロックごと足す」対象にして None を返す．"""
+        """書き込み先のブロック．土台に無ければ「ブロックごと足す」対象にして None を返す．"""
         blocks = find_blocks(root, path)
         if len(blocks) == 1:
             return blocks[0]
@@ -724,8 +772,6 @@ def plan_edits(body, root, vb, vt, vo, ours, tree_o, exp, todo):
             parents = find_blocks(root, path[:i - 1])
             if len(parents) != 1:
                 unsupported.append(f'足すブロックの親を決められない: {where}')
-            elif any(p[:i] == path[:i] for p in base_paths):
-                unsupported.append(f'バニラが消したブロックに MOD の追加がある: {where}')
             else:
                 new_roots[path[:i]] = parents[0]
             return None
@@ -733,20 +779,40 @@ def plan_edits(body, root, vb, vt, vo, ours, tree_o, exp, todo):
 
     for pk in todo:
         path, key = pk
-        b, o = vt.get(pk, []), vo.get(pk, [])             # 土台の値と MOD の値．元の書き方のまま
+        b = vc.get(pk, [])                                # 土台の値．元の書き方のまま
         want = exp.get(pk, [])                            # あるべき値．比べる形
-        spell = collections.defaultdict(list)             # 比べる形 -> MOD での書き方
-        for x in o:
-            spell[canon(x)].append(x)
+        spell = collections.defaultdict(list)             # 比べる形 -> 借りる元での書き方
+        for d in donors:
+            for x in d.view.get(pk, []):
+                spell[canon(x)].append(x)
 
         def spelled(c):
-            return spell[c].pop() if spell[c] else c
+            return spell[c].pop(0) if spell[c] else c
 
         name = label(pk)
-        if key in (b'provinces', b'<item>'):
+        if key == b'<item>':
             unsupported.append(f'この形の変更は書き込めない: {name}')
             continue
         blocks = find_blocks(root, path)
+        cb, co = collections.Counter(canon(x) for x in b), collections.Counter(want)
+        removed = sorted((cb - co).elements())            # 比べる形
+        added = sorted((co - cb).elements())
+        if key == b'provinces':
+            lists = [n for blk in blocks for n in blk.children
+                     if n.key == b'provinces' and n.children is not None and _is_items_cst(n.children)]
+            if len(lists) != 1:
+                unsupported.append(f'州の一覧を書き込めない: {name}')
+                continue
+            list_edits, left = plan_list_edits(body, lists[0], removed, [spelled(c) for c in added])
+            if left:
+                unsupported.append(f'消す州が土台に見つからない: {name}')
+                continue
+            edits.extend(list_edits)
+            if removed:
+                ops['州の削除'] += len(removed)
+            if added:
+                ops['州の追加'] += len(added)
+            continue
         m = VP_RE.match(key)
         if m:
             prov = m.group(1)
@@ -767,9 +833,6 @@ def plan_edits(body, root, vb, vt, vo, ours, tree_o, exp, todo):
                     vp_inserts.append((blk, prov, spelled(want[0])))
                     ops['勝利点の追加'] += 1
             continue
-        cb, co = collections.Counter(canon(x) for x in b), collections.Counter(want)
-        removed = sorted((cb - co).elements())            # 比べる形
-        added = sorted((co - cb).elements())
         cands = [n for blk in blocks for n in blk.children if n.key == key and n.children is None]
 
         def pick(old):
@@ -803,7 +866,35 @@ def plan_edits(body, root, vb, vt, vo, ours, tree_o, exp, todo):
                 scalar_inserts.append((blk, key, new))
                 ops['行の追加'] += 1
 
-    for node in del_nodes:
+    # 中身をすべて消すことになったブロックは，ブロックごと消す (空の枠や，条件だけの if を残さない)．
+    # 何かを足す先のブロックは残す．
+    targets = {id(blk) for blk, _, _ in scalar_inserts} | {id(blk) for blk, _, _ in vp_inserts}
+    targets |= {id(blk) for blk in new_roots.values()}
+
+    def is_block(n):
+        return n.children is not None and not _leaf_node(n)
+
+    def sweep(blk):
+        for c in blk.children:
+            if is_block(c):
+                sweep(c)
+        if blk is not root and blk.children and id(blk) not in targets and all(id(c) in deleted for c in blk.children):
+            deleted.add(id(blk))
+            ops['ブロックの削除'] += 1
+
+    def tops(blk):
+        """消す文のうち，いちばん外側のもの (中の文は，外側と一緒に消える)．"""
+        out = []
+        for c in blk.children:
+            if id(c) in deleted:
+                out.append(c)
+            elif is_block(c):
+                out += tops(c)
+        return out
+
+    if del_nodes:
+        sweep(root)
+    for node in tops(root):
         s, e = delete_span(body, node)
         edits.append((s, e, b''))
 
@@ -827,47 +918,66 @@ def plan_edits(body, root, vb, vt, vo, ours, tree_o, exp, todo):
         stmt = (b'victory_points', b'=', [(None, None, prov), (None, None, val)])
         pos, text = make_insert(body, blk, anchor, stmt, eol)
         edits.append((pos, pos, text))
+    keep = set(todo)
+    csts = {}
     for missing in sorted(new_roots):
         parent = new_roots[missing]
-        subs = subtrees(tree_o, missing)
-        if not subs:
-            unsupported.append('足すブロックが MOD に見つからない: ' + b'/'.join(missing).decode('utf-8', 'replace'))
+        where = b'/'.join(missing).decode('utf-8', 'replace')
+        under = [pk for pk in keep if pk[0][:len(missing)] == missing]
+        hit = [i for i, d in enumerate(donors) if subtrees(d.tree, missing)
+               and all(cvals(d.view, pk) == exp.get(pk, []) for pk in under)]
+        if not hit:
+            unsupported.append(f'足すブロックの中身を，MOD と現行バニラのどちらか一方から写せない: {where}')
             continue
+        donor = donors[hit[0]]
+        subs = subtrees(donor.tree, missing)
         kids = alive(parent.children)
         anchor = kids[-1] if kids else None
-        srcs = find_blocks(parse_cst(ours), missing)
+        if hit[0] not in csts:
+            csts[hit[0]] = parse_cst(donor.body)
+        srcs = find_blocks(csts[hit[0]], missing)
         if len(srcs) != len(subs):                        # 2 つの読み方で数が合わなければ，組み立て直す
             srcs = [None] * len(subs)
-        keep = set(todo)
         for (k, op, v), src in zip(subs, srcs):
             kept, dropped = prune(v, missing, keep)
             if not kept:
                 continue                                  # このブロックには書き込む項目が無い
-            lines = block_lines(ours, src) if src is not None and not dropped else None
+            if dropped and (b'limit' in missing or has_limit(v)):
+                unsupported.append(f'条件つきのブロックは，一部だけを書き込めない: {where}')
+                continue
+            lines = block_lines(donor.body, src) if src is not None and not dropped else None
             pos, text = make_insert(body, parent, anchor, (k, op, kept), eol, lines)
             edits.append((pos, pos, text))
             ops['ブロックの追加'] += 1
     return edits, ops, unsupported
 
 
-def merge_state(base_raw, ours_raw, theirs_raw, slots=None, olds=(), **rules):
-    """1 本を載せ直す．out が None なら書き換えない (issues に理由)．olds と rules は resolve と同じ．"""
+def merge_state(base_raw, ours_raw, theirs_raw, slots=None, olds=(), canvas_raw=None, **rules):
+    """1 本を載せ直す．out が None なら書き換えない (issues に理由)．olds と rules は resolve と同じ．
+
+    canvas_raw: 書き込む土台．None なら現行バニラ (theirs_raw)．作業ツリーのファイルを渡すと，
+                その書式とコメントを保ったまま，あるべき値と違う項目だけを直す．
+    """
     base = mo.split_bom(base_raw)[1]
     ours = mo.split_bom(ours_raw)[1]
-    bom, theirs = mo.split_bom(theirs_raw)
+    theirs = mo.split_bom(theirs_raw)[1]
+    bom, canvas = mo.split_bom(theirs_raw if canvas_raw is None else canvas_raw)
     tree_o, tree_t = mo.parse_tree(ours), mo.parse_tree(theirs)
-    vb, vo, vt = kv_view(mo.parse_tree(base)), kv_view(tree_o), kv_view(tree_t)
-    exp, todo, issues, _ = resolve(vb, vo, vt, slots, olds, **rules)
+    tree_c = tree_t if canvas_raw is None else mo.parse_tree(canvas)
+    vb, vo, vt, vc = kv_view(mo.parse_tree(base)), kv_view(tree_o), kv_view(tree_t), kv_view(tree_c)
+    exp, _, issues, _ = resolve(vb, vo, vt, slots, olds, **rules)
     if issues:
         return Result(None, [(k, d) for k, d, _ in issues], [], collections.Counter())
-    root = parse_cst(theirs)
-    if cst_as_tree(root) != tree_t:
+    todo = sorted(pk for pk in set(exp) | set(vc) if cvals(vc, pk) != exp.get(pk, []))
+    root = parse_cst(canvas)
+    if cst_as_tree(root) != tree_c:
         return Result(None, [('unsupported', '土台の解析結果が 2 つの方法で一致しない')], [], collections.Counter())
-    edits, ops, unsupported = plan_edits(theirs, root, vb, vt, vo, ours, tree_o, exp, todo)
+    donors = (Donor(ours, tree_o, vo), Donor(theirs, tree_t, vt))
+    edits, ops, unsupported = plan_edits(canvas, root, vc, donors, exp, todo)
     if unsupported:
         return Result(None, [('unsupported', u) for u in unsupported], [], ops)
     try:
-        out = apply_edits(theirs, edits)
+        out = apply_edits(canvas, edits)
     except EditOverlap as e:
         return Result(None, [('unsupported', str(e))], [], ops)
     return Result((mo.BOM if bom else b'') + out, [], verify(base, ours, theirs, out, slots, olds, **rules), ops)
@@ -888,6 +998,7 @@ def main():
     ap.add_argument('--stale', choices=STALE_MODES, default='hold')
     ap.add_argument('--conflict', choices=CONFLICT_MODES, default='hold')
     ap.add_argument('--multi', choices=MULTI_MODES, default='hold')
+    ap.add_argument('--canvas', choices=CANVAS_MODES, default='theirs')
     ap.add_argument('--apply', action='store_true')
     ap.add_argument('--overwrite', action='store_true')
     ap.add_argument('--report')
@@ -941,18 +1052,23 @@ def main():
             continue
         olds = olds_for(versions, kv_view(mo.parse_tree(mo.split_bom(ours_raw)[1]))) if versions else ()
         if a.verify_against:
-            if ours_raw == work_raw:
+            probs = verify(*(mo.split_bom(x)[1] for x in (base_raw, ours_raw, theirs_raw, work_raw)), slots, olds, **rules)
+            if not probs and ours_raw == work_raw:
+                rec['status'] = 'ok-asis'
+                stat['検査を通った (元のままで足りている)'] += 1
+            elif not probs:
+                rec['status'] = 'ok'
+                stat['検査を通った'] += 1
+            elif ours_raw == work_raw:
                 rec['status'] = 'untouched'
                 stat['まだ取り込んでいない'] += 1
             else:
-                probs = verify(*(mo.split_bom(x)[1] for x in (base_raw, ours_raw, theirs_raw, work_raw)), slots, olds, **rules)
-                rec['status'] = 'ng' if probs else 'ok'
-                rec['note'] = f'{len(probs)} 件' if probs else ''
-                stat['検査に引っかかった' if probs else '検査を通った'] += 1
-                if probs:
-                    details.append((rel, probs))
+                rec['status'] = 'ng'
+                rec['note'] = f'{len(probs)} 件'
+                stat['検査に引っかかった'] += 1
+                details.append((rel, probs))
             continue
-        res = merge_state(base_raw, ours_raw, theirs_raw, slots, olds, **rules)
+        res = merge_state(base_raw, ours_raw, theirs_raw, slots, olds, work_raw if a.canvas == 'work' else None, **rules)
         rec['ops'] = ' '.join(f'{k}:{v}' for k, v in sorted(res.ops.items()))
         if res.out is None:
             ks = collections.Counter(k for k, _ in res.issues)
@@ -984,7 +1100,7 @@ def main():
         if res.out == work_raw:
             rec['status'] = 'unchanged'
             stat['いまのファイルと同じ (取り込み済み)'] += 1
-        elif work_raw != ours_raw and not a.overwrite:
+        elif work_raw != ours_raw and not a.overwrite and a.canvas != 'work':
             rec['status'] = 'diverged'
             stat['作業ツリーのファイルが元とも結果とも違う (上書きしない)'] += 1
         elif a.apply:
@@ -1018,7 +1134,7 @@ def main():
         what = ' (書き換えあり)' if a.apply else ' (試算のみ)'
     src = f'，MOD の元は {rev}' if rev else ''
     print(f'対象 {len(rows)} 本{what}{src}')
-    print(f'規則: stale={a.stale} conflict={a.conflict} multi={a.multi} keep-old={a.keep_old or "(なし)"}'
+    print(f'規則: stale={a.stale} conflict={a.conflict} multi={a.multi} keep-old={a.keep_old or "(なし)"} 土台={a.canvas}'
           f' / 古い版: {", ".join(n for n, _ in versions) or "(なし)"}')
     for k, v in sorted(stat.items()):
         print(f'  {v:5d}  {k}')
