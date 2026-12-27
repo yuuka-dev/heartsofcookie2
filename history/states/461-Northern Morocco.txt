@@ -1,11 +1,11 @@
+state = {
+	id = 461
+	name = "STATE_461"
 
-state={
-	id=461
-	name="STATE_461"
-	resources={
-		chromium=12.000 #added due to portugal setup
-		#steel=14 # was: 40
-		aluminium=45 # was: 28
+	resources = {
+		chromium = 12.000 #added due to portugal setup
+		coal = 3 #initial distribution
+		aluminium = 45
 		oil = 75
 		rubber = 50
 	}
@@ -14,25 +14,33 @@ state={
 	
 	state_category = megalopolis3
 	
-	history={
+	history = {
+
 		owner = MOR
 		add_core_of = MOR
+
 		victory_points = {
-			7069 10 
+			7069 10 # Casablanca
 		}
+
+		victory_points = {
+			10070 2 # Rabat
+		}
+
 		buildings = {
 			infrastructure = 10
-			arms_factory = 5
 			industrial_complex = 5
 			air_base = 4
+			arms_factory = 5
 			7069 = {
 				naval_base = 4
 			}
 		}
 	}
 
-	provinces={
+	provinces = {
 		989 1079 1111 1194 4084 4097 4139 7069 7100 7116 7173 10013 10023 10070 11943 11987 12042 
 	}
-	local_supplies=0.0
+
+	local_supplies = 0.0 
 }

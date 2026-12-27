@@ -35,11 +35,12 @@ state={
 	
 	resources={
 		aluminium=2
-		oil=315
-		steel= 105
-		tungsten= 81
-		rubber= 222
-		aluminium= 51
+		aluminium = 51
+		coal = 2 #initial distribution
+		oil = 315
+		rubber = 222
+		steel = 105
+		tungsten = 81
 	}
 
 	local_supplies=0.0 

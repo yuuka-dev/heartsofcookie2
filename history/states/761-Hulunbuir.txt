@@ -4,21 +4,40 @@ state={
 	provinces={
 		1776 4745 4852 7697 7743 10541 10567 10612 10638 12537 12690 13150 
 	}
-	local_supplies=0.0
 	manpower=4850000
 	buildings_max_level_factor=1.000
 	state_category = megalopolis2
-	history={
+
+	history = {
+
 		owner = MAN
 		add_core_of = CHI
 		add_core_of = MAN
 		add_core_of = PRC
+
+		victory_points = {
+			10612 1 # Manzhouli
+		}
+
+		victory_points = {
+			1776 1 # Genhe
+		}
+
+		victory_points = {
+			13150 1 # Hailar
+		}
+
+		victory_points = {
+			12690 1 # Tauran
+		}
+
 		buildings = {
 			infrastructure = 10
-			industrial_complex = 10
 			arms_factory = 10
-
+			industrial_complex = 10
 		}
 
 	}
+
+	local_supplies = 0.0 
 }

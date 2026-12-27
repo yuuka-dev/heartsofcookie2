@@ -3,14 +3,15 @@ state={
 	id=180
 	name="STATE_180"
 	manpower = 6904600
+
+	resources = {
+		coal = 2 #initial distribution
+		aluminium = 11
+		oil = 66
+		steel = 44
+	}
 	
 	state_category = megalopolis3
-	
-	resources={
-		steel=44 # was: 40
-		aluminium=11 # was: 28
-		oil = 66
-	}
 
 	history={
 		owner = POR
@@ -21,11 +22,11 @@ state={
 			11673 5
 		}
 		buildings = {
-			infrastructure = 10
+			infrastructure = 10 #was: 5
 			industrial_complex = 15
-			nuclear_reactor = 3
-			arms_factory = 15
 			dockyard = 12
+			arms_factory = 15
+			nuclear_reactor = 3
 			9817 = {
 				naval_base = 3
 			}
@@ -36,6 +37,6 @@ state={
 	provinces={
 		724 877 3892 6921 6941 9817 11673 
 	}
-	
-	local_supplies=0.0
+
+	local_supplies=0.0 
 }

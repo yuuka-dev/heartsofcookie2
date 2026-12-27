@@ -4,8 +4,9 @@ state={
 	manpower = 3962157
 	resources={
 		chromium=90 # was: 116
-		oil=55
-		steel=44
+		coal = 4 #initial distribution
+		oil = 55
+		steel = 44
 	}
 	
 	state_category = megalopolis2
@@ -14,7 +15,7 @@ state={
 	history={
 		owner = SAF
 		buildings = {
-			infrastructure = 10
+			infrastructure = 10 #was: 5
 			industrial_complex = 12
 			air_base = 1
 			1468 = {
@@ -36,6 +37,6 @@ state={
 	provinces={
 		1468 1494 1833 4556 4584 4696 7576 7900 8178 
 	}
-	
-	local_supplies=0.0
+
+	local_supplies=0.0 
 }
