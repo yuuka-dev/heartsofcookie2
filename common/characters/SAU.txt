@@ -72,7 +72,7 @@ characters={
 		}
 	}
 	SAU_abdulaziz_ibn_saud={
-		name="Abdulaziz Ibn Saud"
+		name= SAU_abdulaziz_ibn_saud 
 		portraits={
 			civilian={
 				large="gfx/leaders/SAU/Portrait_Saudi_Arabia_Abdulazis_Ibn_Saud.dds"
@@ -81,6 +81,7 @@ characters={
 		country_leader = {
 			ideology=despotism
 			expire="1965.1.1.1"
+			traits = { SAU_unifier_of_central_arabia }
 			id=-1
 		}
 	}

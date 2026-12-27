@@ -43,6 +43,15 @@ IF = {
 	set_technology = {
 		early_fighter = 1
 		early_bomber = 1
+		early_transport_plane = 1
+	}
+}
+IF = {
+	limit = {
+		has_dlc = "By Blood Alone" 
+	}
+	set_technology = {
+		bba_early_transport_plane = 1
 	}
 }
 IF = {
@@ -60,7 +69,6 @@ IF = {
 		basic_battery = 1
 		basic_cruiser_armor_scheme = 1
 		basic_torpedo = 1
-		coastal_defense_ships = 1
 		mtg_transport = 1
 	}
 }
@@ -113,12 +121,18 @@ IF = {
 	recruit_character = ICE_bjorn_sveinsson_bjornsson
 	recruit_character = ICE_king_knud	
 	recruit_character = ICE_werner_gerlach
+
+	add_ideas = ICE_the_icelandic_economy_modifier_fake_idea
 }
+
 1939.1.1 = {
 	IF = {
 		limit = {
 			has_dlc = "Arms Against Tyranny"
 		}
+
+		remove_ideas = ICE_the_icelandic_economy_modifier_fake_idea
+
 		#drop_cosmetic_tag = yes
 		add_political_power = 1198
 		add_command_power = 100
@@ -143,17 +157,11 @@ IF = {
 			tech_trucks = 1
 
 			#doctrines
-			air_superiority = 1
-			grand_battle_plan = 1
-			trench_warfare = 1
-			fleet_in_being = 1
-			battlefleet_concentration = 1
-			submarine_operations = 1
+			#air_superiority = 1
 
 			#electronics
 			electronic_mechanical_engineering = 1
 			radio = 1
-			radio_detection = 1
 			mechanical_computing = 1
 			computing_machine = 1
 
@@ -166,6 +174,14 @@ IF = {
 			construction2 = 1
 			dispersed_industry = 1
 			dispersed_industry2 = 1
+		}
+
+set_grand_doctrine = grand_battleplan
+set_grand_doctrine = new_fleet_in_being
+set_grand_doctrine = new_strategic_destruction
+
+		complete_special_project = {
+			project = sp:sp_air_radar
 		}
 	}
 	IF = {
@@ -199,17 +215,16 @@ IF = {
 			tech_trucks = 1
 
 			#doctrines
-			air_superiority = 1
-			grand_battle_plan = 1
-			trench_warfare = 1
-			fleet_in_being = 1
-			battlefleet_concentration = 1
-			submarine_operations = 1
+			#air_superiority = 1
+			#grand_battle_plan = 1
+			#trench_warfare = 1
+			#fleet_in_being = 1
+			#battlefleet_concentration = 1
+			#submarine_operations = 1
 
 			#electronics
 			electronic_mechanical_engineering = 1
 			radio = 1
-			radio_detection = 1
 			mechanical_computing = 1
 			computing_machine = 1
 
@@ -222,6 +237,14 @@ IF = {
 			construction2 = 1
 			dispersed_industry = 1
 			dispersed_industry2 = 1
+		}
+
+set_grand_doctrine = grand_battleplan
+set_grand_doctrine = new_fleet_in_being
+set_grand_doctrine = new_strategic_destruction
+
+		complete_special_project = {
+			project = sp:sp_air_radar
 		}
 	}
 }

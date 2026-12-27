@@ -3,8 +3,12 @@ state={
 	id=266
 	name="STATE_266" # Tehran
 	manpower = 3446250
+	resources = {
+		aluminium = 2
+		tungsten = 2
+	}
 	
-	state_category = town
+	state_category = city
 
 	history={
 		owner = PER
@@ -13,9 +17,21 @@ state={
 			arms_factory = 1
 			industrial_complex = 2
 			air_base = 3
+
+			10837 = {
+                landmark_sadabad_complex = {
+                    level = 1
+                    allowed = {
+                        has_dlc = "Graveyard of Empires"
+                    }
+                }
+			}
 		}
 		victory_points = {
-			10837 10 
+			10837 10 # Tehran
+		}
+		victory_points = {
+			7602 2 # Esterabad
 		}
 		add_core_of = ISR
 		add_core_of = PER
@@ -25,5 +41,5 @@ state={
 		4580 7602 10385 10768 10837 
 	}
 	
-	local_supplies=0.0
+	local_supplies=5.0
 }

@@ -162,6 +162,7 @@ ideas = {
 			
 			modifier = {
 				conscription_factor = 0.15
+				consumer_goods_factor = -0.1
 			}
 		}
 		FRA_anti_fascist_immigrants = {
@@ -280,7 +281,10 @@ ideas = {
 			}
 
 			allowed_civil_war = {
-				has_government = democratic
+				OR = {
+					has_government = democratic
+					has_government = communism
+				}
 			}
 
 			removal_cost = -1
@@ -395,6 +399,7 @@ ideas = {
 				stability_weekly = 0.0025
 			}
 		}
+
 		FRA_counter_action = {
 			picture = generic_oppression
 			allowed = {
@@ -412,6 +417,7 @@ ideas = {
 				fascism_drift = -0.1
 			}
 		}
+
 		FRA_la_deluge = {
 			
 			allowed = {
@@ -428,9 +434,11 @@ ideas = {
 			modifier = {
 				conscription = 0.03
 				conscription_factor = 0.25
+				war_support_factor = 0.1
 				training_time_army_factor = -0.2
 			}
 		}
+
 		FRA_firepower = {
 			picture = generic_artillery_regiments
 			allowed = {
@@ -569,6 +577,36 @@ ideas = {
 				has_government = fascism
 			}
 
+			cancel = {
+				OR = {
+					has_war_with = GER
+					GER = {	is_subject = yes }
+					ROOT = {
+						exists = no
+					}
+				}
+			}
+
+			on_remove = {
+				GER = {
+					if = {
+						limit = {
+							has_dynamic_modifier = { modifier = GER_economy_of_conquest_modifier }
+							OR = {
+								has_war_with = ROOT
+								is_subject = yes
+								ROOT = {
+									exists = no
+								}
+							}
+						}
+						clr_country_flag = GER_french_war_reparations_flag
+						add_to_variable = {	GER_monthly_consumer_goods_increase = GER_change_monthly_CG_vichy_france }
+						country_event = { id = wuw_GER_diplomacy.100 hours = 1 }
+					}
+				}
+			}
+
 			removal_cost = -1
 			
 			modifier = {
@@ -585,6 +623,36 @@ ideas = {
 
 			allowed_civil_war = {
 				has_government = fascism
+			}
+
+			cancel = {
+				OR = {
+					has_war_with = GER
+					GER = {	is_subject = yes }
+					ROOT = {
+						exists = no
+					}
+				}
+			}
+
+			on_remove = {
+				GER = {
+					if = {
+						limit = {
+							has_dynamic_modifier = { modifier = GER_economy_of_conquest_modifier }
+							OR = {
+								has_war_with = ROOT
+								is_subject = yes
+								ROOT = {
+									exists = no
+								}
+							}
+						}
+						clr_country_flag = GER_french_war_reparations_flag
+						add_to_variable = {	GER_monthly_consumer_goods_increase = GER_change_monthly_CG_vichy_france }
+						country_event = { id = wuw_GER_diplomacy.100 hours = 1 }
+					}
+				}
 			}
 
 			removal_cost = -1
@@ -605,6 +673,36 @@ ideas = {
 				has_government = fascism
 			}
 
+			cancel = {
+				OR = {
+					has_war_with = GER
+					GER = {	is_subject = yes }
+					ROOT = {
+						exists = no
+					}
+				}
+			}
+
+			on_remove = {
+				GER = {
+					if = {
+						limit = {
+							has_dynamic_modifier = { modifier = GER_economy_of_conquest_modifier }
+							OR = {
+								has_war_with = ROOT
+								is_subject = yes
+								ROOT = {
+									exists = no
+								}
+							}
+						}
+						clr_country_flag = GER_french_war_reparations_flag
+						add_to_variable = {	GER_monthly_consumer_goods_increase = GER_change_monthly_CG_vichy_france }
+						country_event = { id = wuw_GER_diplomacy.100 hours = 1 }
+					}
+				}
+			}
+
 			removal_cost = -1
 			
 			modifier = {
@@ -620,6 +718,36 @@ ideas = {
 
 			allowed_civil_war = {
 				has_government = fascism
+			}
+
+			cancel = {
+				OR = {
+					has_war_with = GER
+					GER = {	is_subject = yes }
+					ROOT = {
+						exists = no
+					}
+				}
+			}
+
+			on_remove = {
+				GER = {
+					if = {
+						limit = {
+							has_dynamic_modifier = { modifier = GER_economy_of_conquest_modifier }
+							OR = {
+								has_war_with = ROOT
+								is_subject = yes
+								ROOT = {
+									exists = no
+								}
+							}
+						}
+						clr_country_flag = GER_french_war_reparations_flag
+						add_to_variable = {	GER_monthly_consumer_goods_increase = GER_change_monthly_CG_vichy_france }
+						country_event = { id = wuw_GER_diplomacy.100 hours = 1 }
+					}
+				}
 			}
 
 			removal_cost = -1
@@ -1119,6 +1247,7 @@ ideas = {
 				conscription = -0.003
 				war_support_factor = -0.05
 				land_doctrine_cost_factor = 0.5
+				land_mastery_gain_factor = -0.15
 			}
 		}
 
@@ -1243,6 +1372,8 @@ ideas = {
 			modifier = {
 				production_speed_bunker_factor = 0.1
 				production_speed_coastal_bunker_factor = 0.1
+				bunker_max_level_terrain_limit = 1
+				coastal_bunker_max_level_terrain_limit = 1
 			}
 		}
 
@@ -1465,9 +1596,29 @@ ideas = {
 				communism_drift = -0.25
 			}
 		}
-		
+
+		ABDA_corps_expeditionnaire_spirit = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = generic_volunteer_expedition_bonus
+
+			targeted_modifier = {
+				tag = JAP
+				defense_bonus_against = 0.10
+			}
+		}
+
 	}
-	
+
 	tank_manufacturer = {
 
 		designer = yes
@@ -1611,6 +1762,45 @@ ideas = {
 			}
 			
 			traits = { artillery_manufacturer }
+		}
+
+		FRA_alsthom_manufacturer = {
+
+			name = "FRA_alsthom_organization"
+
+			picture = FRA_alsthom
+
+			allowed = {
+				original_tag = FRA
+			}
+
+			available = {
+			}
+
+			visible = {
+			}
+
+			research_bonus = {
+				train_tech = 0.15
+				support_tech = 0.07
+			}
+
+			equipment_bonus = {
+				train_equipment = {
+					build_cost_ic = -0.10
+					armor_value = 0.10
+					air_attack = 0.10
+					instant = yes
+				}
+			}
+
+			cost = 150
+
+			traits = { train_equipment_manufacturer }
+
+			ai_will_do = {
+				factor = 0
+			}
 		}
 	}
 	
@@ -1803,6 +1993,30 @@ ideas = {
 			}
 			
 			traits = { industrial_concern }
+
+			ai_will_do = {
+				factor = 2
+			}
 		}
+
+		sfr = {
+
+			picture = generic_radio_concern
+						
+			allowed = {
+				original_tag = FRA
+			}
+						
+			research_bonus = {
+				electronics = 0.15
+			}
+			
+			traits = { electronics_concern }
+
+			ai_will_do = {
+				factor = 0.5
+			}
+		}
+
 	}
 }

@@ -6,6 +6,10 @@ state={
 	
 	state_category = megalopolis2
 
+	resources = {
+		chromium = 3
+	}
+
 	history={
 		owner = BRA
 		buildings = {

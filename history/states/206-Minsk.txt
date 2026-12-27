@@ -16,6 +16,9 @@ state={
 			industrial_complex = 15
 			arms_factory = 15
 			air_base = 8
+			11370 = {
+				bunker = 1 # Minsk Fortified Region
+			}
 		}
 		add_core_of = SOV
 		add_core_of = BLR

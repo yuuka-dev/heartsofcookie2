@@ -20,6 +20,9 @@ state={
 			arms_factory = 15
 			industrial_complex = 15
 			air_base = 8
+			525 = {
+				bunker = 1 # Kiev Fortified Region
+			}
 		}
 		add_core_of = SOV
 		add_core_of = UKR

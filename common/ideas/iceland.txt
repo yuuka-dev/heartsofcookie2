@@ -75,6 +75,7 @@ ideas = {
 				send_volunteer_size = 4
 			}
 		}
+
 		ICE_dissent_in_the_working_class = {
 			allowed = {
 				always = no
@@ -96,6 +97,7 @@ ideas = {
 				stability_weekly = -0.01
 			}
 		}
+
 		ICE_christian_x = {
 			allowed = {
 				always = no
@@ -117,6 +119,33 @@ ideas = {
 				army_core_defence_factor = 0.05
 			}
 		}
+
+		ICE_the_icelandic_economy_modifier_fake_idea = {
+			name = ICE_the_icelandic_economy_modifier
+			allowed = {
+				always = no
+			}
+
+			picture = tur_balkan_central_bank_wealthy_greece
+
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = -0.1
+				production_factory_max_efficiency_factor = -0.1
+				research_speed_factor = -0.1
+				industrial_capacity_factory = -0.1
+				industrial_capacity_dockyard = -0.1
+			}
+		}
+
 		ICE_christian_x_worse = {
 			name = ICE_christian_x
 			picture = ICE_christian_x
@@ -139,6 +168,7 @@ ideas = {
 				army_core_defence_factor = 0.05
 			}
 		}
+
 		ICE_knud_i = {
 			allowed = {
 				always = no
@@ -159,6 +189,7 @@ ideas = {
 				drift_defence_factor = 0.2
 			}
 		}
+
 		ICE_marine_corps = {
 			picture = generic_reserve_divisions
 			allowed = {
@@ -177,7 +208,7 @@ ideas = {
 			modifier = {
 				special_forces_min = 24
 				special_forces_out_of_supply_factor = -0.25
-				modifier_army_sub_unit_marines_attack_factor = 0.05
+				modifier_army_sub_unit_marine_attack_factor = 0.05
 			}
 		}
 		ICE_conscription_idea = {
@@ -328,8 +359,8 @@ ideas = {
 
 			modifier = {
 				special_forces_cap = 0.25
-				modifier_army_sub_unit_marines_attack_factor = 0.05
-				modifier_army_sub_unit_marines_defence_factor = 0.05
+				modifier_army_sub_unit_marine_attack_factor = 0.05
+				modifier_army_sub_unit_marine_defence_factor = 0.05
 			}
 		}
 			
@@ -395,7 +426,13 @@ ideas = {
 
 			modifier = {
 				consumer_goods_factor = -0.10
-				supply_factor = 0.05
+				supply_consumption_factor = -0.05
+			}
+			equipment_bonus = {
+				convoy = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
 			}
 		}
 		ICE_fishing_industry_2 = {
@@ -415,12 +452,12 @@ ideas = {
 
 			modifier = {
 				consumer_goods_factor = -0.10
-				supply_factor = 0.1
+				supply_consumption_factor = -0.1
 				production_speed_buildings_factor = 0.1
 			}
 			equipment_bonus = {
 				convoy = {
-					build_cost_ic = -0.05
+					build_cost_ic = -0.10
 					instant = yes
 				}
 			}

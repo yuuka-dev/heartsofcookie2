@@ -28,6 +28,7 @@ characters={
 		}
 		country_leader={
 			ideology=fascism_ideology
+			traits = { HUN_popular_among_paramilitaries }
 			expire="1965.1.1.1"
 			id=-1
 		}
@@ -82,6 +83,7 @@ characters={
 			ideology=stalinism
 			expire="1965.1.1.1"
 			id=-1
+			traits = { HUN_ardent_stalinist }
 		}
 	}
 
@@ -121,8 +123,19 @@ characters={
 		}
 		country_leader={
 			ideology=conservatism
+			traits = { BEL_determined_prime_minister }
 			expire="1965.1.1.1"
 			id=-1
+		}
+	}
+
+	UBD_sophie_buxhoeveden = {
+		name = UBD_sophie_buxhoeveden
+		portraits = {
+			civilian = {
+				large = GFX_portrait_UBD_sophie_buxhoeveden
+				small = GFX_portrait_UBD_sophie_buxhoeveden_small
+			}
 		}
 	}
 

@@ -480,6 +480,10 @@ claim_greater_LIT_effect = {
 		add_claim_by = ROOT
 		set_state_flag = greater_lithuania_flag
 	}
+	834 = {
+		add_claim_by = ROOT
+		set_state_flag = greater_lithuania_flag
+	}
 }
 remove_all_temp_boosts_baltic = {
 	if = {
@@ -601,10 +605,11 @@ give_fascist_tank_licences = { #does not have to take non-dlc into account becau
 	}
 }
 
-give_aircraft_and_licences = {	
+give_aircraft_and_licences = {
 	if = {
 		limit = {
-			has_tech = jet_fighter2
+			#has_tech = jet_fighter2
+			is_special_project_completed = sp:sp_air_axial_jet_engine
 		}
 		create_production_license = {
 			target = ROOT
@@ -623,7 +628,8 @@ give_aircraft_and_licences = {
 	}
 	else_if = {
 		limit = {
-			has_tech = jet_fighter1
+			#has_tech = jet_fighter1
+			is_special_project_completed = sp:sp_air_jet_engine
 		}
 		create_production_license = {
 			target = ROOT
@@ -635,6 +641,63 @@ give_aircraft_and_licences = {
 		ROOT = {
 			add_equipment_to_stockpile = {
 				type = jet_fighter_equipment_1
+				amount = 360
+				producer = PREV
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_tech = advanced_small_airframe
+		}
+		create_production_license = {
+			target = ROOT
+			equipment = {
+				type = small_plane_airframe_3
+			}
+			cost_factor = 0
+		}
+		ROOT = {
+			add_equipment_to_stockpile = {
+				type = small_plane_airframe_3
+				amount = 360
+				producer = PREV
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_tech = improved_small_airframe
+		}
+		create_production_license = {
+			target = ROOT
+			equipment = {
+				type = small_plane_airframe_2
+			}
+			cost_factor = 0
+		}
+		ROOT = {
+			add_equipment_to_stockpile = {
+				type = small_plane_airframe_2
+				amount = 360
+				producer = PREV
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_tech = basic_small_airframe
+		}
+		create_production_license = {
+			target = ROOT
+			equipment = {
+				type = small_plane_airframe_1
+			}
+			cost_factor = 0
+		}
+		ROOT = {
+			add_equipment_to_stockpile = {
+				type = small_plane_airframe_1
 				amount = 360
 				producer = PREV
 			}
