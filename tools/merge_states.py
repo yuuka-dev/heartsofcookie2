@@ -13,7 +13,8 @@
   python -I tools/merge_states.py <MOD> <BASE> <THEIRS> <TSV>
          [--bucket 2c] [--ours-rev <git の版>] [--old <古い版のバニラ> ...] [--keep-old <キー,...>]
          [--take-vanilla <キー,...>]
-         [--stale hold|mod|vanilla] [--conflict hold|mod] [--multi hold|merge|mod] [--canvas theirs|work]
+         [--stale hold|mod|vanilla] [--conflict hold|mod] [--multi hold|merge|mod] [--moved hold|carry]
+         [--canvas theirs|work]
          [--apply] [--overwrite] [--report <出力 TSV>] [--detail <理由などの出力先>]
          [--out-dir <下見用の出力先>] [--only <パスの前方一致>] [--verify-against <git の版>]
 
@@ -45,12 +46,24 @@
   multi      : 値を複数持てる項目 (中核州など) を，MOD とバニラの両方が変えた
                (--multi mod で MOD の値，--multi merge で値ごとの足し引きにする)
   moved      : MOD が値を入れた州を，バニラが別のステートへ移した
+               (--moved carry で，移った先のステートに MOD の値を持っていく)
   ownership  : MOD が所有国を変えたステートに，バニラが別の国への譲渡などを足した
   stale      : MOD が基準より下げた・消した項目がある (--stale mod で MOD の値，vanilla で現行バニラの値にする)
   provinces  : MOD が州の一覧を変えた
   unsupported: この道具では安全に書き込めない形だった
 
 数の書き方だけの違い (5 と 5.000) は，変更として扱わない．
+
+州が移った項目を持っていく (--moved carry):
+  州ごとの建物 (history/buildings/<州>) と勝利点で，MOD が直した値のある州が現行バニラでは別のステートにあるとき，
+  元のステートからはその項目を外し，移った先のステートの上書きファイルを作って，そこに MOD の値を入れる．
+  移った先のファイルは，現行バニラのファイルに，持ってきた項目だけを書き込んだもの (ほかは 1 バイトも変えない)．
+  先に移った先を作り，作れたときだけ元のステートを書き換える．次のときは持っていかず，保留にする．
+    - 移った先のステートを，MOD が元から上書きしている (仕分けの一覧にある)
+    - その州が，現行バニラのどのステートにも無い
+    - 移った先の値をバニラも変えている (--conflict mod なら MOD の値にする)
+    - 日付つきのブロックなど，history/buildings と勝利点のほかにある項目
+  移った先が既に MOD と同じ値なら，上書きファイルは作らない．
 
 土台 (--canvas):
   theirs (既定): 現行バニラのファイルに，MOD の変更を書き込む．バニラが形を変えたファイル向け．
@@ -75,7 +88,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import merge_overrides as mo  # noqa: E402
 
 Tok = collections.namedtuple('Tok', 'kind start end text')
-Result = collections.namedtuple('Result', 'out issues problems ops')
+Result = collections.namedtuple('Result', 'out issues problems ops carry')
+Result.__new__.__defaults__ = ((),)
+# 移った先のステートへ持っていく項目．prov は州，pk は (パス, キー)，value は MOD の値，base は MOD の元になった版の値
+Carry = collections.namedtuple('Carry', 'prov pk value base desc')
 # 値の書き方やブロックを借りる元 (MOD や現行バニラ)．body は BOM を外した中身，tree は mo.parse_tree，view は kv_view
 Donor = collections.namedtuple('Donor', 'body tree view')
 
@@ -93,12 +109,13 @@ NUMBER_RE = re.compile(rb'^([=<>!]*)(-?\d+(?:\.\d+)?)$')
 STALE_MODES = ('hold', 'mod', 'vanilla')
 CONFLICT_MODES = ('hold', 'mod')
 MULTI_MODES = ('hold', 'merge', 'mod')
+MOVED_MODES = ('hold', 'carry')
 CANVAS_MODES = ('theirs', 'work')
 ID_KEY = ((b'state',), b'id')
 # 規則．stale: 下げた・消した項目，conflict: 双方が別の値にした項目，multi: 値を複数持てる項目を双方が変えた，
 # keep_old: 古い版と同じ値でも MOD の値として扱うキーの名前
-Rules = collections.namedtuple('Rules', 'stale conflict multi keep_old take_vanilla')
-Rules.__new__.__defaults__ = ('hold', 'hold', 'hold', (), ())
+Rules = collections.namedtuple('Rules', 'stale conflict multi keep_old take_vanilla moved')
+Rules.__new__.__defaults__ = ('hold', 'hold', 'hold', (), (), 'hold')
 
 
 def canon(v):
@@ -363,7 +380,8 @@ def key_name(key):
 
 def make_rules(rules):
     r = Rules(**rules)
-    if r.stale not in STALE_MODES or r.conflict not in CONFLICT_MODES or r.multi not in MULTI_MODES:
+    if (r.stale not in STALE_MODES or r.conflict not in CONFLICT_MODES or r.multi not in MULTI_MODES
+            or r.moved not in MOVED_MODES):
         raise ValueError(f'規則の指定が正しくない: {r}')
     def keys(names):
         return frozenset(k.encode('utf-8') if isinstance(k, str) else k for k in names)
@@ -371,7 +389,14 @@ def make_rules(rules):
     return r._replace(keep_old=keys(r.keep_old), take_vanilla=keys(r.take_vanilla))
 
 
-def resolve(vb, vo, vt, slots=None, olds=(), **rules):
+def carriable(path, key, prov):
+    """移った先のステートへ，そのまま持っていける項目か．日付つきのブロックや条件の中の項目は持っていかない．"""
+    if VP_RE.match(key):
+        return path == (b'state', b'history')
+    return path == (b'state', b'history', b'buildings', prov)
+
+
+def resolve(vb, vo, vt, slots=None, olds=(), carry=None, **rules):
     """項目ごとに結果を決める．戻り値は (あるべき値, 土台に書き込む項目, 保留の理由, MOD が変えた項目の出どころ)．
 
     あるべき値      : {(パス, キー): 比べる形の値の並び}．保留の項目は入らない．
@@ -380,7 +405,9 @@ def resolve(vb, vo, vt, slots=None, olds=(), **rules):
     出どころ        : {(パス, キー): (版の名前か None, 'old' か 'mod')}．MOD の値が基準と違う項目について，
                       'old' はその版のバニラと同じ値 (MOD は直していない)，'mod' は MOD が直した値．
     olds            : (版の名前, その版での同じステートの見え方) の並び．新しい版から順に渡す．
-    rules           : Rules の項目 (stale / conflict / multi / keep_old / take_vanilla)．
+    carry           : 移った先のステートへ持っていく項目 (Carry) を足していくリスト．moved='carry' のときに使う．
+                      渡さなければ，持っていく先が無いので，その項目は保留にする．
+    rules           : Rules の項目 (stale / conflict / multi / keep_old / take_vanilla / moved)．
     """
     r = make_rules(rules)
     exp, todo, issues, origin = {}, [], [], {}
@@ -428,6 +455,9 @@ def resolve(vb, vo, vt, slots=None, olds=(), **rules):
             continue
         pv = prov_of(path, key)
         if pv is not None and o and pv not in t_provs:
+            if r.moved == 'carry' and carry is not None and not t and carriable(path, key, pv):
+                carry.append(Carry(pv, pk, o, b, desc))   # このステートからは外す (あるべき値に入れない)
+                continue
             issues.append(('moved', desc, pk))
             continue
         if t != b:                                        # MOD もバニラも変えた
@@ -462,10 +492,13 @@ def classify(vb, vo, vt, slots=None, olds=(), **rules):
     return [(kind, desc) for kind, desc, _ in resolve(vb, vo, vt, slots, olds, **rules)[2]]
 
 
-def verify(base, ours, theirs, out, slots=None, olds=(), **rules):
-    """書き込んだ結果 out を検査する．問題の説明のリストを返す (空なら問題なし)．引数は BOM を外した中身．"""
+def verify(base, ours, theirs, out, slots=None, olds=(), carry=None, **rules):
+    """書き込んだ結果 out を検査する．問題の説明のリストを返す (空なら問題なし)．引数は BOM を外した中身．
+
+    carry は resolve と同じ (移った先へ持っていく項目の受け取り先)．
+    """
     vb, vo, vt, vm = (kv_view(mo.parse_tree(x)) for x in (base, ours, theirs, out))
-    exp, _, issues, _ = resolve(vb, vo, vt, slots, olds, **rules)
+    exp, _, issues, _ = resolve(vb, vo, vt, slots, olds, carry, **rules)
     problems = [f'規則が要る項目 ({kind}): {desc}' for kind, desc, _ in issues]
     skip = {pk for _, _, pk in issues}
     for pk in sorted((set(exp) | set(vm)) - skip):
@@ -497,19 +530,23 @@ def load_state_views(root):
     return views
 
 
-def state_files(root):
+def state_files(root, views=None):
     """バニラのフォルダの history/states を全部読み，{ステートの ID: ファイルのパス} にする．
 
     同じ ID のファイルが複数あれば，名前の順で最初のものを使う (load_state_views と同じ)．
+    views に辞書を渡すと，{ファイルのパス: 見え方} を入れる．
     """
     d = os.path.join(root, 'history', 'states')
     files = {}
     for name in sorted(os.listdir(d)):
         if name.lower().endswith('.txt'):
             path = os.path.join(d, name)
-            sid = state_id(kv_view(mo.parse_tree(mo.split_bom(mo.read(path))[1])))
+            v = kv_view(mo.parse_tree(mo.split_bom(mo.read(path))[1]))
+            sid = state_id(v)
             if sid is not None and sid not in files:
                 files[sid] = path
+                if views is not None:
+                    views[path] = v
     return files
 
 
@@ -1033,7 +1070,8 @@ def merge_state(base_raw, ours_raw, theirs_raw, slots=None, olds=(), canvas_raw=
     tree_o, tree_t = mo.parse_tree(ours), mo.parse_tree(theirs)
     tree_c = tree_t if canvas_raw is None else mo.parse_tree(canvas)
     vb, vo, vt, vc = kv_view(mo.parse_tree(base)), kv_view(tree_o), kv_view(tree_t), kv_view(tree_c)
-    exp, _, issues, _ = resolve(vb, vo, vt, slots, olds, **rules)
+    carry = []
+    exp, _, issues, _ = resolve(vb, vo, vt, slots, olds, carry, **rules)
     if issues:
         return Result(None, [(k, d) for k, d, _ in issues], [], collections.Counter())
     todo = sorted(pk for pk in set(exp) | set(vc) if cvals(vc, pk) != exp.get(pk, []))
@@ -1048,7 +1086,66 @@ def merge_state(base_raw, ours_raw, theirs_raw, slots=None, olds=(), canvas_raw=
         out = apply_edits(canvas, edits)
     except EditOverlap as e:
         return Result(None, [('unsupported', str(e))], [], ops)
-    return Result((mo.BOM if bom else b'') + out, [], verify(base, ours, theirs, out, slots, olds, **rules), ops)
+    return Result((mo.BOM if bom else b'') + out, [], verify(base, ours, theirs, out, slots, olds, [], **rules), ops,
+                  tuple(carry))
+
+
+def carry_expected(vt, items):
+    """移った先のステートのあるべき値．現行バニラの値に，持ってきた項目を重ねる．(あるべき値, 問題の説明)"""
+    exp = {pk: cvals(vt, pk) for pk in vt if vt[pk]}
+    seen, clash = {}, []
+    for pk, value, _ in items:
+        if pk in seen and seen[pk] != list(value):
+            clash.append(f'{label(pk)}: 持っていく値が 2 つある ({fmt(seen[pk])} と {fmt(value)})')
+        seen[pk] = list(value)
+        exp[pk] = list(value)
+    return exp, clash
+
+
+def verify_carry(theirs_raw, items, out_raw):
+    """移った先のファイル out を検査する．現行バニラと違ってよいのは，持ってきた項目だけ．問題の説明のリストを返す．"""
+    theirs, out = mo.split_bom(theirs_raw)[1], mo.split_bom(out_raw)[1]
+    vt, vm = kv_view(mo.parse_tree(theirs)), kv_view(mo.parse_tree(out))
+    exp, problems = carry_expected(vt, items)
+    for pk in sorted(set(exp) | set(vm)):
+        e, g = exp.get(pk, []), cvals(vm, pk)
+        if e != g:
+            problems.append(f'{label(pk)}: あるべき値 {fmt(e)} / 結果 {fmt(g)}')
+    if mo.brace_balance(out) != mo.brace_balance(theirs):
+        problems.append(f'括弧の数が土台と違う (土台 {mo.brace_balance(theirs)} / 結果 {mo.brace_balance(out)})')
+    return problems
+
+
+def carry_to(theirs_raw, items):
+    """移った先のステート (現行バニラのファイル) に，持ってきた項目を書き込む．out が None なら書けない (issues に理由)．
+
+    items: (項目, MOD の値, 値の書き方を借りる MOD のファイルの中身) の並び．
+    """
+    bom, canvas = mo.split_bom(theirs_raw)
+    tree = mo.parse_tree(canvas)
+    vt = kv_view(tree)
+    exp, clash = carry_expected(vt, items)
+    if clash:
+        return Result(None, [('unsupported', c) for c in clash], [], collections.Counter())
+    todo = sorted(pk for pk in set(exp) | set(vt) if cvals(vt, pk) != exp.get(pk, []))
+    root = parse_cst(canvas)
+    if cst_as_tree(root) != tree:
+        return Result(None, [('unsupported', '土台の解析結果が 2 つの方法で一致しない')], [], collections.Counter())
+    donors = []
+    for raw in dict.fromkeys(raw for _, _, raw in items):
+        body = mo.split_bom(raw)[1]
+        t = mo.parse_tree(body)
+        donors.append(Donor(body, t, kv_view(t)))
+    donors.append(Donor(canvas, tree, vt))
+    edits, ops, unsupported = plan_edits(canvas, root, vt, tuple(donors), exp, todo)
+    if unsupported:
+        return Result(None, [('unsupported', u) for u in unsupported], [], ops)
+    try:
+        out = apply_edits(canvas, edits)
+    except EditOverlap as e:
+        return Result(None, [('unsupported', str(e))], [], ops)
+    out = (mo.BOM if bom else b'') + out
+    return Result(out, [], verify_carry(theirs_raw, items, out), ops)
 
 
 # ---------------------------------------------------------------- 実行
@@ -1067,6 +1164,7 @@ def main():
     ap.add_argument('--stale', choices=STALE_MODES, default='hold')
     ap.add_argument('--conflict', choices=CONFLICT_MODES, default='hold')
     ap.add_argument('--multi', choices=MULTI_MODES, default='hold')
+    ap.add_argument('--moved', choices=MOVED_MODES, default='hold')
     ap.add_argument('--canvas', choices=CANVAS_MODES, default='theirs')
     ap.add_argument('--apply', action='store_true')
     ap.add_argument('--overwrite', action='store_true')
@@ -1084,10 +1182,13 @@ def main():
     if a.verify_against and (a.apply or a.ours_rev):
         ap.error('--verify-against は --apply / --ours-rev と同時に使えない')
 
-    rows = []
+    rows, state_rows = [], []                             # state_rows: MOD が元から上書きしているステート全部
     with open(a.tsv, encoding='utf-8', newline='') as f:
         for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):
-            if not r['rel'].startswith('history/states/') or not r['bucket'].startswith(a.bucket) or r['kind'] != 'text':
+            if not r['rel'].startswith('history/states/') or r['kind'] != 'text':
+                continue
+            state_rows.append(r)
+            if not r['bucket'].startswith(a.bucket):
                 continue
             if a.only and not r['rel'].startswith(a.only):
                 continue
@@ -1096,14 +1197,95 @@ def main():
     slots = load_category_slots(a.theirs, a.mod)
     versions = load_old_versions(a.old)
     rules = dict(stale=a.stale, conflict=a.conflict, multi=a.multi, keep_old=tuple(k for k in a.keep_old.split(',') if k),
-                 take_vanilla=tuple(k for k in a.take_vanilla.split(',') if k))
-    theirs_files = None                                   # 名前が変わったステート用: 現行バニラの {ID: パス}
+                 take_vanilla=tuple(k for k in a.take_vanilla.split(',') if k), moved=a.moved)
     rev = a.verify_against or a.ours_rev
     stat = collections.Counter()
     kinds = collections.Counter()
     items = collections.Counter()
     ops_total = collections.Counter()
     out_rows, details = [], []
+    index = {}                                            # 現行バニラのステートの表．要るときに 1 回だけ作る
+    moves = collections.defaultdict(list)                 # {移った先のファイル: [(Carry, 元の rel, MOD の中身)]}
+    deferred = []                                         # 移った先を作ってから書き換える元のステート
+
+    def theirs_index():
+        """files: {ID: パス}，views: {パス: 見え方}，sid: {パス: ID}，prov: {州: パス}．"""
+        if not index:
+            views = {}
+            files = state_files(a.theirs, views)
+            index.update(files=files, views=views, sid={p_: s_ for s_, p_ in files.items()},
+                         prov={x: p_ for p_, v_ in views.items() for x in v_.get(PROV_KEY, [])})
+        return index
+
+    def mod_state_ids():
+        """MOD が元から上書きしているステートの ID．基準バニラの同じ名前のファイルから読む．"""
+        if 'mod_ids' not in index:
+            ids = set()
+            for r0 in state_rows:
+                bp0 = mo.source_path(a.base, r0['base_src'], r0['rel']) if r0['base_src'] else None
+                if bp0 and os.path.isfile(bp0):
+                    ids.add(state_id(kv_view(mo.parse_tree(mo.split_bom(mo.read(bp0))[1]))))
+            index['mod_ids'] = ids
+        return index['mod_ids']
+
+    def carry_target(c, ours_raw):
+        """州が移った先を探す．(移った先のファイル, 持っていけない理由, 既に同じ値か)"""
+        ix = theirs_index()
+        tp2 = ix['prov'].get(c.prov)
+        if tp2 is None:
+            return None, f'州 {c.prov.decode()} は，現行バニラのどのステートにも無い', False
+        name = os.path.basename(tp2)
+        if ix['sid'][tp2] in mod_state_ids():
+            return tp2, f'移った先 {name} を MOD が上書きしている', False
+        td = cvals(ix['views'][tp2], c.pk)
+        if td == c.value:
+            return tp2, None, True
+        if td != c.base and a.conflict != 'mod':
+            return tp2, f'移った先 {name} の値をバニラも変えている (現行 {fmt(td)})', False
+        trial = carry_to(mo.read(tp2), [(c.pk, c.value, ours_raw)])
+        if trial.out is None or trial.problems:
+            why = '; '.join([d for _, d in trial.issues] + list(trial.problems))
+            return tp2, f'移った先 {name} に書き込めない: {why}', False
+        return tp2, None, False
+
+    def add_note(rec, text):
+        rec['note'] = (rec['note'] + '; ' if rec['note'] else '') + text
+
+    def hold(rec, rel, issues, differs):
+        ks = collections.Counter(k for k, _ in issues)
+        rec['status'] = 'held'
+        rec['issues'] = ' '.join(f'{k}:{v}' for k, v in sorted(ks.items()))
+        if differs:
+            add_note(rec, '作業ツリーのファイルは元と違う')
+        stat['保留 (規則が要る)'] += 1
+        for k, v in ks.items():
+            kinds[k] += 1
+            items[k] += v
+        details.append((rel, [f'{k}: {d}' for k, d in issues]))
+
+    def commit(rec, res, plan, out_rel, np, old_path):
+        """結果を書き出して，状態を決める．old_path は，書けたら消す古い名前のファイル．"""
+        if a.out_dir:
+            op = os.path.join(a.out_dir, out_rel.replace('/', os.sep))
+            os.makedirs(os.path.dirname(op), exist_ok=True)
+            with open(op, 'wb') as f:
+                f.write(res.out)
+        rec['status'] = plan
+        if plan == 'unchanged':
+            stat['いまのファイルと同じ (取り込み済み)'] += 1
+        elif plan == 'diverged':
+            stat['作業ツリーのファイルが元とも結果とも違う (上書きしない)'] += 1
+        elif plan == 'applied':
+            with open(np, 'wb') as f:
+                f.write(res.out)
+            if old_path:                                  # 新しい名前で書けたので，古い名前のファイルを消す
+                os.remove(old_path)
+            stat['書き換えた'] += 1
+        else:
+            stat['書き換えられる'] += 1
+        if plan != 'diverged':
+            ops_total.update(res.ops)
+
     for r in rows:
         rel = r['rel']
         out_rel = rel                                     # 書き出す先．バニラが名前を変えていれば，新しい名前
@@ -1113,15 +1295,13 @@ def main():
         rec = dict(rel=rel, status='', issues='', ops='', lost_comments='', note='')
         out_rows.append(rec)
 
-        def note(text):
-            rec['note'] = (rec['note'] + '; ' if rec['note'] else '') + text
+        def note(text, rec=rec):
+            add_note(rec, text)
 
         sid = None
         if tp is None and bp and os.path.isfile(bp):      # 同じ名前のファイルが現行バニラに無い: ID で探す
-            if theirs_files is None:
-                theirs_files = state_files(a.theirs)
             sid = state_id(kv_view(mo.parse_tree(mo.split_bom(mo.read(bp))[1])))
-            tp = theirs_files.get(sid)
+            tp = theirs_index()['files'].get(sid)
             if tp:
                 out_rel = 'history/states/' + os.path.basename(tp)
                 note('改名: ' + os.path.basename(tp))
@@ -1146,7 +1326,15 @@ def main():
             continue
         olds = olds_for(versions, ours_view) if versions else ()
         if a.verify_against:
-            probs = verify(*(mo.split_bom(x)[1] for x in (base_raw, ours_raw, theirs_raw, work_raw)), slots, olds, **rules)
+            carried, targets = [], []
+            probs = verify(*(mo.split_bom(x)[1] for x in (base_raw, ours_raw, theirs_raw, work_raw)), slots, olds, carried,
+                           **rules)
+            for c in carried:                             # 州が移った先を探す
+                tp2, why, same = carry_target(c, ours_raw)
+                if why:
+                    probs.append(f'規則が要る項目 (moved): {c.desc} ({why})')
+                elif not same:
+                    targets.append((tp2, c))
             if stale_name and wp != mp:
                 probs.append('古い名前のファイルが残っている: ' + rel)
             if out_rel != rel and wp == mp:               # まだ新しい名前になっていない
@@ -1166,20 +1354,23 @@ def main():
                 note(f'{len(probs)} 件')
                 stat['検査に引っかかった'] += 1
                 details.append((rel, probs))
+            if rec['status'] in ('ok', 'ok-asis'):        # 元のステートが決まりどおりなら，移った先も見る
+                for tp2, c in targets:
+                    moves[tp2].append((c, rel, ours_raw))
             continue
         res = merge_state(base_raw, ours_raw, theirs_raw, slots, olds, work_raw if a.canvas == 'work' else None, **rules)
         rec['ops'] = ' '.join(f'{k}:{v}' for k, v in sorted(res.ops.items()))
-        if res.out is None:
-            ks = collections.Counter(k for k, _ in res.issues)
-            rec['status'] = 'held'
-            rec['issues'] = ' '.join(f'{k}:{v}' for k, v in sorted(ks.items()))
-            if work_raw != ours_raw:
-                note('作業ツリーのファイルは元と違う')
-            stat['保留 (規則が要る)'] += 1
-            for k, v in ks.items():
-                kinds[k] += 1
-                items[k] += v
-            details.append((rel, [f'{k}: {d}' for k, d in res.issues]))
+        targets, blocked = [], []
+        for c in res.carry:                               # 州が移った先を探す
+            tp2, why, same = carry_target(c, ours_raw)
+            if why:
+                blocked.append(('moved', f'{c.desc} ({why})'))
+            elif same:
+                note(f'移った先 {os.path.basename(tp2)} は既に同じ値: {label(c.pk)} {fmt(c.value)}')
+            else:
+                targets.append((tp2, c))
+        if res.out is None or blocked:
+            hold(rec, rel, list(res.issues) + blocked, work_raw != ours_raw)
             continue
         if res.problems:
             rec['status'] = 'failed'
@@ -1191,29 +1382,68 @@ def main():
         if lost:
             rec['lost_comments'] = str(len(lost))
             details.append((rel, ['引き継がれない MOD のコメント: ' + c.decode('utf-8', 'replace') for c in lost]))
-        if a.out_dir:
-            op = os.path.join(a.out_dir, out_rel.replace('/', os.sep))
-            os.makedirs(os.path.dirname(op), exist_ok=True)
-            with open(op, 'wb') as f:
-                f.write(res.out)
         if res.out == work_raw and not stale_name:
-            rec['status'] = 'unchanged'
-            stat['いまのファイルと同じ (取り込み済み)'] += 1
+            plan = 'unchanged'
         elif work_raw != ours_raw and not a.overwrite and a.canvas != 'work':
-            rec['status'] = 'diverged'
-            stat['作業ツリーのファイルが元とも結果とも違う (上書きしない)'] += 1
-        elif a.apply:
-            with open(np, 'wb') as f:
-                f.write(res.out)
-            if stale_name:                                # 新しい名前で書けたので，古い名前のファイルを消す
-                os.remove(mp)
-            rec['status'] = 'applied'
-            stat['書き換えた'] += 1
+            plan = 'diverged'
         else:
-            rec['status'] = 'ready'
-            stat['書き換えられる'] += 1
-        if rec['status'] != 'diverged':
-            ops_total.update(res.ops)
+            plan = 'applied' if a.apply else 'ready'
+        job = (rec, res, plan, out_rel, np, mp if stale_name else None)
+        if targets and plan != 'diverged':                # 移った先を作ってから，このファイルを書き換える
+            for tp2, c in targets:
+                note(f'移った先 {os.path.basename(tp2)}: {label(c.pk)} {fmt(c.value)}')
+                moves[tp2].append((c, rel, ours_raw))
+            deferred.append((job, rel, [tp2 for tp2, _ in targets]))
+        else:
+            commit(*job)
+
+    # 州が移った先のステート．先にこちらを作り，作れたものだけ，元のステートを書き換える
+    dest_ok = {}
+    for tp2 in sorted(moves):
+        group = moves[tp2]
+        dest_rel = 'history/states/' + os.path.basename(tp2)
+        dp = os.path.join(a.mod, dest_rel.replace('/', os.sep))
+        rec = dict(rel=dest_rel, status='', issues='', ops='', lost_comments='',
+                   note='持ってきた: ' + ', '.join(f'{os.path.basename(src)} の {label(c.pk)} {fmt(c.value)}' for c, src, _ in group))
+        out_rows.append(rec)
+        its = [(c.pk, c.value, ours) for c, _, ours in group]
+        theirs_raw = mo.read(tp2)
+        work_raw = mo.read(dp) if os.path.isfile(dp) else None
+        if a.verify_against:
+            if work_raw is None:
+                probs = ['移った先のファイルが無い (MOD の値がどこにも入っていない)']
+            else:
+                probs = verify_carry(theirs_raw, its, work_raw)
+            if probs:
+                rec['status'] = 'ng'
+                add_note(rec, f'{len(probs)} 件')
+                stat['検査に引っかかった'] += 1
+                details.append((dest_rel, probs))
+            else:
+                rec['status'] = 'ok'
+                stat['検査を通った'] += 1
+            continue
+        res = carry_to(theirs_raw, its)
+        rec['ops'] = ' '.join(f'{k}:{v}' for k, v in sorted(res.ops.items()))
+        if res.out is None or res.problems:
+            rec['status'] = 'failed'
+            stat['書き込み後の検査に失敗 (書き換えない)'] += 1
+            details.append((dest_rel, [f'{k}: {d}' for k, d in res.issues] + list(res.problems)))
+            dest_ok[tp2] = False
+            continue
+        if res.out != work_raw and work_raw is not None and not a.overwrite:
+            rec['status'] = 'diverged'                    # 手で直されているかもしれないので，断りなしには上書きしない
+            stat['移った先のファイルが結果と違う (上書きしない)'] += 1
+            dest_ok[tp2] = False
+            continue
+        dest_ok[tp2] = True
+        commit(rec, res, 'unchanged' if res.out == work_raw else 'applied' if a.apply else 'ready', dest_rel, dp, None)
+    for job, rel, tps in deferred:
+        bad = [tp2 for tp2 in tps if not dest_ok.get(tp2)]
+        if bad:
+            hold(job[0], rel, [('moved', f'移った先 {os.path.basename(tp2)} を書き換えられない') for tp2 in bad], False)
+        else:
+            commit(*job)
 
     if a.report:
         cols = ['rel', 'status', 'issues', 'ops', 'lost_comments', 'note']
@@ -1235,11 +1465,13 @@ def main():
         what = ' (書き換えあり)' if a.apply else ' (試算のみ)'
     src = f'，MOD の元は {rev}' if rev else ''
     print(f'対象 {len(rows)} 本{what}{src}')
-    print(f'規則: stale={a.stale} conflict={a.conflict} multi={a.multi} keep-old={a.keep_old or "(なし)"}'
+    print(f'規則: stale={a.stale} conflict={a.conflict} multi={a.multi} moved={a.moved} keep-old={a.keep_old or "(なし)"}'
           f' take-vanilla={a.take_vanilla or "(なし)"} 土台={a.canvas}'
           f' / 古い版: {", ".join(n for n, _ in versions) or "(なし)"}')
     for k, v in sorted(stat.items()):
         print(f'  {v:5d}  {k}')
+    if moves:
+        print(f'州が移った先のステート {len(moves)} 本を含む: ' + ', '.join(os.path.basename(p_) for p_ in sorted(moves)))
     if kinds:
         print('保留の理由 (本数 / 項目数．1 本に複数の理由があることがある):')
         for k, v in kinds.most_common():

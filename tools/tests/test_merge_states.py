@@ -1029,6 +1029,273 @@ class Renamed(unittest.TestCase):
             self.assertEqual(mo.read(os.path.join(mod, self.OLD)), self.WANT)
 
 
+# MOD が州 20 の港を 5 にした．現行バニラでは，州 20 は別のステート (ID 2) へ移っている
+OURS_NB = BASE.replace(b'naval_base = 1', b'naval_base = 5')
+THEIRS_GONE = THEIRS.replace(b'10 20 30 40', b'10 30 40').replace(b'\t\t\t20 = {\n\t\t\t\tnaval_base = 1\n\t\t\t}\n', b'')
+NB = ((b'state', b'history', b'buildings', b'20'), b'naval_base')
+DEST = b'''state = {
+	id = 2
+	name = "STATE_2"
+	manpower = 500
+	state_category = rural
+	history = {
+		owner = AAA
+		buildings = {
+			infrastructure = 1
+			20 = {
+				naval_base = 1 # port
+			}
+		}
+	}
+	provinces = {
+		20 50
+	}
+	local_supplies = 0.0
+}
+'''
+DEST_5 = DEST.replace(b'naval_base = 1 # port', b'naval_base = 5 # port')
+
+
+class Moved(unittest.TestCase):
+    """MOD が値を入れた州を，バニラが別のステートへ移している項目 (--moved carry)．"""
+
+    def test_fixture(self):
+        self.assertNotIn(NB, view(THEIRS_GONE))
+        self.assertEqual((view(BASE)[NB], view(OURS_NB)[NB], view(DEST)[NB]), ([b'=1'], [b'=5'], [b'=1']))
+
+    def test_default_is_held(self):
+        r = merged(OURS_NB, theirs=THEIRS_GONE)
+        self.assertIsNone(r.out)
+        self.assertEqual([k for k, _ in r.issues], ['moved'])
+        self.assertEqual(tuple(r.carry), ())
+
+    def test_carry_drops_the_item_here_and_reports_it(self):
+        r = merged(OURS_NB, theirs=THEIRS_GONE, moved='carry')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, THEIRS_GONE)
+        self.assertEqual(len(r.carry), 1)
+        c = r.carry[0]
+        self.assertEqual((c.prov, c.pk, c.value, c.base), (b'20', NB, [b'=5'], [b'=1']))
+
+    def test_carry_on_the_work_canvas_removes_the_item(self):
+        r = merged(OURS_NB, theirs=THEIRS_GONE, canvas_raw=OURS_NB, moved='carry')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertNotIn(NB, view(r.out))
+        self.assertNotIn(b'naval_base', r.out)
+        self.assertNotIn(b'20 = {', r.out)                                             # 空になったブロックは残さない
+        self.assertEqual(len(r.carry), 1)
+
+    def test_victory_point_is_carried(self):
+        ours = BASE.replace(b'victory_points = { 10 5 } # Capital', b'victory_points = { 10 5 }\n\t\tvictory_points = { 30 3 }')
+        theirs = THEIRS.replace(b'10 20 30 40', b'10 20 40')
+        r = merged(ours, theirs=theirs, moved='carry')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, theirs)
+        self.assertEqual([(c.prov, c.pk, c.value) for c in r.carry], [(b'30', ((b'state', b'history'), b'victory_points[30]'), [b'3'])])
+
+    def test_item_the_mod_did_not_change_is_not_carried(self):
+        r = merged(BASE, theirs=THEIRS_GONE, moved='carry')                              # 港は基準のまま
+        self.assertEqual((r.issues, r.problems, tuple(r.carry)), ([], [], ()))
+        self.assertEqual(r.out, THEIRS_GONE)
+
+    def test_item_in_a_dated_block_is_still_held(self):
+        ours = BASE.replace(b'\t\t}\n\t}\n\tprovinces={',
+                            b'\t\t}\n\t\t1939.1.1 = {\n\t\t\tbuildings = {\n\t\t\t\t20 = {\n\t\t\t\t\tbunker = 2\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\tprovinces={')
+        self.assertIn(((b'state', b'history', b'1939.1.1', b'buildings', b'20'), b'bunker'), view(ours))
+        r = merged(ours, theirs=THEIRS_GONE, moved='carry')
+        self.assertIsNone(r.out)
+        self.assertEqual([k for k, _ in r.issues], ['moved'])
+
+    def test_verify_needs_a_place_to_put_the_carried_items(self):
+        args = (BASE, OURS_NB, THEIRS_GONE, THEIRS_GONE)
+        self.assertTrue(ms.verify(*args))                                              # 既定は保留
+        self.assertTrue(ms.verify(*args, moved='carry'))                               # 持っていく項目の受け取り先が無い
+        got = []
+        self.assertEqual(ms.verify(*args, carry=got, moved='carry'), [])
+        self.assertEqual([c.pk for c in got], [NB])
+        left = THEIRS.replace(b'10 20 30 40', b'10 30 40').replace(b'naval_base = 1', b'naval_base = 5')   # 元のステートに残っている
+        self.assertTrue(ms.verify(BASE, OURS_NB, THEIRS_GONE, left, carry=[], moved='carry'))
+
+    def test_unknown_mode_is_rejected(self):
+        with self.assertRaises(ValueError):
+            merged(OURS_NB, theirs=THEIRS_GONE, moved='somewhere')
+
+    # ---- 移った先のステートへの書き込み
+
+    def test_destination_gets_the_value(self):
+        items = [(NB, [b'=5'], OURS_NB)]
+        r = ms.carry_to(DEST, items)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, DEST_5)                                                # 値だけが変わり，コメントも残る
+        self.assertEqual(ms.verify_carry(DEST, items, r.out), [])
+
+    def test_destination_without_the_block_gets_one(self):
+        bare = DEST.replace(b'\t\t\t20 = {\n\t\t\t\tnaval_base = 1 # port\n\t\t\t}\n', b'')
+        self.assertNotIn(NB, view(bare))
+        r = ms.carry_to(bare, [(NB, [b'=5'], OURS_NB)])
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(view(r.out), {**view(bare), NB: [b'=5']})
+        self.assertIn(b'\t\t\t20 = {\n\t\t\t\tnaval_base = 5\n\t\t\t}\n', r.out)
+
+    def test_destination_victory_point(self):
+        pk = ((b'state', b'history'), b'victory_points[20]')
+        donor = BASE.replace(b'victory_points = { 10 5 } # Capital', b'victory_points = { 10 5 }\n\t\tvictory_points = { 20 3 }')
+        r = ms.carry_to(DEST, [(pk, [b'3'], donor)])
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(view(r.out), {**view(DEST), pk: [b'3']})
+
+    def test_two_values_for_one_item_cannot_be_written(self):
+        r = ms.carry_to(DEST, [(NB, [b'=5'], OURS_NB), (NB, [b'=7'], OURS_NB.replace(b'naval_base = 5', b'naval_base = 7'))])
+        self.assertIsNone(r.out)
+        self.assertTrue(r.issues)
+
+    def test_verify_carry_allows_only_the_carried_items(self):
+        items = [(NB, [b'=5'], OURS_NB)]
+        self.assertTrue(ms.verify_carry(DEST, items, DEST))                            # 値が入っていない
+        self.assertTrue(ms.verify_carry(DEST, items, DEST_5.replace(b'manpower = 500', b'manpower = 501')))
+        self.assertTrue(ms.verify_carry(DEST, items, DEST_5.replace(b'\tlocal_supplies = 0.0\n}', b'\tlocal_supplies = 0.0\n')))
+        self.assertEqual(ms.verify_carry(DEST, items, DEST_5), [])
+
+
+class MovedMain(unittest.TestCase):
+    """--moved carry を付けて実行したときの，元のステートと移った先のステートの扱い．"""
+    HEAD = 'rel\tkind\tbase_src\ttheirs_src\tbucket\n'
+    SRC, DST = 'history/states/1-Here.txt', 'history/states/2-There.txt'
+    ROW = SRC + '\ttext\troot\troot\t2c both\n'
+    run_main, report, git = Renamed.run_main, Renamed.report, Renamed.git
+
+    def tree(self, tmp, dest=DEST, rows=None):
+        mod, base, theirs = (os.path.join(tmp, x) for x in ('mod', 'base', 'theirs'))
+        _write(os.path.join(mod, self.SRC), OURS_NB)
+        _write(os.path.join(base, self.SRC), BASE)
+        _write(os.path.join(theirs, self.SRC), THEIRS_GONE)
+        if dest is not None:
+            _write(os.path.join(theirs, self.DST), dest)
+        tsv = os.path.join(tmp, 'c.tsv')
+        with open(tsv, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(self.HEAD + (rows or self.ROW))
+        return mod, base, theirs, tsv, os.path.join(tmp, 'r.tsv')
+
+    def statuses(self, rep):
+        return {r['rel']: r['status'] for r in self.report(rep)}
+
+    def test_without_the_rule_the_file_is_held(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv, rep = self.tree(tmp)
+            self.run_main(mod, base, theirs, tsv, '--apply', '--report', rep)
+            self.assertEqual(self.statuses(rep), {self.SRC: 'held'})
+            self.assertEqual(mo.read(os.path.join(mod, self.SRC)), OURS_NB)
+            self.assertFalse(os.path.exists(os.path.join(mod, self.DST)))
+
+    def test_carry_writes_both_states(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv, rep = self.tree(tmp)
+            self.run_main(mod, base, theirs, tsv, '--moved', 'carry', '--apply', '--report', rep)
+            self.assertEqual(self.statuses(rep), {self.SRC: 'applied', self.DST: 'applied'})
+            self.assertEqual(mo.read(os.path.join(mod, self.SRC)), THEIRS_GONE)
+            self.assertEqual(mo.read(os.path.join(mod, self.DST)), DEST_5)
+            notes = {r['rel']: r['note'] for r in self.report(rep)}
+            self.assertIn('2-There.txt', notes[self.SRC])
+            self.assertIn('1-Here.txt', notes[self.DST])
+
+    def test_dry_run_writes_nothing_but_the_out_dir(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv, rep = self.tree(tmp)
+            outd = os.path.join(tmp, 'out')
+            self.run_main(mod, base, theirs, tsv, '--moved', 'carry', '--report', rep, '--out-dir', outd)
+            self.assertEqual(self.statuses(rep), {self.SRC: 'ready', self.DST: 'ready'})
+            self.assertEqual(mo.read(os.path.join(mod, self.SRC)), OURS_NB)
+            self.assertFalse(os.path.exists(os.path.join(mod, self.DST)))
+            self.assertEqual(mo.read(os.path.join(outd, self.SRC)), THEIRS_GONE)
+            self.assertEqual(mo.read(os.path.join(outd, self.DST)), DEST_5)
+
+    def test_destination_overridden_by_the_mod_is_held(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv, rep = self.tree(tmp, rows=self.ROW + self.DST + '\ttext\troot\troot\t2a mod only\n')
+            mine = DEST.replace(b'manpower = 500', b'manpower = 900')
+            _write(os.path.join(mod, self.DST), mine)
+            _write(os.path.join(base, self.DST), DEST)
+            self.run_main(mod, base, theirs, tsv, '--moved', 'carry', '--apply', '--report', rep)
+            self.assertEqual(self.statuses(rep), {self.SRC: 'held'})
+            self.assertEqual(self.report(rep)[0]['issues'], 'moved:1')
+            self.assertEqual(mo.read(os.path.join(mod, self.SRC)), OURS_NB)
+            self.assertEqual(mo.read(os.path.join(mod, self.DST)), mine)
+
+    def test_province_missing_from_current_vanilla_is_held(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv, rep = self.tree(tmp, dest=None)
+            self.run_main(mod, base, theirs, tsv, '--moved', 'carry', '--apply', '--report', rep)
+            self.assertEqual(self.statuses(rep), {self.SRC: 'held'})
+            self.assertEqual(mo.read(os.path.join(mod, self.SRC)), OURS_NB)
+
+    def test_value_changed_by_vanilla_too_follows_the_conflict_rule(self):
+        dest3 = DEST.replace(b'naval_base = 1 # port', b'naval_base = 3 # port')
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv, rep = self.tree(tmp, dest=dest3)
+            self.run_main(mod, base, theirs, tsv, '--moved', 'carry', '--apply', '--report', rep)
+            self.assertEqual(self.statuses(rep), {self.SRC: 'held'})
+            self.assertFalse(os.path.exists(os.path.join(mod, self.DST)))
+            self.run_main(mod, base, theirs, tsv, '--moved', 'carry', '--conflict', 'mod', '--apply', '--report', rep)
+            self.assertEqual(self.statuses(rep), {self.SRC: 'applied', self.DST: 'applied'})
+            self.assertEqual(mo.read(os.path.join(mod, self.DST)), DEST_5)
+
+    def test_destination_that_already_has_the_value_needs_no_override(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv, rep = self.tree(tmp, dest=DEST_5)
+            self.run_main(mod, base, theirs, tsv, '--moved', 'carry', '--apply', '--report', rep)
+            self.assertEqual(self.statuses(rep), {self.SRC: 'applied'})
+            self.assertEqual(mo.read(os.path.join(mod, self.SRC)), THEIRS_GONE)
+            self.assertFalse(os.path.exists(os.path.join(mod, self.DST)))
+
+    def test_with_a_git_revision_runs_are_repeatable_and_verifiable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv, rep = self.tree(tmp)
+            self.git(mod, 'init', '-q')
+            self.git(mod, 'add', '-A')
+            self.git(mod, 'commit', '-q', '-m', 'v0')
+            args = (mod, base, theirs, tsv, '--report', rep, '--moved', 'carry')
+            src, dst = os.path.join(mod, self.SRC), os.path.join(mod, self.DST)
+            self.run_main(*args, '--verify-against', 'HEAD')
+            self.assertEqual(self.statuses(rep), {self.SRC: 'untouched'})              # 移った先は，まだ見ない
+            self.run_main(*args, '--ours-rev', 'HEAD', '--apply')
+            self.assertEqual(self.statuses(rep), {self.SRC: 'applied', self.DST: 'applied'})
+            self.run_main(*args, '--ours-rev', 'HEAD', '--apply')
+            self.assertEqual(self.statuses(rep), {self.SRC: 'unchanged', self.DST: 'unchanged'})
+            self.assertEqual((mo.read(src), mo.read(dst)), (THEIRS_GONE, DEST_5))
+            self.run_main(*args, '--verify-against', 'HEAD')
+            self.assertEqual(self.statuses(rep), {self.SRC: 'ok', self.DST: 'ok'})
+            # 移った先が手で変えられていたら，検査で見つかり，断りなしには上書きしない
+            _write(dst, DEST_5.replace(b'naval_base = 5', b'naval_base = 4'))
+            self.run_main(*args, '--verify-against', 'HEAD')
+            self.assertEqual(self.statuses(rep), {self.SRC: 'ok', self.DST: 'ng'})
+            self.run_main(*args, '--ours-rev', 'HEAD', '--apply')
+            self.assertEqual(self.statuses(rep)[self.DST], 'diverged')
+            self.assertEqual(mo.read(dst), DEST_5.replace(b'naval_base = 5', b'naval_base = 4'))
+            self.run_main(*args, '--ours-rev', 'HEAD', '--apply', '--overwrite')
+            self.assertEqual(self.statuses(rep), {self.SRC: 'unchanged', self.DST: 'applied'})
+            self.assertEqual(mo.read(dst), DEST_5)
+            # 移った先が無くなっていたら，検査で見つかる (MOD の値がどこにも無い)
+            os.remove(dst)
+            self.run_main(*args, '--verify-against', 'HEAD')
+            self.assertEqual(self.statuses(rep), {self.SRC: 'ok', self.DST: 'ng'})
+            # --moved carry を付けずに検査すると，元のステートが食い違いになる
+            self.run_main(mod, base, theirs, tsv, '--report', rep, '--verify-against', 'HEAD')
+            self.assertEqual(self.statuses(rep), {self.SRC: 'ng'})
+
+    def test_source_that_cannot_be_written_does_not_touch_the_destination(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs, tsv, rep = self.tree(tmp)
+            self.git(mod, 'init', '-q')
+            self.git(mod, 'add', '-A')
+            self.git(mod, 'commit', '-q', '-m', 'v0')
+            edited = OURS_NB.replace(b'manpower = 1000', b'manpower = 1234')            # 元とも結果とも違う作業ツリー
+            _write(os.path.join(mod, self.SRC), edited)
+            self.run_main(mod, base, theirs, tsv, '--report', rep, '--moved', 'carry', '--ours-rev', 'HEAD', '--apply')
+            self.assertEqual(self.statuses(rep), {self.SRC: 'diverged'})
+            self.assertEqual(mo.read(os.path.join(mod, self.SRC)), edited)
+            self.assertFalse(os.path.exists(os.path.join(mod, self.DST)))
+
+
 class Canvas(unittest.TestCase):
     """MOD のファイルを土台にして，あるべき値と違う項目だけを直す (バニラが変えていないファイル向け)．"""
 
