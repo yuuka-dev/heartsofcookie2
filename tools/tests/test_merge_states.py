@@ -570,6 +570,48 @@ class Olds(unittest.TestCase):
         self.assertEqual((r.issues, r.problems), ([], []))
         self.assertEqual(r.out, theirs.replace(b'\tprovinces = { 5 6 }\n', b'\tprovinces = { 5 6 }\n\tresources = {\n\t\toil = 3\n\t}\n'))
 
+    def test_scalar_missing_in_old_version_does_not_become_the_base(self):
+        # 古い版には local_supplies が無い．MOD は基準 0.0 を 5.0 に上げた．現行は基準のまま
+        old = BASE.replace(b'\tlocal_supplies=0.0\n', b'')
+        ours = BASE.replace(b'local_supplies=0.0', b'local_supplies=5.0')
+        r = merged(ours, olds=[self.old(old)])
+        self.assertEqual((r.issues, r.problems), ([], []))       # 「双方が足した」扱いにしない
+        self.assertEqual(r.out, THEIRS.replace(b'local_supplies = 0.0', b'local_supplies = 5.0'))
+        pk = ((b'state',), b'local_supplies')
+        self.assertEqual(ms.effective_base(pk, [b'=5'], [b'=0'], [('1.8.2', {})]), ([b'=0'], None))
+        self.assertEqual(ms.effective_base(pk, [], [b'=0'], [('1.8.2', {})]), ([], '1.8.2'))   # MOD にも無ければ，古い版と同じ
+
+    def test_lowered_scalar_missing_in_old_version_is_still_stale(self):
+        old = BASE.replace(b'\tbuildings_max_level_factor=1.000\n', b'')
+        ours = BASE.replace(b'buildings_max_level_factor=1.000', b'buildings_max_level_factor=0.5')
+        theirs = THEIRS.replace(b'buildings_max_level_factor = 1.000', b'buildings_max_level_factor = 1.500')
+        self.assertEqual(self.issues(ours, olds=[self.old(old)]), ['stale'])
+        self.assertEqual(self.issues(ours, theirs=theirs, olds=[self.old(old)]), ['conflict'])
+        self.assertEqual(self.issues(ours, olds=[self.old(old)], conflict='mod'), ['stale'])    # conflict の規則で素通りしない
+
+    def test_additive_key_uses_the_nearest_version_even_with_single_values(self):
+        # 古い版には中核州が無く，基準で AAA が足された．MOD は ISR を足した (AAA を消したのではない)
+        self.assertEqual(ms.effective_base(self.CORES, [b'=ISR'], [b'=AAA'], [('1.5.4', {})]), ([], '1.5.4'))
+        old = BASE.replace(b'\t\tadd_core_of = AAA\n', b'')
+        ours = BASE.replace(b'add_core_of = AAA', b'add_core_of = ISR')
+        self.assertEqual(self.issues(ours, olds=[self.old(old)]), ['multi'])
+        r = merged(ours, olds=[self.old(old)], multi='merge', conflict='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(sorted(view(r.out)[self.CORES]), [b'=AAA', b'=ISR'])
+        self.assertEqual(sorted(view(merged(ours).out)[self.CORES]), [b'=ISR'])                 # 古い版が無ければ置き換え
+
+    def test_transfer_added_after_the_old_version_is_flagged_for_mod_owner(self):
+        # 基準と現行には 1938 年に BBB へ渡すブロックがある．古い版と MOD には無い
+        blk = b'\t\t1938.6.1 = {\n\t\t\towner = BBB\n\t\t}\n'
+        base = BASE.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = AAA\n' + blk)
+        theirs = THEIRS.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = AAA\n' + blk)
+        ours = BASE.replace(b'owner = AAA', b'owner = ISR')                                    # MOD は所有国を ISR にした
+        olds = [self.old(BASE)]
+        self.assertEqual(self.issues(ours, base, theirs), ['stale'])                           # 古い版が無いと，MOD が消したように見える
+        self.assertEqual(self.issues(ours, base, theirs, olds=olds), ['ownership'])
+        r = merged(BASE, base, theirs, olds=olds)                                              # 所有国が古い版のままなら，現行のまま
+        self.assertEqual((r.issues, r.out), ([], theirs))
+
     def test_verify_uses_the_same_versions(self):
         old = BASE.replace(b'manpower = 1000', b'manpower = 500')
         self.assertEqual(ms.verify(BASE, old, THEIRS, THEIRS, olds=[self.old(old)]), [])

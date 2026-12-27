@@ -23,9 +23,12 @@
 古い版のバニラ (--old):
   MOD のファイルは基準より古いバニラを元にしていることがある．その場合，バニラが後から変えた項目が，
   3 者を比べるだけでは「MOD が変えた」ように見える．--old で古い版のバニラのフォルダを渡すと，
-  項目ごとに「MOD の値に最も近い版」を基準として使う (ステートは ID で対応させる)．
+  項目ごとに，MOD の値の元になった版を探す (ステートは ID で対応させる)．
     - MOD の値が，どれかの版のバニラと同じ -> MOD は直していない -> 現行バニラの値にする
-    - どの版とも違う                        -> MOD が直した       -> MOD の値にする
+    - どの版とも違う                        -> MOD が直した       -> MOD の変更として扱う
+      (下げた・消したなら stale，バニラも変えていれば conflict の規則に従う)
+    - 中核州のように行を並べて足し合わせる項目は，MOD の値に最も近い版との差 (足した値・消した値) を
+      MOD の変更と見なす
   --keep-old で名前を挙げたキーは，古い版と同じ値でも MOD の値として扱う
   (例: infrastructure．MOD が最大レベルを古い版と同じ 10 のままにしている)．
 
@@ -66,6 +69,8 @@ NUM_RE = re.compile(rb'^\d+$')
 OWNER_KEY = ((b'state', b'history'), b'owner')
 PROV_KEY = ((b'state',), b'provinces')
 TRANSFER_KEYS = {b'owner', b'controller', b'transfer_state_to', b'set_state_owner_to', b'set_state_controller_to'}
+# 行を並べると足し合わさるキー (値が 1 つずつでも，置き換えではなく足し引きとして扱う)
+ADDITIVE_KEYS = {b'add_core_of', b'add_claim_by', b'remove_core_of', b'remove_claim_by', b'provinces', b'<item>'}
 NUMBER_RE = re.compile(rb'^([=<>!]*)(-?\d+(?:\.\d+)?)$')
 STALE_MODES = ('hold', 'mod', 'vanilla')
 CONFLICT_MODES = ('hold', 'mod')
@@ -291,17 +296,26 @@ def distance(a, b):
     return sum(((ca - cb) + (cb - ca)).values())
 
 
-def effective_base(pk, o, b, olds):
-    """MOD の値 o に最も近いバニラの値を，基準 b と古い版の中から選ぶ．戻り値は (値の並び, 版の名前)．
+def is_multi(key, *values):
+    """値を複数持てる項目か．足し合わせるキーか，実際に値が 2 つ以上あれば，そう扱う．"""
+    return key in ADDITIVE_KEYS or any(len(v) > 1 for v in values)
 
-    基準を選んだときの名前は None．同点なら基準を，次に olds で先に渡した版を優先する．
-    olds は (版の名前, その版での項目の見え方) の並び．
+
+def effective_base(pk, o, b, olds):
+    """MOD の値 o の元になったバニラの値を，基準 b と古い版の中から選ぶ．戻り値は (値の並び, 版の名前)．
+
+    基準を選んだときの名前は None．olds は (版の名前, その版での項目の見え方) の並び．
+    - MOD と同じ値の版があれば，それを選ぶ (MOD は直していない)．
+    - 無ければ，値を 1 つしか持てない項目は基準のまま (MOD が直した)．古い版にその項目が無いだけで，
+      「MOD が足した」とは見なさない．
+    - 値を複数持てる項目は，MOD の値に最も近い版を選ぶ (MOD が足した値・消した値を，その版との差で見る)．
+    同点なら基準を，次に olds で先に渡した版を優先する．
     """
     best, name, bd = b, None, distance(o, b)
     for ver, view in olds:
         c = cvals(view, pk)
         d = distance(o, c)
-        if d < bd:
+        if d < bd and (d == 0 or is_multi(pk[1], o, b, c)):
             best, name, bd = c, ver, d
     return best, name
 
@@ -366,8 +380,8 @@ def resolve(vb, vo, vt, slots=None, olds=(), **rules):
             origin[pk] = (ver, 'old' if o == b else 'mod')
         if o == b:                                        # MOD は直していない: 現行のまま
             exp[pk] = t
-            if mod_owner is not None and o == b0 and t != b0:
-                added = list((collections.Counter(t) - collections.Counter(b0)).elements())
+            if mod_owner is not None and t != o:          # MOD の元の版より後に，バニラが足したもの
+                added = list((collections.Counter(t) - collections.Counter(o)).elements())
                 targets = []
                 if key in TRANSFER_KEYS:
                     targets = [v.lstrip(b'=') for v in added]
@@ -387,7 +401,7 @@ def resolve(vb, vo, vt, slots=None, olds=(), **rules):
             issues.append(('moved', desc, pk))
             continue
         if t != b:                                        # MOD もバニラも変えた
-            if max(len(b), len(o), len(t)) > 1:
+            if is_multi(key, b, o, t):
                 if r.multi == 'hold':
                     issues.append(('multi', desc, pk))
                     continue
