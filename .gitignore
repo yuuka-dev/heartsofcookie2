@@ -1,0 +1,6 @@
+# Claude Code の作業用フォルダ
+.claude/
+
+# エディタが作るフォルダ
+.history/
+.vscode/
