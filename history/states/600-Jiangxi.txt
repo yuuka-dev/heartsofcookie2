@@ -46,5 +46,5 @@ state={
 	buildings_max_level_factor=1.000
 	state_category=megalopolis3
 
-	local_supplies=0.0 #was 3 
+	local_supplies=2.0 #was 3 
 }

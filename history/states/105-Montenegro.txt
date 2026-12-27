@@ -32,6 +32,6 @@ state={
 	provinces={
 		937 6913 9809 9821 11858 
 	}
-	local_supplies=0.0
+	local_supplies=3.0
 	buildings_max_level_factor = 1.000
 }

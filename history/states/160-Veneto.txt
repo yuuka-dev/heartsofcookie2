@@ -43,7 +43,7 @@ state={
 	provinces={
 		603 628 3604 3657 6656 9582 9613 11584 
 	}
-	local_supplies=0.0
+	local_supplies=5.0
 	manpower=6963151
 	buildings_max_level_factor=1.000
 }

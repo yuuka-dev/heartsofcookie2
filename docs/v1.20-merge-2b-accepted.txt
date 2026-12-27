@@ -21,3 +21,9 @@ history/states/447-Alexandria.txt
 history/states/500-Rio de Janerio.txt
 history/states/501-Saol Paulo.txt
 history/states/629-Hawaii.txt
+#
+# ステート 3 本: local_supplies を現行バニラの値にした (ユーザーの決定 2026-12-27)．MOD は 0 を入れていたので，
+# この検査は「MOD の変更が消えた」と見るが，決まりどおりの結果．上の 13 本のうち 2 本 (104-Bosnia，206-Minsk) も同じ理由で変わっている．
+history/states/207-Viciebsk.txt
+history/states/416-Razavi Khorasan.txt
+history/states/591-Hainan.txt

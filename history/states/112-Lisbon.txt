@@ -31,7 +31,7 @@ state={
 	provinces={
 		799 3798 3861 6924 11805 
 	}
-	local_supplies=0.0
+	local_supplies=12.0
 	manpower=11962100
 	buildings_max_level_factor=1.000
 	state_category=megalopolis2

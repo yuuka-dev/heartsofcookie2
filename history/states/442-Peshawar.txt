@@ -26,5 +26,5 @@ state={
 		 4558 12717 12763 
 	}
 
-	local_supplies=0.0 
+	local_supplies=5.0 
 }

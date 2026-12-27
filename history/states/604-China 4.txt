@@ -45,7 +45,7 @@ state = {
 	buildings_max_level_factor = 1.000
 	state_category = megalopolis2
 
-	local_supplies = 0.0 
+	local_supplies = 1.0 
 	resources={
 		steel=14 # was: 40
 	}

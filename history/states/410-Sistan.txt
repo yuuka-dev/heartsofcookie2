@@ -17,12 +17,13 @@ state={
 			dockyard = 8
 			industrial_complex = 12
 		}
-		add_core_of = BNK
+		add_core_of = BNK 
+		add_core_of = BLC
 	}
 
 	provinces={
 		1889 2039 2070 4891 10782 13082 12895
 	}
 
-	local_supplies=0.0 
+	local_supplies=6.0 
 }

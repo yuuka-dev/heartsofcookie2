@@ -33,5 +33,5 @@ state={
 		3575 3738 9698 9714 11670 11703
 	}
 	
-	local_supplies=0.0
+	local_supplies=6.0
 }

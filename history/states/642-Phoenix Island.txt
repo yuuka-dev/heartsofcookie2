@@ -9,6 +9,7 @@ state={
 	history={
 		owner = JKM
 		add_core_of = JKM
+		add_core_of = HAW
 		buildings = {
 			infrastructure = 10
 			air_base = 5

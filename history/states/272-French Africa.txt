@@ -12,6 +12,7 @@ state={
 	history={
 		owner = LIB
 		add_core_of = LIB
+		add_core_of = SEN
 		victory_points = {
 			4948 5 
 		}
@@ -28,5 +29,5 @@ state={
 		2100 4948 7972 8015 12710 12834 
 	}
 	
-	local_supplies=0.0
+	local_supplies=1.0
 }

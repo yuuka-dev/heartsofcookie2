@@ -9,6 +9,7 @@ state = {
 
 		owner = LIB
 		add_core_of = LIB
+		add_core_of = SOK
 
 		victory_points = {
 			2056 1 # Niamey
@@ -24,5 +25,5 @@ state = {
 		1975 2056 12707
 	}
 
-	local_supplies = 0.0 
+	local_supplies = 1.0 
 }

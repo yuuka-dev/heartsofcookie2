@@ -15,6 +15,7 @@ state={
 		add_core_of = YUG
 		add_core_of = SER
 		add_core_of = ROM
+		add_core_of = TRA
 		victory_points = { 3614 1 }
 	}
 
@@ -22,5 +23,5 @@ state={
 		614 3614 6643 11787
 	}
 	
-	local_supplies=0.0
+	local_supplies=2.0
 }

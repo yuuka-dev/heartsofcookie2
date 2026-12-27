@@ -29,6 +29,6 @@ state={
 		417 442 466 3410 3434 6499 6522 9412 9427 9494 11398 11413 11507 13205 
 	}
 	
-	local_supplies=0.0
+	local_supplies=12.0
 	buildings_max_level_factor = 1.000
 }

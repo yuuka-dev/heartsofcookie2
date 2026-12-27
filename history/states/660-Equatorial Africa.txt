@@ -12,6 +12,7 @@ state={
 	history={
 		owner = GAB
 		add_core_of = GAB
+		add_core_of = CAR
 		victory_points = {
 			12830 1
 		}
@@ -24,5 +25,5 @@ state={
 	provinces={
 		1974 3165 5084 8078 11108 12719 12830 11012
 	}
-	local_supplies=0.0
+	local_supplies=2.0
 }

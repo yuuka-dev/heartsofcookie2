@@ -9,6 +9,7 @@ state={
 	history={
 		owner = MOR
 		add_core_of = MOR
+		add_core_of = ALG
 		victory_points = {
 			12034 1 
 		}

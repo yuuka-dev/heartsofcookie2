@@ -5,6 +5,7 @@ state={
 	history={
 		owner = LIB
 		add_core_of = LIB
+		add_core_of = GAM
 		victory_points = {
 			4989 1 
 		}
