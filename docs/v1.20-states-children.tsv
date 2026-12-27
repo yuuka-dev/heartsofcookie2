@@ -1,0 +1,18 @@
+rel	status	issues	parents	owner	cores	skipped	ops	note
+history/states/970 - Western Macedonia.txt	applied		106-Macedonia.txt:3	YUG -> ROM	MAC,YUG -> MAC,ROM		値の置き換え:2	
+history/states/973 - Bacs.txt	applied		154-Southern plain.txt:3	HUN -> ROM	HUN -> ROM		値の置き換え:2	
+history/states/974 - South Transdanubia.txt	applied		155-Western Hungary.txt:6	HUN -> ROM	HUN -> ROM		値の置き換え:2	
+history/states/981 - Barotseland.txt	applied		771-Zambia.txt:4	ENG -> MLW	BAR,ZAM -> BAR,MLW		値の置き換え:2	
+history/states/1003-South Khorasan.txt	applied		414-Kerman.txt:5	PER -> BNK	PER -> BNK		値の置き換え:2	
+history/states/1004-North Khorasan.txt	applied		416-Razavi Khorasan.txt:3	PER -> BNK	PER -> BNK		値の置き換え:2	
+history/states/1005-Qataghan.txt	applied		267-Afghanistan.txt:5	AFG -> BNK	AFG,TAJ -> BNK,TAJ		値の置き換え:2	
+history/states/1006-Khyber Pass.txt	applied		267-Afghanistan.txt:2	AFG -> BNK	AFG -> BNK		値の置き換え:2	
+history/states/1007-Maymanah.txt	applied		267-Afghanistan.txt:5	AFG -> BNK	AFG,TMS -> BNK,TMS		値の置き換え:2	
+history/states/1008-Qandahar.txt	applied		415-South Khorasan.txt:5	AFG -> BNK	AFG -> BNK		値の置き換え:2	
+history/states/1009-Farah.txt	applied		415-South Khorasan.txt:5	AFG -> BNK	AFG -> BNK		値の置き換え:2	
+history/states/1017 - Trung Bo.txt	applied		671-Annam.txt:9	FRA -> VIN			値の置き換え:1	
+history/states/1040 - Alxa.txt	applied		756-Jiuquan.txt:6	XSM -> PRC		history/1936.1.1/if/NXM/transfer_state =PREV	ブロックの削除:1 値の置き換え:1 行の削除:1	
+history/states/1043 - Pailingmiao.txt	applied		621-China 18.txt:2	MEN -> PRC			値の置き換え:1	
+history/states/1044 - Wuwei.txt	applied		616-China 14.txt:4, 283-China.txt:1	XSM -> PRC		history/1936.1.1/if/GSM/transfer_state =PREV	ブロックの削除:1 値の置き換え:1 行の削除:1	
+history/states/1045 - Guyuan.txt	applied		283-China.txt:4	XSM -> PRC		history/1936.1.1/if/NXM/transfer_state =PREV	ブロックの削除:1 値の置き換え:1 行の削除:1	
+history/states/1066 - Mekong Delta.txt	applied		286-Indochina.txt:13	FRA -> VIN			値の置き換え:1	
