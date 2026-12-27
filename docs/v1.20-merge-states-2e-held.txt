@@ -1,3 +1,4 @@
-## history/states/289-Siam.txt (1 件)
-  moved: history/buildings/7408/naval_base: 基準 =3 / MOD =7 / 現行 (なし)
+## history/states/289-Siam.txt (2 件)
+  引き継がれない MOD のコメント: # was: 10
+  引き継がれない MOD のコメント: # was: 2
 

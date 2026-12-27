@@ -21,9 +21,6 @@
   ownership: history/1938.10.25/controller: 基準 (なし) / MOD (なし) / 現行 =CHI (MOD の所有国は PRC)
   ownership: history/1938.10.25/owner: 基準 (なし) / MOD (なし) / 現行 =CHI (MOD の所有国は PRC)
 
-## history/states/291-Iraq.txt (1 件)
-  moved: history/buildings/2089/naval_base: 基準 =1 / MOD =5 / 現行 (なし)
-
 ## history/states/360-Pennsylvania.txt (1 件)
   引き継がれない MOD のコメント: # was: 8
 
@@ -61,9 +58,6 @@
 
 ## history/states/481-Sinaloa.txt (1 件)
   引き継がれない MOD のコメント: # was: 4
-
-## history/states/497-Maranhao.txt (1 件)
-  moved: history/buildings/12853/naval_base: 基準 =2 / MOD =10 / 現行 (なし)
 
 ## history/states/51-Moselland.txt (1 件)
   引き継がれない MOD のコメント: # was: 54

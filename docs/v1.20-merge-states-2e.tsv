@@ -1,16 +1,17 @@
 rel	status	issues	ops	lost_comments	note
-history/states/289-Siam.txt	held	moved:1			改名: 289-Western Siam.txt
-history/states/423-Tamil.txt	applied		値の置き換え:3 行の追加:1		改名: 423-Madras.txt
-history/states/425-Karnataka.txt	applied		値の置き換え:3 行の追加:2		改名: 425-Mysore.txt
-history/states/426-Odisha.txt	applied		値の置き換え:6		改名: 426-Orissa.txt
-history/states/427-Hydrabad.txt	applied		値の置き換え:2 行の追加:1		改名: 427-Hyderabad.txt
-history/states/428-Gujarat.txt	applied		値の置き換え:3 行の追加:1		改名: 428-Western Indian States.txt
-history/states/429-Mumbai.txt	applied		値の置き換え:1 行の追加:1		改名: 429-Bombay.txt
-history/states/433-Manipur.txt	applied		ブロックの追加:1 値の置き換え:2 行の削除:1 行の追加:1		改名: 433-Rajputana.txt
-history/states/436-Jharkhand.txt	applied		値の置き換え:3 行の追加:3		改名: 436-Central Provinces.txt
-history/states/437-Madhya Pradesh.txt	applied		値の置き換え:2 行の追加:2		改名: 437-Central Indian Provinces.txt
-history/states/438-Lucknow.txt	applied		値の置き換え:2		改名: 438-United Provinces.txt
-history/states/440-Punjab.txt	applied		値の置き換え:1		改名: 440-West Punjab.txt
-history/states/443-Hyderabad.txt	applied		値の置き換え:1		改名: 443-Sind.txt
-history/states/444-Karachi.txt	applied		値の置き換え:1		改名: 444-Baluchistan States.txt
-history/states/445-Hindu Kush.txt	applied		値の置き換え:1		改名: 445-Quetta.txt
+history/states/289-Siam.txt	applied		値の置き換え:3 行の追加:1	2	改名: 289-Western Siam.txt; 移った先 1076 - Bangkok.txt: history/buildings/7408/naval_base =7
+history/states/423-Tamil.txt	unchanged		値の置き換え:3 行の追加:1		改名: 423-Madras.txt
+history/states/425-Karnataka.txt	unchanged		値の置き換え:3 行の追加:2		改名: 425-Mysore.txt
+history/states/426-Odisha.txt	unchanged		値の置き換え:6		改名: 426-Orissa.txt
+history/states/427-Hydrabad.txt	unchanged		値の置き換え:2 行の追加:1		改名: 427-Hyderabad.txt
+history/states/428-Gujarat.txt	unchanged		値の置き換え:3 行の追加:1		改名: 428-Western Indian States.txt
+history/states/429-Mumbai.txt	unchanged		値の置き換え:1 行の追加:1		改名: 429-Bombay.txt
+history/states/433-Manipur.txt	unchanged		ブロックの追加:1 値の置き換え:2 行の削除:1 行の追加:1		改名: 433-Rajputana.txt
+history/states/436-Jharkhand.txt	unchanged		値の置き換え:3 行の追加:3		改名: 436-Central Provinces.txt
+history/states/437-Madhya Pradesh.txt	unchanged		値の置き換え:2 行の追加:2		改名: 437-Central Indian Provinces.txt
+history/states/438-Lucknow.txt	unchanged		値の置き換え:2		改名: 438-United Provinces.txt
+history/states/440-Punjab.txt	unchanged		値の置き換え:1		改名: 440-West Punjab.txt
+history/states/443-Hyderabad.txt	unchanged		値の置き換え:1		改名: 443-Sind.txt
+history/states/444-Karachi.txt	unchanged		値の置き換え:1		改名: 444-Baluchistan States.txt
+history/states/445-Hindu Kush.txt	unchanged		値の置き換え:1		改名: 445-Quetta.txt
+history/states/1076 - Bangkok.txt	applied		値の置き換え:1		持ってきた: 289-Siam.txt の history/buildings/7408/naval_base =7
