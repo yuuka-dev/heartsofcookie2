@@ -4,3 +4,6 @@
 # エディタが作るフォルダ
 .history/
 .vscode/
+
+# Python が作るキャッシュ
+__pycache__/
