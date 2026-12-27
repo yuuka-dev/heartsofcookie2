@@ -702,7 +702,7 @@ history/states/3-Swiss Plateau.txt	2a	history/victory_points[663]	消した	old	
 history/states/3-Swiss Plateau.txt	2a	history/buildings/arms_factory	上げた	mod			=3	=15	=3
 history/states/3-Swiss Plateau.txt	2a	history/buildings/industrial_complex	上げた	mod			=3	=15	=3
 history/states/3-Swiss Plateau.txt	2a	history/buildings/infrastructure	上げた	mod			=4	=10	=4
-history/states/3-Swiss Plateau.txt	2a	resources/aluminium	足した	mod	1.11.13		(なし)	=18,=28	=18
+history/states/3-Swiss Plateau.txt	2a	resources/aluminium	足した	mod	1.11.13		(なし)	=28,=18	=18
 history/states/3-Swiss Plateau.txt	2a	resources/oil	足した	mod			(なし)	=16	(なし)
 history/states/3-Swiss Plateau.txt	2a	resources/rubber	足した	mod			(なし)	=15	(なし)
 history/states/3-Swiss Plateau.txt	2a	resources/steel	足した	mod			(なし)	=22	(なし)
@@ -774,7 +774,7 @@ history/states/318-Haiti.txt	2a	history/add_core_of	足した	mod			=HAI	=CUB,=H
 history/states/318-Haiti.txt	2a	history/owner	変えた	mod			=HAI	=CUB	=HAI
 history/states/318-Haiti.txt	2a	history/buildings/arms_factory	上げた	mod			=1	=2	=1
 history/states/318-Haiti.txt	2a	history/buildings/dockyard	足した	mod			(なし)	=15	(なし)
-history/states/318-Haiti.txt	2a	history/buildings/industrial_complex	足した	mod			=2	=2,=7	=2
+history/states/318-Haiti.txt	2a	history/buildings/industrial_complex	足した	mod			=2	=7,=2	=2
 history/states/318-Haiti.txt	2a	history/buildings/infrastructure	上げた	old	1.10.8	1.10.8 1.9.3 1.8.2 1.7.1 1.6.2 1.5.4	=2	=4	=4
 history/states/318-Haiti.txt	2a	resources/chromium	消した	mod			=2	(なし)	=2
 history/states/318-Haiti.txt	2a	resources/oil	足した	mod			(なし)	=297	(なし)
@@ -1794,8 +1794,8 @@ history/states/514-North Africa.txt	2c	history/add_core_of	変えた	mod	1.5.4		
 history/states/514-North Africa.txt	2c	history/owner	変えた	mod			=FRA	=MOR	=FRA
 history/states/515-Central Africa.txt	2c	history/add_core_of	変えた	mod	1.5.4		=NGR	=LBA	(なし)
 history/states/515-Central Africa.txt	2c	history/owner	変えた	mod			=FRA	=LBA	=FRA
-history/states/517-Victoria.txt	2c	manpower	足した	mod			=2219500	=2219500,=7219500	=2219500
-history/states/517-Victoria.txt	2c	state_category	足した	mod			=large_city	=large_city,=megalopolis3	=large_city
+history/states/517-Victoria.txt	2c	manpower	足した	mod			=2219500	=7219500,=2219500	=2219500
+history/states/517-Victoria.txt	2c	state_category	足した	mod			=large_city	=megalopolis3,=large_city	=large_city
 history/states/517-Victoria.txt	2c	history/buildings/arms_factory	上げた	mod			=2	=8	=2
 history/states/517-Victoria.txt	2c	history/buildings/industrial_complex	上げた	mod			=5	=10	=5
 history/states/517-Victoria.txt	2c	resources/chromium	上げた	mod			=4	=44	=4
