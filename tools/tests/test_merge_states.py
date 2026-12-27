@@ -1296,6 +1296,127 @@ class MovedMain(unittest.TestCase):
             self.assertFalse(os.path.exists(os.path.join(mod, self.DST)))
 
 
+# MOD が所有国を BBB に変えたステートに，現行バニラが別の国 ZZZ への譲渡を足した
+OURS_OWN = BASE.replace(b'owner = AAA', b'owner = BBB')
+T_BLOCK = THEIRS.replace(b'\t\t\t\tadd_core_of = CCC\n',
+                         b'\t\t\t\tZZZ = { transfer_state = PREV }\n\t\t\t\tadd_core_of = CCC\n\t\t\t\tremove_core_of = AAA\n')
+T_LINE = THEIRS.replace(b'\t\t\t\tadd_core_of = CCC\n', b'\t\t\t\ttransfer_state_to = ZZZ\n\t\t\t\tadd_core_of = CCC\n')
+T_DATED = THEIRS.replace(b'\t\t1939.1.1 = {\n', b'\t\t1939.1.1 = {\n\t\t\towner = ZZZ\n\t\t\tcontroller = ZZZ\n')
+
+
+class OwnershipMod(unittest.TestCase):
+    """MOD が所有国を変えたステートで，バニラが足した別の国への譲渡を入れない (--ownership mod)．"""
+
+    def test_fixture(self):
+        self.assertEqual(T_BLOCK.count(b'ZZZ'), 1)
+        self.assertEqual((T_LINE.count(b'ZZZ'), T_DATED.count(b'ZZZ')), (1, 2))
+
+    def test_default_is_held(self):
+        for theirs in (T_BLOCK, T_LINE, T_DATED):
+            r = merged(OURS_OWN, theirs=theirs)
+            self.assertIsNone(r.out)
+            self.assertEqual({k for k, _ in r.issues}, {'ownership'})
+
+    def test_transfer_block_is_left_out_and_the_rest_of_the_condition_stays(self):
+        r = merged(OURS_OWN, theirs=T_BLOCK, ownership='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, T_BLOCK.replace(b'owner = AAA', b'owner = BBB').replace(b'\t\t\t\tZZZ = { transfer_state = PREV }\n', b''))
+        self.assertIn(b'limit = { has_dlc = "X" }\n\t\t\t\tadd_core_of = CCC\n\t\t\t\tremove_core_of = AAA\n', r.out)
+        self.assertEqual([(ms.label(pk), vals) for pk, vals in r.skipped],
+                         [('history/1939.1.1/if/ZZZ/transfer_state', [b'=PREV'])])
+        self.assertEqual(r.ops['ブロックの削除'], 1)
+
+    def test_transfer_line_is_left_out(self):
+        r = merged(OURS_OWN, theirs=T_LINE, ownership='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, THEIRS.replace(b'owner = AAA', b'owner = BBB'))
+
+    def test_later_owner_change_is_left_out(self):
+        r = merged(OURS_OWN, theirs=T_DATED, ownership='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, THEIRS.replace(b'owner = AAA', b'owner = BBB'))
+
+    def test_dated_block_that_becomes_empty_is_removed(self):
+        theirs = THEIRS.replace(b'\t}\n\tprovinces = {', b'\t\t1940.1.1 = {\n\t\t\towner = ZZZ\n\t\t\tcontroller = ZZZ\n\t\t}\n\t}\n\tprovinces = {')
+        self.assertEqual(theirs.count(b'ZZZ'), 2)
+        r = merged(OURS_OWN, theirs=theirs, ownership='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, THEIRS.replace(b'owner = AAA', b'owner = BBB'))
+
+    def test_condition_left_alone_is_not_written(self):
+        # 譲渡を外すと limit だけの IF が残る形．何もしないブロックを黙って残さず，人に回す
+        theirs = THEIRS.replace(b'\t\t\t\tadd_core_of = CCC\n', b'\t\t\t\tZZZ = { transfer_state = PREV }\n')
+        self.assertEqual(theirs.count(b'ZZZ'), 1)
+        r = merged(OURS_OWN, theirs=theirs, ownership='mod')
+        self.assertIsNone(r.out)
+        self.assertEqual({k for k, _ in r.issues}, {'unsupported'})
+
+    def test_vanilla_rewriting_a_transfer_keeps_the_mod_value(self):
+        # MOD の元からある譲渡 (CCC へ) を，バニラが別の国 (ZZZ へ) に書き換えた: 書き換えを入れず，元の値のまま
+        dated = b'\t\t}\n\t\t1939.1.1 = {\n\t\t\towner = CCC\n\t\t}\n\t}\n\tprovinces={'
+        base = BASE.replace(b'\t\t}\n\t}\n\tprovinces={', dated)
+        self.assertEqual(base.count(b'CCC'), 1)
+        ours = base.replace(b'owner = AAA', b'owner = BBB')
+        theirs = THEIRS.replace(b'\t\t1939.1.1 = {\n', b'\t\t1939.1.1 = {\n\t\t\towner = ZZZ\n')
+        r = merged(ours, base, theirs, ownership='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, theirs.replace(b'owner = AAA', b'owner = BBB').replace(b'owner = ZZZ', b'owner = CCC'))
+        # バニラがその譲渡を消しただけなら，消える (別の国へは移していない)
+        gone = merged(ours, base, THEIRS, ownership='mod')
+        self.assertEqual((gone.issues, gone.problems), ([], []))
+        self.assertEqual(gone.out, THEIRS.replace(b'owner = AAA', b'owner = BBB'))
+
+    def test_transfer_to_the_mod_owner_is_kept(self):
+        theirs = THEIRS.replace(b'\t\t\t\tadd_core_of = CCC\n',
+                                b'\t\t\t\ttransfer_state_to = BBB\n\t\t\t\ttransfer_state_to = ZZZ\n\t\t\t\tadd_core_of = CCC\n')
+        r = merged(OURS_OWN, theirs=theirs, ownership='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, theirs.replace(b'owner = AAA', b'owner = BBB').replace(b'\t\t\t\ttransfer_state_to = ZZZ\n', b''))
+
+    def test_state_whose_owner_the_mod_did_not_change_takes_vanilla(self):
+        ours = BASE.replace(b'manpower = 1000', b'manpower = 5000')
+        r = merged(ours, theirs=T_BLOCK, ownership='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(r.out, T_BLOCK.replace(b'manpower = 1000', b'manpower = 5000'))
+
+    def test_verify_follows_the_same_rule(self):
+        good = T_BLOCK.replace(b'owner = AAA', b'owner = BBB').replace(b'\t\t\t\tZZZ = { transfer_state = PREV }\n', b'')
+        self.assertEqual(ms.verify(BASE, OURS_OWN, T_BLOCK, good, ownership='mod'), [])
+        self.assertTrue(ms.verify(BASE, OURS_OWN, T_BLOCK, T_BLOCK.replace(b'owner = AAA', b'owner = BBB'), ownership='mod'))   # 譲渡が残っている
+        self.assertTrue(ms.verify(BASE, OURS_OWN, T_BLOCK, good))                      # 指定が無ければ保留のまま
+
+    def test_work_canvas_cannot_take_a_part_of_the_condition(self):
+        # MOD のファイルを土台にすると，条件つきのブロックを譲渡抜きで写すことになる．条件が壊れないよう，書かない
+        r = merged(OURS_OWN, theirs=T_BLOCK, canvas_raw=OURS_OWN, ownership='mod')
+        self.assertIsNone(r.out)
+        self.assertEqual({k for k, _ in r.issues}, {'unsupported'})
+
+    def test_unknown_mode_is_rejected(self):
+        with self.assertRaises(ValueError):
+            merged(OURS_OWN, theirs=T_BLOCK, ownership='vanilla')
+
+    def test_command_line(self):
+        rel = 'history/states/1-Here.txt'
+        with tempfile.TemporaryDirectory() as tmp:
+            mod, base, theirs = (os.path.join(tmp, x) for x in ('mod', 'base', 'theirs'))
+            _write(os.path.join(mod, rel), OURS_OWN)
+            _write(os.path.join(base, rel), BASE)
+            _write(os.path.join(theirs, rel), T_DATED)
+            tsv, rep = os.path.join(tmp, 'c.tsv'), os.path.join(tmp, 'r.tsv')
+            with open(tsv, 'w', encoding='utf-8', newline='\n') as f:
+                f.write('rel\tkind\tbase_src\ttheirs_src\tbucket\n' + rel + '\ttext\troot\troot\t2c both\n')
+            Renamed.run_main(self, mod, base, theirs, tsv, '--apply', '--report', rep)
+            self.assertEqual(Renamed.report(self, rep)[0]['status'], 'held')
+            self.assertEqual(mo.read(os.path.join(mod, rel)), OURS_OWN)
+            rc, out = Renamed.run_main(self, mod, base, theirs, tsv, '--ownership', 'mod', '--apply', '--report', rep)
+            rec = Renamed.report(self, rep)[0]
+            self.assertEqual(rec['status'], 'applied')
+            self.assertIn('入れなかった譲渡: history/1939.1.1/controller =ZZZ, history/1939.1.1/owner =ZZZ', rec['note'])
+            self.assertIn('ownership=mod', out)
+            self.assertIn('入れなかった譲渡 2 件 (1 本)', out)
+            self.assertEqual(mo.read(os.path.join(mod, rel)), THEIRS.replace(b'owner = AAA', b'owner = BBB'))
+
+
 class Canvas(unittest.TestCase):
     """MOD のファイルを土台にして，あるべき値と違う項目だけを直す (バニラが変えていないファイル向け)．"""
 

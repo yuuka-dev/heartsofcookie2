@@ -48,6 +48,7 @@
   moved      : MOD が値を入れた州を，バニラが別のステートへ移した
                (--moved carry で，移った先のステートに MOD の値を持っていく)
   ownership  : MOD が所有国を変えたステートに，バニラが別の国への譲渡などを足した
+               (--ownership mod で，その譲渡だけを入れない)
   stale      : MOD が基準より下げた・消した項目がある (--stale mod で MOD の値，vanilla で現行バニラの値にする)
   provinces  : MOD が州の一覧を変えた
   unsupported: この道具では安全に書き込めない形だった
@@ -64,6 +65,12 @@
     - 移った先の値をバニラも変えている (--conflict mod なら MOD の値にする)
     - 日付つきのブロックなど，history/buildings と勝利点のほかにある項目
   移った先が既に MOD と同じ値なら，上書きファイルは作らない．
+
+別の国への譲渡を入れない (--ownership mod):
+  MOD が所有国を変えたステートで，領有に関わる項目 (owner, controller, transfer_state_to, <国> = { transfer_state } など) に
+  バニラが別の国への譲渡を足しているとき，その項目はバニラの変更を入れず，MOD の元の値のままにする
+  (MOD の所有国への譲渡だけは足す)．同じブロックにあるほかの項目 (中核州の足し引きなど) は，ほかと同じ決まりで入る．
+  譲渡を外すと条件 (limit) だけが残るブロックになるときは，書き換えない (unsupported)．
 
 土台 (--canvas):
   theirs (既定): 現行バニラのファイルに，MOD の変更を書き込む．バニラが形を変えたファイル向け．
@@ -88,8 +95,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import merge_overrides as mo  # noqa: E402
 
 Tok = collections.namedtuple('Tok', 'kind start end text')
-Result = collections.namedtuple('Result', 'out issues problems ops carry')
-Result.__new__.__defaults__ = ((),)
+# skipped は，入れなかった別の国への譲渡 ((項目, 値の並び) の並び)
+Result = collections.namedtuple('Result', 'out issues problems ops carry skipped')
+Result.__new__.__defaults__ = ((), ())
 # 移った先のステートへ持っていく項目．prov は州，pk は (パス, キー)，value は MOD の値，base は MOD の元になった版の値
 Carry = collections.namedtuple('Carry', 'prov pk value base desc')
 # 値の書き方やブロックを借りる元 (MOD や現行バニラ)．body は BOM を外した中身，tree は mo.parse_tree，view は kv_view
@@ -110,12 +118,14 @@ STALE_MODES = ('hold', 'mod', 'vanilla')
 CONFLICT_MODES = ('hold', 'mod')
 MULTI_MODES = ('hold', 'merge', 'mod')
 MOVED_MODES = ('hold', 'carry')
+OWNERSHIP_MODES = ('hold', 'mod')
 CANVAS_MODES = ('theirs', 'work')
 ID_KEY = ((b'state',), b'id')
 # 規則．stale: 下げた・消した項目，conflict: 双方が別の値にした項目，multi: 値を複数持てる項目を双方が変えた，
-# keep_old: 古い版と同じ値でも MOD の値として扱うキーの名前
-Rules = collections.namedtuple('Rules', 'stale conflict multi keep_old take_vanilla moved')
-Rules.__new__.__defaults__ = ('hold', 'hold', 'hold', (), (), 'hold')
+# keep_old: 古い版と同じ値でも MOD の値として扱うキーの名前，take_vanilla: MOD が変えていても現行バニラの値にするキーの名前，
+# moved: 州が別のステートへ移った項目，ownership: MOD が所有国を変えたステートにバニラが足した，別の国への譲渡
+Rules = collections.namedtuple('Rules', 'stale conflict multi keep_old take_vanilla moved ownership')
+Rules.__new__.__defaults__ = ('hold', 'hold', 'hold', (), (), 'hold', 'hold')
 
 
 def canon(v):
@@ -381,7 +391,7 @@ def key_name(key):
 def make_rules(rules):
     r = Rules(**rules)
     if (r.stale not in STALE_MODES or r.conflict not in CONFLICT_MODES or r.multi not in MULTI_MODES
-            or r.moved not in MOVED_MODES):
+            or r.moved not in MOVED_MODES or r.ownership not in OWNERSHIP_MODES):
         raise ValueError(f'規則の指定が正しくない: {r}')
     def keys(names):
         return frozenset(k.encode('utf-8') if isinstance(k, str) else k for k in names)
@@ -396,7 +406,35 @@ def carriable(path, key, prov):
     return path == (b'state', b'history', b'buildings', prov)
 
 
-def resolve(vb, vo, vt, slots=None, olds=(), carry=None, **rules):
+def foreign_transfers(path, key, o, t, owner):
+    """バニラが足した値のうち，ステートを owner 以外の国へ移すもの (個数つき)．
+
+    o は MOD の元になった値，t は現行バニラの値 (どちらも比べる形)．領有に関わらない項目なら空．
+    <国> = { transfer_state = PREV } は，ブロックの名前が移す先の国．
+    """
+    added = collections.Counter(t) - collections.Counter(o)
+    if key in TRANSFER_KEYS:
+        return collections.Counter({v: n for v, n in added.items() if v.lstrip(b'=') != owner})
+    if key == b'transfer_state' and path and path[-1] != owner:
+        return added
+    return collections.Counter()
+
+
+def without_foreign(o, t, foreign):
+    """別の国への譲渡を入れないときの値．MOD の元の値 o に，バニラが足した値のうち foreign でないものだけを足す．
+
+    バニラが元の値を別の国への譲渡に書き換えていても，元の値が残る．並びは，元の値，足した値 (現行の順) の順．
+    """
+    safe = (collections.Counter(t) - collections.Counter(o)) - foreign
+    out = list(o)
+    for v in t:
+        if safe[v] > 0:
+            safe[v] -= 1
+            out.append(v)
+    return out
+
+
+def resolve(vb, vo, vt, slots=None, olds=(), carry=None, skipped=None, **rules):
     """項目ごとに結果を決める．戻り値は (あるべき値, 土台に書き込む項目, 保留の理由, MOD が変えた項目の出どころ)．
 
     あるべき値      : {(パス, キー): 比べる形の値の並び}．保留の項目は入らない．
@@ -407,7 +445,8 @@ def resolve(vb, vo, vt, slots=None, olds=(), carry=None, **rules):
     olds            : (版の名前, その版での同じステートの見え方) の並び．新しい版から順に渡す．
     carry           : 移った先のステートへ持っていく項目 (Carry) を足していくリスト．moved='carry' のときに使う．
                       渡さなければ，持っていく先が無いので，その項目は保留にする．
-    rules           : Rules の項目 (stale / conflict / multi / keep_old / take_vanilla / moved)．
+    skipped         : 入れなかった別の国への譲渡を (項目, 値の並び) で足していくリスト．ownership='mod' のときに使う．
+    rules           : Rules の項目 (stale / conflict / multi / keep_old / take_vanilla / moved / ownership)．
     """
     r = make_rules(rules)
     exp, todo, issues, origin = {}, [], [], {}
@@ -438,14 +477,14 @@ def resolve(vb, vo, vt, slots=None, olds=(), carry=None, **rules):
         if o == b:                                        # MOD は直していない: 現行のまま
             exp[pk] = t
             if mod_owner is not None and t != o:          # MOD の元の版より後に，バニラが足したもの
-                added = list((collections.Counter(t) - collections.Counter(o)).elements())
-                targets = []
-                if key in TRANSFER_KEYS:
-                    targets = [v.lstrip(b'=') for v in added]
-                elif key == b'transfer_state' and added and path:
-                    targets = [path[-1]]
-                if any(x != mod_owner for x in targets):
+                foreign = foreign_transfers(path, key, o, t, mod_owner)
+                if foreign and r.ownership == 'hold':
                     issues.append(('ownership', desc + f' (MOD の所有国は {mod_owner.decode()})', pk))
+                elif foreign:                             # 別の国への譲渡は入れない．この項目は MOD の元の値のまま
+                    exp[pk] = without_foreign(o, t, foreign)
+                    todo.append(pk)
+                    if skipped is not None:
+                        skipped.append((pk, sorted(foreign.elements())))
             continue
         if key == b'provinces':
             issues.append(('provinces', desc, pk))
@@ -997,8 +1036,22 @@ def plan_edits(body, root, vc, donors, exp, todo):
                 out += tops(c)
         return out
 
+    def hollow(blk, path):
+        """文を消した結果，条件 (limit) だけが残るブロックのパス．何もしないブロックになるので，書かない．"""
+        out = []
+        for c in blk.children:
+            if is_block(c) and id(c) not in deleted:
+                out += hollow(c, path + (mo.fold_key(c.key),))
+        kids = [c for c in blk.children if id(c) not in deleted]
+        if (blk is not root and id(blk) not in targets and kids and len(kids) != len(blk.children)
+                and all(is_block(c) and mo.fold_key(c.key) == b'limit' for c in kids)):
+            out.append(path)
+        return out
+
     if del_nodes:
         sweep(root)
+        for path in hollow(root, ()):
+            unsupported.append('文を消すと，条件だけが残るブロックになる: ' + b'/'.join(path).decode('utf-8', 'replace'))
     for node in tops(root):
         s, e = delete_span(body, node)
         edits.append((s, e, b''))
@@ -1070,8 +1123,8 @@ def merge_state(base_raw, ours_raw, theirs_raw, slots=None, olds=(), canvas_raw=
     tree_o, tree_t = mo.parse_tree(ours), mo.parse_tree(theirs)
     tree_c = tree_t if canvas_raw is None else mo.parse_tree(canvas)
     vb, vo, vt, vc = kv_view(mo.parse_tree(base)), kv_view(tree_o), kv_view(tree_t), kv_view(tree_c)
-    carry = []
-    exp, _, issues, _ = resolve(vb, vo, vt, slots, olds, carry, **rules)
+    carry, skipped = [], []
+    exp, _, issues, _ = resolve(vb, vo, vt, slots, olds, carry, skipped, **rules)
     if issues:
         return Result(None, [(k, d) for k, d, _ in issues], [], collections.Counter())
     todo = sorted(pk for pk in set(exp) | set(vc) if cvals(vc, pk) != exp.get(pk, []))
@@ -1087,7 +1140,7 @@ def merge_state(base_raw, ours_raw, theirs_raw, slots=None, olds=(), canvas_raw=
     except EditOverlap as e:
         return Result(None, [('unsupported', str(e))], [], ops)
     return Result((mo.BOM if bom else b'') + out, [], verify(base, ours, theirs, out, slots, olds, [], **rules), ops,
-                  tuple(carry))
+                  tuple(carry), tuple(skipped))
 
 
 def carry_expected(vt, items):
@@ -1165,6 +1218,7 @@ def main():
     ap.add_argument('--conflict', choices=CONFLICT_MODES, default='hold')
     ap.add_argument('--multi', choices=MULTI_MODES, default='hold')
     ap.add_argument('--moved', choices=MOVED_MODES, default='hold')
+    ap.add_argument('--ownership', choices=OWNERSHIP_MODES, default='hold')
     ap.add_argument('--canvas', choices=CANVAS_MODES, default='theirs')
     ap.add_argument('--apply', action='store_true')
     ap.add_argument('--overwrite', action='store_true')
@@ -1197,12 +1251,13 @@ def main():
     slots = load_category_slots(a.theirs, a.mod)
     versions = load_old_versions(a.old)
     rules = dict(stale=a.stale, conflict=a.conflict, multi=a.multi, keep_old=tuple(k for k in a.keep_old.split(',') if k),
-                 take_vanilla=tuple(k for k in a.take_vanilla.split(',') if k), moved=a.moved)
+                 take_vanilla=tuple(k for k in a.take_vanilla.split(',') if k), moved=a.moved, ownership=a.ownership)
     rev = a.verify_against or a.ours_rev
     stat = collections.Counter()
     kinds = collections.Counter()
     items = collections.Counter()
     ops_total = collections.Counter()
+    skipped_total = collections.Counter()                 # 入れなかった別の国への譲渡 (本数 / 項目数)
     out_rows, details = [], []
     index = {}                                            # 現行バニラのステートの表．要るときに 1 回だけ作る
     moves = collections.defaultdict(list)                 # {移った先のファイル: [(Carry, 元の rel, MOD の中身)]}
@@ -1378,6 +1433,10 @@ def main():
             stat['書き込み後の検査に失敗 (書き換えない)'] += 1
             details.append((rel, res.problems))
             continue
+        if res.skipped:
+            note('入れなかった譲渡: ' + ', '.join(f'{label(pk)} {fmt(vals)}' for pk, vals in res.skipped))
+            skipped_total['files'] += 1
+            skipped_total['items'] += len(res.skipped)
         lost = lost_comments(*(mo.split_bom(x)[1] for x in (base_raw, ours_raw, res.out)))
         if lost:
             rec['lost_comments'] = str(len(lost))
@@ -1465,13 +1524,16 @@ def main():
         what = ' (書き換えあり)' if a.apply else ' (試算のみ)'
     src = f'，MOD の元は {rev}' if rev else ''
     print(f'対象 {len(rows)} 本{what}{src}')
-    print(f'規則: stale={a.stale} conflict={a.conflict} multi={a.multi} moved={a.moved} keep-old={a.keep_old or "(なし)"}'
+    print(f'規則: stale={a.stale} conflict={a.conflict} multi={a.multi} moved={a.moved} ownership={a.ownership}'
+          f' keep-old={a.keep_old or "(なし)"}'
           f' take-vanilla={a.take_vanilla or "(なし)"} 土台={a.canvas}'
           f' / 古い版: {", ".join(n for n, _ in versions) or "(なし)"}')
     for k, v in sorted(stat.items()):
         print(f'  {v:5d}  {k}')
     if moves:
         print(f'州が移った先のステート {len(moves)} 本を含む: ' + ', '.join(os.path.basename(p_) for p_ in sorted(moves)))
+    if skipped_total:
+        print(f'入れなかった譲渡 {skipped_total["items"]} 件 ({skipped_total["files"]} 本)')
     if kinds:
         print('保留の理由 (本数 / 項目数．1 本に複数の理由があることがある):')
         for k, v in kinds.most_common():
