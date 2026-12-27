@@ -735,6 +735,80 @@ class Policies(unittest.TestCase):
             merged(BASE, conflict='vanilla')
 
 
+class DuplicateKeys(unittest.TestCase):
+    """同じキーが 2 行あるとき (MOD の強化値と，古いバニラの行が両方残っているファイル)．
+
+    ゲームがどちらの行を使うかは並びで決まるので，値の組だけでなく並びも MOD のとおりにする．
+    """
+    MP = ((b'state',), b'manpower')
+    # MOD: 先頭の行を 7000 にし，古い 1000 の行が後ろに残っている
+    OURS = BASE.replace(b'\tmanpower = 1000\n', b'\tmanpower = 7000\n').replace(
+        b'\tlocal_supplies=0.0\n', b'\tlocal_supplies=0.0\n\tmanpower=1000\n')
+
+    def test_fixture(self):
+        self.assertEqual(view(self.OURS)[self.MP], [b'=7000', b'=1000'])
+
+    def test_order_follows_the_mod(self):
+        r = merged(self.OURS)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(view(r.out)[self.MP], [b'=7000', b'=1000'])
+
+    def test_order_follows_the_mod_when_vanilla_changed_the_value(self):
+        theirs = THEIRS.replace(b'\tmanpower = 1000\n', b'\tmanpower = 900 # lowered\n')
+        for multi in ('mod', 'merge'):                                                 # 足し合わせるキーではないので，merge でも MOD の並び
+            r = merged(self.OURS, theirs=theirs, multi=multi)
+            self.assertEqual((r.issues, r.problems), ([], []), multi)
+            self.assertEqual(view(r.out)[self.MP], [b'=7000', b'=1000'], multi)
+        self.assertEqual([k for k, _ in merged(self.OURS, theirs=theirs).issues], ['multi'])   # 既定は保留
+
+    def test_verify_detects_a_swapped_order(self):
+        good = merged(self.OURS).out
+        swapped = good.replace(b'7000', b'@@@@').replace(b'1000', b'7000').replace(b'@@@@', b'1000')
+        self.assertEqual(sorted(view(swapped)[self.MP]), sorted(view(good)[self.MP]))
+        self.assertNotEqual(view(swapped)[self.MP], view(good)[self.MP])
+        self.assertEqual(ms.verify(BASE, self.OURS, THEIRS, good), [])
+        self.assertTrue(ms.verify(BASE, self.OURS, THEIRS, swapped))
+
+    def test_swapped_order_in_the_mod_counts_as_a_change(self):
+        dup = b'\tmanpower = 1000\n\tmanpower = 2000\n'                              # バニラ自身が 2 行持っている
+        base = BASE.replace(b'\tmanpower = 1000\n', dup)
+        theirs = THEIRS.replace(b'\tmanpower = 1000\n', dup)
+        ours = base.replace(dup, b'\tmanpower = 2000\n\tmanpower = 1000\n')           # MOD は並びだけを入れ替えた
+        r = merged(ours, base, theirs)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(view(r.out)[self.MP], [b'=2000', b'=1000'])
+        self.assertEqual(merged(base, base, theirs).out, theirs)                       # 入れ替えていなければ，現行のまま
+
+    def test_extra_line_is_removed_and_order_kept(self):
+        dup = b'\tmanpower = 1000\n\tmanpower = 2000\n\tmanpower = 3000\n'
+        base = BASE.replace(b'\tmanpower = 1000\n', dup)
+        theirs = THEIRS.replace(b'\tmanpower = 1000\n', dup)
+        ours = base.replace(dup, b'\tmanpower = 3000\n\tmanpower = 1000\n')           # 2000 を消し，並びを変えた
+        r = merged(ours, base, theirs, stale='mod')
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(view(r.out)[self.MP], [b'=3000', b'=1000'])
+
+    def test_work_canvas_with_the_mod_order_is_untouched(self):
+        r = merged(self.OURS, canvas_raw=self.OURS)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(view(r.out)[self.MP], [b'=7000', b'=1000'])
+        self.assertEqual(view(r.out)[((b'state', b'resources'), b'coal')], [b'=7'])    # バニラが足した石炭は入る
+        self.assertIn(b'\tmanpower = 7000\n', r.out)
+        self.assertIn(b'\tmanpower=1000\n', r.out)
+
+    def test_core_order_is_free(self):
+        CORES = ((b'state', b'history'), b'add_core_of')
+        ours = BASE.replace(b'\t\tadd_core_of = AAA\n', b'\t\tadd_core_of = ZZZ\n\t\tadd_core_of = AAA\n')
+        r = merged(ours)
+        self.assertEqual((r.issues, r.problems), ([], []))
+        self.assertEqual(sorted(view(r.out)[CORES]), [b'=AAA', b'=ZZZ'])
+        swapped = r.out.replace(b'add_core_of = ZZZ', b'add_core_of = @@@').replace(
+            b'add_core_of = AAA', b'add_core_of = ZZZ').replace(b'add_core_of = @@@', b'add_core_of = AAA')
+        self.assertNotEqual(swapped, r.out)
+        self.assertEqual(sorted(view(swapped)[CORES]), [b'=AAA', b'=ZZZ'])
+        self.assertEqual(ms.verify(BASE, ours, THEIRS, swapped), [])                   # 中核州は並びを問わない
+
+
 class Canvas(unittest.TestCase):
     """MOD のファイルを土台にして，あるべき値と違う項目だけを直す (バニラが変えていないファイル向け)．"""
 

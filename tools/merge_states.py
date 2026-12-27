@@ -109,8 +109,14 @@ def num_of(v):
 
 
 def cvals(view, pk):
-    """項目の値を，比べる形にして並べたもの．"""
-    return sorted(canon(v) for v in view.get(pk, []))
+    """項目の値を，比べる形にして並べたもの．
+
+    足し合わせるキー (中核州，州の一覧など) は並びを問わないので，整列する．
+    それ以外は，ファイルに書いてある順のまま．同じキーが 2 行あるとき，ゲームがどちらの行を使うかは
+    並びで決まるので，並びが違えば別の値として扱う．
+    """
+    vals = [canon(v) for v in view.get(pk, [])]
+    return sorted(vals) if pk[1] in ADDITIVE_KEYS else vals
 
 
 # ---------------------------------------------------------------- 字句と構文 (位置つき)
@@ -416,7 +422,8 @@ def resolve(vb, vo, vt, slots=None, olds=(), **rules):
                 if r.multi == 'hold':
                     issues.append(('multi', desc, pk))
                     continue
-                exp[pk] = merge_counts(b, o, t) if r.multi == 'merge' else o
+                # 足し引きできるのは，足し合わせるキーだけ．同じキーが 2 行あるだけの項目は，MOD の並びのまま
+                exp[pk] = merge_counts(b, o, t) if r.multi == 'merge' and key in ADDITIVE_KEYS else o
             else:
                 if r.conflict == 'hold':
                     issues.append(('conflict', desc, pk))
@@ -834,6 +841,38 @@ def plan_edits(body, root, vc, donors, exp, todo):
                     ops['勝利点の追加'] += 1
             continue
         cands = [n for blk in blocks for n in blk.children if n.key == key and n.children is None]
+
+        if key not in ADDITIVE_KEYS and (len(b) > 1 or len(want) > 1):
+            # 同じキーが複数行ある: 並びもあるべき値のとおりにする．前から順に値を置き換え，余りは消し，足りなければ後ろに足す
+            if len(cands) != len(b):
+                unsupported.append(f'同じキーの行を数えられない: {name}')
+                continue
+            for i, w in enumerate(want):
+                new = spelled(w)
+                if i >= len(cands):
+                    if not split_op(new)[1]:
+                        unsupported.append(f'値の無い行は足せない: {name}')
+                        continue
+                    blk = need_block(path)
+                    if blk is not None:
+                        scalar_inserts.append((blk, key, new))
+                        ops['行の追加'] += 1
+                    continue
+                n = cands[i]
+                if canon(n.op + n.value) == w:
+                    continue
+                op_new, val_new = split_op(new)
+                if n.vtok is None or op_new != n.op or not val_new:
+                    unsupported.append(f'値を置き換えられない: {name} ({fmt([canon(n.op + n.value)])} -> {fmt([new])})')
+                    continue
+                replaced.add(id(n))
+                edits.append((n.vtok.start, n.vtok.end, val_new))
+                ops['値の置き換え'] += 1
+            for n in cands[len(want):]:
+                deleted.add(id(n))
+                del_nodes.append(n)
+                ops['行の削除'] += 1
+            continue
 
         def pick(old):
             return [n for n in cands if canon(n.op + n.value) == old and id(n) not in deleted and id(n) not in replaced]
