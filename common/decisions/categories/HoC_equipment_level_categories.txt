@@ -1,0 +1,14 @@
+# HoC2: 装備のレベル（戦車・航空機・艦船の補正を，決定で積む仕組み）
+# いまは試験用．add_equipment_bonus を繰り返したときに，補正が積み上がるかを確かめるための決定だけが入っている．
+HoC_equipment_level = {
+	icon = generic_research
+	priority = 0
+
+	allowed = {
+		always = yes
+	}
+
+	visible = {
+		is_ai = no
+	}
+}

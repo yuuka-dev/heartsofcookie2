@@ -1,0 +1,79 @@
+# HoC2: 装備のレベルの試験用の決定．人が操作する国にだけ見える．
+# 確かめたいこと: add_equipment_bonus を繰り返したときに，補正が積み上がるか．
+#   試験 1: 毎回同じ名前で足す (戦車の装甲 +50%)
+#   試験 2: 毎回違う名前で足す (戦車の対人攻撃 +50%．名前に回数を埋め込む)
+# 押した回数は game.log に「HoC_eqlv」で始まる行として出る．
+HoC_equipment_level = {
+
+	HoC_eqlv_test_same_name = {
+
+		icon = generic_research
+
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_ai = no
+		}
+
+		cost = 0
+
+		complete_effect = {
+			add_to_variable = { HoC_eqlv_test_same = 1 }
+			add_equipment_bonus = {
+				name = HoC_eqlv_test_same_bonus
+				bonus = {
+					armor = {
+						armor_value = 0.5
+						instant = yes
+					}
+				}
+			}
+			log = "HoC_eqlv test1 same name: count=[?HoC_eqlv_test_same]"
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	HoC_eqlv_test_unique_name = {
+
+		icon = generic_research
+
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_ai = no
+		}
+
+		cost = 0
+
+		complete_effect = {
+			add_to_variable = { HoC_eqlv_test_unique = 1 }
+			meta_effect = {
+				text = {
+					add_equipment_bonus = {
+						name = HoC_eqlv_test_unique_bonus_[LV]
+						bonus = {
+							armor = {
+								soft_attack = 0.5
+								instant = yes
+							}
+						}
+					}
+				}
+				LV = "[?HoC_eqlv_test_unique]"
+				debug = yes
+			}
+			log = "HoC_eqlv test2 unique name: count=[?HoC_eqlv_test_unique]"
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}
