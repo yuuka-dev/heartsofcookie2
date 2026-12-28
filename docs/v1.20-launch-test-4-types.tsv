@@ -1,8 +1,8 @@
 entries	group	sub	template
-96873	E. その他	未分類	<path>:N: <id>: Invalid tech
+133530	E. その他	未分類	<path>:N: <id>: Invalid tech
 1845	E. その他	未分類	<path>:N: <id>: <id> is not A valid Idea
 1615	B. 古い上書きがバニラの新しい定義を隠している	アイデア	<path>:N: <id>: Invalid idea: <id>. If you wanted to reference a variable, you need to explicitly prefix it with var: or <id>:.
-998	E. その他	未分類	Dropped command: <id>, tick: N
+999	E. その他	未分類	Dropped command: <id>, tick: N
 905	B. 古い上書きがバニラの新しい定義を隠している	ゲームルール	<path>:N: <id>: game rule <id> does not exist
 683	B. 古い上書きがバニラの新しい定義を隠している	スクリプトトリガー	Error: "…" in file: "…" near line: N
 683	B. 古い上書きがバニラの新しい定義を隠している	スクリプトトリガー	Invalid trigger "…" in <path> line : N
@@ -11,8 +11,8 @@ entries	group	sub	template
 468	B. 古い上書きがバニラの新しい定義を隠している	人物	Invalid effect "…" in <path> line : N
 356	C. MOD のファイルの廃止された書き方	無くなった補正名 (MOD のファイル)	Error: "…" in file: "…" near line: N
 325	C. MOD のファイルの廃止された書き方	AI テンプレート (common/ai_templates)	Using deprecated property "…" in AI template. (at file: <path> line: N)
+310	E. その他	未分類	AI tried to post an invalid command: <id>
 309	E. その他	未分類	<path>:N: SPA: Invalid Scope, supported: State|Country|Character|Combatant|Ace|StrategicRegion|Operation|Unit|Military Industrial Organisation|Purchase Contract|Raid Instance|Special Project|Faction, provided: None
-309	E. その他	未分類	AI tried to post an invalid command: <id>
 256	E. その他	未分類	Couldnt find texticon: <id>
 218	B. 古い上書きがバニラの新しい定義を隠している	人物	Invalid trigger "…" in <path> line : N
 213	E. その他	未分類	Invalid token for <id>
