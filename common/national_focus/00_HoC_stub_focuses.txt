@@ -1,0 +1,317 @@
+# 名前だけの国家方針 (どのツリーにも出ない)．
+#
+# 現行バニラの events/WUW_Germany.txt と common/scripted_effects/GER_scripted_effects.txt は，
+# バニラのドイツのツリー (common/national_focus/germany.txt) の方針を，
+# has_shine_effect_on_focus / activate_shine_on_focus / deactivate_shine_on_focus で指している．
+# MOD は germany.txt を自分のツリーで上書きしているので，その方針が存在しない．
+# ゲームは，方針が無い場合を確かめずにこの条件を調べて落ちる．
+# イベント GER_inner_circle.03 の条件は国の指定が無く，ゲームを開始した日のうちに必ず調べられる．
+# 落ちないように，指されている方針を名前だけ定義しておく．
+#
+# 消してよい時: バニラのドイツのツリーを使うようにした時，
+# または，読み込まれるファイルがこれらの方針を shine の条件・効果で指さなくなった時．
+# 経緯は docs/v1.20-launch-test.md の「3 回目」．
+
+shared_focus = {
+	id = GER_absorb_the_abwehr
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_autonomous_organization_todt
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_employ_philipp_holzmann
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_expand_gestapo
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_expand_ss_security_duties
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_form_organization_todt
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_fund_the_film_department
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_glorify_party_rallies
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_hegemony_of_the_ss
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_integration_of_puppet_economies
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_ministry_of_public_enlightenment
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_optimize_reich_labour_service
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_plenipotentiary_of_armaments
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_plenipotentiary_of_the_four_year_plan
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_prioritize_the_four_year_plan
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_propaganda_master
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_rally_the_industrialists
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_strengthen_the_waffen_ss
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
+
+shared_focus = {
+	id = GER_total_control_over_domestic_affairs
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 10
+	available = {
+		always = no
+	}
+	ai_will_do = {
+		factor = 0
+	}
+	completion_reward = {
+	}
+}
