@@ -1,9 +1,0 @@
-﻿l_japanese:
- # HoC2: 装備のレベル (試験用)
- HoC_equipment_level:0 "装備のレベル (試験)"
- HoC_equipment_level_desc:0 "装備の補正を決定で積む仕組みの試験です。押すたびに戦車の補正が増えるかを確かめます。"
- HoC_eqlv_test_same_name:0 "試験1: 戦車の装甲 +50% (同じ名前で足す)"
- HoC_eqlv_test_same_name_desc:0 "押すたびに、戦車の装甲に +50% の補正を、同じ名前で足します。3回押して +150% になれば、積み上がっています。"
- HoC_eqlv_test_unique_name:0 "試験2: 戦車の対人攻撃 +50% (違う名前で足す)"
- HoC_eqlv_test_unique_name_desc:0 "押すたびに、戦車の対人攻撃に +50% の補正を、回数の入った別の名前で足します。3回押して +150% になれば、積み上がっています。"
- HoC_eqlv_test_same_bonus:0 "装備のレベル 試験1"
