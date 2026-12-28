@@ -1,0 +1,59 @@
+rel	bucket	entries	names	kind	nearest	dist_near	conf_base	conf_after
+common/scripted_triggers/00_scripted_triggers.txt	2c	1150	13	fewer	1.9.3	131	4	3
+common/game_rules/00_game_rules.txt	2c	989	20	same	1.8.2	853	25	25
+common/characters/INS.txt	2c	296	24	same	1.13.7	18	5	5
+common/unit_tags/00_categories.txt	2c	232	21	same	1.13.7	1	1	1
+common/characters/IRQ.txt	2c	102	24	same	1.13.7	84	4	4
+common/scripted_triggers/ITA_scripted_triggers.txt	3a	90	5					
+common/scripted_triggers/NOR_scripted_triggers.txt	3b	84	1					
+common/characters/AST.txt	2c	84	14	same	1.13.7	286	34	34
+common/characters/PRC.txt	2c	81	12	same	1.13.7	154	11	11
+common/characters/AUS.txt	2c	70	15	fewer	1.11.13	37	8	7
+common/characters/CHL.txt	2c	68	19	same	1.13.7	53	6	6
+common/characters/CHI.txt	2c	60	12	fewer	1.11.13	345	24	23
+common/characters/PHI.txt	2c	52	10	same	1.13.7	8	1	1
+common/characters/RAJ.txt	2c	52	19	same	1.13.7	255	16	16
+common/ideas/china.txt	2c	52	32	same	1.12.14	2	1	1
+common/characters/HUN.txt	2c	51	22	fewer	1.11.13	73	20	17
+common/characters/SIA.txt	2c	44	15	same	1.13.7	184	5	5
+common/ideas/GER.txt	2c	41	36	fewer	1.12.14	46	4	1
+common/characters/ROM.txt	2c	39	14	same	1.11.13	294	33	33
+common/scripted_triggers/SWI_scripted_triggers.txt	3a	36	4					
+common/characters/BRA.txt	2c	34	10	same	1.13.7	370	10	10
+common/characters/ARG.txt	2c	26	7	same	1.13.7	169	15	15
+common/ideas/manchukou.txt	2c	26	22	same	1.11.13	13	5	5
+common/characters/GER.txt	2c	25	11	fewer	1.13.7	757	90	89
+common/military_industrial_organization/organizations/CZE_organization.txt	2c	22	7	none	1.13.7	38	1	1
+common/characters/JAP.txt	2c	22	9	fewer	1.11.13	966	90	89
+common/characters/MAN.txt	2c	21	5	fewer	1.11.13	120	6	4
+common/decisions/categories/PRC_decision_categories.txt	2c	19	12	fewer	1.8.2	8	3	2
+common/military_industrial_organization/organizations/ROM_organization.txt	2c	16	5	none	1.13.7	10	3	3
+common/military_industrial_organization/organizations/HUN_organization.txt	2c	16	8	none	1.13.7	2	1	1
+common/characters/PAR.txt	2c	14	2	same	1.13.7	79	9	9
+common/characters/SOV.txt	2c	14	3	more	1.11.13	1802	5	8
+common/characters/FRA.txt	2c	14	4	same	1.13.7	558	11	11
+common/characters/PER.txt	2c	13	4	same	1.13.7	94	5	5
+common/characters/BEL.txt	2c	9	2	same	1.11.13	82	7	7
+common/characters/YUG.txt	2c	9	2	same	1.13.7	2	1	1
+common/decisions/categories/CHI_decision_categories.txt	2c	8	8	fewer	1.8.2	32	5	4
+common/military_industrial_organization/organizations/CHI_organization.txt	2c	8	4	none	1.13.7	8	3	3
+common/decisions/categories/MAN_decision_categories.txt	2c	6	5	same	1.13.7	8	1	1
+common/decisions/categories/00_formable_categories.txt	2c	6	6	same	1.8.2	7	2	2
+common/scripted_triggers/NORDIC_scripted_triggers.txt	3b	6	3					
+common/characters/MEN.txt	2c	6	2	same	1.13.7	45	4	4
+common/scripted_triggers/DEN_scripted_triggers.txt	3a	4	2					
+common/characters/ETH.txt	2c	4	1	more	1.11.13	172	1	4
+common/characters/SWI.txt	2c	4	2	fewer	1.11.13	162	7	1
+common/scripted_effects/ITA_scripted_effects.txt	3b	2	1					
+common/characters/BOL.txt	2c	2	1	same	1.13.7	82	7	7
+common/characters/MEX.txt	2c	2	1	fewer	1.13.7	374	4	3
+common/characters/CAN.txt	2c	2	1	fewer	1.11.13	280	6	5
+common/characters/USA.txt	2c	2	1	same	1.11.13	768	28	28
+common/characters/IA.txt	2c	2	1	fewer	1.12.14	39	8	4
+common/characters/TIB.txt	2c	2	1	same	1.13.7	8	1	1
+common/characters/NOR.txt	2c	2	1	fewer	1.11.13	176	22	13
+common/military_industrial_organization/organizations/JAP_organization.txt	2c	1	1	none	1.13.7	14	6	6
+common/ideas/netherlands.txt	2c	1	1	same	1.12.14	11	1	1
+common/ideas/army_spirits.txt	2c	1	1	fewer	1.11.13	666	37	5
+common/ideas/ethiopia.txt	2a	1	1					
+common/decisions/categories/FRA_decision_categories.txt	3b	1	1					
