@@ -1,0 +1,87 @@
+entries	group	sub	template
+1611	B. 古い上書きがバニラの新しい定義を隠している	アイデア	<path>:N: <id>: Invalid idea: <id>. If you wanted to reference a variable, you need to explicitly prefix it with var: or <id>:.
+905	B. 古い上書きがバニラの新しい定義を隠している	ゲームルール	<path>:N: <id>: game rule <id> does not exist
+683	B. 古い上書きがバニラの新しい定義を隠している	スクリプトトリガー	Error: "…" in file: "…" near line: N
+683	B. 古い上書きがバニラの新しい定義を隠している	スクリプトトリガー	Invalid trigger "…" in <path> line : N
+540	B. 古い上書きがバニラの新しい定義を隠している	人物	Error: "…" in file: "…" near line: N
+475	E. その他	未分類	Building not found for <id> effect
+468	B. 古い上書きがバニラの新しい定義を隠している	人物	Invalid effect "…" in <path> line : N
+421	E. その他	未分類	<path>:N: <id>: Invalid tech
+356	C. MOD のファイルの廃止された書き方	無くなった補正名 (MOD のファイル)	Error: "…" in file: "…" near line: N
+325	C. MOD のファイルの廃止された書き方	AI テンプレート (common/ai_templates)	Using deprecated property "…" in AI template. (at file: <path> line: N)
+218	B. 古い上書きがバニラの新しい定義を隠している	人物	Invalid trigger "…" in <path> line : N
+213	E. その他	未分類	Invalid token for <id>
+194	B. 古い上書きがバニラの新しい定義を隠している	ユニットの区分	Error: "…" in file: "…" near line: N
+155	B. 古い上書きがバニラの新しい定義を隠している	技術	invalid database object for effect/trigger: <id>. use var:<id> to explicitly use variables in effects/triggers
+133	B. 古い上書きがバニラの新しい定義を隠している	決定・決定カテゴリ	Error: "…" in file: "…" near line: N
+122	D. 人物の重複	Multiple character have the	Multiple character have the tag <id>
+62	B. 古い上書きがバニラの新しい定義を隠している	軍需企業 (MIO)	mio:<id> does not match any MIO in database
+61	D. 人物の重複	Several characters have the	Several characters have the name <id> <id>
+58	E. その他	未分類	Error: "…" in file: "…" near line: N
+54	B. 古い上書きがバニラの新しい定義を隠している	ゲームルール	<path>:N: <id>: game rule option <id> is not valid for the rule <id>
+51	C. MOD のファイルの廃止された書き方	AI テンプレート (common/ai_templates)	Error: "…" in file: "…" near line: N
+50	E. その他	未分類	<path> - <id>:N: <id>: Unknown character
+47	B. 古い上書きがバニラの新しい定義を隠している	人物	Error: "Unknown <id>: <id>, near line: N
+45	C. MOD のファイルの廃止された書き方	AI テンプレート (common/ai_templates)	Using deprecated property "…" in AI template. Use "…" instead. (at file: <path> line: N)
+35	B. 古い上書きがバニラの新しい定義を隠している	技術	<path>:N: <id>: Unknown technology category <id>
+33	B. 古い上書きがバニラの新しい定義を隠している	ユニットの区分	Error: "Invalid subunit category: <id>, near line: N
+32	F. 画面 (GUI)・画像	GUI	<path> (line N ): Could not find "…" in window <id>
+28	E. その他	未分類	<path>:N: <id>: <id> is not A valid Idea
+24	E. その他	定義の場所が分からない: Invalid effect (二重に出る行)	Invalid effect "…" in <path> line : N
+24	E. その他	定義の場所が分からない: Unknown effect-type	Error: "…" in file: "…" near line: N
+16	E. その他	未分類	<path>:N: <id>: organization token <id> does not exist in database
+15	E. その他	未分類	<path>:N: <id>: Valid <id> or a valid <id> should be provided.
+14	B. 古い上書きがバニラの新しい定義を隠している	決定・決定カテゴリ	Invalid Decision Category <id>
+14	E. その他	未分類	Found multiple potential grid boxes for tech <id> (<id> and <id>)
+13	E. その他	未分類	in history files, MIO <id> has been incorrectly attached to a production line with "…". reason=[Equipment no match]
+12	B. 古い上書きがバニラの新しい定義を隠している	人物	<path> - <id>:N: <id>: Unknown character <id>
+11	E. その他	未分類	Invalid decision in <id> trigger: <id> = <id>
+9	A. 建物	定義は現行の形式	Building type doesn"…"<id>' flag is ignored: infrastructure
+9	E. その他	定義の場所が分からない: Invalid trigger (二重に出る行)	Invalid trigger "…" in <path> line : N
+9	E. その他	定義の場所が分からない: Unknown trigger-type	Error: "…" in file: "…" near line: N
+9	E. その他	未分類	<path>: Duplicate AI strategy plan id "…"
+9	E. その他	未分類	<path>:N : trait <id> has parent <id> but this is not the token of a trait in same MIO <id>
+8	B. 古い上書きがバニラの新しい定義を隠している	ゲームルール	<path>:N: <id>: game rule option COMMUNIST is not valid for the rule <id>
+8	F. 画面 (GUI)・画像	GUI	Undefined <id>: <id> - This will most likely crash the game
+8	F. 画面 (GUI)・画像	GUI	gui element "…" does not exist.
+7	B. 古い上書きがバニラの新しい定義を隠している	ゲームルール	<path>:N: <id>: game rule option democratic is not valid for the rule <id>
+7	MOD と無関係	MOD を入れないログにも同じ行がある	Location: <path>(N): Backslash followed by neither quote nor backslash, if you meant to write a single backslash, write two backslashes.
+6	E. その他	未分類	<path>:N : in MIO <id>, <id> with trait token <id> did not match any trait in included MIO.
+6	E. その他	未分類	Modifier set twice for the same dynamic modifier: <path> line N - N
+5	E. その他	未分類	<path> - <id>:N: <id>: Invalid tech
+5	E. その他	未分類	<path>:N : in MIO <id>, could not find included MIO <id>
+5	F. 画面 (GUI)・画像	画像が無い	Couldn"…"<path>'
+5	F. 画面 (GUI)・画像	画像が無い	Texture Handler encountered missing texture file: <path>
+4	B. 古い上書きがバニラの新しい定義を隠している	ゲームルール	<path>:N: <id>: game rule option historical is not valid for the rule <id>
+4	E. その他	定義の場所が分からない: Invalid subunit category	Error: "…" in file: "…" near line: N
+4	E. その他	未分類	<path>:N : in MIO <id>, trait <id> has <id> but provided trait <id> cannot be found in same MIO
+4	E. その他	未分類	Errors occurred while reading math expression defaulting to N
+3	B. 古い上書きがバニラの新しい定義を隠している	ゲームルール	<path> .txt:N: <id>: game rule <id> does not exist
+3	E. その他	未分類	Icon definition "…" does neither look like a file path nor a GFX entry as it does not start with "…"
+2	E. その他	未分類	<path>:N: <id> -- pBestLocation was not found [reason] Not allowed on enemy provinces
+2	E. その他	未分類	<path>:N: SPA: Invalid Scope, supported: State|Country|Character|Combatant|Ace|StrategicRegion|Operation|Unit|Military Industrial Organisation|Purchase Contract|Raid Instance|Special Project|Faction, provided: None
+2	E. その他	未分類	Failed to generate a name for a character of origins ジコムジュン and for country ジコムジュン
+2	E. その他	未分類	Failed to generate a name for a character of origins ポンドッグ and for country ポンドッグ
+2	E. その他	未分類	No font with name <id>
+1	B. 古い上書きがバニラの新しい定義を隠している	アイデア	<path> - <id>:N: <id>: Invalid idea: <id>. If you wanted to reference a variable, you need to explicitly prefix it with var: or <id>:.
+1	B. 古い上書きがバニラの新しい定義を隠している	ゲームルール	<path>:N: <id>: game rule option MONARCHIST is not valid for the rule <id>
+1	B. 古い上書きがバニラの新しい定義を隠している	ゲームルール	<path>:N: <id>: game rule option fascism is not valid for the rule <id>
+1	B. 古い上書きがバニラの新しい定義を隠している	ゲームルール	<path>:N: <id>: game rule option neutrality is not valid for the rule <id>
+1	B. 古い上書きがバニラの新しい定義を隠している	スクリプト効果	Error: "…" in file: "…" near line: N
+1	B. 古い上書きがバニラの新しい定義を隠している	スクリプト効果	Invalid effect "…" in <path> line : N
+1	E. その他	未分類	<path> - <id>:N: <id>: Character <id> cannot be assigned to SHX as it is already assigned to CHI
+1	E. その他	未分類	<path> - <id>:N: <id>: Character <id> cannot be assigned to SIC as it is already assigned to CHI
+1	E. その他	未分類	<path> - Bohmen <id>:N: <id>: Invalid tech
+1	E. その他	未分類	<path> - Xi'<id>:N: <id>: Character <id> cannot be assigned to XIC as it is already assigned to CHI
+1	E. その他	未分類	=============================
+1	E. その他	未分類	Failed to generate a name for a character of origins アフガン=ネコナベ帝国 and for country アフガン=ネコナベ帝国
+1	E. その他	未分類	Invalid sub unit/category in modifier: <id>
+1	E. その他	未分類	Invalid trait: brave
+1	E. その他	未分類	Invalid trait: motivated <path>:N: <id>
+1	E. その他	未分類	N errors.
+1	E. その他	未分類	no missing garrison law is defined. Using default law
+1	F. 画面 (GUI)・画像	GUI	<path> (line N ): Could not find "…" in window countrydoctrineview
+1	MOD と無関係	MOD を入れないログにも同じ行がある	<path>:N: <id>: <id> is set but no MIO has been found
+1	MOD と無関係	MOD を入れないログにも同じ行がある	Failed to find entity "…" for attachment in vehicle
+1	MOD と無関係	MOD を入れないログにも同じ行がある	Invalid <id> in file: <path> line: N
+1	MOD と無関係	MOD を入れないログにも同じ行がある	mio:<id> was not found in country scope CHL
