@@ -107,10 +107,11 @@
 		}
 
 		available = {
-			NOT = { has_war_with = SOV }
-			SOV = {
+			NOT = { has_war_with = SOU }
+			SOU = {
 				exists = yes
 				is_puppet = no
+				has_civil_war = no
 			}
 		}
 
@@ -184,6 +185,7 @@
 				NOT = {
 					has_war_with = ROOT
 				}
+				has_civil_war = no
 			}
 		}
 
@@ -254,9 +256,8 @@
 		}
 
 		available = {
-			SOV = { is_faction_leader = yes }
+			SOV_comintern_joinable = yes
 			is_in_faction = no
-			NOT = { has_war_with = SOV }
 			is_subject = no
 			NOT = {
 				any_other_country = {
@@ -348,14 +349,20 @@
 		completion_reward = {
 			custom_effect_tooltip = ROM_invite_german_advisors_tt
 			hidden_effect = {
-				diplomatic_relation = {
-					country = GER
-					relation = military_access
-					active = yes
+				GER = {
+					diplomatic_relation = {
+						country = ROOT
+						relation = military_access
+						active = yes
+					}
 				}
 			}
-			add_to_tech_sharing_group = ROM_invite_german_advisors_tech_group
-			GER = { add_to_tech_sharing_group = ROM_invite_german_advisors_tech_group }
+			add_doctrine_cost_reduction = {
+				name = ROM_invite_german_advisors
+			    cost_reduction = 0.35
+			    uses = 2
+			    category = land_doctrine
+			}
 		}
 	}
 
@@ -521,11 +528,7 @@
 		}
 
 		available = {
-			192 = {
-				is_owned_by = SOV
-				is_controlled_by = SOV
-			}
-			198 = {
+			834 = {
 				is_owned_by = SOV
 				is_controlled_by = SOV
 			}
@@ -544,7 +547,7 @@
 			create_wargoal = {
 				type = take_state_focus
 				target = SOV
-				generator = { 192 198 }
+				generator = { 834 }
 			}
 		}
 	}
@@ -578,7 +581,7 @@
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = yes
+		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_POLITICAL }
 
 		completion_reward = {
@@ -621,7 +624,10 @@
 
 		completion_reward = {
 			set_rule = { can_create_factions = yes }
-			create_faction = ROM_CORDON_SANITAIRE_FACTION
+			create_faction_from_template = {
+				template = faction_template_miedzymorze_faction
+				name = ROM_CORDON_SANITAIRE_FACTION
+			}
 			if = {
 				limit = {
 					CZE = { 
@@ -868,13 +874,11 @@
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-			add_to_tech_sharing_group = ROM_joint_allied_staff_college_tech_group
-			ENG = { add_to_tech_sharing_group = ROM_joint_allied_staff_college_tech_group }
-			if = {
-				limit = {
-					FRA = { is_in_faction_with = ENG }
-				}
-				FRA = { add_to_tech_sharing_group = ROM_joint_allied_staff_college_tech_group }
+			add_doctrine_cost_reduction = {
+				name = ROM_joint_allied_staff_college
+			    cost_reduction = 0.35
+			    uses = 2
+			    category = land_doctrine
 			}
 		}
 	}
@@ -973,7 +977,7 @@
 
 		completion_reward = {
 			random_owned_controlled_state = {
-				prioritize = { 81 79 }
+				prioritize = { 79 81 }
 				limit = {
 					free_building_slots = {
 						building = arms_factory
@@ -990,7 +994,7 @@
 				set_state_flag = ROM_national_defense_industry_AF1
 			}
 			random_owned_controlled_state = {
-				prioritize = { 81 79 }
+				prioritize = { 79 81 }
 				limit = {
 					free_building_slots = {
 						building = arms_factory
@@ -1181,10 +1185,10 @@
 				limit = {
 					has_state_flag = ROM_malaxa_IC
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = industrial_complex
-					level = 2
+					level = 3
 					instant_build = yes
 				}
 			}
@@ -1192,19 +1196,19 @@
 
 		completion_reward = {
 			random_owned_controlled_state = {
-				prioritize = { 46 }
+				prioritize = { 79 }
 				limit = {
 					ROOT = { has_full_control_of_state = PREV } 
 					free_building_slots = {
 						building = industrial_complex
-						size > 1
+						size > 2
 						include_locked = yes
 					}
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = industrial_complex
-					level = 2
+					level = 3
 					instant_build = yes
 				}
 				set_state_flag = ROM_malaxa_IC
@@ -1346,10 +1350,10 @@
 				limit = {
 					has_state_flag = ROM_invest_in_the_iar_AF1
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = arms_factory
-					level = 2
+					level = 3
 					instant_build = yes
 				}
 			}
@@ -1357,24 +1361,39 @@
 
 		completion_reward = {
 			random_owned_controlled_state = {
+				prioritize = { 81 }
 				limit = {
 					ROOT = { has_full_control_of_state = PREV }
 					free_building_slots = {
 						building = arms_factory
-						size > 1
+						size > 2
 						include_locked = yes
 					}
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = arms_factory
-					level = 2
+					level = 3
 					instant_build = yes
 				}
 				set_state_flag = ROM_invest_in_the_iar_AF1
 			}
-			custom_effect_tooltip = available_designer
-			show_ideas_tooltip = ROM_iar
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = ROM_iar_organization
+				mio:ROM_iar_organization = {
+					complete_mio_trait = generic_mio_trait_heavily_armed_aircraft
+					add_mio_funds = 2500
+				}
+			}
+			else = {
+				custom_effect_tooltip = available_designer
+				show_ideas_tooltip = ROM_iar
+			}
 		}
 	}
 
@@ -1510,6 +1529,51 @@
 		completion_reward = {
 			add_ideas = ROM_balkans_dominance
 			set_rule = { can_create_factions = yes }
+			if = {
+				limit = {
+					#has_dlc = "Battle for the Bosporus" #TODO
+				}
+				every_other_country = {
+					limit = {
+						has_opinion_modifier = BFTB_balkan_pact_ally
+					}
+					remove_opinion_modifier = {
+						target = ROM
+						modifier = BFTB_balkan_pact_ally
+					}
+					hidden_effect = {
+						ROOT = {
+							remove_opinion_modifier = {
+								target = PREV
+								modifier = BFTB_balkan_pact_ally
+							}
+						}
+					}
+				}
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						#has_dlc = "Battle for the Bosporus" #TODO
+					}
+					remove_opinion_modifier = {
+						target = BUL
+						modifier = BFTB_balkan_pact_enemy
+					}
+					remove_opinion_modifier = {
+						target = HUN
+						modifier = BFTB_balkan_pact_enemy
+					}
+					add_opinion_modifier = {
+						target = BUL
+						modifier = BFTB_incongruous_neighbors
+					}
+					add_opinion_modifier = {
+						target = HUN
+						modifier = BFTB_incongruous_neighbors
+					}
+				}
+			}
 		}
 	}
 
@@ -1531,7 +1595,8 @@
 			is_subject = no
 			BUL = {
 				exists = yes
-				NOT = { has_war_with = ROM }
+				is_subject = no
+				has_war = no
 			}
 			strength_ratio = { tag = BUL ratio > 1.5 }
 			has_army_manpower = { size > 400000 }
@@ -1540,7 +1605,7 @@
 		bypass = {
 			BUL = {
 				OR = {
-					is_puppet_of = ROM
+					is_subject = yes
 					exists = no 
 					AND = {
 						has_war_with = ROM
@@ -1549,6 +1614,7 @@
 							controls_state = 48
 							controls_state = 212
 							controls_state = 211
+							controls_state = 801
 						}
 					}
 				}
@@ -1560,7 +1626,12 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			BUL = { country_event = DOD_romania.40 }
+			BUL = {
+				country_event = {
+					id = DOD_romania.40
+					hours = 12
+				}
+			}
 		}
 	}
 
@@ -1607,7 +1678,12 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			HUN = { country_event = DOD_romania.50 }
+			HUN = {
+				country_event = {
+					id = DOD_romania.50
+					hours = 4
+				}
+			}
 		}
 	}
 
@@ -1676,7 +1752,7 @@
 			is_subject = no
 			YUG = {
 				exists = yes
-				is_puppet = no
+				is_subject = no
 				NOT = {
 					is_in_faction_with = ROM
 				}
@@ -1692,6 +1768,8 @@
 			YUG = {
 				has_war = yes
 			}
+			YUG = { is_subject_of = ROOT }
+			YUG = { exists = no }
 			has_wargoal_against = YUG
 		}
 
@@ -1702,15 +1780,48 @@
 		completion_reward = {
 			#Only split if YUG is not at war
 			if = {
-				limit = { YUG = { has_war = yes } }
+				limit = {
+					YUG = {
+						OR = {
+							has_war = yes
+							is_subject = yes
+						}
+					}
+				}
 				create_wargoal = {
 					type = annex_everything
 					target = YUG
 				}
-				else = {				
-					YUG = {
-						country_event = DOD_romania.60
+			}
+			else = {
+				unlock_decision_category_tooltip = ROM_dividing_yugo
+				set_country_flag = invited_to_split_yugo
+			}
+
+			hidden_effect = {
+				IF = {
+					limit = {
+						YUG = {
+							capital_scope = {
+								NOT = {
+									is_in_array = {
+										array = AUS.expansion_targets
+										value = THIS
+									}
+								}
+							}
+						}
 					}
+					YUG = {
+						capital_scope = {
+							remove_from_array = {
+								array = AUS.expansion_targets
+								value = THIS
+							}
+							log = "[THIS.GetName] was removed from the array"
+						}
+					}
+
 				}
 			}
 		}
@@ -1816,7 +1927,7 @@
 			is_subject = no
 			communism < 0.5
 			fascism < 0.5
-			democratic < 0.5
+			neutrality < 0.5
 		}
 
 		bypass = {
@@ -1840,64 +1951,15 @@
 				}
 				id = 550
 			}
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+			}
+			set_political_party = {
+				ideology = neutrality
+				popularity = 65
+			}
 			remove_ideas = neutrality_idea
-		}
-	}
-
-	focus = {
-		id = ROM_king_michaels_coup
-		icon = GFX_focus_rom_coup
-		prerequisite = { focus = ROM_institute_royal_dictatorship }
-		x = 2
-		y = 1
-		relative_position_id = ROM_institute_royal_dictatorship
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				factor = 0
-				has_completed_focus = ROM_his_majestys_loyal_government
-			}
-		}
-
-		available = {
-			is_subject = no
-			OR = {
-				has_war = yes
-				threat > 0.25
-			}
-		}
-
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		completion_reward = {
-			create_country_leader = {
-				name = "Michael I"
-				desc = "POLITICS_MICHAEL_I_DESC"
-				picture = GFX_Portrait_romania_michael_i				
-				expire = "1965.1.1"
-				ideology = despotism
-				traits = {
-				}
-			}
-			if = {
-				limit = {
-					has_idea = ROM_king_carol_ii_hedonist
-				}
-				remove_ideas = ROM_king_carol_ii_hedonist
-			}
-			hidden_effect = {
-				news_event = { id = news.322 days = 1 }
-			}
-			
 		}
 	}
 
@@ -1959,6 +2021,8 @@
 						owns_state = 155
 						owns_state = 154
 						owns_state = 43
+						owns_state = 973
+						owns_state = 974
 					}
 				}
 			}
@@ -2066,7 +2130,7 @@
 		id = ROM_revise_the_constitution
 		icon = GFX_goal_generic_forceful_treaty
 		prerequisite = { focus = ROM_institute_royal_dictatorship }
-		x = 0
+		x = 1
 		y = 1
 		relative_position_id = ROM_institute_royal_dictatorship
 
@@ -2092,11 +2156,6 @@
 		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		completion_reward = {
-			
-			set_politics = {
-				ruling_party = neutrality
-				elections_allowed = no
-			}
 			add_country_leader_trait = camarilla_leader
 			add_ideas = ROM_the_sentinel_of_the_motherland
 		}
@@ -2135,15 +2194,71 @@
 	}
 
 	focus = {
+		id = ROM_crack_down_on_extremism
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = ROM_institute_royal_dictatorship }
+		x = 3
+		y = 1
+		relative_position_id = ROM_institute_royal_dictatorship
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 9
+		}
+
+		available = {
+			is_subject = no
+			NOT = {
+				OR = {
+					has_completed_focus = ROM_iron_guard
+					has_completed_focus = ROM_national_christian_party
+				}
+			}
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+		completion_reward = {
+			ROM_ion_antonescu = { #Making Antonescu into a Country leader and removing him from his other roles.
+				add_country_leader_role = {
+					country_leader = {
+						expire = "1965.1.1"
+						ideology = fascism_ideology
+						traits = {
+							ROM_conductor
+						}
+					}
+					promote_leader = yes
+				}
+				remove_advisor_role = { slot = army_chief }
+				remove_unit_leader_role = yes
+			}
+			set_party_name = {
+			    ideology = fascism
+			    long_name = ROM_fascism_party_long
+			    name = ROM_fascism_party
+			}
+			hidden_effect = { retire_character = ROM_corneliu_codreanu }
+		}
+	}
+
+	focus = {
 		id = ROM_flexible_foreign_policy
 		icon = GFX_goal_generic_improve_relations
 		prerequisite = { focus = ROM_revise_the_constitution }
 		mutually_exclusive = { focus = ROM_his_majestys_loyal_government }
-		x = 0
-		y = 1
-		relative_position_id = ROM_revise_the_constitution
+		x = 1
+		y = 2
+		relative_position_id = ROM_institute_royal_dictatorship
 
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 9
@@ -2170,7 +2285,7 @@
 		id = ROM_appoint_soviet_friendly_government
 		icon = GFX_goal_support_communism
 		prerequisite = { focus = ROM_flexible_foreign_policy }
-		x = -1
+		x = 0
 		y = 1
 		relative_position_id = ROM_flexible_foreign_policy
 
@@ -2189,7 +2304,6 @@
 			SOV = {
 				is_faction_leader = yes
 				has_government = communism
-				NOT = { has_war_with = ROM}
 			}
 		}
 
@@ -2232,8 +2346,76 @@
 				ideology = communism
 			}
 			add_stability = -0.05
+
+			custom_effect_tooltip = CHL_skip_one_line_tt
+
 			add_opinion_modifier = { modifier = ROM_appoint_soviet_friendly_government target = SOV }
 			SOV = { add_opinion_modifier = { modifier = ROM_appoint_soviet_friendly_government target = ROOT } }
+			if = {
+				limit = {
+					#has_dlc = "Battle for the Bosporus" #TODO
+					NOT = {
+						is_in_faction_with = TUR
+						TUR = { is_faction_leader = yes }
+					}
+				}
+				every_other_country = {
+					limit = {
+						has_opinion_modifier = BFTB_balkan_pact_ally
+					}
+					remove_opinion_modifier = {
+						target = ROM
+						modifier = BFTB_balkan_pact_ally
+					}
+					if = {
+						limit = {
+							NOT = {	is_in_faction_with = TUR }
+							TUR = { is_faction_leader = no }
+						}
+						hidden_effect = {
+							ROOT = {
+								remove_opinion_modifier = {
+									target = PREV
+									modifier = BFTB_balkan_pact_ally
+								}
+							}
+						}
+					}
+				}
+			}
+			hidden_effect = {
+				set_country_flag = can_change_sides_com
+				if = {
+					limit = {
+						#has_dlc = "Battle for the Bosporus" #TODO
+						NOT = {
+							is_in_faction_with = TUR
+							TUR = { is_faction_leader = yes }
+						}
+					}
+					remove_opinion_modifier = {
+						target = BUL
+						modifier = BFTB_balkan_pact_enemy
+					}
+					remove_opinion_modifier = {
+						target = HUN
+						modifier = BFTB_balkan_pact_enemy
+					}
+					add_opinion_modifier = {
+						target = BUL
+						modifier = BFTB_incongruous_neighbors
+					}
+					add_opinion_modifier = {
+						target = HUN
+						modifier = BFTB_incongruous_neighbors
+					}
+				}
+			}
+
+			custom_effect_tooltip = CHL_skip_one_line_tt
+
+			unlock_decision_category_tooltip = ROM_change_sides
+			unlock_decision_tooltip = ROM_change_sides_to_commintern
 		}
 	}
 
@@ -2281,6 +2463,12 @@
 					custom_effect_tooltip = ROM_appoint_soviet_friendly_government_tooltip
 				}
 			}
+			hidden_effect = {
+				if = {
+					limit = { has_idea = ROM_national_christian_party_in_power }
+					remove_ideas = ROM_national_christian_party_in_power
+				}
+			}
 		}
 	}
 
@@ -2288,7 +2476,7 @@
 		id = ROM_appoint_german_friendly_government
 		icon = GFX_goal_support_fascism
 		prerequisite = { focus = ROM_flexible_foreign_policy }
-		x = 1
+		x = 3
 		y = 1
 		relative_position_id = ROM_flexible_foreign_policy
 
@@ -2307,7 +2495,6 @@
 			GER = {
 				is_faction_leader = yes
 				has_government = fascism
-				NOT = { has_war_with = ROM }
 			}
 		}
 
@@ -2338,6 +2525,9 @@
 					}
 				}
 			}
+
+			custom_effect_tooltip = CHL_skip_one_line_tt
+
 			if = {
 				limit = { NOT = { has_idea = ROM_flexible_foreign_policy_2 } }
 				swap_ideas = {
@@ -2349,12 +2539,82 @@
 				popularity = 0.35
 				ideology = fascism
 			}
+
+			custom_effect_tooltip = CHL_skip_one_line_tt
+
 			custom_effect_tooltip = available_political_advisor
 			show_ideas_tooltip = ROM_mihail_sturdza
 			add_stability = -0.05
 			add_opinion_modifier = { modifier = ROM_appoint_german_friendly_government target = GER }
 			GER = { add_opinion_modifier = { modifier = ROM_appoint_german_friendly_government target = ROOT } }
-			
+			if = {
+				limit = {
+					has_dlc = "Battle for the Bosporus"
+					NOT = {
+						is_in_faction_with = TUR
+						TUR = { is_faction_leader = yes }
+					}
+				}
+				every_other_country = {
+					limit = {
+						has_opinion_modifier = BFTB_balkan_pact_ally
+					}
+					remove_opinion_modifier = {
+						target = ROM
+						modifier = BFTB_balkan_pact_ally
+					}
+					if = {
+						limit = {
+							is_in_faction_with = TUR
+							TUR = { is_faction_leader = no }
+						}
+						hidden_effect = {
+							ROOT = {
+								remove_opinion_modifier = {
+									target = PREV
+									modifier = BFTB_balkan_pact_ally
+								}
+							}
+						}
+					}
+				}
+			}
+			hidden_effect = {
+				set_country_flag = can_change_sides_fas
+				if = {
+					limit = {
+						has_dlc = "Battle for the Bosporus"
+						NOT = {
+							is_in_faction_with = TUR
+							TUR = { is_faction_leader = yes }
+						}
+					}
+					remove_opinion_modifier = {
+						target = BUL
+						modifier = BFTB_balkan_pact_enemy
+					}
+					remove_opinion_modifier = {
+						target = HUN
+						modifier = BFTB_balkan_pact_enemy
+					}
+					add_opinion_modifier = {
+						target = BUL
+						modifier = BFTB_incongruous_neighbors
+					}
+					add_opinion_modifier = {
+						target = HUN
+						modifier = BFTB_incongruous_neighbors
+					}
+				}
+			}
+
+			custom_effect_tooltip = CHL_skip_one_line_tt
+
+			unlock_decision_category_tooltip = ROM_change_sides
+			unlock_decision_tooltip = ROM_change_sides_to_axis
+
+			custom_effect_tooltip = CHL_skip_one_line_tt
+
 			#Cancel guarantees
 			diplomatic_relation = {
 				country = YUG
@@ -2376,6 +2636,13 @@
 				relation = guarantee
 				active = no
 			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			764 = {
+				add_claim_by = ROOT
+			}
+
 		}
 	}
 
@@ -2383,9 +2650,10 @@
 		id = ROM_iron_guard
 		icon = GFX_goal_generic_political_pressure
 		prerequisite = { focus = ROM_appoint_german_friendly_government }
-		x = 0
+		x = -1
 		y = 1
 		relative_position_id = ROM_appoint_german_friendly_government
+		mutually_exclusive = { focus = ROM_national_christian_party }
 
 		cost = 10
 
@@ -2435,17 +2703,93 @@
 					}
 				}
 			}
+			hidden_effect = {
+				if = {
+					limit = { has_idea = ROM_national_christian_party_in_power }
+					remove_ideas = ROM_national_christian_party_in_power
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ROM_national_christian_party
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = ROM_appoint_german_friendly_government }
+		x = 1
+		y = 1
+		relative_position_id = ROM_appoint_german_friendly_government
+		mutually_exclusive = { focus = ROM_iron_guard }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			ROM_octavian_goga = {
+				promote_character = {
+					ideology = fascism_ideology
+				}
+			}
+			set_party_name = {
+				ideology = fascism
+				long_name = ROM_fascism_party2_long
+				name = ROM_fascism_party2
+			}
+			if = {
+				limit = { has_idea = ROM_the_sentinel_of_the_motherland }
+				swap_ideas = {
+					add_idea = ROM_national_christian_party_in_power
+					remove_idea = ROM_the_sentinel_of_the_motherland
+				}
+				else = {
+					remove_ideas = ROM_the_sentinel_of_the_motherland
+					add_ideas = ROM_national_christian_party_in_power
+				}
+			}
+			#Remove ideas or display tooltip warning that it will happen
+			if = {
+				limit = {
+					has_idea = ROM_securitate
+				}
+				remove_ideas = ROM_securitate
+				else = {
+					if = {
+						limit = {
+							has_idea = ROM_constitutional_guarantees
+						}
+						remove_ideas = ROM_constitutional_guarantees
+						else = {
+							custom_effect_tooltip = ROM_appoint_german_friendly_government_tooltip_ncp
+						}
+					}
+				}
+			}
 		}
 	}
 
 	focus = {
 		id = ROM_force_abdication
 		icon = GFX_focus_rom_abdicate
-		prerequisite = { focus = ROM_iron_guard focus = ROM_securitate }
+		prerequisite = { focus = ROM_iron_guard focus = ROM_securitate focus = ROM_national_christian_party }
 		mutually_exclusive = { focus = ROM_handle_the_king }
-		x = -1
+		x = 1
 		y = 2
-		relative_position_id = ROM_appoint_german_friendly_government
+		relative_position_id = ROM_appoint_soviet_friendly_government
 
 		cost = 10
 
@@ -2461,6 +2805,7 @@
 				fascism > 0.35
 			}
 			is_subject = no
+
 		}
 
 		bypass = {
@@ -2474,45 +2819,55 @@
 		completion_reward = {
 			#Removes king carol and makes the most popular party the ruling one
 			if = {
-				limit = { has_country_leader = { id = 550 } }
+				limit = {
+					has_country_leader = {
+						id = 550
+					}
+				}
 				retire_country_leader = yes
 			}
 			if = {
 				limit = {
-					democratic > 0.35
+					democratic > party_popularity@communism
+					democratic > party_popularity@fascism
 				}
 				set_politics = {
 					ruling_party = democratic
 					elections_allowed = yes
 				}
-				else = {
-					if = {
-						limit = {
-							communism > 0.35
-						}
-						set_politics = {
-							ruling_party = communism
-							elections_allowed = no
-						}
-
-						else = {
-							limit = {
-								fascism > 0.35
-							}
-							set_politics = {
-								ruling_party = fascism
-								elections_allowed = no
-							}
-						}
-					}					
+			}
+			else_if = {
+				limit = {
+					communism > party_popularity@fascism
+					communism > party_popularity@democratic
+				}
+				set_politics = {
+					ruling_party = communism
+					elections_allowed = no
+				}
+			}
+			else_if = {
+				limit = {
+					fascism > party_popularity@democratic
+					fascism > party_popularity@communism
+				}
+				set_politics = {
+					ruling_party = fascism
+					elections_allowed = no
 				}				
 			}
-
 			swap_ideas = {
 				add_idea = ROM_figurehead_king_michael
 				remove_idea = ROM_king_carol_ii_hedonist
 			}
-			remove_ideas = ROM_the_sentinel_of_the_motherland
+
+			if = {
+				limit = {
+					has_idea = ROM_the_sentinel_of_the_motherland
+				}
+				remove_ideas = ROM_the_sentinel_of_the_motherland
+			}
+
 			add_timed_idea = { idea = ROM_king_carol_emptied_accounts days = 360 }
 			hidden_effect = {
 				news_event = { id = news.323 days = 1 }
@@ -2521,10 +2876,101 @@
 	}
 
 	focus = {
+		id = ROM_king_michaels_coup
+		icon = GFX_focus_rom_coup
+		prerequisite = { focus = ROM_force_abdication }
+		x = 0
+		y = 1
+		relative_position_id = ROM_force_abdication
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				has_completed_focus = ROM_iron_guard
+			}
+		}
+
+		available = {
+			is_subject = no
+			OR = {
+				has_war = yes
+				threat > 0.25
+			}
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			unlock_decision_category_tooltip = ROM_change_sides
+			if = {
+				limit = {
+					POL = {
+						has_country_leader = {
+							character = ROM_king_michael
+							ruling_only = yes
+						}
+					}
+				}
+				set_cosmetic_tag = ROM_polish_loyalists
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+				set_political_party = {
+					ideology = neutrality
+					popularity = 50
+				}
+				POL = {
+					set_autonomy = {
+						target = ROM
+						autonomy_state = autonomy_personal_union
+					}
+				}
+			}
+			else = {
+				set_politics = {
+					ruling_party = democratic
+					elections_allowed = yes
+				}
+				set_political_party = {
+					ideology = democratic
+					popularity = 50
+				}
+				promote_character = { character = ROM_king_michael ideology = liberalism }
+			}
+			if = {
+				limit = {
+					has_completed_focus = ROM_iron_guard
+				}
+				remove_ideas = ROM_iron_guard
+			}
+
+			hidden_effect = {
+				news_event = { id = news.322 days = 1 }
+				set_country_flag = can_change_sides_dem
+				set_country_flag = can_change_sides_com
+				set_country_flag = can_change_sides_fas
+			}
+			unlock_decision_tooltip = ROM_change_sides_to_allies
+			unlock_decision_tooltip = ROM_change_sides_to_axis
+			unlock_decision_tooltip = ROM_change_sides_to_commintern
+		}
+	}
+
+	focus = {
 		id = ROM_appoint_allied_friendly_government
 		icon = GFX_goal_support_democracy
 		prerequisite = { focus = ROM_flexible_foreign_policy }
-		x = 3
+		x = -2
 		y = 1
 		relative_position_id = ROM_flexible_foreign_policy
 
@@ -2543,7 +2989,6 @@
 			ENG = {
 				is_faction_leader = yes
 				has_government = democratic
-				NOT = { has_war_with = ROM }
 			}
 		}
 
@@ -2585,7 +3030,13 @@
 				popularity = 0.35
 				ideology = democratic
 			}
+			hidden_effect = { set_country_flag = can_change_sides_dem }
+			unlock_decision_category_tooltip = ROM_change_sides
+			unlock_decision_tooltip = ROM_change_sides_to_allies
 			add_stability = -0.05
+
+			custom_effect_tooltip = CHL_skip_one_line_tt
+
 			add_opinion_modifier = { modifier = ROM_appoint_allied_friendly_government target = ENG }
 			ENG = { add_opinion_modifier = { modifier = ROM_appoint_allied_friendly_government target = ROOT } }
 		}
@@ -2635,6 +3086,12 @@
 							custom_effect_tooltip = ROM_appoint_allied_friendly_government_tooltip
 						}
 					}
+				}
+			}
+			hidden_effect = {
+				if = {
+					limit = { has_idea = ROM_national_christian_party_in_power }
+					remove_ideas = ROM_national_christian_party_in_power
 				}
 			}
 		}
@@ -2704,7 +3161,7 @@
 	focus = {
 		id = ROM_expand_the_air_force
 		icon = GFX_goal_generic_build_airforce
-		x = 31
+		x = 32
 		y = 0
 
 		cost = 10
@@ -2787,12 +3244,46 @@
 	}
 
 	focus = {
+		id = ROM_white_squadron_focus
+		icon = GFX_focus_SOV_women_in_aviation
+		x = 0
+		y = 1
+		prerequisite = { focus = ROM_expand_the_air_force }
+		relative_position_id = ROM_expand_the_air_force
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			has_war = yes
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		complete_tooltip = {
+			add_ideas = ROM_white_squadron
+		}
+
+		completion_reward = {
+			add_ideas = ROM_white_squadron
+		}
+	}
+
+	focus = {
 		id = ROM_acquire_licenses
 		icon = GFX_focus_generic_license_production
 		prerequisite = { focus = ROM_expand_the_air_force }
 		mutually_exclusive = { focus = ROM_local_development }
 		x = -2
-		y = 1
+		y = 2
 		relative_position_id = ROM_expand_the_air_force
 
 		cost = 10
@@ -2846,11 +3337,18 @@
 		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
-			add_tech_bonus = {
+
+			add_mastery_bonus = {
 				name = ROM_air_defense
-				bonus = 1.0
-				uses = 2
-				category = cat_operational_integrity
+				bonus = 0.2
+				days = 240
+				grand_doctrine = new_operational_integrity
+			}
+			add_doctrine_cost_reduction = {
+				name = ROM_air_defense
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
 			}
 		}
 	}
@@ -2883,11 +3381,18 @@
 		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
-			add_tech_bonus = {
+
+			add_mastery_bonus = {
 				name = ROM_ground_support
-				bonus = 1.0
-				uses = 2
-				category = battlefield_support_tree
+				bonus = 0.2
+				days = 240
+				grand_doctrine = new_battlefield_support
+			}
+			add_doctrine_cost_reduction = {
+				name = ROM_ground_support
+				cost_reduction = 0.50
+				uses = 1
+				category = air_doctrine
 			}
 		}
 	}
@@ -2943,9 +3448,20 @@
 		}
 
 		available = {
-			NOT = {
-				has_tech = fighter3
-				has_tech = heavy_fighter3
+			if = {
+				limit = {
+					has_dlc = "By Blood Alone"
+				}
+				NOT = {
+					has_tech = advanced_small_airframe
+					has_tech = advanced_medium_airframe
+				}
+			}
+			else = {
+				NOT = {
+					has_tech = fighter3
+					has_tech = heavy_fighter3
+				}
 			}
 			OR = {
 				GER = {
@@ -3015,7 +3531,7 @@
 		prerequisite = { focus = ROM_expand_the_air_force }
 		mutually_exclusive = { focus = ROM_acquire_licenses }
 		x = 2
-		y = 1
+		y = 2
 		relative_position_id = ROM_expand_the_air_force
 
 		cost = 10
@@ -3037,7 +3553,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			add_ideas = ROM_local_development
+			add_ideas = ROM_local_development_idea
 		}
 	}
 
@@ -3069,12 +3585,15 @@
 		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
-			add_tech_bonus = {
+
+			add_mastery_bonus = {
 				name = ROM_air_superiority
-				bonus = 1.0
-				uses = 2
-				category = strategic_destruction_tree
+				bonus = 0.1
+				days = 240
+				track = fighter_aircraft
 			}
+
+
 		}
 	}
 
@@ -3141,25 +3660,67 @@
 		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
-			#Give generic fighter bonus if fighter_2 already researched
 			if = {
-				limit = {
-					has_tech = fighter2
-				}
-				add_tech_bonus = {
-					name = ROM_iar_80
-					bonus = 1.0
-					ahead_reduction = 2
-					uses = 1
-					category = light_fighter
-				}
-				else = {
+				limit = { NOT = { has_dlc = "By Blood Alone" } }
+				if = {
+					limit = {
+						has_tech = fighter2
+					}
 					add_tech_bonus = {
 						name = ROM_iar_80
 						bonus = 1.0
 						ahead_reduction = 2
 						uses = 1
-						technology = fighter2
+						category = light_fighter
+					}
+					else = {
+						add_tech_bonus = {
+							name = ROM_iar_80
+							bonus = 1.0
+							ahead_reduction = 2
+							uses = 1
+							technology = fighter2
+						}
+					}
+				}
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				if = {
+					limit = {
+						NOT = { has_tech = improved_small_airframe }
+					}
+					add_tech_bonus = {
+						name = ROM_iar_80
+						bonus = 1.0
+						ahead_reduction = 2
+						uses = 1
+						technology = improved_small_airframe
+					}
+					create_equipment_variant = {
+						name = "IAR 80"
+						type = small_plane_airframe_2
+						modules = {
+							fixed_main_weapon_slot = light_mg_4x
+							fixed_auxiliary_weapon_slot_1 = light_mg_2x
+							engine_type_slot = engine_2_1x
+							special_type_slot_1 = empty
+						}
+						icon = "GFX_ROM_fighter2_medium"
+					}
+				}
+				else = {
+					create_equipment_variant = {
+						name = "IAR 80"
+						type = small_plane_airframe_2
+						allow_without_tech = yes #Makes no difference since appropriate tech is already researched, but it improves tooltip
+						modules = {
+							fixed_main_weapon_slot = light_mg_4x
+							fixed_auxiliary_weapon_slot_1 = light_mg_2x
+							engine_type_slot = engine_2_1x
+							special_type_slot_1 = empty
+						}
+						icon = "GFX_ROM_fighter2_medium"
 					}
 				}
 			}
@@ -3266,12 +3827,19 @@
 		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
+
+			add_breakthrough_progress = {
+				specialization = specialization_nuclear
+				value = 0.75
+			}
+
 			add_tech_bonus = {
 				name = ROM_nuclear_bomb_project
 				bonus = 1.0
 				uses = 1
 				category = nuclear
 			}
+
 		}
 	}
 
@@ -3282,7 +3850,7 @@
 	focus = {
 		id = ROM_army_maneuvers
 		icon = GFX_goal_generic_army_doctrines
-		x = 39
+		x = 40
 		y = 0
 
 		cost = 10
@@ -3304,7 +3872,7 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			army_experience = 25
+			army_experience = 50
 		}
 	}
 
@@ -3522,7 +4090,7 @@
 		completion_reward = {
 			add_tech_bonus = {
 				name = ROM_modern_at_guns
-				bonus = 1.0
+				bonus = 0.75
 				uses = 2
 				category = cat_anti_tank
 			}
@@ -3557,7 +4125,7 @@
 		available_if_capitulated = yes
 
 		completion_reward = {
-			custom_effect_tooltip = ROM_mountain_artillery_tech_tt
+			custom_effect_tooltip = mountain_guns_tt
 			hidden_effect = { set_technology = { mountain_gun = 1 } }
 		}
 	}
@@ -3609,8 +4177,8 @@
 							infantry = { x = 1 y = 2 }
 				
 		    	   		 	infantry = { x = 2 y = 0 }
-							artillery_brigade = { x = 2 y = 1 }
-							artillery_brigade = { x = 2 y = 2 }
+							artillery_brigade = { x = 3 y = 0 }
+							artillery_brigade = { x = 3 y = 1 }
 						}
 						support = {
 							engineer = { x = 0 y = 0 }
@@ -3632,8 +4200,8 @@
 								infantry = { x = 1 y = 2 }
 					
 			    	   		 	infantry = { x = 2 y = 0 }
-								artillery_brigade = { x = 2 y = 1 }
-								artillery_brigade = { x = 2 y = 2 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
 							}
 							support = {
 								engineer = { x = 0 y = 0 }
@@ -3701,7 +4269,10 @@
 		}
 
 		available = {
-
+			OR = {
+				has_design_based_on = light_tank_chassis
+				has_design_based_on = medium_tank_chassis
+			}
 		}
 
 		bypass = {
@@ -3718,7 +4289,11 @@
 			hidden_effect = {
 				if = {
 					limit = {
-						has_tech = basic_medium_tank
+						OR = {
+							has_tech = basic_medium_tank
+							has_tech = basic_medium_tank_chassis
+							has_design_based_on = medium_tank_chassis
+						}
 						has_tech = tech_recon
 					}
 					division_template = {
@@ -3747,7 +4322,11 @@
 					else = {
 						if = {
 							limit = {
-								has_tech = basic_medium_tank
+								OR = {
+									has_tech = basic_medium_tank
+									has_tech = basic_medium_tank_chassis
+									has_design_based_on = medium_tank_chassis
+								}
 							}
 							division_template = {
 								name = "Armored Division"
@@ -3769,7 +4348,7 @@
 								support = {
 									engineer = { x = 0 y = 0 }
 									artillery = { x = 0 y = 1 }
-									recon = { x = 0 y = 2 }
+									#recon = { x = 0 y = 2 }
 								}
 							}
 							else = {
@@ -3834,6 +4413,10 @@
 					prioritize = { 46 }
 					create_unit = {
 						division = "name = \"Armored Division\" division_template = \"Armored Division\" start_experience_factor = 0.7" 
+						owner = ROM
+					}
+					create_unit = {
+						division = "name = \"Armored Division\" division_template = \"Armored Division\" start_experience_factor = 0.7"
 						owner = ROM
 					}
 				}
@@ -3901,8 +4484,21 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = available_designer
-			show_ideas_tooltip = ROM_leonidas_works
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = ROM_leonidas_works_organization
+				mio:ROM_leonidas_works_organization = {
+					add_mio_funds = 2500
+				}
+			}
+			else = {
+				custom_effect_tooltip = available_designer
+				show_ideas_tooltip = ROM_leonidas_works
+			}
 		}
 	}
 
@@ -3950,7 +4546,7 @@
 	focus = {
 		id = ROM_expand_the_galati_shipyards
 		icon = GFX_goal_generic_construct_naval_dockyard
-		x = 46
+		x = 47
 		y = 0
 
 		cost = 10
@@ -3988,7 +4584,7 @@
 		completion_reward = {
 			navy_experience = 25
 			random_owned_controlled_state = {
-				prioritize = { 46 }
+				prioritize = { 971 }
 				limit = {
 					ROOT = { has_full_control_of_state = PREV }
 					free_building_slots = {
@@ -4036,8 +4632,26 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = available_designer
-			show_ideas_tooltip = ROM_coastal_defense_navy_designer
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = ROM_galati_shipyard_organization
+				mio:ROM_galati_shipyard_organization = {
+					add_mio_funds = 2500
+				}
+#					unlock_mio_trait_tooltip  = {
+#						department = ROM_mio_department_design_ship_capital_screen_weapons
+#						trait = ROM_mio_trait_coastal_defense_weapons
+#					}
+			}
+
+			else = {
+				custom_effect_tooltip = available_designer
+				show_ideas_tooltip = ROM_coastal_defense_navy_designer
+			}
 		}
 	}
 
@@ -4211,8 +4825,24 @@
 		available_if_capitulated = no
 
 		completion_reward = {			
-			custom_effect_tooltip = available_designer
-			show_ideas_tooltip = ROM_black_sea_dominance_designer
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = ROM_Braila_organization
+				mio:ROM_Braila_organization = {
+					add_mio_size = 1
+					add_mio_funds = 500
+				}
+
+			}
+
+			else = {
+				custom_effect_tooltip = available_designer
+				show_ideas_tooltip = ROM_black_sea_dominance_designer
+			}
 		}
 	}
 
@@ -4319,10 +4949,18 @@
 		completion_reward = {
 			add_tech_bonus = {
 				name = ROM_expand_the_marine_regiment
-				bonus = 1.0
+				bonus = 0.5
 				uses = 2
 				category = tp_tech
 				category = marine_tech
+			}
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				add_doctrine_cost_reduction = {
+					cost_reduction = 0.5
+					uses = 2
+					category = special_forces_doctrine
+				}
 			}
 		}
 	}

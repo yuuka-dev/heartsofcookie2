@@ -9,6 +9,8 @@ autonomy_state = {
 	manpower_influence = 0.9
 	
 	rule = {
+		desc = "RULE_DESC_IS_A_SUBJECT"
+
 		can_not_declare_war = yes
 		can_decline_call_to_war = no
 		units_deployed_to_overlord = no
@@ -25,6 +27,9 @@ autonomy_state = {
 		cic_to_overlord_factor = 0.25
 		mic_to_overlord_factor = 0.65
 		autonomy_gain_global_factor = -0.3
+		peace_score_ratio_transferred_to_overlord = 0.2
+		lend_lease_tension_with_overlord = -0.10
+		faction_influence_contribution_factor = -0.5
 	}
 	
 	ai_subject_wants_higher = {
@@ -43,13 +48,16 @@ autonomy_state = {
 		has_dlc = "Waking the Tiger"
 		OR = {
 			AND = {
-				has_government = fascism
+				OR = {
+					OVERLORD = { has_government = fascism }
+					OVERLORD = { has_government = neutrality }
+				}
 				OVERLORD = { original_tag = JAP }
 			}
 			AND = {
 				OR = {
-					has_government = fascism
-					has_government = neutrality
+					OVERLORD = { has_government = fascism }
+					OVERLORD = { has_government = neutrality }
 				}
 				OVERLORD = { original_tag = MAN }
 			}
@@ -57,9 +65,12 @@ autonomy_state = {
 	}
 	
 	can_take_level = {
-		if = {
+		IF = {
 			limit = { original_tag = MAN }
-			has_completed_focus = MAN_obedience
+			OR = {
+				has_completed_focus = MAN_obedience
+				has_completed_focus = MAN_tsr_obedience
+			}
 		}
 	}
 

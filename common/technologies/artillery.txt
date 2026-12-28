@@ -1,9 +1,21 @@
 technologies = {
+	@anti_air = -7
+	@anti_tank = 7
+	@rocket_artillery = 3
 
 	gw_artillery = {
 
 		enable_equipments = {
 			artillery_equipment_1
+
+		}
+
+		enable_subunits = {
+			field_guns
+		}
+
+		armored_car = {
+			soft_attack = 0.1
 		}
 
 		path = {
@@ -20,10 +32,23 @@ technologies = {
 			leads_to_tech = interwar_antiair
 			research_cost_coeff = 1
 		}
+
 		enable_equipment_modules = {
 			ship_anti_air_1
 			tank_small_cannon
 			secondary_turret_small_cannon
+		}
+
+		on_research_complete = {
+			if = {
+				limit = {
+					has_dlc = "Gotterdammerung"
+				}
+				custom_effect_tooltip = {
+					localization_key = SP_UNLOCK_PROJECT
+					PROJECT = sp_land_super_heavy_howitzer
+				}
+			}
 		}
 
 		research_cost = 1.5
@@ -38,7 +63,10 @@ technologies = {
 
 		categories = {
 			artillery
+			mio_cat_all_artillery_equipment
+			mio_cat_artillery #Only Artillery
 		}
+		special_project_specialization = { specialization_land }
 
 		ai_will_do = {
 			factor = 2
@@ -63,7 +91,7 @@ technologies = {
 	interwar_artillery = {
 
 		artillery = {
-			soft_attack = 0.1
+			soft_attack = 0.05
 		}
 		artillery_brigade = {
 			soft_attack = 0.1
@@ -71,26 +99,16 @@ technologies = {
 		mot_artillery_brigade = {
 			soft_attack = 0.1
 		}
-		light_sp_artillery_brigade = {
-			soft_attack = 0.15
+		category_self_propelled_artillery = {
+			soft_attack = 0.05
 		}
-		medium_sp_artillery_brigade = {
-			soft_attack = 0.15
+		field_guns = {
+			soft_attack = 0.05
 		}
-		heavy_sp_artillery_brigade = {
-			soft_attack = 0.15
-		}
-		super_heavy_sp_artillery_brigade = {
-			soft_attack = 0.15
-		}
-		modern_sp_artillery_brigade= {
-			soft_attack = 0.15
-		}
-
 		enable_equipment_modules = {
 			tank_small_cannon_2
 			tank_close_support_gun
-			secondary_turret_close_support_gun
+			#secondary_turret_close_support_gun #MM: Has art and loc but no module definition
 		}
 
 		path = {
@@ -112,10 +130,18 @@ technologies = {
 
 		categories = {
 			artillery
+			mio_cat_all_artillery_equipment
+			mio_cat_artillery #Only Artillery
 		}
+		special_project_specialization = { specialization_land }
 
 		ai_will_do = {
 			factor = 2
+
+			modifier = { #This is needed for a lot of tank designs
+				factor = 6.0
+				is_major = yes
+			}
 
 			modifier = {
 				factor = 2
@@ -131,6 +157,12 @@ technologies = {
 				factor = 5
 				date > "1939.1.1"
 			}
+
+			# It is imperative to prepare military tech for the war with China
+			modifier = {
+				factor = 5
+				original_tag = JAP
+			}
 		}
 	}
 
@@ -140,13 +172,29 @@ technologies = {
 			artillery_equipment_2
 		}
 
+		armored_car = {
+			soft_attack = 0.1
+		}
+
 		enable_equipment_modules = {
 			tank_medium_howitzer
 			tank_medium_cannon
+			lc_medium_cannon_turret #Module for Land Cruiser
+			lc_assault_gun #Module for Land Cruiser
 		}
 
 		path = {
 			leads_to_tech = artillery2
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = sp_artillery_rocket_assisted_projectiles_tech
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = sp_artillery_purpose_built_gun_motor_carriages_tech
 			research_cost_coeff = 1
 		}
 
@@ -164,7 +212,10 @@ technologies = {
 
 		categories = {
 			artillery
+			mio_cat_all_artillery_equipment
+			mio_cat_artillery #Only Artillery
 		}
+		special_project_specialization = { specialization_land }
 
 		ai_will_do = {
 			factor = 2
@@ -189,7 +240,7 @@ technologies = {
 	artillery2 = {
 
 		artillery = {
-			soft_attack = 0.1
+			soft_attack = 0.05
 		}
 		artillery_brigade = {
 			soft_attack = 0.1
@@ -197,20 +248,11 @@ technologies = {
 		mot_artillery_brigade = {
 			soft_attack = 0.1
 		}
-		light_sp_artillery_brigade = {
-			soft_attack = 0.1
+		category_self_propelled_artillery = {
+			soft_attack = 0.05
 		}
-		medium_sp_artillery_brigade = {
-			soft_attack = 0.1
-		}
-		heavy_sp_artillery_brigade = {
-			soft_attack = 0.1
-		}
-		super_heavy_sp_artillery_brigade = {
-			soft_attack = 0.1
-		}
-		modern_sp_artillery_brigade= {
-			soft_attack = 0.1
+		field_guns = {
+			soft_attack = 0.05
 		}
 
 		path = {
@@ -237,14 +279,22 @@ technologies = {
 
 		categories = {
 			artillery
+			mio_cat_all_artillery_equipment
+			mio_cat_artillery #Only Artillery
 		}
+		special_project_specialization = { specialization_land }
 
 		ai_will_do = {
 			factor = 2
 
 			modifier = {
+				factor = 4
+				tag = SOV
+			}
+
+			modifier = {
 				factor = 2
-				date > "1940.1.6"
+				date > "1940.1.1"
 			}
 
 			modifier = {
@@ -262,7 +312,7 @@ technologies = {
 	artillery3 = {
 
 		artillery = {
-			soft_attack = 0.1
+			soft_attack = 0.05
 		}
 		artillery_brigade = {
 			soft_attack = 0.1
@@ -270,19 +320,10 @@ technologies = {
 		mot_artillery_brigade = {
 			soft_attack = 0.1
 		}
-		light_sp_artillery_brigade = {
-			soft_attack = 0.05
+		category_self_propelled_artillery = {
+			soft_attack = 0.025
 		}
-		medium_sp_artillery_brigade = {
-			soft_attack = 0.05
-		}
-		heavy_sp_artillery_brigade = {
-			soft_attack = 0.05
-		}
-		super_heavy_sp_artillery_brigade = {
-			soft_attack = 0.05
-		}
-		modern_sp_artillery_brigade= {
+		field_guns = {
 			soft_attack = 0.05
 		}
 
@@ -308,14 +349,22 @@ technologies = {
 
 		categories = {
 			artillery
+			mio_cat_all_artillery_equipment
+			mio_cat_artillery #Only Artillery
 		}
+		special_project_specialization = { specialization_land }
 
 		ai_will_do = {
 			factor = 2
 
 			modifier = {
+				factor = 4
+				tag = SOV
+			}
+
+			modifier = {
 				factor = 2
-				date > "1941.1.6"
+				date > "1941.1.1"
 			}
 
 			modifier = {
@@ -330,6 +379,11 @@ technologies = {
 		enable_equipments = {
 			artillery_equipment_3
 		}
+
+		armored_car = {
+			soft_attack = 0.1
+		}
+
 		enable_equipment_modules = {
 			tank_medium_cannon_2
 		}
@@ -353,7 +407,10 @@ technologies = {
 
 		categories = {
 			artillery
+			mio_cat_all_artillery_equipment
+			mio_cat_artillery #Only Artillery
 		}
+		special_project_specialization = { specialization_land }
 
 		ai_will_do = {
 			factor = 2
@@ -378,7 +435,7 @@ technologies = {
 	artillery5 = {
 
 		artillery = {
-			soft_attack = 0.1
+			soft_attack = 0.05
 		}
 		artillery_brigade = {
 			soft_attack = 0.1
@@ -386,22 +443,12 @@ technologies = {
 		mot_artillery_brigade = {
 			soft_attack = 0.1
 		}
-		light_sp_artillery_brigade = {
+		category_self_propelled_artillery = {
+			soft_attack = 0.025
+		}
+		field_guns = {
 			soft_attack = 0.05
 		}
-		medium_sp_artillery_brigade = {
-			soft_attack = 0.05
-		}
-		heavy_sp_artillery_brigade = {
-			soft_attack = 0.05
-		}
-		super_heavy_sp_artillery_brigade = {
-			soft_attack = 0.05
-		}
-		modern_sp_artillery_brigade= {
-			soft_attack = 0.05
-		}
-
 		enable_equipment_modules = {
 			auto_loader
 			tank_heavy_howitzer
@@ -421,7 +468,10 @@ technologies = {
 
 		categories = {
 			artillery
+			mio_cat_all_artillery_equipment
+			mio_cat_artillery #Only Artillery
 		}
+		special_project_specialization = { specialization_land }
 
 		ai_will_do = {
 			factor = 2
@@ -454,13 +504,15 @@ technologies = {
 
 		artillery_brigade = {
 			mountain = {
-				movement = 0.15 #If you change this - Change the custom tooltip too: RAJ_revive_the_screw_guns_effect ROM_modern_at_guns_tech_tt
+				attack = 0.08
+				movement = 0.15 #If you change this - Change the custom tooltip too: mountain_guns_tt ROM_modern_at_guns_tech_tt
 			}
 		}
 
 		anti_tank_brigade = {
 			mountain = {
-				movement = 0.15 #If you change this - Change the custom tooltip too: RAJ_revive_the_screw_guns_effect ROM_modern_at_guns_tech_tt
+				attack = 0.08
+				movement = 0.15 #If you change this - Change the custom tooltip too: mountain_guns_tt ROM_modern_at_guns_tech_tt
 			}
 		}
 	}
@@ -470,13 +522,16 @@ technologies = {
 		enable_equipments = {
 			rocket_artillery_equipment_1
 		}
-#		enable_subunits = {
-#			rocket_artillery_brigade
-#		}
+
+		enable_subunits = {
+			rocket_battery
+			#rocket_artillery_brigade
+		}
 
 		enable_equipment_modules = {
 			tank_rocket_launcher
 			rocket_rails
+			lc_rocket_launcher #Module for Land Cruiser
 		}
 
 		path = {
@@ -493,7 +548,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 3 y = 6 }
+			position = { x = @rocket_artillery y = 6 }
 		}
 
 		ai_will_do = {
@@ -503,26 +558,29 @@ technologies = {
 				factor = 2
 				tag = SOV
 			}
+
+			modifier = {
+				factor = 10
+				tag = SOV
+				date > "1941.1.1"
+			}
 		}
 
 		categories = {
 			rocketry
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_air }
 	}
 
 	rocket_artillery2 = {
 
-		rocket_artillery = {
+		category_rocket_artillery = {
 			soft_attack = 0.15
 		}
-		rocket_artillery_brigade = {
-			soft_attack = 0.15
-		}
-		mot_rocket_artillery_brigade = {
-			soft_attack = 0.15
-		}
-		motorized_rocket_brigade = {
-			soft_attack = 0.15
+
+		rocket_battery = {
+			soft_attack = 0.1
 		}
 
 		path = {
@@ -539,7 +597,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 3 y = 8 }
+			position = { x = @rocket_artillery y = 8 }
 		}
 
 		ai_will_do = {
@@ -553,22 +611,18 @@ technologies = {
 
 		categories = {
 			rocketry
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_air }
 	}
 
 	rocket_artillery3 = {
 
-		rocket_artillery = {
+		category_rocket_artillery = {
 			soft_attack = 0.15
 		}
-		rocket_artillery_brigade = {
-			soft_attack = 0.15
-		}
-		mot_rocket_artillery_brigade = {
-			soft_attack = 0.15
-		}
-		motorized_rocket_brigade = {
-			soft_attack = 0.15
+		rocket_battery = {
+			soft_attack = 0.1
 		}
 
 		path = {
@@ -585,7 +639,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 3 y = 10 }
+			position = { x = @rocket_artillery y = 10 }
 		}
 
 		ai_will_do = {
@@ -599,7 +653,9 @@ technologies = {
 
 		categories = {
 			rocketry
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_air }
 	}
 
 	rocket_artillery4 = {
@@ -622,7 +678,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 3 y = 12 }
+			position = { x = @rocket_artillery y = 12 }
 		}
 
 		ai_will_do = {
@@ -636,7 +692,9 @@ technologies = {
 
 		categories = {
 			rocketry
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_air }
 	}
 
 	interwar_antiair = {
@@ -645,16 +703,25 @@ technologies = {
 			anti_air_equipment_1
 		}
 
+		armored_car = {
+			hard_attack = 0.1
+		}
+
 		enable_equipment_modules = {
 			ship_anti_air_2
 			tank_auto_cannon
 			tank_anti_air_cannon
 			tank_heavy_cannon
+			lc_light_anti_air_battery #Module for Land Cruiser
 		}
 
 		enable_building = {
 			building = anti_air_building
 			level = 5
+		}
+
+		enable_subunits = {
+			anti_air_battery
 		}
 
 		path = {
@@ -671,11 +738,16 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = -3 y = 2 }
+			position = { x = @anti_air y = 2 }
 		}
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 10
+				original_tag = GER
+				date > "1941.6.1"
+			}
 
 			modifier = {
 				factor = 0.5
@@ -709,21 +781,35 @@ technologies = {
 		categories = {
 			artillery
 			cat_anti_air
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_land specialization_air }
 	}
 
 	antiair1 = {
 
-		anti_air = {
-			air_attack = 0.1
-		}
-		anti_air_brigade = {
-			air_attack = 0.1
-		}
-		mot_anti_air_brigade = {
+		category_anti_air = { #THIS CATEGORY NOW INCLUDES FOLLOWING COMMENTED OUT UNITS
 			air_attack = 0.1
 		}
 
+		#anti_air = {
+		#	air_attack = 0.1
+		#}
+		#anti_air_brigade = {
+		#	air_attack = 0.1
+		#}
+		#anti_air_battery = {
+		#	air_attack = 0.1
+		#}
+		#mot_anti_air_brigade = {
+		#	air_attack = 0.1
+		#}
+		category_self_propelled_anti_air = {
+			air_attack = 0.15
+		}
+		category_self_propelled_anti_air_regimental_support = {
+			air_attack = 0.05
+		}
 		tech_air_damage_factor = -0.02
 
 		path = {
@@ -740,11 +826,28 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = -3 y = 4 }
+			position = { x = @anti_air y = 4 }
 		}
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 10
+				original_tag = GER
+				date > "1941.6.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1939.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1940.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1941.1.1"
+			}
 			modifier = {
 				OR = {
 					tag = JAP
@@ -763,7 +866,9 @@ technologies = {
 		categories = {
 			artillery
 			cat_anti_air
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_land specialization_air }
 	}
 
 	antiair2 = {
@@ -771,17 +876,25 @@ technologies = {
 		enable_equipments = {
 			anti_air_equipment_2
 		}
-
+		armored_car = {
+			hard_attack = 0.1
+		}
 		static_anti_air_damage_factor = 0.1
 
 		enable_equipment_modules = {
 			ship_anti_air_3
 			tank_auto_cannon_2
 			tank_anti_air_cannon_2
+			lc_heavy_anti_air_battery #Module for Land Cruiser
 		}
 
 		path = {
 			leads_to_tech = antiair3
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = sp_shock_hardening_techniques
 			research_cost_coeff = 1
 		}
 
@@ -794,11 +907,28 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = -3 y = 6 }
+			position = { x = @anti_air y = 6 }
 		}
 
 		ai_will_do = {
 			factor = 2
+			modifier = {
+				factor = 10
+				original_tag = GER
+				date > "1941.6.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1940.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1941.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
 			modifier = {
 				OR = {
 					tag = JAP
@@ -817,21 +947,35 @@ technologies = {
 		categories = {
 			artillery
 			cat_anti_air
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_land specialization_air }
 	}
 
 	antiair3 = {
 
-		anti_air = {
-			air_attack = 0.1
-		}
-		anti_air_brigade = {
-			air_attack = 0.1
-		}
-		mot_anti_air_brigade = {
+		category_anti_air = {	#THIS CATEGORY NOW INCLUDES FOLLOWING COMMENTED OUT UNITS
 			air_attack = 0.1
 		}
 
+		#anti_air = {
+		#	air_attack = 0.1
+		#}
+		#anti_air_brigade = {
+		#	air_attack = 0.1
+		#}
+		#anti_air_battery = {
+		#	air_attack = 0.1
+		#}
+		#mot_anti_air_brigade = {
+		#	air_attack = 0.1
+		#}
+		category_self_propelled_anti_air = {
+			air_attack = 0.1
+		}
+		category_self_propelled_anti_air_regimental_support = {
+			air_attack = 0.05
+		}
 		enable_equipment_modules = {
 			tank_heavy_cannon_2
 		}
@@ -852,11 +996,28 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = -3 y = 8 }
+			position = { x = @anti_air y = 8 }
 		}
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 10
+				original_tag = GER
+				date > "1941.6.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1941.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1943.1.1"
+			}
 			modifier = {
 				OR = {
 					tag = JAP
@@ -875,19 +1036,34 @@ technologies = {
 		categories = {
 			artillery
 			cat_anti_air
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_land specialization_air }
 	}
 
 	antiair4 = {
 
-		anti_air = {
+		category_anti_air = { #THIS CATEGORY NOW INCLUDES FOLLOWING COMMENTED OUT UNITS
 			air_attack = 0.1
 		}
-		anti_air_brigade = {
-			air_attack = 0.1
+
+		#anti_air = {
+		#	air_attack = 0.1
+		#}
+		#anti_air_brigade = {
+		#	air_attack = 0.1
+		#}
+		#anti_air_battery = {
+		#	air_attack = 0.1
+		#}
+		#mot_anti_air_brigade = {
+		#	air_attack = 0.1
+		#}
+		category_self_propelled_anti_air = {
+			air_attack = 0.05
 		}
-		mot_anti_air_brigade = {
-			air_attack = 0.1
+		category_self_propelled_anti_air_regimental_support = {
+			air_attack = 0.05
 		}
 
 		tech_air_damage_factor = -0.02
@@ -906,11 +1082,23 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = -3 y = 10 }
+			position = { x = @anti_air y = 10 }
 		}
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1943.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1944.1.1"
+			}
 			modifier = {
 				OR = {
 					tag = JAP
@@ -929,7 +1117,9 @@ technologies = {
 		categories = {
 			artillery
 			cat_anti_air
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_land specialization_air }
 	}
 
 	antiair5 = {
@@ -937,7 +1127,9 @@ technologies = {
 		enable_equipments = {
 			anti_air_equipment_3
 		}
-
+		armored_car = {
+			hard_attack = 0.1
+		}
 		static_anti_air_damage_factor = 0.1
 
 		enable_equipment_modules = {
@@ -945,6 +1137,7 @@ technologies = {
 			tank_heavy_cannon_3
 			tank_anti_air_cannon_3
 			auto_loader
+			lc_heavy_anti_air_platform #Module for Land Cruiser
 		}
 
 		research_cost = 1
@@ -956,11 +1149,23 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = -3 y = 12 }
+			position = { x = @anti_air y = 12 }
 		}
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 2
+				date > "1943.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1944.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1945.1.1"
+			}
 			modifier = {
 				OR = {
 					tag = JAP
@@ -979,7 +1184,9 @@ technologies = {
 		categories = {
 			artillery
 			cat_anti_air
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_land specialization_air }
 	}
 
 	interwar_antitank = {
@@ -987,11 +1194,34 @@ technologies = {
 		enable_equipments = {
 			anti_tank_equipment_1
 		}
+		armored_car = {
+			ap_attack = 0.1
+		}
 		enable_equipment_modules = {
 			tank_high_velocity_cannon
 			tank_heavy_cannon
 			tank_buster_1
+			lc_high_velocity_cannon_turret #Module for Land Cruiser
 		}
+
+		enable_subunits = {
+			anti_tank_battery
+		}
+
+		#Pfot
+		on_research_complete = {
+			if = {
+				limit = {
+					has_dlc = "Peace For Our Time"
+				}
+				custom_effect_tooltip = {
+					localization_key = SP_UNLOCK_PROJECT
+					PROJECT = sp_land_large_caliber_kinetic_energy_sabot
+				}
+			}
+		}
+		#End Pfot
+
 		path = {
 			leads_to_tech = antitank1
 			research_cost_coeff = 1
@@ -1006,11 +1236,11 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 7 y = 2 }
+			position = { x = @anti_tank y = 2 }
 		}
 
 		ai_will_do = {
-			factor = 1
+			base = 1
 
 			modifier = {
 				factor = 0.2
@@ -1029,11 +1259,15 @@ technologies = {
 				tag = JAP
 				not = {
 					OR = {
-						has_War_with = SOV
+						has_war_with = SOV
 						has_war_with = USA
 					}
 				}
 				factor = 0.5
+			}
+			modifier = { #This is needed for a lot of tank designs
+				factor = 4.0
+				is_major = yes
 			}
 			modifier = {
 				factor = 2
@@ -1065,42 +1299,25 @@ technologies = {
 		categories = {
 			artillery
 			cat_anti_tank
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_land }
 	}
 
 	antitank1 = {
 
-		anti_tank = {
+		category_anti_tank = {
 			hard_attack = 0.1
 			ap_attack = 0.2
 		}
-		anti_tank_brigade = {
-			hard_attack = 0.1
-			ap_attack = 0.2
+
+		category_tank_destroyers = {
+			hard_attack = 0.05
+			ap_attack = 0.05
 		}
-		mot_anti_tank_brigade = {
-			hard_attack = 0.1
-			ap_attack = 0.2
-		}
-		light_tank_destroyer_brigade = {
-			hard_attack = 0.15
-			ap_attack = 0.2
-		}
-		medium_tank_destroyer_brigade = {
-			hard_attack = 0.15
-			ap_attack = 0.2
-		}
-		heavy_tank_destroyer_brigade = {
-			hard_attack = 0.15
-			ap_attack = 0.2
-		}
-		super_heavy_tank_destroyer_brigade = {
-			hard_attack = 0.15
-			ap_attack = 0.2
-		}
-		modern_tank_destroyer_brigade = {
-			hard_attack = 0.15
-			ap_attack = 0.2
+		category_tank_destroyer_regimental_support = {
+			hard_attack = 0.025
+			ap_attack = 0.05
 		}
 
 		enable_equipment_modules = {
@@ -1121,7 +1338,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 7 y = 4 }
+			position = { x = @anti_tank y = 4 }
 		}
 
 		ai_will_do = {
@@ -1161,16 +1378,20 @@ technologies = {
 		categories = {
 			artillery
 			cat_anti_tank
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_land }
 	}
 
 	antitank2 = {
 
-		mot_anti_tank_brigade = {
-			hard_attack = 0.1
+		#mot_anti_tank_brigade = {
+		#	hard_attack = 0.1
+		#	ap_attack = 0.1
+		#}
+		armored_car = {
 			ap_attack = 0.1
 		}
-
 		enable_equipments = {
 			anti_tank_equipment_2
 		}
@@ -1192,7 +1413,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 7 y = 6 }
+			position = { x = @anti_tank y = 6 }
 		}
 
 		ai_will_do = {
@@ -1241,48 +1462,37 @@ technologies = {
 		categories = {
 			artillery
 			cat_anti_tank
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_land }
 	}
 
 	antitank3 = {
 		enable_equipment_modules = {
 			tank_medium_cannon_2
 		}
-		anti_tank = {
+
+		category_anti_tank = {
 			hard_attack = 0.1
 			ap_attack = 0.1
 		}
-		anti_tank_brigade = {
-			hard_attack = 0.1
-			ap_attack = 0.1
-		}
-		mot_anti_tank_brigade = {
-			hard_attack = 0.1
-			ap_attack = 0.1
-		}
-		light_tank_destroyer_brigade = {
-			hard_attack = 0.1
+
+		category_tank_destroyers = {
+			hard_attack = 0.05
 			ap_attack = 0.05
 		}
-		medium_tank_destroyer_brigade = {
-			hard_attack = 0.1
-			ap_attack = 0.05
-		}
-		heavy_tank_destroyer_brigade = {
-			hard_attack = 0.1
-			ap_attack = 0.05
-		}
-		super_heavy_tank_destroyer_brigade = {
-			hard_attack = 0.1
-			ap_attack = 0.05
-		}
-		modern_tank_destroyer_brigade = {
-			hard_attack = 0.1
+		category_tank_destroyer_regimental_support = {
+			hard_attack = 0.025
 			ap_attack = 0.05
 		}
 
 		path = {
 			leads_to_tech = antitank4
+			research_cost_coeff = 1
+		}
+
+		path = { #Pfot
+			leads_to_tech = sp_advance_sabot_shells
 			research_cost_coeff = 1
 		}
 
@@ -1295,15 +1505,28 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 7 y = 8 }
+			position = { x = @anti_tank y = 8 }
 		}
+
+		categories = {
+			artillery
+			cat_anti_tank
+			mio_cat_all_artillery_equipment
+		}
+
+		special_project_specialization = { specialization_land }
 
 		ai_will_do = {
 			factor = 1
 
 			modifier = {
 				factor = 2
-				date > "1941.1.6"
+				date > "1941.1.1"
+			}
+			modifier = {
+				factor = 10
+				original_tag = GER
+				has_war_with = SOV
 			}
 			modifier = {
 				tag = JAP
@@ -1336,47 +1559,25 @@ technologies = {
 				}
 			}
 		}
-
-		categories = {
-			artillery
-			cat_anti_tank
-		}
 	}
 
 	antitank4 = {
 		enable_equipment_modules = {
 			tank_high_velocity_cannon_2
 		}
-		anti_tank = {
+
+		category_anti_tank = {
 			hard_attack = 0.1
 			ap_attack = 0.1
 		}
-		anti_tank_brigade = {
-			hard_attack = 0.1
-			ap_attack = 0.1
-		}
-		mot_anti_tank_brigade = {
-			hard_attack = 0.05
-			ap_attack = 0.1
-		}
-		light_tank_destroyer_brigade = {
+
+		category_tank_destroyers = {
 			hard_attack = 0.05
 			ap_attack = 0.05
 		}
-		medium_tank_destroyer_brigade = {
-			hard_attack = 0.05
-			ap_attack = 0.05
-		}
-		heavy_tank_destroyer_brigade = {
-			hard_attack = 0.05
-			ap_attack = 0.05
-		}
-		super_heavy_tank_destroyer_brigade = {
-			hard_attack = 0.05
-			ap_attack = 0.05
-		}
-		modern_tank_destroyer_brigade = {
-			hard_attack = 0.05
+
+		category_tank_destroyer_regimental_support = {
+			hard_attack = 0.025
 			ap_attack = 0.05
 		}
 
@@ -1394,7 +1595,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 7 y = 10 }
+			position = { x = @anti_tank y = 10 }
 		}
 
 		ai_will_do = {
@@ -1434,7 +1635,9 @@ technologies = {
 		categories = {
 			artillery
 			cat_anti_tank
+			mio_cat_all_artillery_equipment
 		}
+		special_project_specialization = { specialization_land }
 	}
 
 	antitank5 = {
@@ -1442,11 +1645,16 @@ technologies = {
 		enable_equipments = {
 			anti_tank_equipment_3
 		}
+		armored_car = {
+			ap_attack = 0.1
+		}
 		enable_equipment_modules = {
 			tank_high_velocity_cannon_3
 			tank_heavy_cannon_3
 			auto_loader
+			lc_heavy_high_velocity_cannons #Module for Land Cruiser
 		}
+
 		research_cost = 1
 		xp_research_type = army
 		xp_boost_cost = 1500
@@ -1456,7 +1664,7 @@ technologies = {
 
 		folder = {
 			name = artillery_folder
-			position = { x = 7 y = 12 }
+			position = { x = @anti_tank y = 12 }
 		}
 
 		ai_will_do = {
@@ -1501,7 +1709,431 @@ technologies = {
 		categories = {
 			artillery
 			cat_anti_tank
+			mio_cat_all_artillery_equipment
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	SWE_bofors_antitank_gun = {
+
+		research_cost = 1
+
+		# only from focus!!! Bofors anti tank gun #####
+		allow = {
+			always = no
+		}
+
+		category_anti_tank = {
+			hard_attack = 0.1
+			ap_attack = 0.1
+		}
+		category_tank_destroyers = {
+			hard_attack = 0.05
+			ap_attack = 0.05
+		}
+		category_tank_destroyer_regimental_support = {
+			hard_attack = 0.025
+			ap_attack = 0.05
+		}
+		#anti_tank = {
+		#	hard_attack = 0.1
+		#	ap_attack = 0.1
+		#}
+		#anti_tank_brigade = {
+		#	hard_attack = 0.1
+		#	ap_attack = 0.1
+		#}
+		#mot_anti_tank_brigade = {
+		#	hard_attack = 0.1
+		#	ap_attack = 0.1
+		#}
+		#light_tank_destroyer_brigade = {
+		#	hard_attack = 0.1
+		#	ap_attack = 0.1
+		#}
+		#medium_tank_destroyer_brigade = {
+		#	hard_attack = 0.1
+		#	ap_attack = 0.1
+		#}
+		#heavy_tank_destroyer_brigade = {
+		#	hard_attack = 0.1
+		#	ap_attack = 0.1
+		#}
+		#super_heavy_tank_destroyer_brigade = {
+		#	hard_attack = 0.1
+		#	ap_attack = 0.1
+		#}
+		#modern_tank_destroyer_brigade = {
+		#	hard_attack = 0.1
+		#	ap_attack = 0.1
+		#}
+
+		categories = {
+			cat_anti_tank
+			artillery
+			mio_cat_all_artillery_equipment
 		}
 	}
 
+
+	### SPECIAL PROJECTS ###
+
+	sp_artillery_rocket_assisted_projectiles_tech = {
+
+		allow_branch = {
+			 has_dlc = "Gotterdammerung"
+		}
+
+		allow = {
+	 		ROOT = {
+				is_special_project_completed = sp:sp_land_super_heavy_howitzer
+				has_tech = experimental_rockets
+			}
+		}
+
+		is_special_project_tech = yes
+
+		super_heavy_artillery = {
+			soft_attack = 0.1
+		}
+
+		self_propelled_super_heavy_artillery = {
+			soft_attack = 0.1
+		}
+
+		research_cost = 1.5
+
+		start_year = 1940
+
+		folder = {
+			name = artillery_folder
+			position = { x = -2 y = 6 }
+		}
+
+		categories = {
+			artillery
+			mio_cat_all_artillery_equipment
+			mio_cat_artillery #Only Artillery
+		}
+		special_project_specialization = { specialization_land }
+
+		ai_will_do = {
+			base = 5
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+		}
+	}
+
+
+	sp_artillery_purpose_built_gun_motor_carriages_tech = {
+
+		allow_branch = {
+			 has_dlc = "Gotterdammerung"
+		}
+
+		allow = {
+	 		ROOT = {
+				is_special_project_completed = sp:sp_land_self_propelled_super_heavy_howitzer
+			}
+		}
+
+		is_special_project_tech = yes
+
+		super_heavy_artillery = {
+			reliability = 0.07
+			supply_consumption = -0.1
+		}
+
+		self_propelled_super_heavy_artillery = {
+			reliability = 0.07
+			supply_consumption = -0.1
+		}
+
+		research_cost = 1.5
+
+		start_year = 1940
+
+		folder = {
+			name = artillery_folder
+			position = { x = -4 y = 6 }
+		}
+
+		categories = {
+			artillery
+			mio_cat_all_artillery_equipment
+			mio_cat_artillery #Only Artillery
+		}
+		special_project_specialization = { specialization_land }
+
+		ai_will_do = {
+			base = 5
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+		}
+	}
+
+	sp_shock_hardening_techniques = {
+
+		allow_branch = {
+			 has_dlc = "Gotterdammerung"
+		}
+
+		allow = {
+	 		ROOT = {
+				is_special_project_completed = sp:sp_naval_proximity_fuze
+			}
+		}
+
+		static_anti_air_damage_factor = 0.15
+		static_anti_air_hit_chance_factor = 0.3
+
+		path = {
+			leads_to_tech = sp_variable_time_fuze_shells
+			research_cost_coeff = 1
+		}
+
+        force_use_small_tech_layout = yes
+		is_special_project_tech = yes
+		research_cost = 1.5
+		start_year = 1941
+		folder = {
+			name = artillery_folder
+			position = { x = -9 y = 8 }
+		}
+
+		categories = {
+			artillery
+			mio_cat_all_artillery_equipment
+			mio_cat_artillery
+		}
+
+		special_project_specialization = { specialization_land specialization_air }
+	}
+
+	sp_variable_time_fuze_shells = {
+		allow_branch = {
+			 has_dlc = "Gotterdammerung"
+		}
+
+		allow = {
+	 		ROOT = {
+				is_special_project_completed = sp:sp_naval_proximity_fuze
+			}
+		}
+
+		artillery = {
+			soft_attack = 0.1
+		}
+		artillery_brigade = {
+			soft_attack = 0.2
+		}
+		mot_artillery_brigade = {
+			soft_attack = 0.2
+		}
+		category_self_propelled_artillery = {
+			soft_attack = 0.05
+		}
+		field_guns = {
+			soft_attack = 0.05
+		}
+
+		force_use_small_tech_layout = yes
+		research_cost = 1.5
+		start_year = 1942
+		is_special_project_tech = yes
+
+		folder = {
+			name = artillery_folder
+			position = { x = -9 y = 10 }
+		}
+
+		categories = {
+			artillery
+			mio_cat_all_artillery_equipment
+			mio_cat_artillery
+		}
+
+		special_project_specialization = { specialization_land specialization_air }
+	}
+
+	#TAOG
+	the_thunder_at_our_gates_artillery = {
+
+		artillery_brigade = {
+			combat_width = -0.1
+		}
+
+	}
+	#End TAOG
+
+
+	#Project Wolfdog
+	#Pfot
+	sp_land_large_caliber_kinetic_energy_sabot_gd_tech = {
+		#HIDDEN EFFECT FOR THE LARGE CALIBER KINETIC ENERGY PENETRATOR
+
+		research_cost = 1
+		start_year = 1936
+
+		#fortification_damage = 0.15 #Doesn't work in this context
+		sp_land_multi_charge_large_caliber_gun_speed_factor = 0.10
+		experience_gain_artillery_combat_factor = 0.10
+
+		artillery_brigade = {
+			ap_attack = 0.15
+			fort = {
+				attack = 0.15
+			}
+		}
+		artillery = {
+			ap_attack = 0.15
+			fort = {
+				attack = 0.15
+			}
+		}
+		mot_artillery_brigade = {
+			ap_attack = 0.15
+			fort = {
+				attack = 0.15
+			}
+		}
+		category_self_propelled_artillery = {
+			ap_attack = 0.15
+			fort = {
+				attack = 0.15
+			}
+		}
+		super_heavy_artillery = {
+			ap_attack = 0.15
+			fort = {
+				attack = 0.15
+			}
+		}
+		self_propelled_super_heavy_artillery = {
+			ap_attack = 0.15
+			fort = {
+				attack = 0.15
+			}
+		}
+		field_guns = {
+			ap_attack = 0.1
+		}
+
+		allow = {
+			always = no
+		}
+	}
+
+	sp_land_large_caliber_kinetic_energy_sabot_no_gd_tech = {
+		#HIDDEN EFFECT FOR THE LARGE CALIBER KINETIC ENERGY PENETRATOR
+
+		research_cost = 1
+		start_year = 1936
+
+		#fortification_damage = 0.15 #Doesn't work in this context
+		experience_gain_artillery_combat_factor = 0.10
+
+		artillery_brigade = {
+			ap_attack = 0.15
+			fort = {
+				attack = 0.15
+			}
+		}
+		artillery = {
+			ap_attack = 0.15
+			fort = {
+				attack = 0.15
+			}
+		}
+		mot_artillery_brigade = {
+			ap_attack = 0.15
+			fort = {
+				attack = 0.15
+			}
+		}
+		category_self_propelled_artillery = {
+			ap_attack = 0.15
+			fort = {
+				attack = 0.15
+			}
+		}
+		field_guns = {
+			ap_attack = 0.1
+		}
+
+		allow = {
+			always = no
+		}
+	}
+
+	sp_advance_sabot_shells = {
+		allow_branch = {
+			has_dlc = "Peace For Our Time"
+		}
+
+		allow = {
+	 		ROOT = {
+				is_special_project_completed = sp:sp_land_large_caliber_kinetic_energy_sabot
+			}
+		}
+
+		static_anti_air_hit_chance_factor = 0.15
+
+		anti_tank = {
+			ap_attack = 0.15
+		}
+		anti_tank_brigade = {
+			ap_attack = 0.15
+		}
+		mot_anti_tank_brigade = {
+			ap_attack = 0.15
+		}
+		anti_tank_battery = {
+			ap_attack = 0.15
+		}
+		category_tank_destroyers = {
+			ap_attack = 0.05
+		}
+		category_tank_destroyer_regimental_support = {
+			ap_attack = 0.05
+		}
+
+		force_use_small_tech_layout = yes
+		research_cost = 1.5
+		start_year = 1942
+		is_special_project_tech = yes
+
+		folder = {
+			name = artillery_folder
+			position = { x = 5 y = 10 }
+		}
+
+		categories = {
+			artillery
+			cat_anti_tank
+			mio_cat_all_artillery_equipment
+		}
+
+		special_project_specialization = { specialization_land }
+		ai_will_do = {
+			base = 1
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+		}
+	}
+	#End Pfot
 }

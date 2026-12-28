@@ -12,20 +12,20 @@ units= {
 			name = "Battleships, Battle Force"
 			location = 1562 # San Diego
 			### Battleship Division 1 ###			
-			ship = { name = "USS Nevada" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Pennsylvania Class" } } }				
+			ship = { name = "USS Nevada" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Nevada Class" } } }
 			ship = { name = "USS Arizona" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Pennsylvania Class" } } }				
-			ship = { name = "USS Pennsylvania" pride_of_the_fleet = yes definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Pennsylvania Class" } } }				
+			ship = { name = "USS Pennsylvania" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Pennsylvania Class" } } }
 			### Battleship Division 2 ###			
-			ship = { name = "USS Oklahoma" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Pennsylvania Class" } } }				
-			ship = { name = "USS Tennessee" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Pennsylvania Class" } } }				
-			ship = { name = "USS California" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Pennsylvania Class" } } }				
+			ship = { name = "USS Oklahoma" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Nevada Class" } } }
+			ship = { name = "USS Tennessee" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Tennessee Class" } } }
+			ship = { name = "USS California" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Tennessee Class" } } }
 			### Battleship Division 3 ###			
 			ship = { name = "USS New Mexico" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Pennsylvania Class" } } }				
 			ship = { name = "USS Mississippi" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Pennsylvania Class" } } }				
 			ship = { name = "USS Idaho" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Pennsylvania Class" } } }				
 			### Battleship Division 4 ###			
 			ship = { name = "USS Colorado" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Colorado Class" } } }				
-			ship = { name = "USS West Virginia" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Colorado Class" } } }				
+			ship = { name = "USS West Virginia" pride_of_the_fleet = yes definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Colorado Class" } } }
 			ship = { name = "USS Maryland" definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = USA version_name = "Colorado Class" } } }				
 		}				
 		task_force = {					
@@ -39,6 +39,9 @@ units= {
 			}
 			ship = { name = "USS Saratoga" definition = carrier start_experience_factor = 0.25 equipment = { ship_hull_carrier_conversion_bb = { amount = 1 owner = USA version_name = "Lexington Class" } } 
 				
+			}
+			ship = { name = "USS Langley" definition = carrier start_experience_factor = 0.25 equipment = { ship_hull_carrier_conversion_bb = { amount = 1 owner = USA version_name = "Langley Class" } }
+
 			}
 		}					
 		task_force = {					
@@ -56,7 +59,6 @@ units= {
 		}					
 		task_force = {					
 			name = "Cruiser Division 3"				
-			base = 1562
 			location = 1562 # San Diego
 			ship = { name = "USS Trenton" definition = light_cruiser start_experience_factor = 0.25 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = USA version_name = "Omaha Class" } } }				
 			ship = { name = "USS Concord" definition = light_cruiser start_experience_factor = 0.25 equipment = { ship_hull_cruiser_2 = { amount = 1 owner = USA version_name = "Omaha Class" } } }				
@@ -223,7 +225,7 @@ units= {
 			ship = { name = "USS Dolphin" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = USA version_name = "Barracuda Class" } } }
 			# 13th Submarine Division				
 			ship = { name = "USS Nautilus" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = USA version_name = "Barracuda Class" } } }
-			ship = { name = "USS Cachalot" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = USA version_name = "Barracuda Class" } } }
+			ship = { name = "USS Cachalot" definition = submarine officer = { name = USA_slade_cutter portraits = { navy = { large = GFX_portrait_USA_slade_cutter small = GFX_portrait_USA_slade_cutter_small } } } equipment = { ship_hull_submarine_2 = { amount = 1 owner = USA version_name = "Barracuda Class" } } } #Not historical for Cutter, but closest we can get
 			ship = { name = "USS Cuttlefish" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = USA version_name = "Barracuda Class" } } }
 			ship = { name = "USS Porpoise" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = USA version_name = "Porpoise Class" } } }
 			ship = { name = "USS Pike" definition = submarine equipment = { ship_hull_submarine_2 = { amount = 1 owner = USA version_name = "Porpoise Class" } } }
@@ -440,6 +442,7 @@ instant_effect = {
 		requested_factories = 2
 		progress = 0.60
 		amount = 1
+		industrial_manufacturer = mio:USA_newport_news_shipbuilding_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -450,6 +453,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.50
 		amount = 1
+		industrial_manufacturer = mio:USA_newport_news_shipbuilding_organization
 	}
 	# CA: Wichita (Wichita class
 	add_equipment_production = {
@@ -461,6 +465,7 @@ instant_effect = {
 		requested_factories = 2
 		progress = 0.10
 		amount = 1
+		industrial_manufacturer = mio:USA_newport_news_shipbuilding_organization
 	}
 	##2 Yorktowns (Yorktown, Enterprise)
 	add_equipment_production = {
@@ -472,6 +477,7 @@ instant_effect = {
 		requested_factories = 2
 		progress = 0.50
 		amount = 1
+		industrial_manufacturer = mio:USA_newport_news_shipbuilding_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -482,6 +488,7 @@ instant_effect = {
 		requested_factories = 2
 		progress = 0.40
 		amount = 1
+		industrial_manufacturer = mio:USA_newport_news_shipbuilding_organization
 	}
 
 	# DD: Porter (x14) ("USS Porter" "USS Phelps" "USS Clark" "USS Moffett")
@@ -495,6 +502,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.20
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -506,6 +514,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.80
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -517,6 +526,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.50
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -528,6 +538,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.20
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	# DD: Mahan class (x9) ("USS Mahan" "USS Cummings" "USS Flusser" "USS Case" "USS Conyngham" "USS Cassin" "USS Shaw" "USS Cushing" "USS Perkins")
 	add_equipment_production = {
@@ -540,6 +551,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.30
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -551,6 +563,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.10
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -562,6 +575,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.20
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -573,6 +587,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.30
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -584,6 +599,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.10
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -595,6 +611,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.40
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -606,6 +623,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.30
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -617,6 +635,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.40
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	add_equipment_production = {
 		equipment = {
@@ -628,6 +647,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.30
 		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
 	}
 	# SS: Shark class (x1) ("USS Tarpon")
 	add_equipment_production = {
@@ -640,6 +660,7 @@ instant_effect = {
 		requested_factories = 1
 		progress = 0.70
 		amount = 1
+		industrial_manufacturer = mio:USA_electric_boat_company_organization
 	}
 }
 

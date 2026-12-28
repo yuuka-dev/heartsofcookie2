@@ -365,6 +365,8 @@ focus_tree = {
 			153 = { add_core_of = ROOT }
 			848 = { add_core_of = ROOT }
 			4 = { add_core_of = ROOT }
+			975 = { add_core_of = ROOT }
+			976 = { add_core_of = ROOT }
 			69 = { add_core_of = ROOT }
 			9 = { add_core_of = ROOT }
 			75 = { add_core_of = ROOT }
@@ -374,11 +376,11 @@ focus_tree = {
 			664 = { add_core_of = ROOT }
 			71 = { add_core_of = ROOT }
 			73 = { add_core_of = ROOT }
+			972 = { add_core_of = ROOT }
 			hidden_effect = {
 				news_event = { id = news.295 }
 			}
 			set_global_flag = form_austria_hungary_flag
-			set_global_flag = GER_reformed_austro_hungarian_empire
 			
 		}
 	}
@@ -400,16 +402,27 @@ focus_tree = {
 		available = {
 			is_subject = no
 			country_exists = CZE
+			CZE = {
+				OR = {
+					has_war = no
+					surrender_progress < 0.05
+					all_enemy_country = {
+						has_war_with = ROOT
+					}
+				}
+			}
 		}
 
 		bypass = {
-			CZE = {
-				OR = {
-					exists = no
-					is_subject = yes
+			OR = {
+				CZE = {
+					OR = {
+						exists = no
+						is_subject = yes
+					}
 				}
+				has_global_flag = GER_reformed_austro_hungarian_empire
 			}
-			has_global_flag = GER_reformed_austro_hungarian_empire
 		}
 
 		cancel_if_invalid = yes
@@ -419,6 +432,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		completion_reward = {
 			CZE = { country_event = { id = DOD_hungary.10 } }
+			custom_effect_tooltip = HUN_protect_czechoslovakia_tt
 		}
 	}
 
@@ -836,6 +850,7 @@ focus_tree = {
 
 		available = {
 			democratic > 0.4
+			is_subject = no
 		}
 
 		bypass = {
@@ -905,20 +920,45 @@ focus_tree = {
 		}
 
 		bypass = {
-			OR = {
-				NOT = { has_idea = HUN_treaty_of_triannon }
-				AND = {
-					ROM = {
-						OR = {
-							exists = no
-							is_puppet = yes
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				OR = {
+					NOT = { has_idea = HUN_treaty_of_triannon_aat }
+					AND = {
+						ROM = {
+							OR = {
+								exists = no
+								is_puppet = yes
+							}
+						}
+						FRA = {
+							OR = {
+								exists = no
+								is_puppet = yes
+								NOT = { has_completed_focus = FRA_strengthen_the_little_entente }
+							}
 						}
 					}
-					FRA = {
-						OR = {
-							exists = no
-							is_puppet = yes
-							NOT = { has_completed_focus = FRA_strengthen_the_little_entente }
+				}
+			}
+			else = {
+				OR = {
+					NOT = { has_idea = HUN_treaty_of_triannon }
+					AND = {
+						ROM = {
+							OR = {
+								exists = no
+								is_puppet = yes
+							}
+						}
+						FRA = {
+							OR = {
+								exists = no
+								is_puppet = yes
+								NOT = { has_completed_focus = FRA_strengthen_the_little_entente }
+							}
 						}
 					}
 				}
@@ -979,26 +1019,28 @@ focus_tree = {
 		}
 
 		available = {
-			is_in_faction = no
-			is_subject = no
-			ENG = {
-				exists = yes
-				is_puppet = no
-				NOT = {
-					has_war_with = HUN
-				}
-			}
-			any_other_country = {
-				is_major = yes
-				is_faction_leader = yes
+	 		is_in_faction = no
+	 		is_subject = no
+	 		ENG = {
+	 			exists = yes
+	 			is_puppet = no
+	 			NOT = { has_war_with = HUN }
+	 			NOT = {
+	 				any_collection_element = {
+	 					collection = {
+	 						input = game:scope
+	 						operators = { faction_members }
+	 					}
+	 					has_war_with = ROOT
+	 				}
+	 			}
+	 		}
+	 		any_collection_element = {
+	 			collection = game:all_majors
+	 			NOT = { tag = ROOT }
+	 			is_faction_leader = yes
 				has_government = democratic
-			}
-			NOT = {
-				any_other_country = {
-					is_in_faction_with = ENG
-					has_war_with = HUN	
-				}
-			}
+	 		}
 		}
 
 		bypass = {
@@ -1046,6 +1088,7 @@ focus_tree = {
 
 		available = {
 			is_in_faction = no
+			is_subject = no
 		}
 
 		bypass = {
@@ -1057,8 +1100,18 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			set_rule = { can_create_factions = yes } 
-			create_faction = HUN_BALKAN_FACTION
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				set_rule = { can_create_factions = yes }
+				create_faction_from_template = faction_template_balkan_pact
+				add_faction_initiative = 1
+			}
+			ELSE = {
+				set_rule = { can_create_factions = yes }
+				create_faction = HUN_BALKAN_FACTION
+			}
 		}
 	}
 
@@ -1309,10 +1362,22 @@ focus_tree = {
 		}
 
 		bypass = {
-			NOT = {
-				has_idea = HUN_treaty_of_triannon
-				has_idea = HUN_treaty_of_triannon_2
-				has_idea = HUN_treaty_of_triannon_3
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				NOT = {
+					has_idea = HUN_treaty_of_triannon_aat
+					has_idea = HUN_treaty_of_triannon_2
+					has_idea = HUN_treaty_of_triannon_3
+				}
+			}
+			else = {
+				NOT = {
+					has_idea = HUN_treaty_of_triannon
+					has_idea = HUN_treaty_of_triannon_2
+					has_idea = HUN_treaty_of_triannon_3
+				}
 			}
 		}
 
@@ -1440,6 +1505,8 @@ focus_tree = {
 			NOT = { has_war_with = ITA }
 			NOT = { has_war_with = AUS }
 			ITA = {
+				exists = yes
+				is_subject = no
 				NOT = { has_war_with = AUS }
 				OR = {
 					has_government = neutrality
@@ -1447,6 +1514,8 @@ focus_tree = {
 				}
 			}
 			AUS = {
+				exists = yes
+				is_subject = no
 				OR = {
 					has_government = neutrality
 					has_government = fascism
@@ -1497,13 +1566,13 @@ focus_tree = {
 
 	focus = {
 		id = HUN_protect_austria
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_focus_AUS_for_a_better_future
 		prerequisite = { focus = HUN_renew_the_rome_protocols }
 		x = 2
 		y = 2
 		relative_position_id = HUN_renounce_the_treaty_of_trianon
 
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 60
@@ -1526,6 +1595,12 @@ focus_tree = {
 			848 = {
 				NOT = { is_owned_by = AUS }
 			}
+			975 = {
+				NOT = { is_owned_by = AUS }
+			}
+			976 = {
+				NOT = { is_owned_by = AUS }
+			}
 		}
 
 		cancel_if_invalid = yes
@@ -1534,6 +1609,7 @@ focus_tree = {
 
 
 		completion_reward = {
+			add_political_power = 50
 			#This modifies the AI change in germany.4 Aschluss event
 			give_guarantee = AUS
 		}
@@ -1541,13 +1617,13 @@ focus_tree = {
 
 	focus = {
 		id = HUN_alliance_with_italy
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_focus_befriend_italy
 		prerequisite = { focus = HUN_protect_austria }
 		x = 2
 		y = 3
 		relative_position_id = HUN_renounce_the_treaty_of_trianon
 
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 60
@@ -1620,7 +1696,7 @@ focus_tree = {
 
 	focus = {
 		id = HUN_trade_deal_with_germany
-		icon = GFX_goal_generic_trade
+		icon = GFX_focus_generic_german_trade
 		prerequisite = { focus = HUN_renounce_the_treaty_of_trianon }
 		mutually_exclusive = { focus = HUN_renew_the_rome_protocols }
 		x = 0
@@ -1699,13 +1775,13 @@ focus_tree = {
 
 	focus = {
 		id = HUN_join_axis
-		icon = GFX_goal_anschluss
+		icon = GFX_focus_chi_mission_to_germany
 		prerequisite = { focus = HUN_joint_aluminum_mining_company }
 		x = 0
 		y = 3
 		relative_position_id = HUN_renounce_the_treaty_of_trianon
 
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 100
@@ -1720,9 +1796,13 @@ focus_tree = {
 		}
 
 		available = {
-			NOT = { has_war_with = GER }
 			is_subject = no
 			is_in_faction = no
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			NOT = { has_war_with = GER }
 			NOT = {
 				any_other_country = {
 					is_in_faction_with = GER
@@ -1947,7 +2027,13 @@ focus_tree = {
 				limit = {
 					CZE = {
 						exists = yes 
-						owns_state = 664
+						OR = {
+							owns_state = 664
+							SLO = {
+								is_subject_of = PREV
+								owns_state = 664
+							}
+						}
 					}
 				}
 				if = {
@@ -1965,7 +2051,16 @@ focus_tree = {
 					}
 				}
 			}
-			if = {
+			else_if = {
+				limit = {
+					SLO = {
+						exists = yes
+						owns_state = 664
+					}
+				}
+				SLO = { country_event = DOD_hungary.80 }
+			}
+			else_if = {
 				limit = {
 					664 = { is_owned_by = POL } #exchanged Danzig for Slovakia
 				}
@@ -1975,15 +2070,6 @@ focus_tree = {
 					expire = 0
 					generator = { 664 }
 				}
-			}
-			if = {
-				limit = {
-					SLO = { 
-						exists = yes 
-						owns_state = 664
-					}
-				}
-				SLO = { country_event = DOD_hungary.80 }
 			}
 			
 		}
@@ -2200,7 +2286,7 @@ focus_tree = {
 
 	focus = {
 		id = HUN_proclaim_greater_hungary
-		icon = GFX_focus_proclaim_the_restauration_of_Austria_Hungary
+		icon = GFX_focus_HUN_proclaim_greater_hungary
 		prerequisite = { focus = HUN_demand_the_vojvodina }
 		x = 0
 		y = 3
@@ -2236,7 +2322,7 @@ focus_tree = {
 
 		search_filters = { FOCUS_FILTER_STABILITY }
 		completion_reward = {
-			custom_effect_tooltip = HUN_GREATER_tt
+			#custom_effect_tooltip = HUN_GREATER_tt
 			set_cosmetic_tag = HUN_GREATER
 			add_stability = 0.1
 			hidden_effect = {
@@ -2345,8 +2431,18 @@ focus_tree = {
 		}
 
 		available = {
-			NOT = {
-				has_idea = HUN_treaty_of_triannon
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				NOT = {
+					has_idea = HUN_treaty_of_triannon_aat
+				}
+			}
+			else = {
+				NOT = {
+					has_idea = HUN_treaty_of_triannon
+				}
 			}
 		}
 
@@ -2397,8 +2493,12 @@ focus_tree = {
 
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
-			add_to_tech_sharing_group = HUN_soviet_hungarian_military_academy_tech_group
-			SOU = { add_to_tech_sharing_group = HUN_soviet_hungarian_military_academy_tech_group }
+			add_doctrine_cost_reduction = {
+				name = HUN_soviet_hungarian_military_academy
+			    cost_reduction = 0.35
+			    uses = 2
+			    category = land_doctrine
+			}
 		}
 	}
 
@@ -2438,7 +2538,7 @@ focus_tree = {
 		}
 
 		bypass = {
-
+			is_in_faction_with = SOV
 		}
 
 		cancel_if_invalid = yes
@@ -2516,7 +2616,10 @@ focus_tree = {
 
 		completion_reward = {
 			set_rule = { can_create_factions = yes } 
-			create_faction = HUN_FACTION_COMMIE
+			create_faction_from_template = {
+				template = faction_template_POR_popular_front_bloc
+				name = HUN_FACTION_COMMIE
+			}
 		}
 	}
 
@@ -2859,6 +2962,11 @@ focus_tree = {
 				}
 				43 = {
 					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
 				}
 			}
 		}
@@ -2867,8 +2975,7 @@ focus_tree = {
 	focus = {
 		id = HUN_institute_for_industrial_techniques
 		icon = GFX_focus_research
-		prerequisite = { focus = HUN_support_urbanization }
-		prerequisite = { focus = HUN_support_domestic_industry }
+		prerequisite = { focus = HUN_support_urbanization focus = HUN_support_domestic_industry }
 		x = 0
 		y = 3
 		relative_position_id = HUN_industrial_revitalization
@@ -3492,7 +3599,19 @@ focus_tree = {
 		}
 
 		bypass = {
-			NOT = { has_idea = HUN_treaty_of_triannon }
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				NOT = {
+					has_idea = HUN_treaty_of_triannon_aat
+				}
+			}
+			else = {
+				NOT = {
+					has_idea = HUN_treaty_of_triannon
+				}
+			}
 		}
 
 		cancel_if_invalid = yes
@@ -3593,24 +3712,53 @@ focus_tree = {
 		}
 
 		bypass = {
-			OR = {
-				AND = {
-					NOT = { has_idea = HUN_treaty_of_triannon }
-					NOT = { has_idea = HUN_treaty_of_triannon_2 }
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
 				}
-				has_idea = HUN_treaty_of_triannon_3
-				AND = {
-					ROM = {
-						OR = {
-							exists = no
-							is_puppet = yes
+				OR = {
+					AND = {
+						NOT = { has_idea = HUN_treaty_of_triannon_aat }
+						NOT = { has_idea = HUN_treaty_of_triannon_2 }
+					}
+					has_idea = HUN_treaty_of_triannon_3
+					AND = {
+						ROM = {
+							OR = {
+								exists = no
+								is_puppet = yes
+							}
+						}
+						FRA = {
+							OR = {
+								exists = no
+								is_puppet = yes
+								NOT = { has_completed_focus = FRA_strengthen_the_little_entente }
+							}
 						}
 					}
-					FRA = {
-						OR = {
-							exists = no
-							is_puppet = yes
-							NOT = { has_completed_focus = FRA_strengthen_the_little_entente }
+				}
+			}
+			else = {
+				OR = {
+					AND = {
+						NOT = { has_idea = HUN_treaty_of_triannon }
+						NOT = { has_idea = HUN_treaty_of_triannon_2 }
+					}
+					has_idea = HUN_treaty_of_triannon_3
+					AND = {
+						ROM = {
+							OR = {
+								exists = no
+								is_puppet = yes
+							}
+						}
+						FRA = {
+							OR = {
+								exists = no
+								is_puppet = yes
+								NOT = { has_completed_focus = FRA_strengthen_the_little_entente }
+							}
 						}
 					}
 				}
@@ -3677,6 +3825,15 @@ focus_tree = {
 				cost_reduction = 0.5
 				uses = 1
 				category = air_doctrine
+			}
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = HUN_mw_aircraft_organization
+
 			}
 		}
 	}
@@ -4132,6 +4289,16 @@ focus_tree = {
 				}
 				add_to_tech_sharing_group = HUN_joint_air_development_group
 			}
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				add_equipment_subsidy = {
+					cic = 1000
+					equipment_type = small_plane_airframe
+					seller_trigger = is_allied_seller_trigger
+				}
+			}
 		}
 	}
 
@@ -4210,11 +4377,12 @@ focus_tree = {
 
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
-			add_doctrine_cost_reduction = {
+
+			add_mastery_bonus = {
 				name = HUN_mobile_focus
-				cost_reduction = 0.25
-				uses = 1
-				category = cat_mobile_warfare
+				bonus = 0.2
+				days = 180
+				grand_doctrine = new_mobile_warfare
 			}
 		}
 	}
@@ -4329,6 +4497,16 @@ focus_tree = {
 				uses = 1
 				category = armor
 			}
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = HUN_hti_turan_organization
+
+			}
 		}
 	}
 
@@ -4362,6 +4540,15 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
 			add_ideas = HUN_assault_gun_focus
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = HUN_mavag_assault_guns_organization
+
+			}
 		}
 	}
 
@@ -4400,7 +4587,21 @@ focus_tree = {
 				}
 				add_to_tech_sharing_group = HUN_joint_tank_development_group
 			}
-			
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				add_equipment_subsidy = {
+					cic = 500
+					equipment_type = light_tank_chassis
+					seller_trigger = is_allied_seller_trigger
+				}
+				add_equipment_subsidy = {
+					cic = 500
+					equipment_type = medium_tank_chassis
+					seller_trigger = is_allied_seller_trigger
+				}
+			}
 		}
 	}
 
@@ -4468,12 +4669,16 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		search_filters = { FOCUS_FILTER_RESEARCH }
+
+
 		completion_reward = {
-			add_doctrine_cost_reduction = {
+
+			add_mastery_bonus = {
 				name = HUN_mobile_corps_doctrine
-				cost_reduction = 0.25
-				uses = 1
-				category = cat_mobile_warfare
+				bonus = 0.25
+				days = 180
+				track = armor
+
 			}
 		}
 	}
@@ -4511,12 +4716,14 @@ focus_tree = {
 
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
-			add_doctrine_cost_reduction = {
+
+			add_mastery_bonus = {
 				name = HUN_home_defense
-				cost_reduction = 0.25
-				uses = 1
-				category = cat_grand_battle_plan
+				bonus = 0.2
+				days = 180
+				grand_doctrine = grand_battleplan
 			}
+
 		}
 	}
 
@@ -4739,8 +4946,7 @@ focus_tree = {
 		}
 
 		available = {
-			any_state = {
-				is_controlled_by = HUN
+			any_controlled_state = {
 				is_coastal = yes
 			}
 		}
@@ -4757,8 +4963,25 @@ focus_tree = {
 		completion_reward = {
 			navy_experience = 15
 			add_ideas = HUN_naval_warfare
-			custom_effect_tooltip = available_designer
-			show_ideas_tooltip = HUN_ganz_danubius
+
+
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = HUN_ganz_danubius_organization
+
+				mio:HUN_ganz_danubius_organization = {
+					add_mio_funds = 2500
+				}
+
+			}
+			else = {
+				custom_effect_tooltip = available_designer
+				show_ideas_tooltip = HUN_ganz_danubius
+			}
 		}
 	}
 
@@ -4791,11 +5014,18 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
 			navy_experience = 15
+
+			add_mastery_bonus = {
+				name = HUN_restauration
+				bonus = 0.2
+				days = 180
+				grand_doctrine = new_fleet_in_being
+			}
 			add_doctrine_cost_reduction = {
 				name = HUN_restauration
 				cost_reduction = 0.5
 				uses = 1
-				category = cat_fleet_in_being
+				category = naval_doctrine
 			}
 
 		}
@@ -4840,6 +5070,81 @@ focus_tree = {
 		}
 	}
 
+	focus = {
+		id = HUN_a_new_flagship
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = HUN_capital_ships }
+		x = 0
+		y = 1
+		relative_position_id = HUN_capital_ships
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 0
+		}
+
+		allow_branch = {
+			has_dlc = "Man the Guns"
+		}
+
+		available = {
+			has_tech = basic_ship_hull_heavy
+			any_controlled_state = {
+				is_coastal = yes
+			}
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			create_equipment_variant = {
+				name = "Viribus Unitis Class"
+				type = ship_hull_heavy_2
+				parent_version = 0
+				allow_without_tech = yes #Makes no difference since focus requires appropriate tech (above), but it improves tooltip
+				modules = {
+					fixed_ship_battery_slot = ship_heavy_battery_1
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = heavy_ship_engine_1
+					fixed_ship_secondaries_slot = dp_ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_bb_1
+					front_1_custom_slot = ship_heavy_battery_1
+					mid_1_custom_slot = ship_anti_air_2
+					mid_2_custom_slot = dp_ship_secondaries_1
+					rear_1_custom_slot = ship_heavy_battery_1
+				}
+				upgrades = {
+					ship_reliability_upgrade = 2
+					ship_engine_upgrade = 2
+					ship_armor_upgrade = 3
+					ship_gun_upgrade = 3
+				}
+			}
+
+			#Line Production
+			add_equipment_production = {
+				equipment = {
+					type = ship_hull_heavy_2
+					creator = "HUN"
+					version_name = "Viribus Unitis Class"
+				}
+				name = "Viribus Unitis"
+				requested_factories = 2
+				progress = 0.75
+				amount = 1
+			}
+		}
+	}
 
 	focus = {
 		id = HUN_reform
@@ -4870,14 +5175,88 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
 			navy_experience = 15
+
+
+			add_mastery_bonus = {
+				name = HUN_reform
+				bonus = 0.2
+				days = 180
+				grand_doctrine = new_convoy_raiding
+			}
+
 			add_doctrine_cost_reduction = {
 				name = HUN_reform
 				cost_reduction = 0.5
-				uses = 2
-				category = cat_trade_interdiction
-				category = cat_base_strike
+				uses = 1
+				category = naval_doctrine
 			}
 
+		}
+	}
+
+	focus = {
+		id = HUN_dockyards
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = HUN_naval_warfare }
+		x = 0
+		y = 1
+		relative_position_id = HUN_naval_warfare
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 50
+		}
+
+		available = {
+			any_controlled_state = {
+				is_coastal = yes
+			}
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		complete_tooltip = {
+			random_state = {
+				limit = {
+					has_state_flag = HUN_dockyards_flag
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			navy_experience = 50
+			random_owned_controlled_state = {
+				prioritize = { 103 }
+				limit = {
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+				}
+				set_state_flag = HUN_dockyards_flag
+			}
 		}
 	}
 
@@ -4951,7 +5330,6 @@ focus_tree = {
 				name = HUN_cruisers
 				bonus = 1.0
 				uses = 2
-				category = cl_tech
 				category = ca_tech
 			}
 
