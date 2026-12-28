@@ -9,6 +9,8 @@
   - music の下の曲のファイル (.ogg)．リポジトリには入れていないので，作業フォルダから写す
 写さないもの (EXCLUDE):
   - docs/，tools/，README.md，.gitignore，.gitattributes
+書き換えるもの:
+  - descriptor.mod の name の末尾の「 DEV」(作業版の印) を外す．配布物の名前には付けない
 
 使い方 (リポジトリのルートで):
   python -I tools/build_dist.py <出力先のフォルダ> [--mod-file <ランチャー用の .mod の出力先>]
@@ -22,12 +24,17 @@
 import argparse
 import collections
 import os
+import re
 import shutil
 import subprocess
 import sys
 
 EXCLUDE_DIRS = ('docs/', 'tools/')
 EXCLUDE_FILES = ('README.md', '.gitignore', '.gitattributes')
+# リポジトリの descriptor.mod の name の末尾に付けている，作業版の印．配布物では外す．
+# (ランチャーは，外側の .mod の名前を内側の descriptor.mod の名前で書き直す．
+#  作業版と配布用を一覧で見分けるには，リポジトリの側の名前に印を入れておくしかない)
+DEV_MARK = ' DEV'
 
 
 def git(repo, *args):
@@ -56,6 +63,12 @@ def music_files(repo):
             if f.lower().endswith('.ogg'):
                 res.append(os.path.relpath(os.path.join(d, f), repo).replace('\\', '/'))
     return sorted(res)
+
+
+def release_descriptor(descriptor_bytes):
+    """name の値の末尾にある作業版の印 (DEV_MARK) を外す．ほかの行と改行コードは変えない．"""
+    pat = rb'(?m)^(name="[^"\r\n]*?)' + re.escape(DEV_MARK).encode('utf-8') + rb'(")'
+    return re.sub(pat, rb'\1\2', descriptor_bytes, count=1)
 
 
 def mod_file_text(descriptor_bytes, dest):
@@ -91,7 +104,11 @@ def main():
         src = os.path.join(repo, rel.replace('/', os.sep))
         dst = os.path.join(dest, rel.replace('/', os.sep))
         os.makedirs(os.path.dirname(dst), exist_ok=True)
-        shutil.copyfile(src, dst)
+        if rel == 'descriptor.mod':
+            with open(src, 'rb') as f, open(dst, 'wb') as g:
+                g.write(release_descriptor(f.read()))
+        else:
+            shutil.copyfile(src, dst)
         count[rel.split('/')[0] if '/' in rel else '(ルートのファイル)'] += 1
         size += os.path.getsize(dst)
 
@@ -104,7 +121,7 @@ def main():
 
     if a.mod_file:
         with open(os.path.join(repo, 'descriptor.mod'), 'rb') as f:
-            text = mod_file_text(f.read(), dest)
+            text = mod_file_text(release_descriptor(f.read()), dest)
         with open(a.mod_file, 'wb') as f:
             f.write(text)
         print('ランチャー用の .mod: ' + os.path.abspath(a.mod_file).replace('\\', '/'))

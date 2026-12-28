@@ -48,13 +48,23 @@ class ModFile(unittest.TestCase):
         self.assertNotIn(b'old', out)
 
 
+class ReleaseDescriptor(unittest.TestCase):
+    def test_dev_mark_is_removed_from_name_only(self):
+        src = b'version="1"\r\nname="A [1.20] DEV"\r\npicture="DEV.png"'
+        self.assertEqual(bd.release_descriptor(src), b'version="1"\r\nname="A [1.20]"\r\npicture="DEV.png"')
+
+    def test_name_without_mark_is_unchanged(self):
+        src = b'name="A DEVICE"\nversion="1"\n'
+        self.assertEqual(bd.release_descriptor(src), src)
+
+
 class Build(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.repo = os.path.join(self.tmp.name, 'repo')
         os.makedirs(self.repo)
         git(self.repo, 'init', '-q')
-        write(self.repo, 'descriptor.mod', b'name="a"\n')
+        write(self.repo, 'descriptor.mod', b'name="a DEV"\n')
         write(self.repo, 'common/a.txt')
         write(self.repo, 'docs/a.md')
         write(self.repo, 'tools/a.py')
@@ -85,6 +95,14 @@ class Build(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr.decode('utf-8', 'replace'))
         self.assertEqual(self.listing(), ['common/a.txt', 'descriptor.mod', 'music/_songs.txt',
                                           'music/a.ogg', 'music/sub/b.OGG'])
+
+    def test_descriptor_in_dist_has_no_dev_mark(self):
+        r = self.run_script()
+        self.assertEqual(r.returncode, 0, r.stderr.decode('utf-8', 'replace'))
+        with open(os.path.join(self.dest, 'descriptor.mod'), 'rb') as f:
+            self.assertEqual(f.read(), b'name="a"\n')
+        with open(os.path.join(self.repo, 'descriptor.mod'), 'rb') as f:
+            self.assertEqual(f.read(), b'name="a DEV"\n')   # リポジトリの側は変えない
 
     def test_refuses_non_empty_destination(self):
         write(self.tmp.name, 'dist/keep.txt')

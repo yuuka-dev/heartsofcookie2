@@ -85,10 +85,12 @@ MOD のファイルの多くは，バニラのファイルを丸ごと置き換�
 2. HoI4 のユーザーフォルダの `mod` フォルダ（`ドキュメント\Paradox Interactive\Hearts of Iron IV\mod`）に，次の中身のファイルを `heartsofcookie2_dev.mod` のような名前で置く．`path` は，取り出した場所に合わせる．
 
    ```
-   name="Hearts of Cookie2 [1.20 Unofficial]"
+   name="Hearts of Cookie2 [1.20 Unofficial] DEV"
    supported_version="1.20.*"
    path="C:/path/to/heartsofcookie2"
    ```
+
+   名前の末尾の「DEV」は，このリポジトリの作業版であることの印（`descriptor.mod` にも入っている）．配布用のフォルダを作る `tools/build_dist.py` が外す．
 
 3. ランチャーのプレイセットに入れて起動する．
 
