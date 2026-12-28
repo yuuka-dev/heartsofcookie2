@@ -4,7 +4,7 @@ common/autonomous_states/reichskommissariat.txt	取り込み	0	CRLF	1	1	1		units
 common/autonomous_states/wtt_imperial_protectorate.txt	取り込み	0	CRLF	1	1	1		units_deployed_to_overlord を no にしている
 common/decisions/MEX.txt	直して取り込み	0	LF	34	85	32		下見では allowed のブロックが二重になる決定が 11 個あった．現行バニラに MOD の変更 (決定 30 個の無効化，4 行のコメント化) だけを当てて作り直した
 common/decisions/POL.txt	見送り	0	LF	91	101	56		MOD の行に見えるもの (num_of_civilian_factories > N，name = の人物指定，POL_growing_monarchist_sentiment) が，どの版の写しにも無い．1.11 の途中の版のバニラの内容か MOD の変更かを見分けられない
-common/decisions/categories/00_decision_categories.txt	削除の提案	0	CRLF	0	0	0	1	下見と現行バニラの違いは空行 1 つだけ．MOD の変更が残らない
+common/decisions/categories/00_decision_categories.txt	削除	0	CRLF	0	0	0	1	下見と現行バニラの違いは空行 1 つだけ．MOD の変更が残らない
 common/decisions/categories/ENG_decision_categories.txt	取り込み	0	CRLF	38	23	7		イギリスの決定カテゴリ 6 つを always = no で無効化．独自のカテゴリ ETH_africa_ENG．バニラが後から足した 2 つは有効のまま入る
 common/ideas/australia.txt	取り込み	0	CRLF	1	1	1	48	国家方針の条件 1 行をコメントにしている
 common/ideas/portugal.txt	取り込み	0	CRLF	3	3	3		国家方針の条件 3 行をコメントにしている
@@ -16,8 +16,8 @@ common/national_focus/romania.txt	取り込み	1	CRLF	4	4	1		swap_ideas のブ�
 common/operations/00_operations.txt	取り込み	0	CRLF	2	2	2		国家方針の条件 2 行をコメントにしている
 common/scripted_triggers/TUR_scripted_triggers.txt	取り込み	0	CRLF	8	8	2		ゲームルールの条件 2 つをコメントにしている
 common/technologies/artillery.txt	取り込み	0	CRLF	69	0	23	4	技術 23 個に xp_research_type など 3 行ずつを足している
-common/units/equipment/modules/00_ship_modules.txt	削除の提案	0	CRLF	28	13	15	80	下見に残る 15 箇所は，1.11.13 か 1.12.14 のバニラと同じ値 (1 個だけ符号が違う)．1.12 の途中の版のバニラの値とみられる
-common/units/equipment/modules/00_tank_modules.txt	削除の提案	0	LF	1	1	1		下見に残る 1 箇所 (expanded_fuel_tank の build_cost_ic = 2) は，1.12 の途中の版のバニラの値とみられる
+common/units/equipment/modules/00_ship_modules.txt	削除	0	CRLF	28	13	15	80	下見に残る 15 箇所は，1.11.13 か 1.12.14 のバニラと同じ値 (1 個だけ符号が違う)．1.12 の途中の版のバニラの値とみられる
+common/units/equipment/modules/00_tank_modules.txt	削除	0	LF	1	1	1		下見に残る 1 箇所 (expanded_fuel_tank の build_cost_ic = 2) は，1.12 の途中の版のバニラの値とみられる
 common/units/infantry.txt	取り込み	0	CRLF	1	1	1	28	category_militia の 1 行をコメントにしている
 events/NewsEvents.txt	取り込み	1	CRLF	0	327	2		ニュースイベント 7 個 (news.37〜41，news.173，news.174) を消している
 events/USA.txt	取り込み	1	CRLF	4	4	1		ゲームルールの条件 1 つをコメントにしている
