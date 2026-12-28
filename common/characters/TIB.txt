@@ -3,7 +3,7 @@ characters={
 		name="Jamphel Yeshe Gyaltsen"
 		portraits={
 			civilian={
-				large="gfx/leaders/TIB/Portrait_Tibet_Jamphel_Yeshe_Gyaltsen.dds"
+				large="GFX_portrait_Jamphel_Yeshe_Gyaltsen"
 			}
 		}
 		country_leader={

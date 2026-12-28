@@ -1403,7 +1403,7 @@ characters={
 				small="GFX_idea_goering"
 			}
 			civilian={
-				large="gfx/leaders/GER/Portrait_Germany_Hermann_Goring.dds"
+				large="GFX_portrait_GER_hermann_goring"
 			}
 		}
 		advisor={
@@ -1759,7 +1759,7 @@ characters={
 		name=GER_joseph_goebbels
 		portraits={
 			army={
-				small="GFX_idea_joseph_goebbels"
+				small="GFX_portrait_GER_joseph_goebbels_small"
 			}
 		}
 		advisor={
@@ -1790,7 +1790,7 @@ characters={
 		name=GER_rudolf_hess
 		portraits={
 			army={
-				small="GFX_idea_rudolf_hess"
+				small="GFX_portrait_GER_rudolf_hess_small"
 			}
 		}
 		advisor={
@@ -1810,11 +1810,11 @@ characters={
 		name=GER_heinrich_himmler
 		portraits={
 			army={
-				small="GFX_idea_heinrich_himmler"
-				large="gfx/leaders/GER/Portrait_Germany_Heinrich_Himmler.dds"
+				small="GFX_portrait_GER_heinrich_himmler_small"
+				large="GFX_portrait_GER_heinrich_himmler"
 			}
 			civilian = {
-				large="gfx/leaders/GER/Portrait_Germany_Heinrich_Himmler.dds"
+				large="GFX_portrait_GER_heinrich_himmler"
 			}
 		}
 		allowed_civil_war = {

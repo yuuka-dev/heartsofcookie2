@@ -1081,7 +1081,7 @@ characters={
 		name=GRE_marinos_mitralexis
 		portraits={
 			army={
-				small="GFX_idea_generic_air_warfare_theorist_south_american_2d"
+				small="GFX_idea_generic_air_warfare_theorist_southamerican_2d"
 			}
 		}
 		advisor={
