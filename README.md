@@ -97,6 +97,7 @@ Workshop 版の Hearts of Cookie2 と同時に有効にしないでください�
 ### 道具のテスト
 
 ```
+python -I tools/tests/test_build_dist.py
 python -I tools/tests/test_launch_log.py
 python -I tools/tests/test_merge_overrides.py
 python -I tools/tests/test_merge_states.py
