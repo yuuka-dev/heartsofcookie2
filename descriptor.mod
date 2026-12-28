@@ -5,7 +5,6 @@ tags={
 	"Gameplay"
 	"Sound"
 }
-name="Hearts of Cookie2"
+name="Hearts of Cookie2 [1.20 Unofficial]"
 picture="thumbnail.png"
-supported_version="1.13.6"
-remote_file_id="1544271980"
+supported_version="1.20.*"
