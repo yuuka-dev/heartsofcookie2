@@ -104,6 +104,14 @@ recruit_character = CZE_ZNM
 recruit_character = CZE_KIS
 recruit_character = CZE_ORN
 
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+if = {
+	limit = { has_dlc = "Peace For Our Time" }
+	recruit_character = CZE_alexej_surin
+	recruit_character = CZE_antonin_husnik
+	recruit_character = CZE_georg_placzek
+}
+
 if = {
 	limit = {
 		has_dlc = "No Step Back"

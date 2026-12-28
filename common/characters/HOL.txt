@@ -854,4 +854,21 @@ characters={
 			}
 		}
 	}
+
+	# HoC2: 現行バニラ (1.20.2.1) の科学者．名前は localisation/replace/HoC_scientists_l_japanese.yml で「(淫夢)」を付けている
+  HOL_anthony_fokker = {
+		name = HOL_anthony_fokker
+		portraits = {
+			army = {
+				large = GFX_portrait_HOL_anthony_fokker
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_aircraft_specialist scientist_trait_gifted_engineer }
+			skills = {
+				specialization_air = 2
+			}
+		}
+	}
 }

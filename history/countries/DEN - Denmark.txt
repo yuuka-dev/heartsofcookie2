@@ -173,6 +173,12 @@ recruit_character = DEN_knud_kristensen
 recruit_character = DEN_IWANAOSYOU
 recruit_character = DEN_NENAGASI
 
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+if = {
+	limit = { has_dlc = "Arms Against Tyranny" }
+	recruit_character = DEN_niels_bohr
+}
+
 
 ### VARIANTS ###
 # 1936 Start #

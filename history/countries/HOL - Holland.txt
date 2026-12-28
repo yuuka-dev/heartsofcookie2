@@ -253,6 +253,12 @@ recruit_character = HOL_TDN
 recruit_character = HOL_DB
 recruit_character = HOL_HTN
 
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	recruit_character = HOL_anthony_fokker
+}
+
 set_convoys = 150
 set_stability = 0.75				
 

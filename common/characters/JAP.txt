@@ -1326,14 +1326,42 @@ characters={
 		}
 	}
 
-	JAP_yoshitoshi_tokugawa={
-		name=JAP_yoshitoshi_tokugawa
-		portraits={
-			army={
-				small="GFX_idea_yoshitoshi_tokugawa"
+	JAP_yoshitoshi_tokugawa = {
+		name = JAP_yoshitoshi_tokugawa
+
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_yoshitoshi_tokugawa
+				small = GFX_portrait_JAP_yoshitoshi_tokugawa_small
+			}
+			civilian = {
+				large = GFX_portrait_JAP_yoshitoshi_tokugawa_scientist
 			}
 		}
-		advisor={
+
+		scientist = {
+
+			traits = { scientist_trait_aircraft_specialist }
+
+			skills = {
+				specialization_air = 2
+			}
+
+			visible = {
+			}
+		}
+
+		corps_commander = {
+			traits = { trait_engineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 1
+			legacy_id = -1
+		}
+
+		advisor = {
 			cost = 150
 			slot = theorist
 			idea_token = yoshitoshi_tokugawa
@@ -1341,10 +1369,14 @@ characters={
 			allowed = {
 				original_tag = JAP
 			}
+			ai_will_do = {
+				base = 0.2
+			}
 			traits = {
 				assault_avaition
 			}
 		}
+
 	}
 
 	JAP_hino_kumazo={
@@ -1366,52 +1398,79 @@ characters={
 		}
 	}
 
-	JAP_yoshio_nishina={
-		name=JAP_yoshio_nishina
-		portraits={
-			army={
-				small="GFX_idea_yoshio_nishina"
+	JAP_yoshio_nishina = {
+		name = JAP_yoshio_nishina
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_yoshio_nishina
+				small = GFX_idea_yoshio_nishina
 			}
 		}
-		advisor={
-			cost = 100
-			slot = theorist
-			idea_token = yoshio_nishina
-			ledger = army
-			allowed = {
-				original_tag = JAP
+
+		scientist = {
+			traits = { scientist_trait_nuclear_specialist }
+			skills = {
+				specialization_nuclear = 2
 			}
-			research_bonus = {
-				nuclear = 0.150
-			}
-			traits = {
-				nuclear_scientist
-			}
+			# HoC2: 登場の条件が指すものが MOD に無いので，条件を外して最初から登場させる (国家方針 JAP_fund_the_riken_institute)
+			#visible = {
+				#owner = {
+					#has_completed_focus = JAP_fund_the_riken_institute
+				#}
+			#}
 		}
+
+
+		#advisor = {
+		#	cost = 100
+		#	slot = theorist
+		#	idea_token = yoshio_nishina
+		#	ledger = army
+		#	allowed = {
+		#		original_tag = JAP
+		#	}
+		#	research_bonus = {
+		#		nuclear = 0.150
+		#	}
+		#	traits = {
+		#		nuclear_scientist
+		#	}
+		#}
+
 	}
 
-	JAP_hideo_itokawa={
-		name="Hideo Itokawa"
-		portraits={
-			army={
-				small="GFX_idea_hideo_itokawa"
+	JAP_hideo_itokawa = {
+		name = JAP_hideo_itokawa
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_hideo_itokawa
+				small = GFX_idea_hideo_itokawa
 			}
 		}
-		advisor={
-			cost = 100
-			slot = theorist
-			idea_token = hideo_itokawa
-			ledger = air
-			allowed = {
-				original_tag = JAP
-			}
-			research_bonus = {
-				rocketry = 0.150
-			}
-			traits = {
-				rocket_scientist
+
+		scientist = {
+			traits = { scientist_trait_rocketry_specialist }
+			skills = {
+				specialization_air = 2
 			}
 		}
+
+		#advisor = {
+		#	cost = 100
+		#	slot = theorist
+		#	idea_token = hideo_itokawa
+		#	ledger = air
+		#	allowed = {
+		#		original_tag = JAP
+		#	}
+		#	research_bonus = {
+		#		rocketry = 0.150
+		#	}
+		#	traits = {
+		#		rocket_scientist
+		#	}
+		#}
+
 	}
 
 
@@ -1917,4 +1976,169 @@ characters={
 	}
 
 	# Illusive Gentleman auto-generated
+
+	# HoC2: 現行バニラ (1.20.2.1) の科学者．名前は localisation/replace/HoC_scientists_l_japanese.yml で「(淫夢)」を付けている
+	JAP_yuzuru_hiraga = {
+
+		name = JAP_yuzuru_hiraga
+
+		portraits = {
+			navy = {
+				large = GFX_portrait_JAP_yuzuru_hiraga_civilian
+				small = GFX_portrait_JAP_yuzuru_hiraga_small
+			}
+			civilian = {
+				large = GFX_portrait_JAP_yuzuru_hiraga_scientist
+			}
+		}
+
+		navy_leader = {
+			traits = { bold navy_career_officer gunnery_expert naval_lineage }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 2
+			legacy_id = -1
+		}
+
+		scientist = {
+			traits = { scientist_trait_bright }
+			skills = {
+				specialization_naval = 2
+			}
+		}
+
+	}
+
+	JAP_hideo_iwakuro = {
+		name = JAP_hideo_iwakuro
+
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_hideo_iwakuro
+				small = GFX_portrait_JAP_hideo_iwakuro_small
+			}
+			civilian = {
+				large = GFX_portrait_JAP_hideo_iwakuro_scientist
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_armored_specialist }
+			skills = {
+				specialization_land = 1
+			}
+		}
+
+		corps_commander = {
+			traits = { trait_engineer armor_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+		}
+
+	}
+
+	JAP_kijiro_nambu = {
+		name = JAP_kijiro_nambu
+
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_kijiro_nambu
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_artillery_specialist } # Iwakuro is the scientist_trait_armored_specialist guy
+			skills = {
+				specialization_land = 2
+			}
+		}
+
+	}
+
+	JAP_keiji_fukuda = {
+		name = JAP_keiji_fukuda
+
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_keiji_fukuda
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_surface_ship_specialist }
+			skills = {
+				specialization_naval = 2
+			}
+		}
+
+	}
+
+	JAP_jiro_horikoshi = {
+		name = JAP_jiro_horikoshi
+
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_jiro_horikoshi
+			}
+		}
+
+		scientist = {
+
+			traits = { scientist_trait_aircraft_specialist }
+
+			skills = {
+				specialization_air = 3
+			}
+
+			# HoC2: 登場の条件が指すものが MOD に無いので，条件を外して最初から登場させる (国家方針 JAP_7075_aluminium_alloy)
+			#visible = {
+				#owner = {
+					#has_completed_focus = JAP_7075_aluminium_alloy
+				#}
+			#}
+		}
+
+	}
+
+	JAP_hideki_yukawa = {
+		name = JAP_hideki_yukawa
+
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_hideki_yukawa
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_nuclear_power_expert }
+			skills = {
+				specialization_nuclear = 2
+			}
+		}
+
+	}
+
+	JAP_yoji_ito = {
+		name = JAP_yoji_ito
+
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_yoji_ito
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_electronics_specialist }
+			skills = {
+				specialization_air = 2
+			}
+		}
+
+	}
 }

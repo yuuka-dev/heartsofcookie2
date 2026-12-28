@@ -362,6 +362,19 @@ recruit_character = FRA_RI
 recruit_character = FRA_AIKTI
 recruit_character = FRA_HSIKUN
 
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+recruit_character = FRA_irene_joliot_curie
+recruit_character = FRA_frederic_joliot_curie
+recruit_character = FRA_francois_hussenot
+recruit_character = FRA_louis_renault
+recruit_character = FRA_henri_edmond_fouche
+recruit_character = FRA_joseph_bethenod
+if = {
+	limit = { OR = { has_dlc = "Gotterdammerung" has_dlc = "No Step Back" } }
+	recruit_character = FRA_emile_rimailho
+	recruit_character = FRA_eugene_schneider_ii
+}
+
 
 if = {
 	limit = { has_dlc = "La Resistance" }

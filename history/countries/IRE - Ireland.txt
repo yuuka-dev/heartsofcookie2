@@ -176,3 +176,5 @@ recruit_character = IRE_RYUGA
 recruit_character = IRE_KIM
 recruit_character = IRE_TKNUC
 
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+recruit_character = IRE_ernest_walton

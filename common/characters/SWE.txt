@@ -645,4 +645,21 @@ characters={
 			}
 		}
 	}
+
+	# HoC2: 現行バニラ (1.20.2.1) の科学者．名前は localisation/replace/HoC_scientists_l_japanese.yml で「(淫夢)」を付けている
+  SWE_lise_meitner = {
+		name = SWE_lise_meitner
+		portraits = {
+			army = {
+				large = GFX_portrait_SWE_lise_meitner
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_nuclear_specialist }
+			skills = {
+				specialization_nuclear = 2
+			}
+		}
+	}
 }

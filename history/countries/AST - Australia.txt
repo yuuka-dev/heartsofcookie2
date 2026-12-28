@@ -238,6 +238,13 @@ recruit_character = AST_MARU
 recruit_character = AST_WEB
 recruit_character = AST_SUGER
 
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+if = {
+	limit = { has_dlc = "Thunder at Our Gates" }
+	recruit_character = AST_mark_oliphant
+	recruit_character = AST_lawrence_wackett
+}
+
 
 
 

@@ -528,4 +528,49 @@ characters={
 			}
 		}
 	}
+
+	# HoC2: 現行バニラ (1.20.2.1) の科学者．名前は localisation/replace/HoC_scientists_l_japanese.yml で「(淫夢)」を付けている
+	PER_kazem_hasibi = {
+		name = PER_kazem_hasibi
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_kazem_hasibi
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_electronics_specialist scientist_trait_fast_learner }
+			skills = {
+				specialization_air = 1
+			}
+
+			visible = {
+				owner = {
+					has_completed_focus = PER_royal_college_funding
+				}
+			}
+		}
+	}
+
+	PER_ahmad_zirakzadeh = {
+		name = PER_ahmad_zirakzadeh
+		portraits = {
+			army = {
+				large = GFX_portrait_PER_ahmad_zirakzadeh
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_bright }
+			skills = {
+				specialization_naval = 2
+			}
+
+			visible = {
+				owner = {
+					has_completed_focus = PER_increase_faculty_staffing_budget
+				}
+			}
+		}
+	}
 }

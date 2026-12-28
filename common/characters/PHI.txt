@@ -432,4 +432,21 @@ characters={
 			}
 		}
 	}
+
+	# HoC2: 現行バニラ (1.20.2.1) の科学者．名前は localisation/replace/HoC_scientists_l_japanese.yml で「(淫夢)」を付けている
+	PHI_emma_rotor = {
+		name = PHI_emma_rotor
+		portraits = {
+			army = {
+				large = GFX_portrait_PHI_emma_rotor
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_brilliant_theorist }
+			skills = {
+				specialization_naval = 2
+			}
+		}
+	}
 }

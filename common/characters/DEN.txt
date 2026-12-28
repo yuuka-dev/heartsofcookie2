@@ -452,4 +452,67 @@ characters={
 			}
 		}
 	}
+
+	# HoC2: 現行バニラ (1.20.2.1) の科学者．名前は localisation/replace/HoC_scientists_l_japanese.yml で「(淫夢)」を付けている
+	DEN_niels_bohr = {
+		name = DEN_niels_bohr
+		portraits = {
+			army = {
+				large = GFX_portrait_DEN_niels_bohr
+				small = GFX_portrait_DEN_niels_bohr_small
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_nuclear_specialist scientist_trait_bright }
+			skills = {
+				specialization_nuclear = 3
+			}
+
+			# HoC2: 登場の条件が指すものが MOD に無いので，条件を外して最初から登場させる (国家方針 DEN_expand_institut_for_teoretisk_fysik)
+			#visible = {
+				#owner = {
+					#has_completed_focus = DEN_expand_institut_for_teoretisk_fysik
+				#}
+			#}
+		}
+
+		#advisor={
+		#	slot = political_advisor
+		#	idea_token = DEN_niels_bohr
+		#	allowed = {
+		#		original_tag  = DEN
+		#		has_dlc = "Arms Against Tyranny"
+		#	}
+		#	available = {
+		#		has_completed_focus = DEN_expand_institut_for_teoretisk_fysik
+		#	}
+		#	research_bonus = {
+		#		nuclear = 0.150
+		#	}
+		#	traits = {
+		#		nuclear_scientist
+		#	}
+		#	ai_will_do = {
+		#		base = 5
+		#		modifier = {
+		#			factor = 0.5
+		#			OR = {
+		#				DEN_historical_ai = yes
+		#				DEN_rearming_ai = yes
+		#			}
+		#		}
+		#	}
+		#	on_add = {
+		#		owner = {
+		#			DEN_advisor_low_BOP_increase_effect = yes
+		#		}
+		#	}
+		#	on_remove = {
+		#		owner = {
+		#			DEN_advisor_low_BOP_decrease_effect = yes
+		#		}
+		#	}
+		#}
+	}
 }

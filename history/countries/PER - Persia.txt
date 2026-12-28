@@ -99,3 +99,10 @@ recruit_character = PER_ali_khan_mansour
 recruit_character = PER_HDT
 recruit_character = PER_TH
 recruit_character = PER_KOMAME
+
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+if = {
+	limit = { has_dlc = "Graveyard of Empires" }
+	recruit_character = PER_kazem_hasibi
+	recruit_character = PER_ahmad_zirakzadeh
+}

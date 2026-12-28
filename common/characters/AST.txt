@@ -888,4 +888,39 @@ characters={
 	}
 
 	#Illusive Gentleman auto-generated
+
+	# HoC2: 現行バニラ (1.20.2.1) の科学者．名前は localisation/replace/HoC_scientists_l_japanese.yml で「(淫夢)」を付けている
+	AST_mark_oliphant = {
+		name = AST_mark_oliphant
+		portraits = {
+			army = {
+				large=GFX_portrait_AST_mark_oliphant
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_nuclear_specialist }
+			skills = {
+				specialization_nuclear = 2
+			}
+		}
+
+	}
+
+	AST_lawrence_wackett = {
+		name = AST_lawrence_wackett
+		portraits = {
+			army = {
+				large = GFX_portrait_AST_lawrence_wackett
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_aircraft_specialist }
+			skills = {
+				specialization_air = 2
+			}
+		}
+
+	}
 }

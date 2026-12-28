@@ -192,6 +192,12 @@ recruit_character = TUR_ismet_inonu
 	recruit_character = TUR_MISYA
 	recruit_character = TUR_RIM
 
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+if = {
+	limit = { has_dlc = "Battle for the Bosporus" }
+	recruit_character = TUR_vecihi_hurkus
+}
+
 
 
 ### VARIANTS ###

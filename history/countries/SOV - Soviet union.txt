@@ -123,6 +123,12 @@ recruit_character = SOV_vasily_chuykov
 #recruit_character = SOV_yakov_cherevichenko
 recruit_character = SOV_yakov_smushkevich
 
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+recruit_character = SOV_abram_ioffe
+recruit_character = SOV_boris_stechkin
+recruit_character = SOV_arkady_nazarov
+recruit_character = SOV_vladimir_kotelnikov
+
 
 #Not available at game start
 

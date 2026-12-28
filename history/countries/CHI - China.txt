@@ -302,6 +302,15 @@ recruit_character = CHI_HRTOR
 recruit_character = CHI_ITKR
 recruit_character = PRC_YOUMU
 
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+recruit_character = CHI_wang_ganchang
+if = {
+	limit = { has_dlc = "No Compromise, No Surrender" }
+	recruit_character = CHI_wong_tsu
+	recruit_character = CHI_chu_chia_jen
+	recruit_character = CHI_xu_tingyao
+}
+
 
 ### VARIANTS ###
 # 1936 Start #

@@ -993,4 +993,96 @@ characters={
 			}
 		}
 	}
+
+	# HoC2: 現行バニラ (1.20.2.1) の科学者．名前は localisation/replace/HoC_scientists_l_japanese.yml で「(淫夢)」を付けている
+	CHI_wang_ganchang = {
+		name = CHI_wang_ganchang
+		portraits = {
+			army = {
+				large = GFX_portrait_CHI_wang_ganchang
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_nuclear_specialist }
+			skills = {
+				specialization_nuclear = 2
+			}
+			visible = {
+				IF = {
+					limit = {
+						has_dlc = "No Compromise, No Surrender"
+					}
+					owner = {
+						has_completed_focus = CHI_expand_the_chinese_academy_of_sciences
+					}
+				}
+			}
+		}
+	}
+
+	CHI_wong_tsu = {
+		name = CHI_wong_tsu
+		portraits = {
+			army = {
+				large = GFX_portrait_CHI_wong_tsu
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_aircraft_specialist }
+			skills = {
+				specialization_air = 2
+			}
+		}
+		#visible = {
+		#	owner = {  TODO - Uncomment when adding focuses
+		#		has_completed_focus = AUS_womens_education_initiative
+		#	}
+		#}
+	}
+
+	CHI_xu_tingyao = {
+		name = CHI_xu_tingyao
+		portraits = {
+			army = {
+				large = GFX_portrait_CHI_xu_tingyao
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_armored_specialist }
+			skills = {
+				specialization_land = 2
+			}
+		}
+
+	}
+
+	CHI_chu_chia_jen = {
+		name = CHI_chu_chia_jen
+		portraits = {
+			army = {
+				large = GFX_portrait_CHI_chu_chia_jen
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_helicopter_expert }
+			skills = {
+				specialization_air = 2
+			}
+			visible = {
+				owner = {
+					has_completed_focus = CHI_VTOL_experiments
+				}
+			}
+		}
+
+		#visible = {
+		#	owner = {  TODO - Uncomment when adding focuses
+		#		has_completed_focus = AUS_womens_education_initiative
+		#	}
+		#}
+	}
 }

@@ -756,4 +756,90 @@ characters={
 			}
 		}
 	}
+
+	# HoC2: 現行バニラ (1.20.2.1) の科学者．名前は localisation/replace/HoC_scientists_l_japanese.yml で「(淫夢)」を付けている
+	PRC_qian_sanqiang = {
+		name = PRC_qian_sanqiang
+		portraits = {
+			army = {
+				large = GFX_portrait_PRC_qian_sanqiang
+			}
+		}
+
+		scientist = {
+			traits  = { scientist_trait_nuclear_warfare_expert }
+			skills = {
+				specialization_nuclear = 1
+			}
+
+			visible = {
+				OWNER = {
+					has_completed_focus = PRC_prepare_for_596
+				}
+			}
+		}
+	}
+
+	PRC_he_zehui= {
+		name = PRC_he_zehui
+		gender = female
+		portraits = {
+			army = {
+				large = GFX_portrait_PRC_he_zehui
+			}
+		}
+
+		scientist = {
+			traits  = { scientist_trait_nuclear_power_expert }
+			skills = {
+				specialization_nuclear = 1
+			}
+
+			visible = {
+				OWNER = {
+					has_completed_focus = PRC_prepare_for_596
+				}
+			}
+		}
+	}
+
+	PRC_qian_xuesan = {
+		name = PRC_qian_xuesan
+		portraits = {
+			army = {
+				large = GFX_portrait_PRC_qian_xuesan
+			}
+		}
+
+		scientist = {
+			traits  = { scientist_trait_rocketry_specialist }
+			skills = {
+				specialization_air = 1
+			}
+
+			#visible = {
+			#	has_completed_focus =
+			#}
+		}
+	}
+
+	PRC_wang_shusheng = {
+		name = PRC_wang_shusheng
+		portraits = {
+			army = {
+				large = GFX_portrait_PRC_wang_shusheng
+			}
+		}
+
+		scientist = {
+			traits  = { scientist_trait_artillery_specialist }
+			skills = {
+				specialization_land = 1
+			}
+
+			#visible = {
+			#	has_completed_focus =
+			#}
+		}
+	}
 }

@@ -123,3 +123,13 @@ recruit_character = BEL_paul_van_zeeland
 
 recruit_character = BEL_YN
 recruit_character = BEL_FLN
+
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+if = {
+	limit = { has_dlc = Gotterdammerung }
+	recruit_character = BEL_nicolas_florine
+	recruit_character = BEL_karel_bossart
+	recruit_character = BEL_georges_lemaitre
+	recruit_character = BEL_alfred_renard
+	recruit_character = BEL_auguste_piccard
+}

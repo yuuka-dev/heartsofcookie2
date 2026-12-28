@@ -137,6 +137,15 @@ recruit_character = PRC_VVAN
 recruit_character = PRC_ESK
 recruit_character = PRC_NGTNEN
 
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+if = {
+	limit = { has_dlc = "No Compromise, No Surrender" }
+	recruit_character = PRC_qian_sanqiang
+	recruit_character = PRC_he_zehui
+	recruit_character = PRC_qian_xuesan
+	recruit_character = PRC_wang_shusheng
+}
+
 
 ####	SPY
 if = {

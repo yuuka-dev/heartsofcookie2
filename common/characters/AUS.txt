@@ -439,4 +439,118 @@ characters={
 			}
 		}
 	}
+
+	# HoC2: 現行バニラ (1.20.2.1) の科学者．名前は localisation/replace/HoC_scientists_l_japanese.yml で「(淫夢)」を付けている
+	AUS_herbert_wagner = {
+		name = AUS_herbert_wagner
+		portraits = {
+			army = {
+				large = GFX_portrait_AUS_herbert_wagner
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_guidance_systems_expert }
+			skills = {
+				specialization_air = 3
+			}
+
+			visible = {
+				owner = { #Yes, this is needed, otherwise you get a scope error as the game checks if the scientist have completed the focus... they haven't :D
+					OR = {
+						has_completed_focus = AUS_royal_scientific_grants
+						has_completed_focus = AUS_recruiting_the_graduates
+					}
+				}
+			}
+		}
+	}
+
+	AUS_eugen_sanger = {
+		name = AUS_eugen_sanger
+		portraits = {
+			army = {
+				large = GFX_portrait_AUS_eugen_sanger
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_jet_expert }
+			skills = {
+				specialization_air = 2
+			}
+
+			visible = {
+				owner = { #Yes, this is needed, otherwise you get a scope error as the game checks if the scientist have completed the focus... they haven't :D
+					has_completed_focus = AUS_recruiting_the_graduates
+				}
+			}
+		}
+	}
+
+	AUS_hedy_lamarr = {
+		name = AUS_hedy_lamarr
+		portraits = {
+			army = {
+				large = GFX_portrait_AUS_hedy_lamarr
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_submarine_specialist scientist_trait_fast_learner }
+			skills = {
+				specialization_naval = 1
+			}
+
+			visible = {
+				owner = { #Yes, this is needed, otherwise you get a scope error as the game checks if the scientist have completed the focus... they haven't :D
+					has_completed_focus = AUS_womens_education_initiative
+				}
+			}
+		}
+	}
+
+	AUS_egon_schweidler = {
+		name = AUS_egon_schweidler
+		portraits = {
+			army = {
+				large = GFX_portrait_AUS_egon_schweidler
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_nuclear_power_expert scientist_trait_bright }
+			skills = {
+				specialization_nuclear = 2
+			}
+
+			visible = {
+				owner = { #Yes, this is needed, otherwise you get a scope error as the game checks if the scientist have completed the focus... they haven't :D
+					has_completed_focus = AUS_recruiting_the_graduates
+				}
+			}
+		}
+	}
+
+	AUS_paul_eisler = {
+		name = AUS_paul_eisler
+		portraits = {
+			army = {
+				large = GFX_portrait_AUS_paul_eisler
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_electronics_specialist }
+			skills = {
+				specialization_air = 2
+			}
+
+			visible = {
+				owner = { #Yes, this is needed, otherwise you get a scope error as the game checks if the scientist have completed the focus... they haven't :D
+					has_completed_focus = AUS_royal_scientific_grants
+				}
+			}
+		}
+	}
 }

@@ -505,6 +505,15 @@ recruit_character = JAP_IPPAN
 recruit_character = JAP_YAJUANI
 recruit_character = JAP_AZ
 
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+recruit_character = JAP_kijiro_nambu
+recruit_character = JAP_keiji_fukuda
+recruit_character = JAP_jiro_horikoshi
+recruit_character = JAP_hideki_yukawa
+recruit_character = JAP_yoji_ito
+recruit_character = JAP_hideo_iwakuro
+recruit_character = JAP_yuzuru_hiraga
+
 
 
 

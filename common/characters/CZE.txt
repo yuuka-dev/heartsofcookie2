@@ -683,4 +683,53 @@ characters={
 	
 
 	# Illusive Gentleman auto-generated
+
+	# HoC2: 現行バニラ (1.20.2.1) の科学者．名前は localisation/replace/HoC_scientists_l_japanese.yml で「(淫夢)」を付けている
+	CZE_alexej_surin = {
+		name = CZE_alexej_surin
+		portraits = {
+			army = {
+				large = GFX_portrait_CZE_alexej_surin
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_armored_specialist scientist_trait_gifted_engineer }
+			skills = {
+				specialization_land = 3
+			}
+		}
+	}
+
+	CZE_antonin_husnik = {
+		name = CZE_antonin_husnik
+		portraits = {
+			army = {
+				large = GFX_portrait_CZE_antonin_husnik
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_aircraft_specialist }
+			skills = {
+				specialization_air = 2
+			}
+		}
+	}
+
+	CZE_georg_placzek = {
+		name = CZE_georg_placzek
+		portraits = {
+			army = {
+				large = GFX_portrait_CZE_georg_placzek
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_nuclear_warfare_expert scientist_trait_fast_learner }
+			skills = {
+				specialization_nuclear = 2
+			}
+		}
+	}
 }

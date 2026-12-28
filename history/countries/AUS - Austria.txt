@@ -50,3 +50,13 @@ recruit_character = AUS_julius_raab
 recruit_character = AUS_leopold_figl
 
 recruit_character = AUS_KG
+
+# HoC2: 現行バニラ (1.20.2.1) の科学者
+if = {
+	limit = { has_dlc = "Gotterdammerung" }
+	recruit_character = AUS_herbert_wagner
+	recruit_character = AUS_eugen_sanger
+	recruit_character = AUS_hedy_lamarr
+	recruit_character = AUS_egon_schweidler
+	recruit_character = AUS_paul_eisler
+}
