@@ -189,7 +189,7 @@ add_ideas = {
 			improved_ship_hull_submarine = 1
 			basic_ship_hull_light = 1
 			basic_light_battery = 1
-			basic_medium_battery = 1
+			#basic_medium_battery = 1 # HoC2: 現行バニラ (1.20) で無くなった技術
 		}
 	}
 	create_country_leader = {
